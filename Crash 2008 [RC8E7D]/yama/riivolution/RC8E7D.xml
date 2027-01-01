@@ -16,5 +16,67 @@
     <file disc="/homebutton/home.csv" external="RC8E7D/files/homebutton/home.csv" />
     <file disc="/homebutton/homeBtn_ENG.arc" external="RC8E7D/files/homebutton/homeBtn_ENG.arc" />
     <file disc="/homebutton/home_nosave.csv" external="RC8E7D/files/homebutton/home_nosave.csv" />
+    <memory offset="0x8050D04D" valuefile="RC8E7D/files/dolfont_000.bin" />
+    <memory offset="0x8050D14C" valuefile="RC8E7D/files/dolfont_001.bin" />
+    <memory offset="0x8050D24B" valuefile="RC8E7D/files/dolfont_002.bin" />
+    <memory offset="0x8050D34A" valuefile="RC8E7D/files/dolfont_003.bin" />
+    <memory offset="0x8050D449" valuefile="RC8E7D/files/dolfont_004.bin" />
+    <memory offset="0x8050D505" valuefile="RC8E7D/files/dolfont_005.bin" />
+    <memory offset="0x8050D54A" valuefile="RC8E7D/files/dolfont_006.bin" />
+    <memory offset="0x8050D604" valuefile="RC8E7D/files/dolfont_007.bin" />
+    <memory offset="0x8050D64B" valuefile="RC8E7D/files/dolfont_008.bin" />
+    <memory offset="0x8050D704" valuefile="RC8E7D/files/dolfont_009.bin" />
+    <memory offset="0x8050D803" valuefile="RC8E7D/files/dolfont_010.bin" />
+    <memory offset="0x8050D901" valuefile="RC8E7D/files/dolfont_011.bin" />
+    <memory offset="0x8050DA02" valuefile="RC8E7D/files/dolfont_012.bin" />
+    <memory offset="0x8050DB01" valuefile="RC8E7D/files/dolfont_013.bin" />
+    <memory offset="0x8050DC01" valuefile="RC8E7D/files/dolfont_014.bin" />
+    <memory offset="0x8050DD01" valuefile="RC8E7D/files/dolfont_015.bin" />
+    <memory offset="0x8050DE01" valuefile="RC8E7D/files/dolfont_016.bin" />
+    <memory offset="0x8050DF01" valuefile="RC8E7D/files/dolfont_017.bin" />
+    <memory offset="0x8050E001" valuefile="RC8E7D/files/dolfont_018.bin" />
+    <memory offset="0x8050E101" valuefile="RC8E7D/files/dolfont_019.bin" />
+    <memory offset="0x8050E201" valuefile="RC8E7D/files/dolfont_020.bin" />
+    <memory offset="0x8050E301" valuefile="RC8E7D/files/dolfont_021.bin" />
+    <memory offset="0x8050E401" valuefile="RC8E7D/files/dolfont_022.bin" />
+    <memory offset="0x8050E501" valuefile="RC8E7D/files/dolfont_023.bin" />
+    <memory offset="0x8050E601" valuefile="RC8E7D/files/dolfont_024.bin" />
+    <memory offset="0x8050E701" valuefile="RC8E7D/files/dolfont_025.bin" />
+    <memory offset="0x8050E801" valuefile="RC8E7D/files/dolfont_026.bin" />
+    <memory offset="0x8050E901" valuefile="RC8E7D/files/dolfont_027.bin" />
+    <memory offset="0x8050EA01" valuefile="RC8E7D/files/dolfont_028.bin" />
+    <memory offset="0x8050EB01" valuefile="RC8E7D/files/dolfont_029.bin" />
+    <memory offset="0x8050EB75" valuefile="RC8E7D/files/dolfont_030.bin" />
+    <memory offset="0x8050EC01" valuefile="RC8E7D/files/dolfont_031.bin" />
+    <memory offset="0x8050EFC2" valuefile="RC8E7D/files/dolfont_032.bin" />
+    <memory offset="0x8050F0C1" valuefile="RC8E7D/files/dolfont_033.bin" />
+    <memory offset="0x8050F1C0" valuefile="RC8E7D/files/dolfont_034.bin" />
+    <memory offset="0x8050F2C0" valuefile="RC8E7D/files/dolfont_035.bin" />
+    <memory offset="0x8050F3BF" valuefile="RC8E7D/files/dolfont_036.bin" />
+    <memory offset="0x8050F4BF" valuefile="RC8E7D/files/dolfont_037.bin" />
+    <memory offset="0x8050F5BE" valuefile="RC8E7D/files/dolfont_038.bin" />
+    <memory offset="0x8050F6BD" valuefile="RC8E7D/files/dolfont_039.bin" />
+    <memory offset="0x8050F7BC" valuefile="RC8E7D/files/dolfont_040.bin" />
+    <memory offset="0x8050F8BB" valuefile="RC8E7D/files/dolfont_041.bin" />
+    <memory offset="0x8050F9BB" valuefile="RC8E7D/files/dolfont_042.bin" />
+    <memory offset="0x8050FABB" valuefile="RC8E7D/files/dolfont_043.bin" />
+    <memory offset="0x8050FBBB" valuefile="RC8E7D/files/dolfont_044.bin" />
+    <memory offset="0x8050FCBB" valuefile="RC8E7D/files/dolfont_045.bin" />
+    <memory offset="0x8050FDBB" valuefile="RC8E7D/files/dolfont_046.bin" />
+    <memory offset="0x8050FEBC" valuefile="RC8E7D/files/dolfont_047.bin" />
+    <memory offset="0x8050FFBB" valuefile="RC8E7D/files/dolfont_048.bin" />
+    <memory offset="0x805100BB" valuefile="RC8E7D/files/dolfont_049.bin" />
+    <memory offset="0x805101BB" valuefile="RC8E7D/files/dolfont_050.bin" />
+    <memory offset="0x805102BB" valuefile="RC8E7D/files/dolfont_051.bin" />
+    <memory offset="0x805103BB" valuefile="RC8E7D/files/dolfont_052.bin" />
+    <memory offset="0x805104BB" valuefile="RC8E7D/files/dolfont_053.bin" />
+    <memory offset="0x805105BC" valuefile="RC8E7D/files/dolfont_054.bin" />
+    <memory offset="0x805106BD" valuefile="RC8E7D/files/dolfont_055.bin" />
+    <memory offset="0x805107BF" valuefile="RC8E7D/files/dolfont_056.bin" />
+    <memory offset="0x805108BF" valuefile="RC8E7D/files/dolfont_057.bin" />
+    <memory offset="0x805109BF" valuefile="RC8E7D/files/dolfont_058.bin" />
+    <memory offset="0x80510ABF" valuefile="RC8E7D/files/dolfont_059.bin" />
+    <memory offset="0x8052F348" valuefile="RC8E7D/files/dolfont_060.bin" />
+    <memory offset="0x8052F560" valuefile="RC8E7D/files/dolfont_061.bin" />
   </patch>
 </wiidisc>

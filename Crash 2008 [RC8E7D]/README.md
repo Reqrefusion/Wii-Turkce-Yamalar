@@ -91,3 +91,7 @@ Gerçek mevcut yama verisindeki altı yeni Titans_Large TGA glifi, sekiz strap v
 varliklar/home_native/ altında 14 HOME I4 etiket PNG'si ve dört RFNT gerçek glif maskesi, kaynak donor/boş yuva/metric ve özgün native indeks SHA kayıtları ile saklanmıştır. Normal üreticiler düzenlenebilir maskeleri okur. Kaynak ve mevcut çeviri tabloları, beş yama parçası ve XML değiştirilmedi.
 
 Kontrol: python -B araclar/native_assets.py; python -B araclar/home_assets.py; python -B araclar/yama_uret.py --check (çıktıya yazmadan byte-birebir denetim); python -B araclar/dogrula.py. Cihaz testi yapılmadı.
+
+## Açılış ekranındaki gömülü font (02.01.2027)
+
+Açılış ekranları `default.rcf` içindeki fontu değil, `main.dol` içine gömülü ikinci ve daha küçük font kopyasını kullanır; bu yüzden "ı" gibi harfler boş çıkıyordu. `araclar/dol_font.py` çeviri tablolarında geçmeyen altı harf yuvasına Ğ ğ İ ı Ş ş yazar ve yalnız değişen baytları Riivolution `<memory>` yaması (`files/dolfont_*.bin`) olarak üretir; `main.dol` dağıtılmaz. `yama_uret.py` için `kaynak/sys/main.dol` de gerekir. Dolphin'de doğrulandı.

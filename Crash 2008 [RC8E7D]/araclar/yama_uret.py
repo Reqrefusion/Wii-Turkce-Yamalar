@@ -4,6 +4,7 @@ from crash_home import build_home
 from font_native import font_patch,packchunk
 from strap_native import patch as strap_patch
 from legal_native import patch as legal_patch
+from dol_font import xml_ekle as dol_font_ekle
 import xml.etree.ElementTree as ET
 import hashlib,os,tempfile
 ROOT=G/'yama/riivolution'; OUT=ROOT/'RC8E7D/files';XML=ROOT/'RC8E7D.xml'
@@ -51,6 +52,7 @@ def build():
    old=b[o:o+z];new=rebuild(old,0,len(old),mapping)
    if new==old:continue
    offset=base+len(payload);assert offset%2048==0;struct.pack_into('>II',index,t+4,offset,len(new));payload+=new;payload+=bytes((-len(payload))%2048);updated.append((name,o,z,offset,len(new)))
+  font=next(b[p:p+t] for name,o,z,k,_ in entries(b) if name=='package\\b4c85fe7.p3d' for cid,p,s,t in walk(b,o,o+z) if cid==0x22000)
  assert updated and len(payload)<100*1024*1024
  assert all(hashlib.sha256(p.read_bytes()).digest()==h for p,h in snapshots.items()) and set(snapshots)==set([*(G/'ceviri').glob('metin.csv'),G/'ceviri/strap.csv',G/'ceviri/legal.csv']),'Çeviri üretim sırasında değişti; yeniden çalıştırın.'
  OUT.mkdir(parents=True,exist_ok=True)
@@ -61,6 +63,7 @@ def build():
   tmp=OUT/(name+'.tmp');tmp.write_bytes(data);os.replace(tmp,OUT/name)
   ET.SubElement(pg,'file',disc='/default.rcf',external=f'RC8E7D/files/{name}',offset=hex(offset),length=hex(len(data)),resize='true' if resize else 'false')
  for path in build_home(ROOT):ET.SubElement(pg,'file',disc='/'+path,external='RC8E7D/files/'+path)
+ print('DOL FONT',dol_font_ekle(pg,ET,OUT,font_patch(font)))
  ET.indent(root);tmp=XML.with_suffix('.tmp');tmp.write_bytes(ET.tostring(root,encoding='utf-8',xml_declaration=True));os.replace(tmp,XML)
  print('CHANGED',sum(a!=c for a,c in mapping.items()),'UNIQUE',len(mapping),'PHYSICAL',len(occ),'RELOCATED',updated,'BYTES',sum(len(i[2]) for i in files))
 def check_exact():
