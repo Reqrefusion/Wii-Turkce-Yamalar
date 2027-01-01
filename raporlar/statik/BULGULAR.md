@@ -32,3 +32,12 @@ vardır. Burada yalnız açılıp bakılmış olanlar yazılır.
 ## Açık: main.dol içine gömülü kaynaklar (02.01.2027)
 
 - **S7DP52 (Angry Birds Star Wars):** açılıştaki kayıt uyarısında ğ ı ş yerine ? çiziliyor, "Create Save Data" penceresi ve bilek kayışı resimleri İngilizce. Bunlar diskteki .fnt/.xlc dosyalarından değil, main.dol içindeki gömülü XPK arşivinden (font_embedded, Text_EU_Wii_Embedded.xlc, strap*.xgt) geliyor. Denendi: diskteki fontta Š harfini değiştirmek bu ekranı etkilemedi. Arşiv sıkıştırması henüz çözülmedi.
+
+## Açılmamış oyunların Dolphin turu (02.01.2027)
+
+Her oyunun yalnız ilk 75 saniyesi görüldü; menü ve hikâye içi taranmadı. Tur sürüyor.
+
+- **Giderildi:** Crash 2008 (RC8E7D) açılış ekranında "ı" boş çıkıyordu; ekran `main.dol` içindeki gömülü fontu kullanıyor (`araclar/dol_font.py`).
+- **Açık, bozuk yazı:** Medal of Honor Vanguard (RMVE69) başlıkta "HERHANG BR TUA BAS"; Medal of Honor Heroes 2 (RM2E69) alt yazılarda "?".
+- **Açık, İngilizce resim:** Wii Zapper ekranı (RVYP52, RJAP52, SAJP52, RZJP69, RGSP8P, RM2E69); bilek kayışı ekranı (RBBP99, SAVX5G, SF8P01, SERP4Q, RLGP64, RM4P41, RMVE69, RNSE69, RZJP69); "Nunchuk gerekli" (RMVE69, RZZP8P).
+- **Açık, İngilizce başlangıç metni:** Bomberman Land "PRESS THE A BUTTON"; LEGO Star Wars "Press A to START"; Monster 4x4 bilgi ekranı; MadWorld "PRESS A".

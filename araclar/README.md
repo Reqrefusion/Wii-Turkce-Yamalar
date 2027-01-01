@@ -391,3 +391,7 @@ Biten rapor yeniden üretilmez. Elle doğrulanan bulgular `raporlar/statik/BULGU
 ```powershell
 python -X utf8 araclar/statik_tara.py
 ```
+
+## Gömülü fontlar: `main.dol` (02.01.2027)
+
+Bir Türkçe harf yalnız açılış ekranında boş çıkıyorsa ve oyun fontuna eklenmişse, ekran `main.dol` içindeki ikinci font kopyasını kullanıyor olabilir. Denemek için yamadaki glif kaydını değiştirin; ekran değişmiyorsa `main.dol` içinde font verisini arayın. Örnek çözüm: `Crash 2008 [RC8E7D]/araclar/dol_font.py` (Riivolution `<memory>` yaması, `main.dol` dağıtılmaz).
