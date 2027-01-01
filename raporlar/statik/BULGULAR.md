@@ -41,3 +41,12 @@ Her oyunun yalnız ilk 75 saniyesi görüldü; menü ve hikâye içi taranmadı.
 - **Açık, bozuk yazı:** Medal of Honor Vanguard (RMVE69) başlıkta "HERHANG BR TUA BAS"; Medal of Honor Heroes 2 (RM2E69) alt yazılarda "?".
 - **Açık, İngilizce resim:** Wii Zapper ekranı (RVYP52, RJAP52, SAJP52, RZJP69, RGSP8P, RM2E69); bilek kayışı ekranı (RBBP99, SAVX5G, SF8P01, SERP4Q, RLGP64, RM4P41, RMVE69, RNSE69, RZJP69); "Nunchuk gerekli" (RMVE69, RZZP8P).
 - **Açık, İngilizce başlangıç metni:** Bomberman Land "PRESS THE A BUTTON"; LEGO Star Wars "Press A to START"; Monster 4x4 bilgi ekranı; MadWorld "PRESS A".
+
+### Turun kalan oyunları (02.01.2027)
+
+- **Bozuk yazı tipi:** RVVP78 (Türkçe harfler boş), SNHE69 (ı/ş yerine `#`), R7GPAF, RM2E69.
+- **İngilizce metin:** STKE08 ("There is no Save Data."), RTZP08 ("Press A Button"), RSVP8P (kumanda uyarısı), RZZP8P (Nunchuk uyarısı, "PRESS A").
+- **İngilizce bileklik kayışı ekranı:** RSVP8P, RVVP78, SAVX5G, SERP4Q, SF8P01, SNHE69, STKE08.
+- **İngilizce Wii Zapper ekranı:** RZJP69, SAJP52, RVYP52.
+- **Düzeltildi:** RMVE69 açılış ekranı; SOUP01 sistem yamasının hizasız 17 parçası (ekranda ayrıca denenmedi).
+
