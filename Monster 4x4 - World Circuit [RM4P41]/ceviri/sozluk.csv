@@ -1,0 +1,2728 @@
+file,line,id,kind,SRC,TR
+others/dict/0/fore.txt,0,0,text,No,Hayır
+others/dict/0/fore.txt,1,1,text,Yes,Evet
+others/dict/0/fore.txt,2,2,text,PAUSE,DURAKLATILDI
+others/dict/0/fore.txt,3,3,text,Are you sure,Emin misiniz?
+others/dict/0/fore.txt,4,4,text,you want to exit?,Çıkmak istiyor musunuz?
+others/dict/0/fore.txt,5,5,text,you want to restart?,Yeniden başlatmak istiyor musunuz?
+others/dict/0/fore.txt,6,6,text,Progress will be lost.,İlerlemeniz silinecek.
+others/dict/0/fore.txt,7,7,text,CONTINUE,DEVAM ET
+others/dict/0/fore.txt,8,8,text,SOUND,SES
+others/dict/0/fore.txt,9,9,text,RUMBLE: ON,TİTREŞİM: AÇIK
+others/dict/0/fore.txt,10,10,text,RUMBLE: OFF,TİTREŞİM: KAPALI
+others/dict/0/fore.txt,11,11,text,RESTART,YENİDEN BAŞLAT
+others/dict/0/fore.txt,12,12,text,EXIT RACE ,YARIŞTAN ÇIK
+others/dict/0/fore.txt,13,13,text,Select,Seç
+others/dict/0/fore.txt,14,14,text,SFX,EFEKTLER
+others/dict/0/fore.txt,15,15,text,MUSIC,MÜZİK
+others/dict/0/fore.txt,16,16,text,ON,AÇIK
+others/dict/0/fore.txt,17,17,text,OFF,KAPALI
+others/dict/0/fore.txt,18,18,text,Cancel,İptal
+others/dict/0/fore.txt,19,19,text,Confirm,Onayla
+others/dict/0/fore.txt,20,20,text,Replay,Tekrar İzle
+others/dict/0/fore.txt,21,21,text,Move,Taşı
+others/dict/0/fore.txt,22,22,text,Accept,Onayla
+others/dict/0/fore.txt,23,23,text,Back,Geri
+others/dict/0/fore.txt,24,24,text,,
+others/dict/0/fore.txt,25,25,text,Ranking,Sıralama
+others/dict/0/fore.txt,26,26,text,Try again,Tekrar dene
+others/dict/0/fore.txt,27,27,text,Records,Rekorlar
+others/dict/0/fore.txt,28,28,text,Continue,Devam et
+others/dict/0/fore.txt,29,29,text,,
+others/dict/0/fore.txt,30,30,text,XP points,XP puanı
+others/dict/0/fore.txt,31,31,text,Points earned,Kazanılan puan
+others/dict/0/fore.txt,32,32,text,XP total score,Toplam XP
+others/dict/0/fore.txt,33,33,text,,
+others/dict/0/fore.txt,34,34,text,,
+others/dict/0/fore.txt,35,35,text,Rewards,Ödüller
+others/dict/0/fore.txt,36,,literal,36,36
+others/dict/0/fore.txt,37,37,text,,
+others/dict/0/fore.txt,38,38,text,,
+others/dict/0/fore.txt,39,39,text,	,	
+others/dict/0/fore.txt,40,40,text,Best lap time,En iyi tur süresi
+others/dict/0/fore.txt,41,41,text,Best track time,En iyi pist süresi
+others/dict/0/fore.txt,42,42,text,Highest number of stunts in a race,Bir yarışta en fazla akrobasi
+others/dict/0/fore.txt,43,43,text,Longest jump,En uzun atlayış
+others/dict/0/fore.txt,44,44,text,Highest score in a race,Bir yarışta en yüksek puan
+others/dict/0/fore.txt,45,45,text,POS,SIRA
+others/dict/0/fore.txt,46,46,text,LAP,TUR
+others/dict/0/fore.txt,47,47,text,ST,.
+others/dict/0/fore.txt,48,48,text,ND,.
+others/dict/0/fore.txt,49,49,text,RD,.
+others/dict/0/fore.txt,50,50,text,TH,.
+others/dict/0/fore.txt,51,51,text,P,P
+others/dict/0/fore.txt,52,52,text,mph,mph
+others/dict/0/fore.txt,53,53,text,,
+others/dict/0/fore.txt,54,54,text,,
+others/dict/0/fore.txt,55,55,text,WRONG WAY!,TERS YÖN!
+others/dict/0/fore.txt,56,56,text,LAST LAP!,SON TUR!
+others/dict/0/fore.txt,57,57,text,YOU HAVE WON!,KAZANDINIZ!
+others/dict/0/fore.txt,58,58,text,YOU HAVE LOST!!,KAYBETTİNİZ!
+others/dict/0/fore.txt,59,59,text,TOO SLOW FOR STUNT!,AKROBASİ İÇİN ÇOK YAVAŞ!
+others/dict/0/fore.txt,60,60,text,STUNT LAUNCHED TOO EARLY!,AKROBASİYE ÇOK ERKEN BAŞLADINIZ!
+others/dict/0/fore.txt,61,61,text,NO CONTACT WITH RAMP!,RAMPAYA TEMAS YOK!
+others/dict/0/fore.txt,62,62,text,STUNT NOT COMPLETED!,AKROBASİ TAMAMLANMADI!
+others/dict/0/fore.txt,63,63,text,TOO MUCH TIME ON GROUND!,YERDE ÇOK UZUN KALDINIZ!
+others/dict/0/fore.txt,64,64,text,,
+others/dict/0/fore.txt,65,65,text,Best lap time record!,En iyi tur süresi rekoru!
+others/dict/0/fore.txt,66,66,text,Best track time record!,En iyi pist süresi rekoru!
+others/dict/0/fore.txt,67,67,text,Highest destruction score record!,En yüksek hasar puanı rekoru!
+others/dict/0/fore.txt,68,68,text,Highest number of stunts record!,En fazla akrobasi rekoru!
+others/dict/0/fore.txt,69,69,text,Longest jump record!,En uzun atlayış rekoru!
+others/dict/0/fore.txt,70,70,text,In race,Yarışta
+others/dict/0/fore.txt,71,71,text,2nd PLACE!,2. SIRA!
+others/dict/0/fore.txt,72,72,text,3rd PLACE!,3. SIRA!
+others/dict/0/fore.txt,73,73,text,,
+others/dict/0/fore.txt,74,74,text,,
+others/dict/0/fore.txt,75,75,text,KICK OFF!,BAŞLAMA VURUŞU!
+others/dict/0/fore.txt,76,76,text,START!,BAŞLA!
+others/dict/0/fore.txt,77,77,text,PLAYER 1,OYUNCU 1
+others/dict/0/fore.txt,78,78,text,PLAYER 2,OYUNCU 2
+others/dict/0/fore.txt,79,79,text,BLUE TEAM,MAVİ TAKIM
+others/dict/0/fore.txt,80,80,text,RED TEAM,KIRMIZI TAKIM
+others/dict/0/fore.txt,81,81,text,BLUE TEAM WINS!,MAVİ TAKIM KAZANDI!
+others/dict/0/fore.txt,82,82,text,RED TEAM WINS!,KIRMIZI TAKIM KAZANDI!
+others/dict/0/fore.txt,83,83,text,PLAYER %d WINS!,OYUNCU %d KAZANDI!
+others/dict/0/fore.txt,84,84,text,1 BALL LEFT,1 TOP KALDI
+others/dict/0/fore.txt,85,85,text,%d BALLS LEFT,%d TOP KALDI
+others/dict/0/fore.txt,86,86,text,GOOOOAL!,GOOOL!
+others/dict/0/fore.txt,87,87,text,BALL AWAY!,TOP OYUNDA!
+others/dict/0/fore.txt,88,88,text,PLAYER 3,OYUNCU 3
+others/dict/0/fore.txt,89,89,text,PLAYER 4,OYUNCU 4
+others/dict/0/fore.txt,90,90,text,GOALS %d,GOL %d
+others/dict/0/fore.txt,91,91,text,POINTS %d,PUAN %d
+others/dict/0/fore.txt,92,92,text,SUDDEN DEATH!,ANİ ÖLÜM!
+others/dict/0/fore.txt,93,93,text,Redo last test,Son testi tekrarla
+others/dict/0/fore.txt,94,94,text,Start,Başlat
+others/dict/0/fore.txt,95,95,text,Getting Started,Başlarken
+others/dict/0/fore.txt,96,96,text,Hold the Wii Remote in neutral,Wii kumandasını nötr konumda tutun.
+others/dict/0/fore.txt,97,97,text,position. Use the 2 Button to accelerate.,Hızlanmak için 2 düğmesine basın.
+others/dict/0/fore.txt,98,98,text,Follow the white arrows while holding,Wii kumandasını yatay tutarken
+others/dict/0/fore.txt,99,99,text,the Wii Remote in horizontal position.,beyaz okları takip edin.
+others/dict/0/fore.txt,100,100,text,,
+others/dict/0/fore.txt,101,101,text,Steering,Direksiyon
+others/dict/0/fore.txt,102,102,text,Tilt the Wii Remote right or left,Wii kumandasını direksiyon gibi
+others/dict/0/fore.txt,103,103,text,as a directional steering wheel.,sağa veya sola eğin.
+others/dict/0/fore.txt,104,104,text,Follow the white arrows,Beyaz okları takip edin
+others/dict/0/fore.txt,105,105,text,and don't go off limits.,ve sınırların dışına çıkmayın.
+others/dict/0/fore.txt,106,106,text,,
+others/dict/0/fore.txt,107,107,text,Slalom,Slalom
+others/dict/0/fore.txt,108,108,text,Tilt the Wii Remote right or left,Wii kumandasını direksiyon gibi
+others/dict/0/fore.txt,109,109,text,as a directional steering wheel.,sağa veya sola eğin.
+others/dict/0/fore.txt,110,110,text,Peform a slalom without hitting,Sarı ışıklara çarpmadan
+others/dict/0/fore.txt,111,111,text,the yellow lights.,slalom yapın.
+others/dict/0/fore.txt,112,112,text,,
+others/dict/0/fore.txt,113,113,text,Stunts,Akrobasi
+others/dict/0/fore.txt,114,114,text,"To perform a stunt, get some speed up","Akrobasi yapmak için hızlanın,"
+others/dict/0/fore.txt,115,115,text,and move the Wii Remote as shown,aracınız rampaya değdiği anda
+others/dict/0/fore.txt,116,116,text,just as your vehicle hits the ramp. ,Wii kumandasını şekildeki gibi hareket ettirin.
+others/dict/0/fore.txt,117,117,text,Perform two stunts.,İki akrobasi yapın.
+others/dict/0/fore.txt,118,118,text,,
+others/dict/0/fore.txt,119,119,text,,
+others/dict/0/fore.txt,120,120,text,,
+others/dict/0/fore.txt,121,121,text,,
+others/dict/0/fore.txt,122,122,text,,
+others/dict/0/fore.txt,123,123,text,,
+others/dict/0/fore.txt,124,124,text,,
+others/dict/0/fore.txt,125,125,text,,
+others/dict/0/fore.txt,126,126,text,,
+others/dict/0/fore.txt,127,127,text,,
+others/dict/0/fore.txt,128,128,text,,
+others/dict/0/fore.txt,129,129,text, , 
+others/dict/0/fore.txt,130,130,text,,
+others/dict/0/fore.txt,131,131,text,,
+others/dict/0/fore.txt,132,132,text,,
+others/dict/0/fore.txt,133,133,text,,
+others/dict/0/fore.txt,134,134,text,,
+others/dict/0/fore.txt,135,135,text,,
+others/dict/0/fore.txt,136,136,text,,
+others/dict/0/fore.txt,137,137,text,,
+others/dict/0/fore.txt,138,138,text,,
+others/dict/0/fore.txt,139,139,text, , 
+others/dict/0/fore.txt,140,140,text,,
+others/dict/0/fore.txt,141,141,text,,
+others/dict/0/fore.txt,142,142,text,,
+others/dict/0/fore.txt,143,143,text,,
+others/dict/0/fore.txt,144,144,text,,
+others/dict/0/fore.txt,145,145,text,,
+others/dict/0/fore.txt,146,146,text,,
+others/dict/0/fore.txt,147,147,text,,
+others/dict/0/fore.txt,148,148,text,,
+others/dict/0/fore.txt,149,149,text,,
+others/dict/0/fore.txt,150,150,text,,
+others/dict/0/fore.txt,151,151,text,,
+others/dict/0/fore.txt,152,152,text,,
+others/dict/0/fore.txt,153,153,text,,
+others/dict/0/fore.txt,154,154,text,,
+others/dict/0/fore.txt,155,155,text,,
+others/dict/0/fore.txt,156,156,text,,
+others/dict/0/fore.txt,157,157,text,,
+others/dict/0/fore.txt,158,158,text,,
+others/dict/0/fore.txt,159,159,text,,
+others/dict/0/fore.txt,160,160,text,,
+others/dict/0/fore.txt,161,161,text,,
+others/dict/0/fore.txt,162,162,text,,
+others/dict/0/fore.txt,163,163,text, , 
+others/dict/0/fore.txt,164,164,text,,
+others/dict/0/fore.txt,165,165,text,,
+others/dict/0/fore.txt,166,166,text,,
+others/dict/0/fore.txt,167,167,text,Tutorial finished!,Eğitim tamamlandı!
+others/dict/0/fore.txt,168,168,text,You are ready to enter the big races.,Büyük yarışlara katılmaya hazırsınız.
+others/dict/0/fore.txt,169,169,text,Feel free to practise here  ,İstediğiniz zaman burada
+others/dict/0/fore.txt,170,170,text,whenever you want.,alıştırma yapabilirsiniz.
+others/dict/0/fore.txt,171,171,text,,
+others/dict/0/fore.txt,172,172,text,,
+others/dict/0/fore.txt,173,173,text,WELL DONE!,AFERİN!
+others/dict/0/fore.txt,174,174,text,FAILED!,BAŞARISIZ!
+others/dict/0/fore.txt,175,175,text,CONFIGURATION,AYARLAR
+others/dict/0/MCDic0.txt,0,0,text,Cancel,İptal
+others/dict/0/MCDic0.txt,1,1,text,Are you sure?,Emin misiniz?
+others/dict/0/MCDic0.txt,2,2,text,Delete file,Dosyayı sil
+others/dict/0/MCDic0.txt,3,3,text,Ok,Tamam
+others/dict/0/MCDic0.txt,4,4,text,Retry,Yeniden dene
+others/dict/0/MCDic0.txt,5,5,text,Continue without saving,Kaydetmeden devam et
+others/dict/0/MCDic0.txt,6,6,text,Return to the Wii Menu Screen,Wii Menüsüne dön
+others/dict/0/MCDic0.txt,7,7,text,NO,HAYIR
+others/dict/0/MCDic0.txt,8,8,text,YES,EVET
+others/dict/0/MCDic0.txt,9,9,text,There is not enough available space in Wii,Wii sistem belleğinde yeterli
+others/dict/0/MCDic0.txt,10,10,text,system memory. Create 1 block of free ,boş alan yok. 1 boş blok açmak için
+others/dict/0/MCDic0.txt,11,11,text,space by either moving files to an SD Card or,dosyaları SD karta taşıyın veya
+others/dict/0/MCDic0.txt,12,12,text,deleting files in the Data Management Screen.,Veri Yönetimi ekranından silin.
+others/dict/0/MCDic0.txt,13,13,text,,
+others/dict/0/MCDic0.txt,14,14,text,The file cannot be used because,Veriler bozuk olduğundan
+others/dict/0/MCDic0.txt,15,15,text,the data is corrupted.,dosya kullanılamıyor.
+others/dict/0/MCDic0.txt,16,16,text,,
+others/dict/0/MCDic0.txt,17,17,text,,
+others/dict/0/MCDic0.txt,18,18,text,The Wii system memory has been damaged.,Wii sistem belleği hasar gördü.
+others/dict/0/MCDic0.txt,19,19,text,Refer to the Wii Operations Manual for,Daha fazla bilgi için Wii
+others/dict/0/MCDic0.txt,20,20,text,further instructions.,Kullanım Kılavuzuna bakın.
+others/dict/0/MCDic0.txt,21,21,text,,
+others/dict/0/MCDic0.txt,22,22,text,Could not access Wii system memory.,Wii sistem belleğine erişilemedi.
+others/dict/0/MCDic0.txt,23,23,text,,
+others/dict/0/MCDic0.txt,24,24,text,,
+others/dict/0/MCDic0.txt,25,25,text,,
+others/dict/0/MCDic0.txt,26,26,text,The corrupted Monster 4x4: World Circuit file,Bozuk Monster 4x4: World Circuit dosyası
+others/dict/0/MCDic0.txt,27,27,text,has been deleted. Do you want to save it again?,silindi. Yeniden kaydetmek ister misiniz?
+others/dict/0/MCDic0.txt,28,28,text,,
+others/dict/0/MCDic0.txt,29,29,text,,
+others/dict/0/MCDic0.txt,30,30,text,There is not enough available space in Wii,Wii sistem belleğinde yeterli
+others/dict/0/MCDic0.txt,31,31,text,system memory. Either move files to an SD Card,boş alan yok. Dosyaları SD karta taşıyın
+others/dict/0/MCDic0.txt,32,32,text,or delete files on the Data Management Screen.,veya Veri Yönetimi ekranından silin.
+others/dict/0/MCDic0.txt,33,33,text,,
+others/dict/0/MCDic0.txt,34,34,text,Continue without loading,Yüklemeden devam et
+others/dict/0/MCDic0.txt,35,35,text,,
+others/dict/0/MCDic0.txt,36,36,text,There is no more available space in Wii,Wii sistem belleğinde boş alan kalmadı.
+others/dict/0/MCDic0.txt,37,37,text,system memory. Refer to the Wii Operations,Daha fazla bilgi için Wii
+others/dict/0/MCDic0.txt,38,38,text,Manual for further information.,Kullanım Kılavuzuna bakın.
+others/dict/0/MCDic0.txt,39,39,text,,
+others/dict/0/MCDic0.txt,40,40,text,There is no more available space in Wii,Wii sistem belleğinde boş alan kalmadı.
+others/dict/0/MCDic0.txt,41,41,text,system memory. Refer to the Wii Operations,Daha fazla bilgi için Wii
+others/dict/0/MCDic0.txt,42,42,text,Manual for further information.,Kullanım Kılavuzuna bakın.
+others/dict/0/MCDic0.txt,43,43,text,,
+others/dict/0/MCDic0.txt,44,44,text,,
+others/dict/0/menu.txt,0,0,text,Move,Taşı
+others/dict/0/menu.txt,1,1,text,Adjust,Ayarla
+others/dict/0/menu.txt,2,2,text,Accept,Onayla
+others/dict/0/menu.txt,3,3,text,Back,Geri
+others/dict/0/menu.txt,4,4,text,Press the + Button to begin,Başlamak için + düğmesine basın
+others/dict/0/menu.txt,5,5,text,Main Menu,Ana Menü
+others/dict/0/menu.txt,6,6,text,World Circuit,Dünya Turu
+others/dict/0/menu.txt,7,7,text,Quick Race,Hızlı Yarış
+others/dict/0/menu.txt,8,8,text,Multiplayer,Çok Oyunculu
+others/dict/0/menu.txt,9,9,text,Records,Rekorlar
+others/dict/0/menu.txt,10,10,text,Garage,Garaj
+others/dict/0/menu.txt,11,11,text,Options,Seçenekler
+others/dict/0/menu.txt,12,12,text,Player Profile,Oyuncu Profili
+others/dict/0/menu.txt,13,13,text,Credits,Yapımcılar
+others/dict/0/menu.txt,14,14,text,Do you want to enter,Monster Ligi'ne katılmak
+others/dict/0/menu.txt,15,15,text,a Monster League?,ister misiniz?
+others/dict/0/menu.txt,16,16,text,Yes,Evet
+others/dict/0/menu.txt,17,17,text,No,Hayır
+others/dict/0/menu.txt,18,18,text,Week,Hafta
+others/dict/0/menu.txt,19,19,text,Continue,Devam et
+others/dict/0/menu.txt,20,20,text,Restart,Yeniden başlat
+others/dict/0/menu.txt,21,21,text,Cancel,İptal
+others/dict/0/menu.txt,22,22,text,Are you sure,Yeniden başlatmak
+others/dict/0/menu.txt,23,23,text,you want to restart?,istediğinizden emin misiniz?
+others/dict/0/menu.txt,24,24,text,Race,Yarış
+others/dict/0/menu.txt,25,25,text,Minigames,Mini Oyunlar
+others/dict/0/menu.txt,26,26,text,Number Of Players,Oyuncu Sayısı
+others/dict/0/menu.txt,27,27,text,Visual,Görüntü
+others/dict/0/menu.txt,28,28,text,Sound,Ses
+others/dict/0/menu.txt,29,29,text,Controls,Kontroller
+others/dict/0/menu.txt,30,30,text,Aspect Ratio,En Boy Oranı
+others/dict/0/menu.txt,31,31,text,Center Screen,Ekranı Ortala
+others/dict/0/menu.txt,32,32,text,*4:3,*4:3
+others/dict/0/menu.txt,33,33,text,*16:9,*16:9
+others/dict/0/menu.txt,34,34,text,Save,Kaydet
+others/dict/0/menu.txt,35,35,text,Load,Yükle
+others/dict/0/menu.txt,36,36,text,Full season competition with diverse challenges,Farklı mücadelelerle dolu tam bir yarış sezonu
+others/dict/0/menu.txt,37,37,text,Test your skills in single player challenges,Tek oyunculu yarışlarda becerilerinizi sınayın
+others/dict/0/menu.txt,38,38,text,Challenge your friends in minigames and races,Mini oyunlar ve yarışlarda arkadaşlarınıza meydan okuyun
+others/dict/0/menu.txt,39,39,text,View your game records,Oyun rekorlarınızı görüntüleyin
+others/dict/0/menu.txt,40,40,text,Customise your vehicles,Araçlarınızı özelleştirin
+others/dict/0/menu.txt,41,41,text,Tune your game settings,Oyun ayarlarını değiştirin
+others/dict/0/menu.txt,42,42,text,"Create, load and save player profiles","Oyuncu profili oluşturun, yükleyin veya kaydedin"
+others/dict/0/menu.txt,43,43,text,Credits,Yapımcılar
+others/dict/0/menu.txt,44,44,text,Multiplayer split-screen race,Bölünmüş ekranda çok oyunculu yarış
+others/dict/0/menu.txt,45,45,text,Try to defeat your friends in these mini games,Mini oyunlarda arkadaşlarınızı yenmeye çalışın
+others/dict/0/menu.txt,46,46,text,Select number of players,Oyuncu sayısını seçin
+others/dict/0/menu.txt,47,47,text,Change visual settings of the game,Oyunun görüntü ayarlarını değiştirin
+others/dict/0/menu.txt,48,48,text,Change sound settings of the game,Oyunun ses ayarlarını değiştirin
+others/dict/0/menu.txt,49,49,text,Change controls settings,Kontrol ayarlarını değiştirin
+others/dict/0/menu.txt,50,50,text,Change aspect ratio of the game,Oyunun en boy oranını değiştirin
+others/dict/0/menu.txt,51,51,text,Adjust screen margins,Ekran kenarlarını ayarlayın
+others/dict/0/menu.txt,52,52,text,4:3 TV format,4:3 TV biçimi
+others/dict/0/menu.txt,53,53,text,Panoramic 16:9 TV format,Geniş ekran 16:9 TV biçimi
+others/dict/0/menu.txt,54,54,text,Select vehicle,Araç seçin
+others/dict/0/menu.txt,55,55,text,Speed,Hız
+others/dict/0/menu.txt,56,56,text,Handling,Yol Tutuşu
+others/dict/0/menu.txt,57,57,text,Shield,Zırh
+others/dict/0/menu.txt,58,58,text,Destruction,Hasar
+others/dict/0/menu.txt,59,59,text,Stunt,Akrobasi
+others/dict/0/menu.txt,60,60,text,Nitro,Nitro
+others/dict/0/menu.txt,61,61,text,Go!,Başla!
+others/dict/0/menu.txt,62,62,text,Colours,Renkler
+others/dict/0/menu.txt,63,63,text,Decals,Çıkartmalar
+others/dict/0/menu.txt,64,64,text,Upgrades,Geliştirmeler
+others/dict/0/menu.txt,65,65,text,Primary,Birincil
+others/dict/0/menu.txt,66,66,text,Secondary,İkincil
+others/dict/0/menu.txt,67,67,text,Rims,Jantlar
+others/dict/0/menu.txt,68,68,text,Front,Ön
+others/dict/0/menu.txt,69,69,text,Side Front,Ön Yan
+others/dict/0/menu.txt,70,70,text,Side Rear,Arka Yan
+others/dict/0/menu.txt,71,71,text,Rear,Arka
+others/dict/0/menu.txt,72,72,text,Write,Yazı
+others/dict/0/menu.txt,73,73,text,Colour,Renk
+others/dict/0/menu.txt,74,74,text,,
+others/dict/0/menu.txt,75,75,text,,
+others/dict/0/menu.txt,76,76,text,,
+others/dict/0/menu.txt,77,77,text,,
+others/dict/0/menu.txt,78,78,text,Select your vehicle,Aracınızı seçin
+others/dict/0/menu.txt,79,79,text,Continue,Devam et
+others/dict/0/menu.txt,80,80,text,Change the colour of your vehicle,Aracınızın rengini değiştirin
+others/dict/0/menu.txt,81,81,text,Place or change the decals on your vehicle,Aracınıza çıkartma ekleyin veya değiştirin
+others/dict/0/menu.txt,82,82,text,Use upgrades points on your vehicle,Geliştirme puanlarını aracınıza dağıtın
+others/dict/0/menu.txt,83,83,text,Select Track,Pist Seç
+others/dict/0/menu.txt,84,84,text,Normal,Normal
+others/dict/0/menu.txt,85,85,text,Pure Racing,Saf Yarış
+others/dict/0/menu.txt,86,86,text,Reverse,Ters Yön
+others/dict/0/menu.txt,87,87,text,Reverse Pure Racing,Ters Yön Saf Yarış
+others/dict/0/menu.txt,88,88,text,Duel,Düello
+others/dict/0/menu.txt,89,89,text,Number of laps:,Tur sayısı:
+others/dict/0/menu.txt,90,90,text,Number of Opponents:,Rakip sayısı:
+others/dict/0/menu.txt,91,91,text,Event Schedule,Yarış Takvimi
+others/dict/0/menu.txt,92,92,text,Ranking,Sıralama
+others/dict/0/menu.txt,93,93,text,Trophy Room,Kupa Odası
+others/dict/0/menu.txt,94,94,text,Manage Profiles,Profilleri Yönet
+others/dict/0/menu.txt,95,95,text,Go to your next competition,Bir sonraki yarışa geçin
+others/dict/0/menu.txt,96,96,text,Customise your vehicle,Aracınızı özelleştirin
+others/dict/0/menu.txt,97,97,text,Compare your performance with the competition,Performansınızı rakiplerle karşılaştırın
+others/dict/0/menu.txt,98,98,text,View your game records,Oyun rekorlarınızı görüntüleyin
+others/dict/0/menu.txt,99,99,text,Load and save player profiles,Oyuncu profillerini yükleyin ve kaydedin
+others/dict/0/menu.txt,100,100,text,,
+others/dict/0/menu.txt,101,101,text,Event,Etkinlik
+others/dict/0/menu.txt,102,102,text,Qualification,Elemeler
+others/dict/0/menu.txt,103,103,text,Trophy Room,Kupa Odası
+others/dict/0/menu.txt,104,104,text,General,Genel
+others/dict/0/menu.txt,105,105,text,Best lap time,En iyi tur süresi
+others/dict/0/menu.txt,106,106,text,Best track time,En iyi pist süresi
+others/dict/0/menu.txt,107,107,text,Highest number of stunts in a race,Bir yarışta en fazla akrobasi
+others/dict/0/menu.txt,108,108,text,Longest jump,En uzun atlayış
+others/dict/0/menu.txt,109,109,text,Highest score in a race,Bir yarışta en yüksek puan
+others/dict/0/menu.txt,110,110,text,Not connected,Bağlı değil
+others/dict/0/menu.txt,111,111,text,Controller,Kumanda
+others/dict/0/menu.txt,112,112,text,Player,Oyuncu
+others/dict/0/menu.txt,113,113,text,Controls,Kontroller
+others/dict/0/menu.txt,114,114,text,Set,Ayarla
+others/dict/0/menu.txt,115,115,text,Rumble,Titreşim
+others/dict/0/menu.txt,116,116,text,Controller Port,Kumanda Bağlantısı
+others/dict/0/menu.txt,117,117,text,Ready,Hazır
+others/dict/0/menu.txt,118,118,text,ON,AÇIK
+others/dict/0/menu.txt,119,119,text,OFF,KAPALI
+others/dict/0/menu.txt,120,120,text,Combat,Çarpışma
+others/dict/0/menu.txt,121,121,text,Monster Bowling,Monster Bowling
+others/dict/0/menu.txt,122,122,text,Monster Mash,Monster Mash
+others/dict/0/menu.txt,123,123,text,Football,Futbol
+others/dict/0/menu.txt,124,124,text,Monster Pit,Monster Pit
+others/dict/0/menu.txt,125,125,text,Vehicle Ball,Araç Topu
+others/dict/0/menu.txt,126,126,text,Defeat your opponents in combat,Çarpışmada rakiplerinizi yenin
+others/dict/0/menu.txt,127,127,text,Defeat your friends in the football stadium,Futbol sahasında arkadaşlarınızı yenin
+others/dict/0/menu.txt,128,128,text,Defeat opponents by pushing them into the fire,Rakiplerinizi ateşe iterek yenin
+others/dict/0/menu.txt,129,129,text,Keep all the balls out of your side,Tüm topları kendi sahanızdan uzak tutun
+others/dict/0/menu.txt,130,130,text,Full vehicle destruction here,Araçları tamamen parçalayın
+others/dict/0/menu.txt,131,131,text,Show that you can make a strike,Tüm lobutları tek atışta devirin
+others/dict/0/menu.txt,132,132,text,Select Team,Takım Seç
+others/dict/0/menu.txt,133,133,text,Team,Takım
+others/dict/0/menu.txt,134,134,text,Profiles,Profiller
+others/dict/0/menu.txt,135,135,text,New,Yeni
+others/dict/0/menu.txt,136,136,text,empty,boş
+others/dict/0/menu.txt,137,137,text,Sound Options,Ses Ayarları
+others/dict/0/menu.txt,138,138,text,Output,Çıkış
+others/dict/0/menu.txt,139,139,text,Sound Effects,Ses Efektleri
+others/dict/0/menu.txt,140,140,text,Music,Müzik
+others/dict/0/menu.txt,141,141,text,Custom Soundtracks,Özel Müzik Listeleri
+others/dict/0/menu.txt,142,142,text,Select sound output,Ses çıkışını seçin
+others/dict/0/menu.txt,143,143,text,Change volume of sound effects,Ses efektlerinin düzeyini ayarlayın
+others/dict/0/menu.txt,144,144,text,Change volume of the music,Müzik sesini ayarlayın
+others/dict/0/menu.txt,145,145,text,Customise Soundtracks,Müzik Listelerini Özelleştir
+others/dict/0/menu.txt,146,146,text,Mono,Mono
+others/dict/0/menu.txt,147,147,text,Stereo,Stereo
+others/dict/0/menu.txt,148,148,text,Dolby(r) Pro Logic(r) II,Dolby(r) Pro Logic(r) II
+others/dict/0/menu.txt,149,149,text,Headphones,Kulaklıklar
+others/dict/0/menu.txt,150,150,text,Speakers,Hoparlörler
+others/dict/0/menu.txt,151,151,text,Volume,Ses Düzeyi
+others/dict/0/menu.txt,152,152,text,Folder,Klasör
+others/dict/0/menu.txt,153,153,text,Song,Şarkı
+others/dict/0/menu.txt,154,154,text,Accelerate,Hızlan
+others/dict/0/menu.txt,155,155,text,Brake / Backwards,Fren / Geri
+others/dict/0/menu.txt,156,156,text,,
+others/dict/0/menu.txt,157,157,text,Rear View,Arka Görüş
+others/dict/0/menu.txt,158,158,text,Type of stunt,Akrobasi Türü
+others/dict/0/menu.txt,159,159,text,,
+others/dict/0/menu.txt,160,160,text,Horn,Korna
+others/dict/0/menu.txt,161,161,text,,
+others/dict/0/menu.txt,162,162,text,Type of stunt,Akrobasi Türü
+others/dict/0/menu.txt,163,163,text,Move left / right,Sola / sağa hareket et
+others/dict/0/menu.txt,164,164,text,Handbrake,El freni
+others/dict/0/menu.txt,165,165,text,Back to main menu,Ana menüye dön
+others/dict/0/menu.txt,166,166,text,CORRUPTED DATA,BOZUK VERİ
+others/dict/0/menu.txt,167,167,text,Overwriting this saved game will ,Bu kayıtlı oyunun üzerine yazarsanız
+others/dict/0/menu.txt,168,168,text,lose all your previous progress.,önceki tüm ilerlemeniz silinir.
+others/dict/0/menu.txt,169,169,text,Are you sure you want to continue?,Devam etmek istediğinizden emin misiniz?
+others/dict/0/menu.txt,170,170,text,,
+others/dict/0/menu.txt,171,171,text,All corrupted data will be deleted,Tüm bozuk veriler silinecek
+others/dict/0/menu.txt,172,172,text,and a new empty profile will be created.,ve yeni bir boş profil oluşturulacak.
+others/dict/0/menu.txt,173,173,text,Are you sure you want to continue?,Devam etmek istediğinizden emin misiniz?
+others/dict/0/menu.txt,174,174,text,,
+others/dict/0/menu.txt,175,175,text,The profile you selected will be replaced,Seçtiğiniz profilin yerine
+others/dict/0/menu.txt,176,176,text,with a new empty profile.,yeni bir boş profil oluşturulacak.
+others/dict/0/menu.txt,177,177,text,Are you sure you want to continue?,Devam etmek istediğinizden emin misiniz?
+others/dict/0/menu.txt,178,178,text,,
+others/dict/0/menu.txt,179,179,text,There is no data.,Veri yok.
+others/dict/0/menu.txt,180,180,text,,
+others/dict/0/menu.txt,181,181,text,,
+others/dict/0/menu.txt,182,182,text,,
+others/dict/0/menu.txt,183,183,text,Ok,Tamam
+others/dict/0/menu.txt,184,184,text,All corrupted data will be deleted,Tüm bozuk veriler silinecek
+others/dict/0/menu.txt,185,185,text,and the current profile will be saved.,ve mevcut profil kaydedilecek.
+others/dict/0/menu.txt,186,186,text,Are you sure you want to continue?,Devam etmek istediğinizden emin misiniz?
+others/dict/0/menu.txt,187,187,text,,
+others/dict/0/menu.txt,188,188,text,The profile already exists.,Bu profil zaten mevcut.
+others/dict/0/menu.txt,189,189,text,If you overwrite this profile your,Bu profilin üzerine yazarsanız
+others/dict/0/menu.txt,190,190,text,previous progress will be lost.,önceki ilerlemeniz silinecek.
+others/dict/0/menu.txt,191,191,text,Are you sure?,Emin misiniz?
+others/dict/0/menu.txt,192,192,text,Add/Remove,Ekle/Kaldır
+others/dict/0/menu.txt,193,193,text,Use directional pad to select folders and songs,Klasör ve şarkıları seçmek için yön tuşunu kullanın
+others/dict/0/menu.txt,194,194,text,Are you sure,Aracınızı
+others/dict/0/menu.txt,195,195,text,you want to upgrade,geliştirmek istediğinizden
+others/dict/0/menu.txt,196,196,text,your vehicle?,emin misiniz?
+others/dict/0/menu.txt,197,197,text,Do you want,İptal etmek
+others/dict/0/menu.txt,198,198,text,to cancel?,ister misiniz?
+others/dict/0/menu.txt,199,199,text,Blue Team,Mavi Takım
+others/dict/0/menu.txt,200,200,text,Red Team,Kırmızı Takım
+others/dict/0/menu.txt,201,201,text,Not available,Kullanılamıyor
+others/dict/0/menu.txt,202,202,text,No player,Oyuncu yok
+others/dict/0/menu.txt,203,203,text,All,Tümü
+others/dict/0/menu.txt,204,204,text,Bering Strait,Bering Boğazı
+others/dict/0/menu.txt,205,205,text,Moscow,Moskova
+others/dict/0/menu.txt,206,206,text,Barcelona,Barselona
+others/dict/0/menu.txt,207,207,text,Athens,Atina
+others/dict/0/menu.txt,208,208,text,Mount Rushmore,Rushmore Dağı
+others/dict/0/menu.txt,209,209,text,Monument Valley,Monument Valley
+others/dict/0/menu.txt,210,210,text,San Francisco,San Francisco
+others/dict/0/menu.txt,211,211,text,Sydney,Sidney
+others/dict/0/menu.txt,212,212,text,Thebes,Teb
+others/dict/0/menu.txt,213,213,text,Giza,Gize
+others/dict/0/menu.txt,214,214,text,Your Xbox doesn't have enough ,Xbox sisteminizde kayıt yapmak için
+others/dict/0/menu.txt,215,215,text,free blocks to save games.,yeterli boş blok yok.
+others/dict/0/menu.txt,216,216,text,You need %d more free blocks.,%d boş bloğa daha ihtiyacınız var.
+others/dict/0/menu.txt,217,217,text,Press,Basın:
+others/dict/0/menu.txt,218,218,text,×,×
+others/dict/0/menu.txt,219,219,text,to continue without saving,kaydetmeden devam etmek için
+others/dict/0/menu.txt,220,220,text,or,veya
+others/dict/0/menu.txt,221,221,text,Ø,Ø
+others/dict/0/menu.txt,222,222,text,to free more blocks.,daha fazla blok boşaltmak için.
+others/dict/0/menu.txt,223,223,text,Save game is damaged ,Kayıt dosyası hasarlı
+others/dict/0/menu.txt,224,224,text,and cannot be used. ,ve kullanılamıyor.
+others/dict/0/menu.txt,225,225,text,Press ,Basın:
+others/dict/0/menu.txt,226,226,text,×,×
+others/dict/0/menu.txt,227,227,text,to continue,devam etmek için.
+others/dict/0/menu.txt,228,228,text,Save game is damaged and ,Kayıt dosyası hasarlı
+others/dict/0/menu.txt,229,229,text,cannot be used. You may overwrite it ,"ve kullanılamıyor. Üzerine yazabilirsiniz,"
+others/dict/0/menu.txt,230,230,text,but you will loose all your current progress. ,ancak mevcut tüm ilerlemeniz silinir.
+others/dict/0/menu.txt,231,231,text,Press ,Basın:
+others/dict/0/menu.txt,232,232,text,×,×
+others/dict/0/menu.txt,233,233,text,to overwrite or ,üzerine yazmak için veya
+others/dict/0/menu.txt,234,234,text,Ø,Ø
+others/dict/0/menu.txt,235,235,text,to cancel.,iptal etmek için.
+others/dict/0/menu.txt,236,236,text,Set,Ayarla
+others/dict/0/menu.txt,237,237,text,Set,Ayarla
+others/dict/0/menu.txt,238,238,text,World Circuit Finished,Dünya Turu Tamamlandı
+others/dict/0/menu.txt,239,239,text,Congratulations!,Tebrikler!
+others/dict/0/menu.txt,240,240,text,You won the,Dünya Turu'nun son
+others/dict/0/menu.txt,241,241,text,End of the World Circuit challenge.,mücadelesini kazandınız.
+others/dict/0/menu.txt,242,242,text,Each team must have,Her takımda en az
+others/dict/0/menu.txt,243,243,text,at least one player.,bir oyuncu olmalı.
+others/dict/0/menu.txt,244,244,text,Press ,Basın:
+others/dict/0/menu.txt,245,245,text,×,×
+others/dict/0/menu.txt,246,246,text,to continue.,devam etmek için.
+others/dict/0/menu.txt,247,247,text,CAPS,BÜYÜK HARF
+others/dict/0/menu.txt,248,248,text,SHIFT,SHIFT
+others/dict/0/menu.txt,249,249,text,<-,<-
+others/dict/0/menu.txt,250,250,text,SPACE,BOŞLUK
+others/dict/0/menu.txt,251,251,text,You finished,Bitirdiniz
+others/dict/0/menu.txt,252,252,text,Better chance next time !,Bir dahaki sefere bol şans!
+others/dict/0/menu.txt,253,253,text,st,.
+others/dict/0/menu.txt,254,254,text,nd,.
+others/dict/0/menu.txt,255,255,text,rd,.
+others/dict/0/menu.txt,256,256,text,th,.
+others/dict/0/menu.txt,257,257,text,Press left or right on the +Control Pad to assign upgrade points,Geliştirme puanı dağıtmak için + yön tuşunun soluna veya sağına basın
+others/dict/0/menu.txt,258,258,text,Loading this saved game will lose,Bu kayıtlı oyunu yüklerseniz
+others/dict/0/menu.txt,259,259,text,all your previous progress.,önceki tüm ilerlemeniz silinir.
+others/dict/0/menu.txt,260,260,text,Are you sure you want to continue?,Devam etmek istediğinizden emin misiniz?
+others/dict/0/menu.txt,261,261,text,WORLD CIRCUIT challenge!!!,DÜNYA TURU mücadelesi!!!
+others/dict/0/menu.txt,262,262,text,You finished the WORLD,DÜNYA TURU'nu
+others/dict/0/menu.txt,263,263,text,CIRCUIT in,bitirdiniz:
+others/dict/0/menu.txt,264,264,text, position.,. sırada.
+others/dict/0/menu.txt,265,265,text,Try again to improve,Sıralamanızı yükseltmek için
+others/dict/0/menu.txt,266,266,text,your classification.,tekrar deneyin.
+others/dict/0/menu.txt,267,267,text,Familiarize yourself with your vehicle moves and abilities,Aracınızın hareketlerini ve yeteneklerini öğrenin
+others/dict/0/menu.txt,268,268,text,Steering,Direksiyon
+others/dict/0/menu.txt,269,269,text,TMP: Just to remember A button is - × - and B button is - Ø -,TMP: Just to remember A button is - × - and B button is - Ø -
+others/dict/0A/menu.txt,0,0,text,Move,Taşı
+others/dict/0A/menu.txt,1,1,text,Adjust,Ayarla
+others/dict/0A/menu.txt,2,2,text,Accept,Onayla
+others/dict/0A/menu.txt,3,3,text,Back,Geri
+others/dict/0A/menu.txt,4,4,text,Press the + Button to begin,Başlamak için + düğmesine basın
+others/dict/0A/menu.txt,5,5,text,Main Menu,Ana Menü
+others/dict/0A/menu.txt,6,6,text,World Circuit,Dünya Turu
+others/dict/0A/menu.txt,7,7,text,Quick Race,Hızlı Yarış
+others/dict/0A/menu.txt,8,8,text,Multiplayer,Çok Oyunculu
+others/dict/0A/menu.txt,9,9,text,Records,Rekorlar
+others/dict/0A/menu.txt,10,10,text,Garage,Garaj
+others/dict/0A/menu.txt,11,11,text,Options,Seçenekler
+others/dict/0A/menu.txt,12,12,text,Player Profile,Oyuncu Profili
+others/dict/0A/menu.txt,13,13,text,Credits,Yapımcılar
+others/dict/0A/menu.txt,14,14,text,Do you want to enter,Monster Ligi'ne katılmak
+others/dict/0A/menu.txt,15,15,text,a Monster League?,ister misiniz?
+others/dict/0A/menu.txt,16,16,text,Yes,Evet
+others/dict/0A/menu.txt,17,17,text,No,Hayır
+others/dict/0A/menu.txt,18,18,text,Week,Hafta
+others/dict/0A/menu.txt,19,19,text,Continue,Devam et
+others/dict/0A/menu.txt,20,20,text,Restart,Yeniden başlat
+others/dict/0A/menu.txt,21,21,text,Cancel,İptal
+others/dict/0A/menu.txt,22,22,text,Are you sure,Yeniden başlatmak
+others/dict/0A/menu.txt,23,23,text,you want to restart?,istediğinizden emin misiniz?
+others/dict/0A/menu.txt,24,24,text,Race,Yarış
+others/dict/0A/menu.txt,25,25,text,Minigames,Mini Oyunlar
+others/dict/0A/menu.txt,26,26,text,Number Of Players,Oyuncu Sayısı
+others/dict/0A/menu.txt,27,27,text,Visual,Görüntü
+others/dict/0A/menu.txt,28,28,text,Sound,Ses
+others/dict/0A/menu.txt,29,29,text,Controls,Kontroller
+others/dict/0A/menu.txt,30,30,text,Aspect Ratio,En Boy Oranı
+others/dict/0A/menu.txt,31,31,text,Center Screen,Ekranı Ortala
+others/dict/0A/menu.txt,32,32,text,*4:3,*4:3
+others/dict/0A/menu.txt,33,33,text,*16:9,*16:9
+others/dict/0A/menu.txt,34,34,text,Save,Kaydet
+others/dict/0A/menu.txt,35,35,text,Load,Yükle
+others/dict/0A/menu.txt,36,36,text,Full season competition with diverse challenges,Farklı mücadelelerle dolu tam bir yarış sezonu
+others/dict/0A/menu.txt,37,37,text,Test your skills in single player challenges,Tek oyunculu yarışlarda becerilerinizi sınayın
+others/dict/0A/menu.txt,38,38,text,Challenge your friends in minigames and races,Mini oyunlar ve yarışlarda arkadaşlarınıza meydan okuyun
+others/dict/0A/menu.txt,39,39,text,View your game records,Oyun rekorlarınızı görüntüleyin
+others/dict/0A/menu.txt,40,40,text,Customise your vehicles,Araçlarınızı özelleştirin
+others/dict/0A/menu.txt,41,41,text,Tune your game settings,Oyun ayarlarını değiştirin
+others/dict/0A/menu.txt,42,42,text,"Create, load and save player profiles","Oyuncu profili oluşturun, yükleyin veya kaydedin"
+others/dict/0A/menu.txt,43,43,text,Credits,Yapımcılar
+others/dict/0A/menu.txt,44,44,text,Multiplayer split-screen race,Bölünmüş ekranda çok oyunculu yarış
+others/dict/0A/menu.txt,45,45,text,Try to defeat your friends in these mini games,Mini oyunlarda arkadaşlarınızı yenmeye çalışın
+others/dict/0A/menu.txt,46,46,text,Select number of players,Oyuncu sayısını seçin
+others/dict/0A/menu.txt,47,47,text,Change visual settings of the game,Oyunun görüntü ayarlarını değiştirin
+others/dict/0A/menu.txt,48,48,text,Change sound settings of the game,Oyunun ses ayarlarını değiştirin
+others/dict/0A/menu.txt,49,49,text,Change controls settings,Kontrol ayarlarını değiştirin
+others/dict/0A/menu.txt,50,50,text,Change aspect ratio of the game,Oyunun en boy oranını değiştirin
+others/dict/0A/menu.txt,51,51,text,Adjust screen margins,Ekran kenarlarını ayarlayın
+others/dict/0A/menu.txt,52,52,text,4:3 TV format,4:3 TV biçimi
+others/dict/0A/menu.txt,53,53,text,Panoramic 16:9 TV format,Geniş ekran 16:9 TV biçimi
+others/dict/0A/menu.txt,54,54,text,Select vehicle,Araç seçin
+others/dict/0A/menu.txt,55,55,text,Speed,Hız
+others/dict/0A/menu.txt,56,56,text,Handling,Yol Tutuşu
+others/dict/0A/menu.txt,57,57,text,Shield,Zırh
+others/dict/0A/menu.txt,58,58,text,Destruction,Hasar
+others/dict/0A/menu.txt,59,59,text,Stunt,Akrobasi
+others/dict/0A/menu.txt,60,60,text,Nitro,Nitro
+others/dict/0A/menu.txt,61,61,text,Go!,Başla!
+others/dict/0A/menu.txt,62,62,text,Colors,Renkler
+others/dict/0A/menu.txt,63,63,text,Decals,Çıkartmalar
+others/dict/0A/menu.txt,64,64,text,Upgrades,Geliştirmeler
+others/dict/0A/menu.txt,65,65,text,Primary,Birincil
+others/dict/0A/menu.txt,66,66,text,Secondary,İkincil
+others/dict/0A/menu.txt,67,67,text,Rims,Jantlar
+others/dict/0A/menu.txt,68,68,text,Front,Ön
+others/dict/0A/menu.txt,69,69,text,Side Front,Ön Yan
+others/dict/0A/menu.txt,70,70,text,Side Rear,Arka Yan
+others/dict/0A/menu.txt,71,71,text,Rear,Arka
+others/dict/0A/menu.txt,72,72,text,Write,Yazı
+others/dict/0A/menu.txt,73,73,text,Color,Renk
+others/dict/0A/menu.txt,74,74,text,,
+others/dict/0A/menu.txt,75,75,text,,
+others/dict/0A/menu.txt,76,76,text,,
+others/dict/0A/menu.txt,77,77,text,,
+others/dict/0A/menu.txt,78,78,text,Select your vehicle,Aracınızı seçin
+others/dict/0A/menu.txt,79,79,text,Continue,Devam et
+others/dict/0A/menu.txt,80,80,text,Change the color of your vehicle,Aracınızın rengini değiştirin
+others/dict/0A/menu.txt,81,81,text,Place or change the decals on your vehicle,Aracınıza çıkartma ekleyin veya değiştirin
+others/dict/0A/menu.txt,82,82,text,Use upgrades points on your vehicle,Geliştirme puanlarını aracınıza dağıtın
+others/dict/0A/menu.txt,83,83,text,Select Track,Pist Seç
+others/dict/0A/menu.txt,84,84,text,Normal,Normal
+others/dict/0A/menu.txt,85,85,text,Pure Racing,Saf Yarış
+others/dict/0A/menu.txt,86,86,text,Reverse,Ters Yön
+others/dict/0A/menu.txt,87,87,text,Reverse Pure Racing,Ters Yön Saf Yarış
+others/dict/0A/menu.txt,88,88,text,Duel,Düello
+others/dict/0A/menu.txt,89,89,text,Number of laps:,Tur sayısı:
+others/dict/0A/menu.txt,90,90,text,Number of Opponents:,Rakip sayısı:
+others/dict/0A/menu.txt,91,91,text,Event Schedule,Yarış Takvimi
+others/dict/0A/menu.txt,92,92,text,Ranking,Sıralama
+others/dict/0A/menu.txt,93,93,text,Trophy Room,Kupa Odası
+others/dict/0A/menu.txt,94,94,text,Manage Profiles,Profilleri Yönet
+others/dict/0A/menu.txt,95,95,text,Go to your next competition,Bir sonraki yarışa geçin
+others/dict/0A/menu.txt,96,96,text,Customise your vehicle,Aracınızı özelleştirin
+others/dict/0A/menu.txt,97,97,text,Compare your performance with the competition,Performansınızı rakiplerle karşılaştırın
+others/dict/0A/menu.txt,98,98,text,View your game records,Oyun rekorlarınızı görüntüleyin
+others/dict/0A/menu.txt,99,99,text,Load and save player profiles,Oyuncu profillerini yükleyin ve kaydedin
+others/dict/0A/menu.txt,100,100,text,,
+others/dict/0A/menu.txt,101,101,text,Event,Etkinlik
+others/dict/0A/menu.txt,102,102,text,Qualification,Elemeler
+others/dict/0A/menu.txt,103,103,text,Trophy Room,Kupa Odası
+others/dict/0A/menu.txt,104,104,text,General,Genel
+others/dict/0A/menu.txt,105,105,text,Best lap time,En iyi tur süresi
+others/dict/0A/menu.txt,106,106,text,Best track time,En iyi pist süresi
+others/dict/0A/menu.txt,107,107,text,Highest number of stunts in a race,Bir yarışta en fazla akrobasi
+others/dict/0A/menu.txt,108,108,text,Longest jump,En uzun atlayış
+others/dict/0A/menu.txt,109,109,text,Highest score in a race,Bir yarışta en yüksek puan
+others/dict/0A/menu.txt,110,110,text,Not connected,Bağlı değil
+others/dict/0A/menu.txt,111,111,text,Controller,Kumanda
+others/dict/0A/menu.txt,112,112,text,Player,Oyuncu
+others/dict/0A/menu.txt,113,113,text,Controls,Kontroller
+others/dict/0A/menu.txt,114,114,text,Set,Ayarla
+others/dict/0A/menu.txt,115,115,text,Rumble,Titreşim
+others/dict/0A/menu.txt,116,116,text,Controller Port,Kumanda Bağlantısı
+others/dict/0A/menu.txt,117,117,text,Ready,Hazır
+others/dict/0A/menu.txt,118,118,text,ON,AÇIK
+others/dict/0A/menu.txt,119,119,text,OFF,KAPALI
+others/dict/0A/menu.txt,120,120,text,Combat,Çarpışma
+others/dict/0A/menu.txt,121,121,text,Monster Bowling,Monster Bowling
+others/dict/0A/menu.txt,122,122,text,Monster Mash,Monster Mash
+others/dict/0A/menu.txt,123,123,text,Football,Futbol
+others/dict/0A/menu.txt,124,124,text,Monster Pit,Monster Pit
+others/dict/0A/menu.txt,125,125,text,Vehicle Ball,Araç Topu
+others/dict/0A/menu.txt,126,126,text,Defeat your opponents in combat,Çarpışmada rakiplerinizi yenin
+others/dict/0A/menu.txt,127,127,text,Defeat your friends in the football stadium,Futbol sahasında arkadaşlarınızı yenin
+others/dict/0A/menu.txt,128,128,text,Defeat opponents by pushing them into the fire,Rakiplerinizi ateşe iterek yenin
+others/dict/0A/menu.txt,129,129,text,Keep all the balls out of your side,Tüm topları kendi sahanızdan uzak tutun
+others/dict/0A/menu.txt,130,130,text,Full vehicle destruction here,Araçları tamamen parçalayın
+others/dict/0A/menu.txt,131,131,text,Show that you can make a strike,Tüm lobutları tek atışta devirin
+others/dict/0A/menu.txt,132,132,text,Select Team,Takım Seç
+others/dict/0A/menu.txt,133,133,text,Team,Takım
+others/dict/0A/menu.txt,134,134,text,Profiles,Profiller
+others/dict/0A/menu.txt,135,135,text,New,Yeni
+others/dict/0A/menu.txt,136,136,text,empty,boş
+others/dict/0A/menu.txt,137,137,text,Sound Options,Ses Ayarları
+others/dict/0A/menu.txt,138,138,text,Output,Çıkış
+others/dict/0A/menu.txt,139,139,text,Sound Effects,Ses Efektleri
+others/dict/0A/menu.txt,140,140,text,Music,Müzik
+others/dict/0A/menu.txt,141,141,text,Custom Soundtracks,Özel Müzik Listeleri
+others/dict/0A/menu.txt,142,142,text,Select sound output,Ses çıkışını seçin
+others/dict/0A/menu.txt,143,143,text,Change volume of sound effects,Ses efektlerinin düzeyini ayarlayın
+others/dict/0A/menu.txt,144,144,text,Change volume of the music,Müzik sesini ayarlayın
+others/dict/0A/menu.txt,145,145,text,Customise Soundtracks,Müzik Listelerini Özelleştir
+others/dict/0A/menu.txt,146,146,text,Mono,Mono
+others/dict/0A/menu.txt,147,147,text,Stereo,Stereo
+others/dict/0A/menu.txt,148,148,text,Dolby(r) Pro Logic(r) II,Dolby(r) Pro Logic(r) II
+others/dict/0A/menu.txt,149,149,text,Headphones,Kulaklıklar
+others/dict/0A/menu.txt,150,150,text,Speakers,Hoparlörler
+others/dict/0A/menu.txt,151,151,text,Volume,Ses Düzeyi
+others/dict/0A/menu.txt,152,152,text,Folder,Klasör
+others/dict/0A/menu.txt,153,153,text,Song,Şarkı
+others/dict/0A/menu.txt,154,154,text,Accelerate,Hızlan
+others/dict/0A/menu.txt,155,155,text,Brake / Backwards,Fren / Geri
+others/dict/0A/menu.txt,156,156,text,,
+others/dict/0A/menu.txt,157,157,text,Rear View,Arka Görüş
+others/dict/0A/menu.txt,158,158,text,Type of stunt,Akrobasi Türü
+others/dict/0A/menu.txt,159,159,text,,
+others/dict/0A/menu.txt,160,160,text,Horn,Korna
+others/dict/0A/menu.txt,161,161,text,,
+others/dict/0A/menu.txt,162,162,text,Type of stunt,Akrobasi Türü
+others/dict/0A/menu.txt,163,163,text,Move left / right,Sola / sağa hareket et
+others/dict/0A/menu.txt,164,164,text,Handbrake,El freni
+others/dict/0A/menu.txt,165,165,text,Back to main menu,Ana menüye dön
+others/dict/0A/menu.txt,166,166,text,CORRUPTED DATA,BOZUK VERİ
+others/dict/0A/menu.txt,167,167,text,Overwriting this saved game will ,Bu kayıtlı oyunun üzerine yazarsanız
+others/dict/0A/menu.txt,168,168,text,lose all your previous progress.,önceki tüm ilerlemeniz silinir.
+others/dict/0A/menu.txt,169,169,text,Are you sure you want to continue?,Devam etmek istediğinizden emin misiniz?
+others/dict/0A/menu.txt,170,170,text,,
+others/dict/0A/menu.txt,171,171,text,All corrupted data will be deleted,Tüm bozuk veriler silinecek
+others/dict/0A/menu.txt,172,172,text,and a new empty profile will be created.,ve yeni bir boş profil oluşturulacak.
+others/dict/0A/menu.txt,173,173,text,Are you sure you want to continue?,Devam etmek istediğinizden emin misiniz?
+others/dict/0A/menu.txt,174,174,text,,
+others/dict/0A/menu.txt,175,175,text,The profile you selected will be replaced,Seçtiğiniz profilin yerine
+others/dict/0A/menu.txt,176,176,text,with a new empty profile.,yeni bir boş profil oluşturulacak.
+others/dict/0A/menu.txt,177,177,text,Are you sure you want to continue?,Devam etmek istediğinizden emin misiniz?
+others/dict/0A/menu.txt,178,178,text,,
+others/dict/0A/menu.txt,179,179,text,There is no data.,Veri yok.
+others/dict/0A/menu.txt,180,180,text,,
+others/dict/0A/menu.txt,181,181,text,,
+others/dict/0A/menu.txt,182,182,text,,
+others/dict/0A/menu.txt,183,183,text,Ok,Tamam
+others/dict/0A/menu.txt,184,184,text,All corrupted data will be deleted,Tüm bozuk veriler silinecek
+others/dict/0A/menu.txt,185,185,text,and the current profile will be saved.,ve mevcut profil kaydedilecek.
+others/dict/0A/menu.txt,186,186,text,Are you sure you want to continue?,Devam etmek istediğinizden emin misiniz?
+others/dict/0A/menu.txt,187,187,text,,
+others/dict/0A/menu.txt,188,188,text,The profile already exists.,Bu profil zaten mevcut.
+others/dict/0A/menu.txt,189,189,text,If you overwrite this profile your,Bu profilin üzerine yazarsanız
+others/dict/0A/menu.txt,190,190,text,previous progress will be lost.,önceki ilerlemeniz silinecek.
+others/dict/0A/menu.txt,191,191,text,Are you sure?,Emin misiniz?
+others/dict/0A/menu.txt,192,192,text,Add/Remove,Ekle/Kaldır
+others/dict/0A/menu.txt,193,193,text,Use directional pad to select folders and songs,Klasör ve şarkıları seçmek için yön tuşunu kullanın
+others/dict/0A/menu.txt,194,194,text,Are you sure,Aracınızı
+others/dict/0A/menu.txt,195,195,text,you want to upgrade,geliştirmek istediğinizden
+others/dict/0A/menu.txt,196,196,text,your vehicle?,emin misiniz?
+others/dict/0A/menu.txt,197,197,text,Do you want,İptal etmek
+others/dict/0A/menu.txt,198,198,text,to cancel?,ister misiniz?
+others/dict/0A/menu.txt,199,199,text,Blue Team,Mavi Takım
+others/dict/0A/menu.txt,200,200,text,Red Team,Kırmızı Takım
+others/dict/0A/menu.txt,201,201,text,Not available,Kullanılamıyor
+others/dict/0A/menu.txt,202,202,text,No player,Oyuncu yok
+others/dict/0A/menu.txt,203,203,text,All,Tümü
+others/dict/0A/menu.txt,204,204,text,Bering Strait,Bering Boğazı
+others/dict/0A/menu.txt,205,205,text,Moscow,Moskova
+others/dict/0A/menu.txt,206,206,text,Barcelona,Barselona
+others/dict/0A/menu.txt,207,207,text,Athens,Atina
+others/dict/0A/menu.txt,208,208,text,Mount Rushmore,Rushmore Dağı
+others/dict/0A/menu.txt,209,209,text,Monument Valley,Monument Valley
+others/dict/0A/menu.txt,210,210,text,San Francisco,San Francisco
+others/dict/0A/menu.txt,211,211,text,Sydney,Sidney
+others/dict/0A/menu.txt,212,212,text,Thebes,Teb
+others/dict/0A/menu.txt,213,213,text,Giza,Gize
+others/dict/0A/menu.txt,214,214,text,Your Xbox doesn't have enough ,Xbox sisteminizde kayıt yapmak için
+others/dict/0A/menu.txt,215,215,text,free blocks to save games.,yeterli boş blok yok.
+others/dict/0A/menu.txt,216,216,text,You need %d more free blocks.,%d boş bloğa daha ihtiyacınız var.
+others/dict/0A/menu.txt,217,217,text,Press,Basın:
+others/dict/0A/menu.txt,218,218,text,×,×
+others/dict/0A/menu.txt,219,219,text,to continue without saving,kaydetmeden devam etmek için
+others/dict/0A/menu.txt,220,220,text,or,veya
+others/dict/0A/menu.txt,221,221,text,Ø,Ø
+others/dict/0A/menu.txt,222,222,text,to free more blocks.,daha fazla blok boşaltmak için.
+others/dict/0A/menu.txt,223,223,text,Save game is damaged ,Kayıt dosyası hasarlı
+others/dict/0A/menu.txt,224,224,text,and cannot be used. ,ve kullanılamıyor.
+others/dict/0A/menu.txt,225,225,text,Press ,Basın:
+others/dict/0A/menu.txt,226,226,text,×,×
+others/dict/0A/menu.txt,227,227,text,to continue,devam etmek için.
+others/dict/0A/menu.txt,228,228,text,Save game is damaged and ,Kayıt dosyası hasarlı
+others/dict/0A/menu.txt,229,229,text,cannot be used. You may overwrite it ,"ve kullanılamıyor. Üzerine yazabilirsiniz,"
+others/dict/0A/menu.txt,230,230,text,but you will loose all your current progress. ,ancak mevcut tüm ilerlemeniz silinir.
+others/dict/0A/menu.txt,231,231,text,Press ,Basın:
+others/dict/0A/menu.txt,232,232,text,×,×
+others/dict/0A/menu.txt,233,233,text,to overwrite or ,üzerine yazmak için veya
+others/dict/0A/menu.txt,234,234,text,Ø,Ø
+others/dict/0A/menu.txt,235,235,text,to cancel.,iptal etmek için.
+others/dict/0A/menu.txt,236,236,text,Set,Ayarla
+others/dict/0A/menu.txt,237,237,text,Set,Ayarla
+others/dict/0A/menu.txt,238,238,text,World Circuit Finished,Dünya Turu Tamamlandı
+others/dict/0A/menu.txt,239,239,text,Congratulations!,Tebrikler!
+others/dict/0A/menu.txt,240,240,text,You won the,Dünya Turu'nun son
+others/dict/0A/menu.txt,241,241,text,End of the World Circuit challenge.,mücadelesini kazandınız.
+others/dict/0A/menu.txt,242,242,text,Each team must have,Her takımda en az
+others/dict/0A/menu.txt,243,243,text,at least one player.,bir oyuncu olmalı.
+others/dict/0A/menu.txt,244,244,text,Press ,Basın:
+others/dict/0A/menu.txt,245,245,text,×,×
+others/dict/0A/menu.txt,246,246,text,to continue.,devam etmek için.
+others/dict/0A/menu.txt,247,247,text,CAPS,BÜYÜK HARF
+others/dict/0A/menu.txt,248,248,text,SHIFT,SHIFT
+others/dict/0A/menu.txt,249,249,text,<-,<-
+others/dict/0A/menu.txt,250,250,text,SPACE,BOŞLUK
+others/dict/0A/menu.txt,251,251,text,You finished,Bitirdiniz
+others/dict/0A/menu.txt,252,252,text,Better chance next time !,Bir dahaki sefere bol şans!
+others/dict/0A/menu.txt,253,253,text,st,.
+others/dict/0A/menu.txt,254,254,text,nd,.
+others/dict/0A/menu.txt,255,255,text,rd,.
+others/dict/0A/menu.txt,256,256,text,th,.
+others/dict/0A/menu.txt,257,257,text,Press left or right on the +Control Pad to assign upgrade points,Geliştirme puanı dağıtmak için + yön tuşunun soluna veya sağına basın
+others/dict/0A/menu.txt,258,258,text,Loading this saved game will lose,Bu kayıtlı oyunu yüklerseniz
+others/dict/0A/menu.txt,259,259,text,all your previous progress.,önceki tüm ilerlemeniz silinir.
+others/dict/0A/menu.txt,260,260,text,Are you sure you want to continue?,Devam etmek istediğinizden emin misiniz?
+others/dict/0A/menu.txt,261,261,text,WORLD CIRCUIT challenge!!!,DÜNYA TURU mücadelesi!!!
+others/dict/0A/menu.txt,262,262,text,You finished the WORLD,DÜNYA TURU'nu
+others/dict/0A/menu.txt,263,263,text,CIRCUIT in,bitirdiniz:
+others/dict/0A/menu.txt,264,264,text, position.,. sırada.
+others/dict/0A/menu.txt,265,265,text,Try again to improve,Sıralamanızı yükseltmek için
+others/dict/0A/menu.txt,266,266,text,your classification.,tekrar deneyin.
+others/dict/0A/menu.txt,267,267,text,Familiarize yourself with your vehicle moves and abilities,Aracınızın hareketlerini ve yeteneklerini öğrenin
+others/dict/0A/menu.txt,268,268,text,Steering,Direksiyon
+others/dict/0A/menu.txt,269,269,text,TMP: Just to remember A button is - × - and B button is - Ø -,TMP: Just to remember A button is - × - and B button is - Ø -
+others/dict/1/fore.txt,0,0,text,No,Hayır
+others/dict/1/fore.txt,1,1,text,Sí,Evet
+others/dict/1/fore.txt,2,2,text,PAUSA,DURAKLATILDI
+others/dict/1/fore.txt,3,3,text,¿Estás seguro de ,Emin misiniz?
+others/dict/1/fore.txt,4,4,text,que quieres salir?,Çıkmak istiyor musunuz?
+others/dict/1/fore.txt,5,5,text,que quieres reiniciar?,Yeniden başlatmak istiyor musunuz?
+others/dict/1/fore.txt,6,6,text,Perderás todo el progreso.,İlerlemeniz silinecek.
+others/dict/1/fore.txt,7,7,text,CONTINUAR,DEVAM ET
+others/dict/1/fore.txt,8,8,text,SONIDO,SES
+others/dict/1/fore.txt,9,9,text,VIBRACIÓN: SÍ,TİTREŞİM: AÇIK
+others/dict/1/fore.txt,10,10,text,VIBRACIÓN: NO,TİTREŞİM: KAPALI
+others/dict/1/fore.txt,11,11,text,REINICIAR,YENİDEN BAŞLAT
+others/dict/1/fore.txt,12,12,text,SALIR ,YARIŞTAN ÇIK
+others/dict/1/fore.txt,13,13,text,Seleccionar,Seç
+others/dict/1/fore.txt,14,14,text,EFECTOS,EFEKTLER
+others/dict/1/fore.txt,15,15,text,MÚSICA,MÜZİK
+others/dict/1/fore.txt,16,16,text,SÍ,AÇIK
+others/dict/1/fore.txt,17,17,text,NO,KAPALI
+others/dict/1/fore.txt,18,18,text,Cancelar,İptal
+others/dict/1/fore.txt,19,19,text,Confirmar,Onayla
+others/dict/1/fore.txt,20,20,text,Repetición,Tekrar İzle
+others/dict/1/fore.txt,21,21,text,Mover,Taşı
+others/dict/1/fore.txt,22,22,text,Aceptar,Onayla
+others/dict/1/fore.txt,23,23,text,Atrás,Geri
+others/dict/1/fore.txt,24,24,text, , 
+others/dict/1/fore.txt,25,25,text,Clasificación,Sıralama
+others/dict/1/fore.txt,26,26,text,Reintentar,Tekrar dene
+others/dict/1/fore.txt,27,27,text,Récords,Rekorlar
+others/dict/1/fore.txt,28,28,text,Salir,Çıkış
+others/dict/1/fore.txt,29,,literal,29,29
+others/dict/1/fore.txt,30,30,text,Puntos XP,XP puanı
+others/dict/1/fore.txt,31,31,text,Puntos ganados,Kazanılan puan
+others/dict/1/fore.txt,32,32,text,Puntos XP totales,Toplam XP
+others/dict/1/fore.txt,33,33,text,,
+others/dict/1/fore.txt,34,34,text,,
+others/dict/1/fore.txt,35,35,text,Recompensa,Ödüller
+others/dict/1/fore.txt,36,,literal,36,36
+others/dict/1/fore.txt,37,37,text,,
+others/dict/1/fore.txt,38,38,text,,
+others/dict/1/fore.txt,39,39,text,,
+others/dict/1/fore.txt,40,40,text,Mejor tiempo de vuelta,En iyi tur süresi
+others/dict/1/fore.txt,41,41,text,Mejor tiempo del circuito ,En iyi pist süresi
+others/dict/1/fore.txt,42,42,text,Mayor número de acrobacias en carrera,Bir yarışta en fazla akrobasi
+others/dict/1/fore.txt,43,43,text,Salto más largo,En uzun atlayış
+others/dict/1/fore.txt,44,44,text,Mayor puntuación en carrera,Bir yarışta en yüksek puan
+others/dict/1/fore.txt,45,45,text,POS,SIRA
+others/dict/1/fore.txt,46,46,text,VUELTA,TUR
+others/dict/1/fore.txt,47,47,text,O,.
+others/dict/1/fore.txt,48,48,text,O,.
+others/dict/1/fore.txt,49,49,text,O,.
+others/dict/1/fore.txt,50,50,text,O,.
+others/dict/1/fore.txt,51,51,text,P,P
+others/dict/1/fore.txt,52,52,text,kph,km/sa
+others/dict/1/fore.txt,53,53,text,,
+others/dict/1/fore.txt,54,54,text,,
+others/dict/1/fore.txt,55,55,text,¡DIRECCIÓN EQUIVOCADA!,TERS YÖN!
+others/dict/1/fore.txt,56,56,text,¡ÚLTIMA VUELTA!,SON TUR!
+others/dict/1/fore.txt,57,57,text,¡HAS GANADO!,KAZANDINIZ!
+others/dict/1/fore.txt,58,58,text,¡HAS PERDIDO!,KAYBETTİNİZ!
+others/dict/1/fore.txt,59,59,text,¡DEMASIADO LENTO!,ÇOK YAVAŞ!
+others/dict/1/fore.txt,60,60,text,¡ACROBACIA LANZADA MUY PRONTO!,AKROBASİYE ÇOK ERKEN BAŞLADINIZ!
+others/dict/1/fore.txt,61,61,text,¡SIN CONTACTO CON LA RAMPA!,RAMPAYA TEMAS YOK!
+others/dict/1/fore.txt,62,62,text,¡STUNT INCOMPLETO!,AKROBASİ TAMAMLANMADI!
+others/dict/1/fore.txt,63,63,text,¡DEMASIADO TIEMPO SOBRE EL SUELO!,YERDE ÇOK UZUN KALDINIZ!
+others/dict/1/fore.txt,64,64,text,,
+others/dict/1/fore.txt,65,65,text,¡Récord de vuelta rápida!,En iyi tur süresi rekoru!
+others/dict/1/fore.txt,66,66,text,¡Récord del circuito!,En iyi pist süresi rekoru!
+others/dict/1/fore.txt,67,67,text,¡Récord de puntuación de destrucción!,En yüksek hasar puanı rekoru!
+others/dict/1/fore.txt,68,68,text,¡Récord de número de acrobacias!,En fazla akrobasi rekoru!
+others/dict/1/fore.txt,69,69,text,¡Récord de salto más largo!,En uzun atlayış rekoru!
+others/dict/1/fore.txt,70,70,text,En carrera,Yarışta
+others/dict/1/fore.txt,71,71,text,¡SEGUNDA POSICIÓN!,2. SIRA!
+others/dict/1/fore.txt,72,72,text,¡TERCERA POSICIÓN!,3. SIRA!
+others/dict/1/fore.txt,73,73,text,,
+others/dict/1/fore.txt,74,74,text,,
+others/dict/1/fore.txt,75,75,text,¡SAQUE!,BAŞLAMA VURUŞU!
+others/dict/1/fore.txt,76,76,text,¡YA!,BAŞLA!
+others/dict/1/fore.txt,77,77,text,JUGADOR 1,OYUNCU 1
+others/dict/1/fore.txt,78,78,text,JUGADOR 2,OYUNCU 2
+others/dict/1/fore.txt,79,79,text,EQUIPO AZUL,MAVİ TAKIM
+others/dict/1/fore.txt,80,80,text,EQUIPO ROJO,KIRMIZI TAKIM
+others/dict/1/fore.txt,81,81,text,¡EL EQUIPO AZUL GANA!,MAVİ TAKIM KAZANDI!
+others/dict/1/fore.txt,82,82,text,¡EL EQUIPO ROJO GANA!,KIRMIZI TAKIM KAZANDI!
+others/dict/1/fore.txt,83,83,text,¡EL JUGADOR %d GANA!,OYUNCU %d KAZANDI!
+others/dict/1/fore.txt,84,84,text,QUEDA 1 BOLA,1 TOP KALDI
+others/dict/1/fore.txt,85,85,text,QUEDAN %d BOLAS,%d TOP KALDI
+others/dict/1/fore.txt,86,86,text,¡¡GOOOOL!!,GOOOL!
+others/dict/1/fore.txt,87,87,text,¡BOLA VA!,TOP OYUNDA!
+others/dict/1/fore.txt,88,88,text,JUGADOR 3,OYUNCU 3
+others/dict/1/fore.txt,89,89,text,JUGADOR 4,OYUNCU 4
+others/dict/1/fore.txt,90,90,text,GOLES %d,GOL %d
+others/dict/1/fore.txt,91,91,text,PUNTOS %d,PUAN %d
+others/dict/1/fore.txt,92,92,text,¡MUERTE SÚBITA!,ANİ ÖLÜM!
+others/dict/1/fore.txt,93,93,text,Rehacer última prueba,Son testi tekrarla
+others/dict/1/fore.txt,94,94,text,Inicio,Başlat
+others/dict/1/fore.txt,95,95,text,Inicio,Başlarken
+others/dict/1/fore.txt,96,96,text,"Mantén el mando de Wii en posición neutral,","Wii kumandasını nötr konumda tutun,"
+others/dict/1/fore.txt,97,97,text,usa el Botón 2 para acelerar.,hızlanmak için 2 düğmesine basın.
+others/dict/1/fore.txt,98,98,text,Sigue las flechas blancas y mantén el,Beyaz okları takip edin ve
+others/dict/1/fore.txt,99,99,text,mando horizontal.,kumandayı yatay tutun.
+others/dict/1/fore.txt,100,100,text,,
+others/dict/1/fore.txt,101,101,text,Dirección,Direksiyon
+others/dict/1/fore.txt,102,102,text,Inclinar el mando hacia la derecha o la,Wii kumandasını direksiyon gibi
+others/dict/1/fore.txt,103,103,text,izquierda como un volante para girar.,sağa veya sola eğin.
+others/dict/1/fore.txt,104,104,text,Sigue las flechas blancas y no te salgas,Beyaz okları takip edin
+others/dict/1/fore.txt,105,105,text,de los limites.,ve sınırların dışına çıkmayın.
+others/dict/1/fore.txt,106,106,text,,
+others/dict/1/fore.txt,107,107,text,Eslalon,Slalom
+others/dict/1/fore.txt,108,108,text,Inclinar el mando hacia la derecha o la,Wii kumandasını direksiyon gibi
+others/dict/1/fore.txt,109,109,text,izquierda como un volante para girar.,sağa veya sola eğin.
+others/dict/1/fore.txt,110,110,text,Haz un eslalon sin tocar las luces amarillas.,Sarı ışıklara çarpmadan slalom yapın.
+others/dict/1/fore.txt,111,111,text,,
+others/dict/1/fore.txt,112,112,text,,
+others/dict/1/fore.txt,113,113,text,Acrobacias,Akrobasi
+others/dict/1/fore.txt,114,114,text,"Para realizar una acrobacia, toma velocidad y",Akrobasi yapmak için hızlanın;
+others/dict/1/fore.txt,115,115,text,cuando el vehículo se encuentre en una rampa,aracınız rampaya çıktığı anda
+others/dict/1/fore.txt,116,116,text,mueve el mando tal y como se muestra en la ,kumandayı şekildeki gibi hareket ettirin.
+others/dict/1/fore.txt,117,117,text,imagen. Realiza dos acrobacias.,İki akrobasi yapın.
+others/dict/1/fore.txt,118,118,text,,
+others/dict/1/fore.txt,119,119,text,,
+others/dict/1/fore.txt,120,120,text,,
+others/dict/1/fore.txt,121,121,text,,
+others/dict/1/fore.txt,122,122,text,,
+others/dict/1/fore.txt,123,123,text,,
+others/dict/1/fore.txt,124,124,text,,
+others/dict/1/fore.txt,125,125,text,,
+others/dict/1/fore.txt,126,126,text,,
+others/dict/1/fore.txt,127,127,text,,
+others/dict/1/fore.txt,128,128,text,,
+others/dict/1/fore.txt,129,129,text,,
+others/dict/1/fore.txt,130,130,text,,
+others/dict/1/fore.txt,131,131,text,,
+others/dict/1/fore.txt,132,132,text,,
+others/dict/1/fore.txt,133,133,text,,
+others/dict/1/fore.txt,134,134,text,,
+others/dict/1/fore.txt,135,135,text,,
+others/dict/1/fore.txt,136,136,text,,
+others/dict/1/fore.txt,137,137,text,,
+others/dict/1/fore.txt,138,138,text,,
+others/dict/1/fore.txt,139,139,text,,
+others/dict/1/fore.txt,140,140,text,,
+others/dict/1/fore.txt,141,141,text,,
+others/dict/1/fore.txt,142,142,text,,
+others/dict/1/fore.txt,143,143,text,,
+others/dict/1/fore.txt,144,144,text,,
+others/dict/1/fore.txt,145,145,text,,
+others/dict/1/fore.txt,146,146,text,,
+others/dict/1/fore.txt,147,147,text,,
+others/dict/1/fore.txt,148,148,text,,
+others/dict/1/fore.txt,149,149,text,,
+others/dict/1/fore.txt,150,150,text,,
+others/dict/1/fore.txt,151,151,text,,
+others/dict/1/fore.txt,152,152,text,,
+others/dict/1/fore.txt,153,153,text,,
+others/dict/1/fore.txt,154,154,text,,
+others/dict/1/fore.txt,155,155,text,,
+others/dict/1/fore.txt,156,156,text,,
+others/dict/1/fore.txt,157,157,text,,
+others/dict/1/fore.txt,158,158,text,,
+others/dict/1/fore.txt,159,159,text,,
+others/dict/1/fore.txt,160,160,text,,
+others/dict/1/fore.txt,161,161,text,,
+others/dict/1/fore.txt,162,162,text,,
+others/dict/1/fore.txt,163,163,text,,
+others/dict/1/fore.txt,164,164,text,,
+others/dict/1/fore.txt,165,165,text,,
+others/dict/1/fore.txt,166,166,text,,
+others/dict/1/fore.txt,167,167,text,¡Tutorial completado!,Eğitim tamamlandı!
+others/dict/1/fore.txt,168,168,text,Estás listo para las grandes carreras.,Büyük yarışlara katılmaya hazırsınız.
+others/dict/1/fore.txt,169,169,text,Practica aquí siempre que quieras.,İstediğiniz zaman burada alıştırma yapabilirsiniz.
+others/dict/1/fore.txt,170,170,text,,
+others/dict/1/fore.txt,171,171,text,,
+others/dict/1/fore.txt,172,172,text,,
+others/dict/1/fore.txt,173,173,text,¡MUY BIEN!,AFERİN!
+others/dict/1/fore.txt,174,174,text,¡FALLASTE!,BAŞARISIZ!
+others/dict/1/fore.txt,175,175,text,CONFIGURATION,AYARLAR
+others/dict/1/MCDic1.txt,0,0,text,Cancelar,İptal
+others/dict/1/MCDic1.txt,1,1,text,¿Estás seguro?,Emin misiniz?
+others/dict/1/MCDic1.txt,2,2,text,Borrar archivo,Dosyayı sil
+others/dict/1/MCDic1.txt,3,3,text,Aceptar,Tamam
+others/dict/1/MCDic1.txt,4,4,text,Reintentar,Yeniden dene
+others/dict/1/MCDic1.txt,5,5,text,Continuar sin guardar,Kaydetmeden devam et
+others/dict/1/MCDic1.txt,6,6,text,Volver al menú de Wii,Wii Menüsüne dön
+others/dict/1/MCDic1.txt,7,7,text,NO,HAYIR
+others/dict/1/MCDic1.txt,8,8,text,SI,EVET
+others/dict/1/MCDic1.txt,9,9,text,No hay suficiente espacio libre en la memoria,Wii konsolunun belleğinde
+others/dict/1/MCDic1.txt,10,10,text,de la consola Wii. Bloques libres necesarios: 1.,yeterli boş alan yok. 1 boş blok gerekli.
+others/dict/1/MCDic1.txt,11,11,text,Transfiere archivos a una tarjeta SD o borra los,Dosyaları SD karta taşıyın veya gereksiz
+others/dict/1/MCDic1.txt,12,12,text,que no necesites en la pantalla de gestión de datos.,dosyaları Veri Yönetimi ekranından silin.
+others/dict/1/MCDic1.txt,13,13,text,,
+others/dict/1/MCDic1.txt,14,14,text,Este archivo está dañado y no se puede usar.,Dosya bozuk ve kullanılamıyor.
+others/dict/1/MCDic1.txt,15,15,text,,
+others/dict/1/MCDic1.txt,16,16,text,,
+others/dict/1/MCDic1.txt,17,17,text,,
+others/dict/1/MCDic1.txt,18,18,text,La memoria de la consola Wii está dañada.,Wii sistem belleği hasar gördü.
+others/dict/1/MCDic1.txt,19,19,text,Consulta el manual de instrucciones de la,Daha fazla bilgi için Wii
+others/dict/1/MCDic1.txt,20,20,text,consola Wii para obtener más información.,Kullanım Kılavuzuna bakın.
+others/dict/1/MCDic1.txt,21,21,text,,
+others/dict/1/MCDic1.txt,22,22,text,No se puede acceder a la memoria de sistema Wii.,Wii sistem belleğine erişilemedi.
+others/dict/1/MCDic1.txt,23,23,text,,
+others/dict/1/MCDic1.txt,24,24,text,,
+others/dict/1/MCDic1.txt,25,25,text,,
+others/dict/1/MCDic1.txt,26,26,text,El archivo dañado de Monster 4x4: World Circuit ,Bozuk Monster 4x4: World Circuit dosyası
+others/dict/1/MCDic1.txt,27,27,text,ha sido borrado. ¿Desea grabarlo de nuevo?,silindi. Yeniden kaydetmek ister misiniz?
+others/dict/1/MCDic1.txt,28,28,text,,
+others/dict/1/MCDic1.txt,29,29,text,,
+others/dict/1/MCDic1.txt,30,30,text,No hay suficiente espacio libre en la memoria,Wii konsolunun belleğinde
+others/dict/1/MCDic1.txt,31,31,text,de la consola Wii. Transfiere archivos a una,yeterli boş alan yok. Dosyaları
+others/dict/1/MCDic1.txt,32,32,text,tarjeta SD o borra los que no necesites en,SD karta taşıyın veya gereksiz dosyaları
+others/dict/1/MCDic1.txt,33,33,text,la pantalla de gestión de datos.,Veri Yönetimi ekranından silin.
+others/dict/1/MCDic1.txt,34,34,text,Continuar sin cargar,Yüklemeden devam et
+others/dict/1/MCDic1.txt,35,35,text,,
+others/dict/1/MCDic1.txt,36,36,text,No queda espacio libre en la memoria de la,Wii konsolunun belleğinde
+others/dict/1/MCDic1.txt,37,37,text,consola Wii. Consulta el manual de,boş alan kalmadı. Daha fazla bilgi için
+others/dict/1/MCDic1.txt,38,38,text,instrucciones de la consola Wii para,Wii Kullanım Kılavuzuna
+others/dict/1/MCDic1.txt,39,39,text,obtener más información.,bakın.
+others/dict/1/MCDic1.txt,40,,literal,,
+others/dict/1/MCDic1.txt,41,40,text,No queda espacio libre en la memoria de la,Wii konsolunun belleğinde
+others/dict/1/MCDic1.txt,42,41,text,consola Wii. Consulta el manual de,boş alan kalmadı. Daha fazla bilgi için
+others/dict/1/MCDic1.txt,43,42,text,instrucciones de la consola Wii para,Wii Kullanım Kılavuzuna
+others/dict/1/MCDic1.txt,44,43,text,obtener más información.,bakın.
+others/dict/1/MCDic1.txt,45,44,text,,
+others/dict/1/menu.txt,0,0,text,Mover,Taşı
+others/dict/1/menu.txt,1,1,text,Ajustar,Ayarla
+others/dict/1/menu.txt,2,2,text,Aceptar,Onayla
+others/dict/1/menu.txt,3,3,text,Atrás,Geri
+others/dict/1/menu.txt,4,4,text,Presionar el Botón + para comenzar,Başlamak için + düğmesine basın
+others/dict/1/menu.txt,5,5,text,Menú principal,Ana Menü
+others/dict/1/menu.txt,6,6,text,Torneo mundial,Dünya Turu
+others/dict/1/menu.txt,7,7,text,Carrera rápida,Hızlı Yarış
+others/dict/1/menu.txt,8,8,text,Multijugador,Çok Oyunculu
+others/dict/1/menu.txt,9,9,text,Récords,Rekorlar
+others/dict/1/menu.txt,10,10,text,Garaje,Garaj
+others/dict/1/menu.txt,11,11,text,Opciones,Seçenekler
+others/dict/1/menu.txt,12,12,text,Perfil del jugador,Oyuncu Profili
+others/dict/1/menu.txt,13,13,text,Créditos,Yapımcılar
+others/dict/1/menu.txt,14,14,text,¿Quieres entrar,Dünya Turu'na katılmak
+others/dict/1/menu.txt,15,15,text,en el torneo mundial?,ister misiniz?
+others/dict/1/menu.txt,16,16,text,Sí,Evet
+others/dict/1/menu.txt,17,17,text,No,Hayır
+others/dict/1/menu.txt,18,18,text,Semana,Hafta
+others/dict/1/menu.txt,19,19,text,Continuar,Devam et
+others/dict/1/menu.txt,20,20,text,Reiniciar,Yeniden başlat
+others/dict/1/menu.txt,21,21,text,Cancelar,İptal
+others/dict/1/menu.txt,22,22,text,¿Seguro que deseas,Yeniden başlatmak
+others/dict/1/menu.txt,23,23,text,reiniciar?,istediğinizden emin misiniz?
+others/dict/1/menu.txt,24,24,text,Carrera,Yarış
+others/dict/1/menu.txt,25,25,text,Minijuegos,Mini Oyunlar
+others/dict/1/menu.txt,26,26,text,Número de jugadores,Oyuncu Sayısı
+others/dict/1/menu.txt,27,27,text,Imagen,Görüntü
+others/dict/1/menu.txt,28,28,text,Sonido,Ses
+others/dict/1/menu.txt,29,29,text,Controles,Kontroller
+others/dict/1/menu.txt,30,30,text,Proporción de imagen,En Boy Oranı
+others/dict/1/menu.txt,31,31,text,Centrar pantalla,Ekranı Ortala
+others/dict/1/menu.txt,32,32,text,Formato 4:3,4:3
+others/dict/1/menu.txt,33,33,text,Formato 16:9,16:9
+others/dict/1/menu.txt,34,34,text,Guardar,Kaydet
+others/dict/1/menu.txt,35,35,text,Cargar,Yükle
+others/dict/1/menu.txt,36,36,text,Temporada completa con varios desafíos,Farklı mücadelelerle dolu tam bir yarış sezonu
+others/dict/1/menu.txt,37,37,text,Pon a prueba tus habilidades en carreras de un jugador,Tek oyunculu yarışlarda becerilerinizi sınayın
+others/dict/1/menu.txt,38,38,text,Reta a tus amigos en carreras y minijuegos,Mini oyunlar ve yarışlarda arkadaşlarınıza meydan okuyun
+others/dict/1/menu.txt,39,39,text,Ver tus récords,Oyun rekorlarınızı görüntüleyin
+others/dict/1/menu.txt,40,40,text,Personalizar tus vehículos,Araçlarınızı özelleştirin
+others/dict/1/menu.txt,41,41,text,Ajustar la configuración del juego,Oyun ayarlarını değiştirin
+others/dict/1/menu.txt,42,42,text,"Crear, cargar y guardar perfiles de jugador","Oyuncu profili oluşturun, yükleyin veya kaydedin"
+others/dict/1/menu.txt,43,43,text,Créditos,Yapımcılar
+others/dict/1/menu.txt,44,44,text,Carrera multijugador en pantalla dividida,Bölünmüş ekranda çok oyunculu yarış
+others/dict/1/menu.txt,45,45,text,Intenta vencer a tus amigos en los minijuegos,Mini oyunlarda arkadaşlarınızı yenmeye çalışın
+others/dict/1/menu.txt,46,46,text,Elige el número de jugadores,Oyuncu sayısını seçin
+others/dict/1/menu.txt,47,47,text,Cambia las opciones visuales del juego,Oyunun görüntü ayarlarını değiştirin
+others/dict/1/menu.txt,48,48,text,Cambia las opciones de sonido del juego,Oyunun ses ayarlarını değiştirin
+others/dict/1/menu.txt,49,49,text,Cambia la configuración de los controles,Kontrol ayarlarını değiştirin
+others/dict/1/menu.txt,50,50,text,Cambia la proporción de la imagen,Oyunun en boy oranını değiştirin
+others/dict/1/menu.txt,51,51,text,Ajusta los márgenes de la pantalla,Ekran kenarlarını ayarlayın
+others/dict/1/menu.txt,52,52,text,Formato de TV 4:3,4:3 TV biçimi
+others/dict/1/menu.txt,53,53,text,Formato de TV 16:9,Geniş ekran 16:9 TV biçimi
+others/dict/1/menu.txt,54,54,text,Elegir vehículo,Araç seçin
+others/dict/1/menu.txt,55,55,text,Velocidad,Hız
+others/dict/1/menu.txt,56,56,text,Manejo,Yol Tutuşu
+others/dict/1/menu.txt,57,57,text,Escudo,Zırh
+others/dict/1/menu.txt,58,58,text,Destrucción,Hasar
+others/dict/1/menu.txt,59,59,text,Acrobacias,Akrobasi
+others/dict/1/menu.txt,60,60,text,Nitro,Nitro
+others/dict/1/menu.txt,61,61,text,¡Adelante!,Başla!
+others/dict/1/menu.txt,62,62,text,Colores,Renkler
+others/dict/1/menu.txt,63,63,text,Pegatinas,Çıkartmalar
+others/dict/1/menu.txt,64,64,text,Mejoras,Geliştirmeler
+others/dict/1/menu.txt,65,65,text,Principal,Birincil
+others/dict/1/menu.txt,66,66,text,Secundario,İkincil
+others/dict/1/menu.txt,67,67,text,Llantas,Jantlar
+others/dict/1/menu.txt,68,68,text,Parte frontal,Ön
+others/dict/1/menu.txt,69,69,text,Lateral delantera,Ön Yan
+others/dict/1/menu.txt,70,70,text,Lateral trasera,Arka Yan
+others/dict/1/menu.txt,71,71,text,Parte trasera,Arka
+others/dict/1/menu.txt,72,72,text,Letras,Yazı
+others/dict/1/menu.txt,73,73,text,Color,Renk
+others/dict/1/menu.txt,74,74,text,,
+others/dict/1/menu.txt,75,75,text,,
+others/dict/1/menu.txt,76,76,text,,
+others/dict/1/menu.txt,77,77,text,,
+others/dict/1/menu.txt,78,78,text,Elige tu vehículo,Aracınızı seçin
+others/dict/1/menu.txt,79,79,text,Continuar,Devam et
+others/dict/1/menu.txt,80,80,text,Cambia el color de tu vehículo,Aracınızın rengini değiştirin
+others/dict/1/menu.txt,81,81,text,Coloca o cambia las pegatinas de tu vehículo,Aracınıza çıkartma ekleyin veya değiştirin
+others/dict/1/menu.txt,82,82,text,Asigna puntos de mejoras en tu vehículo,Geliştirme puanlarını aracınıza dağıtın
+others/dict/1/menu.txt,83,83,text,Selecciona el circuito,Pist Seç
+others/dict/1/menu.txt,84,84,text,Normal,Normal
+others/dict/1/menu.txt,85,85,text,Velocidad,Saf Yarış
+others/dict/1/menu.txt,86,86,text,Sentido inverso,Ters Yön
+others/dict/1/menu.txt,87,87,text,Velocidad inverso,Ters Yön Saf Yarış
+others/dict/1/menu.txt,88,88,text,Duelo,Düello
+others/dict/1/menu.txt,89,89,text,Número de vueltas:,Tur sayısı:
+others/dict/1/menu.txt,90,90,text,Número de oponentes:,Rakip sayısı:
+others/dict/1/menu.txt,91,91,text,Calendario de eventos,Yarış Takvimi
+others/dict/1/menu.txt,92,92,text,Clasificación,Sıralama
+others/dict/1/menu.txt,93,93,text,Sala de trofeos,Kupa Odası
+others/dict/1/menu.txt,94,94,text,Gestión de perfiles,Profilleri Yönet
+others/dict/1/menu.txt,95,95,text,Ve a la próxima carrera,Bir sonraki yarışa geçin
+others/dict/1/menu.txt,96,96,text,Personaliza tu vehículo,Aracınızı özelleştirin
+others/dict/1/menu.txt,97,97,text,Echa un vistazo a tu actuación en la competición,Performansınızı rakiplerle karşılaştırın
+others/dict/1/menu.txt,98,98,text,Ver los récords,Oyun rekorlarınızı görüntüleyin
+others/dict/1/menu.txt,99,99,text,Cargar y guardar perfiles de jugador,Oyuncu profillerini yükleyin ve kaydedin
+others/dict/1/menu.txt,100,100,text,,
+others/dict/1/menu.txt,101,101,text,Evento,Etkinlik
+others/dict/1/menu.txt,102,102,text,Calificación,Elemeler
+others/dict/1/menu.txt,103,103,text,Sala de trofeos,Kupa Odası
+others/dict/1/menu.txt,104,104,text,General,Genel
+others/dict/1/menu.txt,105,105,text,Mejor tiempo de vuelta,En iyi tur süresi
+others/dict/1/menu.txt,106,106,text,Mejor tiempo de carrera,En iyi pist süresi
+others/dict/1/menu.txt,107,107,text,Mayor número de acrobacias en una carrera,Bir yarışta en fazla akrobasi
+others/dict/1/menu.txt,108,108,text,Salto más largo,En uzun atlayış
+others/dict/1/menu.txt,109,109,text,Mayor puntuación en carrera,Bir yarışta en yüksek puan
+others/dict/1/menu.txt,110,110,text,No conectado,Bağlı değil
+others/dict/1/menu.txt,111,111,text,Control,Kumanda
+others/dict/1/menu.txt,112,112,text,Jugador,Oyuncu
+others/dict/1/menu.txt,113,113,text,Controles,Kontroller
+others/dict/1/menu.txt,114,114,text,Config.,Ayarla
+others/dict/1/menu.txt,115,115,text,Vibración,Titreşim
+others/dict/1/menu.txt,116,116,text,Puerto del control,Kumanda Bağlantısı
+others/dict/1/menu.txt,117,117,text,Preparado,Hazır
+others/dict/1/menu.txt,118,118,text,Sí,AÇIK
+others/dict/1/menu.txt,119,119,text,No,KAPALI
+others/dict/1/menu.txt,120,120,text,Combate,Çarpışma
+others/dict/1/menu.txt,121,121,text,Monster Bowling,Monster Bowling
+others/dict/1/menu.txt,122,122,text,Monster Mash,Monster Mash
+others/dict/1/menu.txt,123,123,text,Fútbol,Futbol
+others/dict/1/menu.txt,124,124,text,Monster Pit,Monster Pit
+others/dict/1/menu.txt,125,125,text,Pasabola,Araç Topu
+others/dict/1/menu.txt,126,126,text,Vence a tus rivales en combate,Çarpışmada rakiplerinizi yenin
+others/dict/1/menu.txt,127,127,text,Vence a tus amigos en un estadio de fútbol,Futbol sahasında arkadaşlarınızı yenin
+others/dict/1/menu.txt,128,128,text,Vence a tus adversarios empujándoles contra el fuego,Rakiplerinizi ateşe iterek yenin
+others/dict/1/menu.txt,129,129,text,Aleja todas las pelotas de tu lado,Tüm topları kendi sahanızdan uzak tutun
+others/dict/1/menu.txt,130,130,text,Destrucción total del vehículo,Araçları tamamen parçalayın
+others/dict/1/menu.txt,131,131,text,Demuestra que puedes hacer un strike,Tüm lobutları tek atışta devirin
+others/dict/1/menu.txt,132,132,text,Elegir equipo,Takım Seç
+others/dict/1/menu.txt,133,133,text,Equipo,Takım
+others/dict/1/menu.txt,134,134,text,Perfiles,Profiller
+others/dict/1/menu.txt,135,135,text,Nuevo,Yeni
+others/dict/1/menu.txt,136,136,text,vacío,boş
+others/dict/1/menu.txt,137,137,text,Opciones de sonido,Ses Ayarları
+others/dict/1/menu.txt,138,138,text,Salida,Çıkış
+others/dict/1/menu.txt,139,139,text,Efectos de sonido,Ses Efektleri
+others/dict/1/menu.txt,140,140,text,Música,Müzik
+others/dict/1/menu.txt,141,141,text,Pistas personalizables,Özel Müzik Listeleri
+others/dict/1/menu.txt,142,142,text,Elegir la salida del sonido,Ses çıkışını seçin
+others/dict/1/menu.txt,143,143,text,Cambiar volumen de efectos de sonido,Ses efektlerinin düzeyini ayarlayın
+others/dict/1/menu.txt,144,144,text,Cambiar volumen de la música,Müzik sesini ayarlayın
+others/dict/1/menu.txt,145,145,text,Personalizar la música,Müzik Listelerini Özelleştir
+others/dict/1/menu.txt,146,146,text,Mono,Mono
+others/dict/1/menu.txt,147,147,text,Estéreo,Stereo
+others/dict/1/menu.txt,148,148,text,Dolby(r) Pro Logic(r) II,Dolby(r) Pro Logic(r) II
+others/dict/1/menu.txt,149,149,text,Auriculares,Kulaklıklar
+others/dict/1/menu.txt,150,150,text,Altavoces,Hoparlörler
+others/dict/1/menu.txt,151,151,text,Volumen,Ses Düzeyi
+others/dict/1/menu.txt,152,152,text,Carpeta,Klasör
+others/dict/1/menu.txt,153,153,text,Canción,Şarkı
+others/dict/1/menu.txt,154,154,text,Acelerar,Hızlan
+others/dict/1/menu.txt,155,155,text,Frenar / Marcha atrás,Fren / Geri
+others/dict/1/menu.txt,156,156,text,,
+others/dict/1/menu.txt,157,157,text,Retrovisor,Arka Görüş
+others/dict/1/menu.txt,158,158,text,Tipo de stunt,Akrobasi Türü
+others/dict/1/menu.txt,159,159,text,,
+others/dict/1/menu.txt,160,160,text,Claxon,Korna
+others/dict/1/menu.txt,161,161,text,,
+others/dict/1/menu.txt,162,162,text,Tipo de stunt,Akrobasi Türü
+others/dict/1/menu.txt,163,163,text,Mover izquierda / derecha,Sola / sağa hareket et
+others/dict/1/menu.txt,164,164,text,Freno de mano,El freni
+others/dict/1/menu.txt,165,165,text,Volver al menú principal,Ana menüye dön
+others/dict/1/menu.txt,166,166,text,DATOS DAÑADOS,BOZUK VERİ
+others/dict/1/menu.txt,167,167,text,Si sobreescribes la partida guardada,Bu kayıtlı oyunun üzerine yazarsanız
+others/dict/1/menu.txt,168,168,text,perderás tus progresos anteriores.,önceki tüm ilerlemeniz silinir.
+others/dict/1/menu.txt,169,169,text,¿Seguro que quieres continuar?,Devam etmek istediğinizden emin misiniz?
+others/dict/1/menu.txt,170,170,text,,
+others/dict/1/menu.txt,171,171,text,Se borrarán los datos dañados,Tüm bozuk veriler silinecek
+others/dict/1/menu.txt,172,172,text,y se creará un nuevo perfil vacío.,ve yeni bir boş profil oluşturulacak.
+others/dict/1/menu.txt,173,173,text,¿Seguro que quieres continuar?,Devam etmek istediğinizden emin misiniz?
+others/dict/1/menu.txt,174,174,text,,
+others/dict/1/menu.txt,175,175,text,El perfil que has elegido será sustituido,Seçtiğiniz profilin yerine
+others/dict/1/menu.txt,176,176,text,por un nuevo perfil vacío.,yeni bir boş profil oluşturulacak.
+others/dict/1/menu.txt,177,177,text,¿Seguro que quieres continuar?,Devam etmek istediğinizden emin misiniz?
+others/dict/1/menu.txt,178,178,text,,
+others/dict/1/menu.txt,179,179,text,No hay datos.,Veri yok.
+others/dict/1/menu.txt,180,180,text,,
+others/dict/1/menu.txt,181,181,text,,
+others/dict/1/menu.txt,182,182,text,,
+others/dict/1/menu.txt,183,183,text,OK,Tamam
+others/dict/1/menu.txt,184,184,text,Se borrarán los datos dañados,Tüm bozuk veriler silinecek
+others/dict/1/menu.txt,185,185,text,y se guardará el perfil actual.,ve mevcut profil kaydedilecek.
+others/dict/1/menu.txt,186,186,text,¿Seguro que quieres continuar?,Devam etmek istediğinizden emin misiniz?
+others/dict/1/menu.txt,187,187,text,,
+others/dict/1/menu.txt,188,188,text,El perfil ya existe.,Bu profil zaten mevcut.
+others/dict/1/menu.txt,189,189,text,Si sobreescribes este perfil,Bu profilin üzerine yazarsanız
+others/dict/1/menu.txt,190,190,text,tu progreso se perderá.,önceki ilerlemeniz silinecek.
+others/dict/1/menu.txt,191,191,text,¿Estás seguro?,Emin misiniz?
+others/dict/1/menu.txt,192,192,text,Añadir/Quitar,Ekle/Kaldır
+others/dict/1/menu.txt,193,193,text,Utiliza el mando de dirección para seleccionar carpetas y canciones,Klasör ve şarkıları seçmek için yön tuşunu kullanın
+others/dict/1/menu.txt,194,194,text,¿Seguro que,Aracınızı
+others/dict/1/menu.txt,195,195,text,quieres mejorar,geliştirmek istediğinizden
+others/dict/1/menu.txt,196,196,text,tu vehículo?,emin misiniz?
+others/dict/1/menu.txt,197,197,text,¿Quieres ,İptal etmek
+others/dict/1/menu.txt,198,198,text,cancelar?,ister misiniz?
+others/dict/1/menu.txt,199,199,text,Equipo azul,Mavi Takım
+others/dict/1/menu.txt,200,200,text,Equipo rojo,Kırmızı Takım
+others/dict/1/menu.txt,201,201,text,No disponible,Kullanılamıyor
+others/dict/1/menu.txt,202,202,text,No juega,Oyuncu yok
+others/dict/1/menu.txt,203,203,text,Todo,Tümü
+others/dict/1/menu.txt,204,204,text,Estrecho de Bering,Bering Boğazı
+others/dict/1/menu.txt,205,205,text,Moscú,Moskova
+others/dict/1/menu.txt,206,206,text,Barcelona,Barselona
+others/dict/1/menu.txt,207,207,text,Atenas,Atina
+others/dict/1/menu.txt,208,208,text,Monte Rushmore,Rushmore Dağı
+others/dict/1/menu.txt,209,209,text,Monument Valley,Monument Valley
+others/dict/1/menu.txt,210,210,text,San Francisco,San Francisco
+others/dict/1/menu.txt,211,211,text,Sidney,Sidney
+others/dict/1/menu.txt,212,212,text,Tebas,Teb
+others/dict/1/menu.txt,213,213,text,Giza,Gize
+others/dict/1/menu.txt,214,214,text,Tu Xbox no tiene suficientes,Xbox sisteminizde kayıt yapmak için
+others/dict/1/menu.txt,215,215,text,bloques libres para guardar partidas.,yeterli boş blok yok.
+others/dict/1/menu.txt,216,216,text,Se necesitan %d bloques libres más.,%d boş bloğa daha ihtiyacınız var.
+others/dict/1/menu.txt,217,217,text,Presiona,Basın:
+others/dict/1/menu.txt,218,218,text,×,×
+others/dict/1/menu.txt,219,219,text,para continuar sin guardar,kaydetmeden devam etmek için
+others/dict/1/menu.txt,220,220,text,o,veya
+others/dict/1/menu.txt,221,221,text,Ø,Ø
+others/dict/1/menu.txt,222,222,text,para liberar más bloques.,daha fazla blok boşaltmak için.
+others/dict/1/menu.txt,223,223,text,Las partidas guardadas se han,Kayıt dosyası hasarlı
+others/dict/1/menu.txt,224,224,text,dañado y no se pueden utilizar.,ve kullanılamıyor.
+others/dict/1/menu.txt,225,225,text,Presiona,Basın:
+others/dict/1/menu.txt,226,226,text,×,×
+others/dict/1/menu.txt,227,227,text,para continuar.,devam etmek için.
+others/dict/1/menu.txt,228,228,text,El juego grabado se ha dañado y no se,Kayıt dosyası hasarlı
+others/dict/1/menu.txt,229,229,text,puede utilizar. Deberías sobreescribirlo ,"ve kullanılamıyor. Üzerine yazabilirsiniz,"
+others/dict/1/menu.txt,230,230,text,pero perderás todo tu progreso actual. ,ancak mevcut tüm ilerlemeniz silinir.
+others/dict/1/menu.txt,231,231,text,Presiona,Basın:
+others/dict/1/menu.txt,232,232,text,×,×
+others/dict/1/menu.txt,233,233,text,para sobreescribir o ,üzerine yazmak için veya
+others/dict/1/menu.txt,234,234,text,Ø,Ø
+others/dict/1/menu.txt,235,235,text,para cancelar.,iptal etmek için.
+others/dict/1/menu.txt,236,236,text,Configuración,Ayarla
+others/dict/1/menu.txt,237,237,text,Configuración,Ayarla
+others/dict/1/menu.txt,238,238,text,Torneo Mundial finalizado,Dünya Turu Tamamlandı
+others/dict/1/menu.txt,239,239,text,¡Felicidades!,Tebrikler!
+others/dict/1/menu.txt,240,240,text,Has ganado el,Dünya Turu'nun son
+others/dict/1/menu.txt,241,241,text,Fin del Torneo Mundial.,mücadelesini kazandınız.
+others/dict/1/menu.txt,242,242,text,Debe haber al menos un jugador,Her takımda en az
+others/dict/1/menu.txt,243,243,text,en cada equipo.,bir oyuncu olmalı.
+others/dict/1/menu.txt,244,244,text,Pulsa,Basın:
+others/dict/1/menu.txt,245,245,text,×,×
+others/dict/1/menu.txt,246,246,text,para continuar.,devam etmek için.
+others/dict/1/menu.txt,247,247,text,MAYÚS,BÜYÜK HARF
+others/dict/1/menu.txt,248,248,text,SHIFT,SHIFT
+others/dict/1/menu.txt,249,249,text,<-,<-
+others/dict/1/menu.txt,250,250,text,ESPACIO,BOŞLUK
+others/dict/1/menu.txt,251,251,text,Has terminado,Bitirdiniz
+others/dict/1/menu.txt,252,252,text,¡Inténtalo otra vez!,Bir dahaki sefere bol şans!
+others/dict/1/menu.txt,253,253,text,ª,.
+others/dict/1/menu.txt,254,254,text,ª,.
+others/dict/1/menu.txt,255,255,text,ª,.
+others/dict/1/menu.txt,256,256,text,ª,.
+others/dict/1/menu.txt,257,257,text,Pulsa izquierda o derecha en la cruz de control para asignar puntos de mejoras.,Geliştirme puanı dağıtmak için yön tuşunun soluna veya sağına basın
+others/dict/1/menu.txt,258,258,text,Si cargas esta partida,Bu kayıtlı oyunu yüklerseniz
+others/dict/1/menu.txt,259,259,text,perderás los progresos previos.,önceki tüm ilerlemeniz silinir.
+others/dict/1/menu.txt,260,260,text,¿Seguro que quieres continuar?,Devam etmek istediğinizden emin misiniz?
+others/dict/1/menu.txt,261,261,text,Torneo Mundial,DÜNYA TURU mücadelesi!!!
+others/dict/1/menu.txt,262,262,text,Has terminado el TORNEO,DÜNYA TURU'nu
+others/dict/1/menu.txt,263,263,text,MUNDIAL en la,bitirdiniz:
+others/dict/1/menu.txt,264,264,text, posición.,. sırada.
+others/dict/1/menu.txt,265,265,text,Inténtalo de nuevo para,Sıralamanızı yükseltmek için
+others/dict/1/menu.txt,266,266,text,mejorar tu clasificación.,tekrar deneyin.
+others/dict/1/menu.txt,267,267,text,Familiarízate con los movimientos y habilidades del vehículo,Aracınızın hareketlerini ve yeteneklerini öğrenin
+others/dict/1/menu.txt,268,268,text,Dirección,Direksiyon
+others/dict/1/menu.txt,269,269,text,TMP: Just to remember A button is - × - and B button is - Ø -,TMP: Just to remember A button is - × - and B button is - Ø -
+others/dict/2/fore.txt,0,0,text,Non,Hayır
+others/dict/2/fore.txt,1,1,text,Oui,Evet
+others/dict/2/fore.txt,2,2,text,PAUSE,DURAKLATILDI
+others/dict/2/fore.txt,3,3,text,Es-tu sûr,Emin misiniz?
+others/dict/2/fore.txt,4,4,text,de vouloir quitter ?,Çıkmak istiyor musunuz?
+others/dict/2/fore.txt,5,5,text,de vouloir recommencer ?,Yeniden başlatmak istiyor musunuz?
+others/dict/2/fore.txt,6,6,text,Toutes tes données seront perdues.,İlerlemeniz silinecek.
+others/dict/2/fore.txt,7,7,text,CONTINUER,DEVAM ET
+others/dict/2/fore.txt,8,8,text,SON,SES
+others/dict/2/fore.txt,9,9,text,VIBRATION : OUI,TİTREŞİM: AÇIK
+others/dict/2/fore.txt,10,10,text,VIBRATION : NON,TİTREŞİM: KAPALI
+others/dict/2/fore.txt,11,11,text,RECOMMENCER,YENİDEN BAŞLAT
+others/dict/2/fore.txt,12,12,text,QUITTER ,YARIŞTAN ÇIK
+others/dict/2/fore.txt,13,13,text,Sélectionner,Seç
+others/dict/2/fore.txt,14,14,text,SFX,EFEKTLER
+others/dict/2/fore.txt,15,15,text,MUSIQUE,MÜZİK
+others/dict/2/fore.txt,16,16,text,OUI,AÇIK
+others/dict/2/fore.txt,17,17,text,NON,KAPALI
+others/dict/2/fore.txt,18,18,text,Annuler,İptal
+others/dict/2/fore.txt,19,19,text,Confirmer,Onayla
+others/dict/2/fore.txt,20,20,text,Reprise,Tekrar İzle
+others/dict/2/fore.txt,21,21,text,Déplacer,Taşı
+others/dict/2/fore.txt,22,22,text,Accepter,Onayla
+others/dict/2/fore.txt,23,23,text,Retour,Geri
+others/dict/2/fore.txt,24,24,text,,
+others/dict/2/fore.txt,25,25,text,Classement,Sıralama
+others/dict/2/fore.txt,26,26,text,Rejouer,Tekrar dene
+others/dict/2/fore.txt,27,27,text,Records,Rekorlar
+others/dict/2/fore.txt,28,28,text,Continuer,Devam et
+others/dict/2/fore.txt,29,29,text,,
+others/dict/2/fore.txt,30,30,text,Points XP,XP puanı
+others/dict/2/fore.txt,31,31,text,Points gagnés,Kazanılan puan
+others/dict/2/fore.txt,32,32,text,Total points XP,Toplam XP
+others/dict/2/fore.txt,33,33,text,,
+others/dict/2/fore.txt,34,34,text, , 
+others/dict/2/fore.txt,35,35,text,Récompense,Ödüller
+others/dict/2/fore.txt,36,,literal,36,36
+others/dict/2/fore.txt,37,37,text,,
+others/dict/2/fore.txt,38,38,text,,
+others/dict/2/fore.txt,39,39,text,,
+others/dict/2/fore.txt,40,40,text,Meilleur temps au tour,En iyi tur süresi
+others/dict/2/fore.txt,41,41,text,Meilleur temps du circuit,En iyi pist süresi
+others/dict/2/fore.txt,42,42,text,Plus grand nombre de cascades en une course,Bir yarışta en fazla akrobasi
+others/dict/2/fore.txt,43,43,text,Saut le plus long,En uzun atlayış
+others/dict/2/fore.txt,44,44,text,Plus haut score en course,Bir yarışta en yüksek puan
+others/dict/2/fore.txt,45,45,text,POS,SIRA
+others/dict/2/fore.txt,46,46,text,TOUR,TUR
+others/dict/2/fore.txt,47,47,text,ER,.
+others/dict/2/fore.txt,48,48,text,E,.
+others/dict/2/fore.txt,49,49,text,E,.
+others/dict/2/fore.txt,50,50,text,E,.
+others/dict/2/fore.txt,51,51,text,P,P
+others/dict/2/fore.txt,52,52,text,kph,km/sa
+others/dict/2/fore.txt,53,53,text,,
+others/dict/2/fore.txt,54,54,text,,
+others/dict/2/fore.txt,55,55,text,SENS INVERSE!,TERS YÖN!
+others/dict/2/fore.txt,56,56,text,DERNIER TOUR!,SON TUR!
+others/dict/2/fore.txt,57,57,text,VICTOIRE!,KAZANDINIZ!
+others/dict/2/fore.txt,58,58,text,PERDU!,KAYBETTİNİZ!
+others/dict/2/fore.txt,59,59,text,TROP LENT!,ÇOK YAVAŞ!
+others/dict/2/fore.txt,60,60,text,DÉPART TROP TÔT!,ÇOK ERKEN BAŞLADINIZ!
+others/dict/2/fore.txt,61,61,text,PAS DE CONTACT AVEC LA RAMPE!,RAMPAYA TEMAS YOK!
+others/dict/2/fore.txt,62,62,text,FIGURE INACHEVÉE!,AKROBASİ TAMAMLANMADI!
+others/dict/2/fore.txt,63,63,text,TROP LONGTEMPS AU SOL!,YERDE ÇOK UZUN KALDINIZ!
+others/dict/2/fore.txt,64,64,text,,
+others/dict/2/fore.txt,65,65,text,Record du meilleur temps au tour,En iyi tur süresi rekoru!
+others/dict/2/fore.txt,66,66,text,Record du meilleur temps en course,En iyi pist süresi rekoru!
+others/dict/2/fore.txt,67,67,text,Record du plus haut score,En yüksek puan rekoru!
+others/dict/2/fore.txt,68,68,text,Record du nombre de cascades,En fazla akrobasi rekoru!
+others/dict/2/fore.txt,69,69,text,Record du saut le plus long,En uzun atlayış rekoru!
+others/dict/2/fore.txt,70,70,text,En course,Yarışta
+others/dict/2/fore.txt,71,71,text,2ème POSITION !,2. SIRA!
+others/dict/2/fore.txt,72,72,text,3ème POSITION !,3. SIRA!
+others/dict/2/fore.txt,73,73,text,,
+others/dict/2/fore.txt,74,74,text,,
+others/dict/2/fore.txt,75,75,text,COUP D'ENVOI,BAŞLAMA VURUŞU!
+others/dict/2/fore.txt,76,76,text,C'EST PARTI !,BAŞLA!
+others/dict/2/fore.txt,77,77,text,JOUEUR 1,OYUNCU 1
+others/dict/2/fore.txt,78,78,text,JOUEUR 2,OYUNCU 2
+others/dict/2/fore.txt,79,79,text,ÉQUIPE BLEUE,MAVİ TAKIM
+others/dict/2/fore.txt,80,80,text,ÉQUIPE ROUGE,KIRMIZI TAKIM
+others/dict/2/fore.txt,81,81,text,L'ÉQUIPE BLEUE A GAGNÉ,MAVİ TAKIM KAZANDI!
+others/dict/2/fore.txt,82,82,text,L'ÉQUIPE ROUGE A GAGNÉ,KIRMIZI TAKIM KAZANDI!
+others/dict/2/fore.txt,83,83,text,JOUEUR %d A GAGNÉ,OYUNCU %d KAZANDI!
+others/dict/2/fore.txt,84,84,text,PLUS QU'UNE BALLE,1 TOP KALDI
+others/dict/2/fore.txt,85,85,text,PLUS QUE %d BALLES,%d TOP KALDI
+others/dict/2/fore.txt,86,86,text,BUUUUUUUUT !,GOOOL!
+others/dict/2/fore.txt,87,87,text,BALLE PLACÉE !,TOP HAZIR!
+others/dict/2/fore.txt,88,88,text,JOUEUR 3,OYUNCU 3
+others/dict/2/fore.txt,89,89,text,JOUEUR 4,OYUNCU 4
+others/dict/2/fore.txt,90,90,text,BUTS %d,GOL %d
+others/dict/2/fore.txt,91,91,text,POINTS %d,PUAN %d
+others/dict/2/fore.txt,92,92,text,MORT SUBITE !,ANİ ÖLÜM!
+others/dict/2/fore.txt,93,93,text,Recommencer le dernier test,Son testi tekrarla
+others/dict/2/fore.txt,94,94,text,Commencer,Başlat
+others/dict/2/fore.txt,95,95,text,Démarrage,Başlarken
+others/dict/2/fore.txt,96,96,text,Tiens la télécommande Wii en position,"Wii kumandasını nötr konumda tutun,"
+others/dict/2/fore.txt,97,97,text,"neutre, appuie sur le bouton 2 pour accélérer.",hızlanmak için 2 düğmesine basın.
+others/dict/2/fore.txt,98,98,text,Suis les flèches blanches en maintenant ,Wii kumandasını yatay tutarken
+others/dict/2/fore.txt,99,99,text,la Wiimote en position horizontale.,beyaz okları takip edin.
+others/dict/2/fore.txt,100,100,text,,
+others/dict/2/fore.txt,101,101,text,Virage,Direksiyon
+others/dict/2/fore.txt,102,102,text,Incline la télécommande Wii vers la,Wii kumandasını direksiyon gibi
+others/dict/2/fore.txt,103,103,text,gauche ou vers la droite comme un volant.,sağa veya sola eğin.
+others/dict/2/fore.txt,104,104,text,Suis les flèches blanches sans,Beyaz okları takip edin
+others/dict/2/fore.txt,105,105,text,dépasser les limites.,ve sınırların dışına çıkmayın.
+others/dict/2/fore.txt,106,106,text,,
+others/dict/2/fore.txt,107,107,text,Slalom,Slalom
+others/dict/2/fore.txt,108,108,text,Incline la télécommande Wii vers la,Wii kumandasını direksiyon gibi
+others/dict/2/fore.txt,109,109,text,gauche ou vers la droite comme un volant.,sağa veya sola eğin.
+others/dict/2/fore.txt,110,110,text,Exécute un slalom sans percuter les,Sarı ışıklara çarpmadan
+others/dict/2/fore.txt,111,111,text,lumières jaunes.,slalom yapın.
+others/dict/2/fore.txt,112,112,text,,
+others/dict/2/fore.txt,113,113,text,Cascades,Akrobasi
+others/dict/2/fore.txt,114,114,text,"Pour faire une cascade, accélère et,",Akrobasi yapmak için hızlanın.
+others/dict/2/fore.txt,115,115,text,"dès que ton véhicule touche la rampe,",Aracınız rampaya değdiğinde
+others/dict/2/fore.txt,116,116,text,dèplace la télécommande Wii comme sur l'image. ,kumandayı şekildeki gibi hareket ettirin.
+others/dict/2/fore.txt,117,117,text,Fais deux cascades.,İki akrobasi yapın.
+others/dict/2/fore.txt,118,118,text,,
+others/dict/2/fore.txt,119,119,text,,
+others/dict/2/fore.txt,120,120,text,,
+others/dict/2/fore.txt,121,121,text,,
+others/dict/2/fore.txt,122,122,text,,
+others/dict/2/fore.txt,123,123,text,,
+others/dict/2/fore.txt,124,124,text,,
+others/dict/2/fore.txt,125,125,text,,
+others/dict/2/fore.txt,126,126,text,,
+others/dict/2/fore.txt,127,127,text,,
+others/dict/2/fore.txt,128,128,text,,
+others/dict/2/fore.txt,129,129,text, , 
+others/dict/2/fore.txt,130,130,text,,
+others/dict/2/fore.txt,131,131,text,,
+others/dict/2/fore.txt,132,132,text,,
+others/dict/2/fore.txt,133,133,text,,
+others/dict/2/fore.txt,134,134,text,,
+others/dict/2/fore.txt,135,135,text,,
+others/dict/2/fore.txt,136,136,text,,
+others/dict/2/fore.txt,137,137,text,,
+others/dict/2/fore.txt,138,138,text,,
+others/dict/2/fore.txt,139,139,text, , 
+others/dict/2/fore.txt,140,140,text,,
+others/dict/2/fore.txt,141,141,text,,
+others/dict/2/fore.txt,142,142,text,,
+others/dict/2/fore.txt,143,143,text,,
+others/dict/2/fore.txt,144,144,text,,
+others/dict/2/fore.txt,145,145,text,,
+others/dict/2/fore.txt,146,146,text,,
+others/dict/2/fore.txt,147,147,text,,
+others/dict/2/fore.txt,148,148,text,,
+others/dict/2/fore.txt,149,149,text,,
+others/dict/2/fore.txt,150,150,text,,
+others/dict/2/fore.txt,151,151,text,,
+others/dict/2/fore.txt,152,152,text,,
+others/dict/2/fore.txt,153,153,text,,
+others/dict/2/fore.txt,154,154,text,,
+others/dict/2/fore.txt,155,155,text,,
+others/dict/2/fore.txt,156,156,text,,
+others/dict/2/fore.txt,157,157,text,,
+others/dict/2/fore.txt,158,158,text,,
+others/dict/2/fore.txt,159,159,text,,
+others/dict/2/fore.txt,160,160,text,,
+others/dict/2/fore.txt,161,161,text,,
+others/dict/2/fore.txt,162,162,text,,
+others/dict/2/fore.txt,163,163,text, , 
+others/dict/2/fore.txt,164,164,text,,
+others/dict/2/fore.txt,165,165,text,,
+others/dict/2/fore.txt,166,166,text,,
+others/dict/2/fore.txt,167,167,text,Entraînement terminé !,Eğitim tamamlandı!
+others/dict/2/fore.txt,168,168,text,Tu es prêt pour participer aux ,Büyük yarışlara
+others/dict/2/fore.txt,169,169,text,grandes courses. ,katılmaya hazırsınız.
+others/dict/2/fore.txt,170,170,text,Tu peux venir t'entraîner ici,Burada istediğiniz zaman
+others/dict/2/fore.txt,171,171,text,quand tu veux.,alıştırma yapabilirsiniz.
+others/dict/2/fore.txt,172,172,text,,
+others/dict/2/fore.txt,173,173,text,BIEN JOUÉ !,AFERİN!
+others/dict/2/fore.txt,174,174,text,RATÉ !,BAŞARISIZ!
+others/dict/2/fore.txt,175,175,text,CONFIGURATION,AYARLAR
+others/dict/2/MCDic2.txt,0,0,text,Annuler,İptal
+others/dict/2/MCDic2.txt,1,1,text,Etes-vous sûr(e) ?,Emin misiniz?
+others/dict/2/MCDic2.txt,2,2,text,Effacer le fichier,Dosyayı sil
+others/dict/2/MCDic2.txt,3,3,text,OK,Tamam
+others/dict/2/MCDic2.txt,4,4,text,Réessayer,Yeniden dene
+others/dict/2/MCDic2.txt,5,5,text,Continuer sans sauvegarder,Kaydetmeden devam et
+others/dict/2/MCDic2.txt,6,6,text,Retourner au menu Wii,Wii Menüsüne dön
+others/dict/2/MCDic2.txt,7,7,text,NON,HAYIR
+others/dict/2/MCDic2.txt,8,8,text,OUI,EVET
+others/dict/2/MCDic2.txt,9,9,text,Il n'y a pas assez d'espace libre dans la mémoire,Wii konsolunun belleğinde
+others/dict/2/MCDic2.txt,10,10,text,de la console Wii. Libérez 1 bloc en transférant,yeterli boş alan yok. 1 blok açmak için
+others/dict/2/MCDic2.txt,11,11,text,des fichiers vers une carte SD ou en les effaçant,dosyaları SD karta taşıyın veya
+others/dict/2/MCDic2.txt,12,12,text,depuis l'écran de gestion des données.,Veri Yönetimi ekranından silin.
+others/dict/2/MCDic2.txt,13,13,text,,
+others/dict/2/MCDic2.txt,14,14,text,Ce fichier contient des données endommagées,Bu dosyanın verileri bozuk
+others/dict/2/MCDic2.txt,15,15,text,et ne peut pas être utilisé.,ve dosya kullanılamıyor.
+others/dict/2/MCDic2.txt,16,16,text,,
+others/dict/2/MCDic2.txt,17,17,text,,
+others/dict/2/MCDic2.txt,18,18,text,La mémoire de la console Wii est endommagée.,Wii sistem belleği hasar gördü.
+others/dict/2/MCDic2.txt,19,19,text,Veuillez vous référer au mode d'emploi Wii,Daha fazla bilgi için Wii
+others/dict/2/MCDic2.txt,20,20,text,pour plus de détails.,Kullanım Kılavuzuna bakın.
+others/dict/2/MCDic2.txt,21,21,text,,
+others/dict/2/MCDic2.txt,22,22,text,Erreur d'accès à la mémoire système de la Wii,Wii sistem belleğine erişilemedi.
+others/dict/2/MCDic2.txt,23,23,text,,
+others/dict/2/MCDic2.txt,24,24,text,,
+others/dict/2/MCDic2.txt,25,25,text,,
+others/dict/2/MCDic2.txt,26,26,text,Le fichier corrompu de Monster 4x4: World Circuit,Bozuk Monster 4x4: World Circuit dosyası
+others/dict/2/MCDic2.txt,27,27,text,a été supprimé. Voulez-vous le sauvegarder de ,silindi. Yeniden kaydetmek
+others/dict/2/MCDic2.txt,28,28,text,nouveau ?,ister misiniz?
+others/dict/2/MCDic2.txt,29,29,text,,
+others/dict/2/MCDic2.txt,30,30,text,Il n'y a pas assez de fichiers libres dans la mémoire,Wii konsolunun belleğinde
+others/dict/2/MCDic2.txt,31,31,text,de la console Wii. Transférez des fichiers sur,yeterli boş alan yok. Dosyaları
+others/dict/2/MCDic2.txt,32,32,text,une carte SD ou effacez des fichiers inutiles,SD karta taşıyın veya gereksiz dosyaları
+others/dict/2/MCDic2.txt,33,33,text,depuis l'écran de gestion des données.,Veri Yönetimi ekranından silin.
+others/dict/2/MCDic2.txt,34,34,text,Continuer sans charger,Yüklemeden devam et
+others/dict/2/MCDic2.txt,35,35,text,,
+others/dict/2/MCDic2.txt,36,36,text,Il n'y a pas assez d'espace libre dans la mémoire,Wii sistem belleğinde boş alan kalmadı.
+others/dict/2/MCDic2.txt,37,37,text,de la console Wii. Veuillez vous référer au mode,Daha fazla bilgi için Wii
+others/dict/2/MCDic2.txt,38,38,text,d'emploi Wii pour plus de détails.,Kullanım Kılavuzuna bakın.
+others/dict/2/MCDic2.txt,39,39,text,,
+others/dict/2/MCDic2.txt,40,40,text,Il n'y a pas assez de fichiers libres dans la ,Wii konsolunun belleğinde
+others/dict/2/MCDic2.txt,41,41,text,mémoire de la console Wii.,yeterli boş alan yok.
+others/dict/2/MCDic2.txt,42,42,text,Veuillez vous référer au mode d'emploi,Daha fazla bilgi için
+others/dict/2/MCDic2.txt,43,43,text,Wii pour plus de détails.,Wii Kullanım Kılavuzuna bakın.
+others/dict/2/MCDic2.txt,44,44,text,,
+others/dict/2/menu.txt,0,0,text,Déplacer,Taşı
+others/dict/2/menu.txt,1,1,text,Ajuster,Ayarla
+others/dict/2/menu.txt,2,2,text,Accepter,Onayla
+others/dict/2/menu.txt,3,3,text,Retour,Geri
+others/dict/2/menu.txt,4,4,text,Appuyer sur le bouton + pour commencer,Başlamak için + düğmesine basın
+others/dict/2/menu.txt,5,5,text,Menu Principal,Ana Menü
+others/dict/2/menu.txt,6,6,text,Championnat mondial,Dünya Turu
+others/dict/2/menu.txt,7,7,text,Course rapide,Hızlı Yarış
+others/dict/2/menu.txt,8,8,text,Multijoueur,Çok Oyunculu
+others/dict/2/menu.txt,9,9,text,Scores,Rekorlar
+others/dict/2/menu.txt,10,10,text,Garage,Garaj
+others/dict/2/menu.txt,11,11,text,Options,Seçenekler
+others/dict/2/menu.txt,12,12,text,Profil du joueur,Oyuncu Profili
+others/dict/2/menu.txt,13,13,text,Crédits,Yapımcılar
+others/dict/2/menu.txt,14,14,text,Veux-tu participer ,Dünya Turu'na katılmak
+others/dict/2/menu.txt,15,15,text,à un Championnat mondial ?,ister misiniz?
+others/dict/2/menu.txt,16,16,text,Oui,Evet
+others/dict/2/menu.txt,17,17,text,Non,Hayır
+others/dict/2/menu.txt,18,18,text,Semaine,Hafta
+others/dict/2/menu.txt,19,19,text,Continuer,Devam et
+others/dict/2/menu.txt,20,20,text,Redémarrer,Yeniden başlat
+others/dict/2/menu.txt,21,21,text,Annuler,İptal
+others/dict/2/menu.txt,22,22,text,Es-tu sûr,Yeniden başlatmak
+others/dict/2/menu.txt,23,23,text,de vouloir redémarrer ?,istediğinizden emin misiniz?
+others/dict/2/menu.txt,24,24,text,Course,Yarış
+others/dict/2/menu.txt,25,25,text,Mini-jeux,Mini Oyunlar
+others/dict/2/menu.txt,26,26,text,Nombre de joueurs,Oyuncu Sayısı
+others/dict/2/menu.txt,27,27,text,Graphismes,Görüntü
+others/dict/2/menu.txt,28,28,text,Son,Ses
+others/dict/2/menu.txt,29,29,text,Contrôles,Kontroller
+others/dict/2/menu.txt,30,30,text,Format de l'écran,En Boy Oranı
+others/dict/2/menu.txt,31,31,text,Centrer l'écran,Ekranı Ortala
+others/dict/2/menu.txt,32,32,text,*4:3,*4:3
+others/dict/2/menu.txt,33,33,text,*16:9,*16:9
+others/dict/2/menu.txt,34,34,text,Sauvegarder,Kaydet
+others/dict/2/menu.txt,35,35,text,Charger,Yükle
+others/dict/2/menu.txt,36,36,text,Saison complète avec défis variés ,Farklı mücadelelerle dolu tam bir yarış sezonu
+others/dict/2/menu.txt,37,37,text,Teste tes compétences dans les défis à un joueur,Tek oyunculu yarışlarda becerilerinizi sınayın
+others/dict/2/menu.txt,38,38,text,Défie tes amis au cours de mini-jeux et en course ,Mini oyunlar ve yarışlarda arkadaşlarınıza meydan okuyun
+others/dict/2/menu.txt,39,39,text,Affiche tes scores,Oyun rekorlarınızı görüntüleyin
+others/dict/2/menu.txt,40,40,text,Personnalise tes véhicules ,Araçlarınızı özelleştirin
+others/dict/2/menu.txt,41,41,text,Règle tes paramètres de jeu,Oyun ayarlarını değiştirin
+others/dict/2/menu.txt,42,42,text,"Créé, charge et sauvegarde les profils des joueurs","Oyuncu profili oluşturun, yükleyin veya kaydedin"
+others/dict/2/menu.txt,43,43,text,Crédits,Yapımcılar
+others/dict/2/menu.txt,44,44,text,Course multijoueur sur écran partagé,Bölünmüş ekranda çok oyunculu yarış
+others/dict/2/menu.txt,45,45,text,Essaie de battre tes amis au cours de ces mini-jeux,Mini oyunlarda arkadaşlarınızı yenmeye çalışın
+others/dict/2/menu.txt,46,46,text,Sélectionne le nombre de joueurs,Oyuncu sayısını seçin
+others/dict/2/menu.txt,47,47,text,Modifie les paramètres visuels du jeu,Oyunun görüntü ayarlarını değiştirin
+others/dict/2/menu.txt,48,48,text,Modifie les paramètres sonores du jeu,Oyunun ses ayarlarını değiştirin
+others/dict/2/menu.txt,49,49,text,Modifie les paramètres de la manette,Kontrol ayarlarını değiştirin
+others/dict/2/menu.txt,50,50,text,Change de format d'écran,Oyunun en boy oranını değiştirin
+others/dict/2/menu.txt,51,51,text,Règle les marges de l'écran,Ekran kenarlarını ayarlayın
+others/dict/2/menu.txt,52,52,text,Format 4:3 ,4:3 TV biçimi
+others/dict/2/menu.txt,53,53,text,Format 16:9 ,Geniş ekran 16:9 TV biçimi
+others/dict/2/menu.txt,54,54,text,Choisis un véhicule,Araç seçin
+others/dict/2/menu.txt,55,55,text,Vitesse,Hız
+others/dict/2/menu.txt,56,56,text,Tenue de route,Yol Tutuşu
+others/dict/2/menu.txt,57,57,text,Protection,Zırh
+others/dict/2/menu.txt,58,58,text,Destruction,Hasar
+others/dict/2/menu.txt,59,59,text,Cascades,Akrobasi
+others/dict/2/menu.txt,60,60,text,Nitro,Nitro
+others/dict/2/menu.txt,61,61,text,Partez !,Başla!
+others/dict/2/menu.txt,62,62,text,Couleurs,Renkler
+others/dict/2/menu.txt,63,63,text,Autocollants,Çıkartmalar
+others/dict/2/menu.txt,64,64,text,Améliorations,Geliştirmeler
+others/dict/2/menu.txt,65,65,text,Primaire,Birincil
+others/dict/2/menu.txt,66,66,text,Secondaire,İkincil
+others/dict/2/menu.txt,67,67,text,Jantes,Jantlar
+others/dict/2/menu.txt,68,68,text,Avant,Ön
+others/dict/2/menu.txt,69,69,text,Latéral avant,Ön Yan
+others/dict/2/menu.txt,70,70,text,Latéral arrière,Arka Yan
+others/dict/2/menu.txt,71,71,text,Arrière,Arka
+others/dict/2/menu.txt,72,72,text,Ecrire,Yazı
+others/dict/2/menu.txt,73,73,text,Couleur,Renk
+others/dict/2/menu.txt,74,74,text,,
+others/dict/2/menu.txt,75,75,text,,
+others/dict/2/menu.txt,76,76,text,,
+others/dict/2/menu.txt,77,77,text,,
+others/dict/2/menu.txt,78,78,text,Choisis ton véhicule,Aracınızı seçin
+others/dict/2/menu.txt,79,79,text,Continuer,Devam et
+others/dict/2/menu.txt,80,80,text,Change la couleur de ton véhicule,Aracınızın rengini değiştirin
+others/dict/2/menu.txt,81,81,text,Colle un autocollant sur ton véhicule ou changes-en,Aracınıza çıkartma ekleyin veya değiştirin
+others/dict/2/menu.txt,82,82,text,Attribue des points d'améliorations à ton véhicule,Geliştirme puanlarını aracınıza dağıtın
+others/dict/2/menu.txt,83,83,text,Sélectionne la piste ,Pist Seç
+others/dict/2/menu.txt,84,84,text,Normal,Normal
+others/dict/2/menu.txt,85,85,text,Course pure,Saf Yarış
+others/dict/2/menu.txt,86,86,text,Sens inverse,Ters Yön
+others/dict/2/menu.txt,87,87,text,Course pure inversée,Ters Yön Saf Yarış
+others/dict/2/menu.txt,88,88,text,Duel,Düello
+others/dict/2/menu.txt,89,89,text,Nombre de tours :,Tur sayısı:
+others/dict/2/menu.txt,90,90,text,Nombre d'adversaires :,Rakip sayısı:
+others/dict/2/menu.txt,91,91,text,Calendrier,Yarış Takvimi
+others/dict/2/menu.txt,92,92,text,Classement,Sıralama
+others/dict/2/menu.txt,93,93,text,Salle des trophées,Kupa Odası
+others/dict/2/menu.txt,94,94,text,Gestion des profils,Profilleri Yönet
+others/dict/2/menu.txt,95,95,text,Passe à la compétition suivante,Bir sonraki yarışa geçin
+others/dict/2/menu.txt,96,96,text,Personnalise ton véhicule,Aracınızı özelleştirin
+others/dict/2/menu.txt,97,97,text,Consulte tes performances en compétition,Performansınızı rakiplerle karşılaştırın
+others/dict/2/menu.txt,98,98,text,Affiche tes scores ,Oyun rekorlarınızı görüntüleyin
+others/dict/2/menu.txt,99,99,text,Charge et sauvegarde les profils des joueurs,Oyuncu profillerini yükleyin ve kaydedin
+others/dict/2/menu.txt,100,100,text,,
+others/dict/2/menu.txt,101,101,text,Evénement,Etkinlik
+others/dict/2/menu.txt,102,102,text,Qualification,Elemeler
+others/dict/2/menu.txt,103,103,text,Salle des trophées,Kupa Odası
+others/dict/2/menu.txt,104,104,text,Général,Genel
+others/dict/2/menu.txt,105,105,text,Meilleur temps au tour,En iyi tur süresi
+others/dict/2/menu.txt,106,106,text,Meilleur temps du circuit,En iyi pist süresi
+others/dict/2/menu.txt,107,107,text,Plus grand nombre de cascades par course,Bir yarışta en fazla akrobasi
+others/dict/2/menu.txt,108,108,text,Saut le plus long,En uzun atlayış
+others/dict/2/menu.txt,109,109,text,Meilleur score par course,Bir yarışta en yüksek puan
+others/dict/2/menu.txt,110,110,text,Déconnectée,Bağlı değil
+others/dict/2/menu.txt,111,111,text,Manette,Kumanda
+others/dict/2/menu.txt,112,112,text,Joueur,Oyuncu
+others/dict/2/menu.txt,113,113,text,Commandes,Kontroller
+others/dict/2/menu.txt,114,114,text,Param.,Ayarla
+others/dict/2/menu.txt,115,115,text,Vibration,Titreşim
+others/dict/2/menu.txt,116,116,text,Port de manette,Kumanda Bağlantısı
+others/dict/2/menu.txt,117,117,text,Prêt,Hazır
+others/dict/2/menu.txt,118,118,text,OUI,AÇIK
+others/dict/2/menu.txt,119,119,text,NON,KAPALI
+others/dict/2/menu.txt,120,120,text,Bataille de Barils,Varil Savaşı
+others/dict/2/menu.txt,121,121,text,Monster Bowling,Monster Bowling
+others/dict/2/menu.txt,122,122,text,Monster Mash,Monster Mash
+others/dict/2/menu.txt,123,123,text,Football,Futbol
+others/dict/2/menu.txt,124,124,text,Monster Pit,Monster Pit
+others/dict/2/menu.txt,125,125,text,Monster Ball,Monster Ball
+others/dict/2/menu.txt,126,126,text,Écrase tes adversaires au combat !,Çarpışmada rakiplerinizi yenin
+others/dict/2/menu.txt,127,127,text,Rencontre tes amis dans un stade de foot !,Futbol sahasında arkadaşlarınızı yenin
+others/dict/2/menu.txt,128,128,text,Pousse un maximum d'objets dans le feu !,Olabildiğince çok nesneyi ateşe itin!
+others/dict/2/menu.txt,129,129,text,Repousse toutes les balles dans le camp de l'adversaire !,Tüm topları kendi sahanızdan uzak tutun
+others/dict/2/menu.txt,130,130,text,"Ici, c'est la destruction totale des véhicules !",Araçları tamamen parçalayın
+others/dict/2/menu.txt,131,131,text,Montre que tu peux faire un strike !,Tüm lobutları tek atışta devirin
+others/dict/2/menu.txt,132,132,text,Sélectionne une équipe,Takım Seç
+others/dict/2/menu.txt,133,133,text,Équipe,Takım
+others/dict/2/menu.txt,134,134,text,Profils,Profiller
+others/dict/2/menu.txt,135,135,text,Nouveau,Yeni
+others/dict/2/menu.txt,136,136,text,Vide,boş
+others/dict/2/menu.txt,137,137,text,Options Son,Ses Ayarları
+others/dict/2/menu.txt,138,138,text,Sortie,Çıkış
+others/dict/2/menu.txt,139,139,text,Bruitages,Ses Efektleri
+others/dict/2/menu.txt,140,140,text,Musique,Müzik
+others/dict/2/menu.txt,141,141,text,Pistes personnalisées,Özel Müzik Listeleri
+others/dict/2/menu.txt,142,142,text,Sélectionne la sortie son,Ses çıkışını seçin
+others/dict/2/menu.txt,143,143,text,Change le volume des bruitages,Ses efektlerinin düzeyini ayarlayın
+others/dict/2/menu.txt,144,144,text,Change le volume de la musique,Müzik sesini ayarlayın
+others/dict/2/menu.txt,145,145,text,Personnalise les pistes sonores,Müzik Listelerini Özelleştir
+others/dict/2/menu.txt,146,146,text,Mono,Mono
+others/dict/2/menu.txt,147,147,text,Stéreo,Stereo
+others/dict/2/menu.txt,148,148,text,Dolby(r) Pro Logic(r) II,Dolby(r) Pro Logic(r) II
+others/dict/2/menu.txt,149,149,text,Casques,Kulaklıklar
+others/dict/2/menu.txt,150,150,text,Haut-parleurs,Hoparlörler
+others/dict/2/menu.txt,151,151,text,Volume,Ses Düzeyi
+others/dict/2/menu.txt,152,152,text,Dossier,Klasör
+others/dict/2/menu.txt,153,153,text,Chanson,Şarkı
+others/dict/2/menu.txt,154,154,text,Accélérer,Hızlan
+others/dict/2/menu.txt,155,155,text,Freiner / Marche arrière,Fren / Geri
+others/dict/2/menu.txt,156,156,text,,
+others/dict/2/menu.txt,157,157,text,Rétroviseur,Arka Görüş
+others/dict/2/menu.txt,158,158,text,Type de stunt,Akrobasi Türü
+others/dict/2/menu.txt,159,159,text,,
+others/dict/2/menu.txt,160,160,text,Klaxon,Korna
+others/dict/2/menu.txt,161,161,text,,
+others/dict/2/menu.txt,162,162,text,Type de stunt,Akrobasi Türü
+others/dict/2/menu.txt,163,163,text,Déplacer gauche / droite,Sola / sağa hareket et
+others/dict/2/menu.txt,164,164,text,Frein à main,El freni
+others/dict/2/menu.txt,165,165,text,Retour au menu principal,Ana menüye dön
+others/dict/2/menu.txt,166,166,text,DONNÉES CORROMPUES,BOZUK VERİ
+others/dict/2/menu.txt,167,167,text,"Si tu n'as pas sauvegardé ta progression,",İlerlemenizi kaydetmediyseniz
+others/dict/2/menu.txt,168,168,text,elle sera perdue.,ilerlemeniz silinecek.
+others/dict/2/menu.txt,169,169,text,Continuer sans sauvegarder ?,Kaydetmeden devam edilsin mi?
+others/dict/2/menu.txt,170,170,text,,
+others/dict/2/menu.txt,171,171,text,Les données corrompues seront supprimées,Tüm bozuk veriler silinecek
+others/dict/2/menu.txt,172,172,text,et un nouveau profil vierge sera créé.,ve yeni bir boş profil oluşturulacak.
+others/dict/2/menu.txt,173,173,text,Es-tu sûr de vouloir continuer?,Devam etmek istediğinizden emin misiniz?
+others/dict/2/menu.txt,174,174,text,,
+others/dict/2/menu.txt,175,175,text,Le profil que tu as sélectionné sera,Seçtiğiniz profilin yerine
+others/dict/2/menu.txt,176,176,text,remplacé par un nouveau profil vierge.,yeni bir boş profil oluşturulacak.
+others/dict/2/menu.txt,177,177,text,Es-tu sûr de vouloir continuer ?,Devam etmek istediğinizden emin misiniz?
+others/dict/2/menu.txt,178,178,text,,
+others/dict/2/menu.txt,179,179,text,Il n'y a pas de données.,Veri yok.
+others/dict/2/menu.txt,180,180,text,,
+others/dict/2/menu.txt,181,181,text,,
+others/dict/2/menu.txt,182,182,text,,
+others/dict/2/menu.txt,183,183,text,Ok,Tamam
+others/dict/2/menu.txt,184,184,text,Toutes les données corrompues seront supprimées,Tüm bozuk veriler silinecek
+others/dict/2/menu.txt,185,185,text,et le profil actuel sera sauvegardé.,ve mevcut profil kaydedilecek.
+others/dict/2/menu.txt,186,186,text,Es-tu sûr de vouloir continuer?,Devam etmek istediğinizden emin misiniz?
+others/dict/2/menu.txt,187,187,text,,
+others/dict/2/menu.txt,188,188,text,Le profil existe déjà.,Bu profil zaten mevcut.
+others/dict/2/menu.txt,189,189,text,Si tu écrases ce profil,Bu profilin üzerine yazarsanız
+others/dict/2/menu.txt,190,190,text,ta progression dans le jeu sera perdue.,önceki ilerlemeniz silinecek.
+others/dict/2/menu.txt,191,191,text,Es-tu sûr ?,Emin misiniz?
+others/dict/2/menu.txt,192,192,text,Ajouter/Supprimer,Ekle/Kaldır
+others/dict/2/menu.txt,193,193,text,Utilise le bouton multidirectionnel pour sélectionner répertoires et chansons,Klasör ve şarkıları seçmek için yön tuşunu kullanın
+others/dict/2/menu.txt,194,194,text,Es-tu sûr de vouloir,Aracınızı
+others/dict/2/menu.txt,195,195,text,améliorer les paramètres ,geliştirmek istediğinizden
+others/dict/2/menu.txt,196,196,text,de ton véhicule ?,emin misiniz?
+others/dict/2/menu.txt,197,197,text,Veux-tu ,İptal etmek
+others/dict/2/menu.txt,198,198,text,annuler ?,ister misiniz?
+others/dict/2/menu.txt,199,199,text,Les Bleus,Mavi Takım
+others/dict/2/menu.txt,200,200,text,Les Rouges,Kırmızı Takım
+others/dict/2/menu.txt,201,201,text,Pas disponible,Kullanılamıyor
+others/dict/2/menu.txt,202,202,text,Aucun joueur,Oyuncu yok
+others/dict/2/menu.txt,203,203,text,Tout,Tümü
+others/dict/2/menu.txt,204,204,text,Détroit de Béring,Bering Boğazı
+others/dict/2/menu.txt,205,205,text,Moscou,Moskova
+others/dict/2/menu.txt,206,206,text,Barcelone,Barselona
+others/dict/2/menu.txt,207,207,text,Athènes,Atina
+others/dict/2/menu.txt,208,208,text,Mont Rushmore,Rushmore Dağı
+others/dict/2/menu.txt,209,209,text,Monument Valley,Monument Valley
+others/dict/2/menu.txt,210,210,text,San Francisco,San Francisco
+others/dict/2/menu.txt,211,211,text,Sidney,Sidney
+others/dict/2/menu.txt,212,212,text,Thèbes,Teb
+others/dict/2/menu.txt,213,213,text,Gizeh,Gize
+others/dict/2/menu.txt,214,214,text,La Xbox ne comporte pas assez de blocs,Xbox sisteminizde kayıt yapmak için
+others/dict/2/menu.txt,215,215,text,libres pour sauvegarder les parties.,yeterli boş blok yok.
+others/dict/2/menu.txt,216,216,text,Vous avez besoin de %d blocs libres supplémentaires.,%d boş bloğa daha ihtiyacınız var.
+others/dict/2/menu.txt,217,217,text,Appuyer sur,Basın:
+others/dict/2/menu.txt,218,218,text,×,×
+others/dict/2/menu.txt,219,219,text,pour continuer sans sauvegarder ,kaydetmeden devam etmek için
+others/dict/2/menu.txt,220,220,text,ou sur,veya
+others/dict/2/menu.txt,221,221,text,Ø,Ø
+others/dict/2/menu.txt,222,222,text,pour libérer des blocs mémoire.,daha fazla blok boşaltmak için.
+others/dict/2/menu.txt,223,223,text,La sauvegarde semble endommagée,Kayıt dosyası hasarlı
+others/dict/2/menu.txt,224,224,text,et ne peut pas être utilisée.,ve kullanılamıyor.
+others/dict/2/menu.txt,225,225,text,Appuyer sur,Basın:
+others/dict/2/menu.txt,226,226,text,×,×
+others/dict/2/menu.txt,227,227,text,pour continuer.,devam etmek için.
+others/dict/2/menu.txt,228,228,text,La sauvegarde semble endommagée et ne peut,Kayıt dosyası hasarlı
+others/dict/2/menu.txt,229,229,text,pas être utilisée. Tu peux écraser cette  ,"ve kullanılamıyor. Üzerine yazabilirsiniz,"
+others/dict/2/menu.txt,230,230,text,sauvegarde mais tu perdras ta partie en cours.,ancak mevcut tüm ilerlemeniz silinir.
+others/dict/2/menu.txt,231,231,text,Appuyer sur,Basın:
+others/dict/2/menu.txt,232,232,text,×,×
+others/dict/2/menu.txt,233,233,text,pour écraser la sauvegarde ou sur,üzerine yazmak için veya
+others/dict/2/menu.txt,234,234,text,Ø,Ø
+others/dict/2/menu.txt,235,235,text,pour annuler.,iptal etmek için.
+others/dict/2/menu.txt,236,236,text,Paramètrer,Ayarla
+others/dict/2/menu.txt,237,237,text,Paramètre,Ayarla
+others/dict/2/menu.txt,238,238,text,Fin du Championnat mondial,Dünya Turu Tamamlandı
+others/dict/2/menu.txt,239,239,text,Félicitations !,Tebrikler!
+others/dict/2/menu.txt,240,240,text,Tu as gagné le,Dünya Turu'nun son
+others/dict/2/menu.txt,241,241,text,Fin du Championnat mondial.,mücadelesini kazandınız.
+others/dict/2/menu.txt,242,242,text,Au moins un joueur doit être ,Her takımda en az
+others/dict/2/menu.txt,243,243,text,présent dans chaque équipe.,bir oyuncu olmalı.
+others/dict/2/menu.txt,244,244,text,Appuie sur,Basın:
+others/dict/2/menu.txt,245,245,text,×,×
+others/dict/2/menu.txt,246,246,text,pour continuer.,devam etmek için.
+others/dict/2/menu.txt,247,247,text,CAPS,BÜYÜK HARF
+others/dict/2/menu.txt,248,248,text,MAJ.,SHIFT
+others/dict/2/menu.txt,249,249,text,<-,<-
+others/dict/2/menu.txt,250,250,text,ESPACE,BOŞLUK
+others/dict/2/menu.txt,251,251,text,Tu as terminé,Bitirdiniz
+others/dict/2/menu.txt,252,252,text,Tente ta chance une nouvelle fois !,Bir dahaki sefere bol şans!
+others/dict/2/menu.txt,253,253,text,re,.
+others/dict/2/menu.txt,254,254,text,e,.
+others/dict/2/menu.txt,255,255,text,e,.
+others/dict/2/menu.txt,256,256,text,e,.
+others/dict/2/menu.txt,257,257,text,Appuie à gauche ou à droite sur la manette + pour attribuer des points d'amélioration,Geliştirme puanı dağıtmak için + yön tuşunun soluna veya sağına basın
+others/dict/2/menu.txt,258,258,text,Charger cette sauvegarde te fera ,Bu kayıtlı oyunu yüklerseniz
+others/dict/2/menu.txt,259,259,text,perdre la partie en cours.,önceki tüm ilerlemeniz silinir.
+others/dict/2/menu.txt,260,260,text,Es-tu sûr de vouloir continuer ?,Devam etmek istediğinizden emin misiniz?
+others/dict/2/menu.txt,261,261,text,Championnat Mondial !!!,DÜNYA TURU mücadelesi!!!
+others/dict/2/menu.txt,262,262,text,Tu as fini le Championnat,DÜNYA TURU'nu
+others/dict/2/menu.txt,263,263,text,Mondial en,bitirdiniz:
+others/dict/2/menu.txt,264,264,text, position.,. sırada.
+others/dict/2/menu.txt,265,265,text,Essaie de nouveau pour,Sıralamanızı yükseltmek için
+others/dict/2/menu.txt,266,266,text,améliorer ton classement.,tekrar deneyin.
+others/dict/2/menu.txt,267,267,text,Découvre tous les mouvements et les capacités de ton véhicule,Aracınızın hareketlerini ve yeteneklerini öğrenin
+others/dict/2/menu.txt,268,268,text,Virage,Direksiyon
+others/dict/2/menu.txt,269,269,text,TMP: rappel ! le bouton A est - × - et le bouton B est - Ø -,TMP: rappel ! le bouton A est - × - et le bouton B est - Ø -
+others/dict/3/fore.txt,0,0,text,Nein,Hayır
+others/dict/3/fore.txt,1,1,text,Ja,Evet
+others/dict/3/fore.txt,2,2,text,PAUSE,DURAKLATILDI
+others/dict/3/fore.txt,3,3,text,Sind Sie sicher?,Emin misiniz?
+others/dict/3/fore.txt,4,4,text,,
+others/dict/3/fore.txt,5,5,text,,
+others/dict/3/fore.txt,6,6,text,Alle Daten gehen verloren.,İlerlemeniz silinecek.
+others/dict/3/fore.txt,7,7,text,FORTSETZEN,DEVAM ET
+others/dict/3/fore.txt,8,8,text,SOUND,SES
+others/dict/3/fore.txt,9,9,text,RUMBLE: EIN,TİTREŞİM: AÇIK
+others/dict/3/fore.txt,10,10,text,RUMBLE: AUS,TİTREŞİM: KAPALI
+others/dict/3/fore.txt,11,11,text,NEU BEGINNEN,YENİDEN BAŞLAT
+others/dict/3/fore.txt,12,12,text,BEENDEN ,YARIŞTAN ÇIK
+others/dict/3/fore.txt,13,13,text,Wählen,Seç
+others/dict/3/fore.txt,14,14,text,EFFEKTE,EFEKTLER
+others/dict/3/fore.txt,15,15,text,MUSIK,MÜZİK
+others/dict/3/fore.txt,16,16,text,EIN,AÇIK
+others/dict/3/fore.txt,17,17,text,AUS,KAPALI
+others/dict/3/fore.txt,18,18,text,Abbrechen,İptal
+others/dict/3/fore.txt,19,19,text,Bestätigen,Onayla
+others/dict/3/fore.txt,20,20,text,Replay,Tekrar İzle
+others/dict/3/fore.txt,21,21,text,Bewegen,Taşı
+others/dict/3/fore.txt,22,22,text,Ok,Onayla
+others/dict/3/fore.txt,23,23,text,Zurück,Geri
+others/dict/3/fore.txt,24,24,text, , 
+others/dict/3/fore.txt,25,25,text,Rangliste,Sıralama
+others/dict/3/fore.txt,26,26,text,Neuer Versuch,Tekrar dene
+others/dict/3/fore.txt,27,27,text,Rekorde,Rekorlar
+others/dict/3/fore.txt,28,28,text,Weiter,Devam et
+others/dict/3/fore.txt,29,,literal,29,29
+others/dict/3/fore.txt,30,30,text,Erfahrungspunkte,XP puanı
+others/dict/3/fore.txt,31,31,text,Punkte erhalten,Kazanılan puan
+others/dict/3/fore.txt,32,32,text,Erfahrung gesamt,Toplam XP
+others/dict/3/fore.txt,33,33,text,,
+others/dict/3/fore.txt,34,34,text,,
+others/dict/3/fore.txt,35,35,text,Freigesch,Açılan Ödüller
+others/dict/3/fore.txt,36,,literal,36,36
+others/dict/3/fore.txt,37,37,text,,
+others/dict/3/fore.txt,38,38,text,,
+others/dict/3/fore.txt,39,39,text,,
+others/dict/3/fore.txt,40,40,text,Beste Rundenzeit,En iyi tur süresi
+others/dict/3/fore.txt,41,41,text,Beste Streckenzeit,En iyi pist süresi
+others/dict/3/fore.txt,42,42,text,GröÝte Stuntzahl im Rennen,Bir yarışta en fazla akrobasi
+others/dict/3/fore.txt,43,43,text,Weitester Sprung,En uzun atlayış
+others/dict/3/fore.txt,44,44,text,Höchste Punktestand im Rennen,Bir yarışta en yüksek puan
+others/dict/3/fore.txt,45,45,text,Pos,SIRA
+others/dict/3/fore.txt,46,46,text,Run,TUR
+others/dict/3/fore.txt,47,47,text,O,.
+others/dict/3/fore.txt,48,48,text,O,.
+others/dict/3/fore.txt,49,49,text,O,.
+others/dict/3/fore.txt,50,50,text,O,.
+others/dict/3/fore.txt,51,51,text,ERF,P
+others/dict/3/fore.txt,52,52,text,kph,km/sa
+others/dict/3/fore.txt,53,53,text,,
+others/dict/3/fore.txt,54,54,text,,
+others/dict/3/fore.txt,55,55,text,FALSCHE RICHTUNG,TERS YÖN!
+others/dict/3/fore.txt,56,56,text,LETZTE RUNDE!,SON TUR!
+others/dict/3/fore.txt,57,57,text,DU HAST GEWONNEN!,KAZANDINIZ!
+others/dict/3/fore.txt,58,58,text,DU HAST VERLOREN!,KAYBETTİNİZ!
+others/dict/3/fore.txt,59,59,text,ZU LANGSAM FÜR DEN STUNT!,AKROBASİ İÇİN ÇOK YAVAŞ!
+others/dict/3/fore.txt,60,60,text,STUNT ZU FRÜH AUSGEFÜHRT!,AKROBASİYE ÇOK ERKEN BAŞLADINIZ!
+others/dict/3/fore.txt,61,61,text,KEIN KONTAKT ZUR RAMPE!,RAMPAYA TEMAS YOK!
+others/dict/3/fore.txt,62,62,text,STUNT NICHT ABGESCHLOSSEN!,AKROBASİ TAMAMLANMADI!
+others/dict/3/fore.txt,63,63,text,ZU LANGE AM BODEN!,YERDE ÇOK UZUN KALDINIZ!
+others/dict/3/fore.txt,64,64,text,,
+others/dict/3/fore.txt,65,65,text,Rundenrekord!,En iyi tur süresi rekoru!
+others/dict/3/fore.txt,66,66,text,Streckenrekord!,En iyi pist süresi rekoru!
+others/dict/3/fore.txt,67,67,text,Zerstörungspunkterekord,En yüksek hasar puanı rekoru!
+others/dict/3/fore.txt,68,68,text,Stuntrekord,En fazla akrobasi rekoru!
+others/dict/3/fore.txt,69,69,text,Sprungweitenrekord!,En uzun atlayış rekoru!
+others/dict/3/fore.txt,70,70,text,Im Rennen,Yarışta
+others/dict/3/fore.txt,71,71,text,2. PLATZ,2. SIRA!
+others/dict/3/fore.txt,72,72,text,3. PLATZ,3. SIRA!
+others/dict/3/fore.txt,73,73,text,,
+others/dict/3/fore.txt,74,74,text,,
+others/dict/3/fore.txt,75,75,text,Kick off!,BAŞLAMA VURUŞU!
+others/dict/3/fore.txt,76,76,text,Start!,BAŞLA!
+others/dict/3/fore.txt,77,77,text,Spieler 1,OYUNCU 1
+others/dict/3/fore.txt,78,78,text,Spieler 2,OYUNCU 2
+others/dict/3/fore.txt,79,79,text,Blaues Team,MAVİ TAKIM
+others/dict/3/fore.txt,80,80,text,Rotes Team,KIRMIZI TAKIM
+others/dict/3/fore.txt,81,81,text,Blaues Team gewinnt!,MAVİ TAKIM KAZANDI!
+others/dict/3/fore.txt,82,82,text,Rotes Team gewinnt!,KIRMIZI TAKIM KAZANDI!
+others/dict/3/fore.txt,83,83,text,Spieler %d gewinnt!,OYUNCU %d KAZANDI!
+others/dict/3/fore.txt,84,84,text,Noch ein Ball,1 TOP KALDI
+others/dict/3/fore.txt,85,85,text,Noch %d Bälle,%d TOP KALDI
+others/dict/3/fore.txt,86,86,text,TOOOR!,GOOOL!
+others/dict/3/fore.txt,87,87,text,Ball unterwegs!,TOP OYUNDA!
+others/dict/3/fore.txt,88,88,text,Spieler 3,OYUNCU 3
+others/dict/3/fore.txt,89,89,text,Spieler 4,OYUNCU 4
+others/dict/3/fore.txt,90,90,text,TORE %d,GOL %d
+others/dict/3/fore.txt,91,91,text,PUNKTE %d,PUAN %d
+others/dict/3/fore.txt,92,92,text,SUDDEN DEATH!,ANİ ÖLÜM!
+others/dict/3/fore.txt,93,93,text,Letzten Test wiederholen,Son testi tekrarla
+others/dict/3/fore.txt,94,94,text,Start,Başlat
+others/dict/3/fore.txt,95,95,text,Bereitmachen,Başlarken
+others/dict/3/fore.txt,96,96,text,Halten Sie die Wii-Fernbedienung in neutraler,Wii kumandasını nötr konumda tutun.
+others/dict/3/fore.txt,97,97,text,Position. Drücken Sie den 2-Knopf um zu,Hızlanmak için 2 düğmesine basın.
+others/dict/3/fore.txt,98,98,text,beschleunigen. Folgen Sie den weiÝen Pfeilen,Beyaz okları takip edin ve
+others/dict/3/fore.txt,99,99,text,und halten Sie die Wii-FB horizontal fest.,Wii kumandasını yatay tutun.
+others/dict/3/fore.txt,100,100,text,,
+others/dict/3/fore.txt,101,101,text,Lenkung,Direksiyon
+others/dict/3/fore.txt,102,102,text,Neigen Sie die Wii-Fernbedienung wie ein ,Wii kumandasını direksiyon gibi
+others/dict/3/fore.txt,103,103,text,"Lenkrad nach links oder rechts, um zu lenken.",sağa veya sola eğin.
+others/dict/3/fore.txt,104,104,text,Folgen Sie den weiÝen Pfeilen auf dem Weg,Beyaz okları takip edin
+others/dict/3/fore.txt,105,105,text,und bleiben Sie innerhalb der Markierung.,ve sınırların dışına çıkmayın.
+others/dict/3/fore.txt,106,106,text,,
+others/dict/3/fore.txt,107,107,text,Slalom,Slalom
+others/dict/3/fore.txt,108,108,text,Neigen Sie die Wii-Fernbedienung wie ein,Wii kumandasını direksiyon gibi
+others/dict/3/fore.txt,109,109,text,"Lenkrad nach links oder rechts, um zu lenken.",sağa veya sola eğin.
+others/dict/3/fore.txt,110,110,text,Fahren Sie den Slalom und weichen Sie den,Sarı ışıklara çarpmadan
+others/dict/3/fore.txt,111,111,text,gelben Lampen aus.,slalom yapın.
+others/dict/3/fore.txt,112,112,text,,
+others/dict/3/fore.txt,113,113,text,Stunts,Akrobasi
+others/dict/3/fore.txt,114,114,text,"Um einen Stunt auszuführen, fahren Sie schnell ",Akrobasi yapmak için rampaya
+others/dict/3/fore.txt,115,115,text,eine Rampe hinauf und drehen Sie die,hızla çıkın ve Wii kumandasını
+others/dict/3/fore.txt,116,116,text,"Wii-Fernbedienung, um einen Stunt auszuführen.",çevirerek akrobasi yapın.
+others/dict/3/fore.txt,117,117,text,Führen Sie zwei Stunts aus.,İki akrobasi yapın.
+others/dict/3/fore.txt,118,118,text,,
+others/dict/3/fore.txt,119,119,text,,
+others/dict/3/fore.txt,120,120,text,,
+others/dict/3/fore.txt,121,121,text,,
+others/dict/3/fore.txt,122,122,text,,
+others/dict/3/fore.txt,123,123,text,,
+others/dict/3/fore.txt,124,124,text,,
+others/dict/3/fore.txt,125,125,text,,
+others/dict/3/fore.txt,126,126,text,,
+others/dict/3/fore.txt,127,127,text,,
+others/dict/3/fore.txt,128,128,text,,
+others/dict/3/fore.txt,129,129,text,,
+others/dict/3/fore.txt,130,130,text,,
+others/dict/3/fore.txt,131,131,text,,
+others/dict/3/fore.txt,132,132,text,,
+others/dict/3/fore.txt,133,133,text,,
+others/dict/3/fore.txt,134,134,text,,
+others/dict/3/fore.txt,135,135,text,,
+others/dict/3/fore.txt,136,136,text,,
+others/dict/3/fore.txt,137,137,text,,
+others/dict/3/fore.txt,138,138,text,,
+others/dict/3/fore.txt,139,139,text,,
+others/dict/3/fore.txt,140,140,text,,
+others/dict/3/fore.txt,141,141,text,,
+others/dict/3/fore.txt,142,142,text,,
+others/dict/3/fore.txt,143,143,text,,
+others/dict/3/fore.txt,144,144,text,,
+others/dict/3/fore.txt,145,145,text,,
+others/dict/3/fore.txt,146,146,text,,
+others/dict/3/fore.txt,147,147,text,,
+others/dict/3/fore.txt,148,148,text,,
+others/dict/3/fore.txt,149,149,text,,
+others/dict/3/fore.txt,150,150,text,,
+others/dict/3/fore.txt,151,151,text,,
+others/dict/3/fore.txt,152,152,text,,
+others/dict/3/fore.txt,153,153,text,,
+others/dict/3/fore.txt,154,154,text,,
+others/dict/3/fore.txt,155,155,text,,
+others/dict/3/fore.txt,156,156,text,,
+others/dict/3/fore.txt,157,157,text,,
+others/dict/3/fore.txt,158,158,text,,
+others/dict/3/fore.txt,159,159,text,,
+others/dict/3/fore.txt,160,160,text,,
+others/dict/3/fore.txt,161,161,text,,
+others/dict/3/fore.txt,162,162,text,,
+others/dict/3/fore.txt,163,163,text,,
+others/dict/3/fore.txt,164,164,text,,
+others/dict/3/fore.txt,165,165,text,,
+others/dict/3/fore.txt,166,166,text,,
+others/dict/3/fore.txt,167,167,text,Einführung beendet!,Eğitim tamamlandı!
+others/dict/3/fore.txt,168,168,text,Nun können Sie an den groÝen Rennen,Artık büyük yarışlara
+others/dict/3/fore.txt,169,169,text,teilnehmen. Sie können hier jederzeit ,katılabilirsiniz. Burada istediğiniz
+others/dict/3/fore.txt,170,170,text,"wieder üben, wenn Sie die Lust dazu packt.",zaman alıştırma yapabilirsiniz.
+others/dict/3/fore.txt,171,171,text,,
+others/dict/3/fore.txt,172,172,text,,
+others/dict/3/fore.txt,173,173,text,GUT GEMACHT!,AFERİN!
+others/dict/3/fore.txt,174,174,text,GESCHEITERT!,BAŞARISIZ!
+others/dict/3/fore.txt,175,175,text,CONFIGURATION,AYARLAR
+others/dict/3/MCDic3.txt,0,0,text,Abbrechen,İptal
+others/dict/3/MCDic3.txt,1,1,text,Sind Sie sicher?,Emin misiniz?
+others/dict/3/MCDic3.txt,2,2,text,Fehlerhafte Datei löschen,Bozuk dosyayı sil
+others/dict/3/MCDic3.txt,3,3,text,Ok,Tamam
+others/dict/3/MCDic3.txt,4,4,text,Wiederholen,Yeniden dene
+others/dict/3/MCDic3.txt,5,5,text,Ohne Speichern fortfahren,Kaydetmeden devam et
+others/dict/3/MCDic3.txt,6,6,text,Zurück zum Wii-Menü,Wii Menüsüne dön
+others/dict/3/MCDic3.txt,7,7,text,Nein,HAYIR
+others/dict/3/MCDic3.txt,8,8,text,Ja,EVET
+others/dict/3/MCDic3.txt,9,9,text,Der Speicher der Wii-Konsole ist belegt. Bitte,Wii konsolunun belleği dolu.
+others/dict/3/MCDic3.txt,10,10,text,"rufe den Datenverwaltungsbildschirm auf, um Dateien",Veri Yönetimi ekranını açın;
+others/dict/3/MCDic3.txt,11,11,text,auf eine SD Card zu verschieben oder überflüssige ,dosyaları SD karta taşıyın veya gereksiz
+others/dict/3/MCDic3.txt,12,12,text,Dateien zu löschen und so 1 freie Blöcke zu schaffen.,dosyaları silerek 1 blok boşaltın.
+others/dict/3/MCDic3.txt,13,13,text,,
+others/dict/3/MCDic3.txt,14,14,text,Die Datei ist fehlerhaft und kann daher,Veriler bozuk olduğundan
+others/dict/3/MCDic3.txt,15,15,text,nicht verwendet werden,dosya kullanılamıyor.
+others/dict/3/MCDic3.txt,16,16,text,,
+others/dict/3/MCDic3.txt,17,17,text,,
+others/dict/3/MCDic3.txt,18,18,text,Der Speicher der Wii-Konsole ist beschädigt.,Wii sistem belleği hasar gördü.
+others/dict/3/MCDic3.txt,19,19,text,"Bitte lies die Wii-Bedienungsanleitung, ",Daha fazla bilgi için Wii
+others/dict/3/MCDic3.txt,20,20,text,um weitere Informationen zu erhalten.,Kullanım Kılavuzuna bakın.
+others/dict/3/MCDic3.txt,21,21,text,,
+others/dict/3/MCDic3.txt,22,22,text,Zugriff auf Wii-Konsole Speicher nicht möglich.,Wii sistem belleğine erişilemedi.
+others/dict/3/MCDic3.txt,23,23,text,,
+others/dict/3/MCDic3.txt,24,24,text,,
+others/dict/3/MCDic3.txt,25,25,text,,
+others/dict/3/MCDic3.txt,26,26,text,Die beschädigte Monster 4x4: Welt Runde Datei ,Bozuk Monster 4x4: World Circuit dosyası
+others/dict/3/MCDic3.txt,27,27,text,wurde gelöscht. Möchten Sie sie nochmals speichern?,silindi. Yeniden kaydetmek ister misiniz?
+others/dict/3/MCDic3.txt,28,28,text,,
+others/dict/3/MCDic3.txt,29,29,text,,
+others/dict/3/MCDic3.txt,30,30,text,Es können keine weiteren Dateien im Speicher der,Wii konsolunun belleğine daha fazla
+others/dict/3/MCDic3.txt,31,31,text,Wii-Konsole gespeichert werden. Bitte rufe den,dosya kaydedilemiyor. Veri Yönetimi
+others/dict/3/MCDic3.txt,32,32,text,"Datenverwaltungsbildschirm auf, um Dateien auf eine",ekranını açıp dosyaları SD karta taşıyın
+others/dict/3/MCDic3.txt,33,33,text,SD Card zu verschieben oder überflüssige Dateien zu löschen.,veya gereksiz dosyaları silin.
+others/dict/3/MCDic3.txt,34,34,text,Ohne Laden fortfahren,Yüklemeden devam et
+others/dict/3/MCDic3.txt,35,35,text,,
+others/dict/3/MCDic3.txt,36,36,text,Der Speicher der Wii-Konsole ist belegt.,Wii sistem belleğinde boş alan kalmadı.
+others/dict/3/MCDic3.txt,37,37,text,"Bitte lies die Wii-Bedienungsanleitung,",Daha fazla bilgi için Wii
+others/dict/3/MCDic3.txt,38,38,text,um weitere Informationen zu erhalten.,Kullanım Kılavuzuna bakın.
+others/dict/3/MCDic3.txt,39,39,text,,
+others/dict/3/MCDic3.txt,40,40,text,Es können keine weiteren Dateien im Speicher,Wii konsolunun belleğine daha fazla
+others/dict/3/MCDic3.txt,41,41,text,der Wii-Konsole gespeichert werden. Bitte,dosya kaydedilemiyor. Daha fazla
+others/dict/3/MCDic3.txt,42,42,text,"lies die Wii-Bedienungsanleitung, um",bilgi için Wii Kullanım Kılavuzuna
+others/dict/3/MCDic3.txt,43,43,text,weitere Informationen zu erhalten.,bakın.
+others/dict/3/MCDic3.txt,44,44,text,,
+others/dict/3/menu.txt,0,0,text,Bewegen,Taşı
+others/dict/3/menu.txt,1,1,text,Einst,Ayarla
+others/dict/3/menu.txt,2,2,text,Bestätigen,Onayla
+others/dict/3/menu.txt,3,3,text,Zurück,Geri
+others/dict/3/menu.txt,4,4,text,Drücken Sie den Plus-Knopf um zu starten.,Başlamak için artı düğmesine basın
+others/dict/3/menu.txt,5,5,text,Hauptmenü,Ana Menü
+others/dict/3/menu.txt,6,6,text,Welt-Rennen,Dünya Turu
+others/dict/3/menu.txt,7,7,text,Rennen,Hızlı Yarış
+others/dict/3/menu.txt,8,8,text,Multiplayer,Çok Oyunculu
+others/dict/3/menu.txt,9,9,text,Rekorde,Rekorlar
+others/dict/3/menu.txt,10,10,text,Werkst.,Garaj
+others/dict/3/menu.txt,11,11,text,Optionen,Seçenekler
+others/dict/3/menu.txt,12,12,text,Profil,Oyuncu Profili
+others/dict/3/menu.txt,13,13,text,Mitwirkende,Yapımcılar
+others/dict/3/menu.txt,14,14,text,Einer Monster-,Monster Ligi'ne katılmak
+others/dict/3/menu.txt,15,15,text,League beitreten?,ister misiniz?
+others/dict/3/menu.txt,16,16,text,Ja,Evet
+others/dict/3/menu.txt,17,17,text,Nein,Hayır
+others/dict/3/menu.txt,18,18,text,Woche,Hafta
+others/dict/3/menu.txt,19,19,text,Weiter,Devam et
+others/dict/3/menu.txt,20,20,text,Neustart,Yeniden başlat
+others/dict/3/menu.txt,21,21,text,Abbruch,İptal
+others/dict/3/menu.txt,22,22,text,"Sicher, dass Sie",Yeniden başlatmak
+others/dict/3/menu.txt,23,23,text,neu starten möchten?,istediğinizden emin misiniz?
+others/dict/3/menu.txt,24,24,text,Rennen,Yarış
+others/dict/3/menu.txt,25,25,text,Minispiele,Mini Oyunlar
+others/dict/3/menu.txt,26,26,text,,
+others/dict/3/menu.txt,27,27,text,,
+others/dict/3/menu.txt,28,28,text,Sound,Ses
+others/dict/3/menu.txt,29,29,text,Steuerung,Kontroller
+others/dict/3/menu.txt,30,30,text,,
+others/dict/3/menu.txt,31,31,text,,
+others/dict/3/menu.txt,32,32,text,,
+others/dict/3/menu.txt,33,33,text,,
+others/dict/3/menu.txt,34,34,text,Speichern,Kaydet
+others/dict/3/menu.txt,35,35,text,Laden,Yükle
+others/dict/3/menu.txt,36,36,text,Gesamte Rennsaison mit verschiedenen Wettkämpfen,Farklı mücadelelerle dolu tam bir yarış sezonu
+others/dict/3/menu.txt,37,37,text,Testen Sie Ihre Fähigkeiten in Einzelspieler-Wettkämpfen,Tek oyunculu yarışlarda becerilerinizi sınayın
+others/dict/3/menu.txt,38,38,text,Fordern Sie Ihre Freunde in Minispielen und Rennen heraus,Mini oyunlar ve yarışlarda arkadaşlarınıza meydan okuyun
+others/dict/3/menu.txt,39,39,text,Betrachten Sie Ihre Spielrekorde,Oyun rekorlarınızı görüntüleyin
+others/dict/3/menu.txt,40,40,text,Richten Sie Ihr Fahrzeug her,Araçlarınızı özelleştirin
+others/dict/3/menu.txt,41,41,text,Optimieren Sie die Spieleinstellungen,Oyun ayarlarını değiştirin
+others/dict/3/menu.txt,42,42,text,"Erstellen, Laden und Speichern der Profile","Oyuncu profili oluşturun, yükleyin veya kaydedin"
+others/dict/3/menu.txt,43,43,text,Mitwirkende,Yapımcılar
+others/dict/3/menu.txt,44,44,text,Multiplayer-Spiel auf geteiltem Bildschirm,Bölünmüş ekranda çok oyunculu yarış
+others/dict/3/menu.txt,45,45,text,Versuchen Sie Ihre Freunde in diesen Minispielen zu schlagen,Mini oyunlarda arkadaşlarınızı yenmeye çalışın
+others/dict/3/menu.txt,46,46,text,Wählen Sie die Anzahl der Mitspieler,Oyuncu sayısını seçin
+others/dict/3/menu.txt,47,47,text,,
+others/dict/3/menu.txt,48,48,text,Verändern Sie die Sound-Einstellungen des Spiels,Oyunun ses ayarlarını değiştirin
+others/dict/3/menu.txt,49,49,text,Verändern Sie die Steuerungs-Einstellungen,Kontrol ayarlarını değiştirin
+others/dict/3/menu.txt,50,50,text,,
+others/dict/3/menu.txt,51,51,text,,
+others/dict/3/menu.txt,52,52,text,,
+others/dict/3/menu.txt,53,53,text,,
+others/dict/3/menu.txt,54,54,text,Fahrzeug wählen,Araç seçin
+others/dict/3/menu.txt,55,55,text,Tempo,Hız
+others/dict/3/menu.txt,56,56,text,Handling,Yol Tutuşu
+others/dict/3/menu.txt,57,57,text,Schild,Zırh
+others/dict/3/menu.txt,58,58,text,Zerstörung,Hasar
+others/dict/3/menu.txt,59,59,text,Stunt,Akrobasi
+others/dict/3/menu.txt,60,60,text,Nitro,Nitro
+others/dict/3/menu.txt,61,61,text,Los!,Başla!
+others/dict/3/menu.txt,62,62,text,Farben,Renkler
+others/dict/3/menu.txt,63,63,text,Aufkleber,Çıkartmalar
+others/dict/3/menu.txt,64,64,text,Upgrades,Geliştirmeler
+others/dict/3/menu.txt,65,65,text,Primär,Birincil
+others/dict/3/menu.txt,66,66,text,Sekundär,İkincil
+others/dict/3/menu.txt,67,67,text,Felgen,Jantlar
+others/dict/3/menu.txt,68,68,text,Front,Ön
+others/dict/3/menu.txt,69,69,text,Seite Front,Ön Yan
+others/dict/3/menu.txt,70,70,text,Seite Heck,Arka Yan
+others/dict/3/menu.txt,71,71,text,Heck,Arka
+others/dict/3/menu.txt,72,72,text,,
+others/dict/3/menu.txt,73,73,text,,
+others/dict/3/menu.txt,74,74,text,,
+others/dict/3/menu.txt,75,75,text,,
+others/dict/3/menu.txt,76,76,text,,
+others/dict/3/menu.txt,77,77,text,,
+others/dict/3/menu.txt,78,78,text,Wählen Sie Ihr Fahrzeug,Aracınızı seçin
+others/dict/3/menu.txt,79,79,text,Fortsetzen,Devam et
+others/dict/3/menu.txt,80,80,text,Ändern Sie die Farbe des Fahrzeugs,Aracınızın rengini değiştirin
+others/dict/3/menu.txt,81,81,text,Platzieren oder Wechseln der Aufkleber auf dem Fahrzeug,Aracınıza çıkartma ekleyin veya değiştirin
+others/dict/3/menu.txt,82,82,text,Upgrade-Punkte auf das Fahrzeug geben,Geliştirme puanlarını aracınıza dağıtın
+others/dict/3/menu.txt,83,83,text,Strecke wählen,Pist Seç
+others/dict/3/menu.txt,84,84,text,Normal,Normal
+others/dict/3/menu.txt,85,85,text,,
+others/dict/3/menu.txt,86,86,text,Rückwärts,Ters Yön
+others/dict/3/menu.txt,87,87,text,,
+others/dict/3/menu.txt,88,88,text,,
+others/dict/3/menu.txt,89,89,text,Rundenzahl:,Tur sayısı:
+others/dict/3/menu.txt,90,90,text,Anzahl der Gegner:,Rakip sayısı:
+others/dict/3/menu.txt,91,91,text,Zeitplan,Yarış Takvimi
+others/dict/3/menu.txt,92,92,text,Rangliste,Sıralama
+others/dict/3/menu.txt,93,93,text,,
+others/dict/3/menu.txt,94,94,text,Profilverw.,Profilleri Yönet
+others/dict/3/menu.txt,95,95,text,Zum nächsten Wettkampf,Bir sonraki yarışa geçin
+others/dict/3/menu.txt,96,96,text,Bereiten Sie Ihr Fahrzeug vor,Aracınızı özelleştirin
+others/dict/3/menu.txt,97,97,text,Betrachten Sie Ihr Abschneiden im Wettkampf,Performansınızı rakiplerle karşılaştırın
+others/dict/3/menu.txt,98,98,text,Betrachten Sie die Spielrekorde,Oyun rekorlarınızı görüntüleyin
+others/dict/3/menu.txt,99,99,text,Laden und Speichern von Profilen,Oyuncu profillerini yükleyin ve kaydedin
+others/dict/3/menu.txt,100,100,text,,
+others/dict/3/menu.txt,101,101,text,,
+others/dict/3/menu.txt,102,102,text,,
+others/dict/3/menu.txt,103,103,text,,
+others/dict/3/menu.txt,104,104,text,Allgemein,Genel
+others/dict/3/menu.txt,105,105,text,Beste Rundenzeit,En iyi tur süresi
+others/dict/3/menu.txt,106,106,text,Beste Streckenzeit,En iyi pist süresi
+others/dict/3/menu.txt,107,107,text,Höchste Anzahl Stunts/Rennen,Bir yarışta en fazla akrobasi
+others/dict/3/menu.txt,108,108,text,Weitester Sprung,En uzun atlayış
+others/dict/3/menu.txt,109,109,text,Höchste Punktestand/Rennen,Bir yarışta en yüksek puan
+others/dict/3/menu.txt,110,110,text,Nicht angeschlossen,Bağlı değil
+others/dict/3/menu.txt,111,111,text,,
+others/dict/3/menu.txt,112,112,text,Spieler,Oyuncu
+others/dict/3/menu.txt,113,113,text,,
+others/dict/3/menu.txt,114,114,text,,
+others/dict/3/menu.txt,115,115,text,Rumble,Titreşim
+others/dict/3/menu.txt,116,116,text,,
+others/dict/3/menu.txt,117,117,text,Bereit,Hazır
+others/dict/3/menu.txt,118,118,text,EIN,AÇIK
+others/dict/3/menu.txt,119,119,text,AUS,KAPALI
+others/dict/3/menu.txt,120,120,text,Schlacht,Çarpışma
+others/dict/3/menu.txt,121,121,text,,
+others/dict/3/menu.txt,122,122,text,,
+others/dict/3/menu.txt,123,123,text,FuÝball,Futbol
+others/dict/3/menu.txt,124,124,text,,
+others/dict/3/menu.txt,125,125,text,Autoball,Araç Topu
+others/dict/3/menu.txt,126,126,text,Besiegen Sie Ihre Gegner in der Schlacht,Çarpışmada rakiplerinizi yenin
+others/dict/3/menu.txt,127,127,text,Besiegen Sie Ihre Freunde im FuÝballstadion,Futbol sahasında arkadaşlarınızı yenin
+others/dict/3/menu.txt,128,128,text,,
+others/dict/3/menu.txt,129,129,text,Halten Sie alle Bälle von Ihrer Hälfte fern,Tüm topları kendi sahanızdan uzak tutun
+others/dict/3/menu.txt,130,130,text,,
+others/dict/3/menu.txt,131,131,text,,
+others/dict/3/menu.txt,132,132,text,Team wählen,Takım Seç
+others/dict/3/menu.txt,133,133,text,Team,Takım
+others/dict/3/menu.txt,134,134,text,Profile,Profiller
+others/dict/3/menu.txt,135,135,text,Neu,Yeni
+others/dict/3/menu.txt,136,136,text,leer,boş
+others/dict/3/menu.txt,137,137,text,Sound-Optionen,Ses Ayarları
+others/dict/3/menu.txt,138,138,text,Ausgabe,Çıkış
+others/dict/3/menu.txt,139,139,text,Soundeffekte,Ses Efektleri
+others/dict/3/menu.txt,140,140,text,Musik,Müzik
+others/dict/3/menu.txt,141,141,text,,
+others/dict/3/menu.txt,142,142,text,Soundausgabe wählen,Ses çıkışını seçin
+others/dict/3/menu.txt,143,143,text,Lautstärke der Soundeffekte einstellen,Ses efektlerinin düzeyini ayarlayın
+others/dict/3/menu.txt,144,144,text,Lautstärke der Musik einstellen,Müzik sesini ayarlayın
+others/dict/3/menu.txt,145,145,text,,
+others/dict/3/menu.txt,146,146,text,Mono,Mono
+others/dict/3/menu.txt,147,147,text,Stereo,Stereo
+others/dict/3/menu.txt,148,148,text,Dolby(r) Pro Logic(r) II,Dolby(r) Pro Logic(r) II
+others/dict/3/menu.txt,149,149,text,,
+others/dict/3/menu.txt,150,150,text,,
+others/dict/3/menu.txt,151,151,text,Lautstärke,Ses Düzeyi
+others/dict/3/menu.txt,152,152,text,,
+others/dict/3/menu.txt,153,153,text,,
+others/dict/3/menu.txt,154,154,text,Beschleunigen,Hızlan
+others/dict/3/menu.txt,155,155,text,Bremsen/Rückwärts,Fren / Geri
+others/dict/3/menu.txt,156,156,text,,
+others/dict/3/menu.txt,157,157,text,Rückspiegel,Arka Görüş
+others/dict/3/menu.txt,158,158,text,,
+others/dict/3/menu.txt,159,159,text,,
+others/dict/3/menu.txt,160,160,text,Hupe,Korna
+others/dict/3/menu.txt,161,161,text,,
+others/dict/3/menu.txt,162,162,text,,
+others/dict/3/menu.txt,163,163,text,,
+others/dict/3/menu.txt,164,164,text,Handbremse,El freni
+others/dict/3/menu.txt,165,165,text,Zurück zum Hauptmenü,Ana menüye dön
+others/dict/3/menu.txt,166,166,text,Geschädigte Daten,BOZUK VERİ
+others/dict/3/menu.txt,167,167,text,Wenn Sie dieses gespeicherte Spiel ,Bu kayıtlı oyunun
+others/dict/3/menu.txt,168,168,text,"überschreiben, werden Sie alle Daten",üzerine yazarsanız tüm verileriniz
+others/dict/3/menu.txt,169,169,text,verlieren.,silinir.
+others/dict/3/menu.txt,170,170,text,Möchten Sie wirklich fortfahren?,Devam etmek istediğinizden emin misiniz?
+others/dict/3/menu.txt,171,171,text,Alle geschädigten Daten werden gelöscht,Tüm bozuk veriler silinecek
+others/dict/3/menu.txt,172,172,text,und ein neues Profil wird erstellt.,ve yeni bir boş profil oluşturulacak.
+others/dict/3/menu.txt,173,173,text,Möchten Sie wirklich fortfahren?,Devam etmek istediğinizden emin misiniz?
+others/dict/3/menu.txt,174,174,text,,
+others/dict/3/menu.txt,175,175,text,Das von Ihnen gewählte Profil wird durch ,Seçtiğiniz profilin yerine
+others/dict/3/menu.txt,176,176,text,ein neues Profil ersetzt.,yeni bir boş profil oluşturulacak.
+others/dict/3/menu.txt,177,177,text,Möchten Sie wirklich fortfahren?,Devam etmek istediğinizden emin misiniz?
+others/dict/3/menu.txt,178,178,text,,
+others/dict/3/menu.txt,179,179,text,Es sind keine Daten vorhanden.,Veri yok.
+others/dict/3/menu.txt,180,180,text,,
+others/dict/3/menu.txt,181,181,text,,
+others/dict/3/menu.txt,182,182,text,,
+others/dict/3/menu.txt,183,183,text,OK,Tamam
+others/dict/3/menu.txt,184,184,text,Alle geschädigten Daten werden gelöscht,Tüm bozuk veriler silinecek
+others/dict/3/menu.txt,185,185,text,und Ihr bestehendes Profil wird gespeichert.,ve mevcut profil kaydedilecek.
+others/dict/3/menu.txt,186,186,text,Möcten Sie wirklich fortfahren?,Devam etmek istediğinizden emin misiniz?
+others/dict/3/menu.txt,187,187,text,,
+others/dict/3/menu.txt,188,188,text,Das Profil ist schon vorhanden.,Bu profil zaten mevcut.
+others/dict/3/menu.txt,189,189,text,"Wenn Sie dieses Profil überschreiben,",Bu profilin üzerine yazarsanız
+others/dict/3/menu.txt,190,190,text,werden Sie alle Daten verlieren.,önceki ilerlemeniz silinecek.
+others/dict/3/menu.txt,191,191,text,Sind Sie sicher?,Emin misiniz?
+others/dict/3/menu.txt,192,192,text,,
+others/dict/3/menu.txt,193,193,text,,
+others/dict/3/menu.txt,194,194,text,"Sicher, dass Sie",Aracınızı
+others/dict/3/menu.txt,195,195,text,das Auto up-,geliştirmek istediğinizden
+others/dict/3/menu.txt,196,196,text,graden möchten?,emin misiniz?
+others/dict/3/menu.txt,197,197,text,Möchten Sie,İptal etmek
+others/dict/3/menu.txt,198,198,text,abbrechen?,ister misiniz?
+others/dict/3/menu.txt,199,199,text,Blaues Team,Mavi Takım
+others/dict/3/menu.txt,200,200,text,Rotes Team,Kırmızı Takım
+others/dict/3/menu.txt,201,201,text,N. verfügbar,Kullanılamıyor
+others/dict/3/menu.txt,202,202,text,Kein Splr.,Oyuncu yok
+others/dict/3/menu.txt,203,203,text,,
+others/dict/3/menu.txt,204,204,text,BeringstraÝe,Bering Boğazı
+others/dict/3/menu.txt,205,205,text,Moskau,Moskova
+others/dict/3/menu.txt,206,206,text,Barcelona,Barselona
+others/dict/3/menu.txt,207,207,text,Athen,Atina
+others/dict/3/menu.txt,208,208,text,Mount Rushmore,Rushmore Dağı
+others/dict/3/menu.txt,209,209,text,Monument Valley,Monument Valley
+others/dict/3/menu.txt,210,210,text,San Fancisco,San Francisco
+others/dict/3/menu.txt,211,211,text,Sidney,Sidney
+others/dict/3/menu.txt,212,212,text,Theben,Teb
+others/dict/3/menu.txt,213,213,text,Gizeh,Gize
+others/dict/3/menu.txt,214,214,text,,
+others/dict/3/menu.txt,215,215,text,,
+others/dict/3/menu.txt,216,216,text,,
+others/dict/3/menu.txt,217,217,text,,
+others/dict/3/menu.txt,218,218,text,,
+others/dict/3/menu.txt,219,219,text,,
+others/dict/3/menu.txt,220,220,text,,
+others/dict/3/menu.txt,221,221,text,,
+others/dict/3/menu.txt,222,222,text,,
+others/dict/3/menu.txt,223,223,text,,
+others/dict/3/menu.txt,224,224,text,,
+others/dict/3/menu.txt,225,225,text,,
+others/dict/3/menu.txt,226,226,text,,
+others/dict/3/menu.txt,227,227,text,,
+others/dict/3/menu.txt,228,228,text,,
+others/dict/3/menu.txt,229,229,text,,
+others/dict/3/menu.txt,230,230,text,,
+others/dict/3/menu.txt,231,231,text,,
+others/dict/3/menu.txt,232,232,text,,
+others/dict/3/menu.txt,233,233,text,,
+others/dict/3/menu.txt,234,234,text,,
+others/dict/3/menu.txt,235,235,text,,
+others/dict/3/menu.txt,236,236,text,,
+others/dict/3/menu.txt,237,237,text,,
+others/dict/3/menu.txt,238,238,text,Welt-Rennen beendet,Dünya Turu Tamamlandı
+others/dict/3/menu.txt,239,239,text,Glückwunsch!,Tebrikler!
+others/dict/3/menu.txt,240,240,text,Sie haben das Finale des,Dünya Turu'nun son
+others/dict/3/menu.txt,241,241,text,Wettkampf gewonnen.,mücadelesini kazandınız.
+others/dict/3/menu.txt,242,242,text,Es muss mindestens ein,Her takımda en az
+others/dict/3/menu.txt,243,243,text,Spieler pro Team sein.,bir oyuncu olmalı.
+others/dict/3/menu.txt,244,244,text,Weiter mit,Basın:
+others/dict/3/menu.txt,245,245,text,×,×
+others/dict/3/menu.txt,246,246,text,.,devam etmek için.
+others/dict/3/menu.txt,247,247,text,Fest,BÜYÜK HARF
+others/dict/3/menu.txt,248,248,text,Umsch,SHIFT
+others/dict/3/menu.txt,249,249,text,<-,<-
+others/dict/3/menu.txt,250,250,text,LEERT.,BOŞLUK
+others/dict/3/menu.txt,251,251,text,Sie sind,Bitirdiniz
+others/dict/3/menu.txt,252,252,text,Viel Glück nächstes Mal!,Bir dahaki sefere bol şans!
+others/dict/3/menu.txt,253,253,text,.,.
+others/dict/3/menu.txt,254,254,text,.,.
+others/dict/3/menu.txt,255,255,text,.,.
+others/dict/3/menu.txt,256,256,text,.,.
+others/dict/3/menu.txt,257,257,text,"Drücken Sie das Steuerkreuz links oder rechts, um Upgrade-Punkte zuzuweisen",Geliştirme puanı dağıtmak için yön tuşunun soluna veya sağına basın
+others/dict/3/menu.txt,258,258,text,"Wenn Sie den Spielstand laden,",Bu kayıtlı oyunu yüklerseniz
+others/dict/3/menu.txt,259,259,text,verlieren Sie den Fortschritt.,önceki tüm ilerlemeniz silinir.
+others/dict/3/menu.txt,260,260,text,Möchten Sie wirklich fortfahren?,Devam etmek istediğinizden emin misiniz?
+others/dict/3/menu.txt,261,261,text,Welt-Rennen-Wettkampfs gewonnen,Dünya Turu mücadelesini kazandınız!
+others/dict/3/menu.txt,262,262,text,Sie haben das WELT-,DÜNYA TURU'nu
+others/dict/3/menu.txt,263,263,text,RENNEN als,bitirdiniz:
+others/dict/3/menu.txt,264,264,text, beendet.,. sırada.
+others/dict/3/menu.txt,265,265,text,Versuchen Sie Ihr Ab-,Sıralamanızı yükseltmek için
+others/dict/3/menu.txt,266,266,text,schneiden zu verbessern,tekrar deneyin.
+others/dict/3/menu.txt,267,267,text,Machen Sie sich mit den Eigenheiten des Fahrzeugs vertraut,Aracınızın hareketlerini ve yeteneklerini öğrenin
+others/dict/3/menu.txt,268,268,text,Lenkung,Direksiyon
+others/dict/3/menu.txt,269,269,text,TMP: Just to remember A button is - × - and B button is - Ø -,TMP: Just to remember A button is - × - and B button is - Ø -
+others/dict/4/fore.txt,0,0,text,No,Hayır
+others/dict/4/fore.txt,1,1,text,Sì,Evet
+others/dict/4/fore.txt,2,2,text,PAUSA,DURAKLATILDI
+others/dict/4/fore.txt,3,3,text,Sei sicuro,Emin misiniz?
+others/dict/4/fore.txt,4,4,text,di voler uscire?,Çıkmak istiyor musunuz?
+others/dict/4/fore.txt,5,5,text,di voler ricominciare?,Yeniden başlatmak istiyor musunuz?
+others/dict/4/fore.txt,6,6,text,I progressi andranno persi.,İlerlemeniz silinecek.
+others/dict/4/fore.txt,7,7,text,CONTINUA,DEVAM ET
+others/dict/4/fore.txt,8,8,text,AUDIO,SES
+others/dict/4/fore.txt,9,9,text,RUMBLE: SÌ,TİTREŞİM: AÇIK
+others/dict/4/fore.txt,10,10,text,RUMBLE: NO,TİTREŞİM: KAPALI
+others/dict/4/fore.txt,11,11,text,RICOMINCIA,YENİDEN BAŞLAT
+others/dict/4/fore.txt,12,12,text,ABBANDONA GARA ,YARIŞTAN ÇIK
+others/dict/4/fore.txt,13,13,text,Seleziona,Seç
+others/dict/4/fore.txt,14,14,text,EFFETTI,EFEKTLER
+others/dict/4/fore.txt,15,15,text,MUSICA,MÜZİK
+others/dict/4/fore.txt,16,16,text,SÌ,AÇIK
+others/dict/4/fore.txt,17,17,text,NO,KAPALI
+others/dict/4/fore.txt,18,18,text,Annulla,İptal
+others/dict/4/fore.txt,19,19,text,Conferma,Onayla
+others/dict/4/fore.txt,20,20,text,Replay,Tekrar İzle
+others/dict/4/fore.txt,21,21,text,Muovi,Taşı
+others/dict/4/fore.txt,22,22,text,Accetta,Onayla
+others/dict/4/fore.txt,23,23,text,Indietro,Geri
+others/dict/4/fore.txt,24,24,text, , 
+others/dict/4/fore.txt,25,25,text,Classifica,Sıralama
+others/dict/4/fore.txt,26,26,text,Riprova,Tekrar dene
+others/dict/4/fore.txt,27,27,text,Record,Rekorlar
+others/dict/4/fore.txt,28,28,text,Continua,Devam et
+others/dict/4/fore.txt,29,,literal,29,29
+others/dict/4/fore.txt,30,30,text,Punti XP,XP puanı
+others/dict/4/fore.txt,31,31,text,Punti ottenuti,Kazanılan puan
+others/dict/4/fore.txt,32,32,text,Totale XP,Toplam XP
+others/dict/4/fore.txt,33,33,text,,
+others/dict/4/fore.txt,34,34,text,,
+others/dict/4/fore.txt,35,35,text,Sblocca,Açılan Ödüller
+others/dict/4/fore.txt,36,,literal,36,36
+others/dict/4/fore.txt,37,37,text,,
+others/dict/4/fore.txt,38,38,text,,
+others/dict/4/fore.txt,39,39,text,,
+others/dict/4/fore.txt,40,40,text,Miglior tempo sul giro,En iyi tur süresi
+others/dict/4/fore.txt,41,41,text,Miglior tempo della pista ,En iyi pist süresi
+others/dict/4/fore.txt,42,42,text,Numero di acrobazie in gara,Bir yarışta en fazla akrobasi
+others/dict/4/fore.txt,43,43,text,Salto più lungo,En uzun atlayış
+others/dict/4/fore.txt,44,44,text,Punteggio più alto in gara,Bir yarışta en yüksek puan
+others/dict/4/fore.txt,45,45,text,Pos,SIRA
+others/dict/4/fore.txt,46,46,text,Giro,TUR
+others/dict/4/fore.txt,47,47,text,O,.
+others/dict/4/fore.txt,48,48,text,O,.
+others/dict/4/fore.txt,49,49,text,O,.
+others/dict/4/fore.txt,50,50,text,O,.
+others/dict/4/fore.txt,51,51,text,PE,P
+others/dict/4/fore.txt,52,52,text,kph,km/sa
+others/dict/4/fore.txt,53,53,text,,
+others/dict/4/fore.txt,54,54,text,,
+others/dict/4/fore.txt,55,55,text,DIREZIONE SBAGLIATA!,TERS YÖN!
+others/dict/4/fore.txt,56,56,text,ULTIMO GIRO!,SON TUR!
+others/dict/4/fore.txt,57,57,text,HAI VINTO!,KAZANDINIZ!
+others/dict/4/fore.txt,58,58,text,HAI PERSO!,KAYBETTİNİZ!
+others/dict/4/fore.txt,59,59,text,TROPPO LENTO!,ÇOK YAVAŞ!
+others/dict/4/fore.txt,60,60,text,TROPPO PRESTO!,ÇOK ERKEN!
+others/dict/4/fore.txt,61,61,text,RAMPA MANCATA!,RAMPAYA TEMAS YOK!
+others/dict/4/fore.txt,62,62,text,ACROBAZIA NON RIUSCITA!,AKROBASİ TAMAMLANMADI!
+others/dict/4/fore.txt,63,63,text,TROPPO TEMPO AL SUOLO!,YERDE ÇOK UZUN KALDINIZ!
+others/dict/4/fore.txt,64,64,text,,
+others/dict/4/fore.txt,65,65,text,Nuovo miglior tempo del giro!,En iyi tur süresi rekoru!
+others/dict/4/fore.txt,66,66,text,Nuovo miglior tempo della pista!,En iyi pist süresi rekoru!
+others/dict/4/fore.txt,67,67,text,Nuovo miglior punteggio di distruzione!,En yüksek hasar puanı rekoru!
+others/dict/4/fore.txt,68,68,text,Nuovo maggior numero di acrobazie!,En fazla akrobasi rekoru!
+others/dict/4/fore.txt,69,69,text,Nuovo salto più lungo!,En uzun atlayış rekoru!
+others/dict/4/fore.txt,70,70,text,In gara,Yarışta
+others/dict/4/fore.txt,71,71,text,SECONDO POSTO!,2. SIRA!
+others/dict/4/fore.txt,72,72,text,TERZO POSTO!,3. SIRA!
+others/dict/4/fore.txt,73,73,text,,
+others/dict/4/fore.txt,74,74,text,,
+others/dict/4/fore.txt,75,75,text,Calcio d'inizio,BAŞLAMA VURUŞU!
+others/dict/4/fore.txt,76,76,text,Via!,BAŞLA!
+others/dict/4/fore.txt,77,77,text,Giocatore 1,OYUNCU 1
+others/dict/4/fore.txt,78,78,text,Giocatore 2,OYUNCU 2
+others/dict/4/fore.txt,79,79,text,Squadra blu,MAVİ TAKIM
+others/dict/4/fore.txt,80,80,text,Squadra rossa,KIRMIZI TAKIM
+others/dict/4/fore.txt,81,81,text,Vince la squadra blu,MAVİ TAKIM KAZANDI!
+others/dict/4/fore.txt,82,82,text,Vince la squadra rossa,KIRMIZI TAKIM KAZANDI!
+others/dict/4/fore.txt,83,83,text,Vince il giocatore %d!,OYUNCU %d KAZANDI!
+others/dict/4/fore.txt,84,84,text,1 palla rimasta,1 TOP KALDI
+others/dict/4/fore.txt,85,85,text,%d palle rimaste,%d TOP KALDI
+others/dict/4/fore.txt,86,86,text,GOOOOAL!,GOOOL!
+others/dict/4/fore.txt,87,87,text,Palla al centro,TOP ORTADA!
+others/dict/4/fore.txt,88,88,text,Giocatore 3,OYUNCU 3
+others/dict/4/fore.txt,89,89,text,Giocatore 4,OYUNCU 4
+others/dict/4/fore.txt,90,90,text,GOAL %d,GOL %d
+others/dict/4/fore.txt,91,91,text,PUNTI %d,PUAN %d
+others/dict/4/fore.txt,92,92,text,SPAREGGIO!,BERABERLİĞİ BOZUN!
+others/dict/4/fore.txt,93,93,text,Ripeti ultimo,Son testi tekrarla
+others/dict/4/fore.txt,94,94,text,Inizia,Başlat
+others/dict/4/fore.txt,95,95,text,Preparazione,Başlarken
+others/dict/4/fore.txt,96,96,text,Tieni il telecomando Wii in posizione,Wii kumandasını nötr konumda tutun
+others/dict/4/fore.txt,97,97,text,neutrale e premi il pulsante 2 per accellerare.,ve hızlanmak için 2 düğmesine basın.
+others/dict/4/fore.txt,98,98,text,Segui le frecce bianche.,Beyaz okları takip edin.
+others/dict/4/fore.txt,99,99,text,,
+others/dict/4/fore.txt,100,100,text,,
+others/dict/4/fore.txt,101,101,text,Sterzo,Direksiyon
+others/dict/4/fore.txt,102,102,text,Inclina il telecomando Wii come un volante.,Wii kumandasını direksiyon gibi eğin.
+others/dict/4/fore.txt,103,103,text,Segui le frecce bianche e cerca di non,Beyaz okları takip edin ve
+others/dict/4/fore.txt,104,104,text,uscire di strada.,yoldan çıkmamaya çalışın.
+others/dict/4/fore.txt,105,105,text,,
+others/dict/4/fore.txt,106,106,text,,
+others/dict/4/fore.txt,107,107,text,Slalom,Slalom
+others/dict/4/fore.txt,108,108,text,Inclina il telecomando Wii come un volante.,Wii kumandasını direksiyon gibi eğin.
+others/dict/4/fore.txt,109,109,text,Effettua uno slalom senza toccare le,Sarı ışıklara çarpmadan
+others/dict/4/fore.txt,110,110,text,luci gialle.,slalom yapın.
+others/dict/4/fore.txt,111,111,text,,
+others/dict/4/fore.txt,112,112,text,,
+others/dict/4/fore.txt,113,113,text,Acrobazie,Akrobasi
+others/dict/4/fore.txt,114,114,text,Per eseguire un'acrobazia prendi velocità ,Akrobasi yapmak için hızlanın
+others/dict/4/fore.txt,115,115,text,e inclina il telecomando Wii quando il ,ve aracınız rampadayken
+others/dict/4/fore.txt,116,116,text,veicolo è sulla rampa.,Wii kumandasını eğin.
+others/dict/4/fore.txt,117,117,text,Esegui due acrobazie.,İki akrobasi yapın.
+others/dict/4/fore.txt,118,118,text,,
+others/dict/4/fore.txt,119,119,text,,
+others/dict/4/fore.txt,120,120,text,,
+others/dict/4/fore.txt,121,121,text,,
+others/dict/4/fore.txt,122,122,text,,
+others/dict/4/fore.txt,123,123,text,,
+others/dict/4/fore.txt,124,124,text,,
+others/dict/4/fore.txt,125,125,text,,
+others/dict/4/fore.txt,126,126,text,,
+others/dict/4/fore.txt,127,127,text,,
+others/dict/4/fore.txt,128,128,text,,
+others/dict/4/fore.txt,129,129,text,,
+others/dict/4/fore.txt,130,130,text,,
+others/dict/4/fore.txt,131,131,text,,
+others/dict/4/fore.txt,132,132,text,,
+others/dict/4/fore.txt,133,133,text,,
+others/dict/4/fore.txt,134,134,text,,
+others/dict/4/fore.txt,135,135,text,,
+others/dict/4/fore.txt,136,136,text,,
+others/dict/4/fore.txt,137,137,text,,
+others/dict/4/fore.txt,138,138,text,,
+others/dict/4/fore.txt,139,139,text,,
+others/dict/4/fore.txt,140,140,text,,
+others/dict/4/fore.txt,141,141,text,,
+others/dict/4/fore.txt,142,142,text,,
+others/dict/4/fore.txt,143,143,text,,
+others/dict/4/fore.txt,144,144,text,,
+others/dict/4/fore.txt,145,145,text,,
+others/dict/4/fore.txt,146,146,text,,
+others/dict/4/fore.txt,147,147,text,,
+others/dict/4/fore.txt,148,148,text,,
+others/dict/4/fore.txt,149,149,text,,
+others/dict/4/fore.txt,150,150,text,,
+others/dict/4/fore.txt,151,151,text,,
+others/dict/4/fore.txt,152,152,text,,
+others/dict/4/fore.txt,153,153,text,,
+others/dict/4/fore.txt,154,154,text,,
+others/dict/4/fore.txt,155,155,text,,
+others/dict/4/fore.txt,156,156,text,,
+others/dict/4/fore.txt,157,157,text,,
+others/dict/4/fore.txt,158,158,text,,
+others/dict/4/fore.txt,159,159,text,,
+others/dict/4/fore.txt,160,160,text,,
+others/dict/4/fore.txt,161,161,text,,
+others/dict/4/fore.txt,162,162,text,,
+others/dict/4/fore.txt,163,163,text,,
+others/dict/4/fore.txt,164,164,text,,
+others/dict/4/fore.txt,165,165,text,,
+others/dict/4/fore.txt,166,166,text,,
+others/dict/4/fore.txt,167,167,text,Tutorial terminato!,Eğitim tamamlandı!
+others/dict/4/fore.txt,168,168,text,Sei pronto per le grandi gare.,Büyük yarışlara katılmaya hazırsınız.
+others/dict/4/fore.txt,169,169,text,Sei libero di fare practica,İstediğiniz zaman burada
+others/dict/4/fore.txt,170,170,text,quanto vuoi.,alıştırma yapabilirsiniz.
+others/dict/4/fore.txt,171,171,text,,
+others/dict/4/fore.txt,172,172,text,,
+others/dict/4/fore.txt,173,173,text,BEN FATTO!,AFERİN!
+others/dict/4/fore.txt,174,174,text,FALLITO!,BAŞARISIZ!
+others/dict/4/fore.txt,175,175,text,CONFIGURATION,AYARLAR
+others/dict/4/MCDic4.txt,0,0,text,Annulla,İptal
+others/dict/4/MCDic4.txt,1,1,text,Sei sicuro?,Emin misiniz?
+others/dict/4/MCDic4.txt,2,2,text,Elimina file,Dosyayı sil
+others/dict/4/MCDic4.txt,3,3,text,Ok,Tamam
+others/dict/4/MCDic4.txt,4,4,text,Riprova,Yeniden dene
+others/dict/4/MCDic4.txt,5,5,text,Prosegui senza salvare,Kaydetmeden devam et
+others/dict/4/MCDic4.txt,6,6,text,Torna al menu Wii,Wii Menüsüne dön
+others/dict/4/MCDic4.txt,7,7,text,No,HAYIR
+others/dict/4/MCDic4.txt,8,8,text,Sì,EVET
+others/dict/4/MCDic4.txt,9,9,text,Non c'è abbastanza spazio libero nella memoria della,Wii konsolunun belleğinde
+others/dict/4/MCDic4.txt,10,10,text,console Wii. Per salvare i dati occorrono 1 blocco libero.,yeterli boş alan yok. Kayıt için 1 blok gerekli.
+others/dict/4/MCDic4.txt,11,11,text,"Per creare spazio, vai alla gestione dei dati e",Veri Yönetimi ekranına gidip
+others/dict/4/MCDic4.txt,12,12,text,cancella alcuni file o trasferiscili in una scheda SD.,dosyaları silin veya SD karta taşıyın.
+others/dict/4/MCDic4.txt,13,13,text,,
+others/dict/4/MCDic4.txt,14,14,text,Il file non può essere usato perché,Veriler bozuk olduğundan
+others/dict/4/MCDic4.txt,15,15,text,i dati sono danneggiati.,dosya kullanılamıyor.
+others/dict/4/MCDic4.txt,16,16,text,,
+others/dict/4/MCDic4.txt,17,17,text,,
+others/dict/4/MCDic4.txt,18,18,text,La memoria della console Wii è danneggiata.,Wii sistem belleği hasar gördü.
+others/dict/4/MCDic4.txt,19,19,text,"Per maggiori informazioni, consulta il manuale",Daha fazla bilgi için Wii
+others/dict/4/MCDic4.txt,20,20,text,di istruzioni della console Wii.,Kullanım Kılavuzuna bakın.
+others/dict/4/MCDic4.txt,21,21,text,,
+others/dict/4/MCDic4.txt,22,22,text,Impossibile accedere alla memoria della console Wii.,Wii sistem belleğine erişilemedi.
+others/dict/4/MCDic4.txt,23,23,text,,
+others/dict/4/MCDic4.txt,24,24,text,,
+others/dict/4/MCDic4.txt,25,25,text,,
+others/dict/4/MCDic4.txt,26,26,text,Il file danneggiato di Monster 4x4: World Circuit,Bozuk Monster 4x4: World Circuit dosyası
+others/dict/4/MCDic4.txt,27,27,text,è stato cancellato. Vuoi salvarlo nuovamente?,silindi. Yeniden kaydetmek ister misiniz?
+others/dict/4/MCDic4.txt,28,28,text,,
+others/dict/4/MCDic4.txt,29,29,text,,
+others/dict/4/MCDic4.txt,30,30,text,Non c'è abbastanza spazio libero nella memoria,Wii konsolunun belleğinde
+others/dict/4/MCDic4.txt,31,31,text,"della console Wii. Per creare spazio, vai alla",yeterli boş alan yok. Veri Yönetimi
+others/dict/4/MCDic4.txt,32,32,text,gestione dei dati e cancella alcuni file o,ekranına gidip dosyaları silin veya
+others/dict/4/MCDic4.txt,33,33,text,trasferiscili in una scheda SD.,SD karta taşıyın.
+others/dict/4/MCDic4.txt,34,34,text,Prosegui senza caricare,Yüklemeden devam et
+others/dict/4/MCDic4.txt,35,35,text,,
+others/dict/4/MCDic4.txt,36,36,text,Non c'è più spazio libero nella memoria,Wii konsolunun belleğinde
+others/dict/4/MCDic4.txt,37,37,text,"della console Wii. Per maggiori informazioni,",boş alan kalmadı. Daha fazla bilgi için
+others/dict/4/MCDic4.txt,38,38,text,consulta il manuale di istruzioni ,Wii konsolunun Kullanım Kılavuzuna
+others/dict/4/MCDic4.txt,39,39,text,della console Wii.,bakın.
+others/dict/4/MCDic4.txt,40,40,text,Non c'è più spazio libero nella memoria,Wii konsolunun belleğinde
+others/dict/4/MCDic4.txt,41,41,text,"della console Wii. Per maggiori informazioni,",boş alan kalmadı. Daha fazla bilgi için
+others/dict/4/MCDic4.txt,42,42,text,consulta il manuale di istruzioni ,Wii konsolunun Kullanım Kılavuzuna
+others/dict/4/MCDic4.txt,43,43,text,della console Wii.,bakın.
+others/dict/4/MCDic4.txt,44,44,text,,
+others/dict/4/menu.txt,0,0,text,Muovi,Taşı
+others/dict/4/menu.txt,1,1,text,Regola,Ayarla
+others/dict/4/menu.txt,2,2,text,Accetta,Onayla
+others/dict/4/menu.txt,3,3,text,Indietro,Geri
+others/dict/4/menu.txt,4,4,text,Premi il pulsante + per cominciare,Başlamak için + düğmesine basın
+others/dict/4/menu.txt,5,5,text,Principale,Ana Menü
+others/dict/4/menu.txt,6,6,text,Circuito mondiale,Dünya Turu
+others/dict/4/menu.txt,7,7,text,Corsa rapida,Hızlı Yarış
+others/dict/4/menu.txt,8,8,text,Multigiocatore,Çok Oyunculu
+others/dict/4/menu.txt,9,9,text,Record,Rekorlar
+others/dict/4/menu.txt,10,10,text,Garage,Garaj
+others/dict/4/menu.txt,11,11,text,Opzioni,Seçenekler
+others/dict/4/menu.txt,12,12,text,Profilo,Oyuncu Profili
+others/dict/4/menu.txt,13,13,text,Crediti,Yapımcılar
+others/dict/4/menu.txt,14,14,text,Partecipare alla,Monster Ligi'ne katılmak
+others/dict/4/menu.txt,15,15,text,Monster League?,ister misiniz?
+others/dict/4/menu.txt,16,16,text,Sì,Evet
+others/dict/4/menu.txt,17,17,text,No,Hayır
+others/dict/4/menu.txt,18,18,text,Settimana,Hafta
+others/dict/4/menu.txt,19,19,text,Continua,Devam et
+others/dict/4/menu.txt,20,20,text,Riavvia,Yeniden başlat
+others/dict/4/menu.txt,21,21,text,Annulla,İptal
+others/dict/4/menu.txt,22,22,text,Vuoi,Yeniden başlatmak
+others/dict/4/menu.txt,23,23,text,ricominciare?,istediğinizden emin misiniz?
+others/dict/4/menu.txt,24,24,text,Gara,Yarış
+others/dict/4/menu.txt,25,25,text,Minigiochi,Mini Oyunlar
+others/dict/4/menu.txt,26,26,text,Number Of Players,Oyuncu Sayısı
+others/dict/4/menu.txt,27,27,text,Visual,Görüntü
+others/dict/4/menu.txt,28,28,text,Audio,Ses
+others/dict/4/menu.txt,29,29,text,Comandi,Kontroller
+others/dict/4/menu.txt,30,30,text,Aspect Ratio,En Boy Oranı
+others/dict/4/menu.txt,31,31,text,Center Screen,Ekranı Ortala
+others/dict/4/menu.txt,32,32,text,*4:3,*4:3
+others/dict/4/menu.txt,33,33,text,*16:9,*16:9
+others/dict/4/menu.txt,34,34,text,Salva,Kaydet
+others/dict/4/menu.txt,35,35,text,Carica,Yükle
+others/dict/4/menu.txt,36,36,text,Intera campagna stagionale con svariate sfide,Farklı mücadelelerle dolu tam bir yarış sezonu
+others/dict/4/menu.txt,37,37,text,Mettiti alla prova in sfide a giocatore singolo,Tek oyunculu yarışlarda becerilerinizi sınayın
+others/dict/4/menu.txt,38,38,text,Sfida i tuoi amici in gare e minigiochi,Mini oyunlar ve yarışlarda arkadaşlarınıza meydan okuyun
+others/dict/4/menu.txt,39,39,text,Visualizza i record,Oyun rekorlarınızı görüntüleyin
+others/dict/4/menu.txt,40,40,text,Personalizza i veicoli,Araçlarınızı özelleştirin
+others/dict/4/menu.txt,41,41,text,Modifica le impostazioni di gioco,Oyun ayarlarını değiştirin
+others/dict/4/menu.txt,42,42,text,"Crea, carica e salva i profili giocatore","Oyuncu profili oluşturun, yükleyin veya kaydedin"
+others/dict/4/menu.txt,43,43,text,Crediti,Yapımcılar
+others/dict/4/menu.txt,44,44,text,Gara a schermo condiviso,Bölünmüş ekranda çok oyunculu yarış
+others/dict/4/menu.txt,45,45,text,Batti i tuoi amici in questi minigiochi,Mini oyunlarda arkadaşlarınızı yenmeye çalışın
+others/dict/4/menu.txt,46,46,text,Seleziona il numero di giocatori,Oyuncu sayısını seçin
+others/dict/4/menu.txt,47,47,text,Change visual settings of the game,Oyunun görüntü ayarlarını değiştirin
+others/dict/4/menu.txt,48,48,text,Modifica le impostazioni audio,Oyunun ses ayarlarını değiştirin
+others/dict/4/menu.txt,49,49,text,Modifica i comandi di gioco,Kontrol ayarlarını değiştirin
+others/dict/4/menu.txt,50,50,text,Change aspect ratio of the game,Oyunun en boy oranını değiştirin
+others/dict/4/menu.txt,51,51,text,Adjust screen margins,Ekran kenarlarını ayarlayın
+others/dict/4/menu.txt,52,52,text,4:3 TV format,4:3 TV biçimi
+others/dict/4/menu.txt,53,53,text,Panoramic 16:9 TV format,Geniş ekran 16:9 TV biçimi
+others/dict/4/menu.txt,54,54,text,Scegli il veicolo,Araç seçin
+others/dict/4/menu.txt,55,55,text,Velocità,Hız
+others/dict/4/menu.txt,56,56,text,Guidabilità,Yol Tutuşu
+others/dict/4/menu.txt,57,57,text,Corazza,Zırh
+others/dict/4/menu.txt,58,58,text,Danno,Hasar
+others/dict/4/menu.txt,59,59,text,Acrobazia,Akrobasi
+others/dict/4/menu.txt,60,60,text,Nitro,Nitro
+others/dict/4/menu.txt,61,61,text,Via!,Başla!
+others/dict/4/menu.txt,62,62,text,Colori,Renkler
+others/dict/4/menu.txt,63,63,text,Decalcomanie,Çıkartmalar
+others/dict/4/menu.txt,64,64,text,Migliora,Geliştirmeler
+others/dict/4/menu.txt,65,65,text,Primario,Birincil
+others/dict/4/menu.txt,66,66,text,Secondario,İkincil
+others/dict/4/menu.txt,67,67,text,Cerchi,Jantlar
+others/dict/4/menu.txt,68,68,text,Anteriore,Ön
+others/dict/4/menu.txt,69,69,text,Lato anteriore,Ön Yan
+others/dict/4/menu.txt,70,70,text,Lato posteriore,Arka Yan
+others/dict/4/menu.txt,71,71,text,Posteriore,Arka
+others/dict/4/menu.txt,72,72,text,Write,Yazı
+others/dict/4/menu.txt,73,73,text,Color,Renk
+others/dict/4/menu.txt,74,74,text,,
+others/dict/4/menu.txt,75,75,text,,
+others/dict/4/menu.txt,76,76,text,,
+others/dict/4/menu.txt,77,77,text,,
+others/dict/4/menu.txt,78,78,text,Seleziona il tuo veicolo,Aracınızı seçin
+others/dict/4/menu.txt,79,79,text,Continua,Devam et
+others/dict/4/menu.txt,80,80,text,Cambia il colore del veicolo,Aracınızın rengini değiştirin
+others/dict/4/menu.txt,81,81,text,Posiziona o cambia le decalcomanie sul tuo veicolo,Aracınıza çıkartma ekleyin veya değiştirin
+others/dict/4/menu.txt,82,82,text,Acquista potenziamenti con i punti,Geliştirme puanlarını aracınıza dağıtın
+others/dict/4/menu.txt,83,83,text,Scegli la pista,Pist Seç
+others/dict/4/menu.txt,84,84,text,Normale,Normal
+others/dict/4/menu.txt,85,85,text,Pure Racing,Saf Yarış
+others/dict/4/menu.txt,86,86,text,Invertito,Ters Yön
+others/dict/4/menu.txt,87,87,text,Reverse Pure Racing,Ters Yön Saf Yarış
+others/dict/4/menu.txt,88,88,text,Duel,Düello
+others/dict/4/menu.txt,89,89,text,Numero giri:,Tur sayısı:
+others/dict/4/menu.txt,90,90,text,Numero avversari:,Rakip sayısı:
+others/dict/4/menu.txt,91,91,text,Tabella evento,Yarış Takvimi
+others/dict/4/menu.txt,92,92,text,Classifica,Sıralama
+others/dict/4/menu.txt,93,93,text,Trophy Room,Kupa Odası
+others/dict/4/menu.txt,94,94,text,Gestisci profili,Profilleri Yönet
+others/dict/4/menu.txt,95,95,text,Vai alla prossima gara,Bir sonraki yarışa geçin
+others/dict/4/menu.txt,96,96,text,Personalizza il veicolo,Aracınızı özelleştirin
+others/dict/4/menu.txt,97,97,text,Visualizza la tua prova,Performansınızı rakiplerle karşılaştırın
+others/dict/4/menu.txt,98,98,text,Visualizza i record,Oyun rekorlarınızı görüntüleyin
+others/dict/4/menu.txt,99,99,text,Carica e salva i profili giocatore,Oyuncu profillerini yükleyin ve kaydedin
+others/dict/4/menu.txt,100,100,text,,
+others/dict/4/menu.txt,101,101,text,Event,Etkinlik
+others/dict/4/menu.txt,102,102,text,Qualification,Elemeler
+others/dict/4/menu.txt,103,103,text,Trophy Room,Kupa Odası
+others/dict/4/menu.txt,104,104,text,Generale,Genel
+others/dict/4/menu.txt,105,105,text,Miglior tempo sul giro,En iyi tur süresi
+others/dict/4/menu.txt,106,106,text,Miglior tempo in gara,En iyi pist süresi
+others/dict/4/menu.txt,107,107,text,Maggior numero di acrobazie,Bir yarışta en fazla akrobasi
+others/dict/4/menu.txt,108,108,text,Salto più lungo,En uzun atlayış
+others/dict/4/menu.txt,109,109,text,Punteggio più alto in gara,Bir yarışta en yüksek puan
+others/dict/4/menu.txt,110,110,text,Non connesso,Bağlı değil
+others/dict/4/menu.txt,111,111,text,Controller,Kumanda
+others/dict/4/menu.txt,112,112,text,Giocatore,Oyuncu
+others/dict/4/menu.txt,113,113,text,Controls,Kontroller
+others/dict/4/menu.txt,114,114,text,Set,Ayarla
+others/dict/4/menu.txt,115,115,text,Rumble,Titreşim
+others/dict/4/menu.txt,116,116,text,Controller Port,Kumanda Bağlantısı
+others/dict/4/menu.txt,117,117,text,Pronto,Hazır
+others/dict/4/menu.txt,118,118,text,SÌ,AÇIK
+others/dict/4/menu.txt,119,119,text,NO,KAPALI
+others/dict/4/menu.txt,120,120,text,Lotta,Çarpışma
+others/dict/4/menu.txt,121,121,text,Monster Bowling,Monster Bowling
+others/dict/4/menu.txt,122,122,text,Monster Mash,Monster Mash
+others/dict/4/menu.txt,123,123,text,Calcio,Futbol
+others/dict/4/menu.txt,124,124,text,Monster Pit,Monster Pit
+others/dict/4/menu.txt,125,125,text,Palla auto,Araç Topu
+others/dict/4/menu.txt,126,126,text,Lotta contro i tuoi avversari,Çarpışmada rakiplerinizi yenin
+others/dict/4/menu.txt,127,127,text,Batti i tuoi amici a calcio,Futbol sahasında arkadaşlarınızı yenin
+others/dict/4/menu.txt,128,128,text,Defeat opponents by pushing them into the fire,Rakiplerinizi ateşe iterek yenin
+others/dict/4/menu.txt,129,129,text,Tieni lontane le palle dalla tua area,Tüm topları kendi sahanızdan uzak tutun
+others/dict/4/menu.txt,130,130,text,Full vehicle destruction here,Araçları tamamen parçalayın
+others/dict/4/menu.txt,131,131,text,Show that you can make a strike,Tüm lobutları tek atışta devirin
+others/dict/4/menu.txt,132,132,text,Scegli la squadra,Takım Seç
+others/dict/4/menu.txt,133,133,text,Squadra,Takım
+others/dict/4/menu.txt,134,134,text,Profili,Profiller
+others/dict/4/menu.txt,135,135,text,Nuovo,Yeni
+others/dict/4/menu.txt,136,136,text,vuoto,boş
+others/dict/4/menu.txt,137,137,text,Opzioni audio,Ses Ayarları
+others/dict/4/menu.txt,138,138,text,Uscita,Çıkış
+others/dict/4/menu.txt,139,139,text,Effetti,Ses Efektleri
+others/dict/4/menu.txt,140,140,text,Musica,Müzik
+others/dict/4/menu.txt,141,141,text,Custom Soundtracks,Özel Müzik Listeleri
+others/dict/4/menu.txt,142,142,text,Seleziona l'uscita audio,Ses çıkışını seçin
+others/dict/4/menu.txt,143,143,text,Cambia il volume degli effetti sonori,Ses efektlerinin düzeyini ayarlayın
+others/dict/4/menu.txt,144,144,text,Cambia il volume della musica,Müzik sesini ayarlayın
+others/dict/4/menu.txt,145,145,text,Customize Soundtracks,Müzik Listelerini Özelleştir
+others/dict/4/menu.txt,146,146,text,Mono,Mono
+others/dict/4/menu.txt,147,147,text,Stereo,Stereo
+others/dict/4/menu.txt,148,148,text,Dolby(r) Pro Logic(r) II,Dolby(r) Pro Logic(r) II
+others/dict/4/menu.txt,149,149,text,Headphones,Kulaklıklar
+others/dict/4/menu.txt,150,150,text,Speakers,Hoparlörler
+others/dict/4/menu.txt,151,151,text,Volume,Ses Düzeyi
+others/dict/4/menu.txt,152,152,text,Folder,Klasör
+others/dict/4/menu.txt,153,153,text,Song,Şarkı
+others/dict/4/menu.txt,154,154,text,Accelera,Hızlan
+others/dict/4/menu.txt,155,155,text,Frena/Retromarcia,Fren / Geri
+others/dict/4/menu.txt,156,156,text,,
+others/dict/4/menu.txt,157,157,text,Visuale posteriore,Arka Görüş
+others/dict/4/menu.txt,158,158,text,Type of stunt,Akrobasi Türü
+others/dict/4/menu.txt,159,159,text,,
+others/dict/4/menu.txt,160,160,text,Clacson,Korna
+others/dict/4/menu.txt,161,161,text,,
+others/dict/4/menu.txt,162,162,text,Type of stunt,Akrobasi Türü
+others/dict/4/menu.txt,163,163,text,Move left / right,Sola / sağa hareket et
+others/dict/4/menu.txt,164,164,text,Freno a mano,El freni
+others/dict/4/menu.txt,165,165,text,Torna al menu principale,Ana menüye dön
+others/dict/4/menu.txt,166,166,text,DATI CORROTTI,BOZUK VERİ
+others/dict/4/menu.txt,167,167,text,"Se sovrascrivi questo salvataggio,",Bu kayıtlı oyunun üzerine yazarsanız
+others/dict/4/menu.txt,168,168,text,tutti i progressi andranno persi.,önceki tüm ilerlemeniz silinir.
+others/dict/4/menu.txt,169,169,text,Sei sicuro?,Devam etmek istediğinizden emin misiniz?
+others/dict/4/menu.txt,170,170,text,,
+others/dict/4/menu.txt,171,171,text,Tutti i dati corrotti saranno eliminati,Tüm bozuk veriler silinecek
+others/dict/4/menu.txt,172,172,text,ed un nuovo profilo vuoto verrà creato.,ve yeni bir boş profil oluşturulacak.
+others/dict/4/menu.txt,173,173,text,Sei sicuro di voler continuare?,Devam etmek istediğinizden emin misiniz?
+others/dict/4/menu.txt,174,174,text,,
+others/dict/4/menu.txt,175,175,text,Il profilo selezionato verrà,Seçtiğiniz profilin yerine
+others/dict/4/menu.txt,176,176,text,sostituito con uno vuoto.,yeni bir boş profil oluşturulacak.
+others/dict/4/menu.txt,177,177,text,Vuoi continuare?,Devam etmek istediğinizden emin misiniz?
+others/dict/4/menu.txt,178,178,text,,
+others/dict/4/menu.txt,179,179,text,Non ci sono dati.,Veri yok.
+others/dict/4/menu.txt,180,180,text,,
+others/dict/4/menu.txt,181,181,text,,
+others/dict/4/menu.txt,182,182,text,,
+others/dict/4/menu.txt,183,183,text,Ok,Tamam
+others/dict/4/menu.txt,184,184,text,Tutti i dati corrotti verranno eliminati,Tüm bozuk veriler silinecek
+others/dict/4/menu.txt,185,185,text,ed il profilo attuale verrà salvato.,ve mevcut profil kaydedilecek.
+others/dict/4/menu.txt,186,186,text,Sei sicuro di voler continuare?,Devam etmek istediğinizden emin misiniz?
+others/dict/4/menu.txt,187,187,text,,
+others/dict/4/menu.txt,188,188,text,Profilo già esistente.,Bu profil zaten mevcut.
+others/dict/4/menu.txt,189,189,text,"Se sovrascrivi questo profilo,",Bu profilin üzerine yazarsanız
+others/dict/4/menu.txt,190,190,text,tutti i progressi andranno persi.,önceki ilerlemeniz silinecek.
+others/dict/4/menu.txt,191,191,text,Sei sicuro?,Emin misiniz?
+others/dict/4/menu.txt,192,192,text,Add/Remove,Ekle/Kaldır
+others/dict/4/menu.txt,193,193,text,Use directional pad to select folders and songs,Klasör ve şarkıları seçmek için yön tuşunu kullanın
+others/dict/4/menu.txt,194,194,text,Sei sicuro di,Aracınızı
+others/dict/4/menu.txt,195,195,text,voler potenziare,geliştirmek istediğinizden
+others/dict/4/menu.txt,196,196,text,il veicolo?,emin misiniz?
+others/dict/4/menu.txt,197,197,text,Vuoi,İptal etmek
+others/dict/4/menu.txt,198,198,text,annullare?,ister misiniz?
+others/dict/4/menu.txt,199,199,text,Squadra blu,Mavi Takım
+others/dict/4/menu.txt,200,200,text,Squadra rossa,Kırmızı Takım
+others/dict/4/menu.txt,201,201,text,Non disp.,Kullanılamıyor
+others/dict/4/menu.txt,202,202,text,No gioc.,Oyuncu yok
+others/dict/4/menu.txt,203,203,text,All,Tümü
+others/dict/4/menu.txt,204,204,text,Stretto di Bering,Bering Boğazı
+others/dict/4/menu.txt,205,205,text,Mosca,Moskova
+others/dict/4/menu.txt,206,206,text,Barcellona,Barselona
+others/dict/4/menu.txt,207,207,text,Atene,Atina
+others/dict/4/menu.txt,208,208,text,Mount Rushmore,Rushmore Dağı
+others/dict/4/menu.txt,209,209,text,Monument Valley,Monument Valley
+others/dict/4/menu.txt,210,210,text,San Francisco,San Francisco
+others/dict/4/menu.txt,211,211,text,Sidney,Sidney
+others/dict/4/menu.txt,212,212,text,Tebe,Teb
+others/dict/4/menu.txt,213,213,text,Giza,Gize
+others/dict/4/menu.txt,214,214,text,Your Xbox doesn't have enough ,Xbox sisteminizde kayıt yapmak için
+others/dict/4/menu.txt,215,215,text,free blocks to save games.,yeterli boş blok yok.
+others/dict/4/menu.txt,216,216,text,You need %d more free blocks.,%d boş bloğa daha ihtiyacınız var.
+others/dict/4/menu.txt,217,217,text,Press,Basın:
+others/dict/4/menu.txt,218,218,text,×,×
+others/dict/4/menu.txt,219,219,text,to continue without saving,kaydetmeden devam etmek için
+others/dict/4/menu.txt,220,220,text,or,veya
+others/dict/4/menu.txt,221,221,text,Ø,Ø
+others/dict/4/menu.txt,222,222,text,to free more blocks.,daha fazla blok boşaltmak için.
+others/dict/4/menu.txt,223,223,text,Save game is damaged ,Kayıt dosyası hasarlı
+others/dict/4/menu.txt,224,224,text,and cannot be used. ,ve kullanılamıyor.
+others/dict/4/menu.txt,225,225,text,Press ,Basın:
+others/dict/4/menu.txt,226,226,text,×,×
+others/dict/4/menu.txt,227,227,text,to continue,devam etmek için.
+others/dict/4/menu.txt,228,228,text,Save game is damaged and ,Kayıt dosyası hasarlı
+others/dict/4/menu.txt,229,229,text,cannot be used. You may overwrite it ,"ve kullanılamıyor. Üzerine yazabilirsiniz,"
+others/dict/4/menu.txt,230,230,text,but you will loose all your current progress. ,ancak mevcut tüm ilerlemeniz silinir.
+others/dict/4/menu.txt,231,231,text,Press ,Basın:
+others/dict/4/menu.txt,232,232,text,×,×
+others/dict/4/menu.txt,233,233,text,to overwrite or ,üzerine yazmak için veya
+others/dict/4/menu.txt,234,234,text,Ø,Ø
+others/dict/4/menu.txt,235,235,text,to cancel.,iptal etmek için.
+others/dict/4/menu.txt,236,236,text,Set,Ayarla
+others/dict/4/menu.txt,237,237,text,Set,Ayarla
+others/dict/4/menu.txt,238,238,text,Circuito mondiale completo,Dünya Turu Tamamlandı
+others/dict/4/menu.txt,239,239,text,Congratulazioni!,Tebrikler!
+others/dict/4/menu.txt,240,240,text,Hai vinto la,Dünya Turu'nun son
+others/dict/4/menu.txt,241,241,text,Fine del Mondo.,mücadelesini kazandınız.
+others/dict/4/menu.txt,242,242,text,Almeno un giocatore ,Her takımda en az
+others/dict/4/menu.txt,243,243,text,per ogni squadra.,bir oyuncu olmalı.
+others/dict/4/menu.txt,244,244,text,Premi ,Basın:
+others/dict/4/menu.txt,245,245,text,×,×
+others/dict/4/menu.txt,246,246,text,per continuare.,devam etmek için.
+others/dict/4/menu.txt,247,247,text,BLOC,BÜYÜK HARF
+others/dict/4/menu.txt,248,248,text,MAIUSC,SHIFT
+others/dict/4/menu.txt,249,249,text,<-,<-
+others/dict/4/menu.txt,250,250,text,SPAZIO,BOŞLUK
+others/dict/4/menu.txt,251,251,text,Sei arrivato,Bitirdiniz
+others/dict/4/menu.txt,252,252,text,Riprova!,Bir dahaki sefere bol şans!
+others/dict/4/menu.txt,253,253,text, ª,.
+others/dict/4/menu.txt,254,254,text, ª,.
+others/dict/4/menu.txt,255,255,text, ª,.
+others/dict/4/menu.txt,256,256,text, ª,.
+others/dict/4/menu.txt,257,257,text,Sinistra o destra sulla pulsantiera + per assegnare punti di potenziamento,Geliştirme puanı dağıtmak için + yön tuşunun soluna veya sağına basın
+others/dict/4/menu.txt,258,258,text,Caricando questo salvataggio,Bu kayıtlı oyunu yüklerseniz
+others/dict/4/menu.txt,259,259,text,perderai tutti i progressi.,önceki tüm ilerlemeniz silinir.
+others/dict/4/menu.txt,260,260,text,Vuoi continuare?,Devam etmek istediğinizden emin misiniz?
+others/dict/4/menu.txt,261,261,text,Sfida CIRCUITO MONDIALE!,DÜNYA TURU mücadelesi!!!
+others/dict/4/menu.txt,262,262,text,Terminato il CIRCUITO,DÜNYA TURU'nu
+others/dict/4/menu.txt,263,263,text,MONDIALE in,bitirdiniz:
+others/dict/4/menu.txt,264,264,text, posizione.,. sırada.
+others/dict/4/menu.txt,265,265,text,Riprova e migliora la,Sıralamanızı yükseltmek için
+others/dict/4/menu.txt,266,266,text,tua posizione.,tekrar deneyin.
+others/dict/4/menu.txt,267,267,text,Familiarizza con le caratteristiche del tuo veicolo,Aracınızın hareketlerini ve yeteneklerini öğrenin
+others/dict/4/menu.txt,268,268,text,Sterzo,Direksiyon
+others/dict/4/menu.txt,269,269,text,TMP: Just to remember A button is - × - and B button is - Ø -,TMP: Just to remember A button is - × - and B button is - Ø -
+others/dict/4/menu.txt,270,,literal,	,	

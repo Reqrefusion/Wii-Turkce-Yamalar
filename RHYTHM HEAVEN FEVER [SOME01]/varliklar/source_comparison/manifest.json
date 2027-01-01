@@ -1,0 +1,138 @@
+{
+  "title_id": "SOME01",
+  "region": "USA",
+  "source_fst_sha256": "b7036cb750321deec585ceb70ec1dd4ce6ae099dc17ac01f989e2290e043eab2",
+  "fst_files": 349,
+  "fst_top_dirs": {
+    "EN": 348,
+    "opening.bnr": 1
+  },
+  "actual_main_bank_paths": [
+    "/EN/content2/message/riq_E.szs"
+  ],
+  "main_archive_sha256": "7a2c8502d10f9ba8a6c334e4b4837ab269610af0d6cbfee61944e65741109811",
+  "main_decompressed_sha256": "7013d40bd5951bd6c352f3db94e0dc12ccb0337d5e8e42c270a30c14fb7f8b7b",
+  "main_locale": [
+    "en"
+  ],
+  "bmg_members": {
+    "riq_bonus_E.bmg": {
+      "u8_offset": 224,
+      "u8_size": 67296,
+      "count": 292,
+      "entry_width": 8,
+      "inf_sha256": "2d47a4ce29057854b52e3a189ec3f06a7dda98553c10f69a83767716e5a42363",
+      "dat_sha256": "d1be93f8d9bbfc11993b95486e7b978def983483fd697971a22a009bc0147ae5",
+      "mid_sha256": "171951397214f67ed8bd5626f34447af7a759ded567c3e6717f4f962fd5cb04e",
+      "member_sha256": "37f595288a9acb9a5f9211efd4fd38c6afcc9fc6cef6a9d188318f5b2c3614ba",
+      "mid_ids_unique": true
+    },
+    "riq_cafe_E.bmg": {
+      "u8_offset": 67520,
+      "u8_size": 16864,
+      "count": 38,
+      "entry_width": 8,
+      "inf_sha256": "1a2978b0ffe07304f00b70bd4596902acad9fa49ae545255007ec40c2818ea08",
+      "dat_sha256": "18be7072466adc784dcc51468cf85f0709e868563d884743f6e261053cd60a69",
+      "mid_sha256": "9bef75e33e6ef90d03ed0a4f515654970ecc94af5fbd9728d5716e5efaadd3e6",
+      "member_sha256": "59423796c4dc3d23ffd66825e6de8a0b28ff77d9822780bb21f6582364ae309e",
+      "mid_ids_unique": true
+    },
+    "riq_comment_E.bmg": {
+      "u8_offset": 84384,
+      "u8_size": 30080,
+      "count": 404,
+      "entry_width": 8,
+      "inf_sha256": "f3d8a584258f418bb884e7906992e411b54ba82a07af541b2fef8d59fbd3c8fd",
+      "dat_sha256": "61e9b252b82af4051755ca2e4bacbc1afe35a396c6b9f7b65db49f01b7542499",
+      "mid_sha256": "a2db486c9dbfb89a63928de2fd0d5e0636f003ad335a7b12d773d6e9c21a87fc",
+      "member_sha256": "ca5aeb689bba99e0f47944c6c60da48407a391e4622da22da9d1cded3854e6cf",
+      "mid_ids_unique": true
+    },
+    "riq_E.bmg": {
+      "u8_offset": 114464,
+      "u8_size": 72704,
+      "count": 947,
+      "entry_width": 8,
+      "inf_sha256": "8ae670fdf1bdca6727fa9d10f8b7fac9cf2e2fc5629a81d888ed77f285c3a9e7",
+      "dat_sha256": "45f86d53dab9d534c805af6799f566102eb258aa69c0312c03114ecd6c360010",
+      "mid_sha256": "9106fff4f3eb6630c15ac58d76c6f01d1c7580552a90927298a9933aad23db4c",
+      "member_sha256": "1f52d0ee1ff50d1acfb6fef1dff370834f4d120fe2c470ff840b3e28cb6df05c",
+      "mid_ids_unique": true
+    },
+    "riq_title_E.bmg": {
+      "u8_offset": 187168,
+      "u8_size": 16064,
+      "count": 136,
+      "entry_width": 8,
+      "inf_sha256": "0e6b3a5fac6648448cee4e1446ee2079ea37f2bf7ad692ca69a5f9f2d88ee8d8",
+      "dat_sha256": "482908e664480d92be7b9404f00672a70c9bc1f61b7d5b62af1eefdc1a22678f",
+      "mid_sha256": "39e0312cb609e8742bf73db49dbfd029feef113b053e687d029959ee89d5a9d5",
+      "member_sha256": "92df474bba05eb183dfab55ec4e56e52554abefdc72232e48773ff3ea56a0301",
+      "mid_ids_unique": true
+    }
+  },
+  "aligned_main_records": 1817,
+  "unaligned_main_records": 0,
+  "main_escape_count": 697,
+  "source_only_home_fields": 167,
+  "home_locales": {
+    "ja": 17,
+    "en": 17,
+    "de": 17,
+    "fr": 17,
+    "es": 17,
+    "it": 17,
+    "nl": 17,
+    "zh-Hans": 16,
+    "en_duplicate_unlabelled": 16,
+    "ko": 16
+  },
+  "home_members": {
+    "/EN/hbm/HomeButton2/config.txt": {
+      "source_sha256": "91f9509b75ca47a095fb457aeaedf176bba6af3da938c5792a2db6b36dde4323",
+      "size": 35,
+      "configuration_ascii": "th_HomeBtn_b.brlyt,th_HomeBtn_b,1,1"
+    },
+    "/EN/hbm/HomeButton2/home.csv": {
+      "source_sha256": "670d37a7857c66f677580793bf561a6c42e1fe52c7577847a24d49e648d9a664",
+      "size": 4528,
+      "rows": 4,
+      "columns": 10
+    },
+    "/EN/hbm/HomeButton2/home_nosave.csv": {
+      "source_sha256": "c1add6f75385a4464b272dda1314cc5e3ba8fa7c2a2ecb6f83eac975bd270bf5",
+      "size": 3168,
+      "rows": 4,
+      "columns": 10
+    },
+    "/EN/hbm/HomeButton3/config.txt": {
+      "source_sha256": "c2eec13c740347d9561791f5f2340cdfe01a9d4bf17bee348d3cd5f288114da2",
+      "size": 37,
+      "configuration_ascii": "th_HomeBtn_c.brlyt,th_HomeBtn_c,1,1,0"
+    },
+    "/EN/hbm/HomeButton3/home.csv": {
+      "source_sha256": "670d37a7857c66f677580793bf561a6c42e1fe52c7577847a24d49e648d9a664",
+      "size": 4528,
+      "rows": 4,
+      "columns": 10
+    },
+    "/EN/hbm/HomeButton3/home_nosave.csv": {
+      "source_sha256": "c1add6f75385a4464b272dda1314cc5e3ba8fa7c2a2ecb6f83eac975bd270bf5",
+      "size": 3168,
+      "rows": 4,
+      "columns": 10
+    },
+    "/EN/hbm/HomeButton3/network.csv": {
+      "source_sha256": "e65e66e0a478f871192980eae6b24a13c20928c5598768aca1961d41ed6b336b",
+      "size": 1138,
+      "rows": 1,
+      "columns": 7
+    }
+  },
+  "csv_sha256": {
+    "native_main.csv": "48e590405fb9ed07f8c28f287c56be25ffd36d6e57b9840dca06771ef38b2f61",
+    "native_unaligned.csv": "7911209ac3777099fdfb8b460938c552d5173548af40349e2c3091cfca355fea",
+    "home_source_only.csv": "a2b089edea0169aa9a665e0eff97a7299a523de05fdc05ae3871c5105f5b2edb"
+  }
+}

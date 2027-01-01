@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<localization version="1">
+	<entry>
+		<key>WIIMSG_NAND_01</key>
+		<value>Kayıt işlemi. Lütfen ne POWER şalterini ne de RESET tuşunu kullan.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_NAND_02</key>
+		<value>Wii konsolunda yeterince boş hafıza yok. Verileri bir SD kartına göndermek veya silmek (gerekli bloklar %d) için lütfen veri işleme penceresini aç.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_NAND_02_BUTTON_1</key>
+		<value>Kayıt etmeden devam et</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_NAND_02_BUTTON_2</key>
+		<value>Veri işleme penceresine</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_NAND_03</key>
+		<value>Wii konsolunda yeterince boş hafıza yok. Verileri bir SD kartına göndermek veya silmek için veri işleme penceresini aç lütfen.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_NAND_03_BUTTON_1</key>
+		<value>Kayıt etmeden devam et</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_NAND_03_BUTTON_2</key>
+		<value>Veri işleme penceresine</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_NAND_07</key>
+		<value>%s-dosyası hatalı ve bu yüzden kullanılamaz.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_NAND_07_BUTTON_1</key>
+		<value>Kayıt etmeden/yüklemeden devam et</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_NAND_07_BUTTON_2</key>
+		<value>Hatalı dosyayı sil</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_NAND_08</key>
+		<value>Wii konsolu hafızası hasarlı. Daha fazla bilgi alabilmek için lütfen Wii kullanma talimatını oku.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_NAND_09</key>
+		<value>Bilgiler kaydedilmekte. Lütfen ne POWER şalterini ne de RESET tuşunu kullan.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_NAND_11</key>
+		<value>Wii konsolu hafızasına erişim gerçekleşmedi. Daha fazla bilgi alabilmek için lütfen Wii kullanma talimatını oku.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_NAND_12</key>
+		<value>Wii konsolu hafızasına erişim esnasında bir hata meydana geldi. Daha fazla bilgi alabilmek için lütfen Wii kullanma talimatını oku.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_CONT_09</key>
+		<value>Alçak akü gücü.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_CONT_10</key>
+		<value>Wii uzaktan kumandasına iletişim koptu.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_DISC_01</key>
+		<value>Lütfen Power Matematik-Diskini tak.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_DISC_02</key>
+		<value>Lütfen Power Matematik-Diskini tak.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_DISC_03</key>
+		<value>Bu disk okunamıyor. Daha fazla bilgi alabilmek için lütfen Wii kullanma talimatını oku.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_DISC_04</key>
+		<value>Bir hata meydana geldi. Dışarı at düğmesine bas, diski çıkar ve Wii konsolunu kapat. Daha fazla bilgi alabilmek için lütfen Wii kullanma talimatını oku.</value>
+		<comment>DO NOT EDIT!</comment>
+		<speaker/>
+	</entry>
+	<entry>
+		<key>WIIMSG_BUTTON_OK</key>
+		<value>OK</value>
+		<comment/>
+		<speaker/>
+	</entry>
+</localization>

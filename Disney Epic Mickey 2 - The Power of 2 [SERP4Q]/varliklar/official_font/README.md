@@ -1,0 +1,1 @@
+Özgün resmi Nazhdak DefineFont3: 189 native glifin kayıt/advance/bounds/SHA ve 12 gerçek Türkçe outline ham baytları. Kaynak PAK/GFX/tag SHA, iki yama kopyası birebir. Font düzenlenmedi, yapay maskeler yok. official_font_source.py --export / varsayılan doğrulama.

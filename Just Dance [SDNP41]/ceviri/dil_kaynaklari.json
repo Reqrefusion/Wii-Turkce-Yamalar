@@ -1,0 +1,164 @@
+{
+  "fst_sha": "9292798ffe6fb14a278f1af1db288084050d7cf93fd136c3c1d8b3233754cf9b",
+  "source": {
+    "BIG_size": 19965527,
+    "member_index": 3,
+    "member_name": "TextPackages.bin",
+    "member_offset": 13263039,
+    "member_length": 102970,
+    "member_sha": "6c1ad938e87452c506cf0371dbb75a76f879b9329ee253bcaf036aee519e8299",
+    "TOC_record_hex": "329201000400000002000000010000000208a14a546578745061636b616765732e62696e00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000373442343739423538314643454243433744434431373330453238393530363000000000",
+    "header_hex": "3292010009000000d7000000",
+    "tail_hex": "00000000",
+    "size": 102970,
+    "sha": "6c1ad938e87452c506cf0371dbb75a76f879b9329ee253bcaf036aee519e8299",
+    "records": 215,
+    "fields_per_record": 10,
+    "disc_path": "/WD_bin_wii.bf"
+  },
+  "patch": {
+    "BIG_size": 19966295,
+    "member_index": 3,
+    "member_name": "TextPackages.bin",
+    "member_offset": 13264407,
+    "member_length": 102370,
+    "member_sha": "3e2f8bb5f348ea4a733283faf272cb9d0b0effc46c224519cec07119217992c7",
+    "TOC_record_hex": "da8f01000400000002000000010000000208a14a546578745061636b616765732e62696e00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000373442343739423538314643454243433744434431373330453238393530363000000000",
+    "header_hex": "da8f010009000000d7000000",
+    "tail_hex": "00000000",
+    "size": 102370,
+    "sha": "3e2f8bb5f348ea4a733283faf272cb9d0b0effc46c224519cec07119217992c7",
+    "records": 215,
+    "fields_per_record": 10
+  },
+  "language_witnesses": {
+    "ID_back": {
+      "EN_C1": "BACK",
+      "FR_C2": "Précédent",
+      "ES_C3": "ATRÁS",
+      "IT_C4": "Indietro",
+      "DE_C5": "ZURÜCK",
+      "EN_C6": "BACK",
+      "UNASSIGNED_C7": " ",
+      "EN_C8": "BACK",
+      "UNASSIGNED_C9": " "
+    },
+    "ID_yes": {
+      "EN_C1": "Yes",
+      "FR_C2": "Oui",
+      "ES_C3": "Sí",
+      "IT_C4": "Sì",
+      "DE_C5": "Ja",
+      "EN_C6": "Yes",
+      "UNASSIGNED_C7": " ",
+      "EN_C8": "Yes",
+      "UNASSIGNED_C9": " "
+    },
+    "ID_no": {
+      "EN_C1": "No",
+      "FR_C2": "Non",
+      "ES_C3": "No",
+      "IT_C4": "No",
+      "DE_C5": "Nein",
+      "EN_C6": "No",
+      "UNASSIGNED_C7": " ",
+      "EN_C8": "No",
+      "UNASSIGNED_C9": " "
+    },
+    "ID_main_06": {
+      "EN_C1": "Options",
+      "FR_C2": "Options",
+      "ES_C3": "Opciones",
+      "IT_C4": "Opzioni",
+      "DE_C5": "Optionen",
+      "EN_C6": "Options",
+      "UNASSIGNED_C7": " ",
+      "EN_C8": "Options",
+      "UNASSIGNED_C9": " "
+    },
+    "ID_help": {
+      "EN_C1": "Help",
+      "FR_C2": "Aide",
+      "ES_C3": "Ayuda",
+      "IT_C4": "Aiuto",
+      "DE_C5": "Hilfe",
+      "EN_C6": "Help",
+      "UNASSIGNED_C7": " ",
+      "EN_C8": "Help",
+      "UNASSIGNED_C9": " "
+    }
+  },
+  "native_column_id_status": "No explicit locale numeric IDs in TextPackages: use actual field ordinal only",
+  "columns": [
+    {
+      "index": 0,
+      "label": "KEY",
+      "same_raw_as_english": 0,
+      "blank_or_whitespace": 0
+    },
+    {
+      "index": 1,
+      "label": "EN_C1",
+      "same_raw_as_english": 215,
+      "blank_or_whitespace": 1
+    },
+    {
+      "index": 2,
+      "label": "FR_C2",
+      "same_raw_as_english": 29,
+      "blank_or_whitespace": 1
+    },
+    {
+      "index": 3,
+      "label": "ES_C3",
+      "same_raw_as_english": 22,
+      "blank_or_whitespace": 1
+    },
+    {
+      "index": 4,
+      "label": "IT_C4",
+      "same_raw_as_english": 22,
+      "blank_or_whitespace": 1
+    },
+    {
+      "index": 5,
+      "label": "DE_C5",
+      "same_raw_as_english": 18,
+      "blank_or_whitespace": 1
+    },
+    {
+      "index": 6,
+      "label": "EN_C6",
+      "same_raw_as_english": 205,
+      "blank_or_whitespace": 3
+    },
+    {
+      "index": 7,
+      "label": "UNASSIGNED_C7",
+      "same_raw_as_english": 1,
+      "blank_or_whitespace": 215
+    },
+    {
+      "index": 8,
+      "label": "EN_C8",
+      "same_raw_as_english": 213,
+      "blank_or_whitespace": 1
+    },
+    {
+      "index": 9,
+      "label": "UNASSIGNED_C9",
+      "same_raw_as_english": 1,
+      "blank_or_whitespace": 215
+    }
+  ],
+  "stats": {
+    "native_keys": 215,
+    "physical_fields": 2150,
+    "source_text_slots": 1935,
+    "populated_language_variant_columns": 7,
+    "unassigned_space_columns": 2,
+    "unassigned_space_cells": 430,
+    "marker_occurrences": 101,
+    "english_changes": 208
+  }
+}

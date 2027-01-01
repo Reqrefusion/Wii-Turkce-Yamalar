@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1">
+  <id game="R2TP" developer="41" />
+  <options>
+    <section name="TMNT Smash-Up">
+      <option name="Türkçe" default="1">
+        <choice name="Açık">
+          <patch id="tr" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr">
+    <file disc="/COMMON.PAC" external="R2TP41/files/COMMON.PAC" resize="true" />
+    <file disc="main.dol" external="R2TP41/files/main.dol" />
+    <file disc="/menu/0/HBM.arc" external="R2TP41/files/menu/0/HBM.arc" resize="true" />
+    <file disc="/menu/1/HBM.arc" external="R2TP41/files/menu/1/HBM.arc" resize="true" />
+    <file disc="/menu/0/STRAP.PAC" external="R2TP41/files/menu/0/STRAP.PAC" resize="true" />
+    <file disc="/menu/1/STRAP.PAC" external="R2TP41/files/menu/1/STRAP.PAC" resize="true" />
+    <file disc="/menu/0/EXTRA.PAC" external="R2TP41/files/menu/0/EXTRA.PAC" resize="true" />
+    <file disc="/menu/1/EXTRA.PAC" external="R2TP41/files/menu/1/EXTRA.PAC" resize="true" />
+    <file disc="/menu/0/MAINMENU.PAC" external="R2TP41/files/menu/0/MAINMENU.PAC" resize="true" />
+    <file disc="/menu/1/MAINMENU.PAC" external="R2TP41/files/menu/1/MAINMENU.PAC" resize="true" />
+    <file disc="/menu/0/MISSION.PAC" external="R2TP41/files/menu/0/MISSION.PAC" resize="true" />
+    <file disc="/menu/1/MISSION.PAC" external="R2TP41/files/menu/1/MISSION.PAC" resize="true" />
+    <file disc="/menu/0/OPTION.PAC" external="R2TP41/files/menu/0/OPTION.PAC" resize="true" />
+    <file disc="/menu/1/OPTION.PAC" external="R2TP41/files/menu/1/OPTION.PAC" resize="true" />
+    <file disc="/menu/0/RESULT_MIS.PAC" external="R2TP41/files/menu/0/RESULT_MIS.PAC" resize="true" />
+    <file disc="/menu/1/RESULT_MIS.PAC" external="R2TP41/files/menu/1/RESULT_MIS.PAC" resize="true" />
+    <file disc="/menu/0/RULE.PAC" external="R2TP41/files/menu/0/RULE.PAC" resize="true" />
+    <file disc="/menu/1/RULE.PAC" external="R2TP41/files/menu/1/RULE.PAC" resize="true" />
+    <file disc="/menu/0/STAGE.PAC" external="R2TP41/files/menu/0/STAGE.PAC" resize="true" />
+    <file disc="/menu/1/STAGE.PAC" external="R2TP41/files/menu/1/STAGE.PAC" resize="true" />
+    <file disc="/menu/0/BONUS.PAC" external="R2TP41/files/menu/0/BONUS.PAC" resize="true" />
+    <file disc="/menu/1/BONUS.PAC" external="R2TP41/files/menu/1/BONUS.PAC" resize="true" />
+    <file disc="/menu/0/COLLECTION2D.PAC" external="R2TP41/files/menu/0/COLLECTION2D.PAC" resize="true" />
+    <file disc="/menu/1/COLLECTION2D.PAC" external="R2TP41/files/menu/1/COLLECTION2D.PAC" resize="true" />
+    <file disc="/menu/0/CSEL.PAC" external="R2TP41/files/menu/0/CSEL.PAC" resize="true" />
+    <file disc="/menu/1/CSEL.PAC" external="R2TP41/files/menu/1/CSEL.PAC" resize="true" />
+    <file disc="/menu/0/CUP.PAC" external="R2TP41/files/menu/0/CUP.PAC" resize="true" />
+    <file disc="/menu/1/CUP.PAC" external="R2TP41/files/menu/1/CUP.PAC" resize="true" />
+    <file disc="/menu/0/CUPRESULT.PAC" external="R2TP41/files/menu/0/CUPRESULT.PAC" resize="true" />
+    <file disc="/menu/1/CUPRESULT.PAC" external="R2TP41/files/menu/1/CUPRESULT.PAC" resize="true" />
+    <file disc="/menu/0/CUPSELECT.PAC" external="R2TP41/files/menu/0/CUPSELECT.PAC" resize="true" />
+    <file disc="/menu/1/CUPSELECT.PAC" external="R2TP41/files/menu/1/CUPSELECT.PAC" resize="true" />
+    <file disc="/menu/0/CUPVIEW.PAC" external="R2TP41/files/menu/0/CUPVIEW.PAC" resize="true" />
+    <file disc="/menu/1/CUPVIEW.PAC" external="R2TP41/files/menu/1/CUPVIEW.PAC" resize="true" />
+    <file disc="/menu/0/HOT.PAC" external="R2TP41/files/menu/0/HOT.PAC" resize="true" />
+    <file disc="/menu/1/HOT.PAC" external="R2TP41/files/menu/1/HOT.PAC" resize="true" />
+    <file disc="/menu/0/LOBBY.PAC" external="R2TP41/files/menu/0/LOBBY.PAC" resize="true" />
+    <file disc="/menu/1/LOBBY.PAC" external="R2TP41/files/menu/1/LOBBY.PAC" resize="true" />
+    <file disc="/menu/0/RESULT_BON.PAC" external="R2TP41/files/menu/0/RESULT_BON.PAC" resize="true" />
+    <file disc="/menu/1/RESULT_BON.PAC" external="R2TP41/files/menu/1/RESULT_BON.PAC" resize="true" />
+    <file disc="/menu/0/RESULT_BR.PAC" external="R2TP41/files/menu/0/RESULT_BR.PAC" resize="true" />
+    <file disc="/menu/1/RESULT_BR.PAC" external="R2TP41/files/menu/1/RESULT_BR.PAC" resize="true" />
+    <file disc="/menu/0/RESULT_STR.PAC" external="R2TP41/files/menu/0/RESULT_STR.PAC" resize="true" />
+    <file disc="/menu/1/RESULT_STR.PAC" external="R2TP41/files/menu/1/RESULT_STR.PAC" resize="true" />
+    <file disc="/menu/0/RESULT_SUR.PAC" external="R2TP41/files/menu/0/RESULT_SUR.PAC" resize="true" />
+    <file disc="/menu/1/RESULT_SUR.PAC" external="R2TP41/files/menu/1/RESULT_SUR.PAC" resize="true" />
+    <file disc="/menu/0/TOURNAMENT.PAC" external="R2TP41/files/menu/0/TOURNAMENT.PAC" resize="true" />
+    <file disc="/menu/1/TOURNAMENT.PAC" external="R2TP41/files/menu/1/TOURNAMENT.PAC" resize="true" />
+    <file disc="/menu/0/WIN_ENT.PAC" external="R2TP41/files/menu/0/WIN_ENT.PAC" resize="true" />
+    <file disc="/menu/1/WIN_ENT.PAC" external="R2TP41/files/menu/1/WIN_ENT.PAC" resize="true" />
+    <file disc="/menu/0/WIN_NXT.PAC" external="R2TP41/files/menu/0/WIN_NXT.PAC" resize="true" />
+    <file disc="/menu/1/WIN_NXT.PAC" external="R2TP41/files/menu/1/WIN_NXT.PAC" resize="true" />
+    <file disc="/menu/0/WIN_SEL.PAC" external="R2TP41/files/menu/0/WIN_SEL.PAC" resize="true" />
+    <file disc="/menu/1/WIN_SEL.PAC" external="R2TP41/files/menu/1/WIN_SEL.PAC" resize="true" />
+    <file disc="/menu/0/STAGE0.PAC" external="R2TP41/files/menu/0/STAGE0.PAC" resize="true" />
+    <file disc="/menu/1/STAGE0.PAC" external="R2TP41/files/menu/1/STAGE0.PAC" resize="true" />
+  </patch>
+</wiidisc>

@@ -1,0 +1,152 @@
+{
+  "source": {
+    "source_dol_sha256": "b218e8e28694985e7b7cc29ade0493d0b7fc52f412673c0658e8377ec2903751",
+    "source_dol_size": 3445920,
+    "base": 3216152,
+    "stride": 1552,
+    "count": 388,
+    "bss_base": 2150919296,
+    "bss_size": 1583760,
+    "bank_sha256": {
+      "JP": "14c54479d50f390daa9c0ccb5323b058dec591880fac063948c48d13d402f2e1",
+      "EN": "469ec35e647676ff3023d8bb368faf7f90729406648788b8a0bddee7cd8e0cf4",
+      "FR": "306659b75e81dbf414b5ce85e6ad0ad621c5a2cd3949ccbf0874ca3441c6bb22",
+      "ES": "8708496d1cfedcfbad15a71ca6343d4ec7fe43a9f3d617a8bc58f0c6f24d1993",
+      "IT": "05a859f1693ff2eca1862848cec13b11e50fb40ceeb5e81f7b72e9e55e0388ad",
+      "DE": "12e5b9b60469ffb08c8533babc17d85d4bb66cb79a2147acc34d6e5151c7ddb6"
+    },
+    "counts": {
+      "JP": {
+        "runtime_bss_pointer": 1,
+        "native_nul8": 385,
+        "utf16be": 2
+      },
+      "EN": {
+        "runtime_bss_pointer": 33,
+        "native_nul8": 353,
+        "utf16be": 2
+      },
+      "FR": {
+        "runtime_bss_pointer": 32,
+        "native_nul8": 354,
+        "utf16be": 2
+      },
+      "ES": {
+        "runtime_bss_pointer": 32,
+        "native_nul8": 354,
+        "utf16be": 2
+      },
+      "IT": {
+        "runtime_bss_pointer": 29,
+        "native_nul8": 357,
+        "utf16be": 2
+      },
+      "DE": {
+        "runtime_bss_pointer": 30,
+        "native_nul8": 356,
+        "utf16be": 2
+      }
+    },
+    "canonical_physical_references": 234,
+    "canonical_unique_offsets": 231,
+    "wide_catalog_records": [
+      {
+        "slot": 327,
+        "source_offset": "2E8F04",
+        "source_pointer": "802ECE04",
+        "status": "canonical_source_preserved_utf16be"
+      },
+      {
+        "slot": 328,
+        "source_offset": "2E8F20",
+        "source_pointer": "802ECE20",
+        "status": "canonical_source_preserved_utf16be"
+      }
+    ],
+    "graphics_proof_sha256": "21752dc7e3ce32025f7d5928bd135814368b6b54a111e31743d68eac15881c97"
+  },
+  "unchanged": {
+    "ceviri/.gitattributes": "6eb6d462dc29ee7fa7d4d89b5bbec3e540b3ee544ac32e2e897c5423f3461cb7",
+    "ceviri/opening_subtitles.csv": "f025bd7547ee845450653b013b8d2445dfab64dbee19dc183b549261418f12f8",
+    "ceviri/stage_subtitles.csv": "2d3691e96a9436f2f550a89f34e69b4eb939483d424da0b063c0eea6f9eb0d7f",
+    "ceviri/strings.csv": "a35ad44d279a0e11e930c5338ca98d05137a361fcfa3140968fac25920565537",
+    "ceviri/ui_labels.csv": "613cdfc09feedbd602d5dd6bbf18d2c1e3258d618fcc77c3cd2fdf3184f72075",
+    "ceviri/ui_menu_locale_proofs.csv": "21752dc7e3ce32025f7d5928bd135814368b6b54a111e31743d68eac15881c97",
+    "ceviri/ui_safety.csv": "ffe59a703f64b67a6d34a8d7b2cc5238c5095886d7b8b644ab9fe64695509773",
+    "yama/riivolution/R2VP01/files/label_m_font02eu.bin": "06e65c2d71c48af5d273ff4a996a960757a5673fd14cbb4524c70d7aed4ed8f1",
+    "yama/riivolution/R2VP01/files/label_m_icon03een.bin": "e4f34aa5c433d0b8bb269486894c24705dafe42f0585fc17b1c393b67f284a2b",
+    "yama/riivolution/R2VP01/files/label_menu02een.bin": "c1aa8718b2993dc48b4a0375dfbfcd00e3f41ae724397cffff2fbff953824e7a",
+    "yama/riivolution/R2VP01/files/label_msicon04een.bin": "24cdcbe97c27c576edb851b2c8e1aa5a935a48ea1447b98126b057cb71eba2ef",
+    "yama/riivolution/R2VP01/files/MsgFont_eu.brfnt": "39e2be5f8aa5948b72317e0995cfb36305ab769c4f58a3102ca1cbd3959ffe68",
+    "yama/riivolution/R2VP01/files/opening_tx0_0_01_en.bin": "00143f2b63ce44203eeaf90e96c64db76508c532beffb9a533b1a2168224544e",
+    "yama/riivolution/R2VP01/files/opening_tx0_0_02_en.bin": "a3e169221c54fc3fe20e10dfa79416f59943a1b305766e0d91670158f0a935de",
+    "yama/riivolution/R2VP01/files/opening_tx0_0_03_en.bin": "71cd3a3a968b5db9f15577ab34b114db259658d62be0eba2beb01af07070a98c",
+    "yama/riivolution/R2VP01/files/stage_tx1_1_01_en.bin": "93b75f5098c10b41aa59178afd3eb6ab97eb9d22f69ac83c10387946f8f27413",
+    "yama/riivolution/R2VP01/files/stage_tx1_1_02_en.bin": "767d7b601ad1274849bb986bafeb749c25a595110d5380acd84831921853bd8b",
+    "yama/riivolution/R2VP01/files/stage_tx1_1_03_en.bin": "6a0d1087ae6ae035cf4e9f011cee886776e6a737189f708a3a0760f118dea2ed",
+    "yama/riivolution/R2VP01/files/stage_tx1_1_04_en.bin": "38781771cc3c2b67e87cdfd7f0d9014be129c334e8b72ff1c4d088ddea618a12",
+    "yama/riivolution/R2VP01/files/stage_tx1_2_01_en.bin": "3774810cebce311b5cc5559c1d05786da531b065db816af78565be17fe47f104",
+    "yama/riivolution/R2VP01/files/stage_tx1_2_02_en.bin": "e1c224bd6ec4599eee9148e578ef08a7d91d6ffd0ee81a09e53e92838c9a9651",
+    "yama/riivolution/R2VP01/files/stage_tx1_2_03_en.bin": "6bdc16be6f44c5b9be71e8ca669e4ce616bff222bed902fd92cabdc9f69330d3",
+    "yama/riivolution/R2VP01/files/stage_tx2_1_01_en.bin": "88438b8a4d247fc898f7832aaf6434f861c5f7bee54b49852c75015320212d9d",
+    "yama/riivolution/R2VP01/files/stage_tx2_1_02_en.bin": "db25f38490470865ec9e2faa90474175f17b4a844b9b6de001a6a3d84aef123b",
+    "yama/riivolution/R2VP01/files/stage_tx2_3_01_en.bin": "55d6f7a9f33d500a10a89b60eba796350c0b2ce04d7b89ee20693616eef859f1",
+    "yama/riivolution/R2VP01/files/stage_tx2_3_02_en.bin": "e85b48b80b880068d61ec1724091410deb4bb715550e28b7ebd835150784efb3",
+    "yama/riivolution/R2VP01/files/stage_tx2_3_03_en.bin": "611563242a24036f31723f8e2a8171aed80765cbfa895a10bbdf90246d694887",
+    "yama/riivolution/R2VP01/files/stage_tx2_4_01_en.bin": "636c50b341ec757a4852550fdebc69c3f9b7390921c6ebee28789aed71bf4636",
+    "yama/riivolution/R2VP01/files/stage_tx2_4_02_en.bin": "afcd5eca9024601650f52d1b8aea431687033967436e30ee40750996bbbd8826",
+    "yama/riivolution/R2VP01/files/stage_tx3_1_01_en.bin": "d39297b534f8aa4d018d97a452b90713650475171b9e2e0987538c697e4df946",
+    "yama/riivolution/R2VP01/files/stage_tx3_6_01_en.bin": "d14770a1081bde25072d723dbe4ae655eb0c17960f0fa60c4085b99a1888a966",
+    "yama/riivolution/R2VP01/files/stage_tx4_1_01_en.bin": "a3a0f6f9bdc44c190e948889f3d569951042e91cd887c52b8d22d586af59433e",
+    "yama/riivolution/R2VP01/files/stage_tx4_1_02_en.bin": "c8b814081e3656806f055f7ce7f78a06f1029f7892e1513d74cf85149a55aaa6",
+    "yama/riivolution/R2VP01/files/stage_tx4_1sub_en.bin": "7d82d58a27c66281a1c5f2f305b627d97c4c43e5bbc3b47f10f21f3714f0b750",
+    "yama/riivolution/R2VP01/files/stage_tx4_3_01_en.bin": "e25ef96c128867fb3a225bd595aeaa5aa5cde96ab63e74308a3ba60d70da85bb",
+    "yama/riivolution/R2VP01/files/stage_tx4_3_02_en.bin": "3d8b3ca29df8a5a1c087e63aefbde8be3eb4cd04ffa9ecc3c36543ca898fb887",
+    "yama/riivolution/R2VP01/files/stage_tx4_3_03_en.bin": "fe195c1cd784331a5ac70f81162938c96bec426f0f09db5f82f279923a60f984",
+    "yama/riivolution/R2VP01/files/stage_tx4_3sub_en.bin": "ff398cc0bc9bbf86520224b6496c6d8d36c899e777d2a3707471c0f5b0fdadc9",
+    "yama/riivolution/R2VP01/files/stage_tx5_1_01_en.bin": "08072e90d7b79dfde5f1afab08f2926a63cbc77ca3a3f063a914ed49382e6713",
+    "yama/riivolution/R2VP01/files/stage_tx5_3_01_en.bin": "aacaafa14f4bd17cd673641a7f993177d37dcbc15df0c20985611c20384493a1",
+    "yama/riivolution/R2VP01/files/stage_tx5_3_02_en.bin": "172a0ce45dca0c6421731a2045c03fd41e9c8f204680d514cda2c515f5254270",
+    "yama/riivolution/R2VP01/files/stage_tx5_3_03_en.bin": "71c96f7b3696805d51aff4ed8ce20db86324133a5eed5978120069de203c0dc5",
+    "yama/riivolution/R2VP01/files/stage_tx5_3sb_een.bin": "911888cfe52b66bc34d86adb5594e246016ac9c3c9b970b7aef544c4ef5b0dfd",
+    "yama/riivolution/R2VP01/files/stage_tx6_1_01_en.bin": "a209f26d7ae819c0c4f6c588bc82fc07cd600800f40bbc782eac41e511047c5f",
+    "yama/riivolution/R2VP01/files/stage_tx6_3_01_en.bin": "772e3917d8420cf3a6b241364fbd073ba152d196f3b05e729dcdb720dc559b90",
+    "yama/riivolution/R2VP01/files/stage_tx6_3_02_en.bin": "5bc6bc79c62da34e5532a5c56c3eab76029ab53abb1c93c63106078d7dd0ab91",
+    "yama/riivolution/R2VP01/files/stage_tx6_4_01_en.bin": "7320380a97425069b236df9d6d3ef8c069f1935b30d4598ad4a48b9fdbed9bf0",
+    "yama/riivolution/R2VP01/files/stage_tx6_4_02_en.bin": "9c2a8447c80330048801e59fcb4c30631a36fda1fd95c388b889429b4625b3e4",
+    "yama/riivolution/R2VP01/files/stage_tx6_5_01_en.bin": "7e8d75c8af070bb97edd09252e625e01a2db6e5f7161c4e40677236f8bbc2ac0",
+    "yama/riivolution/R2VP01/files/stage_tx6_5_02_en.bin": "3af9501e78e157d6eea62f6dc37ccc73e0f49b48f7b4881023e35203ebd6698c",
+    "yama/riivolution/R2VP01/files/stage_tx6_5_03_en.bin": "b1b5117fe50a981a09adc2e9f7a641db482b036ad4bc4fdb7d6311f870bc8cc2",
+    "yama/riivolution/R2VP01/files/stage_tx7_0_01een.bin": "5dcbcc8d5bedb6920ed084b12f0805442eb455fcf4fad0cb840902d7f54f3651",
+    "yama/riivolution/R2VP01/files/stage_tx7_1_01_en.bin": "64dd3c037522d0f6f4e3e64746d4a719ebc76a431e8fe9d124441824f02770de",
+    "yama/riivolution/R2VP01/files/stage_tx7_6_01_en.bin": "9426ec932f8bcdccfa4ebd13381727cb5dec1603ac8e44d22a7838865a093913",
+    "yama/riivolution/R2VP01/files/stage_tx7_6_02_en.bin": "8574f1bc1931a74d2be37d907fd294eacd7b20236430490444c3c859803f774c",
+    "yama/riivolution/R2VP01/files/stage_tx7_6_03_en.bin": "bca1fec92d9e7f0af42617514f4edd4f93722ded9ef80bf8dc55fc05e8c48a4f",
+    "yama/riivolution/R2VP01/files/stage_tx7_7_01_en.bin": "c291752716b2b4048a4ff486068a807aa83462942ce1d34d61e0ecc18280684d",
+    "yama/riivolution/R2VP01/files/stage_tx7_7_02_en.bin": "e088b71e0e8e5d66893278631539aa7a084c169dabb9918fb2bf4040e15bf445",
+    "yama/riivolution/R2VP01/files/ui_font03een.bin": "10a8274a87485c072354422770691c74405a62b17907c88dfcc425c06db83f45",
+    "yama/riivolution/R2VP01/files/ui_font06een.bin": "fa32da899a3c5aa0d399c58191dc19a16f64136fb42d1d462ad2702332271c39",
+    "yama/riivolution/R2VP01/files/ui_strapaeen.bin": "2bc61b715e226d5bb393fe470f126ebcafc3ab80703d5119be5f2f0513ff97a2",
+    "yama/riivolution/R2VP01/files/ui_strapbeen.bin": "dc25b6c5c1ffd4355d8db2811d10ddffd0bd727e15c6549958e8a78bf6bbe9ef",
+    "yama/riivolution/R2VP01/sys/main.dol": "4bde2a3547cee45df7ff71dd1f238e3df37e039b876226f2100710e08d7f7952",
+    "yama/riivolution/R2VP01.xml": "2ae66c093c7fb1f2f125f95cd2e72418f9823848c2c292c530112261408c2806"
+  },
+  "historical_wide_catalog_defects": [
+    {
+      "slot": 327,
+      "source_offset": "2E8F04",
+      "source_pointer": "802ECE04",
+      "status": "canonical_empty_misclassified_utf16be"
+    },
+    {
+      "slot": 328,
+      "source_offset": "2E8F20",
+      "source_pointer": "802ECE20",
+      "status": "canonical_empty_misclassified_utf16be"
+    }
+  ],
+  "post_wide_repair": {
+    "ceviri/strings.csv": "025ae6fc567c3c57faf9b79e15134879d0afd5c0d38dc683adb902acbcbbc723",
+    "yama/riivolution/R2VP01/sys/main.dol": "7c3d9a48fb290d2e2fb4f5f236b8226995dadf17e8ab3b0be30eb397c0382f76"
+  }
+}

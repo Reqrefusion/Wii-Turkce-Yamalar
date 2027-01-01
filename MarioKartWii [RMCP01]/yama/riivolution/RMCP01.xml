@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RMCP" />
+  <options>
+    <section name="Mario Kart Channel Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- Türkçe BMG mesajları (Common/Menu/Race/StaffRoll/Number) + kart_kanji_font Türkçe glifleri -->
+    <file disc="/Scene/UI/Award_E.szs" external="RMCP01/files/Scene/UI/Award_E.szs" />
+    <file disc="/Scene/UI/Award_F.szs" external="RMCP01/files/Scene/UI/Award_F.szs" />
+    <file disc="/Scene/UI/Award_G.szs" external="RMCP01/files/Scene/UI/Award_G.szs" />
+    <file disc="/Scene/UI/Award_I.szs" external="RMCP01/files/Scene/UI/Award_I.szs" />
+    <file disc="/Scene/UI/Award_S.szs" external="RMCP01/files/Scene/UI/Award_S.szs" />
+    <file disc="/Scene/UI/Channel_E.szs" external="RMCP01/files/Scene/UI/Channel_E.szs" />
+    <file disc="/Scene/UI/Channel_F.szs" external="RMCP01/files/Scene/UI/Channel_F.szs" />
+    <file disc="/Scene/UI/Channel_G.szs" external="RMCP01/files/Scene/UI/Channel_G.szs" />
+    <file disc="/Scene/UI/Channel_I.szs" external="RMCP01/files/Scene/UI/Channel_I.szs" />
+    <file disc="/Scene/UI/Channel_S.szs" external="RMCP01/files/Scene/UI/Channel_S.szs" />
+    <file disc="/Scene/UI/Event_E.szs" external="RMCP01/files/Scene/UI/Event_E.szs" />
+    <file disc="/Scene/UI/Event_F.szs" external="RMCP01/files/Scene/UI/Event_F.szs" />
+    <file disc="/Scene/UI/Event_G.szs" external="RMCP01/files/Scene/UI/Event_G.szs" />
+    <file disc="/Scene/UI/Event_I.szs" external="RMCP01/files/Scene/UI/Event_I.szs" />
+    <file disc="/Scene/UI/Event_S.szs" external="RMCP01/files/Scene/UI/Event_S.szs" />
+    <file disc="/Scene/UI/Font.szs" external="RMCP01/files/Scene/UI/Font.szs" />
+    <file disc="/Scene/UI/Globe_E.szs" external="RMCP01/files/Scene/UI/Globe_E.szs" />
+    <file disc="/Scene/UI/Globe_F.szs" external="RMCP01/files/Scene/UI/Globe_F.szs" />
+    <file disc="/Scene/UI/Globe_G.szs" external="RMCP01/files/Scene/UI/Globe_G.szs" />
+    <file disc="/Scene/UI/Globe_I.szs" external="RMCP01/files/Scene/UI/Globe_I.szs" />
+    <file disc="/Scene/UI/Globe_S.szs" external="RMCP01/files/Scene/UI/Globe_S.szs" />
+    <file disc="/Scene/UI/MenuMulti_E.szs" external="RMCP01/files/Scene/UI/MenuMulti_E.szs" />
+    <file disc="/Scene/UI/MenuMulti_F.szs" external="RMCP01/files/Scene/UI/MenuMulti_F.szs" />
+    <file disc="/Scene/UI/MenuMulti_G.szs" external="RMCP01/files/Scene/UI/MenuMulti_G.szs" />
+    <file disc="/Scene/UI/MenuMulti_I.szs" external="RMCP01/files/Scene/UI/MenuMulti_I.szs" />
+    <file disc="/Scene/UI/MenuMulti_S.szs" external="RMCP01/files/Scene/UI/MenuMulti_S.szs" />
+    <file disc="/Scene/UI/MenuOther_E.szs" external="RMCP01/files/Scene/UI/MenuOther_E.szs" />
+    <file disc="/Scene/UI/MenuOther_F.szs" external="RMCP01/files/Scene/UI/MenuOther_F.szs" />
+    <file disc="/Scene/UI/MenuOther_G.szs" external="RMCP01/files/Scene/UI/MenuOther_G.szs" />
+    <file disc="/Scene/UI/MenuOther_I.szs" external="RMCP01/files/Scene/UI/MenuOther_I.szs" />
+    <file disc="/Scene/UI/MenuOther_S.szs" external="RMCP01/files/Scene/UI/MenuOther_S.szs" />
+    <file disc="/Scene/UI/MenuSingle_E.szs" external="RMCP01/files/Scene/UI/MenuSingle_E.szs" />
+    <file disc="/Scene/UI/MenuSingle_F.szs" external="RMCP01/files/Scene/UI/MenuSingle_F.szs" />
+    <file disc="/Scene/UI/MenuSingle_G.szs" external="RMCP01/files/Scene/UI/MenuSingle_G.szs" />
+    <file disc="/Scene/UI/MenuSingle_I.szs" external="RMCP01/files/Scene/UI/MenuSingle_I.szs" />
+    <file disc="/Scene/UI/MenuSingle_S.szs" external="RMCP01/files/Scene/UI/MenuSingle_S.szs" />
+    <file disc="/Scene/UI/Present_E.szs" external="RMCP01/files/Scene/UI/Present_E.szs" />
+    <file disc="/Scene/UI/Present_F.szs" external="RMCP01/files/Scene/UI/Present_F.szs" />
+    <file disc="/Scene/UI/Present_G.szs" external="RMCP01/files/Scene/UI/Present_G.szs" />
+    <file disc="/Scene/UI/Present_I.szs" external="RMCP01/files/Scene/UI/Present_I.szs" />
+    <file disc="/Scene/UI/Present_S.szs" external="RMCP01/files/Scene/UI/Present_S.szs" />
+    <file disc="/Scene/UI/Race_E.szs" external="RMCP01/files/Scene/UI/Race_E.szs" />
+    <file disc="/Scene/UI/Race_F.szs" external="RMCP01/files/Scene/UI/Race_F.szs" />
+    <file disc="/Scene/UI/Race_G.szs" external="RMCP01/files/Scene/UI/Race_G.szs" />
+    <file disc="/Scene/UI/Race_I.szs" external="RMCP01/files/Scene/UI/Race_I.szs" />
+    <file disc="/Scene/UI/Race_S.szs" external="RMCP01/files/Scene/UI/Race_S.szs" />
+    <file disc="/Scene/UI/Title_E.szs" external="RMCP01/files/Scene/UI/Title_E.szs" />
+    <file disc="/Scene/UI/Title_F.szs" external="RMCP01/files/Scene/UI/Title_F.szs" />
+    <file disc="/Scene/UI/Title_G.szs" external="RMCP01/files/Scene/UI/Title_G.szs" />
+    <file disc="/Scene/UI/Title_I.szs" external="RMCP01/files/Scene/UI/Title_I.szs" />
+    <file disc="/Scene/UI/Title_S.szs" external="RMCP01/files/Scene/UI/Title_S.szs" />
+    <file disc="/Boot/Strap/eu/English.szs" external="RMCP01/files/Boot/Strap/eu/English.szs" />
+    <file disc="/hbm/homeBtn_ENG.szs" external="RMCP01/files/hbm/homeBtn_ENG.szs" />
+  </patch>
+</wiidisc>

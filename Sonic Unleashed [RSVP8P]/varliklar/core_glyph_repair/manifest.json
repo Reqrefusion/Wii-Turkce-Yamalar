@@ -1,0 +1,1023 @@
+{
+  "title": "RSVP8P",
+  "font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+  "source_font": "Arial regular exact pre-existing core renderer",
+  "padding": 16,
+  "pages": {
+    "continue": {
+      "texture_index": 1,
+      "name": "tr_atlas_000",
+      "legacy_native_sha256": "6cd0a7198219e319df720897dbb99c2e8ee9fa287e702fab8f98de0e05f43d60",
+      "legacy_pixel_sha256": "51c3fcd2ee901fd8463aa7d213201f26265036658426885446d219e0fdb51029",
+      "new_native_sha256": "271b1186317edd709c57346e63be81b6d64b12b5c42f80d1a90383802b2ce15c",
+      "new_pixel_sha256": "308f5e7786c57a61d1f6f3489024183f06781393e8b9c10cf79341d6b4daff77",
+      "changed_pixels": 302,
+      "glyphs": [
+        {
+          "stem": "continue",
+          "key": "18:286",
+          "gid": 44,
+          "native_row_hex": "000000013db800003dc800003e3400003e350000",
+          "rect": [
+            1,
+            23,
+            25,
+            45,
+            46
+          ],
+          "codepoint": 286,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            26.6,
+            40.480000000000004
+          ],
+          "source_tight_bounds": [
+            28,
+            24,
+            40,
+            40
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 5,
+          "clipped_above_page": 0,
+          "source_full": {
+            "png": "continue_44_complete_source.png",
+            "pixels_sha256": "d6c9d1d3cedf834a49caf013da0398816acde6e0fecda12cb4e34d27171b5a8f",
+            "size": [
+              12,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "continue_44_repaired.png",
+            "pixels_sha256": "750a11c0fdebaf755e23bb757eaedd074cd941fdc72f43ddb76717fe610fa2a4",
+            "size": [
+              22,
+              21
+            ]
+          }
+        },
+        {
+          "stem": "continue",
+          "key": "18:304",
+          "gid": 45,
+          "native_row_hex": "000000013e3c00003dc800003e7000003e350000",
+          "rect": [
+            1,
+            47,
+            25,
+            60,
+            46
+          ],
+          "codepoint": 304,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            50.6,
+            40.480000000000004
+          ],
+          "source_tight_bounds": [
+            52,
+            24,
+            55,
+            40
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 3,
+          "clipped_above_page": 0,
+          "source_full": {
+            "png": "continue_45_complete_source.png",
+            "pixels_sha256": "782d6d8727bb7498efaaaa02f23c49f008be3b4b348bb5b741f88aae8d842382",
+            "size": [
+              3,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "continue_45_repaired.png",
+            "pixels_sha256": "bf56276027838cb24dd9f5f76331413c49304612c3f34e17741ae28595d03864",
+            "size": [
+              13,
+              21
+            ]
+          }
+        },
+        {
+          "stem": "continue",
+          "key": "18:214",
+          "gid": 46,
+          "native_row_hex": "000000013e7800003dc800003ea800003e350000",
+          "rect": [
+            1,
+            62,
+            25,
+            84,
+            46
+          ],
+          "codepoint": 214,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            65.6,
+            40.480000000000004
+          ],
+          "source_tight_bounds": [
+            66,
+            24,
+            80,
+            40
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 6,
+          "clipped_above_page": 0,
+          "source_full": {
+            "png": "continue_46_complete_source.png",
+            "pixels_sha256": "5be41b84c34602991facc4df016059d75d29d5232aa6019d725bed571b610cd9",
+            "size": [
+              14,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "continue_46_repaired.png",
+            "pixels_sha256": "9d4ac68309f77755bb7784b7ffe7f6db70f6b245c2cfe68e9a2ff519ee4b9bac",
+            "size": [
+              22,
+              21
+            ]
+          }
+        },
+        {
+          "stem": "continue",
+          "key": "18:220",
+          "gid": 48,
+          "native_row_hex": "000000013ed800003dc800003f0100003e350000",
+          "rect": [
+            1,
+            108,
+            25,
+            129,
+            46
+          ],
+          "codepoint": 220,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            111.6,
+            40.480000000000004
+          ],
+          "source_tight_bounds": [
+            113,
+            24,
+            124,
+            40
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 4,
+          "clipped_above_page": 0,
+          "source_full": {
+            "png": "continue_48_complete_source.png",
+            "pixels_sha256": "adff38aef99140054c6b69accbc42b3d7934b57518fd5e9f2e71a6aa26e42876",
+            "size": [
+              11,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "continue_48_repaired.png",
+            "pixels_sha256": "2abd66b00429c0d93cf0254d82b28de518b628978805f903b0da6fe3c9b59139",
+            "size": [
+              21,
+              21
+            ]
+          }
+        }
+      ],
+      "legacy_onz_sha256": "38c41326a1d735df975e2fcb94c9f6427549c55a8b7590cf3cf23db2936bebb2",
+      "repaired_onz_sha256": "783342957fc4658ed0e92fbb6b56f069b694fae2b223256cedb4cf8a556980fd",
+      "legacy_onz_bytes": 4397,
+      "repaired_onz_bytes": 4423
+    },
+    "stage_next": {
+      "texture_index": 1,
+      "name": "tr_atlas_000",
+      "legacy_native_sha256": "e620cfef1d6ddef66b3281fd835794219e5150f033d32a2c4e63abc828ab6255",
+      "legacy_pixel_sha256": "80216703e207ff73272091dcd4ae599830a81b350cc019950635f382908c8189",
+      "new_native_sha256": "644daaefa90dd40ea6f8878c5f89da821aa09cb07f82f698f86e98f7b027ad7e",
+      "new_pixel_sha256": "80af7bb38f0812d74185908de15ad65a1f10c3713b88ebc6c3184f7bf07cad39",
+      "changed_pixels": 606,
+      "glyphs": [
+        {
+          "stem": "stage_next",
+          "key": "26:286",
+          "gid": 30,
+          "native_row_hex": "000000013f190000000000003f3800003dea0000",
+          "rect": [
+            1,
+            153,
+            0,
+            184,
+            30
+          ],
+          "codepoint": 286,
+          "size_native": 26,
+          "preexisting_draw_position": [
+            158.2,
+            22.36
+          ],
+          "source_tight_bounds": [
+            159,
+            -2,
+            177,
+            22
+          ],
+          "shift_y": 2,
+          "clipped_outside_uv": 14,
+          "clipped_above_page": 14,
+          "source_full": {
+            "png": "stage_next_30_complete_source.png",
+            "pixels_sha256": "eaac549bf961af857178c88d979fe96ecb8f46f2341643ad80ba5a6732b540b9",
+            "size": [
+              18,
+              24
+            ]
+          },
+          "repaired_roi": {
+            "png": "stage_next_30_repaired.png",
+            "pixels_sha256": "6499ca2725c47b13c49e2cd501ae2e10d71daaec31dc574b5c82ad59d9f2c547",
+            "size": [
+              31,
+              30
+            ]
+          }
+        },
+        {
+          "stem": "stage_next",
+          "key": "26:304",
+          "gid": 31,
+          "native_row_hex": "000000013f3a0000000000003f4c00003dea0000",
+          "rect": [
+            1,
+            186,
+            0,
+            204,
+            30
+          ],
+          "codepoint": 304,
+          "size_native": 26,
+          "preexisting_draw_position": [
+            191.2,
+            22.36
+          ],
+          "source_tight_bounds": [
+            193,
+            -2,
+            197,
+            22
+          ],
+          "shift_y": 2,
+          "clipped_outside_uv": 8,
+          "clipped_above_page": 8,
+          "source_full": {
+            "png": "stage_next_31_complete_source.png",
+            "pixels_sha256": "d73b51fd219795410be3adb5a8647f68d218c0c98a3fce1c489225b7b93c758e",
+            "size": [
+              4,
+              24
+            ]
+          },
+          "repaired_roi": {
+            "png": "stage_next_31_repaired.png",
+            "pixels_sha256": "66f5bb93bdcc8006ef3b0c0bc3fae45382e2b74ee5073508011426e7df3ae7de",
+            "size": [
+              18,
+              30
+            ]
+          }
+        },
+        {
+          "stem": "stage_next",
+          "key": "26:214",
+          "gid": 32,
+          "native_row_hex": "000000013f4e0000000000003f6d00003dea0000",
+          "rect": [
+            1,
+            206,
+            0,
+            237,
+            30
+          ],
+          "codepoint": 214,
+          "size_native": 26,
+          "preexisting_draw_position": [
+            211.2,
+            22.36
+          ],
+          "source_tight_bounds": [
+            212,
+            -2,
+            231,
+            22
+          ],
+          "shift_y": 2,
+          "clipped_outside_uv": 12,
+          "clipped_above_page": 12,
+          "source_full": {
+            "png": "stage_next_32_complete_source.png",
+            "pixels_sha256": "63160b545784a5322db1146544ce8a9b28a23dcc19a30da66ad70aef41154566",
+            "size": [
+              19,
+              24
+            ]
+          },
+          "repaired_roi": {
+            "png": "stage_next_32_repaired.png",
+            "pixels_sha256": "8a055c8c77c9582f5581d7550a398424c673f6319ba5b34a1f14180a835d5692",
+            "size": [
+              31,
+              30
+            ]
+          }
+        },
+        {
+          "stem": "stage_next",
+          "key": "26:220",
+          "gid": 34,
+          "native_row_hex": "000000013df000003e0000003e7000003e750000",
+          "rect": [
+            1,
+            30,
+            32,
+            60,
+            62
+          ],
+          "codepoint": 220,
+          "size_native": 26,
+          "preexisting_draw_position": [
+            35.2,
+            54.36
+          ],
+          "source_tight_bounds": [
+            37,
+            30,
+            52,
+            54
+          ],
+          "shift_y": 2,
+          "clipped_outside_uv": 14,
+          "clipped_above_page": 0,
+          "source_full": {
+            "png": "stage_next_34_complete_source.png",
+            "pixels_sha256": "3e5c51f775e2b8f4769f0a852647170599644cb03bbb75dc4710a3c62330a2ab",
+            "size": [
+              15,
+              24
+            ]
+          },
+          "repaired_roi": {
+            "png": "stage_next_34_repaired.png",
+            "pixels_sha256": "009352b4c7fbf43fb8e639af3faf49f8e30f28ac60357ece3f76983a11f92212",
+            "size": [
+              30,
+              30
+            ]
+          }
+        }
+      ],
+      "legacy_onz_sha256": "b6d1d32bde074b82e69c606b7eb112abf5dba5ecf284c49be34207fb858dde72",
+      "repaired_onz_sha256": "354a3debc1574517bc259e116d188df1257e7d38c5e6aeab08abb0759266a357",
+      "legacy_onz_bytes": 5032,
+      "repaired_onz_bytes": 5051
+    },
+    "mission_title": {
+      "texture_index": 1,
+      "name": "tr_atlas_000",
+      "legacy_native_sha256": "c4d0d3e0f85076ea326a88dc2b8feada5f2e39df05d00565267da27ddddf6974",
+      "legacy_pixel_sha256": "690a307c22d10508adcb2d784ca926b8ceb2c207d8839441db013152956540fb",
+      "new_native_sha256": "655723f05bd3cd04fc23edfe9558cd4059be22bacb636d2778ed2dd65039b2f6",
+      "new_pixel_sha256": "50a1951bb7fb26cbc391820ffb5c348a9eb2bc6ee943348a9ba0cc133956aab9",
+      "changed_pixels": 302,
+      "glyphs": [
+        {
+          "stem": "mission_title",
+          "key": "18:304",
+          "gid": 77,
+          "native_row_hex": "00000001000000003db800003d5000003e2d0000",
+          "rect": [
+            1,
+            0,
+            23,
+            13,
+            44
+          ],
+          "codepoint": 304,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            3.6,
+            38.480000000000004
+          ],
+          "source_tight_bounds": [
+            5,
+            22,
+            8,
+            38
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 3,
+          "clipped_above_page": 0,
+          "source_full": {
+            "png": "mission_title_77_complete_source.png",
+            "pixels_sha256": "782d6d8727bb7498efaaaa02f23c49f008be3b4b348bb5b741f88aae8d842382",
+            "size": [
+              3,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "mission_title_77_repaired.png",
+            "pixels_sha256": "bf56276027838cb24dd9f5f76331413c49304612c3f34e17741ae28595d03864",
+            "size": [
+              13,
+              21
+            ]
+          }
+        },
+        {
+          "stem": "mission_title",
+          "key": "18:214",
+          "gid": 79,
+          "native_row_hex": "000000013e1800003db800003e7000003e2d0000",
+          "rect": [
+            1,
+            38,
+            23,
+            60,
+            44
+          ],
+          "codepoint": 214,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            41.6,
+            38.480000000000004
+          ],
+          "source_tight_bounds": [
+            42,
+            22,
+            56,
+            38
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 6,
+          "clipped_above_page": 0,
+          "source_full": {
+            "png": "mission_title_79_complete_source.png",
+            "pixels_sha256": "5be41b84c34602991facc4df016059d75d29d5232aa6019d725bed571b610cd9",
+            "size": [
+              14,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "mission_title_79_repaired.png",
+            "pixels_sha256": "9d4ac68309f77755bb7784b7ffe7f6db70f6b245c2cfe68e9a2ff519ee4b9bac",
+            "size": [
+              22,
+              21
+            ]
+          }
+        },
+        {
+          "stem": "mission_title",
+          "key": "18:286",
+          "gid": 80,
+          "native_row_hex": "000000013e7800003db800003ea800003e2d0000",
+          "rect": [
+            1,
+            62,
+            23,
+            84,
+            44
+          ],
+          "codepoint": 286,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            65.6,
+            38.480000000000004
+          ],
+          "source_tight_bounds": [
+            67,
+            22,
+            79,
+            38
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 5,
+          "clipped_above_page": 0,
+          "source_full": {
+            "png": "mission_title_80_complete_source.png",
+            "pixels_sha256": "d6c9d1d3cedf834a49caf013da0398816acde6e0fecda12cb4e34d27171b5a8f",
+            "size": [
+              12,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "mission_title_80_repaired.png",
+            "pixels_sha256": "750a11c0fdebaf755e23bb757eaedd074cd941fdc72f43ddb76717fe610fa2a4",
+            "size": [
+              22,
+              21
+            ]
+          }
+        },
+        {
+          "stem": "mission_title",
+          "key": "18:220",
+          "gid": 82,
+          "native_row_hex": "000000013ed800003db800003f0100003e2d0000",
+          "rect": [
+            1,
+            108,
+            23,
+            129,
+            44
+          ],
+          "codepoint": 220,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            111.6,
+            38.480000000000004
+          ],
+          "source_tight_bounds": [
+            113,
+            22,
+            124,
+            38
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 4,
+          "clipped_above_page": 0,
+          "source_full": {
+            "png": "mission_title_82_complete_source.png",
+            "pixels_sha256": "adff38aef99140054c6b69accbc42b3d7934b57518fd5e9f2e71a6aa26e42876",
+            "size": [
+              11,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "mission_title_82_repaired.png",
+            "pixels_sha256": "2abd66b00429c0d93cf0254d82b28de518b628978805f903b0da6fe3c9b59139",
+            "size": [
+              21,
+              21
+            ]
+          }
+        }
+      ],
+      "legacy_onz_sha256": "098c3616528b99d567549480f0cd454434fbad772ac54a3ff8ca22098733ac68",
+      "repaired_onz_sha256": "c24d7e439d103cba6dc3e08648d19b5151c7635b86b605357762669641dd8b85",
+      "legacy_onz_bytes": 17175,
+      "repaired_onz_bytes": 17177
+    },
+    "stage_select": {
+      "texture_index": 1,
+      "name": "tr_atlas_000",
+      "legacy_native_sha256": "782e936152f4dad86eefba50c80a158ae0202d4ad524f924d3d220eb28a59d5a",
+      "legacy_pixel_sha256": "7f61adeac0c6231406cced0879d3533719dcd7cdec7c9047c951cf2980e0ae94",
+      "new_native_sha256": "6ff09794d68bdeb2c8606ae594563db672b8b1dbf2992f25e2d5111e371098df",
+      "new_pixel_sha256": "d8a8e05817112b35eb351518cec355687443dc6cfd97976265e43c8d3e3ad251",
+      "changed_pixels": 83,
+      "glyphs": [
+        {
+          "stem": "stage_select",
+          "key": "14:286",
+          "gid": 114,
+          "native_row_hex": "000000013ed600003d9000003ef800003e070000",
+          "rect": [
+            1,
+            107,
+            18,
+            124,
+            34
+          ],
+          "codepoint": 286,
+          "size_native": 14,
+          "preexisting_draw_position": [
+            109.8,
+            30.04
+          ],
+          "source_tight_bounds": [
+            110,
+            17,
+            120,
+            30
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 4,
+          "clipped_above_page": 0,
+          "source_full": {
+            "png": "stage_select_114_complete_source.png",
+            "pixels_sha256": "801b648736ebc486ca2a5d88eafd5786e2e67a314bbfad9a0144d3c7a1206814",
+            "size": [
+              10,
+              13
+            ]
+          },
+          "repaired_roi": {
+            "png": "stage_select_114_repaired.png",
+            "pixels_sha256": "3c65ea0d9cb01f872a73334614876c63d0246ea4649a38db4670cc1f2922d1d4",
+            "size": [
+              17,
+              16
+            ]
+          }
+        }
+      ],
+      "legacy_onz_sha256": "e1cc79bf0fcf7b45ea2591190dbd26bd276f3a60f9789b37efaf34667fc59465",
+      "repaired_onz_sha256": "885f52ce166de8dbe5b1474539bf7cc7fea376e718efb9a6ace7e3a5863080cc",
+      "legacy_onz_bytes": 19041,
+      "repaired_onz_bytes": 19035
+    },
+    "info": {
+      "texture_index": 1,
+      "name": "tr_atlas_000",
+      "legacy_native_sha256": "2cab682a09c0ab64f52dce84b011b9e4e824821190a1a5ae21bf58e3bfa01d69",
+      "legacy_pixel_sha256": "cf19927bfa3538d4bbd295a5ad846539bbdee5aead3b820f4900e6a0903b3c51",
+      "new_native_sha256": "8a3bd3efb7ce1d2b8e2fbaea1dd3eed9659f5fcaf99febdbd5a2f497e6a64346",
+      "new_pixel_sha256": "1222033adac865c33ace08f0d7cad47a8e29bff5ab2b5a452c753c4d7043d848",
+      "changed_pixels": 290,
+      "glyphs": [
+        {
+          "stem": "info",
+          "key": "18:304",
+          "gid": 69,
+          "native_row_hex": "000000013e600000000000003e8a00003da20000",
+          "rect": [
+            1,
+            56,
+            0,
+            69,
+            21
+          ],
+          "codepoint": 304,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            59.6,
+            15.48
+          ],
+          "source_tight_bounds": [
+            61,
+            -1,
+            64,
+            15
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 3,
+          "clipped_above_page": 3,
+          "source_full": {
+            "png": "info_69_complete_source.png",
+            "pixels_sha256": "782d6d8727bb7498efaaaa02f23c49f008be3b4b348bb5b741f88aae8d842382",
+            "size": [
+              3,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "info_69_repaired.png",
+            "pixels_sha256": "bf56276027838cb24dd9f5f76331413c49304612c3f34e17741ae28595d03864",
+            "size": [
+              13,
+              21
+            ]
+          }
+        },
+        {
+          "stem": "info",
+          "key": "18:220",
+          "gid": 70,
+          "native_row_hex": "000000013e8e0000000000003eb800003da20000",
+          "rect": [
+            1,
+            71,
+            0,
+            92,
+            21
+          ],
+          "codepoint": 220,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            74.6,
+            15.48
+          ],
+          "source_tight_bounds": [
+            76,
+            -1,
+            87,
+            15
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 4,
+          "clipped_above_page": 4,
+          "source_full": {
+            "png": "info_70_complete_source.png",
+            "pixels_sha256": "adff38aef99140054c6b69accbc42b3d7934b57518fd5e9f2e71a6aa26e42876",
+            "size": [
+              11,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "info_70_repaired.png",
+            "pixels_sha256": "2abd66b00429c0d93cf0254d82b28de518b628978805f903b0da6fe3c9b59139",
+            "size": [
+              21,
+              21
+            ]
+          }
+        },
+        {
+          "stem": "info",
+          "key": "18:286",
+          "gid": 77,
+          "native_row_hex": "000000013f5c0000000000003f7200003da20000",
+          "rect": [
+            1,
+            220,
+            0,
+            242,
+            21
+          ],
+          "codepoint": 286,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            223.6,
+            15.48
+          ],
+          "source_tight_bounds": [
+            225,
+            -1,
+            237,
+            15
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 5,
+          "clipped_above_page": 5,
+          "source_full": {
+            "png": "info_77_complete_source.png",
+            "pixels_sha256": "d6c9d1d3cedf834a49caf013da0398816acde6e0fecda12cb4e34d27171b5a8f",
+            "size": [
+              12,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "info_77_repaired.png",
+            "pixels_sha256": "750a11c0fdebaf755e23bb757eaedd074cd941fdc72f43ddb76717fe610fa2a4",
+            "size": [
+              22,
+              21
+            ]
+          }
+        },
+        {
+          "stem": "info",
+          "key": "18:214",
+          "gid": 78,
+          "native_row_hex": "00000001000000003db800003db000003e2d0000",
+          "rect": [
+            1,
+            0,
+            23,
+            22,
+            44
+          ],
+          "codepoint": 214,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            3.6,
+            38.480000000000004
+          ],
+          "source_tight_bounds": [
+            4,
+            22,
+            18,
+            38
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 6,
+          "clipped_above_page": 0,
+          "source_full": {
+            "png": "info_78_complete_source.png",
+            "pixels_sha256": "5be41b84c34602991facc4df016059d75d29d5232aa6019d725bed571b610cd9",
+            "size": [
+              14,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "info_78_repaired.png",
+            "pixels_sha256": "9d4ac68309f77755bb7784b7ffe7f6db70f6b245c2cfe68e9a2ff519ee4b9bac",
+            "size": [
+              22,
+              21
+            ]
+          }
+        }
+      ],
+      "legacy_onz_sha256": "8e845943e7af8e70c3de1000d0f9b600daae7521f99de0009bd0b4db34d21bc1",
+      "repaired_onz_sha256": "9fbe977fe7910066ff1d72d2dbe754f266cff0d067924f44ed8ed2b8db52ebd8",
+      "legacy_onz_bytes": 35649,
+      "repaired_onz_bytes": 35657
+    },
+    "telop": {
+      "texture_index": 1,
+      "name": "tr_atlas_000",
+      "legacy_native_sha256": "526d6d220f8fac2fbe35e3e035a1df592a4fd8f69126663f633e51103f7fd3a2",
+      "legacy_pixel_sha256": "3477c074828fb55cb34b77766c421f500618b1ff5f17f35e2477509a58eabdd4",
+      "new_native_sha256": "8ccedf9e80782d7f63b099606ecb063af78fdeb344465fd0e61d6a391562a22f",
+      "new_pixel_sha256": "81bc46866656cc7a65a2a6b829409c66c033a2a4696b943db69d01abf44db4bd",
+      "changed_pixels": 289,
+      "glyphs": [
+        {
+          "stem": "telop",
+          "key": "18:214",
+          "gid": 72,
+          "native_row_hex": "000000013f070000000000003f1d00003da20000",
+          "rect": [
+            1,
+            135,
+            0,
+            157,
+            21
+          ],
+          "codepoint": 214,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            138.6,
+            15.48
+          ],
+          "source_tight_bounds": [
+            139,
+            -1,
+            153,
+            15
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 6,
+          "clipped_above_page": 6,
+          "source_full": {
+            "png": "telop_72_complete_source.png",
+            "pixels_sha256": "5be41b84c34602991facc4df016059d75d29d5232aa6019d725bed571b610cd9",
+            "size": [
+              14,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "telop_72_repaired.png",
+            "pixels_sha256": "9d4ac68309f77755bb7784b7ffe7f6db70f6b245c2cfe68e9a2ff519ee4b9bac",
+            "size": [
+              22,
+              21
+            ]
+          }
+        },
+        {
+          "stem": "telop",
+          "key": "18:304",
+          "gid": 75,
+          "native_row_hex": "000000013f4b0000000000003f5800003da20000",
+          "rect": [
+            1,
+            203,
+            0,
+            216,
+            21
+          ],
+          "codepoint": 304,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            206.6,
+            15.48
+          ],
+          "source_tight_bounds": [
+            208,
+            -1,
+            211,
+            15
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 3,
+          "clipped_above_page": 3,
+          "source_full": {
+            "png": "telop_75_complete_source.png",
+            "pixels_sha256": "782d6d8727bb7498efaaaa02f23c49f008be3b4b348bb5b741f88aae8d842382",
+            "size": [
+              3,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "telop_75_repaired.png",
+            "pixels_sha256": "bf56276027838cb24dd9f5f76331413c49304612c3f34e17741ae28595d03864",
+            "size": [
+              13,
+              21
+            ]
+          }
+        },
+        {
+          "stem": "telop",
+          "key": "18:220",
+          "gid": 76,
+          "native_row_hex": "000000013f5a0000000000003f6f00003da20000",
+          "rect": [
+            1,
+            218,
+            0,
+            239,
+            21
+          ],
+          "codepoint": 220,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            221.6,
+            15.48
+          ],
+          "source_tight_bounds": [
+            223,
+            -1,
+            234,
+            15
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 4,
+          "clipped_above_page": 4,
+          "source_full": {
+            "png": "telop_76_complete_source.png",
+            "pixels_sha256": "adff38aef99140054c6b69accbc42b3d7934b57518fd5e9f2e71a6aa26e42876",
+            "size": [
+              11,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "telop_76_repaired.png",
+            "pixels_sha256": "2abd66b00429c0d93cf0254d82b28de518b628978805f903b0da6fe3c9b59139",
+            "size": [
+              21,
+              21
+            ]
+          }
+        },
+        {
+          "stem": "telop",
+          "key": "18:286",
+          "gid": 79,
+          "native_row_hex": "000000013e2c00003db800003e8200003e2d0000",
+          "rect": [
+            1,
+            43,
+            23,
+            65,
+            44
+          ],
+          "codepoint": 286,
+          "size_native": 18,
+          "preexisting_draw_position": [
+            46.6,
+            38.480000000000004
+          ],
+          "source_tight_bounds": [
+            48,
+            22,
+            60,
+            38
+          ],
+          "shift_y": 1,
+          "clipped_outside_uv": 5,
+          "clipped_above_page": 0,
+          "source_full": {
+            "png": "telop_79_complete_source.png",
+            "pixels_sha256": "d6c9d1d3cedf834a49caf013da0398816acde6e0fecda12cb4e34d27171b5a8f",
+            "size": [
+              12,
+              16
+            ]
+          },
+          "repaired_roi": {
+            "png": "telop_79_repaired.png",
+            "pixels_sha256": "750a11c0fdebaf755e23bb757eaedd074cd941fdc72f43ddb76717fe610fa2a4",
+            "size": [
+              22,
+              21
+            ]
+          }
+        }
+      ],
+      "legacy_onz_sha256": "99ceea8c720d5d428d4a67565966cc7bba616bddf969e75fc493393b3e77149c",
+      "repaired_onz_sha256": "6557058fc45da8a01c3641a7ea37a576a7bbeb561cfcfe63670d57cd9bcd3b10",
+      "legacy_onz_bytes": 26762,
+      "repaired_onz_bytes": 26777
+    }
+  },
+  "total_changed_native_pixels": 1872
+}

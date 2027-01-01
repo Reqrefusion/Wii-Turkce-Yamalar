@@ -1,0 +1,641 @@
+{
+  "title_id": "RJ2E52",
+  "region": "USA",
+  "source_fst_sha256": "7634c6a5ca29ed8f415a22a1831b5f512a454fc8def912b1481570f8919343a2",
+  "main_native_locale_bank_counts": {
+    "english": 24,
+    "french": 24,
+    "german": 0,
+    "italian": 0,
+    "spanish": 0
+  },
+  "empty_locale_directories": [
+    "german",
+    "italian",
+    "spanish"
+  ],
+  "banks": {
+    "MontenegroTrain.ff": {
+      "english": {
+        "disc_path": "/english/MontenegroTrain.ff",
+        "source_size": 14950688,
+        "source_sha256": "6a5a8728b13e6e841b9a2538d05d0327d9221feca646b84be13c4fb00bb72824",
+        "zone_sha256": "12cb959812a1409ecf02fa25b9c35d3ff5868a181cfd05e9bde6933b97de3d15",
+        "zone_size": 30114628,
+        "asset_table_offset": 12682,
+        "asset_table_sha256": "ce04d1557b688ae26edcaa6e45672bce7408153f55842d7768f716a290df15c2",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/MontenegroTrain.ff",
+        "source_size": 14950624,
+        "source_sha256": "d454dbf527d6f75c96c7f1e940caeb9283ea13bf5f0d4b8b3949756d3aa3447b",
+        "zone_sha256": "2fa27a314ea04f8c684b141900ce0c42a1c8c4adffe8c70429090be17d749694",
+        "zone_size": 30114473,
+        "asset_table_offset": 12682,
+        "asset_table_sha256": "ce04d1557b688ae26edcaa6e45672bce7408153f55842d7768f716a290df15c2",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "airport.ff": {
+      "english": {
+        "disc_path": "/english/airport.ff",
+        "source_size": 15098048,
+        "source_sha256": "8fabce1d9cb295460b944ffb27028c404d362c33b5830a66a224269d22b82315",
+        "zone_sha256": "6910eaeb2237167d2e96b21135038f73a0ccff4ef21579e2bcfbe270c9096caa",
+        "zone_size": 28807945,
+        "asset_table_offset": 15629,
+        "asset_table_sha256": "2a61706282afb78edeb80b6d66a0869072af185a90ab25a6df36f04db43639eb",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/airport.ff",
+        "source_size": 15095328,
+        "source_sha256": "c4532c8ffc37986dda1ea09e41e62017880e8a15e9bfb376c8c771f954219be3",
+        "zone_sha256": "ffad9e8c47dd65aa80246c36e2c55cfe67f6b4821b5dc64866e02e21bb560a61",
+        "zone_size": 28807580,
+        "asset_table_offset": 15629,
+        "asset_table_sha256": "2a61706282afb78edeb80b6d66a0869072af185a90ab25a6df36f04db43639eb",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "barge.ff": {
+      "english": {
+        "disc_path": "/english/barge.ff",
+        "source_size": 15339744,
+        "source_sha256": "2661ac20f7dbad5f8a3f396a2f058f50587af7bb988eaa0cc5025d63535bb8ee",
+        "zone_sha256": "b817310eb66453f8734c4a6b1e7375420c56227a87f8894895da713ee5ddea0e",
+        "zone_size": 28700593,
+        "asset_table_offset": 13836,
+        "asset_table_sha256": "4e2aaad24617b227f4aa0faaee5119a44b2b2f193a203efaf0fd145034963560",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/barge.ff",
+        "source_size": 15337408,
+        "source_sha256": "e0b5c68b4de540c1acdbeda5a166066e1236976afc093124fe0ebfc1337a1e0b",
+        "zone_sha256": "0efed9965af574cb0d9e1b2d6c325ff4c21ccc7cb454bd25a20b4d228d98a783",
+        "zone_size": 28700378,
+        "asset_table_offset": 13836,
+        "asset_table_sha256": "4e2aaad24617b227f4aa0faaee5119a44b2b2f193a203efaf0fd145034963560",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "casino.ff": {
+      "english": {
+        "disc_path": "/english/casino.ff",
+        "source_size": 15871744,
+        "source_sha256": "2ce3ad4e28fd93a87f4537e6fc6c16e62d60f635cc5180c3a0818de4e571cf04",
+        "zone_sha256": "3087faa51c080b7a9b1919f901ee0be1438a5b9ff68d13f807d33e4ed809eecb",
+        "zone_size": 29210882,
+        "asset_table_offset": 18128,
+        "asset_table_sha256": "81a7ab2cef1ab893569b43b308925f611f8eb71c0d932bf865f668d986517206",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/casino.ff",
+        "source_size": 15870464,
+        "source_sha256": "c25413db257cd4c486c0c83150fe567501df53148a721eb6f5365f24aec71753",
+        "zone_sha256": "2eb3ec202baed286347e5b56112cf76cfdec789a83050b22d78a3cf7fa90672a",
+        "zone_size": 29210727,
+        "asset_table_offset": 18128,
+        "asset_table_sha256": "81a7ab2cef1ab893569b43b308925f611f8eb71c0d932bf865f668d986517206",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "casino_poison.ff": {
+      "english": {
+        "disc_path": "/english/casino_poison.ff",
+        "source_size": 14358944,
+        "source_sha256": "49a30ec44a3ea62d890dfa61665284be0d4ddc11caeaec95315ecd746e56cfc4",
+        "zone_sha256": "053581b2699e59a9c9407e836d729437ccd857365b2773be2449a6337df9b0dd",
+        "zone_size": 26858450,
+        "asset_table_offset": 11807,
+        "asset_table_sha256": "c75c993e1de7eb983f9b751e9b38cb6ea2d9a3f0673c48cedc118aba672bdc9a",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/casino_poison.ff",
+        "source_size": 14356832,
+        "source_sha256": "6b36dffb9be2c22866816ef0cc2e176e78f71ee1b297073ffeaf0a81927377b9",
+        "zone_sha256": "162bdb3a593c829cb9fb485a124832c7dfd340b49ef6a263a43d3ab43d645d90",
+        "zone_size": 26858272,
+        "asset_table_offset": 11807,
+        "asset_table_sha256": "c75c993e1de7eb983f9b751e9b38cb6ea2d9a3f0673c48cedc118aba672bdc9a",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "code_post_gfx.ff": {
+      "english": {
+        "disc_path": "/english/code_post_gfx.ff",
+        "source_size": 596928,
+        "source_sha256": "7c4749c64d215515c38fc9fd4e9c24daafb17688157266d2e398d78d2cbb0169",
+        "zone_sha256": "841b30eff44f37c8410667ae10047845ac008e7f3f7afcad7dfb9c6472e1579a",
+        "zone_size": 1502985,
+        "asset_table_offset": 1714,
+        "asset_table_sha256": "8bd6a9f16bb5d2e2abc2caba76bc0f74df2eebfca2923e751014525c1cdb7b7b",
+        "native_localize_count": 56,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 0
+      },
+      "french": {
+        "disc_path": "/french/code_post_gfx.ff",
+        "source_size": 597152,
+        "source_sha256": "eda8757bb2fdadebfc903b5c21f018500369e08390e80d604753ac7edd505468",
+        "zone_sha256": "ceeb233008043b8e8a0cd579fd25b3d9916b7d126b2084d36a8df6a5e9c6c8a9",
+        "zone_size": 1503281,
+        "asset_table_offset": 1714,
+        "asset_table_sha256": "8bd6a9f16bb5d2e2abc2caba76bc0f74df2eebfca2923e751014525c1cdb7b7b",
+        "native_localize_count": 56,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 0
+      }
+    },
+    "code_post_gfx_final.ff": {
+      "english": {
+        "disc_path": "/english/code_post_gfx_final.ff",
+        "source_size": 576224,
+        "source_sha256": "066b94f47e811774030564502482c203dae187a746b946c589c2d76ab1129954",
+        "zone_sha256": "5d08d3e01c694b0c632d3db13778543c4b5b62153c92f3d899f166b963ae2b6a",
+        "zone_size": 1407975,
+        "asset_table_offset": 1714,
+        "asset_table_sha256": "b280776fae957cf2fd3fb0b992be58398fb1fe37db936fb0aa20c0c4387d8dd3",
+        "native_localize_count": 56,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 0
+      },
+      "french": {
+        "disc_path": "/french/code_post_gfx_final.ff",
+        "source_size": 576544,
+        "source_sha256": "7be70fd57aaf1ce5687502dee3976b84a192168678464e033e28914948f67886",
+        "zone_sha256": "d4516ae68ba77d91d8a8d1391556f65397c49f4e9634001fa25299c44615836c",
+        "zone_size": 1408271,
+        "asset_table_offset": 1714,
+        "asset_table_sha256": "b280776fae957cf2fd3fb0b992be58398fb1fe37db936fb0aa20c0c4387d8dd3",
+        "native_localize_count": 56,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 0
+      }
+    },
+    "code_post_gfx_mp.ff": {
+      "english": {
+        "disc_path": "/english/code_post_gfx_mp.ff",
+        "source_size": 637056,
+        "source_sha256": "246ada20042ab48f009b04109c68816375883d4afeedd272b9acc24bd35f4cd3",
+        "zone_sha256": "24b556d57f386606de372c990e33a03647e567b3143315a007ba9eea30d24823",
+        "zone_size": 1610192,
+        "asset_table_offset": 2481,
+        "asset_table_sha256": "39995ebb646f1666ac32c0a8f96c0dd4524821269e7c5d51d2e6e72a9e03a646",
+        "native_localize_count": 56,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 1
+      },
+      "french": {
+        "disc_path": "/french/code_post_gfx_mp.ff",
+        "source_size": 637760,
+        "source_sha256": "e01c1b858d5f67cc25b8fc021deadf0e99d2c382a2d1499d6a13d926fc5b5508",
+        "zone_sha256": "eb09b1034f0c0883a470de72df09c5531c37e7770cb82d56cbc72e74d26bf5d4",
+        "zone_size": 1610488,
+        "asset_table_offset": 2481,
+        "asset_table_sha256": "39995ebb646f1666ac32c0a8f96c0dd4524821269e7c5d51d2e6e72a9e03a646",
+        "native_localize_count": 56,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 1
+      }
+    },
+    "common.ff": {
+      "english": {
+        "disc_path": "/english/common.ff",
+        "source_size": 5202144,
+        "source_sha256": "ef996bcf72f11945db83f8f8e43ebc8d2a7a285e192501c90ad3ec713ec2bb68",
+        "zone_sha256": "112d73d5dd90c20b34ea9d93bacad090ff3e54f04a4628d95a5c91c1c3abd9a3",
+        "zone_size": 11283192,
+        "asset_table_offset": 9197,
+        "asset_table_sha256": "553a24e47935b638cac1825272f7998bc2aa46cd9550c064897595fc381ae177",
+        "native_localize_count": 1705,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 0
+      },
+      "french": {
+        "disc_path": "/french/common.ff",
+        "source_size": 5206400,
+        "source_sha256": "7b15bb30c73d81b27efcc01fc70e94cd16a4c907c054506941460db89305d97e",
+        "zone_sha256": "b09a7b0ab66a46c8b94723bcca9389a3986acb39af38dda93854414097b471be",
+        "zone_size": 11294385,
+        "asset_table_offset": 9197,
+        "asset_table_sha256": "553a24e47935b638cac1825272f7998bc2aa46cd9550c064897595fc381ae177",
+        "native_localize_count": 1705,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 0
+      }
+    },
+    "common_final.ff": {
+      "english": {
+        "disc_path": "/english/common_final.ff",
+        "source_size": 5199488,
+        "source_sha256": "30bad5282eae6990235e06b39310384145418b0461598a2ba267964f343ee701",
+        "zone_sha256": "e1818b6871b5d486511944996859553f21bd42333641cd6b9fa8e136ae31703c",
+        "zone_size": 11279345,
+        "asset_table_offset": 9184,
+        "asset_table_sha256": "171ba9c1421eb21d8b77194d3de047fbf18c3c8862d5f54582264cdee754448c",
+        "native_localize_count": 1705,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 0
+      },
+      "french": {
+        "disc_path": "/french/common_final.ff",
+        "source_size": 5204672,
+        "source_sha256": "c279fe30435ea4de70ce221c9342e4891ccec96b247ab093d5d1f7708540edc5",
+        "zone_sha256": "b288ecf6b4d4c1ddae7cb13c178189c74a9e839e17e2ba07db9734d1a23d0ecd",
+        "zone_size": 11290538,
+        "asset_table_offset": 9184,
+        "asset_table_sha256": "171ba9c1421eb21d8b77194d3de047fbf18c3c8862d5f54582264cdee754448c",
+        "native_localize_count": 1705,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 0
+      }
+    },
+    "common_mp.ff": {
+      "english": {
+        "disc_path": "/english/common_mp.ff",
+        "source_size": 8712320,
+        "source_sha256": "3aba2f7283527ce42bda806f4b9ef99abc97c6203dd7df75da68da630989120c",
+        "zone_sha256": "34a56bf437c875fcf973c0f0c4fe7ed063085738f7b622695a3cca1d4e17960b",
+        "zone_size": 18932558,
+        "asset_table_offset": 9377,
+        "asset_table_sha256": "74c82e09ac2c60b5d7a136a1a9aed8f476351a7f529f4d03a5d4d322156625e3",
+        "native_localize_count": 2714,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 1
+      },
+      "french": {
+        "disc_path": "/french/common_mp.ff",
+        "source_size": 8714208,
+        "source_sha256": "9ba0949fbde94d73117fb208b82ae355d6dc927838b6c20dde944ad1ed4d3bf6",
+        "zone_sha256": "1725bb56d127e831f38d2d1f7db96da5930479a60692bf90bda4ce5fb5ed3c64",
+        "zone_size": 18946733,
+        "asset_table_offset": 9377,
+        "asset_table_sha256": "74c82e09ac2c60b5d7a136a1a9aed8f476351a7f529f4d03a5d4d322156625e3",
+        "native_localize_count": 2714,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 1
+      }
+    },
+    "constructionsite.ff": {
+      "english": {
+        "disc_path": "/english/constructionsite.ff",
+        "source_size": 15867552,
+        "source_sha256": "f02378e5573921fbb023b15a57dfdf8320b31cf451d4ed6fb0b0462e0dadaa10",
+        "zone_sha256": "6cd7b75778223ee5a88940d06827b9ec3d4d7dcd4788b7f1972d32e4cc42c7da",
+        "zone_size": 29015753,
+        "asset_table_offset": 9232,
+        "asset_table_sha256": "fd3ab7dc91a924a7037c5c471edc44f1f280da54f6cb6f2285350dde5ac8005c",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/constructionsite.ff",
+        "source_size": 15864992,
+        "source_sha256": "c011ac964594c355843d421d28269f28fcc3cafacfabc595ea2a5c24cec4b3df",
+        "zone_sha256": "67c36baa43f1b0c543a4dd0c34171041942ee9f28b1a1f8a22bcca727c6c4606",
+        "zone_size": 29015142,
+        "asset_table_offset": 9232,
+        "asset_table_sha256": "fd3ab7dc91a924a7037c5c471edc44f1f280da54f6cb6f2285350dde5ac8005c",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "eco_hotel.ff": {
+      "english": {
+        "disc_path": "/english/eco_hotel.ff",
+        "source_size": 15514272,
+        "source_sha256": "215ce62523a8cc6e1c30d0702c74b5f8d68fb77f4cca51edd89bc68b9a0768ef",
+        "zone_sha256": "18d7922789ee4dcd8167efd5440591739200cb14fca20d3f3434054be460b3df",
+        "zone_size": 30623852,
+        "asset_table_offset": 18923,
+        "asset_table_sha256": "c1327e08d54007fc9cf7d70c713196771dea29ca31fbb61793ad4d08e31b5136",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/eco_hotel.ff",
+        "source_size": 15513792,
+        "source_sha256": "210ef3cc89e05465e0100f5dd15511cc74f1d253890733bd1a256f175355f166",
+        "zone_sha256": "152fe18d6561dafef2a773bef25fd3520767a381ccd92bec9027e7208804c63d",
+        "zone_size": 30623678,
+        "asset_table_offset": 18923,
+        "asset_table_sha256": "c1327e08d54007fc9cf7d70c713196771dea29ca31fbb61793ad4d08e31b5136",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "gettler.ff": {
+      "english": {
+        "disc_path": "/english/gettler.ff",
+        "source_size": 15738016,
+        "source_sha256": "0c291ae9bfca03031805d1c5544bfb3ce630e4355e4be57fc16465d6bdf581ec",
+        "zone_sha256": "fa974fa4f4fcdfe5228101d1a748741c64ae800dd54dcba65e96ad77394a713d",
+        "zone_size": 30131957,
+        "asset_table_offset": 11832,
+        "asset_table_sha256": "6f9c78d096cef8592b3c67d214b775914ae9a6c758b3e10d730e23388a80b4ae",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/gettler.ff",
+        "source_size": 15734400,
+        "source_sha256": "d12c0f141aa637b03aa20c0f0361d13a2e6fd650dac27c587ac2d7e23ee6fb9f",
+        "zone_sha256": "c2759c4cd48a5f428aeef2d40faa0dde03b5b8cff040cc36f9cb3a2d4f701e7b",
+        "zone_size": 30131660,
+        "asset_table_offset": 11832,
+        "asset_table_sha256": "6f9c78d096cef8592b3c67d214b775914ae9a6c758b3e10d730e23388a80b4ae",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "operahouse.ff": {
+      "english": {
+        "disc_path": "/english/operahouse.ff",
+        "source_size": 16643328,
+        "source_sha256": "dafd10cbb22c3ef886a702836bb785c31ec30dc42e8d344afde23785ae612156",
+        "zone_sha256": "a26d6a1df727c809073d5519d9cecd176ab601f69e5b3f72db44ac84bca5b3ca",
+        "zone_size": 30694750,
+        "asset_table_offset": 11097,
+        "asset_table_sha256": "d09a68e731bfa467736a52c4606564af5ea5fe62ad2d3744eb72e8ff9673e31a",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/operahouse.ff",
+        "source_size": 16641664,
+        "source_sha256": "0dcd50fe0db7b49c47df1298b3d174d2307e9152ca0ba3179f150f01a9e6e11b",
+        "zone_sha256": "7f7ebd4768e0adab9b3cf7a37453ca1724be53432e420eb6b3e0b6daec719b27",
+        "zone_size": 30694444,
+        "asset_table_offset": 11097,
+        "asset_table_sha256": "d09a68e731bfa467736a52c4606564af5ea5fe62ad2d3744eb72e8ff9673e31a",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "sciencecenter_a.ff": {
+      "english": {
+        "disc_path": "/english/sciencecenter_a.ff",
+        "source_size": 15479968,
+        "source_sha256": "2b9c92808fe5dbb73fcd2e3c2bbe1d4aa9f31204a1d97ecd86f5c103af224a8a",
+        "zone_sha256": "22764842aba54a29650c36fc7e1e8f68ba81c14ca9cf1ce3ecc7b9c6f73215df",
+        "zone_size": 29111244,
+        "asset_table_offset": 19555,
+        "asset_table_sha256": "f8d76c01bfdb14475e22b48376ab40a2e34cf50e6a985928207de0c3dab816fd",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/sciencecenter_a.ff",
+        "source_size": 15478336,
+        "source_sha256": "7cfb27eb8fb9dc3407176d622f054f8cce0b0507df64684410fb3719fff860e8",
+        "zone_sha256": "e979e8819a1a7240f775d5f9627090f90c565b1abbfb79edc58f61ec656749ba",
+        "zone_size": 29110939,
+        "asset_table_offset": 19555,
+        "asset_table_sha256": "f8d76c01bfdb14475e22b48376ab40a2e34cf50e6a985928207de0c3dab816fd",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "sciencecenter_b.ff": {
+      "english": {
+        "disc_path": "/english/sciencecenter_b.ff",
+        "source_size": 15456672,
+        "source_sha256": "2daa5db8ddad976854450917f8e2e062afc827207fb2b3a6f3c6b3bece71be81",
+        "zone_sha256": "6e8276528487530734309a121dc63a7e04ec2cfef2132f234224d1bbd3a3a473",
+        "zone_size": 28655398,
+        "asset_table_offset": 15134,
+        "asset_table_sha256": "cf910d6e12ee5cf808e42024d11f5d2597da1867bd5f0c566548ea1ca6838f28",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/sciencecenter_b.ff",
+        "source_size": 15455616,
+        "source_sha256": "2f909ff86f965d0d4ca5218aeab5ad96964ff2d98edf4e6f4a718a973e4f27d6",
+        "zone_sha256": "1eee129f3be4575cd9bf212555a2d08750567cbc98e1124664562fd547db7702",
+        "zone_size": 28655172,
+        "asset_table_offset": 15134,
+        "asset_table_sha256": "cf910d6e12ee5cf808e42024d11f5d2597da1867bd5f0c566548ea1ca6838f28",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "shantytown.ff": {
+      "english": {
+        "disc_path": "/english/shantytown.ff",
+        "source_size": 16581504,
+        "source_sha256": "ab0c8435b0714ac4dcd87ba28ceced49aba94810ed025b07e0c9dd818562001d",
+        "zone_sha256": "49af31bc88e54e1a7dcdc6740d1e2959679ac0813d4f3beb2cdd265ac3a3d363",
+        "zone_size": 29225771,
+        "asset_table_offset": 13689,
+        "asset_table_sha256": "96d7e7c9b09ff019550c8ce3b15c13ed51ff4c4961c909d12cb67c3fc3896f32",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/shantytown.ff",
+        "source_size": 16576416,
+        "source_sha256": "85432be4f3898c30546c4eeac210aaf1733168f342f7565bddd69fe72c8b8529",
+        "zone_sha256": "b67d12f2419889b9803f11c43dc63de53745b58e942ae58a8c858dc5a98428db",
+        "zone_size": 29225179,
+        "asset_table_offset": 13689,
+        "asset_table_sha256": "96d7e7c9b09ff019550c8ce3b15c13ed51ff4c4961c909d12cb67c3fc3896f32",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "siena.ff": {
+      "english": {
+        "disc_path": "/english/siena.ff",
+        "source_size": 14074688,
+        "source_sha256": "fb4c79e74f465ccb046018e9f9b5e5aebb5789879c39850af2c7dda060c883db",
+        "zone_sha256": "fbdf29b853e5635aa023b0da093e172b909a1de5ad84a9433e1acd62f6e75c85",
+        "zone_size": 23684079,
+        "asset_table_offset": 9151,
+        "asset_table_sha256": "793128a6725ff7f826e81c657bf360d4a0ccf6307638de6d05a1b9e8b7b26a96",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/siena.ff",
+        "source_size": 14072320,
+        "source_sha256": "6f44c834f7cf5a6b175d710e7a7feec0b02da23b8836dab5ec290588e0df8e04",
+        "zone_sha256": "860b9d7db8cbc27052b4f1b31a439712165cd48f7779760c237ee731807b8da2",
+        "zone_size": 23683773,
+        "asset_table_offset": 9151,
+        "asset_table_sha256": "793128a6725ff7f826e81c657bf360d4a0ccf6307638de6d05a1b9e8b7b26a96",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "siena_rooftops.ff": {
+      "english": {
+        "disc_path": "/english/siena_rooftops.ff",
+        "source_size": 15980544,
+        "source_sha256": "1221fc5e51b5c8808887060230e9a09497f3f0e633da93f931e4f2b66c2c5baa",
+        "zone_sha256": "e3a9b26b9e1b4e234b8353597c27b8d25ec724c07884014a8013d3e4b7ff5d11",
+        "zone_size": 29402377,
+        "asset_table_offset": 13322,
+        "asset_table_sha256": "69152328ea702c780247038de828ed50e12690e0e16f1d0de43928eed74f6903",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/siena_rooftops.ff",
+        "source_size": 15978112,
+        "source_sha256": "d35d1510e0922c2c42a84fde01d9bdf32b61d5706ea9ffd174a8d8d57e7529d1",
+        "zone_sha256": "c965447bdf4ab4fa9f1b69d5e32eae8c96f0dbe0a9c7c1d0fedc65bff1a00085",
+        "zone_size": 29402071,
+        "asset_table_offset": 13322,
+        "asset_table_sha256": "69152328ea702c780247038de828ed50e12690e0e16f1d0de43928eed74f6903",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    },
+    "sink_hole.ff": {
+      "english": {
+        "disc_path": "/english/sink_hole.ff",
+        "source_size": 15329184,
+        "source_sha256": "536b8181d23f9493dde1e1d97b1bbfd88d8d4cbed369747acd17a1cd91c0c9fc",
+        "zone_sha256": "e4c8dc0b155327b9ce8d28226f7fd1a02fdddd865da42ce89c4b9851ad6c0e15",
+        "zone_size": 25758448,
+        "asset_table_offset": 13379,
+        "asset_table_sha256": "f5aa52035bc1f9c6718c4de7fc97d3993ef7f8c892125f18032541c2a5c7c4bc",
+        "native_localize_count": 37,
+        "source_role": "source_only_bank",
+        "excluded_heuristic_candidates": 1
+      },
+      "french": {
+        "disc_path": "/french/sink_hole.ff",
+        "source_size": 15327008,
+        "source_sha256": "9423f55c3f2c93c9a2acb6d0ffda6bf964cfc8b091127dd49b8d65edb7e86948",
+        "zone_sha256": "466b70fe3894a7dfec59e3b5c80c4688755c385cf72da5e1d44a93ed4521447e",
+        "zone_size": 25758608,
+        "asset_table_offset": 13379,
+        "asset_table_sha256": "f5aa52035bc1f9c6718c4de7fc97d3993ef7f8c892125f18032541c2a5c7c4bc",
+        "native_localize_count": 37,
+        "source_role": "source_only_bank",
+        "excluded_heuristic_candidates": 1
+      }
+    },
+    "ui.ff": {
+      "english": {
+        "disc_path": "/english/ui.ff",
+        "source_size": 7677760,
+        "source_sha256": "1c1853edb7abb9505367ae70c09750afee4ef352c92c523dc64fbcec4b34d0dc",
+        "zone_sha256": "c607c4e96b9f140eb4ca1ca425ec9c131cc3adb61872880de0ed6267d1da3213",
+        "zone_size": 11848901,
+        "asset_table_offset": 16,
+        "asset_table_sha256": "d0c35e7f50fb3df37ff88d97ce5f9efc4be352578119e51b224edf6fb070f3be",
+        "native_localize_count": 191,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 0
+      },
+      "french": {
+        "disc_path": "/french/ui.ff",
+        "source_size": 7677952,
+        "source_sha256": "5d80962de72a447ac90166ae286a77546a5750eb4dda18eb8c0cbc8c8ded7267",
+        "zone_sha256": "09b19a24f0db1350a5a0550db8448ce845457966e677c0b538583e748cb2302c",
+        "zone_size": 11849285,
+        "asset_table_offset": 16,
+        "asset_table_sha256": "d0c35e7f50fb3df37ff88d97ce5f9efc4be352578119e51b224edf6fb070f3be",
+        "native_localize_count": 191,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 0
+      }
+    },
+    "ui_mp.ff": {
+      "english": {
+        "disc_path": "/english/ui_mp.ff",
+        "source_size": 6336,
+        "source_sha256": "6160d4d62df162c520f595d497131cc708c390d49895805182b344f315ec522b",
+        "zone_sha256": "e9e2815459214209130e4d5b3657f0ff5f6c3a8eaa3be5bdf0629a0fd83baf81",
+        "zone_size": 18734,
+        "asset_table_offset": 16,
+        "asset_table_sha256": "4056b49ffae1b5e05d4363c68e5889009732ea9a680dcbd967a47aa1b1763f72",
+        "native_localize_count": 191,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 0
+      },
+      "french": {
+        "disc_path": "/french/ui_mp.ff",
+        "source_size": 6656,
+        "source_sha256": "10de2e9cd0c1381bfe379d33f955121ca7ea19db043970fab300864cadd3ea0c",
+        "zone_sha256": "96a4f8f2e8dc9ee4b7562e0478b7ed5a1a8753045486f4b0335301a3440e76d0",
+        "zone_size": 19118,
+        "asset_table_offset": 16,
+        "asset_table_sha256": "4056b49ffae1b5e05d4363c68e5889009732ea9a680dcbd967a47aa1b1763f72",
+        "native_localize_count": 191,
+        "source_role": "canonical_bank",
+        "excluded_heuristic_candidates": 0
+      }
+    },
+    "whites_estate.ff": {
+      "english": {
+        "disc_path": "/english/whites_estate.ff",
+        "source_size": 16028768,
+        "source_sha256": "910da00721490a139a99194d7c4d5ed57e67b2317517367e6064c00343cf7343",
+        "zone_sha256": "c469aadab133e4e2d12fce08af856419e84c94fd212db4ee2e156bce9a63cda1",
+        "zone_size": 30590032,
+        "asset_table_offset": 12851,
+        "asset_table_sha256": "ac2cf076272406b3de79da7cda3f8b2a8041827a0e248b4f4d2a7f543f2cc857",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      },
+      "french": {
+        "disc_path": "/french/whites_estate.ff",
+        "source_size": 16027648,
+        "source_sha256": "24a448489ef9d4810017e81f20e6f1f7c0a1e1369634ffca35e9329c2b01091d",
+        "zone_sha256": "3e1a3d538eac28f4807b8c2c54197ffec4a934f6c99bbf8c705c6d530ac0430e",
+        "zone_size": 30589726,
+        "asset_table_offset": 12851,
+        "asset_table_sha256": "ac2cf076272406b3de79da7cda3f8b2a8041827a0e248b4f4d2a7f543f2cc857",
+        "native_localize_count": 0,
+        "source_role": "source_only_bank"
+      }
+    }
+  },
+  "canonical_unique_keys": 3190,
+  "aligned_rows": 12298,
+  "source_only_rows": 1124,
+  "source_only_roles": {
+    "source_only_reference": 1050,
+    "source_only_bank": 74
+  },
+  "home_source_only_fields": 80,
+  "home_source_members": {
+    "/hbm/home.csv": {
+      "sha256": "670d37a7857c66f677580793bf561a6c42e1fe52c7577847a24d49e648d9a664",
+      "size": 4528
+    },
+    "/hbm/home_nosave.csv": {
+      "sha256": "c1add6f75385a4464b272dda1314cc5e3ba8fa7c2a2ecb6f83eac975bd270bf5",
+      "size": 3168
+    },
+    "/hbm/config.txt": {
+      "sha256": "91f9509b75ca47a095fb457aeaedf176bba6af3da938c5792a2db6b36dde4323",
+      "size": 35,
+      "config_ascii": "th_HomeBtn_b.brlyt,th_HomeBtn_b,1,1"
+    }
+  },
+  "file_sha256": {
+    "native_aligned.csv": "9ae79a1822c4a416de1daf212e83d4522d4dbde42d69d288560472f1632710d3",
+    "native_unaligned.csv": "ccdce475828155c6f06f0da086d80953e94ef34f572c5180b9217aaed86a279d",
+    "home_source_only.csv": "21a581bb83ac0e6d3e0ac815901285f23d55ee47061e8cd596c530ab64676bb4"
+  }
+}

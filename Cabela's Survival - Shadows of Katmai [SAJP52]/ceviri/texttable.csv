@@ -1,0 +1,392 @@
+﻿member,index,key,EN,TR
+INTERFACE\TEXT\TEXTTABLE_EN.INC,0,txt_player_dead,You didn't survive the adventure!,Maceradan sağ çıkamadın!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,1,txt_player_dead_SG,You were overrun!,Seni alt ettiler!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,2,txt_player_won,You've survived.{n}Mission Accomplished!,Hayatta kaldın.{n}Görev Tamamlandı!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,3,txt_player_won_trek,You've finished the trek.,Yürüyüşü tamamladın.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,4,txt_player_won_gg,You've won the Quick Draw.,Hızlı Atış'ı kazandın.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,5,txt_player_FChallPass,Challenge Complete!,Görev Tamamlandı!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,6,txt_player_FChallFail,You've failed the challenge.,Görev başarısız.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,7,txt_player_score_gal,Your score is: {v:map_score},Skorun: {v:map_score}
+INTERFACE\TEXT\TEXTTABLE_EN.INC,8,txt_player_score_story,Survival Points: {v:map_score},Hayatta Kalma Puanı: {v:map_score}
+INTERFACE\TEXT\TEXTTABLE_EN.INC,9,txt_player_time_gg,Your time is ,Süren: 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,10,txt_demo,This is a prototype. The technical and graphic details are not representative for the final quality of the game.,Bu bir prototiptir. Teknik ve grafik ayrıntılar oyunun nihai kalitesini temsil etmez.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,11,txt_player_score,Your score is :,Skorun:
+INTERFACE\TEXT\TEXTTABLE_EN.INC,12,txt_rank,Rank,Sıra
+INTERFACE\TEXT\TEXTTABLE_EN.INC,13,txt_loading,Loading,Yükleniyor
+INTERFACE\TEXT\TEXTTABLE_EN.INC,14,tool_player_card,{s:B3} Gamer Card,{s:B3} Oyuncu Kartı
+INTERFACE\TEXT\TEXTTABLE_EN.INC,15,tool_friends,{s:B4} Friends,{s:B4} Arkadaşlar
+INTERFACE\TEXT\TEXTTABLE_EN.INC,16,tool_overall,{s:B4} Overall,{s:B4} Genel
+INTERFACE\TEXT\TEXTTABLE_EN.INC,17,tip_calibrate_tutorial,{s:B3}Tutorial,{s:B3}Eğitim
+INTERFACE\TEXT\TEXTTABLE_EN.INC,18,tip_calibrate_tutorial_next_page,{s:B3}Next Page,{s:B3}Sonraki Sayfa
+INTERFACE\TEXT\TEXTTABLE_EN.INC,19,tip_calibrate_tutorial_back,{s:B2}Calibrate,{s:B2}Kalibre Et
+INTERFACE\TEXT\TEXTTABLE_EN.INC,20,tip_calibrate_full,{s:B4}Reset calibration {s:B2}Accept calibration,{s:B4}Kalibrasyonu sıfırla {s:B2}Kalibrasyonu onayla
+INTERFACE\TEXT\TEXTTABLE_EN.INC,21,tip_calibrate_accept,{s:B2}Accept calibration ,{s:B2}Kalibrasyonu onayla 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,22,tip_calibrate_reset,{s:B4}Reset calibration ,{s:B4}Kalibrasyonu sıfırla 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,23,tip_calibrate,{s:B4}Calibrate controller ,{s:B4}Kumandayı kalibre et 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,24,press_start,Press {s:c1} to continue,Devam etmek için {s:c1} tuşuna bas
+INTERFACE\TEXT\TEXTTABLE_EN.INC,25,press_start_wii,Press {s:B1} to continue,Devam etmek için {s:B1} tuşuna bas
+INTERFACE\TEXT\TEXTTABLE_EN.INC,26,press_start_ps3,Press{s:c2}to continue,Devam etmek için{s:c2}tuşuna bas
+INTERFACE\TEXT\TEXTTABLE_EN.INC,27,mb_notavail,This feature is not available!,Bu özellik kullanılamıyor!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,28,mb_unlock,You must first unlock this Shooting Gallery!,Önce bu Atış Poligonunun kilidini açmalısın!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,29,mb_unlock_story,You must finish this chapter in Story Mode.,Bu bölümü Hikâye Modunda tamamlamalısın.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,30,tip_nav_wii_ok,{s:B1}Select ,{s:B1}Seç 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,31,tip_nav_wii_1_ok,{s:B1}Select ,{s:B1}Seç 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,32,tip_nav_wii_1_back,{s:B2}Back ,{s:B2}Geri 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,33,tip_nav_wii_2_ok,{s:B2}Select ,{s:B2}Seç 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,34,tip_nav_wii_2_back,{s:R2}Back ,{s:R2}Geri 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,35,tip_nav_wii_3_ok,{s:R2}Select ,{s:R2}Seç 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,36,tip_nav_wii_3_back,{s:L2}Back ,{s:L2}Geri 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,37,tip_change_scheme,{s:B3}Change Style ,{s:B3}Tarzı Değiştir 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,38,tip_play,{s:B1}Play,{s:B1}Oyna
+INTERFACE\TEXT\TEXTTABLE_EN.INC,39,tip_stop,{s:B1}Stop,{s:B1}Durdur
+INTERFACE\TEXT\TEXTTABLE_EN.INC,40,tip_nav_nextgen_1_ok,{s:B1}Choose ,{s:B1}Seç 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,41,tip_nav_nextgen_1_back,{s:B2}Back ,{s:B2}Geri 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,42,tip_nav_nextgen_2_ok,,
+INTERFACE\TEXT\TEXTTABLE_EN.INC,43,tip_nav_nextgen_2_back,{s:B2}Back ,{s:B2}Geri 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,44,tip_select_storage,{s:B4}Storage Device ,{s:B4}Depolama Aygıtı 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,45,tip_delete_save,{s:B3}Delete ,{s:B3}Sil 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,46,tip_cont_without_save,{s:B4}Continue without saving ,{s:B4}Kaydetmeden devam et 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,47,txt_no_scores,No Scores.,Skor yok.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,48,txt_audio_journals,Audio Journals,Sesli Günlükler
+INTERFACE\TEXT\TEXTTABLE_EN.INC,49,txt_map_pieces,Map Pieces,Harita Parçaları
+INTERFACE\TEXT\TEXTTABLE_EN.INC,50,txt_artwork,Artwork,Çizimler
+INTERFACE\TEXT\TEXTTABLE_EN.INC,51,calibrate_1,"Point the motion controller at the PlayStation®Eye, and press the {s:Ex3} button to calibrate.",Hareket kumandasını PlayStation®Eye'a doğrult ve kalibrasyon için {s:Ex3} düğmesine bas.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,52,calibrate_2,The calibration failed because the sphere could not be found in the camera image. Press the {s:Ex3} button to retry.,Küre kamera görüntüsünde bulunamadığı için kalibrasyon başarısız oldu. Tekrar denemek için {s:Ex3} düğmesine bas.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,53,calibrate_3,The calibration failed because the sphere was not held steady for the calibration interval. Press the {s:Ex3} button to retry.,Küre kalibrasyon boyunca sabit tutulmadığı için kalibrasyon başarısız oldu. Tekrar denemek için {s:Ex3} düğmesine bas.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,54,calibrate_4,The calibration failed because the sphere light could not be reliably distinguished from the ambient light. Press the {s:Ex3} button to retry.,Kürenin ışığı ortam ışığından güvenilir şekilde ayırt edilemediği için kalibrasyon başarısız oldu. Tekrar denemek için {s:Ex3} düğmesine bas.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,55,calibrate_5,Aim at the marker and press the {s:Ex4} button.,İşarete nişan al ve {s:Ex4} düğmesine bas.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,56,ps3move_second,Please connect the navigation controller and press {s:B1} to continue.,Lütfen yönlendirme kumandasını bağla ve devam etmek için {s:B1} düğmesine bas.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,57,ps3move_camera_error,PlayStation®Eye is not connected. Either connect the PlayStation®Eye or disconnect the motion controller.,PlayStation®Eye bağlı değil. PlayStation®Eye'ı bağla veya hareket kumandasının bağlantısını kes.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,58,err_ps3move_single,The motion controller is out of the PlayStation®Eye camera's view.,Hareket kumandası PlayStation®Eye kamerasının görüş alanı dışında.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,59,TS_error,"To be able to calibrate your Top Shot Elite controller, you must be placed between 6 and 8 feet of your TV. Make sure the Sensor Bar is placed above or below the TV and is turned on. Aim your controller at the TV to continue.",Top Shot Elite kumandanı kalibre etmek için televizyondan 6 ila 8 fit uzakta durmalısın. Sensör Çubuğunun televizyonun üstünde veya altında olduğundan ve açık olduğundan emin ol. Devam etmek için kumandanı televizyona doğrult.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,60,TS_text1,"Aim your controller at the marker by using the sights or the scope, then pull the trigger; repeat until the cursor can be seen directly down the sights or through the scope.",Nişangâh veya dürbünü kullanarak kumandanı işarete doğrult ve tetiğe bas; imleci nişangâhın veya dürbünün ortasında görene kadar tekrarla.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,61,TS_text2,"The calibration settings will be saved with your profile. You will only need to repeat this process if you change the Sensor Bar position, the TV you are playing on or the distance you usually keep while playing between you and the TV.","Kalibrasyon ayarları profilinle birlikte kaydedilecek. Yalnızca Sensör Çubuğunun konumunu, televizyonunu veya oyun sırasında tuttuğun mesafeyi değiştirirsen bu işlemi tekrarlaman gerekir."
+INTERFACE\TEXT\TEXTTABLE_EN.INC,62,TS_text3,"When you calibrate your controller, make sure that you play the game from the same position.",Kumandanı kalibre ederken oyun oynayacağın konumda olduğundan emin ol.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,63,calib_tut_1,"When you're setting your Top Shot Elite. Make sure the sensor bar is facing you, and that it's turned on.",Top Shot Elite'i ayarlarken Sensör Çubuğunun sana dönük ve açık olduğundan emin ol.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,64,calib_tut_2_xbox,"To sync your Top Shot Elite, just press the sync button on your Xbox 360 Console, and then press the sync button on the Top Shot Elite.","Top Shot Elite'i eşlemek için Xbox 360 konsolundaki eşleme düğmesine, ardından Top Shot Elite'teki eşleme düğmesine bas."
+INTERFACE\TEXT\TEXTTABLE_EN.INC,65,calib_tut_2_ps3,"To sync your Top Shot Elite, just insert the TSE dongle into an open USB port. Then press the PS button on the TSE, and then press the button on the end of the dongle.",Top Shot Elite'i eşlemek için TSE alıcısını boş bir USB girişine tak. Ardından TSE üzerindeki PS düğmesine ve alıcının ucundaki düğmeye bas.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,66,calib_tut_3,"Make sure the peripheral is turned on and synced\nto your system, and that the scope is attached.","Çevre biriminin açık ve sisteminle eşleşmiş olduğundan,\ndürbünün takılı olduğundan emin ol."
+INTERFACE\TEXT\TEXTTABLE_EN.INC,67,calib_tut_4,Aim through your scope at the on screen target.,Dürbününle ekrandaki hedefe nişan al.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,68,calib_tut_5,Should you see the message on screen in red\n Make sure you're 6-8 feet away form the sensor bar.,Ekrandaki mesaj kırmızı görünüyorsa\n Sensör çubuğuna 6-8 fit mesafede olduğundan emin ol.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,69,calib_tut_6,"Aim through your scope at the on screen target.\n When your crosshair is over the target, pull the trigger.",Dürbününle ekrandaki hedefe nişan al.\n Nişangâh hedefin üzerindeyken tetiğe bas.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,70,calib_tut_7,"If your message is still in red, restart your system\n and give it another go.",Mesaj hâlâ kırmızıysa sistemini yeniden başlat\n ve tekrar dene.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,71,calib_tut_8,"If you would like to view this tutorial again, you can get to it from the Main Menu, by going to My Profile, selecting Calibrate Controller and following the tooltips on the bottom of the screen.","Bu eğitimi tekrar görmek istersen Ana Menüden Profilim'e git, Kumandayı Kalibre Et'i seç ve ekranın altındaki ipuçlarını izle."
+INTERFACE\TEXT\TEXTTABLE_EN.INC,72,calib_tut_9,"If you need more help, please visit the following website:",Daha fazla yardıma ihtiyacın varsa aşağıdaki siteyi ziyaret et:
+INTERFACE\TEXT\TEXTTABLE_EN.INC,73,calib_tut_10,Activisionhunts.com,Activisionhunts.com
+INTERFACE\TEXT\TEXTTABLE_EN.INC,74,msg_new_adventure_warning,All your progress will be lost. Are you sure you want to start a New Adventure?,Tüm ilerlemen kaybolacak. Yeni bir maceraya başlamak istediğinden emin misin?
+INTERFACE\TEXT\TEXTTABLE_EN.INC,75,msg_quitmainmenu,Are you sure you want to quit?\nAll your unsaved progress will be lost!,Çıkmak istediğinden emin misin?\nKaydedilmemiş tüm ilerlemen kaybolacak!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,76,msg_restart,Are you sure you want to restart? All your unsaved progress in this location will be lost!,Yeniden başlamak istediğinden emin misin? Bu bölgedeki kaydedilmemiş tüm ilerlemen kaybolacak!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,77,msg_restart_nosave,Are you sure you want to restart?,Yeniden başlatmak istediğinden emin misin?
+INTERFACE\TEXT\TEXTTABLE_EN.INC,78,msg_continue_story,Are you sure you want to continue Story Mode?,Hikâye moduna devam etmek istediğinden emin misin?
+INTERFACE\TEXT\TEXTTABLE_EN.INC,79,msg_start_story,Are you sure you want to start Story Mode?,Hikâye moduna başlamak istediğinden emin misin?
+INTERFACE\TEXT\TEXTTABLE_EN.INC,80,msg_exitmainmenu,Are you sure you want to exit to the Main Menu? All unsaved progress will be lost!,Ana menüye dönmek istediğinden emin misin? Kaydedilmemiş tüm ilerlemen kaybolacak!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,81,msg_exitmainmenu_nosave,Are you sure you want to exit to the Main Menu?,Ana menüye dönmek istediğinden emin misin?
+INTERFACE\TEXT\TEXTTABLE_EN.INC,82,msg_load_checkpoint,Are you sure you want to restart from checkpoint?,Kontrol noktasından yeniden başlatmak istediğinden emin misin?
+INTERFACE\TEXT\TEXTTABLE_EN.INC,83,msg_no_friend_challenge,"A Challenge has not been created! Play Survival, Trek or Quick Draw and create a Challenge.","Bir Görev oluşturulmadı! Hayatta Kalma, Yürüyüş veya Hızlı Atış oyna ve bir Görev oluştur."
+INTERFACE\TEXT\TEXTTABLE_EN.INC,84,msg_no_friend_challenge_wii,A Challenge has not been created! Play Survival or Trek and create a Challenge.,Bir Görev oluşturulmadı! Hayatta Kalma veya Yürüyüş oyna ve bir Görev oluştur.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,85,msg_friend_challenge_start,Are you sure you want to start the event?,Etkinliği başlatmak istediğinden emin misin?
+INTERFACE\TEXT\TEXTTABLE_EN.INC,86,msg_friend_challenge_exists,There is a Challenge already created. Are you sure you want to overwrite it?,Zaten bir Görev oluşturulmuş. Üzerine yazmak istediğinden emin misin?
+INTERFACE\TEXT\TEXTTABLE_EN.INC,87,msg_player2_scheme_wii,Please select the controller style for player 2.,Lütfen 2. oyuncu için kumanda tarzını seç.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,88,msg_connect_leaderboards,You must be signed into PlayStation®Network to post to Leaderboards.\nWould you like to sign in?,Skor Tablolarına skor göndermek için PlayStation®Network oturumu açmalısın.\nOturum açmak ister misin?
+INTERFACE\TEXT\TEXTTABLE_EN.INC,89,msg_unlock_1,Unlock this map by collecting the first old map piece in the Story.,Hikâyedeki ilk eski harita parçasını toplayarak bu haritanın kilidini aç.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,90,msg_unlock_2,Unlock this map by collecting the second old map piece in the Story.,Hikâyedeki ikinci eski harita parçasını toplayarak bu haritanın kilidini aç.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,91,msg_unlock_3,Unlock this map by collecting the third old map piece in the Story.,Hikâyedeki üçüncü eski harita parçasını toplayarak bu haritanın kilidini aç.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,92,msg_unlock_4,Unlock this map by collecting the fourth old map piece in the Story.,Hikâyedeki dördüncü eski harita parçasını toplayarak bu haritanın kilidini aç.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,93,msg_unlock_5,Unlock this map by collecting the fifth old map piece in the Story.,Hikâyedeki beşinci eski harita parçasını toplayarak bu haritanın kilidini aç.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,94,msg_unlock_6,Unlock this map by collecting the sixth old map piece in the Story.,Hikâyedeki altıncı eski harita parçasını toplayarak bu haritanın kilidini aç.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,95,msg_unlock_7,Unlock this map by collecting the seventh old map piece in the Story.,Hikâyedeki yedinci eski harita parçasını toplayarak bu haritanın kilidini aç.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,96,msg_unlock_8,Unlock this map by collecting the eight old map piece in the Story.,Hikâyedeki sekizinci eski harita parçasını toplayarak bu haritanın kilidini aç.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,97,msg_unlock_9,Unlock this map by collecting the ninth old map piece in the Story.,Hikâyedeki dokuzuncu eski harita parçasını toplayarak bu haritanın kilidini aç.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,98,best_time,Best Time,En İyi Süre
+INTERFACE\TEXT\TEXTTABLE_EN.INC,99,high_score,High Score,En Yüksek Skor
+INTERFACE\TEXT\TEXTTABLE_EN.INC,100,not_played,Not Completed!,Tamamlanmadı!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,101,ANIMAL_WHITETAIL_0,Whitetail,Ak Kuyruklu Geyik
+INTERFACE\TEXT\TEXTTABLE_EN.INC,102,ANIMAL_WHITETAIL_1,Whitetails,Ak Kuyruklu Geyikler
+INTERFACE\TEXT\TEXTTABLE_EN.INC,103,ANIMAL_BROWN_BEAR_0,Brown Bear,Boz Ayı
+INTERFACE\TEXT\TEXTTABLE_EN.INC,104,ANIMAL_BROWN_BEAR_1,Brown Bears,Boz Ayılar
+INTERFACE\TEXT\TEXTTABLE_EN.INC,105,ANIMAL_WOLF_GREY_0,Grey Wolf,Boz Kurt
+INTERFACE\TEXT\TEXTTABLE_EN.INC,106,ANIMAL_WOLF_GREY_1,Grey Wolves,Boz Kurtlar
+INTERFACE\TEXT\TEXTTABLE_EN.INC,107,ANIMAL_WOLF_ALPHA_GREY_0,Grey Wolf,Boz Kurt
+INTERFACE\TEXT\TEXTTABLE_EN.INC,108,ANIMAL_WOLF_ALPHA_GREY_1,Grey Wolves,Boz Kurtlar
+INTERFACE\TEXT\TEXTTABLE_EN.INC,109,map02_hunting_objective_0,"Hunt 1 Moose, 1 Caribou, 1 Mountain Goat","1 Sığın, 1 Ren Geyiği, 1 Dağ Keçisi Avla"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,110,map02_hunting_objective_1,"Hunt 1 Moose, 1 Caribou","1 Sığın, 1 Ren Geyiği Avla"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,111,map02_hunting_objective_2,Hunt 1 Moose,1 Sığın Avla
+INTERFACE\TEXT\TEXTTABLE_EN.INC,112,map02_hunting_objective_3,"Hunt 1 Caribou, 1 Mountain Goat","1 Ren Geyiği, 1 Dağ Keçisi Avla"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,113,map02_hunting_objective_4,Hunt 1 Caribou,1 Ren Geyiği Avla
+INTERFACE\TEXT\TEXTTABLE_EN.INC,114,map02_hunting_objective_5,"Hunt 1 Moose, 1 Mountain Goat","1 Sığın, 1 Dağ Keçisi Avla"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,115,map02_hunting_objective_6,Hunt 1 Mountain Goat,1 Dağ Keçisi Avla
+INTERFACE\TEXT\TEXTTABLE_EN.INC,116,map02_hunting_objective_7,Enought suplies gathered,Yeterli erzak toplandı
+INTERFACE\TEXT\TEXTTABLE_EN.INC,117,txt_stat_none,None,Yok
+INTERFACE\TEXT\TEXTTABLE_EN.INC,118,txt_stat_kills,Kills,Leş Sayısı
+INTERFACE\TEXT\TEXTTABLE_EN.INC,119,txt_stat_kills_desc,Beat the number of kills.,Leş sayısını geç.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,120,txt_stat_score,Score,Skor
+INTERFACE\TEXT\TEXTTABLE_EN.INC,121,txt_stat_score_desc,Score higher than your friend.,Arkadaşından daha yüksek skor yap.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,122,txt_stat_deaths,Deaths,Ölümler
+INTERFACE\TEXT\TEXTTABLE_EN.INC,123,txt_stat_deaths_desc,Die less than your friend.,Arkadaşından daha az öl.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,124,txt_stat_shots,Shots,Atışlar
+INTERFACE\TEXT\TEXTTABLE_EN.INC,125,txt_stat_shots_desc,Fire more shots than your friend.,Arkadaşından daha fazla atış yap.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,126,txt_stat_hits,Successful shots,İsabetli atışlar
+INTERFACE\TEXT\TEXTTABLE_EN.INC,127,txt_stat_hits_desc,Make more shots than your friend.,Arkadaşından daha fazla isabetli atış yap.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,128,txt_stat_bullet_kills,Bullet Kills,Mermiyle Öldürme
+INTERFACE\TEXT\TEXTTABLE_EN.INC,129,txt_stat_bullet_kills_desc,Do more bullet kills than your friend.,Arkadaşından daha fazla mermiyle öldür.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,130,txt_stat_vitals,Vitals,Hayati Noktalar
+INTERFACE\TEXT\TEXTTABLE_EN.INC,131,txt_stat_vitals_desc,Hit more VITALS than this.,Bundan daha fazla HAYATİ NOKTAYA isabet ettir.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,132,txt_stat_accuracy,Accuracy,İsabet Oranı
+INTERFACE\TEXT\TEXTTABLE_EN.INC,133,txt_stat_accuracy_desc,Shoot more accurate than your friend.,Arkadaşından daha isabetli atış yap.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,134,txt_stat_collectibles,Collectibles,Koleksiyon Nesneleri
+INTERFACE\TEXT\TEXTTABLE_EN.INC,135,txt_stat_collectibles_desc,Hit more collectibles than this.,Bundan daha fazla koleksiyon nesnesine isabet ettir.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,136,txt_stat_melee_hits,Melee Hits,Yakın Dövüş Vuruşları
+INTERFACE\TEXT\TEXTTABLE_EN.INC,137,txt_stat_melee_hits_desc,Do more melee hits than your friend.,Arkadaşından daha fazla yakın dövüş vuruşu yap.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,138,txt_stat_melee_kills,Melee Kills,Yakın Dövüşte Öldürme
+INTERFACE\TEXT\TEXTTABLE_EN.INC,139,txt_stat_melee_kills_desc,Do more melee kills than your friend.,Arkadaşından daha fazla yakın dövüşte öldür.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,140,txt_stat_damage,Damage Taken,Alınan Hasar
+INTERFACE\TEXT\TEXTTABLE_EN.INC,141,txt_stat_damage_desc,Take less damage than your friend.,Arkadaşından daha az hasar al.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,142,txt_stat_focus_shots,Focus Shots,Odaklanma Atışları
+INTERFACE\TEXT\TEXTTABLE_EN.INC,143,txt_stat_focus_shots_desc,Animals killed while in focus time.,Odaklanma süresinde öldürülen hayvanlar.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,144,txt_stat_perks,Bonus Collector,Bonus Toplayıcısı
+INTERFACE\TEXT\TEXTTABLE_EN.INC,145,txt_stat_perks_desc,Collect more perks than your friend.,Arkadaşından daha fazla avantaj topla.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,146,txt_stat_killingspree,Killing Sprees,Öldürme Serileri
+INTERFACE\TEXT\TEXTTABLE_EN.INC,147,txt_stat_killingspree_desc,Make more killing sprees than your friend.,Arkadaşından daha fazla öldürme serisi yap.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,148,txt_stat_time,Time,Süre
+INTERFACE\TEXT\TEXTTABLE_EN.INC,149,txt_stat_time_desc,Survive longer than your friend.,Arkadaşından daha uzun hayatta kal.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,150,txt_stat_time_gg,Finish faster than your friend.,Arkadaşından daha hızlı bitir.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,151,txt_stat_bonus_kills,Bonus Kills,Bonusla Öldürme
+INTERFACE\TEXT\TEXTTABLE_EN.INC,152,txt_stat_bonus_kills_desc,Kill more animals than your friend while using bonuses.,Bonus kullanırken arkadaşından daha fazla hayvan öldür.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,153,txt_create_challenge_desc,Challenge is available in Shooting Galleries,"Görev, Atış Poligonlarında kullanılabilir"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,154,tip_create_challenge,{s:B3}Create Challenge,{s:B3}Görev Oluştur
+INTERFACE\TEXT\TEXTTABLE_EN.INC,155,txt_player1,Player 1,Oyuncu 1
+INTERFACE\TEXT\TEXTTABLE_EN.INC,156,txt_player2,Player 2,Oyuncu 2
+INTERFACE\TEXT\TEXTTABLE_EN.INC,157,txt_stats_used,Stats Used:,Kullanılan İstatistikler:
+INTERFACE\TEXT\TEXTTABLE_EN.INC,158,map6_0_1,Find your way out of the mine!,Madenden çıkış yolunu bul!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,159,map6_0_2,Continue searching for the mine exit!,Madenin çıkışını aramaya devam et!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,160,map6_0_3,Hmm!.. Let's push that cart down!,Hmm!.. Şu vagonu aşağı itelim!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,161,map6_0_4,,
+INTERFACE\TEXT\TEXTTABLE_EN.INC,162,map6_0_5,Checkpoint reached!,Kontrol noktasına ulaşıldı!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,163,map6_0_6,,
+INTERFACE\TEXT\TEXTTABLE_EN.INC,164,map6_1_0,"<l:4.0> Ok, I've done a lot of crazy stuff in my life. Stupid, too. But this definitely takes the cake. <l:5.0> Even if my shoot opens, and I don’t die when I hit the ground, chances are, there’s no way out of this mine. This is probably a one-way trip. <l:4.0> Even If I do get out of this mine alive, I’m pretty sure Togo will never forgive me.","<l:4.0> Tamam, hayatımda çok çılgınca şeyler yaptım. Aptalca şeyler de. Ama bu hepsini aşıyor. <l:5.0> Paraşütüm açılsa ve yere düşünce ölmesem bile bu madenden çıkış yolu olmaması çok muhtemel. Sanırım bu tek yönlü bir yolculuk. <l:4.0> Buradan sağ çıksam bile Togo'nun beni asla affetmeyeceğinden eminim."
+INTERFACE\TEXT\TEXTTABLE_EN.INC,165,map6_4_1,Cave in. Just when I thought this day couldn't get any worse...,Göçük. Tam da bu gün daha kötü olamaz diye düşünürken...
+INTERFACE\TEXT\TEXTTABLE_EN.INC,166,map6_4_2,"Hang in there, boy! We're not giving up now. Maybe there's another way out.",Dayan oğlum! Şimdi pes etmeyeceğiz. Belki başka bir çıkış vardır.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,167,map6_5,"Jackpot! If we can't find a way out of this hell hole, then we'll just have to make one!",Bingo! Bu cehennem çukurundan çıkış bulamazsak kendimiz açacağız!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,168,map6_1_1,"<l:4.0> Ok, look...that was definitely not cool. I admit it. I'm sure the animal rights people would agree with you. <l:4.0> I promise I'll make it up to you if we get out of this alive. <l:4.0> Don't you start now, too. Jonah's got me spooked out enough as it is. <l:4.0> Let's take a look around. The sooner we find a way out of here, the better.","<l:4.0> Tamam, bak...bu hiç hoş değildi. Kabul ediyorum. Hayvan hakları savunucuları da sana katılırdı eminim. <l:4.0> Buradan sağ çıkarsak telafi edeceğime söz veriyorum. <l:4.0> Sen de başlama şimdi. Jonah beni yeterince ürküttü zaten. <l:4.0> Etrafa bir bakalım. Ne kadar çabuk çıkış bulursak o kadar iyi."
+INTERFACE\TEXT\TEXTTABLE_EN.INC,169,map6_2,"<l:4.0> Whoa, boy... Take it easy!... Look, if this is about the parachute thing... I said I was sorry...","<l:4.0> Hop, oğlum... Sakin ol!... Bak, eğer mesele paraşüt olayıysa... Özür diledim ya..."
+INTERFACE\TEXT\TEXTTABLE_EN.INC,170,map6_3,"<l:4.0> I guess that's two I owe you. C'mon, let's get out of here before that thing comes back!","<l:4.0> Sanırım sana iki borcum oldu. Hadi, o şey geri dönmeden buradan çıkalım!"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,171,map04_obj_vaccine,Find all the Vaccine vials!,Tüm aşı şişelerini bul!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,172,map01_obj_defence,Dig for supplies!,Erzak bulmak için kaz!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,173,map04_hunting_0,Return to the hunting spot!,Av noktasına dön!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,174,map02_hunting_0,Return to the hunting spot!,Av noktasına dön!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,175,5kind,5th-of-a-kind,5. aynı tür
+INTERFACE\TEXT\TEXTTABLE_EN.INC,176,10kind,10th-of-a-kind,10. aynı tür
+INTERFACE\TEXT\TEXTTABLE_EN.INC,177,25kind,25th-of-a-kind,25. aynı tür
+INTERFACE\TEXT\TEXTTABLE_EN.INC,178,50kind,50th-of-a-kind,50. aynı tür
+INTERFACE\TEXT\TEXTTABLE_EN.INC,179,bigcarnlvl2,Big-Game Carnivore Level 2,Büyük Av Etçil Seviye 2
+INTERFACE\TEXT\TEXTTABLE_EN.INC,180,bigcarnlvl3,Big-Game Carnivore Level 3,Büyük Av Etçil Seviye 3
+INTERFACE\TEXT\TEXTTABLE_EN.INC,181,bigherblvl2,Big-Game Herbivore Level 2,Büyük Av Otçul Seviye 2
+INTERFACE\TEXT\TEXTTABLE_EN.INC,182,bigherblvl3,Big-Game Herbivore Level 3,Büyük Av Otçul Seviye 3
+INTERFACE\TEXT\TEXTTABLE_EN.INC,183,small_lvl2,Small-Game Herbivore Level 2,Küçük Av Otçul Seviye 2
+INTERFACE\TEXT\TEXTTABLE_EN.INC,184,small_lvl3,Small-Game Herbivore Level 3,Küçük Av Otçul Seviye 3
+INTERFACE\TEXT\TEXTTABLE_EN.INC,185,birds_lvl2,Birds Level 2,Kuşlar Seviye 2
+INTERFACE\TEXT\TEXTTABLE_EN.INC,186,birds_lvl3,Birds Level 3,Kuşlar Seviye 3
+INTERFACE\TEXT\TEXTTABLE_EN.INC,187,birds_lvl4,Birds Level 4,Kuşlar Seviye 4
+INTERFACE\TEXT\TEXTTABLE_EN.INC,188,birds_lvl5,Birds Level 5,Kuşlar Seviye 5
+INTERFACE\TEXT\TEXTTABLE_EN.INC,189,multi_birds_lvl1,Two Birds With One Stone\n+100,Bir Taşla İki Kuş\n+100
+INTERFACE\TEXT\TEXTTABLE_EN.INC,190,multi_birds_lvl2,Fowl Hunter\n+250,Kuş Avcısı\n+250
+INTERFACE\TEXT\TEXTTABLE_EN.INC,191,multi_small_lvl1,Two With One Shot\n+100,Tek Atışta İki Tane\n+100
+INTERFACE\TEXT\TEXTTABLE_EN.INC,192,multi_small_lvl2,Small-Game Slayer\n+250,Küçük Av Ustası\n+250
+INTERFACE\TEXT\TEXTTABLE_EN.INC,193,big_herb_spree,Big-Game Spree,Büyük Av Serisi
+INTERFACE\TEXT\TEXTTABLE_EN.INC,194,big_carn_spree,Big-Game Spree,Büyük Av Serisi
+INTERFACE\TEXT\TEXTTABLE_EN.INC,195,small_spree,Small-Game Spree,Küçük Av Serisi
+INTERFACE\TEXT\TEXTTABLE_EN.INC,196,perk0,Infinite ammo,Sonsuz cephane
+INTERFACE\TEXT\TEXTTABLE_EN.INC,197,perk1,Health pack,Sağlık paketi
+INTERFACE\TEXT\TEXTTABLE_EN.INC,198,perk2,Double points,Çifte puan
+INTERFACE\TEXT\TEXTTABLE_EN.INC,199,perk3,Slow time,Zamanı yavaşlat
+INTERFACE\TEXT\TEXTTABLE_EN.INC,200,perk4,Rapid fire,Seri atış
+INTERFACE\TEXT\TEXTTABLE_EN.INC,201,perk5,Thermal camera,Termal kamera
+INTERFACE\TEXT\TEXTTABLE_EN.INC,202,gunupgrade1,Quick Draw Bonus\n Wide Spread,Hızlı Atış Bonusu\n Geniş Dağılım
+INTERFACE\TEXT\TEXTTABLE_EN.INC,203,gunupgrade2,Quick Draw Bonus\nFaster Reload,Hızlı Atış Bonusu\nHızlı Doldurma
+INTERFACE\TEXT\TEXTTABLE_EN.INC,204,gunupgrade3,Quick Draw Bonus\nLarger Clip,Hızlı Atış Bonusu\nBüyük Şarjör
+INTERFACE\TEXT\TEXTTABLE_EN.INC,205,gunupgrade4,Quick Draw Bonus\nAuto Lock,Hızlı Atış Bonusu\nOtomatik Kilitlenme
+INTERFACE\TEXT\TEXTTABLE_EN.INC,206,gunupgrade5,Quick Draw Bonus\nNo Reload,Hızlı Atış Bonusu\nDoldurmadan Atış
+INTERFACE\TEXT\TEXTTABLE_EN.INC,207,gunupgrade6,Quick Draw Bonus\nDouble Damage,Hızlı Atış Bonusu\nÇifte Hasar
+INTERFACE\TEXT\TEXTTABLE_EN.INC,208,gunupgrade0,Quick Draw Bonus\nNone,Hızlı Atış Bonusu\nYok
+INTERFACE\TEXT\TEXTTABLE_EN.INC,209,crate_bolt,Bolt-Action Rifle,Sürgülü Tüfek
+INTERFACE\TEXT\TEXTTABLE_EN.INC,210,crate_handgun,Handgun,Tabanca
+INTERFACE\TEXT\TEXTTABLE_EN.INC,211,crate_flare,Flare Gun,İşaret Fişeği Tabancası
+INTERFACE\TEXT\TEXTTABLE_EN.INC,212,crate_shotgun,Shotgun,Av Tüfeği
+INTERFACE\TEXT\TEXTTABLE_EN.INC,213,crate_semiauto,Semi-Auto Rifle,Yarı Otomatik Tüfek
+INTERFACE\TEXT\TEXTTABLE_EN.INC,214,crate_grapple,Grappling Gun,Kanca Tabancası
+INTERFACE\TEXT\TEXTTABLE_EN.INC,215,crate_pickaxe,Ice Axe,Buz Baltası
+INTERFACE\TEXT\TEXTTABLE_EN.INC,216,crate_unknown,Unknown Collectible,Bilinmeyen Koleksiyon Nesnesi
+INTERFACE\TEXT\TEXTTABLE_EN.INC,217,crate_ammo,Ammo Supplies,Cephane Erzağı
+INTERFACE\TEXT\TEXTTABLE_EN.INC,218,map_piece,Map Piece,Harita Parçası
+INTERFACE\TEXT\TEXTTABLE_EN.INC,219,old_page,Journal Page,Günlük Sayfası
+INTERFACE\TEXT\TEXTTABLE_EN.INC,220,crate_dynamite,Dynamite,Dinamit
+INTERFACE\TEXT\TEXTTABLE_EN.INC,221,crate_vaccine,Vaccine Vial,Aşı Şişesi
+INTERFACE\TEXT\TEXTTABLE_EN.INC,222,crate_motorparts,Motor Parts,Motor Parçaları
+INTERFACE\TEXT\TEXTTABLE_EN.INC,223,drop_message,{v:drop_key} Drop,{v:drop_key} Bırak
+INTERFACE\TEXT\TEXTTABLE_EN.INC,224,drop_message_ts,Double flick the stick to drop,Bırakmak için kontrol çubuğunu iki kez hareket ettir
+INTERFACE\TEXT\TEXTTABLE_EN.INC,225,change_weapon_sg_wii,Flick the Control Stick to switch firearms,Silah değiştirmek için Kontrol Çubuğunu hareket ettir
+INTERFACE\TEXT\TEXTTABLE_EN.INC,226,change_weapon_sg,{v:change_wp_sg_key} Switch firearms,{v:change_wp_sg_key} Silah değiştir
+INTERFACE\TEXT\TEXTTABLE_EN.INC,227,hud_reload,Reload,Doldur
+INTERFACE\TEXT\TEXTTABLE_EN.INC,228,hud_reload_with_buton,{v:reload_key0} Reload,{v:reload_key0} Doldur
+INTERFACE\TEXT\TEXTTABLE_EN.INC,229,hud_reload_with_buton_player2,{v:reload_key1} Reload,{v:reload_key1} Doldur
+INTERFACE\TEXT\TEXTTABLE_EN.INC,230,txt_tutorial_move,Move\n{r:hud_move_icon},Hareket Et\n{r:hud_move_icon}
+INTERFACE\TEXT\TEXTTABLE_EN.INC,231,txt_tutorial_drop,{v:drop_mess}\n{v:drop_mapping},{v:drop_mess}\n{v:drop_mapping}
+INTERFACE\TEXT\TEXTTABLE_EN.INC,232,txt_tutorial_jump,Hold {v:jump_key} Jump,{v:jump_key} tuşunu basılı tut ve zıpla
+INTERFACE\TEXT\TEXTTABLE_EN.INC,233,txt_tutorial_climb,{v:jump_key} Climb,{v:jump_key} Tırman
+INTERFACE\TEXT\TEXTTABLE_EN.INC,234,txt_tutorial_hint,Hold {s:down} Hint,{s:down} tuşunu basılı tut: İpucu
+INTERFACE\TEXT\TEXTTABLE_EN.INC,235,txt_tutorial_focus_shot,{v:focus_key} Focus shot,{v:focus_key} Odaklı atış
+INTERFACE\TEXT\TEXTTABLE_EN.INC,236,txt_tutorial_reload,{v:reload_mess0}\n{v:reload_mapping},{v:reload_mess0}\n{v:reload_mapping}
+INTERFACE\TEXT\TEXTTABLE_EN.INC,237,txt_tutorial_dodge,{v:dodge_key} Dodge,{v:dodge_key} Kaçın
+INTERFACE\TEXT\TEXTTABLE_EN.INC,238,txt_tutorial_graple,Aim at the grappling point and fire,Kanca noktasına nişan al ve ateş et
+INTERFACE\TEXT\TEXTTABLE_EN.INC,239,txt_tutorial_zoom_shot,{v:zoom_key} Hunt,{v:zoom_key} Avlan
+INTERFACE\TEXT\TEXTTABLE_EN.INC,240,txt_tutorial_recover,Press {x:1.35}{v:jump_key}{~x} to recover!,Toparlanmak için {x:1.35}{v:jump_key}{~x} tuşuna bas!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,241,txt_tutorial_moveable,{v:action_key} Use,{v:action_key} Kullan
+INTERFACE\TEXT\TEXTTABLE_EN.INC,242,txt_tutorial_pickaxe,Tap {x:1.35}{v:jump_key}{~x},{x:1.35}{v:jump_key}{~x} tuşuna art arda bas
+INTERFACE\TEXT\TEXTTABLE_EN.INC,243,txt_tutorial_airplane,Steer Plane\n{r:hud_move_icon},Uçağı Yönlendir\n{r:hud_move_icon}
+INTERFACE\TEXT\TEXTTABLE_EN.INC,244,txt_tutorial_fireminigame,Tap {x:1.35}{v:action_key}{~x},{x:1.35}{v:action_key}{~x} tuşuna art arda bas
+INTERFACE\TEXT\TEXTTABLE_EN.INC,245,txt_tutorial_digitem,Tap {x:1.35}{v:action_key}{~x},{x:1.35}{v:action_key}{~x} tuşuna art arda bas
+INTERFACE\TEXT\TEXTTABLE_EN.INC,246,txt_tutorial_openinventory,{v:open_inventory_key} Open Inventory,{v:open_inventory_key} Envanteri Aç
+INTERFACE\TEXT\TEXTTABLE_EN.INC,247,txt_tutorial_skip_journal,{v:action_key}Skip Journal,{v:action_key}Günlüğü Atla
+INTERFACE\TEXT\TEXTTABLE_EN.INC,248,txt_tutorial_change_weapon_SG,{v:change_wp_sg_text}\n{v:change_wp_sg_mapping},{v:change_wp_sg_text}\n{v:change_wp_sg_mapping}
+INTERFACE\TEXT\TEXTTABLE_EN.INC,249,txt_tutorial_birds_warning_SG,Use the shotgun for birds! ,Kuşlar için av tüfeğini kullan! 
+INTERFACE\TEXT\TEXTTABLE_EN.INC,250,txt_tutorial_biggame_warning_SG,Use the rifle for big-game!,Büyük av hayvanları için tüfeği kullan!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,251,txt_tutorial_activate_SG,{v:perk_key_sg} Activate perk,{v:perk_key_sg} Avantajı etkinleştir
+INTERFACE\TEXT\TEXTTABLE_EN.INC,252,txt_subtitle_test,by\n {0.5}by\n V{0.3}by\n Ve{0.3}by\n Vev{0.3}by\n Veve{0.3}by\n Vever{0.3}by\n Veveri{0.3}by\n Veverit{0.3}by\n Veveritz{0.3}by\n Veveritza{0.3}by\n VeveritzaB{0.3}by\n VeveritzaBC{0.3},by\n {0.5}by\n V{0.3}by\n Ve{0.3}by\n Vev{0.3}by\n Veve{0.3}by\n Vever{0.3}by\n Veveri{0.3}by\n Veverit{0.3}by\n Veveritz{0.3}by\n Veveritza{0.3}by\n VeveritzaB{0.3}by\n VeveritzaBC{0.3}
+INTERFACE\TEXT\TEXTTABLE_EN.INC,253,map_unlock,Unlocked,Kilidi Açıldı
+INTERFACE\TEXT\TEXTTABLE_EN.INC,254,checkpoint,Checkpoint Reached!,Kontrol Noktasına Ulaşıldı!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,255,but_mm_story,Story,Hikâye
+INTERFACE\TEXT\TEXTTABLE_EN.INC,256,but_mm_shoot_gal,Shooting Galleries,Atış Poligonları
+INTERFACE\TEXT\TEXTTABLE_EN.INC,257,but_mm_my_profile,My Adventure,Maceram
+INTERFACE\TEXT\TEXTTABLE_EN.INC,258,but_mm_options,Options,Seçenekler
+INTERFACE\TEXT\TEXTTABLE_EN.INC,259,but_mm_survival,Survival,Hayatta Kalma
+INTERFACE\TEXT\TEXTTABLE_EN.INC,260,but_mm_trek,Trek,Yürüyüş
+INTERFACE\TEXT\TEXTTABLE_EN.INC,261,but_mm_gungame,Quick Draw,Hızlı Atış
+INTERFACE\TEXT\TEXTTABLE_EN.INC,262,but_mm_challenges,Challenge,Görev
+INTERFACE\TEXT\TEXTTABLE_EN.INC,263,but_mm_rewards,Rewards,Ödüller
+INTERFACE\TEXT\TEXTTABLE_EN.INC,264,but_mm_achievements,Achievements,Başarılar
+INTERFACE\TEXT\TEXTTABLE_EN.INC,265,but_mm_load,Load Adventure,Macerayı Yükle
+INTERFACE\TEXT\TEXTTABLE_EN.INC,266,but_mm_save,Save Adventure,Macerayı Kaydet
+INTERFACE\TEXT\TEXTTABLE_EN.INC,267,but_mm_create_profile,New Adventure,Yeni Macera
+INTERFACE\TEXT\TEXTTABLE_EN.INC,268,but_mm_change_difficulty,Change Difficulty,Zorluk Seviyesini Değiştir
+INTERFACE\TEXT\TEXTTABLE_EN.INC,269,but_mm_audio,Audio,Ses
+INTERFACE\TEXT\TEXTTABLE_EN.INC,270,but_mm_controls,Controls,Kontroller
+INTERFACE\TEXT\TEXTTABLE_EN.INC,271,but_mm_credits,Credits,Emeği Geçenler
+INTERFACE\TEXT\TEXTTABLE_EN.INC,272,but_mm_sg_surv_1,Survival 1,Hayatta Kalma 1
+INTERFACE\TEXT\TEXTTABLE_EN.INC,273,but_mm_continue,Continue,Devam Et
+INTERFACE\TEXT\TEXTTABLE_EN.INC,274,but_mm_chapters,Chapters,Bölümler
+INTERFACE\TEXT\TEXTTABLE_EN.INC,275,but_new_game,New Game,Yeni Oyun
+INTERFACE\TEXT\TEXTTABLE_EN.INC,276,but_load_game,Load Game,Oyunu Yükle
+INTERFACE\TEXT\TEXTTABLE_EN.INC,277,but_calibrate,Calibrate Controller,Kumandayı Kalibre Et
+INTERFACE\TEXT\TEXTTABLE_EN.INC,278,but_save,Save,Kaydet
+INTERFACE\TEXT\TEXTTABLE_EN.INC,279,but_music,Music,Müzik
+INTERFACE\TEXT\TEXTTABLE_EN.INC,280,but_fx,Fx,Ses Efektleri
+INTERFACE\TEXT\TEXTTABLE_EN.INC,281,but_speech,Speech,Diyaloglar
+INTERFACE\TEXT\TEXTTABLE_EN.INC,282,but_movies,Movies,Videolar
+INTERFACE\TEXT\TEXTTABLE_EN.INC,283,but_restart,Restart Level,Bölümü Yeniden Başlat
+INTERFACE\TEXT\TEXTTABLE_EN.INC,284,but_resume,Resume,Devam Et
+INTERFACE\TEXT\TEXTTABLE_EN.INC,285,but_exit,Exit,Çıkış
+INTERFACE\TEXT\TEXTTABLE_EN.INC,286,but_empty_save,- Empty -,- Boş -
+INTERFACE\TEXT\TEXTTABLE_EN.INC,287,but_OK,Ok,Tamam
+INTERFACE\TEXT\TEXTTABLE_EN.INC,288,but_load_check,Load Checkpoint,Kontrol Noktasını Yükle
+INTERFACE\TEXT\TEXTTABLE_EN.INC,289,but_easy,Easy,Kolay
+INTERFACE\TEXT\TEXTTABLE_EN.INC,290,but_medium,Normal,Normal
+INTERFACE\TEXT\TEXTTABLE_EN.INC,291,but_hard,Hard,Zor
+INTERFACE\TEXT\TEXTTABLE_EN.INC,292,but_nunchuck,Nunchuk Style,Nunchuk Tarzı
+INTERFACE\TEXT\TEXTTABLE_EN.INC,293,but_zapper,Wii Zapper Style,Wii Zapper Tarzı
+INTERFACE\TEXT\TEXTTABLE_EN.INC,294,but_TS,Top Shot,Top Shot
+INTERFACE\TEXT\TEXTTABLE_EN.INC,295,but_TSE,Top Shot Elite,Top Shot Elite
+INTERFACE\TEXT\TEXTTABLE_EN.INC,296,but_create_challenge,Create Challenge,Görev Oluştur
+INTERFACE\TEXT\TEXTTABLE_EN.INC,297,but_new_story,New Story,Yeni Hikâye
+INTERFACE\TEXT\TEXTTABLE_EN.INC,298,but_new_career,New Career,Yeni Kariyer
+INTERFACE\TEXT\TEXTTABLE_EN.INC,299,but_mirrored,Mirror Mode,Ayna Modu
+INTERFACE\TEXT\TEXTTABLE_EN.INC,300,txt_highscore,Highscore,En Yüksek Skor
+INTERFACE\TEXT\TEXTTABLE_EN.INC,301,txt_lap,Lap,Tur
+INTERFACE\TEXT\TEXTTABLE_EN.INC,302,txt_parts_found,Parts found!,Parçalar bulundu!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,303,txt_focus_sg_wii,{v:menu_key_focus_shot_sg_wii} Focus Shot,{v:menu_key_focus_shot_sg_wii} Odaklı Atış
+INTERFACE\TEXT\TEXTTABLE_EN.INC,304,txt_fire_sg_wii,{v:menu_key_fire_sg_wii} Fire,{v:menu_key_fire_sg_wii} Ateş Et
+INTERFACE\TEXT\TEXTTABLE_EN.INC,305,txt_reload_sg_wii,{v:menu_key_reload_sg_wii} Reload,{v:menu_key_reload_sg_wii} Doldur
+INTERFACE\TEXT\TEXTTABLE_EN.INC,306,txt_sw_weap_sg_wii,{v:menu_key_switch_weap_sg_wii} Switch Firearms (Flick),{v:menu_key_switch_weap_sg_wii} Silah Değiştir (Hareket Ettir)
+INTERFACE\TEXT\TEXTTABLE_EN.INC,307,txt_activ_perk_sg_wii,{v:menu_key_activ_perk_sg_wii} Activate Perk,{v:menu_key_activ_perk_sg_wii} Avantajı Etkinleştir
+INTERFACE\TEXT\TEXTTABLE_EN.INC,308,txt_pause_sg_wii,{v:menu_key_pause_wii} Pause,{v:menu_key_pause_wii} Duraklat
+INTERFACE\TEXT\TEXTTABLE_EN.INC,309,txt_focus_sg_wii_2p,{v:menu_key_focus_shot_sg_wii_2p} Focus Shot,{v:menu_key_focus_shot_sg_wii_2p} Odaklı Atış
+INTERFACE\TEXT\TEXTTABLE_EN.INC,310,txt_fire_sg_wii_2p,{v:menu_key_fire_sg_wii_2p} Fire,{v:menu_key_fire_sg_wii_2p} Ateş Et
+INTERFACE\TEXT\TEXTTABLE_EN.INC,311,txt_reload_sg_wii_2p,{v:menu_key_reload_sg_wii_2p} Reload,{v:menu_key_reload_sg_wii_2p} Doldur
+INTERFACE\TEXT\TEXTTABLE_EN.INC,312,txt_sw_weap_sg_wii_2p,{v:menu_key_switch_weap_sg_wii_2p} Switch Firearms (Flick),{v:menu_key_switch_weap_sg_wii_2p} Silah Değiştir (Hareket Ettir)
+INTERFACE\TEXT\TEXTTABLE_EN.INC,313,txt_activ_perk_sg_wii_2p,{v:menu_key_activ_perk_sg_wii_2p} Activate Perk,{v:menu_key_activ_perk_sg_wii_2p} Avantajı Etkinleştir
+INTERFACE\TEXT\TEXTTABLE_EN.INC,314,txt_pause_sg_wii_2p,{v:menu_key_pause_wii} Pause,{v:menu_key_pause_wii} Duraklat
+INTERFACE\TEXT\TEXTTABLE_EN.INC,315,txt_move_wii,{v:menu_key_move_wii} Move/Sprint,{v:menu_key_move_wii} Hareket Et/Koş
+INTERFACE\TEXT\TEXTTABLE_EN.INC,316,txt_action_wii,{v:menu_key_action_wii} Action,{v:menu_key_action_wii} Eylem
+INTERFACE\TEXT\TEXTTABLE_EN.INC,317,txt_fire_wii,{v:menu_key_fire_wii} Fire,{v:menu_key_fire_wii} Ateş Et
+INTERFACE\TEXT\TEXTTABLE_EN.INC,318,txt_reload_wii,{v:menu_key_reload_wii} Reload,{v:menu_key_reload_wii} Doldur
+INTERFACE\TEXT\TEXTTABLE_EN.INC,319,txt_dodge_wii,{s:Lstick} + {v:menu_key_dodge_wii} Dodge,{s:Lstick} + {v:menu_key_dodge_wii} Kaçın
+INTERFACE\TEXT\TEXTTABLE_EN.INC,320,txt_melee_wii,{v:menu_key_melee_wii} Melee,{v:menu_key_melee_wii} Yakın Dövüş
+INTERFACE\TEXT\TEXTTABLE_EN.INC,321,txt_jump_wii,{v:menu_key_jump_wii} Jump,{v:menu_key_jump_wii} Zıpla
+INTERFACE\TEXT\TEXTTABLE_EN.INC,322,txt_focus_wii,{v:menu_key_focus_wii} Focus Shot,{v:menu_key_focus_wii} Odaklı Atış
+INTERFACE\TEXT\TEXTTABLE_EN.INC,323,txt_drop_wii,{v:menu_key_drop_wii} Drop,{v:menu_key_drop_wii} Bırak
+INTERFACE\TEXT\TEXTTABLE_EN.INC,324,txt_firearm_wii,{v:menu_key_firearm_wii} Firearm Selection,{v:menu_key_firearm_wii} Silah Seçimi
+INTERFACE\TEXT\TEXTTABLE_EN.INC,325,txt_pause_wii,{v:menu_key_pause_wii} Pause/Objectives,{v:menu_key_pause_wii} Duraklat/Hedefler
+INTERFACE\TEXT\TEXTTABLE_EN.INC,326,txt_look_wii,Look,Bak
+INTERFACE\TEXT\TEXTTABLE_EN.INC,327,txt_jump,Jump,Zıpla
+INTERFACE\TEXT\TEXTTABLE_EN.INC,328,txt_drop,Drop,Bırak
+INTERFACE\TEXT\TEXTTABLE_EN.INC,329,txt_1P,P1,O1
+INTERFACE\TEXT\TEXTTABLE_EN.INC,330,txt_2P,P2,O2
+INTERFACE\TEXT\TEXTTABLE_EN.INC,331,txt_focus_sg_NG,{v:menu_key_focus_shot_sg_NG} Focus Shot,{v:menu_key_focus_shot_sg_NG} Odaklı Atış
+INTERFACE\TEXT\TEXTTABLE_EN.INC,332,txt_fire_sg_NG,{v:menu_key_fire_sg_NG} Fire,{v:menu_key_fire_sg_NG} Ateş Et
+INTERFACE\TEXT\TEXTTABLE_EN.INC,333,txt_reload_sg_NG,{v:menu_key_reload_sg_NG} Reload,{v:menu_key_reload_sg_NG} Doldur
+INTERFACE\TEXT\TEXTTABLE_EN.INC,334,txt_sw_weap_sg_NG,{v:menu_key_switch_weap_sg_NG} Switch Firearms,{v:menu_key_switch_weap_sg_NG} Silah Değiştir
+INTERFACE\TEXT\TEXTTABLE_EN.INC,335,txt_activ_perk_sg_NG,{v:menu_key_activ_perk_sg_NG} Activate Perk,{v:menu_key_activ_perk_sg_NG} Avantajı Etkinleştir
+INTERFACE\TEXT\TEXTTABLE_EN.INC,336,txt_pause_sg_NG,{v:menu_key_pause_sg_NG} Pause,{v:menu_key_pause_sg_NG} Duraklat
+INTERFACE\TEXT\TEXTTABLE_EN.INC,337,txt_look_sg_NG,{v:menu_key_look_sg_NG} Look,{v:menu_key_look_sg_NG} Bak
+INTERFACE\TEXT\TEXTTABLE_EN.INC,338,txt_focus_sg_NG_2p,{v:menu_key_focus_shot_sg_NG_2p} Focus Shot,{v:menu_key_focus_shot_sg_NG_2p} Odaklı Atış
+INTERFACE\TEXT\TEXTTABLE_EN.INC,339,txt_fire_sg_NG_2p,{v:menu_key_fire_sg_NG_2p} Fire,{v:menu_key_fire_sg_NG_2p} Ateş Et
+INTERFACE\TEXT\TEXTTABLE_EN.INC,340,txt_reload_sg_NG_2p,{v:menu_key_reload_sg_NG_2p} Reload,{v:menu_key_reload_sg_NG_2p} Doldur
+INTERFACE\TEXT\TEXTTABLE_EN.INC,341,txt_sw_weap_sg_NG_2p,{v:menu_key_switch_weap_sg_NG_2p} Switch Firearms,{v:menu_key_switch_weap_sg_NG_2p} Silah Değiştir
+INTERFACE\TEXT\TEXTTABLE_EN.INC,342,txt_activ_perk_sg_NG_2p,{v:menu_key_activ_perk_sg_NG_2p} Activate Perk,{v:menu_key_activ_perk_sg_NG_2p} Avantajı Etkinleştir
+INTERFACE\TEXT\TEXTTABLE_EN.INC,343,txt_pause_sg_NG_2p,{v:menu_key_pause_sg_NG_2p} Pause,{v:menu_key_pause_sg_NG_2p} Duraklat
+INTERFACE\TEXT\TEXTTABLE_EN.INC,344,txt_look_sg_NG_2p,{v:menu_key_look_sg_NG_2p} Look,{v:menu_key_look_sg_NG_2p} Bak
+INTERFACE\TEXT\TEXTTABLE_EN.INC,345,txt_flick,(Flick),(Hareket Ettir)
+INTERFACE\TEXT\TEXTTABLE_EN.INC,346,txt_move_NG,{v:menu_key_move_nextgen} Move/Sprint,{v:menu_key_move_nextgen} Hareket Et/Koş
+INTERFACE\TEXT\TEXTTABLE_EN.INC,347,txt_action_NG,{v:menu_key_action_nextgen} Action,{v:menu_key_action_nextgen} Eylem
+INTERFACE\TEXT\TEXTTABLE_EN.INC,348,txt_fire_NG,{v:menu_key_fire_nextgen} Fire,{v:menu_key_fire_nextgen} Ateş Et
+INTERFACE\TEXT\TEXTTABLE_EN.INC,349,txt_reload_NG,{v:menu_key_reload_nextgen} Reload,{v:menu_key_reload_nextgen} Doldur
+INTERFACE\TEXT\TEXTTABLE_EN.INC,350,txt_dodge_NG,{v:menu_key_dodge_nextgen} Dodge,{v:menu_key_dodge_nextgen} Kaçın
+INTERFACE\TEXT\TEXTTABLE_EN.INC,351,txt_melee_NG,{v:menu_key_melee_nextgen} Melee,{v:menu_key_melee_nextgen} Yakın Dövüş
+INTERFACE\TEXT\TEXTTABLE_EN.INC,352,txt_jump_NG,{v:menu_key_jump_nextgen} Jump,{v:menu_key_jump_nextgen} Zıpla
+INTERFACE\TEXT\TEXTTABLE_EN.INC,353,txt_focus_NG,{v:menu_key_focus_nextgen} Focus Shot,{v:menu_key_focus_nextgen} Odaklı Atış
+INTERFACE\TEXT\TEXTTABLE_EN.INC,354,txt_drop_NG,{v:menu_key_drop_nextgen} Drop,{v:menu_key_drop_nextgen} Bırak
+INTERFACE\TEXT\TEXTTABLE_EN.INC,355,txt_firearm_NG,{v:menu_key_firearm_nextgen} Firearm Selection,{v:menu_key_firearm_nextgen} Silah Seçimi
+INTERFACE\TEXT\TEXTTABLE_EN.INC,356,txt_pause_NG,{v:menu_key_pause_nextgen} Pause/Objectives,{v:menu_key_pause_nextgen} Duraklat/Hedefler
+INTERFACE\TEXT\TEXTTABLE_EN.INC,357,txt_look_NG,{v:menu_key_look_nextgen} Look,{v:menu_key_look_nextgen} Bak
+INTERFACE\TEXT\TEXTTABLE_EN.INC,358,txt_look_ahead_NG,{v:menu_key_lookahead_nextgen} Hint,{v:menu_key_lookahead_nextgen} İpucu
+INTERFACE\TEXT\TEXTTABLE_EN.INC,359,txt_calibrate_NG,{v:menu_key_calibrate_nextgen} Calibrate,{v:menu_key_calibrate_nextgen} Kalibre Et
+INTERFACE\TEXT\TEXTTABLE_EN.INC,360,txt_last_controller,{v:lastController},{v:lastController}
+INTERFACE\TEXT\TEXTTABLE_EN.INC,361,journal_VO_1,"September 6, 1937.{2} It’s been three weeks since we set out from Anchorage,{3} travelling overland by rail and dogsled to the South Face of Mount Katmai.{3} The boys are in good spirits, and I can tell I’ve picked the right men for the job.{5} Thomas, Layton, and Render are all tough, seasoned prospectors.{4} If the stories about Craddoc’s claim are true,{3} we’ll find it...and before the winter comes, we’ll be going home rich men.{5}","6 Eylül 1937.{2} Anchorage'dan yola çıkalı üç hafta oldu,{3} demiryolu ve köpek kızağıyla Katmai Dağı'nın güney yamacına geldik.{3} Adamların keyfi yerinde, bu iş için doğru kişileri seçtiğimi hissediyorum.{5} Thomas, Layton ve Render sert, deneyimli maden arayıcıları.{4} Craddoc'un maden yatağı hakkındaki hikâyeler doğruysa,{3} onu bulacağız... ve kış gelmeden eve zengin adamlar olarak döneceğiz.{5}"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,362,journal_VO_2,"September 27th, After three weeks on the mountain, we’ve yet to catch a whiff of that gold.{5} No trails or mines. No strike-sign in the local creeks.{4} I’m beginning to wonder if Craddoc’s Claim is nothin’ but a pan-tramp’s campfire tale.{4} To further confound matters, a grizzly broke into the larder last night.{3} The bear ate more than half our food stores before we could shoot it.{4} The boys have started whispering whenever my back is turned.{3} If we don’t hit something soon, this expedition is headed for bust.{4}",27 Eylül. Dağda üç haftadır bulunuyoruz ama altının kokusunu bile alamadık.{5} Ne iz ne maden var. Yakındaki derelerde altın belirtisi yok.{4} Craddoc'un maden yatağının bir altın arayıcısının kamp ateşi masalından ibaret olup olmadığını düşünmeye başladım.{4} Üstüne üstlük dün gece bir boz ayı erzak deposuna girdi.{3} Onu vurana kadar yiyeceğimizin yarısından fazlasını yemişti.{4} Adamlar arkamı döndüğümde fısıldaşmaya başladılar.{3} Yakında bir şey bulamazsak bu keşif başarısız olacak.{4}
+INTERFACE\TEXT\TEXTTABLE_EN.INC,363,journal_VO_3,"October 10th. I couldn't sleep again last night,{3} on account of the unrelenting howling of the wolves.{3} The filthy beasts are half-starved and desperate,{3} but the huskies keep them away from the camp at night.{3} So far, anyway. We haven’t seen Thomas in two days.{3} I told the others I sent Thomas to work a stream downlsope,{3} but they could tell I was lying.{3} If he doesn’t turn up by sunrise, we’ll have to go looking for him.{5}","10 Ekim. Dün gece yine uyuyamadım,{3} kurtların bitmek bilmeyen ulumaları yüzünden.{3} Aşağılık hayvanlar yarı aç ve çaresiz,{3} ama kızak köpekleri geceleri onları kamptan uzak tutuyor.{3} En azından şimdilik. Thomas'ı iki gündür görmedik.{3} Diğerlerine Thomas'ı yamaç aşağı bir derede çalışmaya gönderdiğimi söyledim,{3} ama yalan söylediğimi anladılar.{3} Gün doğana kadar ortaya çıkmazsa onu aramaya gitmemiz gerekecek.{5}"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,364,journal_VO_4,"October 12th - We returned from searching for Thomas to find wolves rooting through the ruins of our camp.{5} We scattered the wolves with gunfire, but it was already too late.{4} The huskies are all dead, and we lost the rest of our stores.{4} Render went half-mad when he saw the bloody remains of his sled team.{4} He pulled a bowie knife on me {3} and demanded to know what he’s supposed to eat now.{3} I told him we don’t have much choice in the matter.{3}",12 Ekim - Thomas'ı aramaktan döndüğümüzde kurtların kampımızın enkazında eşelendiğini gördük.{5} Ateş ederek kurtları dağıttık ama çok geçti.{4} Kızak köpeklerinin hepsi öldü ve kalan erzağımızı kaybettik.{4} Render kızak ekibinin kanlı kalıntılarını görünce deliye döndü.{4} Bana bıçağını çekti {3} ve şimdi ne yiyeceğini sordu.{3} Ona pek seçeneğimiz olmadığını söyledim.{3}
+INTERFACE\TEXT\TEXTTABLE_EN.INC,365,journal_VO_5,"October 22nd - We’d all be dead today, starved or frozen or both,{3} if not for the old Indian who came upon our camp last night and saved our lives.{4} His name is Gabriel Winterfox. He brought fur blankets, food, and ammunition.{4} I told him I’d pay him fair price if I could,{3} be he said he hadn’t come to trade.{2} Winterfox’s people believe that a man has a sacred obligation {4}to help those lost in the wilderness.{2} When I told the old man why we came here,{3} he told us some nonsense about Indian spirits and sacred ground.{3} Said we could go home now, or stay and die on this mountain.{4} I thanked the man kindly for his help,{3} but I didn’t come all this way just to turn back empty handed.{4}","22 Ekim - Dün gece kampımıza rastlayıp hayatımızı kurtaran yaşlı Kızılderili olmasaydı,{3} bugün hepimiz açlıktan ya da soğuktan ölmüş olurduk.{4} Adı Gabriel Winterfox. Kürk battaniyeler, yiyecek ve cephane getirdi.{4} İmkânım olsa ona hak ettiği ücreti ödeyeceğimi söyledim,{3} ama takas yapmak için gelmediğini söyledi.{2} Winterfox'un halkı, vahşi doğada kaybolanlara yardım etmenin {4} kutsal bir görev olduğuna inanıyormuş.{2} Yaşlı adama buraya neden geldiğimizi söylediğimde,{3} Kızılderili ruhları ve kutsal topraklar hakkında birtakım saçmalıklar anlattı.{3} Ya şimdi evimize döneriz ya da bu dağda kalıp ölürüz, dedi.{4} Yardımı için ona içtenlikle teşekkür ettim,{3} ama bunca yolu eli boş dönmek için gelmedim.{4}"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,366,journal_VO_6,"November 7th - A fierce blizzard came down and from the North,{3} and we were forced to take shelter in a cave.{3} When we got a fire lit, we saw that{3} the walls were decorated with Indian paintings that looked as old as these hills.{4} That night we heard the strange sounds of animal that none of us could identify.{5} Layton blubbered something about that old Indian’s fairy tales,{4} and I told him he sounded like my eight year old nephew.{3} That shut him up. This cave looks like it runs deep.{3} I aim to find out just how deep it goes.{3}","7 Kasım - Kuzeyden şiddetli bir kar fırtınası indi,{3} bir mağaraya sığınmak zorunda kaldık.{3} Ateşi yaktığımızda,{3} duvarların bu tepeler kadar eski görünen Kızılderili resimleriyle süslü olduğunu gördük.{4} O gece hiçbirimizin tanıyamadığı bir hayvanın garip seslerini duyduk.{5} Layton o yaşlı Kızılderili'nin masalları hakkında ağlamaklı bir şeyler söyledi,{4} ben de sekiz yaşındaki yeğenim gibi konuştuğunu söyledim.{3} Sustu. Bu mağara epey derine uzanıyor gibi.{3} Ne kadar derine gittiğini anlamaya niyetliyim.{3}"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,367,journal_VO_7,"November 8th - Craddoc’s Claim is real.{3} We found it. Down there, deep in the mountain.{3} Old Craddoc’s mark was there, painted on a cave wall{3} that glittered like the crown jewels in the light of our lanterns.{4} Those tunnels are practically oozing with gold.{2} The Katmai strike is worth more than we could spend in a dozen lifetimes.{4} All we need to do now is get down to Jenner and stake our claim.{3} Craddoc’s long dead. I figure he won’t mind.{3}","8 Kasım - Craddoc'un maden yatağı gerçek.{3} Onu bulduk. Dağın derinliklerinde, aşağıda.{3} Yaşlı Craddoc'un mağara duvarına çizdiği işareti oradaydı,{3} duvar fenerlerimizin ışığında kraliyet mücevherleri gibi parıldıyordu.{4} O tünellerden adeta altın fışkırıyor.{2} Katmai'deki bu keşif bir düzine ömürde harcayabileceğimizden daha değerli.{4} Şimdi tek yapmamız gereken Jenner'a inip maden hakkını tescil ettirmek.{3} Craddoc çoktan öldü, umursayacağını sanmam.{3}"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,368,journal_VO_8,"November 9th - Render is dead.{2} There’s something in that cave. What it is, I can’t say.{3} I never got a good look. It came out of the dark{3} and took Layton before we realized what was happening.{3} Me and Layton ran for the surface, like the devil himself was on our tail.{4} The thing that got Render came chasing after us,{3} and gave me a mean a gash on the arm.{3} The beast seemed reluctant to follow us into the sunlight,{4} or we’d be dead, too.{1} We stopped to rest before starting our climb down the mountain.{3} The wound on my arm smells something awful,{3} and I can feel a fever setting in.{3}","9 Kasım - Render öldü.{2} O mağarada bir şey var. Ne olduğunu söyleyemem.{3} Doğru dürüst göremedim. Karanlıktan çıktı{3} ve ne olduğunu anlamadan Layton'ı kaptı.{3} Layton'la yüzeye doğru, şeytan peşimizdeymiş gibi koştuk.{4} Render'ı alan o şey peşimize düştü,{3} kolumda korkunç bir yara açtı.{3} Canavar gün ışığına kadar bizi kovalamak istemedi sanki,{4} yoksa biz de ölmüştük.{1} Dağdan aşağı inmeye başlamadan önce dinlenmek için durduk.{3} Kolumdaki yara berbat kokuyor,{3} ateşimin yükseldiğini hissediyorum.{3}"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,369,journal_VO_9,"I keep thinking about all that gold hiding up there in that cave.{4}  What could a man do with such a fortune?{3} What could he not do?{2}  That sort of wealth would open all the world’s doors{3}, and bring a man’s wildest dreams within reach.{3} I can see that Layton’s mind has turned to similar thoughts.{3} He’s had a strange look in his eye since we left that cave.{4} A man like Layton would be willing to die for a chance at that much money.{4} I’m starting to wonder what else he might be willing to do for it.{4}","O mağarada saklı duran bütün altını düşünüp duruyorum.{4}  Bir insan böyle bir servetle neler yapabilir?{3} Ne yapamaz ki?{2}  Böyle bir servet dünyanın bütün kapılarını açar{3}, insanın en çılgın hayallerini ulaşılır kılar.{3} Layton'ın da benzer düşüncelere daldığını görebiliyorum.{3} Mağaradan çıktığımızdan beri gözlerinde garip bir bakış var.{4} Layton gibi bir adam bu kadar para kazanma uğruna ölmeye bile razı olur.{4} Bunun için başka neler yapmayı göze alabileceğini merak etmeye başladım.{4}"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,370,journal_VO_10,"I know now that Layton intends to kill me{3} and claim Craddoc’s strike for himself.{3} He keeps that ice-axe close at hand, waiting for his moment.{3} The goldfever is like a sickness in his mind.{2} He’s blinded by his greed, and it’s made him careless.{3} He won’t be expecting me to make the first move.{2} Only one man is coming down off this mountain...{3}and that man’s gonna be as rich as a Rockefeller.{2}","Artık Layton'ın beni öldürmek istediğini biliyorum{3} ve Craddoc'un madenini tek başına sahiplenmek istiyor.{3} Buz baltasını elinin altında tutup fırsat kolluyor.{3} Altın humması zihninde bir hastalık gibi.{2} Açgözlülüğü gözünü kör etmiş, onu dikkatsizleştirmiş.{3} İlk hamleyi benim yapmamı beklemeyecek.{2} Bu dağdan yalnızca bir adam inecek...{3} ve o adam Rockefeller kadar zengin olacak.{2}"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,371,James_Accomplishment_1_c,"Hoh, nice!","Oh, güzel!"
+INTERFACE\TEXT\TEXTTABLE_EN.INC,372,James_Accomplishment_2_a,Alright!,Tamam!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,373,James_Accomplishment_2_c,Yesss!,Eveeet!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,374,James_Accomplishment_3_a,Not bad!,Fena değil!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,375,James_Banter_with_Dog_1_b,Here boy!,Buraya oğlum!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,376,James_Banter_with_Dog_2_b,Come on!,Hadi!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,377,James_Banter_with_Dog_4,Over here!,Buraya!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,378,James_Banter_with_Dog_5_b,Hurry up!,Acele et!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,379,James_Discovers_Clue_1_a,Hah...,Hah...
+INTERFACE\TEXT\TEXTTABLE_EN.INC,380,James_Discovers_Clue_2_a,Nice.,Güzel.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,381,James_Discovers_Clue_2_b,Huh!?,Ha!?
+INTERFACE\TEXT\TEXTTABLE_EN.INC,382,James_Discovers_Clue_3_a,Look at that!,Şuna bak!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,383,James_Discovers_Clue_4_a,Wow!,Vay be!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,384,James_Discovers_Item_1_b,Hah!?,Ha!?
+INTERFACE\TEXT\TEXTTABLE_EN.INC,385,James_Discovers_Item_3,Nice.,Güzel.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,386,James_Discovers_Item_4,Got it!,Buldum!
+INTERFACE\TEXT\TEXTTABLE_EN.INC,387,fb_end_mission_title,Finished {v:mission_name} with the following stats:,{v:mission_name} şu istatistiklerle tamamlandı:
+INTERFACE\TEXT\TEXTTABLE_EN.INC,388,fb_end_map_title,Just finished {v:mission_name} with the following stats:,{v:mission_name} görevini şu istatistiklerle az önce tamamladım:
+INTERFACE\TEXT\TEXTTABLE_EN.INC,389,fb_create_fchallenge_title,I've just created a Friend Challenge with the following stats:,Şu istatistiklerle bir Arkadaş Görevi oluşturdum:
+INTERFACE\TEXT\TEXTTABLE_EN.INC,390,fb_share_caption,Cabela's Survival: Shadows of Katmai,Cabela's Survival: Shadows of Katmai

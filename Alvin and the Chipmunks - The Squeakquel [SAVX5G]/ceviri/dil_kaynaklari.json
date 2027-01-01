@@ -1,0 +1,657 @@
+{
+  "lua": {
+    "source": "language.lua",
+    "sha256": "6e5e79353e54ee1166e1cc69bfa49764c2517840f7b3447f9c04ddacd6ec3978",
+    "native_bank_counts": {
+      "English_UK": 6,
+      "English": 846,
+      "French": 880,
+      "German": 880
+    },
+    "counts": {
+      "key_exact": 970,
+      "missing_key": 309,
+      "key_controls_differ": 5
+    },
+    "rows": 1284
+  },
+  "ui": {
+    "files": {
+      "CheatMenu/CheatMenu_EN.dat": {
+        "sha256": "e1537c46d2dc748209c52ee6ce8530bb113167617b7a80c6522fb8086a68b0dd",
+        "size": 37632
+      },
+      "CheatMenu/CheatMenu_FR.dat": {
+        "sha256": "6ff27cc7493f93dc42c4d1d7c6106a48aa86cf02fad51a4c52b778f4cef6f454",
+        "size": 37632
+      },
+      "CheatMenu/CheatMenu_GE.dat": {
+        "sha256": "910df5cbabcf7387d2ea22377106ef960954099d0b964c455934260fbb76b4c2",
+        "size": 37632
+      },
+      "CheatMenu/CheatMenu_IT.dat": {
+        "sha256": "5292df9a19ac3261e71e8a6d768df3d92a17a259cd01698bf94d5b6a8a598741",
+        "size": 37632
+      },
+      "CheatMenu/CheatMenu_SP.dat": {
+        "sha256": "f0a587ddf451132b938a8a0d9a1b07c81f86a32efcc5247fdc3abb4ce96e7b3e",
+        "size": 37632
+      },
+      "CheatMenu/CheatMenu_US.dat": {
+        "sha256": "7ca2303ea547eaadf907568eff994a0cbb66af70a53d0072276af081e5653ea0",
+        "size": 37632
+      },
+      "CheatMenu/CheatMenu_JP.dat": {
+        "sha256": "33795684a1df4a445413082686f0bed476af5faff35721738afaa01796e63bc9",
+        "size": 37632
+      },
+      "ContinueMenu/ContinueMenu_EN.dat": {
+        "sha256": "11d239473e0f750c37a9159f9f3a798a79cb9ee64e53b2216ad2578130dcaee4",
+        "size": 408000
+      },
+      "ContinueMenu/ContinueMenu_FR.dat": {
+        "sha256": "85e7ec6007e400d01fa7d8a070eefb56606fc23d052064be72385a9f4f9c13c3",
+        "size": 408000
+      },
+      "ContinueMenu/ContinueMenu_GE.dat": {
+        "sha256": "68be7f74ba546a56f11c55281cc58990f6a763941a0eff53a3080405218e2d80",
+        "size": 408000
+      },
+      "ContinueMenu/ContinueMenu_IT.dat": {
+        "sha256": "d36a8f43109448dc8c799dcdd106779dfcd6f3e1fb1d1c4cabddb26f34eba5ab",
+        "size": 408000
+      },
+      "ContinueMenu/ContinueMenu_SP.dat": {
+        "sha256": "226062fa2b51b41f6360b618f265fbb0779417a0a63d7dd8889158a931b8ac10",
+        "size": 408000
+      },
+      "ContinueMenu/ContinueMenu_US.dat": {
+        "sha256": "975a0cea15aeff074f45f1cdf3e6d727215d291b27c4434aa93804f2ce05819a",
+        "size": 408000
+      },
+      "ContinueMenu/ContinueMenu_JP.dat": {
+        "sha256": "940fdd38d38cfd1df68ed4e4f8fd28c7574d7238284354a54b436807a8d09111",
+        "size": 408000
+      },
+      "Credits/Credits_EN.dat": {
+        "sha256": "0d5bbd1383bf3b75374e5f59f4b7f0be0aba1edb57f38ef40bb1376c37edcaf8",
+        "size": 386112
+      },
+      "Credits/Credits_FR.dat": {
+        "sha256": "c1c4800a29d8b6a82bc4498841f614b2f26fc956f53a296214afa14007237e89",
+        "size": 386112
+      },
+      "Credits/Credits_GE.dat": {
+        "sha256": "07b6e2e3ab92d5a69d22385c79ef9a370ebc7a7219337e197585dbbea330de93",
+        "size": 386112
+      },
+      "Credits/Credits_IT.dat": {
+        "sha256": "53422d42bf09715a6a930d4230e4975f3222f75279ee7992e4652fb6f3075d52",
+        "size": 386112
+      },
+      "Credits/Credits_SP.dat": {
+        "sha256": "713318b4efc79d3f4b4ad2175f2595d259b153da3242a7f46676197031d77b02",
+        "size": 386112
+      },
+      "Credits/Credits_US.dat": {
+        "sha256": "bf6d74fecd7b5a6cf8ca55228daceeafbe4dbdd9e19207c7fee2dc848c982a73",
+        "size": 386112
+      },
+      "Credits/Credits_JP.dat": {
+        "sha256": "0309a6a307aa7d882bf05e5bdd84b50c4d2a3bfa9d157290a38559df64e142ee",
+        "size": 386112
+      },
+      "EndGameSummary/EndGameSummary_EN.dat": {
+        "sha256": "bdc62a86bb6d1ef0d6fa2de68fbf26bb4d9620dc1e08b9f3fde16c36e3656495",
+        "size": 419968
+      },
+      "EndGameSummary/EndGameSummary_FR.dat": {
+        "sha256": "cb135344c230d5adbcd86bb8719730e10a2c67938fe8ffaea545e4426735bf3d",
+        "size": 419968
+      },
+      "EndGameSummary/EndGameSummary_GE.dat": {
+        "sha256": "ef17ffeb56bd238b6ba4bb6f4312d2e57326e12315c5edcdc7b6cd153075ab76",
+        "size": 419904
+      },
+      "EndGameSummary/EndGameSummary_IT.dat": {
+        "sha256": "e63a87eba622c5b129079e5bb02c9c604ce6335203a2eb83a0f230caf19aef0f",
+        "size": 419904
+      },
+      "EndGameSummary/EndGameSummary_SP.dat": {
+        "sha256": "9992b352f5b03a48502673ba18ec4c72d7e82d0f294ccddcd884d32a17c48233",
+        "size": 419904
+      },
+      "EndGameSummary/EndGameSummary_US.dat": {
+        "sha256": "1bdd18f9db192c4429b8da1a4e85df8837525c6dd0d8966368ce2edeb5f371e0",
+        "size": 419904
+      },
+      "EndGameSummary/EndGameSummary_JP.dat": {
+        "sha256": "dc294b907d2b94780d079ce4b260acf89db2c2bdd4e420ad06c19072cb44780c",
+        "size": 419904
+      },
+      "jukebox/jukebox_EN.dat": {
+        "sha256": "b3c775d59e1fad53bcbbe4690f8f9a217996a4f83522954d66f64e31efc73ba8",
+        "size": 569472
+      },
+      "jukebox/jukebox_FR.dat": {
+        "sha256": "8048e6c37d56713b85e1decf8c7b9f3066338bda41a0820f7b376d2396718f9f",
+        "size": 569408
+      },
+      "jukebox/jukebox_GE.dat": {
+        "sha256": "d84df075b357ca77577441b511040e66a307ee1f39d375c717954d69002294b8",
+        "size": 569408
+      },
+      "jukebox/jukebox_IT.dat": {
+        "sha256": "a70d6c63a191a42d77b5930bdfe8cba8c31d8379c2578f145f4febde6458589b",
+        "size": 569408
+      },
+      "jukebox/jukebox_SP.dat": {
+        "sha256": "2e670709e7e2ce3a3cf727d58a19f8e94143cbafa9a74a4a54cec485dc790251",
+        "size": 569408
+      },
+      "jukebox/jukebox_US.dat": {
+        "sha256": "e2426fbf8d5325db6000897ee9366bad01524a24c930279f0ad8f90e30583c5b",
+        "size": 569408
+      },
+      "jukebox/jukebox_JP.dat": {
+        "sha256": "ca7781f248f3a46c766a43c5d97906c952ab82e7d76c057a86125b2468e90c5f",
+        "size": 569408
+      },
+      "LoadingScreen/LoadingScreen_EN.dat": {
+        "sha256": "3ae0528382718ab65b50488e8cfa3fb69bec4014bb6e97d7de7a47ad910652ad",
+        "size": 378304
+      },
+      "LoadingScreen/LoadingScreen_FR.dat": {
+        "sha256": "f7e3226a6d59e525451cf10c1c4c70190e4f116656c3a6ba4de3bb9e7fe5257f",
+        "size": 378304
+      },
+      "LoadingScreen/LoadingScreen_GE.dat": {
+        "sha256": "7d9781cb4af1e48033dc2a62680f6927af6b8ed52b0a416bbb76630a3107ebb6",
+        "size": 378304
+      },
+      "LoadingScreen/LoadingScreen_IT.dat": {
+        "sha256": "3623141e1012df7b3d3245536818a12bfaf6a20435d92b238752b18983240d3f",
+        "size": 378304
+      },
+      "LoadingScreen/LoadingScreen_SP.dat": {
+        "sha256": "9af249e146c0f264e6e7146156a7959815fb841a41a69f0b7dd98c69e1be41ec",
+        "size": 378304
+      },
+      "LoadingScreen/LoadingScreen_US.dat": {
+        "sha256": "b6720f80fb1fc23c01c486d110fa2c8199fe72cd00e9322470e0450b864ff985",
+        "size": 378304
+      },
+      "LoadingScreen/LoadingScreen_JP.dat": {
+        "sha256": "aeee49015271013a94a1ac1d14996d86d3d68bea8b3bc3a40f45c1542ea76801",
+        "size": 378304
+      },
+      "MainMenu/MainMenu_EN.dat": {
+        "sha256": "3f14dfed8de8f12dc174110cc7526fef9ded593eb3fa5fb17ceaa3ed9b236796",
+        "size": 103168
+      },
+      "MemCardMsgs/MCMsgs_EN.dat": {
+        "sha256": "950c23d978d2afe140a7e90072e216bbe9d441bc3a84e5b487619ad871e682ec",
+        "size": 16576
+      },
+      "MemCardMsgs/MCMsgs_FR.dat": {
+        "sha256": "bb107486b042fcb7710bd531cc24a73ab878ed4de54d479b9821dc93a5d5f33d",
+        "size": 20928
+      },
+      "MemCardMsgs/MCMsgs_GE.dat": {
+        "sha256": "d1d2b104502a5db81d8d7c5bb96e404025e0b1caedcce361793d68dacd0d8df4",
+        "size": 20160
+      },
+      "MemCardMsgs/MCMsgs_IT.dat": {
+        "sha256": "7ea3368735964cc335ffc11091c502c086e71e8cb95bb6ada72d7eab20add4ed",
+        "size": 19648
+      },
+      "MemCardMsgs/MCMsgs_SP.dat": {
+        "sha256": "52304c6bad24380283eeb44c08cd21432f96d4fdbd821f2caac9525c7122682d",
+        "size": 19200
+      },
+      "MemCardMsgs/MCMsgs_US.dat": {
+        "sha256": "dce210698f73c39f622c451810313ef8676de9949e1cdd5c68f5349264516bec",
+        "size": 16512
+      },
+      "MemCardMsgs/MCMsgs_JP.dat": {
+        "sha256": "fb15860572f84f475349313133605bb510b11943fdace4055f87641124e14234",
+        "size": 4352
+      },
+      "MultiplayerMenu/MultiplayerMenu_EN.dat": {
+        "sha256": "54d45574f437af755ab75092681474605a8eccac92528a62753a86264dc15d2a",
+        "size": 642176
+      },
+      "MultiplayerMenu/MultiplayerMenu_FR.dat": {
+        "sha256": "155e0baf60b4f2afd373ced03d4a2971997e13951d7d7e28d7cb3ca54169f76e",
+        "size": 642176
+      },
+      "MultiplayerMenu/MultiplayerMenu_GE.dat": {
+        "sha256": "76197dc48b312af51e41cc991abd5cbef26e74c934794a9bfe5ebacc3b2bdf6b",
+        "size": 642176
+      },
+      "MultiplayerMenu/MultiplayerMenu_IT.dat": {
+        "sha256": "1246365ae98ca7524521d62b8ed6c9739fbe5fdec5b4965997d4881dd8467450",
+        "size": 642176
+      },
+      "MultiplayerMenu/MultiplayerMenu_SP.dat": {
+        "sha256": "4551d5b590df938ca139d29c101f35f57052bd65a488d539917847334450e4e8",
+        "size": 642176
+      },
+      "MultiplayerMenu/MultiplayerMenu_US.dat": {
+        "sha256": "e93aebeeda593e87006d75f4216422214c0b870414e614aca7ef2e024abf86c8",
+        "size": 642176
+      },
+      "MultiplayerMenu/MultiplayerMenu_JP.dat": {
+        "sha256": "917512990b6842b6d58c493ace0e2a121039eb1a5462f0f082f20f1544f73857",
+        "size": 642176
+      },
+      "MusicCatcher/MusicCatcher_EN.dat": {
+        "sha256": "d646846c641fe230e4e72454769d916f65bcb08032e304ec40ca1d8f34784456",
+        "size": 206464
+      },
+      "MusicCatcher/MusicCatcher_FR.dat": {
+        "sha256": "c91285b6cb138e33ef2ec7bc203b24fde38018f42dc8f13f530665c36e1fa9b3",
+        "size": 206464
+      },
+      "MusicCatcher/MusicCatcher_GE.dat": {
+        "sha256": "2b4cc4ea39b49600ab1641482d346191ca9178a643dce53bf8aba5c3c7edd388",
+        "size": 206464
+      },
+      "MusicCatcher/MusicCatcher_IT.dat": {
+        "sha256": "5ffe1a8dcdabf9551820265f820139ea9ac1629cf32b0ff9e834d22090245117",
+        "size": 206464
+      },
+      "MusicCatcher/MusicCatcher_SP.dat": {
+        "sha256": "a6a547718722a50ad0656c37dc83842966bedce2defc9650df16490cd8ce4096",
+        "size": 206464
+      },
+      "MusicCatcher/MusicCatcher_US.dat": {
+        "sha256": "10b8e448c3f63e6620c6c9567ff28667964b348cde01a1d3d9d5e191d51ee407",
+        "size": 206464
+      },
+      "MusicCatcher/MusicCatcher_JP.dat": {
+        "sha256": "e45968627da9d0c87ea8394cb8956f4c7ed128b0b3070613741d9a9a17117c7b",
+        "size": 206464
+      },
+      "optionsmenu/options_menu_EN.dat": {
+        "sha256": "d63f6a8ac76a98bcadb4f136c462ee43868c8637a5713a33b9dd424421fed3b1",
+        "size": 490240
+      },
+      "optionsmenu/options_menu_FR.dat": {
+        "sha256": "91957c9958ac13976181c5a78b21839fad41d33331ec052d6bdaea17568512bd",
+        "size": 490304
+      },
+      "optionsmenu/options_menu_GE.dat": {
+        "sha256": "866727a7bdc75dccdac758ec14171bd2ff578e5f9f208335db51e0e0035937ff",
+        "size": 490304
+      },
+      "optionsmenu/options_menu_IT.dat": {
+        "sha256": "8615221c47012a2095dfe7c1974781b8d19fe318c1ac1d196c9d9c0d2ce4adca",
+        "size": 490240
+      },
+      "optionsmenu/options_menu_SP.dat": {
+        "sha256": "eb9f6ffd84f24c89261e3cfda374d11bd1bd95a62bf953981e938fa37d3cc6dc",
+        "size": 490240
+      },
+      "optionsmenu/options_menu_US.dat": {
+        "sha256": "2acde0ddab09fe813b368663b1dfcdab7e1e06de52c18d924ad7e8eeec9ccf95",
+        "size": 490240
+      },
+      "optionsmenu/options_menu_JP.dat": {
+        "sha256": "4e7183cefd0387a712f0080c44c9b43edc38e27e94f9639cdb683994d1253d1a",
+        "size": 490240
+      },
+      "PauseMenu/PauseMenu_EN.dat": {
+        "sha256": "e3cd9d15c925c184106b3941c1535fe19aed2438418fb7a7ac11d46fde99ba5f",
+        "size": 329152
+      },
+      "PauseMenu/PauseMenu_FR.dat": {
+        "sha256": "468844168083cbecf204b010fff44982d825b1dc082c1d37afad51c42ac7733c",
+        "size": 329152
+      },
+      "PauseMenu/PauseMenu_GE.dat": {
+        "sha256": "65bade3c469ef3eeb0df05932b0e8c47495e4d100c7c8caf0d6bc4a01ea1ad77",
+        "size": 329152
+      },
+      "PauseMenu/PauseMenu_IT.dat": {
+        "sha256": "84c6fc7fed52914a8c26d0586619439e240c36f61c89cb049842b8c8d8a9e5f9",
+        "size": 329152
+      },
+      "PauseMenu/PauseMenu_SP.dat": {
+        "sha256": "6899bb08919d1d73ba13b51fb2e10bb3b9407410eb8cb8171416021466bacc14",
+        "size": 329152
+      },
+      "PauseMenu/PauseMenu_US.dat": {
+        "sha256": "9c2265f24ee22d376e5b96f5f8135798cbdff7c2478197fd7b7315dfe77bf523",
+        "size": 329152
+      },
+      "PauseMenu/PauseMenu_JP.dat": {
+        "sha256": "a2bfe617e09b49971d48363941a6dfb17795201edbaa8d3f360f70c3604bbedb",
+        "size": 329152
+      },
+      "Pop_ups/EU_Pop_ups_EN.dat": {
+        "sha256": "2921acc6c92f69db79fbb757e2667742e146d6d1b2a3995d3723435508d44c88",
+        "size": 410816
+      },
+      "Pop_ups/EU_Pop_ups_FR.dat": {
+        "sha256": "68bc49d579a3a632c54a8c1da0252d4b9b279e055991f863ac1cefc993344948",
+        "size": 410688
+      },
+      "Pop_ups/EU_Pop_ups_GE.dat": {
+        "sha256": "544c543f74459a918a1501efeabc5b6e71605e1cc2a5590b44a663c11d86b15d",
+        "size": 410752
+      },
+      "Pop_ups/EU_Pop_ups_IT.dat": {
+        "sha256": "e62e25f32b204e16da9312072edfc61d9933c583266a6b6a9c2480fe3bf6a3e9",
+        "size": 410560
+      },
+      "Pop_ups/EU_Pop_ups_SP.dat": {
+        "sha256": "012f6c1fc535cb92336278df542f9514e546299b2b09f5f7bc77099958a3038d",
+        "size": 410560
+      },
+      "Pop_ups/EU_Pop_ups_US.dat": {
+        "sha256": "cef11b0381aef4823c3efff5dd6530a51c62a78a96a3585b0075e7cbf02ac1ad",
+        "size": 410368
+      },
+      "Pop_ups/EU_Pop_ups_JP.dat": {
+        "sha256": "e640942f5b6384598f6d929ecdedcb3e15da81cdc7f8e6e3465edd54de2adaf8",
+        "size": 409472
+      },
+      "Pop_ups/UK_Pop_ups_EN.dat": {
+        "sha256": "2e7566c327e91f892be6e08b3bd52bffb02c923ac77f03a2d531cefd640c7392",
+        "size": 410880
+      },
+      "Pop_ups/UK_Pop_ups_FR.dat": {
+        "sha256": "e4c278e6509717e4c3e1cb0a9eb4f257593f03870d327b2f7b2548098bdf5c79",
+        "size": 410496
+      },
+      "Pop_ups/UK_Pop_ups_GE.dat": {
+        "sha256": "e55ec221996a6c67578a82b75d442b6929cf6d639c1cfe72802ddf03931e2471",
+        "size": 410496
+      },
+      "Pop_ups/UK_Pop_ups_IT.dat": {
+        "sha256": "312ba15ef247777ac046e431785b650c57ffd1f8933799af7b8ad3aed1b6ead0",
+        "size": 410496
+      },
+      "Pop_ups/UK_Pop_ups_SP.dat": {
+        "sha256": "cbaba2c847e4d75988bde84adea972fc22ee2648d3458c8a527ba76b1302783d",
+        "size": 410496
+      },
+      "Pop_ups/UK_Pop_ups_US.dat": {
+        "sha256": "c47bb4c8e4ef6ac921ab332d59a2eeecfef4aaa0b8415f5545e638a88b1a3b5d",
+        "size": 410368
+      },
+      "Pop_ups/US_Pop_ups_EN.dat": {
+        "sha256": "9005ebfc299403638268807cce59f103800162a32651c3b10b0db88b6198c513",
+        "size": 410816
+      },
+      "Pop_ups/US_Pop_ups_FR.dat": {
+        "sha256": "e74ea112d5593e778dc304d8cedc753c052b8f2cc2532f41a1be7648b6a20df3",
+        "size": 410432
+      },
+      "Pop_ups/US_Pop_ups_SP.dat": {
+        "sha256": "ba5da388a169fa2f36f960fa19aa5fd2e42c72563088c92c0788422377200b6f",
+        "size": 410432
+      },
+      "Pop_ups/US_Pop_ups_US.dat": {
+        "sha256": "e89fdfe03a73fc31bc9c9cc40fc4c9ff284f69f3e24aadedbe4b4ea6630a9252",
+        "size": 410368
+      },
+      "Splash_screens/Splash_screens_EN.dat": {
+        "sha256": "ee899ffad3187fecaf54753f1cafaf3a840584fca48fc0c871cd1e5f7543ce48",
+        "size": 51264
+      },
+      "Splash_screens/Splash_screens_FR.dat": {
+        "sha256": "875b349e1ee66b8cbec0d830ea55f82802f37938b1829b5b709df50ca46b753b",
+        "size": 50624
+      },
+      "Splash_screens/Splash_screens_GE.dat": {
+        "sha256": "12b0a0ce206c32df29b3c3be0603acdc3cdf5d10ede82c1d8b2566e77d0291f6",
+        "size": 50560
+      },
+      "Splash_screens/Splash_screens_IT.dat": {
+        "sha256": "be55451d0c085e9fce135a52851bba1f3c5fd7c439b3ec736c117a4105ace76b",
+        "size": 51264
+      },
+      "Splash_screens/Splash_screens_SP.dat": {
+        "sha256": "7120848cf495a16aa0c4137208f18736d3dc61665e3e9f815ede37984844b0ed",
+        "size": 51264
+      },
+      "Splash_screens/Splash_screens_US.dat": {
+        "sha256": "397e899b83143bd7cf23f49808fd2ba17c1f43ac5e348e4fbe403444d07dd7c3",
+        "size": 51264
+      },
+      "Splash_screens/Splash_screens_JP.dat": {
+        "sha256": "f008c01c0769e54b0a01a624f9d1327f6b7962c2804fdfc3d788a3492299738a",
+        "size": 51264
+      },
+      "Tutorials/Tutorials_EN.dat": {
+        "sha256": "cab4fb1c110277da99f3f0a42b7742d7af1c8fd4e25d926416ed4c0ada102174",
+        "size": 470976
+      },
+      "Tutorials/Tutorials_FR.dat": {
+        "sha256": "1e58d3d1b7fba252127f40bac5b3493beb6208405de09e12329b8d058322130c",
+        "size": 469888
+      },
+      "Tutorials/Tutorials_GE.dat": {
+        "sha256": "71914c830d548e7537d3f00563eeca5da31801129d7a3b00b394abfc6ac0d3b4",
+        "size": 469888
+      },
+      "Tutorials/Tutorials_IT.dat": {
+        "sha256": "be57e7adaf89b3635131a7c49be68b170f3b31ece730168f9302799613288323",
+        "size": 469824
+      },
+      "Tutorials/Tutorials_SP.dat": {
+        "sha256": "c2eab1b2d568473f0fd8884fb253a7b312a0bd94ca8c2064e0f4030a361711ed",
+        "size": 469824
+      },
+      "Tutorials/Tutorials_US.dat": {
+        "sha256": "4fcfae4af897b8654a246f8baa95a9a57f45b9aa2305528fbdf22876e9582d66",
+        "size": 469824
+      },
+      "Tutorials/Tutorials_JP.dat": {
+        "sha256": "0d1ab6f1bec1eeb7321d3841f266baebae7f9eb4f74766cf5fe35c50f82c9489",
+        "size": 469824
+      },
+      "WorldMap/worldmap_EN.dat": {
+        "sha256": "b97c89e08e0c9910f599c5ff63ed9fa2eaa9bf1290903ae0ce56c7e1f969e784",
+        "size": 846336
+      },
+      "WorldMap/worldmap_FR.dat": {
+        "sha256": "808194990b6056aa9445074b95fc26990e5be278fa03ac2bb46f933b935029c2",
+        "size": 850752
+      },
+      "WorldMap/worldmap_GE.dat": {
+        "sha256": "918c6de138b1bada29682390bad6b6321861f112ef94e3862e31348d9d9b2ff1",
+        "size": 846400
+      },
+      "WorldMap/worldmap_IT.dat": {
+        "sha256": "11c6e4dba779d5f0c0ebe5b39c41e7ea939dd8bfb0855260d2a22784db7d37af",
+        "size": 846272
+      },
+      "WorldMap/worldmap_SP.dat": {
+        "sha256": "0be0202542a102f653a62e99696f483538d99670e44c4b8944ea0cb06d6af37f",
+        "size": 846272
+      },
+      "WorldMap/worldmap_US.dat": {
+        "sha256": "be9aaab9c5f1384e0f4fe68eae3d9d6fea17a7a90eb19d4608f2ca4ced54c94f",
+        "size": 846272
+      },
+      "WorldMap/worldmap_JP.dat": {
+        "sha256": "96989514fcc540e25f8e4e6af6ef23c2bec853e7a06d7a05d8ee9d2e4441f325",
+        "size": 846272
+      }
+    },
+    "recipe": {
+      "CheatMenu/CheatMenu_EN.dat": {
+        "EN": "CheatMenu/CheatMenu_EN.dat",
+        "FR": "CheatMenu/CheatMenu_FR.dat",
+        "GE": "CheatMenu/CheatMenu_GE.dat",
+        "IT": "CheatMenu/CheatMenu_IT.dat",
+        "SP": "CheatMenu/CheatMenu_SP.dat",
+        "US": "CheatMenu/CheatMenu_US.dat",
+        "JP": "CheatMenu/CheatMenu_JP.dat"
+      },
+      "ContinueMenu/ContinueMenu_EN.dat": {
+        "EN": "ContinueMenu/ContinueMenu_EN.dat",
+        "FR": "ContinueMenu/ContinueMenu_FR.dat",
+        "GE": "ContinueMenu/ContinueMenu_GE.dat",
+        "IT": "ContinueMenu/ContinueMenu_IT.dat",
+        "SP": "ContinueMenu/ContinueMenu_SP.dat",
+        "US": "ContinueMenu/ContinueMenu_US.dat",
+        "JP": "ContinueMenu/ContinueMenu_JP.dat"
+      },
+      "Credits/Credits_EN.dat": {
+        "EN": "Credits/Credits_EN.dat",
+        "FR": "Credits/Credits_FR.dat",
+        "GE": "Credits/Credits_GE.dat",
+        "IT": "Credits/Credits_IT.dat",
+        "SP": "Credits/Credits_SP.dat",
+        "US": "Credits/Credits_US.dat",
+        "JP": "Credits/Credits_JP.dat"
+      },
+      "EndGameSummary/EndGameSummary_EN.dat": {
+        "EN": "EndGameSummary/EndGameSummary_EN.dat",
+        "FR": "EndGameSummary/EndGameSummary_FR.dat",
+        "GE": "EndGameSummary/EndGameSummary_GE.dat",
+        "IT": "EndGameSummary/EndGameSummary_IT.dat",
+        "SP": "EndGameSummary/EndGameSummary_SP.dat",
+        "US": "EndGameSummary/EndGameSummary_US.dat",
+        "JP": "EndGameSummary/EndGameSummary_JP.dat"
+      },
+      "jukebox/jukebox_EN.dat": {
+        "EN": "jukebox/jukebox_EN.dat",
+        "FR": "jukebox/jukebox_FR.dat",
+        "GE": "jukebox/jukebox_GE.dat",
+        "IT": "jukebox/jukebox_IT.dat",
+        "SP": "jukebox/jukebox_SP.dat",
+        "US": "jukebox/jukebox_US.dat",
+        "JP": "jukebox/jukebox_JP.dat"
+      },
+      "LoadingScreen/LoadingScreen_EN.dat": {
+        "EN": "LoadingScreen/LoadingScreen_EN.dat",
+        "FR": "LoadingScreen/LoadingScreen_FR.dat",
+        "GE": "LoadingScreen/LoadingScreen_GE.dat",
+        "IT": "LoadingScreen/LoadingScreen_IT.dat",
+        "SP": "LoadingScreen/LoadingScreen_SP.dat",
+        "US": "LoadingScreen/LoadingScreen_US.dat",
+        "JP": "LoadingScreen/LoadingScreen_JP.dat"
+      },
+      "MainMenu/MainMenu_EN.dat": {
+        "EN": "MainMenu/MainMenu_EN.dat",
+        "FR": null,
+        "GE": null,
+        "IT": null,
+        "SP": null,
+        "US": null,
+        "JP": null
+      },
+      "MemCardMsgs/MCMsgs_EN.dat": {
+        "EN": "MemCardMsgs/MCMsgs_EN.dat",
+        "FR": "MemCardMsgs/MCMsgs_FR.dat",
+        "GE": "MemCardMsgs/MCMsgs_GE.dat",
+        "IT": "MemCardMsgs/MCMsgs_IT.dat",
+        "SP": "MemCardMsgs/MCMsgs_SP.dat",
+        "US": "MemCardMsgs/MCMsgs_US.dat",
+        "JP": "MemCardMsgs/MCMsgs_JP.dat"
+      },
+      "MultiplayerMenu/MultiplayerMenu_EN.dat": {
+        "EN": "MultiplayerMenu/MultiplayerMenu_EN.dat",
+        "FR": "MultiplayerMenu/MultiplayerMenu_FR.dat",
+        "GE": "MultiplayerMenu/MultiplayerMenu_GE.dat",
+        "IT": "MultiplayerMenu/MultiplayerMenu_IT.dat",
+        "SP": "MultiplayerMenu/MultiplayerMenu_SP.dat",
+        "US": "MultiplayerMenu/MultiplayerMenu_US.dat",
+        "JP": "MultiplayerMenu/MultiplayerMenu_JP.dat"
+      },
+      "MusicCatcher/MusicCatcher_EN.dat": {
+        "EN": "MusicCatcher/MusicCatcher_EN.dat",
+        "FR": "MusicCatcher/MusicCatcher_FR.dat",
+        "GE": "MusicCatcher/MusicCatcher_GE.dat",
+        "IT": "MusicCatcher/MusicCatcher_IT.dat",
+        "SP": "MusicCatcher/MusicCatcher_SP.dat",
+        "US": "MusicCatcher/MusicCatcher_US.dat",
+        "JP": "MusicCatcher/MusicCatcher_JP.dat"
+      },
+      "optionsmenu/options_menu_EN.dat": {
+        "EN": "optionsmenu/options_menu_EN.dat",
+        "FR": "optionsmenu/options_menu_FR.dat",
+        "GE": "optionsmenu/options_menu_GE.dat",
+        "IT": "optionsmenu/options_menu_IT.dat",
+        "SP": "optionsmenu/options_menu_SP.dat",
+        "US": "optionsmenu/options_menu_US.dat",
+        "JP": "optionsmenu/options_menu_JP.dat"
+      },
+      "PauseMenu/PauseMenu_EN.dat": {
+        "EN": "PauseMenu/PauseMenu_EN.dat",
+        "FR": "PauseMenu/PauseMenu_FR.dat",
+        "GE": "PauseMenu/PauseMenu_GE.dat",
+        "IT": "PauseMenu/PauseMenu_IT.dat",
+        "SP": "PauseMenu/PauseMenu_SP.dat",
+        "US": "PauseMenu/PauseMenu_US.dat",
+        "JP": "PauseMenu/PauseMenu_JP.dat"
+      },
+      "Pop_ups/EU_Pop_ups_EN.dat": {
+        "EN": "Pop_ups/EU_Pop_ups_EN.dat",
+        "FR": "Pop_ups/EU_Pop_ups_FR.dat",
+        "GE": "Pop_ups/EU_Pop_ups_GE.dat",
+        "IT": "Pop_ups/EU_Pop_ups_IT.dat",
+        "SP": "Pop_ups/EU_Pop_ups_SP.dat",
+        "US": "Pop_ups/EU_Pop_ups_US.dat",
+        "JP": "Pop_ups/EU_Pop_ups_JP.dat"
+      },
+      "Pop_ups/UK_Pop_ups_EN.dat": {
+        "EN": "Pop_ups/UK_Pop_ups_EN.dat",
+        "FR": "Pop_ups/UK_Pop_ups_FR.dat",
+        "GE": "Pop_ups/UK_Pop_ups_GE.dat",
+        "IT": "Pop_ups/UK_Pop_ups_IT.dat",
+        "SP": "Pop_ups/UK_Pop_ups_SP.dat",
+        "US": "Pop_ups/UK_Pop_ups_US.dat",
+        "JP": null
+      },
+      "Pop_ups/US_Pop_ups_EN.dat": {
+        "EN": "Pop_ups/US_Pop_ups_EN.dat",
+        "FR": "Pop_ups/US_Pop_ups_FR.dat",
+        "GE": null,
+        "IT": null,
+        "SP": "Pop_ups/US_Pop_ups_SP.dat",
+        "US": "Pop_ups/US_Pop_ups_US.dat",
+        "JP": null
+      },
+      "Splash_screens/Splash_screens_EN.dat": {
+        "EN": "Splash_screens/Splash_screens_EN.dat",
+        "FR": "Splash_screens/Splash_screens_FR.dat",
+        "GE": "Splash_screens/Splash_screens_GE.dat",
+        "IT": "Splash_screens/Splash_screens_IT.dat",
+        "SP": "Splash_screens/Splash_screens_SP.dat",
+        "US": "Splash_screens/Splash_screens_US.dat",
+        "JP": "Splash_screens/Splash_screens_JP.dat"
+      },
+      "Tutorials/Tutorials_EN.dat": {
+        "EN": "Tutorials/Tutorials_EN.dat",
+        "FR": "Tutorials/Tutorials_FR.dat",
+        "GE": "Tutorials/Tutorials_GE.dat",
+        "IT": "Tutorials/Tutorials_IT.dat",
+        "SP": "Tutorials/Tutorials_SP.dat",
+        "US": "Tutorials/Tutorials_US.dat",
+        "JP": "Tutorials/Tutorials_JP.dat"
+      },
+      "WorldMap/worldmap_EN.dat": {
+        "EN": "WorldMap/worldmap_EN.dat",
+        "FR": "WorldMap/worldmap_FR.dat",
+        "GE": "WorldMap/worldmap_GE.dat",
+        "IT": "WorldMap/worldmap_IT.dat",
+        "SP": "WorldMap/worldmap_SP.dat",
+        "US": "WorldMap/worldmap_US.dat",
+        "JP": "WorldMap/worldmap_JP.dat"
+      }
+    },
+    "counts": {
+      "native_key_exact": 3095,
+      "missing_file": 153,
+      "ambiguous_key": 14
+    },
+    "rows": 3262,
+    "english_records": 466
+  }
+}

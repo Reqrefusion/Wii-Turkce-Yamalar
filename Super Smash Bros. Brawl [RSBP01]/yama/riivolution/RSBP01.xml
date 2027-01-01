@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RSBP" />
+  <options>
+    <section name="Super Smash Bros. Brawl Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- Türkçe yerelleştirme (menu/msg/*_en.msbin) + 5 native RFNT Türkçe glifleri -->
+    <file disc="/info2/if_wifipr_mngr_en.pac" external="RSBP01/files/info2/if_wifipr_mngr_en.pac" />
+    <file disc="/info2/info_boss_battle_en.pac" external="RSBP01/files/info2/info_boss_battle_en.pac" />
+    <file disc="/info2/info_boss_battle_mg_en.pac" external="RSBP01/files/info2/info_boss_battle_mg_en.pac" />
+    <file disc="/info2/info_corps_en.pac" external="RSBP01/files/info2/info_corps_en.pac" />
+    <file disc="/info2/info_corps_mg_en.pac" external="RSBP01/files/info2/info_corps_mg_en.pac" />
+    <file disc="/info2/info_en.pac" external="RSBP01/files/info2/info_en.pac" />
+    <file disc="/info2/info_homerun_en.pac" external="RSBP01/files/info2/info_homerun_en.pac" />
+    <file disc="/info2/info_homerun_mg_en.pac" external="RSBP01/files/info2/info_homerun_mg_en.pac" />
+    <file disc="/info2/info_mg_en.pac" external="RSBP01/files/info2/info_mg_en.pac" />
+    <file disc="/info2/info_training_en.pac" external="RSBP01/files/info2/info_training_en.pac" />
+    <file disc="/info2/info_training_mg_en.pac" external="RSBP01/files/info2/info_training_mg_en.pac" />
+    <file disc="/menu/msg/adv_comer_en.msbin" external="RSBP01/files/menu/msg/adv_comer_en.msbin" />
+    <file disc="/menu/msg/adv_pause_dialog_en.msbin" external="RSBP01/files/menu/msg/adv_pause_dialog_en.msbin" />
+    <file disc="/menu/msg/adv_result_en.msbin" external="RSBP01/files/menu/msg/adv_result_en.msbin" />
+    <file disc="/menu/msg/adv_save_dialog_en.msbin" external="RSBP01/files/menu/msg/adv_save_dialog_en.msbin" />
+    <file disc="/menu/msg/count_en.msbin" external="RSBP01/files/menu/msg/count_en.msbin" />
+    <file disc="/menu/msg/item_name_en.msbin" external="RSBP01/files/menu/msg/item_name_en.msbin" />
+    <file disc="/menu/msg/main_en.msbin" external="RSBP01/files/menu/msg/main_en.msbin" />
+    <file disc="/menu/msg/movie_en.msbin" external="RSBP01/files/menu/msg/movie_en.msbin" />
+    <file disc="/menu/msg/nand_boot_en.msbin" external="RSBP01/files/menu/msg/nand_boot_en.msbin" />
+    <file disc="/menu/msg/replay_en.msbin" external="RSBP01/files/menu/msg/replay_en.msbin" />
+    <file disc="/menu/msg/save_load_en.msbin" external="RSBP01/files/menu/msg/save_load_en.msbin" />
+    <file disc="/menu/msg/snap_shot_en.msbin" external="RSBP01/files/menu/msg/snap_shot_en.msbin" />
+    <file disc="/menu/msg/sound_en.msbin" external="RSBP01/files/menu/msg/sound_en.msbin" />
+    <file disc="/menu/msg/st_edit_sel_en.msbin" external="RSBP01/files/menu/msg/st_edit_sel_en.msbin" />
+    <file disc="/menu/msg/training_info_en.msbin" external="RSBP01/files/menu/msg/training_info_en.msbin" />
+    <file disc="/menu/msg/vc_trial_en.msbin" external="RSBP01/files/menu/msg/vc_trial_en.msbin" />
+    <file disc="/menu/msg/Vision_en.msbin" external="RSBP01/files/menu/msg/Vision_en.msbin" />
+    <file disc="/menu/msg/vsres_en.msbin" external="RSBP01/files/menu/msg/vsres_en.msbin" />
+    <file disc="/menu/msg/wifi_time_result_en.msbin" external="RSBP01/files/menu/msg/wifi_time_result_en.msbin" />
+    <file disc="/menu2/if_adv_mngr_en.pac" external="RSBP01/files/menu2/if_adv_mngr_en.pac" />
+    <file disc="/menu2/if_coinshooter_en.pac" external="RSBP01/files/menu2/if_coinshooter_en.pac" />
+    <file disc="/menu2/mu_menumain_en.pac" external="RSBP01/files/menu2/mu_menumain_en.pac" />
+    <file disc="/menu2/sc_adv_gameover_en.pac" external="RSBP01/files/menu2/sc_adv_gameover_en.pac" />
+    <file disc="/menu2/sc_adv_name_en.pac" external="RSBP01/files/menu2/sc_adv_name_en.pac" />
+    <file disc="/menu2/sc_adv_result_en.pac" external="RSBP01/files/menu2/sc_adv_result_en.pac" />
+    <file disc="/menu2/sc_adv_saveload_en.pac" external="RSBP01/files/menu2/sc_adv_saveload_en.pac" />
+    <file disc="/menu2/sc_adv_seal_en.pac" external="RSBP01/files/menu2/sc_adv_seal_en.pac" />
+    <file disc="/menu2/sc_adv_selchrc_en.pac" external="RSBP01/files/menu2/sc_adv_selchrc_en.pac" />
+    <file disc="/menu2/sc_adv_selmap_en.pac" external="RSBP01/files/menu2/sc_adv_selmap_en.pac" />
+    <file disc="/menu2/sc_boot_en.pac" external="RSBP01/files/menu2/sc_boot_en.pac" />
+    <file disc="/menu2/sc_button_en.pac" external="RSBP01/files/menu2/sc_button_en.pac" />
+    <file disc="/menu2/sc_clear_getter_en.pac" external="RSBP01/files/menu2/sc_clear_getter_en.pac" />
+    <file disc="/menu2/sc_edit_en.pac" external="RSBP01/files/menu2/sc_edit_en.pac" />
+    <file disc="/menu2/sc_editselect_en.pac" external="RSBP01/files/menu2/sc_editselect_en.pac" />
+    <file disc="/menu2/sc_gameover_en.pac" external="RSBP01/files/menu2/sc_gameover_en.pac" />
+    <file disc="/menu2/sc_net_friend_list_en.pac" external="RSBP01/files/menu2/sc_net_friend_list_en.pac" />
+    <file disc="/menu2/sc_net_watch_bet_en.pac" external="RSBP01/files/menu2/sc_net_watch_bet_en.pac" />
+    <file disc="/menu2/sc_prize_info_en.pac" external="RSBP01/files/menu2/sc_prize_info_en.pac" />
+    <file disc="/menu2/sc_qmelee_entry_en.pac" external="RSBP01/files/menu2/sc_qmelee_entry_en.pac" />
+    <file disc="/menu2/sc_replay_en.pac" external="RSBP01/files/menu2/sc_replay_en.pac" />
+    <file disc="/menu2/sc_seallist_en.pac" external="RSBP01/files/menu2/sc_seallist_en.pac" />
+    <file disc="/menu2/sc_sel_event_en.pac" external="RSBP01/files/menu2/sc_sel_event_en.pac" />
+    <file disc="/menu2/sc_selcharacter2_en.pac" external="RSBP01/files/menu2/sc_selcharacter2_en.pac" />
+    <file disc="/menu2/sc_selcharacter_en.pac" external="RSBP01/files/menu2/sc_selcharacter_en.pac" />
+    <file disc="/menu2/sc_selmap_en.pac" external="RSBP01/files/menu2/sc_selmap_en.pac" />
+    <file disc="/menu2/sc_simple_result_en.pac" external="RSBP01/files/menu2/sc_simple_result_en.pac" />
+    <file disc="/menu2/sc_snapshot_en.pac" external="RSBP01/files/menu2/sc_snapshot_en.pac" />
+    <file disc="/menu2/sc_strap_en.pac" external="RSBP01/files/menu2/sc_strap_en.pac" />
+    <file disc="/menu2/sc_tour_entry_en.pac" external="RSBP01/files/menu2/sc_tour_entry_en.pac" />
+    <file disc="/menu2/sc_tour_rule_en.pac" external="RSBP01/files/menu2/sc_tour_rule_en.pac" />
+    <file disc="/menu2/sc_tyfig_disp2_en.pac" external="RSBP01/files/menu2/sc_tyfig_disp2_en.pac" />
+    <file disc="/menu2/sc_tyfiglist_en.pac" external="RSBP01/files/menu2/sc_tyfiglist_en.pac" />
+    <file disc="/menu2/sc_vc_trial_en.pac" external="RSBP01/files/menu2/sc_vc_trial_en.pac" />
+    <file disc="/system/common2.pac" external="RSBP01/files/system/common2.pac" />
+    <file disc="/system/common3.pac" external="RSBP01/files/system/common3.pac" />
+    <file disc="/system/font/font_hira.brfnt" external="RSBP01/files/system/font/font_hira.brfnt" />
+    <file disc="/system/font/font_latin1.arc" external="RSBP01/files/system/font/font_latin1.arc" />
+    <file disc="/system/font/font_latin12.arc" external="RSBP01/files/system/font/font_latin12.arc" />
+    <file disc="/system/font/font_melee.brfnt" external="RSBP01/files/system/font/font_melee.brfnt" />
+    <file disc="/system/font/font_watch.arc" external="RSBP01/files/system/font/font_watch.arc" />
+    <file disc="/system/homebutton/home_eng.pac" external="RSBP01/files/system/homebutton/home_eng.pac" />
+    <file disc="/info2/if_stgedit_mngr_en.pac" external="RSBP01/files/info2/if_stgedit_mngr_en.pac" />
+    <file disc="/menu2/sc_adv_selchrb_en.pac" external="RSBP01/files/menu2/sc_adv_selchrb_en.pac" />
+    <file disc="/menu2/sc_adv_visual_en.pac" external="RSBP01/files/menu2/sc_adv_visual_en.pac" />
+    <file disc="/menu2/sc_challenger_common_en.pac" external="RSBP01/files/menu2/sc_challenger_common_en.pac" />
+    <file disc="/menu2/sc_controller_en.pac" external="RSBP01/files/menu2/sc_controller_en.pac" />
+    <file disc="/menu2/sc_data_movie_en.pac" external="RSBP01/files/menu2/sc_data_movie_en.pac" />
+    <file disc="/menu2/sc_how_to_play_en.pac" external="RSBP01/files/menu2/sc_how_to_play_en.pac" />
+    <file disc="/menu2/sc_intro_en.pac" external="RSBP01/files/menu2/sc_intro_en.pac" />
+    <file disc="/menu2/sc_soft_list_en.pac" external="RSBP01/files/menu2/sc_soft_list_en.pac" />
+    <file disc="/menu2/sc_title_en.pac" external="RSBP01/files/menu2/sc_title_en.pac" />
+    <file disc="/menu2/sc_tyfig_disp_en.pac" external="RSBP01/files/menu2/sc_tyfig_disp_en.pac" />
+  </patch>
+</wiidisc>

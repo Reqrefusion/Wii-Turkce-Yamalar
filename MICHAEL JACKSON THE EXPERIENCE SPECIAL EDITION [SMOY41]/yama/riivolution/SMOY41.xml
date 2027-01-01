@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SMOY" />
+  <options>
+    <section name="Michael Jackson: The Experience - Special Edition Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- Türkçe yerelleştirme: MJ.bf içindeki 28017c60/65/6a/6f/74/79/7e.bin metin listeleri; ArialUnicodeMS ve WiiBitmapFontType1 BRFNT fontlarına Türkçe glifler eklendi -->
+    <file disc="/ArialUnicodeMS_JapFilter.brfnt" external="SMOY41/files/ArialUnicodeMS_JapFilter.brfnt" />
+    <file disc="/ArialUnicodeMS_Latinfilter.brfnt" external="SMOY41/files/ArialUnicodeMS_Latinfilter.brfnt" />
+    <file disc="/HomeButton2/homeBtn_ENG.arc" external="SMOY41/files/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/logos/strap/noa/strap_en_169_0.tpl" external="SMOY41/files/logos/strap/noa/strap_en_169_0.tpl" />
+    <file disc="/logos/strap/noa/strap_en_43_0.tpl" external="SMOY41/files/logos/strap/noa/strap_en_43_0.tpl" />
+    <file disc="/logos/strap/noe/strap_en_169_0.tpl" external="SMOY41/files/logos/strap/noe/strap_en_169_0.tpl" />
+    <file disc="/logos/strap/noe/strap_en_43_0.tpl" external="SMOY41/files/logos/strap/noe/strap_en_43_0.tpl" />
+    <file disc="/MJ.bf" external="SMOY41/files/MJ.bf" />
+    <file disc="/WiiBitmapFontType1.brfnt" external="SMOY41/files/WiiBitmapFontType1.brfnt" />
+  </patch>
+</wiidisc>

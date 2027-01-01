@@ -1,0 +1,219 @@
+{
+  "scope": "Only explicit ordinary UI keys in eight local original FastFiles; no gameplay/media banks extracted or copied",
+  "game_language": "EN (USA source; only English language root verified, other language names in HOME/strap are separate)",
+  "fst_inventory_sha256": "991827c18ac53c4b801323eda5482abaeb3c15e9aa1d1a7e291719b224e36bd2",
+  "files": [
+    {
+      "file": "code_post_gfx.ff",
+      "compressed_sha256": "061360c33efc80c61c5f2445799a54ee3c2d7ebc5d1c7cfce4ae267a1750b685",
+      "source_zone_sha256": "c461c05a8b8dcab6f28009c5c1c6a0766114a930521e5d129d5bcbe16814b1ad",
+      "zone_bytes": 2654085,
+      "native_runs": [
+        [
+          108959,
+          3830
+        ],
+        [
+          1130517,
+          287
+        ],
+        [
+          1495597,
+          1616
+        ],
+        [
+          1912600,
+          217
+        ]
+      ],
+      "native_asset_count": 5950,
+      "selected_ordinary_ui": 164
+    },
+    {
+      "file": "code_post_gfx_mp.ff",
+      "compressed_sha256": "1d4830d30a9e159d91a149075e08578ff2eda020abe315a647b20cd88007a2e9",
+      "source_zone_sha256": "18b139ef7ae871bf243e2ab8d223d5d55bece248012bd73349284613a2df690c",
+      "zone_bytes": 10501309,
+      "native_runs": [
+        [
+          8572526,
+          445
+        ],
+        [
+          8923386,
+          8907
+        ]
+      ],
+      "native_asset_count": 9352,
+      "selected_ordinary_ui": 164
+    },
+    {
+      "file": "code_post_gfx_zombie.ff",
+      "compressed_sha256": "38b8f6f95fc6342d816851c8d573f5f391cad9252bde626b0d579d8d9aa36294",
+      "source_zone_sha256": "82e9ed6ffe5c788d1d04802ed228345ff8e5158c6fba2daca8bebb69ad9e026f",
+      "zone_bytes": 2372464,
+      "native_runs": [
+        [
+          107270,
+          3830
+        ],
+        [
+          1347895,
+          1506
+        ],
+        [
+          1948357,
+          217
+        ],
+        [
+          2201670,
+          110
+        ]
+      ],
+      "native_asset_count": 5663,
+      "selected_ordinary_ui": 164
+    },
+    {
+      "file": "frontend.ff",
+      "compressed_sha256": "a3da1d37b754dc52888b7290658a1a6b582b5b5488ec3c8becb6cac7ab7b82ef",
+      "source_zone_sha256": "586f1c49baaace69ce30fb74dceb0d3f927e24e689b72e4beb156a84d6f109fb",
+      "zone_bytes": 23689034,
+      "native_runs": [
+        [
+          1631095,
+          16
+        ],
+        [
+          1660957,
+          329
+        ],
+        [
+          17485175,
+          176
+        ]
+      ],
+      "native_asset_count": 521,
+      "selected_ordinary_ui": 0
+    },
+    {
+      "file": "common.ff",
+      "compressed_sha256": "a6f6474ea934f85fc3b97b12982f97bea51d21bd462f0d3bbb26ee73cc831cb9",
+      "source_zone_sha256": "8be32575ac8b1e9b4dd93f476ba670a8d0cebc79f10b39b5688cd1c84c88c2fc",
+      "zone_bytes": 2666024,
+      "native_runs": [
+        [
+          10446,
+          878
+        ]
+      ],
+      "native_asset_count": 878,
+      "selected_ordinary_ui": 0
+    },
+    {
+      "file": "common_zombie.ff",
+      "compressed_sha256": "5ac60d9b4b4a393176ab6b9133bd0ab24995a28042bd1e92008a320de688c42f",
+      "source_zone_sha256": "2899b4cc25263a42901c70a1f12147bbd26e33e86cc6581a2c82f36673b6bf93",
+      "zone_bytes": 8454815,
+      "native_runs": [
+        [
+          2119300,
+          1308
+        ],
+        [
+          4663980,
+          16
+        ],
+        [
+          5336589,
+          329
+        ],
+        [
+          5564899,
+          302
+        ]
+      ],
+      "native_asset_count": 1955,
+      "selected_ordinary_ui": 0
+    },
+    {
+      "file": "ui_mp.ff",
+      "compressed_sha256": "6edba44a742356f7668c61d90a076913463e2a6e4213434faf8f6e4fa3f0cfcd",
+      "source_zone_sha256": "c385c0ba7da239dfd7f1fdafc1492da1f9125ab58db7a6c97f06700a37a598e9",
+      "zone_bytes": 23380160,
+      "native_runs": [
+        [
+          6064,
+          304
+        ]
+      ],
+      "native_asset_count": 304,
+      "selected_ordinary_ui": 0
+    },
+    {
+      "file": "ui_zombie.ff",
+      "compressed_sha256": "cc6843af82016b32709075f5ba3a17e6a1491e72d7ad2a6726b331daf6eca75a",
+      "source_zone_sha256": "7c75e6afcddd6ad76bdc4b73cfa5576e6962a9e374b569abc1f03b450c6f2d32",
+      "zone_bytes": 13465932,
+      "native_runs": [
+        [
+          3776,
+          304
+        ]
+      ],
+      "native_asset_count": 304,
+      "selected_ordinary_ui": 0
+    }
+  ],
+  "home": [
+    {
+      "path": "hbm/HomeButton2/home.csv",
+      "sha256": "61ad4308adb12368300326924844df8a11eb645a49847daacf42c31cfa5f9b90",
+      "bytes": 4589,
+      "rows": 4,
+      "columns": 10,
+      "source_encoding": "UTF16BE with raw 0A->0D0A expansion"
+    },
+    {
+      "path": "hbm/HomeButton2/home_nosave.csv",
+      "sha256": "c9bf8f5195f1c93210d9e564f48e00c64280d26bd905186f5b9773af79b29433",
+      "bytes": 3204,
+      "rows": 4,
+      "columns": 10,
+      "source_encoding": "UTF16BE with raw 0A->0D0A expansion"
+    },
+    {
+      "path": "hbm/HomeButton3/home.csv",
+      "sha256": "61ad4308adb12368300326924844df8a11eb645a49847daacf42c31cfa5f9b90",
+      "bytes": 4589,
+      "rows": 4,
+      "columns": 10,
+      "source_encoding": "UTF16BE with raw 0A->0D0A expansion"
+    },
+    {
+      "path": "hbm/HomeButton3/home_nosave.csv",
+      "sha256": "c9bf8f5195f1c93210d9e564f48e00c64280d26bd905186f5b9773af79b29433",
+      "bytes": 3204,
+      "rows": 4,
+      "columns": 10,
+      "source_encoding": "UTF16BE with raw 0A->0D0A expansion"
+    },
+    {
+      "path": "hbm/HomeButton3/network.csv",
+      "sha256": "6ecf7c7d5b759ef5041efc6e3fd8e2e13fc32ad9e7e42ac5ef67c379f360bc98",
+      "bytes": 1151,
+      "rows": 1,
+      "columns": 7,
+      "source_encoding": "UTF16BE with raw 0A->0D0A expansion"
+    }
+  ],
+  "counts": {
+    "selected_physical": 492,
+    "native_keys": 164,
+    "inline": 457,
+    "aliases_unresolved": 35,
+    "canonical_exact": 457,
+    "source_only": 0,
+    "home_fields": 167,
+    "markers": 629
+  }
+}

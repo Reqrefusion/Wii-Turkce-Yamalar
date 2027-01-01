@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SOUP" />
+  <options>
+    <section name="The Legend of Zelda: Skyward Sword Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/EU/Font/en_GB/normal_00.brfnt" external="SOUP01/files/EU/Font/en_GB/normal_00.brfnt" />
+    <file disc="/EU/Font/en_GB/normal_02.brfnt" external="SOUP01/files/EU/Font/en_GB/normal_02.brfnt" />
+    <file disc="/EU/Font/en_GB/special_00.brfnt" external="SOUP01/files/EU/Font/en_GB/special_00.brfnt" />
+    <file disc="/EU/Layout/DoButton.arc" external="SOUP01/files/EU/Layout/DoButton.arc" />
+    <file disc="/EU/Layout/EndRoll.arc" external="SOUP01/files/EU/Layout/EndRoll.arc" />
+    <file disc="/EU/Layout/FileSelect.arc" external="SOUP01/files/EU/Layout/FileSelect.arc" />
+    <file disc="/EU/Layout/Map2D.arc" external="SOUP01/files/EU/Layout/Map2D.arc" />
+    <file disc="/EU/Layout/MenuPause.arc" external="SOUP01/files/EU/Layout/MenuPause.arc" />
+    <file disc="/EU/Layout/MiniGame.arc" external="SOUP01/files/EU/Layout/MiniGame.arc" />
+    <file disc="/EU/Layout/MiniGameScore.arc" external="SOUP01/files/EU/Layout/MiniGameScore.arc" />
+    <file disc="/EU/Layout/MiniGameTime.arc" external="SOUP01/files/EU/Layout/MiniGameTime.arc" />
+    <file disc="/EU/Layout/SeekerStone.arc" external="SOUP01/files/EU/Layout/SeekerStone.arc" />
+    <file disc="/EU/Layout/Shop.arc" external="SOUP01/files/EU/Layout/Shop.arc" />
+    <file disc="/EU/Layout/SoftwareKeyboard.arc" external="SOUP01/files/EU/Layout/SoftwareKeyboard.arc" />
+    <file disc="/EU/Layout/System2D.arc" external="SOUP01/files/EU/Layout/System2D.arc" />
+    <file disc="/EU/Layout/Title2D.arc" external="SOUP01/files/EU/Layout/Title2D.arc" />
+    <file disc="/EU/Object/en_GB/0-Common.arc" external="SOUP01/files/EU/Object/en_GB/0-Common.arc" />
+    <file disc="/EU/Object/en_GB/1-Town.arc" external="SOUP01/files/EU/Object/en_GB/1-Town.arc" />
+    <file disc="/EU/Object/en_GB/2-Forest.arc" external="SOUP01/files/EU/Object/en_GB/2-Forest.arc" />
+    <file disc="/EU/Object/en_GB/3-Mountain.arc" external="SOUP01/files/EU/Object/en_GB/3-Mountain.arc" />
+    <file disc="/EU/Object/en_GB/4-Desert.arc" external="SOUP01/files/EU/Object/en_GB/4-Desert.arc" />
+    <file disc="/EU/Object/en_GB/5-CenterField.arc" external="SOUP01/files/EU/Object/en_GB/5-CenterField.arc" />
+    <file disc="/SKB/sofkeybd.arc" external="SOUP01/files/SKB/sofkeybd.arc" />
+    <file disc="/rels.arc" external="SOUP01/klavye/Quit.bin" offset="0xadeb78" length="0xa" resize="false" />
+    <file disc="/rels.arc" external="SOUP01/klavye/Dictionary.bin" offset="0xadec00" length="0x16" resize="false" />
+    <file disc="/rels.arc" external="SOUP01/klavye/Language.bin" offset="0xadec18" length="0x12" resize="false" />
+    <file disc="/rels.arc" external="SOUP01/klavye/Close.bin" offset="0xadecd0" length="0xc" resize="false" />
+    <file disc="/rels.arc" external="SOUP01/klavye/More.bin" offset="0xaded48" length="0xc" resize="false" />
+    <file disc="/rels.arc" external="SOUP01/klavye/Space.bin" offset="0xaded90" length="0xe" resize="false" />
+    <file disc="/rels.arc" external="SOUP01/klavye/Back.bin" offset="0xadeda8" length="0xa" resize="false" />
+  </patch>
+</wiidisc>

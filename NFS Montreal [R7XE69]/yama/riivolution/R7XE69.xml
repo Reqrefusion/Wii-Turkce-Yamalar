@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="R7XE" />
+  <options>
+    <section name="Need for Speed: Nitro Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- Türkçe metinler (English_Global.bin) ve Türkçe glifli font atlasta değişiklik (GLOBALB.BUN / GlobalB.lzc) -->
+    <file disc="/GLOBAL/GLOBALB.BUN" external="R7XE69/files/GLOBAL/GLOBALB.BUN" />
+    <file disc="/GLOBAL/GlobalB.lzc" external="R7XE69/files/GLOBAL/GlobalB.lzc" />
+    <file disc="/LANGUAGES/English_Global.bin" external="R7XE69/files/LANGUAGES/English_Global.bin" />
+    <file disc="/HOMEMENU/homeBtn_ENG.arc" external="R7XE69/files/HOMEMENU/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

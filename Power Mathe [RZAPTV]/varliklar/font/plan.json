@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "source_sha256": "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97",
+  "initial_output_sha256": "983d5d691a12809eb596a7201e2bf81c1c615e86679dcc68cebc13d8ec0d5dab",
+  "source_geometry": {
+    "cw": 30,
+    "ch": 36,
+    "fmt": 0,
+    "rows": 4,
+    "cols": 27,
+    "tw": 128,
+    "th": 1024,
+    "ptr": 96,
+    "sheet_size": 65536,
+    "sheets": 69
+  },
+  "output_geometry": {
+    "cw": 30,
+    "ch": 36,
+    "fmt": 0,
+    "rows": 4,
+    "cols": 27,
+    "tw": 128,
+    "th": 1024,
+    "ptr": 96,
+    "sheet_size": 65536,
+    "sheets": 69
+  },
+  "source_header_blocks": 24,
+  "output_header_blocks": 24,
+  "removed_source_mappings": [
+    [
+      40823,
+      7084
+    ],
+    [
+      40845,
+      7085
+    ],
+    [
+      40853,
+      7086
+    ],
+    [
+      40860,
+      7087
+    ],
+    [
+      40861,
+      7088
+    ],
+    [
+      40864,
+      7089
+    ]
+  ],
+  "glyphs": [
+    {
+      "codepoint": 286,
+      "gid": 499,
+      "alias_codepoints": [
+        12289
+      ],
+      "mask": "U+011E.pgm",
+      "roi": [
+        4,
+        94,
+        593
+      ],
+      "metrics": [
+        1,
+        19,
+        23
+      ],
+      "initial_mask_sha256": "63b95ef022a795ad80ac988bd63522d66372b0c4b6410347fd95613e7bf202e3"
+    },
+    {
+      "codepoint": 287,
+      "gid": 498,
+      "alias_codepoints": [
+        12288
+      ],
+      "mask": "U+011F.pgm",
+      "roi": [
+        4,
+        63,
+        593
+      ],
+      "metrics": [
+        1,
+        15,
+        19
+      ],
+      "initial_mask_sha256": "b0351401765c2870a542bec089be8498a1b6a065bfdec4bb8308163aa5126ac7"
+    },
+    {
+      "codepoint": 304,
+      "gid": 501,
+      "alias_codepoints": [
+        12291
+      ],
+      "mask": "U+0130.pgm",
+      "roi": [
+        4,
+        32,
+        630
+      ],
+      "metrics": [
+        3,
+        4,
+        9
+      ],
+      "initial_mask_sha256": "74d778a0ffabfd7cfdafeaa44db134c1e9bc5cee122e98088be97251ce94cf74"
+    },
+    {
+      "codepoint": 305,
+      "gid": 500,
+      "alias_codepoints": [
+        12290
+      ],
+      "mask": "U+0131.pgm",
+      "roi": [
+        4,
+        1,
+        630
+      ],
+      "metrics": [
+        2,
+        4,
+        8
+      ],
+      "initial_mask_sha256": "85569983198a3e4a1f30ae56fc0d2d18ea681dad1461c94d908a5d0342f80d98"
+    },
+    {
+      "codepoint": 350,
+      "gid": 503,
+      "alias_codepoints": [
+        12294
+      ],
+      "mask": "U+015E.pgm",
+      "roi": [
+        4,
+        94,
+        630
+      ],
+      "metrics": [
+        1,
+        17,
+        20
+      ],
+      "initial_mask_sha256": "072b119f2f1797b173461b4bcc5166b94f04f65df01c88f789791d04644d4c61"
+    },
+    {
+      "codepoint": 351,
+      "gid": 502,
+      "alias_codepoints": [
+        12293
+      ],
+      "mask": "U+015F.pgm",
+      "roi": [
+        4,
+        63,
+        630
+      ],
+      "metrics": [
+        1,
+        14,
+        16
+      ],
+      "initial_mask_sha256": "401acab9c61ee3d3e7dce69ea75cda1305374a1a9cd82a103fff15a940b73f48"
+    }
+  ]
+}

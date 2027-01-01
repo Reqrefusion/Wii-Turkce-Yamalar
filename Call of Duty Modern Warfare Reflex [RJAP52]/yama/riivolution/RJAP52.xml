@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RJAP" developer="52" />
+  <options>
+    <section name="Modern Warfare Reflex Türkçe">
+      <option name="Türkçe" id="tr" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/english/code_post_gfx.ff" external="RJAP52/files/english/code_post_gfx.ff" />
+    <file disc="/english/code_post_gfx_mp.ff" external="RJAP52/files/english/code_post_gfx_mp.ff" />
+    <file disc="/english/common_mp.ff" external="RJAP52/files/english/common_mp.ff" />
+    <file disc="/english/ac130.ff" external="RJAP52/files/english/ac130.ff" />
+    <file disc="/english/airlift.ff" external="RJAP52/files/english/airlift.ff" />
+    <file disc="/english/airplane.ff" external="RJAP52/files/english/airplane.ff" />
+    <file disc="/english/ambush_a.ff" external="RJAP52/files/english/ambush_a.ff" />
+    <file disc="/english/ambush_b.ff" external="RJAP52/files/english/ambush_b.ff" />
+    <file disc="/english/armada.ff" external="RJAP52/files/english/armada.ff" />
+    <file disc="/english/blackout.ff" external="RJAP52/files/english/blackout.ff" />
+    <file disc="/english/bog_a.ff" external="RJAP52/files/english/bog_a.ff" />
+    <file disc="/english/bog_b.ff" external="RJAP52/files/english/bog_b.ff" />
+    <file disc="/english/cargoship.ff" external="RJAP52/files/english/cargoship.ff" />
+    <file disc="/english/coup.ff" external="RJAP52/files/english/coup.ff" />
+    <file disc="/english/hunted.ff" external="RJAP52/files/english/hunted.ff" />
+    <file disc="/english/icbm.ff" external="RJAP52/files/english/icbm.ff" />
+    <file disc="/english/jeepride.ff" external="RJAP52/files/english/jeepride.ff" />
+    <file disc="/english/killhouse.ff" external="RJAP52/files/english/killhouse.ff" />
+    <file disc="/english/launchfacility_a.ff" external="RJAP52/files/english/launchfacility_a.ff" />
+    <file disc="/english/launchfacility_b.ff" external="RJAP52/files/english/launchfacility_b.ff" />
+    <file disc="/english/scoutsniper.ff" external="RJAP52/files/english/scoutsniper.ff" />
+    <file disc="/english/simplecredits.ff" external="RJAP52/files/english/simplecredits.ff" />
+    <file disc="/english/sniperescape.ff" external="RJAP52/files/english/sniperescape.ff" />
+    <file disc="/english/village_assault.ff" external="RJAP52/files/english/village_assault.ff" />
+    <file disc="/english/village_defend.ff" external="RJAP52/files/english/village_defend.ff" />
+    <file disc="/images/strapa_640x480_english.iwi" external="RJAP52/files/images/strapa_640x480_english.iwi" />
+    <file disc="/images/strapa_640x480_english_eu.iwi" external="RJAP52/files/images/strapa_640x480_english_eu.iwi" />
+    <file disc="/images/strapb_640x480_english.iwi" external="RJAP52/files/images/strapb_640x480_english.iwi" />
+    <file disc="/images/strapb_640x480_english_eu.iwi" external="RJAP52/files/images/strapb_640x480_english_eu.iwi" />
+    <file disc="/hbm/HomeButton2/home.csv" external="RJAP52/files/hbm/HomeButton2/home.csv" />
+    <file disc="/hbm/HomeButton2/homeBtn_ENG.arc" external="RJAP52/files/hbm/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/hbm/HomeButton2/home_nosave.csv" external="RJAP52/files/hbm/HomeButton2/home_nosave.csv" />
+    <file disc="/hbm/HomeButton3/home.csv" external="RJAP52/files/hbm/HomeButton3/home.csv" />
+    <file disc="/hbm/HomeButton3/homeBtn_ENG.arc" external="RJAP52/files/hbm/HomeButton3/homeBtn_ENG.arc" />
+    <file disc="/hbm/HomeButton3/homeBtn_nwm_eng.arc" external="RJAP52/files/hbm/HomeButton3/homeBtn_nwm_eng.arc" />
+    <file disc="/hbm/HomeButton3/home_nosave.csv" external="RJAP52/files/hbm/HomeButton3/home_nosave.csv" />
+    <file disc="/hbm/HomeButton3/network.csv" external="RJAP52/files/hbm/HomeButton3/network.csv" />
+  </patch>
+</wiidisc>

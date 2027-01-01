@@ -1,0 +1,21 @@
+# Keep shell launchers usable on Linux and macOS.
+*.sh text eol=lf
+# Metin dosyalarının satır sonları karışmasın.
+*.csv text eol=crlf
+# Native Wii UTF-16BE HOME CSV payload: never normalize binary line bytes.
+**/yama/**/home.csv -text -diff
+**/yama/**/home_nosave.csv -text -diff
+**/yama/**/hbm/**/network.csv -text -diff
+
+# Native HOME network CSV (all known payloads UTF-16 BOM): retain exact bytes.
+**/yama/**/network.csv -text -diff
+# These source CSV fields contain significant CRLF; keep validated working bytes.
+*SC7E52*/ceviri/home.csv -text
+*RCVP41*/ceviri/home.csv -text
+*RB4P08*/ceviri/home.csv -text
+# Editable native reference CSVs can include significant line bytes and recorded SHA256.
+**/varliklar/**/*.csv -text
+# Native PGM input SHA includes exact generated line bytes; preserve across checkout OS.
+**/varliklar/**/*.pgm -text
+# Native source/working plans carry recorded byte hashes; retain exact JSON bytes.
+**/varliklar/**/*.json -text

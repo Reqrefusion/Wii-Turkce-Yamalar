@@ -1,0 +1,166 @@
+[general]
+letter : 74
+fontSize : 24 24
+bitmap : Bobsleigh.infEN.bm4
+bitmapSize : 1024 48
+bitmapColor : 16
+pixelFile : BobsleighEN.bpp
+
+[pallet]   // RGB
+usedColor : 4
+pallet : 0x03 0x03 0x03 // 0
+pallet : 0x80 0x80 0x80 // 1
+pallet : 0xc8 0xc8 0xc8 // 2
+pallet : 0xfe 0xfe 0xfe // 3
+
+[MojiInfoList] // sizeX sizeY centerX centerY
+index :  0  0    0    0
+index : 10 13   12   12
+index :  8 16   36   12
+index :  8 16   60   12
+index :  8 12   84   12
+index :  8 15  108   12
+index :  8 16  132   12
+index :  8 14  156   12
+index :  7 15  180   12
+index :  8 15  204   12
+index :  7 17  228   12
+index :  8 15  252   12
+index :  7 14  276   12
+index :  7 15  300   12
+index :  6 16  324   12
+index :  6 16  348   12
+index :  8 15  372   12
+index : 10 13  396   12
+index :  7 16  420   12
+index :  7 14  444   12
+index :  7 15  468   12
+index :  7 16  492   12
+index :  7 16  516   12
+index :  7 14  540   12
+index :  9 15  564   12
+index :  8 13  588   12
+index :  7 15  612   12
+index :  7 15  636   12
+index :  7 15  660   12
+index :  7 15  684   12
+index :  7 15  708   12
+index :  7 15  732   12
+index :  7 15  756   12
+index :  7 15  780   12
+index : 10 11  804   12
+index : 10 12  828   12
+index : 11 12  852   12
+index :  4 18  876   12
+index :  9 13  900   12
+index : 10 13  924   12
+index :  3  9  948   12
+index :  8 15  972   12
+index :  8 15  996   12
+index :  6 15   12   36
+index :  8 14   36   36
+index :  7 15   60   36
+index : 10 14   84   36
+index :  9 15  108   36
+index :  9 14  132   36
+index :  8 16  156   36
+index :  8 16  180   36
+index :  8 15  204   36
+index :  7 15  228   36
+index :  6 17  252   36
+index :  9 12  276   36
+index :  8 15  300   36
+index : 11 13  324   36
+index :  7 15  348   36
+index :  7 16  372   36
+index :  7 15  396   36
+index :  8 15  420   36
+index :  9 15  444   36
+index :  6 14  468   36
+index :  6 15  492   36
+index :  6 15  516   36
+index :  8 14  540   36
+index :  7 15  564   36
+index :  8 16  588   36
+index :  7 16  612   36
+index :  8 16  636   36
+index : 10 13  660   36
+index : 10 13  684   36
+index :  7 14  708   36
+index :  9 15  732   36
+
+[MojiIndexList]
+indexList : 0x0028 0x0020 
+indexList : 0x0027 0x0021 
+indexList : 0x0026 0x0022 
+indexList : 0x0024 0x0027 
+indexList : 0x0023 0x002c 
+indexList : 0x0022 0x002e 
+indexList : 0x0021 0x0030 
+indexList : 0x0020 0x0031 
+indexList : 0x001f 0x0032 
+indexList : 0x001e 0x0033 
+indexList : 0x001d 0x0034 
+indexList : 0x001c 0x0035 
+indexList : 0x001b 0x0037 
+indexList : 0x001a 0x0039 
+indexList : 0x0038 0x003b 
+indexList : 0x0019 0x003c 
+indexList : 0x0018 0x003e 
+indexList : 0x0017 0x003f 
+indexList : 0x0016 0x0041 
+indexList : 0x0015 0x0042 
+indexList : 0x0014 0x0043 
+indexList : 0x0039 0x0045 
+indexList : 0x0013 0x0046 
+indexList : 0x0012 0x0047 
+indexList : 0x0011 0x0049 
+indexList : 0x003a 0x004b 
+indexList : 0x0010 0x004c 
+indexList : 0x000f 0x004f 
+indexList : 0x003b 0x0050 
+indexList : 0x000e 0x0051 
+indexList : 0x000d 0x0052 
+indexList : 0x000c 0x0053 
+indexList : 0x000b 0x0054 
+indexList : 0x000a 0x0057 
+indexList : 0x003c 0x0059 
+indexList : 0x0009 0x0061 
+indexList : 0x0008 0x0062 
+indexList : 0x0007 0x0063 
+indexList : 0x0006 0x0064 
+indexList : 0x0005 0x0065 
+indexList : 0x0004 0x0066 
+indexList : 0x0003 0x0067 
+indexList : 0x0002 0x0068 
+indexList : 0x0001 0x0069 
+indexList : 0x0037 0x006b 
+indexList : 0x0036 0x006c 
+indexList : 0x0035 0x006d 
+indexList : 0x0034 0x006e 
+indexList : 0x0033 0x006f 
+indexList : 0x0032 0x0070 
+indexList : 0x0031 0x0071 
+indexList : 0x0030 0x0072 
+indexList : 0x002f 0x0073 
+indexList : 0x002e 0x0074 
+indexList : 0x002d 0x0075 
+indexList : 0x002c 0x0076 
+indexList : 0x002b 0x0077 
+indexList : 0x002a 0x0078 
+indexList : 0x0029 0x0079 
+indexList : 0x003d 0x007a 
+indexList : 0x003e 0x00c7 
+indexList : 0x003f 0x00d6 
+indexList : 0x0040 0x00dc 
+indexList : 0x0041 0x00e7 
+indexList : 0x0042 0x00f6 
+indexList : 0x0043 0x00fc 
+indexList : 0x0044 0x011e 
+indexList : 0x0045 0x011f 
+indexList : 0x0046 0x0130 
+indexList : 0x0047 0x0131 
+indexList : 0x0048 0x015e 
+indexList : 0x0049 0x015f 
+indexList : 0x0025 0x2200 
+4bit pixelデータのセーブをしました[..\..\diskimage\message\16_9\BobsleighEN.bpp]

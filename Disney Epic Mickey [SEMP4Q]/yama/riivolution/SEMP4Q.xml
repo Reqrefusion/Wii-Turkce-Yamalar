@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1">
+  <id game="SEMP" developer="4Q" />
+  <options>
+    <section name="Disney Epic Mickey">
+      <option name="Türkçe" default="1">
+        <choice name="Açık">
+          <patch id="turkce" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="turkce">
+    <file disc="/packfiles/English_PAL.pak" external="SEMP4Q/files/packfiles/English_PAL.pak" resize="true" />
+    <file disc="/packfiles/English_NTSC.pak" external="SEMP4Q/files/packfiles/English_NTSC.pak" resize="true" />
+    <file disc="/English_NTSC.pak_wii" external="SEMP4Q/files/English_NTSC.pak_wii" resize="true" />
+    <file disc="/HUDElements/Flash/cooked/gfxfontlib.gfx" external="SEMP4Q/files/HUDElements/Flash/cooked/gfxfontlib.gfx" resize="true" />
+    <file disc="/HUDElements/Flash/cooked/font_en.gfx" external="SEMP4Q/files/HUDElements/Flash/cooked/font_en.gfx" resize="true" />
+    <file disc="/Nintendo/HomeButton2/home.csv" external="SEMP4Q/files/Nintendo/HomeButton2/home.csv" resize="true" />
+    <file disc="/Nintendo/HomeButton2/home_nosave.csv" external="SEMP4Q/files/Nintendo/HomeButton2/home_nosave.csv" resize="true" />
+    <file disc="/Nintendo/HomeButton2/homeBtn_ENG.arc" external="SEMP4Q/files/Nintendo/HomeButton2/homeBtn_ENG.arc" resize="true" />
+    <file disc="/HUDElements/Flash/cooked/dialogbox_generic.gfx" external="SEMP4Q/files/HUDElements/Flash/cooked/dialogbox_generic.gfx" resize="true" />
+    <file disc="/HUDElements/Flash/cooked/extrasmenu.gfx" external="SEMP4Q/files/HUDElements/Flash/cooked/extrasmenu.gfx" resize="true" />
+    <file disc="/HUDElements/Flash/cooked/levelstats.gfx" external="SEMP4Q/files/HUDElements/Flash/cooked/levelstats.gfx" resize="true" />
+    <file disc="/HUDElements/Flash/cooked/MainMenu.gfx" external="SEMP4Q/files/HUDElements/Flash/cooked/MainMenu.gfx" resize="true" />
+    <file disc="/HUDElements/Flash/cooked/popup_item_acquire.gfx" external="SEMP4Q/files/HUDElements/Flash/cooked/popup_item_acquire.gfx" resize="true" />
+    <file disc="/HUDElements/Flash/cooked/shop_generic.gfx" external="SEMP4Q/files/HUDElements/Flash/cooked/shop_generic.gfx" resize="true" />
+    <file disc="/HUDElements/Flash/cooked/skipmovie.gfx" external="SEMP4Q/files/HUDElements/Flash/cooked/skipmovie.gfx" resize="true" />
+    <file disc="/HUDElements/Flash/cooked/vendingmachine.gfx" external="SEMP4Q/files/HUDElements/Flash/cooked/vendingmachine.gfx" resize="true" />
+    <file disc="/LoadingScreens/Localize/English_PAL/MickeySplashScreen.dds" external="SEMP4Q/files/LoadingScreens/Localize/English_PAL/MickeySplashScreen.dds" resize="true" />
+    <file disc="/MickeySplashScreen_01.dds" external="SEMP4Q/files/MickeySplashScreen_01.dds" resize="true" />
+    <file disc="/MickeySplashScreen_02.dds" external="SEMP4Q/files/MickeySplashScreen_02.dds" resize="true" />
+    <file disc="/MickeySplashScreen_03.dds" external="SEMP4Q/files/MickeySplashScreen_03.dds" resize="true" />
+    <file disc="/Nintendo/Wii_Strap_Reminder/EU/strapA_English.nif_wii" external="SEMP4Q/files/Nintendo/Wii_Strap_Reminder/EU/strapA_English.nif_wii" resize="true" />
+    <file disc="/Nintendo/Wii_Strap_Reminder/EU/strapB_English.nif_wii" external="SEMP4Q/files/Nintendo/Wii_Strap_Reminder/EU/strapB_English.nif_wii" resize="true" />
+    <file disc="/Nintendo/Wii_Strap_Reminder/US/strapA_English.nif_wii" external="SEMP4Q/files/Nintendo/Wii_Strap_Reminder/US/strapA_English.nif_wii" resize="true" />
+    <file disc="/Nintendo/Wii_Strap_Reminder/US/strapB_English.nif_wii" external="SEMP4Q/files/Nintendo/Wii_Strap_Reminder/US/strapB_English.nif_wii" resize="true" />
+  </patch>
+</wiidisc>

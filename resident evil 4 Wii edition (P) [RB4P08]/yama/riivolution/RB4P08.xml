@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RB4P" />
+  <options>
+    <section name="Resident Evil 4: Wii Edition Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- SS/eng metinleri + _p fontları (Türkçe glifler) + Wii güvenlik ekranı -->
+    <file disc="/Font/common_p.fnt" external="RB4P08/files/DATA/files/Font/common_p.fnt" />
+    <file disc="/Font/event1_p.fnt" external="RB4P08/files/DATA/files/Font/event1_p.fnt" />
+    <file disc="/Font/event2_p.fnt" external="RB4P08/files/DATA/files/Font/event2_p.fnt" />
+    <file disc="/Font/event3_p.fnt" external="RB4P08/files/DATA/files/Font/event3_p.fnt" />
+    <file disc="/Font/event4_p.fnt" external="RB4P08/files/DATA/files/Font/event4_p.fnt" />
+    <file disc="/Font/event6_p.fnt" external="RB4P08/files/DATA/files/Font/event6_p.fnt" />
+    <file disc="/Font/sscrn_p.fnt" external="RB4P08/files/DATA/files/Font/sscrn_p.fnt" />
+    <file disc="/Font/stage1_p.fnt" external="RB4P08/files/DATA/files/Font/stage1_p.fnt" />
+    <file disc="/Font/stage2_p.fnt" external="RB4P08/files/DATA/files/Font/stage2_p.fnt" />
+    <file disc="/Font/stage3_p.fnt" external="RB4P08/files/DATA/files/Font/stage3_p.fnt" />
+    <file disc="/Font/stage4_p.fnt" external="RB4P08/files/DATA/files/Font/stage4_p.fnt" />
+    <file disc="/Font/stage5_p.fnt" external="RB4P08/files/DATA/files/Font/stage5_p.fnt" />
+    <file disc="/SS/eng/ada_rep.dat" external="RB4P08/files/DATA/files/SS/eng/ada_rep.dat" />
+    <file disc="/SS/eng/omk_pzzl.dat" external="RB4P08/files/DATA/files/SS/eng/omk_pzzl.dat" />
+    <file disc="/SS/eng/ss_cap.dat" external="RB4P08/files/DATA/files/SS/eng/ss_cap.dat" />
+    <file disc="/SS/eng/ss_cmmn.dat" external="RB4P08/files/DATA/files/SS/eng/ss_cmmn.dat" />
+    <file disc="/SS/eng/ss_file.dat" external="RB4P08/files/DATA/files/SS/eng/ss_file.dat" />
+    <file disc="/SS/eng/ss_item.dat" external="RB4P08/files/DATA/files/SS/eng/ss_item.dat" />
+    <file disc="/SS/eng/ss_pzzl.dat" external="RB4P08/files/DATA/files/SS/eng/ss_pzzl.dat" />
+    <file disc="/Wii/strap_eng.tpl" external="RB4P08/files/DATA/files/Wii/strap_eng.tpl" />
+    <file disc="/Wii/wpad_eng.tpl" external="RB4P08/files/DATA/files/Wii/wpad_eng.tpl" />
+    <file disc="/Evd/a228s02.evd" external="RB4P08/overlays/a228s02.evd.en.bin" offset="0x2f9c" length="0x4a0" resize="false" />
+    <file disc="/Evd/r204s00.evd" external="RB4P08/overlays/r204s00.evd.en.bin" offset="0x13131c" length="0x240" resize="false" />
+    <file disc="/Evd/r228s02.evd" external="RB4P08/overlays/r228s02.evd.en.bin" offset="0x265f7c" length="0x4a0" resize="false" />
+    <file disc="/Evd/r40es00.evd" external="RB4P08/overlays/r40es00.evd.en.bin" offset="0x2b6dbc" length="0x260" resize="false" />
+    <file disc="/Evd/s204s00.evd" external="RB4P08/overlays/s204s00.evd.en.bin" offset="0x130dbc" length="0x240" resize="false" />
+    <file disc="/Etc/core.das" external="RB4P08/overlays/core.das.m6.en.bin" offset="0x175a5c" length="0x2280" resize="false" />
+    <file disc="/Etc/core.das" external="RB4P08/overlays/core.das.m17.en.bin" offset="0x19901c" length="0x2ea0" resize="false" />
+    <file disc="/Etc/core.das" external="RB4P08/overlays/core.das.m23.en.bin" offset="0x1ad3fc" length="0x720" resize="false" />
+    <file disc="/Etc/core.das" external="RB4P08/overlays/core.das.m24.en.bin" offset="0x1afdbc" length="0xd60" resize="false" />
+    <file disc="/Etc/memcard.das" external="RB4P08/overlays/memcard.das.m1.en.bin" offset="0x621c" length="0x3b60" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.34320.bin" offset="0x34480" length="0x580" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.3e200.bin" offset="0x3e360" length="0x300" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.3e580.bin" offset="0x3e6e0" length="0x580" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.9fa20.bin" offset="0x9fb80" length="0x600" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.a00a0.bin" offset="0xa0200" length="0x640" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.ac540.bin" offset="0xac6a0" length="0x240" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.f12c0.bin" offset="0xf1420" length="0x4c0" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.16cda0.bin" offset="0x16cf00" length="0x1c0" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.1eb520.bin" offset="0x1eb680" length="0x3c0" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.2028e0.bin" offset="0x202a40" length="0x480" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.202de0.bin" offset="0x202f40" length="0x580" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.2033e0.bin" offset="0x203540" length="0x300" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.27ab00.bin" offset="0x27ac60" length="0x640" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.27b1c0.bin" offset="0x27b320" length="0x300" resize="false" />
+    <file disc="/SS/eng/ada_ttl.dat" external="RB4P08/overlays/ssui_ada_ttl.dat.m0.3e0.bin" offset="0x480" length="0x720" resize="false" />
+    <file disc="/SS/eng/ada_ttl.dat" external="RB4P08/overlays/ssui_ada_ttl.dat.m0.b80.bin" offset="0xc20" length="0x200" resize="false" />
+    <file disc="/SS/eng/ada_ttl.dat" external="RB4P08/overlays/ssui_ada_ttl.dat.m0.e00.bin" offset="0xea0" length="0x2c0" resize="false" />
+    <file disc="/SS/eng/ada_ttl.dat" external="RB4P08/overlays/ssui_ada_ttl.dat.m0.1140.bin" offset="0x11e0" length="0x2a0" resize="false" />
+    <file disc="/SS/eng/ada_ttl.dat" external="RB4P08/overlays/ssui_ada_ttl.dat.m0.1460.bin" offset="0x1500" length="0x500" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m0.10da0.bin" offset="0x10ea0" length="0xb00" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m0.11920.bin" offset="0x11a20" length="0x240" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m0.11be0.bin" offset="0x11ce0" length="0x1e0" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.2f80.bin" offset="0x1bec0" length="0x1200" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.4200.bin" offset="0x1d100" length="0x1340" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.5580.bin" offset="0x1e480" length="0x17a0" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.6d60.bin" offset="0x1fc60" length="0x1960" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.8700.bin" offset="0x21600" length="0x10a0" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.97e0.bin" offset="0x226e0" length="0x700" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.9f20.bin" offset="0x22e60" length="0x1f80" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.bf20.bin" offset="0x24e20" length="0x25a0" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.e500.bin" offset="0x27400" length="0xe00" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.f340.bin" offset="0x28240" length="0xee0" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.10260.bin" offset="0x291a0" length="0x2a00" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.12ce0.bin" offset="0x2bc20" length="0x27c0" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.15520.bin" offset="0x2e460" length="0x1b00" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.170a0.bin" offset="0x2ffe0" length="0x1000" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.18120.bin" offset="0x31020" length="0x1260" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.193c0.bin" offset="0x322c0" length="0xee0" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.1d7c0.bin" offset="0x366c0" length="0x460" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.1dc60.bin" offset="0x36b60" length="0x620" resize="false" />
+    <file disc="/SS/eng/ada_c01.dat" external="RB4P08/overlays/ssui_ada_c01.dat.m0.710a0.bin" offset="0x71140" length="0x300" resize="false" />
+    <file disc="/SS/eng/ada_c01.dat" external="RB4P08/overlays/ssui_ada_c01.dat.m0.71420.bin" offset="0x714c0" length="0x1080" resize="false" />
+    <file disc="/SS/eng/ada_c02.dat" external="RB4P08/overlays/ssui_ada_c02.dat.m0.710a0.bin" offset="0x71140" length="0x300" resize="false" />
+    <file disc="/SS/eng/ada_c02.dat" external="RB4P08/overlays/ssui_ada_c02.dat.m0.71420.bin" offset="0x714c0" length="0x1080" resize="false" />
+    <file disc="/SS/eng/ada_c03.dat" external="RB4P08/overlays/ssui_ada_c03.dat.m0.710a0.bin" offset="0x71140" length="0x300" resize="false" />
+    <file disc="/SS/eng/ada_c03.dat" external="RB4P08/overlays/ssui_ada_c03.dat.m0.71420.bin" offset="0x714c0" length="0x1080" resize="false" />
+    <file disc="/SS/eng/ada_c04.dat" external="RB4P08/overlays/ssui_ada_c04.dat.m0.710a0.bin" offset="0x71140" length="0x300" resize="false" />
+    <file disc="/SS/eng/ada_c04.dat" external="RB4P08/overlays/ssui_ada_c04.dat.m0.71420.bin" offset="0x714c0" length="0x1080" resize="false" />
+    <file disc="/SS/eng/chap01.dat" external="RB4P08/overlays/ssui_chap01.dat.m0.53580.bin" offset="0x53620" length="0x1080" resize="false" />
+    <file disc="/SS/eng/chap01.dat" external="RB4P08/overlays/ssui_chap01.dat.m0.55840.bin" offset="0x558e0" length="0x300" resize="false" />
+    <file disc="/SS/eng/chap01.dat" external="RB4P08/overlays/ssui_chap01.dat.m0.55bc0.bin" offset="0x55c60" length="0x720" resize="false" />
+    <file disc="/SS/eng/chap02.dat" external="RB4P08/overlays/ssui_chap02.dat.m0.2c680.bin" offset="0x2c720" length="0x1080" resize="false" />
+    <file disc="/SS/eng/chap02.dat" external="RB4P08/overlays/ssui_chap02.dat.m0.2e940.bin" offset="0x2e9e0" length="0x300" resize="false" />
+    <file disc="/SS/eng/chap02.dat" external="RB4P08/overlays/ssui_chap02.dat.m0.2ecc0.bin" offset="0x2ed60" length="0x720" resize="false" />
+    <file disc="/SS/eng/chap03.dat" external="RB4P08/overlays/ssui_chap03.dat.m0.2c680.bin" offset="0x2c720" length="0x1080" resize="false" />
+    <file disc="/SS/eng/chap03.dat" external="RB4P08/overlays/ssui_chap03.dat.m0.2e940.bin" offset="0x2e9e0" length="0x300" resize="false" />
+    <file disc="/SS/eng/chap03.dat" external="RB4P08/overlays/ssui_chap03.dat.m0.2ecc0.bin" offset="0x2ed60" length="0x720" resize="false" />
+    <file disc="/SS/eng/chap04.dat" external="RB4P08/overlays/ssui_chap04.dat.m0.2c680.bin" offset="0x2c720" length="0x1080" resize="false" />
+    <file disc="/SS/eng/chap04.dat" external="RB4P08/overlays/ssui_chap04.dat.m0.2e940.bin" offset="0x2e9e0" length="0x300" resize="false" />
+    <file disc="/SS/eng/chap04.dat" external="RB4P08/overlays/ssui_chap04.dat.m0.2ecc0.bin" offset="0x2ed60" length="0x720" resize="false" />
+    <file disc="/SS/eng/chap05.dat" external="RB4P08/overlays/ssui_chap05.dat.m0.2c680.bin" offset="0x2c720" length="0x1080" resize="false" />
+    <file disc="/SS/eng/chap05.dat" external="RB4P08/overlays/ssui_chap05.dat.m0.2e940.bin" offset="0x2e9e0" length="0x300" resize="false" />
+    <file disc="/SS/eng/chap05.dat" external="RB4P08/overlays/ssui_chap05.dat.m0.2ecc0.bin" offset="0x2ed60" length="0x720" resize="false" />
+    <file disc="/SS/eng/chap06.dat" external="RB4P08/overlays/ssui_chap06.dat.m0.2d5c0.bin" offset="0x2d660" length="0x1080" resize="false" />
+    <file disc="/SS/eng/chap06.dat" external="RB4P08/overlays/ssui_chap06.dat.m0.2f880.bin" offset="0x2f920" length="0x300" resize="false" />
+    <file disc="/SS/eng/chap06.dat" external="RB4P08/overlays/ssui_chap06.dat.m0.2fc00.bin" offset="0x2fca0" length="0x720" resize="false" />
+    <file disc="/SS/eng/chap07.dat" external="RB4P08/overlays/ssui_chap07.dat.m0.10440.bin" offset="0x104e0" length="0x1080" resize="false" />
+    <file disc="/SS/eng/chap07.dat" external="RB4P08/overlays/ssui_chap07.dat.m0.12700.bin" offset="0x127a0" length="0x300" resize="false" />
+    <file disc="/SS/eng/chap07.dat" external="RB4P08/overlays/ssui_chap07.dat.m0.12a80.bin" offset="0x12b20" length="0x720" resize="false" />
+    <file disc="/SS/eng/chapter.dat" external="RB4P08/overlays/ssui_chapter.dat.m0.dc240.bin" offset="0xdc2e0" length="0x1080" resize="false" />
+    <file disc="/SS/eng/chapter.dat" external="RB4P08/overlays/ssui_chapter.dat.m0.de3a0.bin" offset="0xde440" length="0x300" resize="false" />
+    <file disc="/SS/eng/chapter.dat" external="RB4P08/overlays/ssui_chapter.dat.m0.de720.bin" offset="0xde7c0" length="0x720" resize="false" />
+    <file disc="/SS/eng/ss_map.dat" external="RB4P08/overlays/ssui_ss_map.dat.m0.12560.bin" offset="0x12660" length="0x3c0" resize="false" />
+    <file disc="/SS/eng/ss_map.dat" external="RB4P08/overlays/ssui_ss_map.dat.m0.129a0.bin" offset="0x12aa0" length="0x420" resize="false" />
+    <file disc="/SS/eng/ss_map.dat" external="RB4P08/overlays/ssui_ss_map.dat.m0.2e9e0.bin" offset="0x2eae0" length="0x5a0" resize="false" />
+    <file disc="/SS/eng/ss_map.dat" external="RB4P08/overlays/ssui_ss_map.dat.m0.2f000.bin" offset="0x2f100" length="0x2c0" resize="false" />
+    <file disc="/SS/eng/ss_map.dat" external="RB4P08/overlays/ssui_ss_map.dat.m0.2f340.bin" offset="0x2f440" length="0x4e0" resize="false" />
+    <file disc="/SS/eng/ss_map.dat" external="RB4P08/overlays/ssui_ss_map.dat.m0.2f8a0.bin" offset="0x2f9a0" length="0x900" resize="false" />
+    <file disc="/SS/eng/ss_map.dat" external="RB4P08/overlays/ssui_ss_map.dat.m0.30220.bin" offset="0x30320" length="0x900" resize="false" />
+    <file disc="/SS/eng/ss_map.dat" external="RB4P08/overlays/ssui_ss_map.dat.m0.30ba0.bin" offset="0x30ca0" length="0xa80" resize="false" />
+    <file disc="/SS/eng/ada_c01.dat" external="RB4P08/overlays/ssui_ada_c01.dat.m0.736e0.bin" offset="0x73780" length="0xb40" resize="false" />
+    <file disc="/SS/eng/ada_c01.dat" external="RB4P08/overlays/ssui_ada_c01.dat.m0.742a0.bin" offset="0x74340" length="0x720" resize="false" />
+    <file disc="/SS/eng/ada_c01.dat" external="RB4P08/overlays/ssui_ada_c01.dat.m0.74a40.bin" offset="0x74ae0" length="0x480" resize="false" />
+    <file disc="/SS/eng/ada_c02.dat" external="RB4P08/overlays/ssui_ada_c02.dat.m0.736e0.bin" offset="0x73780" length="0xb40" resize="false" />
+    <file disc="/SS/eng/ada_c02.dat" external="RB4P08/overlays/ssui_ada_c02.dat.m0.742a0.bin" offset="0x74340" length="0x720" resize="false" />
+    <file disc="/SS/eng/ada_c02.dat" external="RB4P08/overlays/ssui_ada_c02.dat.m0.74a40.bin" offset="0x74ae0" length="0x480" resize="false" />
+    <file disc="/SS/eng/ada_c03.dat" external="RB4P08/overlays/ssui_ada_c03.dat.m0.736e0.bin" offset="0x73780" length="0xb40" resize="false" />
+    <file disc="/SS/eng/ada_c03.dat" external="RB4P08/overlays/ssui_ada_c03.dat.m0.742a0.bin" offset="0x74340" length="0x720" resize="false" />
+    <file disc="/SS/eng/ada_c03.dat" external="RB4P08/overlays/ssui_ada_c03.dat.m0.74a40.bin" offset="0x74ae0" length="0x480" resize="false" />
+    <file disc="/SS/eng/ada_c04.dat" external="RB4P08/overlays/ssui_ada_c04.dat.m0.736e0.bin" offset="0x73780" length="0xb40" resize="false" />
+    <file disc="/SS/eng/ada_c04.dat" external="RB4P08/overlays/ssui_ada_c04.dat.m0.742a0.bin" offset="0x74340" length="0x720" resize="false" />
+    <file disc="/SS/eng/ada_c04.dat" external="RB4P08/overlays/ssui_ada_c04.dat.m0.74a40.bin" offset="0x74ae0" length="0x480" resize="false" />
+    <file disc="/SS/eng/ada_res.dat" external="RB4P08/overlays/ssui_ada_res.dat.m0.e2f20.bin" offset="0xe2fe0" length="0xb40" resize="false" />
+    <file disc="/SS/eng/ada_res.dat" external="RB4P08/overlays/ssui_ada_res.dat.m0.e3ae0.bin" offset="0xe3ba0" length="0x720" resize="false" />
+    <file disc="/SS/eng/ada_res.dat" external="RB4P08/overlays/ssui_ada_res.dat.m0.e4280.bin" offset="0xe4340" length="0x480" resize="false" />
+    <file disc="/SS/eng/ada_res.dat" external="RB4P08/overlays/ssui_ada_res.dat.m0.e4900.bin" offset="0xe49c0" length="0x800" resize="false" />
+    <file disc="/SS/eng/chap01.dat" external="RB4P08/overlays/ssui_chap01.dat.m0.56360.bin" offset="0x56400" length="0x480" resize="false" />
+    <file disc="/SS/eng/chap01.dat" external="RB4P08/overlays/ssui_chap01.dat.m0.56860.bin" offset="0x56900" length="0x720" resize="false" />
+    <file disc="/SS/eng/chap01.dat" external="RB4P08/overlays/ssui_chap01.dat.m0.57000.bin" offset="0x570a0" length="0xb40" resize="false" />
+    <file disc="/SS/eng/chap02.dat" external="RB4P08/overlays/ssui_chap02.dat.m0.2f460.bin" offset="0x2f500" length="0x480" resize="false" />
+    <file disc="/SS/eng/chap02.dat" external="RB4P08/overlays/ssui_chap02.dat.m0.2f960.bin" offset="0x2fa00" length="0x720" resize="false" />
+    <file disc="/SS/eng/chap02.dat" external="RB4P08/overlays/ssui_chap02.dat.m0.30100.bin" offset="0x301a0" length="0xb40" resize="false" />
+    <file disc="/SS/eng/chap03.dat" external="RB4P08/overlays/ssui_chap03.dat.m0.2f460.bin" offset="0x2f500" length="0x480" resize="false" />
+    <file disc="/SS/eng/chap03.dat" external="RB4P08/overlays/ssui_chap03.dat.m0.2f960.bin" offset="0x2fa00" length="0x720" resize="false" />
+    <file disc="/SS/eng/chap03.dat" external="RB4P08/overlays/ssui_chap03.dat.m0.30100.bin" offset="0x301a0" length="0xb40" resize="false" />
+    <file disc="/SS/eng/chap04.dat" external="RB4P08/overlays/ssui_chap04.dat.m0.2f460.bin" offset="0x2f500" length="0x480" resize="false" />
+    <file disc="/SS/eng/chap04.dat" external="RB4P08/overlays/ssui_chap04.dat.m0.2f960.bin" offset="0x2fa00" length="0x720" resize="false" />
+    <file disc="/SS/eng/chap04.dat" external="RB4P08/overlays/ssui_chap04.dat.m0.30100.bin" offset="0x301a0" length="0xb40" resize="false" />
+    <file disc="/SS/eng/chap05.dat" external="RB4P08/overlays/ssui_chap05.dat.m0.2f460.bin" offset="0x2f500" length="0x480" resize="false" />
+    <file disc="/SS/eng/chap05.dat" external="RB4P08/overlays/ssui_chap05.dat.m0.2f960.bin" offset="0x2fa00" length="0x720" resize="false" />
+    <file disc="/SS/eng/chap05.dat" external="RB4P08/overlays/ssui_chap05.dat.m0.30100.bin" offset="0x301a0" length="0xb40" resize="false" />
+    <file disc="/SS/eng/chap06.dat" external="RB4P08/overlays/ssui_chap06.dat.m0.303a0.bin" offset="0x30440" length="0x480" resize="false" />
+    <file disc="/SS/eng/chap06.dat" external="RB4P08/overlays/ssui_chap06.dat.m0.308a0.bin" offset="0x30940" length="0x720" resize="false" />
+    <file disc="/SS/eng/chap06.dat" external="RB4P08/overlays/ssui_chap06.dat.m0.31040.bin" offset="0x310e0" length="0xb40" resize="false" />
+    <file disc="/SS/eng/chap07.dat" external="RB4P08/overlays/ssui_chap07.dat.m0.13220.bin" offset="0x132c0" length="0x480" resize="false" />
+    <file disc="/SS/eng/chap07.dat" external="RB4P08/overlays/ssui_chap07.dat.m0.13720.bin" offset="0x137c0" length="0x720" resize="false" />
+    <file disc="/SS/eng/chap07.dat" external="RB4P08/overlays/ssui_chap07.dat.m0.13ec0.bin" offset="0x13f60" length="0xb40" resize="false" />
+    <file disc="/SS/eng/chapter.dat" external="RB4P08/overlays/ssui_chapter.dat.m0.deec0.bin" offset="0xdef60" length="0x480" resize="false" />
+    <file disc="/SS/eng/chapter.dat" external="RB4P08/overlays/ssui_chapter.dat.m0.df3c0.bin" offset="0xdf460" length="0x720" resize="false" />
+    <file disc="/SS/eng/chapter.dat" external="RB4P08/overlays/ssui_chapter.dat.m0.dfb60.bin" offset="0xdfc00" length="0xb40" resize="false" />
+    <file disc="/SS/eng/id400.dat" external="RB4P08/overlays/ssui_id400.dat.m0.4d00.bin" offset="0x4dc0" length="0x17c0" resize="false" />
+    <file disc="/SS/eng/omk_t0.dat" external="RB4P08/overlays/ssui_omk_t0.dat.m0.3700.bin" offset="0x37c0" length="0x540" resize="false" />
+    <file disc="/SS/eng/omk_t0.dat" external="RB4P08/overlays/ssui_omk_t0.dat.m0.122460.bin" offset="0x122520" length="0x720" resize="false" />
+    <file disc="/SS/eng/omk_t0.dat" external="RB4P08/overlays/ssui_omk_t0.dat.m0.122c00.bin" offset="0x122cc0" length="0x2a0" resize="false" />
+    <file disc="/SS/eng/omk_t1.dat" external="RB4P08/overlays/ssui_omk_t1.dat.m0.3700.bin" offset="0x37c0" length="0x540" resize="false" />
+    <file disc="/SS/eng/omk_t1.dat" external="RB4P08/overlays/ssui_omk_t1.dat.m0.122460.bin" offset="0x122520" length="0x720" resize="false" />
+    <file disc="/SS/eng/omk_t1.dat" external="RB4P08/overlays/ssui_omk_t1.dat.m0.122c00.bin" offset="0x122cc0" length="0x2a0" resize="false" />
+    <file disc="/SS/eng/ss_shop.dat" external="RB4P08/overlays/ssui_ss_shop.dat.m0.10080.bin" offset="0x101a0" length="0x500" resize="false" />
+    <file disc="/SS/eng/ss_shop.dat" external="RB4P08/overlays/ssui_ss_shop.dat.m0.10600.bin" offset="0x10720" length="0x600" resize="false" />
+    <file disc="/SS/eng/ss_shop.dat" external="RB4P08/overlays/ssui_ss_shop.dat.m0.10c80.bin" offset="0x10da0" length="0x380" resize="false" />
+    <file disc="/SS/eng/ss_shop.dat" external="RB4P08/overlays/ssui_ss_shop.dat.m0.11900.bin" offset="0x11a20" length="0x600" resize="false" />
+    <file disc="/SS/eng/ss_shop.dat" external="RB4P08/overlays/ssui_ss_shop.dat.m0.11f80.bin" offset="0x120a0" length="0x480" resize="false" />
+    <file disc="/SS/eng/ss_shop.dat" external="RB4P08/overlays/ssui_ss_shop.dat.m0.12e60.bin" offset="0x12f80" length="0x140" resize="false" />
+    <file disc="/SS/eng/ss_map.dat" external="RB4P08/overlays/ssui_ss_map.dat.m0.13400.bin" offset="0x13500" length="0x2640" resize="false" />
+    <file disc="/SS/eng/title.dat" external="RB4P08/overlays/ssui_title.dat.m0.202620.bin" offset="0x202780" length="0x240" resize="false" />
+    <file disc="/SS/eng/option.dat" external="RB4P08/overlays/ssui_option.dat.m4.1acc0.bin" offset="0x33bc0" length="0xe00" resize="false" />
+    <file disc="/Wii/HomeButton2/homeBtn_ENG.arc" external="RB4P08/files/Wii/HomeButton2/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

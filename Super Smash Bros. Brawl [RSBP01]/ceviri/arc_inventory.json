@@ -1,0 +1,1726 @@
+{
+  "archives": [
+    {
+      "file": "menu2/if_adv_mngr_en.pac",
+      "sha256": "9c820a14f401422e51816d7c7cd09ef9aab00c2fa96ef9aca33d9dfef5885073",
+      "raw_sha256": "7760dd3d7a7cf12d66522d960706a7655aa508720f391b0bc239e5e160985af3",
+      "raw_size": 1328000,
+      "banks": [
+        {
+          "path": [
+            7
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        },
+        {
+          "path": [
+            9
+          ],
+          "sha256": "5ba554c6c2912e2f755d907b45bc95ac44ad98e97865c23e0ab48f1a59792b42",
+          "rows": 69,
+          "size": 809,
+          "standalone": "adv_enemy_name_en.msbin"
+        },
+        {
+          "path": [
+            10
+          ],
+          "sha256": "36e8fd5dc0f1b89b3aac6619de7dd10ac980c109380cc7b06eef862b5543b531",
+          "rows": 3,
+          "size": 85,
+          "standalone": "adv_pause_dialog_en.msbin"
+        }
+      ]
+    },
+    {
+      "file": "menu2/if_coinshooter_en.pac",
+      "sha256": "40516134d56d64c762ed9313df0ad3e88589912bc9e2327a9c10d4e1bafb0ea9",
+      "raw_sha256": "ac29d31ae63daf7944b470a0bbd862094eed8f3a16fe946640878dc3b7b9104e",
+      "raw_size": 1508672,
+      "banks": [
+        {
+          "path": [
+            2
+          ],
+          "sha256": "3dfedd99b7c89f934747c2ee852942b4132758178c073578892b13b35b28d417",
+          "rows": 3,
+          "size": 91,
+          "standalone": null
+        },
+        {
+          "path": [
+            6
+          ],
+          "sha256": "b10758b1b9cd197f265b4278c0cfb867ff3a60fc0f26fa509811df99b73fddbf",
+          "rows": 1088,
+          "size": 26295,
+          "standalone": null
+        },
+        {
+          "path": [
+            7
+          ],
+          "sha256": "6fb81ef6bae6ca10713345ac4021f44bac8baef1caef48485fc18ef83f1423f9",
+          "rows": 700,
+          "size": 26950,
+          "standalone": null
+        },
+        {
+          "path": [
+            8
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        }
+      ]
+    },
+    {
+      "file": "menu2/mu_menumain_en.pac",
+      "sha256": "945527788287b5c3ea3c5c25eeb3ec2a3822c19a3d720b7cc4c664ac418500b8",
+      "raw_sha256": "4ef9d9706c45e30baca16c0e543bc9d90ccc9c6aa1ec30c27f17ead6b9708345",
+      "raw_size": 10408736,
+      "banks": [
+        {
+          "path": [
+            7
+          ],
+          "sha256": "85b132d8a2e0f7e2f679b72a2d1ae240dc747f2fa02b47ef09b616f12ed99738",
+          "rows": 154,
+          "size": 6813,
+          "standalone": "main_en.msbin"
+        },
+        {
+          "path": [
+            8
+          ],
+          "sha256": "69bf5aeb67e05919433d64446370fead226c8995138ab8020b69b306f696257f",
+          "rows": 22,
+          "size": 351,
+          "standalone": "sound_en.msbin"
+        },
+        {
+          "path": [
+            9
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            10
+          ],
+          "sha256": "7034a32b5f18c8148e6384d4da110847f06bbd524caa7727e255fa6c8656a6b1",
+          "rows": 19,
+          "size": 1309,
+          "standalone": null
+        },
+        {
+          "path": [
+            11
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        },
+        {
+          "path": [
+            12
+          ],
+          "sha256": "4b49a0ce7f2d07b026bdec0aa4234a1d578803dd33997dd36a8d9ddbb24c682c",
+          "rows": 78,
+          "size": 3088,
+          "standalone": "count_en.msbin"
+        },
+        {
+          "path": [
+            13
+          ],
+          "sha256": "53a173422b277967b516625f97ec2152441102aee05de429e1ec820ba70facd9",
+          "rows": 141,
+          "size": 8903,
+          "standalone": null
+        },
+        {
+          "path": [
+            14
+          ],
+          "sha256": "aaa9d0cb937fbce752158dce99902432a93b8dcc15633ec9e4f03e8cc94c4466",
+          "rows": 128,
+          "size": 5425,
+          "standalone": "movie_en.msbin"
+        },
+        {
+          "path": [
+            15,
+            163
+          ],
+          "sha256": "bd4fd189a809d766a97d3669932fef5e2c032fa671da2b6601c0e7f9915dbe34",
+          "rows": 6,
+          "size": 306,
+          "standalone": null
+        },
+        {
+          "path": [
+            15,
+            164
+          ],
+          "sha256": "04775439a4c2370bb2562ddcc3a02566358f8010921d056f19480e6a95c9af99",
+          "rows": 59,
+          "size": 1500,
+          "standalone": null
+        },
+        {
+          "path": [
+            15,
+            165
+          ],
+          "sha256": "0f9c997063452f7773eb834f09f30a46f30aa27f1dfbcdedb6e37399ffb88c26",
+          "rows": 16,
+          "size": 550,
+          "standalone": null
+        },
+        {
+          "path": [
+            15,
+            166
+          ],
+          "sha256": "54725cc9b19eb4d0e3b8f0b4fd1cd4acd87cafa04e460cf5cb1f8ad7d2726a0e",
+          "rows": 31,
+          "size": 2261,
+          "standalone": null
+        },
+        {
+          "path": [
+            15,
+            167
+          ],
+          "sha256": "ce3929023e421ad9d4714b59658b6e7bbc2dfe207d6a19162de0f949942a89f6",
+          "rows": 85,
+          "size": 9359,
+          "standalone": null
+        },
+        {
+          "path": [
+            15,
+            168
+          ],
+          "sha256": "e344dd1e5746746b12a3f836790496c03063037f77c9d7c221c808f6587a2801",
+          "rows": 79,
+          "size": 3041,
+          "standalone": null
+        },
+        {
+          "path": [
+            15,
+            169
+          ],
+          "sha256": "eec428a8bffb78d2dccd4beb77d49902d82fa2c79e405e5b59ed317ade6679f9",
+          "rows": 101,
+          "size": 1986,
+          "standalone": null
+        },
+        {
+          "path": [
+            15,
+            171
+          ],
+          "sha256": "1efe8dd9c58b7e2bd975603641dc8dd9004dee89cf1775597d94754efc6a7a2c",
+          "rows": 124,
+          "size": 2921,
+          "standalone": null
+        },
+        {
+          "path": [
+            16,
+            1
+          ],
+          "sha256": "e8dc74bc78c472b0792c84e867ac21b37714459654152ec9c2c52633cdf784c1",
+          "rows": 147,
+          "size": 4692,
+          "standalone": null
+        },
+        {
+          "path": [
+            16,
+            2
+          ],
+          "sha256": "bb8c26f9302a5bfd65055115d81f72252e8219aa73216d3a1b156d6cc99d8b7a",
+          "rows": 42,
+          "size": 693,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_adv_ending_en.pac",
+      "sha256": "9f293de5ce9cd4b2f90d98257c7725797ccc6b834434e3570d5ee81465cf8a53",
+      "raw_sha256": "2fac1d0f8f67693879fc20c3ee122bf16dc8169e831b85173a3818e5ef463c0b",
+      "raw_size": 6255104,
+      "banks": [
+        {
+          "path": [
+            9
+          ],
+          "sha256": "a3a89e61c597be2682560d4d7685d18ae94f0b00ce21a4ac640cf218bcb20d78",
+          "rows": 773,
+          "size": 14426,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_adv_gameover_en.pac",
+      "sha256": "9e044495c40a396d33fc309ad27f367dc0965e1428d5dfac572256eb2d791466",
+      "raw_sha256": "9df782414a55bdcf1323269be716ace3859d786257ec04df0d61a882d780352d",
+      "raw_size": 1560960,
+      "banks": [
+        {
+          "path": [
+            2
+          ],
+          "sha256": "c2ec4dcb184a380299e4c398e629de73830b82f52b17d38a5bcbb445452d63dd",
+          "rows": 5,
+          "size": 100,
+          "standalone": "adv_save_dialog_en.msbin"
+        },
+        {
+          "path": [
+            5
+          ],
+          "sha256": "b10758b1b9cd197f265b4278c0cfb867ff3a60fc0f26fa509811df99b73fddbf",
+          "rows": 1088,
+          "size": 26295,
+          "standalone": null
+        },
+        {
+          "path": [
+            6
+          ],
+          "sha256": "6fb81ef6bae6ca10713345ac4021f44bac8baef1caef48485fc18ef83f1423f9",
+          "rows": 700,
+          "size": 26950,
+          "standalone": null
+        },
+        {
+          "path": [
+            7
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_adv_name_en.pac",
+      "sha256": "ec93f563a75b12939bf19e9d3d3f41397fc22131b600cd178d0aa229b44bcc08",
+      "raw_sha256": "925bbd8c5f249c38fd940be4fc8c3fc8c222ed7b7da0319cde3411acafbc5d28",
+      "raw_size": 433056,
+      "banks": [
+        {
+          "path": [
+            4
+          ],
+          "sha256": "1652df6597f08b2bdbce5cc6c5ef4529fe63eaa5b750e196f16c4f40f8c320c8",
+          "rows": 9,
+          "size": 177,
+          "standalone": null
+        },
+        {
+          "path": [
+            5
+          ],
+          "sha256": "057c94d2230a89c2f86b757f3a45848c32ce05df6f19d008c8b950623a77916f",
+          "rows": 5,
+          "size": 84,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_adv_result_en.pac",
+      "sha256": "72fb6f4cc16beb6181bd4df29f486d1e067ba29d5f682ee4c9f38332c4cd1f97",
+      "raw_sha256": "27b0614566f3194007d613751800f7d83dc40e4b7c022294a532f6faa23aeeb0",
+      "raw_size": 1568288,
+      "banks": [
+        {
+          "path": [
+            4
+          ],
+          "sha256": "85354b828b2c5da8512e167faac9e806e7cc4ab98946725c02d7bcc21adab3c9",
+          "rows": 3,
+          "size": 85,
+          "standalone": "adv_result_en.msbin"
+        },
+        {
+          "path": [
+            5
+          ],
+          "sha256": "b10758b1b9cd197f265b4278c0cfb867ff3a60fc0f26fa509811df99b73fddbf",
+          "rows": 1088,
+          "size": 26295,
+          "standalone": null
+        },
+        {
+          "path": [
+            6
+          ],
+          "sha256": "6fb81ef6bae6ca10713345ac4021f44bac8baef1caef48485fc18ef83f1423f9",
+          "rows": 700,
+          "size": 26950,
+          "standalone": null
+        },
+        {
+          "path": [
+            7
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_adv_saveload_en.pac",
+      "sha256": "f3895f696fd0fe689857627f31294fc23f427a0064237201b4c2523f31541c4b",
+      "raw_sha256": "7fd51362e40d748e2e7b8471275fe8ede2c96d6e93b505edf65ba8d49bfb1d46",
+      "raw_size": 568992,
+      "banks": [
+        {
+          "path": [
+            6
+          ],
+          "sha256": "8aa6f6d204ef5dfcea0e811d7d012517578af1c98bf3d31898919de15c82eec7",
+          "rows": 13,
+          "size": 380,
+          "standalone": null
+        },
+        {
+          "path": [
+            7
+          ],
+          "sha256": "c5201f787d087d3a60f9335af9cb299c655e81aae3ce5d0d8aefe3028a0fa59f",
+          "rows": 36,
+          "size": 682,
+          "standalone": null
+        },
+        {
+          "path": [
+            8
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_adv_seal_en.pac",
+      "sha256": "d66031121d52548bf7a325d316c3c7e602ad1457399bf417288901defe4d47b5",
+      "raw_sha256": "f97fa28f9bc22962fbb368ad22f4dba4ed8480feac4e4981a133c08421844a5e",
+      "raw_size": 3354752,
+      "banks": [
+        {
+          "path": [
+            8
+          ],
+          "sha256": "b6e8680ad5daa86faa2ec7c0b2690bbdf2228dfed6f59d357a083ed204868afa",
+          "rows": 40,
+          "size": 855,
+          "standalone": null
+        },
+        {
+          "path": [
+            9
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        },
+        {
+          "path": [
+            11
+          ],
+          "sha256": "5c58d7658c282e02d99683fcea4a979caf144cf910e22e8f38caf2bbcb10f217",
+          "rows": 799,
+          "size": 4738,
+          "standalone": null
+        },
+        {
+          "path": [
+            12
+          ],
+          "sha256": "6fb81ef6bae6ca10713345ac4021f44bac8baef1caef48485fc18ef83f1423f9",
+          "rows": 700,
+          "size": 26950,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_adv_selchrb_en.pac",
+      "sha256": "e7b87db77eedcfa898cd097adc5b4802fd1284c10f54f9b1f476a7c716502c51",
+      "raw_sha256": "84b8d854f78e612312c3cab7fb10b69b5ede1e838ce7dfe0caec0f5bb5bb3320",
+      "raw_size": 73664,
+      "banks": []
+    },
+    {
+      "file": "menu2/sc_adv_selchrc_en.pac",
+      "sha256": "8ad77d8262b64deaef3ad0d0666e02bf8115892f34148a2b100098c5ad0e8fd7",
+      "raw_sha256": "1dda09b039203236c9cdd1885885feb8d818feee4b8d0520155fd2b9577fd070",
+      "raw_size": 267712,
+      "banks": [
+        {
+          "path": [
+            5
+          ],
+          "sha256": "53a370b89805982f4a343da88a4affb24148249a377818e477a0baf2954f2421",
+          "rows": 4,
+          "size": 43,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_adv_selmap_en.pac",
+      "sha256": "0ab7a8d17b48caf671e8ba8672c342b71c3c62a0ec9ab348afc5c34bdf82fa7e",
+      "raw_sha256": "16096ad0fa3769ee47a577efe4cbb7a5140440b68e01c6a9f9037bfcb3fed8c8",
+      "raw_size": 622752,
+      "banks": [
+        {
+          "path": [
+            3
+          ],
+          "sha256": "c5201f787d087d3a60f9335af9cb299c655e81aae3ce5d0d8aefe3028a0fa59f",
+          "rows": 36,
+          "size": 682,
+          "standalone": null
+        },
+        {
+          "path": [
+            5
+          ],
+          "sha256": "36e8fd5dc0f1b89b3aac6619de7dd10ac980c109380cc7b06eef862b5543b531",
+          "rows": 3,
+          "size": 85,
+          "standalone": "adv_pause_dialog_en.msbin"
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_adv_visual_en.pac",
+      "sha256": "c1fd111c7b0bd878e3ffa7cc47dd3f9bdb0d62a472d19c6043073fd90153f3ca",
+      "raw_sha256": "7f821f78350dba873291ac05ccaf99e1e1a6e649a765f5aedebc04df5e7acea4",
+      "raw_size": 25760,
+      "banks": []
+    },
+    {
+      "file": "menu2/sc_boot_en.pac",
+      "sha256": "86c71224ab28df550ad98d202c2a9a86d4dfde5b8ced660d8de3a119a6a37c8b",
+      "raw_sha256": "485ec85f4ca7b5d4382c4534ece960b7713134f6f8318d5b410638b1a9a98cbf",
+      "raw_size": 145696,
+      "banks": [
+        {
+          "path": [
+            0
+          ],
+          "sha256": "3e973e506cf8effb652556f904e58915ad683e37649cafa664c3a68ba92a6b29",
+          "rows": 34,
+          "size": 3356,
+          "standalone": "nand_boot_en.msbin"
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_button_en.pac",
+      "sha256": "a7b6576be91f858e410bc567615ecfd38823abd2e2416b147abf92d910568354",
+      "raw_sha256": "b64b12fe843ac965905083100717e1bedf4c50df2c1f046245c0ba72893506b6",
+      "raw_size": 722304,
+      "banks": [
+        {
+          "path": [
+            3
+          ],
+          "sha256": "44a460c21609b8767c1c53a48df676f2a08e4f53a13be2cd2ee99844e58d188f",
+          "rows": 34,
+          "size": 1202,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_challenger_common_en.pac",
+      "sha256": "69cfdad119308c3f2d0dbd6c720b98739e39a61f06a532d080f50c5b97b55269",
+      "raw_sha256": "bfe7c9b4187fea25515d418e6c9e181c63c594ba49250d728ff9060357a17063",
+      "raw_size": 82336,
+      "banks": []
+    },
+    {
+      "file": "menu2/sc_challenger_en.pac",
+      "sha256": "a26aba2c86a01ed7125f188c4184c2fc5f31b9a63e8ed9992c6ca973efa73e94",
+      "raw_sha256": "e3dee36c4923823146ac85f3771d04e2400f2a91140cb3169ccddb8a197057ab",
+      "raw_size": 1257088,
+      "banks": []
+    },
+    {
+      "file": "menu2/sc_clear_getter_en.pac",
+      "sha256": "c213c295dbe06de8466407c13532ffd8b34cce45d24d1348f19d17031df1633a",
+      "raw_sha256": "41a590db9131388794a79b4cb0ef3c60da188090a2b49715b50f629b0f6a29c0",
+      "raw_size": 3151936,
+      "banks": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "sha256": "bce193612769008915aca80ebb45a65eda06835702cf8a7927598b61f63fffd0",
+          "rows": 387,
+          "size": 13968,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_controller_en.pac",
+      "sha256": "3520938305c9c84c6e03c292553e107d7d6f5e30d31bea913013e88a9eb436e2",
+      "raw_sha256": "d5b8b6ebdc7a4bfbe743ef4471c2815f55a76464cc110168bdf78dccee472bee",
+      "raw_size": 192800,
+      "banks": []
+    },
+    {
+      "file": "menu2/sc_data_movie_en.pac",
+      "sha256": "59ce452818d48f6fe376f1943c38ed17f684522f27d9020767dcd306cc4ef829",
+      "raw_sha256": "5f4a381fea4a980586d87a03c7bf5be0b295536de2e0b329aa0f117663105c57",
+      "raw_size": 25760,
+      "banks": []
+    },
+    {
+      "file": "menu2/sc_edit_en.pac",
+      "sha256": "8392b011c41c46f4cc35c179332e079cd06dd6f5c168e841ff46db92c8d779cc",
+      "raw_sha256": "8f323dda32614720c015a6d61df1a13ea677a17ef378d0ab2eaa5c510a12320e",
+      "raw_size": 1506272,
+      "banks": [
+        {
+          "path": [
+            8,
+            2
+          ],
+          "sha256": "c6b5500626f03bbcea4ddb4c630889e39dbbfc697bbae0fdcb1f9625adc5dd1d",
+          "rows": 6,
+          "size": 160,
+          "standalone": null
+        },
+        {
+          "path": [
+            10
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            11
+          ],
+          "sha256": "69bf5aeb67e05919433d64446370fead226c8995138ab8020b69b306f696257f",
+          "rows": 22,
+          "size": 351,
+          "standalone": "sound_en.msbin"
+        },
+        {
+          "path": [
+            12
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_editselect_en.pac",
+      "sha256": "a963759f96dff570e2a917cae1e70c209ec977d042b150ca3cc5adf0dfdf42f6",
+      "raw_sha256": "42660c87976da0757c86d4920046254d3782d47f86a3435cb1b7a5e8721576a1",
+      "raw_size": 953248,
+      "banks": [
+        {
+          "path": [
+            3
+          ],
+          "sha256": "5f605d28e9811a8cee3ddd893a7dc4fb2cf3597542a7a8ad4bffa0394e15d1e7",
+          "rows": 8,
+          "size": 399,
+          "standalone": "save_load_en.msbin"
+        },
+        {
+          "path": [
+            4
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            5
+          ],
+          "sha256": "69bf5aeb67e05919433d64446370fead226c8995138ab8020b69b306f696257f",
+          "rows": 22,
+          "size": 351,
+          "standalone": "sound_en.msbin"
+        },
+        {
+          "path": [
+            6
+          ],
+          "sha256": "99d3538926a6a73533a5c5f808602bc8a655684313df4e140010b3b5d975c5b2",
+          "rows": 8,
+          "size": 322,
+          "standalone": "st_edit_sel_en.msbin"
+        },
+        {
+          "path": [
+            11
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        },
+        {
+          "path": [
+            12
+          ],
+          "sha256": "ab4c08d6183468c90a3d01207fb4a997fe04e1ebc8d4e2835323283a49d75ee4",
+          "rows": 25,
+          "size": 1140,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_gameover_en.pac",
+      "sha256": "8f0291a906333b712e5522813598b9cc45b9341d423be8e80cb5c2a1509cd550",
+      "raw_sha256": "e5892e060ee4d39b12860639ca0617dc2dcacb1b5547194715d80cd6a035281d",
+      "raw_size": 535136,
+      "banks": [
+        {
+          "path": [
+            3
+          ],
+          "sha256": "5e6746443a6b99535e7fe7704990e4fe1334edb6ea9950fe4251123ec5812412",
+          "rows": 1,
+          "size": 17,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_how_to_play_en.pac",
+      "sha256": "cc6c5539ee3cac3c3552d980e00fca65c6f1c7e67cc30739d198317d5c5e3247",
+      "raw_sha256": "a21bc736e6807fc3f2fcf562d754f681ee8d2d22260dcea9d530170cfba459f0",
+      "raw_size": 1014176,
+      "banks": []
+    },
+    {
+      "file": "menu2/sc_intro_en.pac",
+      "sha256": "adaa561375710c461418fe38721f9c5e73ccb0009c6f927cbfb865469aca3020",
+      "raw_sha256": "27de66497f1dbda0d0026ee9bfb39dfacb2eeabfa147739c52a7be6681c7e0d6",
+      "raw_size": 496736,
+      "banks": []
+    },
+    {
+      "file": "menu2/sc_net_friend_list_en.pac",
+      "sha256": "7d0619b69b268abe48c2ac0fbf6721f06b54992d38dc55b8ba1cb69220ab6560",
+      "raw_sha256": "75649768fb77c29691068de0b3008e73bcfc5509a0425ea1ae5e75df13a29bca",
+      "raw_size": 1988192,
+      "banks": [
+        {
+          "path": [
+            7
+          ],
+          "sha256": "4d97ed76bf58fb2c87b73ee603a18b02e452fce55ea97fe64c9f89bfb0aa72ba",
+          "rows": 38,
+          "size": 1515,
+          "standalone": null
+        },
+        {
+          "path": [
+            8
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_net_watch_bet_en.pac",
+      "sha256": "687ba45cf62a83248337792f0f7aca03aca10547cd78164d5bccfa99a6889d81",
+      "raw_sha256": "4c8d94bd04b28d588e47fab6ec606b4837af59a81f024bdd8bbcf63f5931564c",
+      "raw_size": 2436576,
+      "banks": [
+        {
+          "path": [
+            6
+          ],
+          "sha256": "14d781b9dea0a26924c36d04542289c2c5c7902a428f16925ceb0efc3b6ec175",
+          "rows": 8,
+          "size": 221,
+          "standalone": null
+        },
+        {
+          "path": [
+            7
+          ],
+          "sha256": "bb8c26f9302a5bfd65055115d81f72252e8219aa73216d3a1b156d6cc99d8b7a",
+          "rows": 42,
+          "size": 693,
+          "standalone": null
+        },
+        {
+          "path": [
+            8
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        },
+        {
+          "path": [
+            9
+          ],
+          "sha256": "53a173422b277967b516625f97ec2152441102aee05de429e1ec820ba70facd9",
+          "rows": 141,
+          "size": 8903,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_prize_info_en.pac",
+      "sha256": "9696beeb052037a0c8b09f6e9c07b50e1a61a7279f2b8cbd622bb4bb7b94eb7d",
+      "raw_sha256": "55251975661e0dcaecaaf5d1457445b902e0cbb5fd1c41b0545894e773b6c4b4",
+      "raw_size": 216608,
+      "banks": [
+        {
+          "path": [
+            3
+          ],
+          "sha256": "53a173422b277967b516625f97ec2152441102aee05de429e1ec820ba70facd9",
+          "rows": 141,
+          "size": 8903,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_prize_info_in_task_en.pac",
+      "sha256": "758b26ecc2d2db5178fad93a46c53da80c41d01ac9f063f020cd17edd7d342bf",
+      "raw_sha256": "b5156298b270fe758ac87706ce9f0444d16876d2d83d86e80bbfd89ee656f0c3",
+      "raw_size": 362336,
+      "banks": [
+        {
+          "path": [
+            0
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            1
+          ],
+          "sha256": "b10758b1b9cd197f265b4278c0cfb867ff3a60fc0f26fa509811df99b73fddbf",
+          "rows": 1088,
+          "size": 26295,
+          "standalone": null
+        },
+        {
+          "path": [
+            3
+          ],
+          "sha256": "6fb81ef6bae6ca10713345ac4021f44bac8baef1caef48485fc18ef83f1423f9",
+          "rows": 700,
+          "size": 26950,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_qmelee_entry_en.pac",
+      "sha256": "8af16dbe62f64044b39f5b51caa2f61dae1426acc5b0b2ae7f4a402f07f6647b",
+      "raw_sha256": "37b1eb62c209982bf01e7e0e2cfcd2603d70e5f42dc5b6a7c64a26f6b81dbe36",
+      "raw_size": 572256,
+      "banks": [
+        {
+          "path": [
+            4
+          ],
+          "sha256": "37490c5a9ef86d3ef9e84f6900957ffb70b9abedbcdeca875af84d240e5832b6",
+          "rows": 44,
+          "size": 867,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_replay_en.pac",
+      "sha256": "28f37027fee7f0dd301023fffdb39bc254bfebf8c30d01762fa50997231fc44d",
+      "raw_sha256": "0478debcef0e4e0800f1d39afb0c90a509380a1449c121a201f08e2b6ff44150",
+      "raw_size": 1070336,
+      "banks": [
+        {
+          "path": [
+            4
+          ],
+          "sha256": "f2d064723e393c885dc09bcb323669583a9aa19ecdff821b3be7621f024b62d5",
+          "rows": 12,
+          "size": 211,
+          "standalone": "replay_en.msbin"
+        },
+        {
+          "path": [
+            5
+          ],
+          "sha256": "5f605d28e9811a8cee3ddd893a7dc4fb2cf3597542a7a8ad4bffa0394e15d1e7",
+          "rows": 8,
+          "size": 399,
+          "standalone": "save_load_en.msbin"
+        },
+        {
+          "path": [
+            6
+          ],
+          "sha256": "bb8c26f9302a5bfd65055115d81f72252e8219aa73216d3a1b156d6cc99d8b7a",
+          "rows": 42,
+          "size": 693,
+          "standalone": null
+        },
+        {
+          "path": [
+            10
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        },
+        {
+          "path": [
+            11
+          ],
+          "sha256": "ab4c08d6183468c90a3d01207fb4a997fe04e1ebc8d4e2835323283a49d75ee4",
+          "rows": 25,
+          "size": 1140,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_seallist_en.pac",
+      "sha256": "8074b332a506981c063e0042c8e394df88410055a126a7898737e563ce683f51",
+      "raw_sha256": "4c7a0fca8e0e9a2858d42de9dc67761822df8b573860c9659042c10610357479",
+      "raw_size": 440896,
+      "banks": [
+        {
+          "path": [
+            2
+          ],
+          "sha256": "6fb81ef6bae6ca10713345ac4021f44bac8baef1caef48485fc18ef83f1423f9",
+          "rows": 700,
+          "size": 26950,
+          "standalone": null
+        },
+        {
+          "path": [
+            3
+          ],
+          "sha256": "5c58d7658c282e02d99683fcea4a979caf144cf910e22e8f38caf2bbcb10f217",
+          "rows": 799,
+          "size": 4738,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_sel_event_en.pac",
+      "sha256": "282d42284c088c4d0fc1ea4de6b061204a7374ce112bf85b84ff14244130224d",
+      "raw_sha256": "df8d1b8c0ce6f204ad7d8328c35c3fa21903bbe85d2e49326951b3a02c93c8ad",
+      "raw_size": 1231904,
+      "banks": [
+        {
+          "path": [
+            3
+          ],
+          "sha256": "bbc19667c92d8b5bbfb66c080d75c4e800bcfa6970ad4f7b44892a112c640e94",
+          "rows": 207,
+          "size": 8450,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_selcharacter2_en.pac",
+      "sha256": "e4697e9d12a1b39d22594028e43bafadd4c035ddcfc4609c9e7ceb4fa03b688c",
+      "raw_sha256": "106125ea3708462c8af51ca8a611544dea7fd0581a6ed478e03cac5303657c33",
+      "raw_size": 1596448,
+      "banks": [
+        {
+          "path": [
+            0,
+            1
+          ],
+          "sha256": "e8dc74bc78c472b0792c84e867ac21b37714459654152ec9c2c52633cdf784c1",
+          "rows": 147,
+          "size": 4692,
+          "standalone": null
+        },
+        {
+          "path": [
+            0,
+            2
+          ],
+          "sha256": "bb8c26f9302a5bfd65055115d81f72252e8219aa73216d3a1b156d6cc99d8b7a",
+          "rows": 42,
+          "size": 693,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_selcharacter_en.pac",
+      "sha256": "8cb390026b5d1f743936a2aea4ab10beeb38e5bada3dc74926e5b65ef23f5518",
+      "raw_sha256": "48c0f41104ee0aa7897b6bc7d43cfbe26e33b05197bbb73714b8b243e7f7575d",
+      "raw_size": 5245888,
+      "banks": [
+        {
+          "path": [
+            10
+          ],
+          "sha256": "b3d4f2f8511d02f05e0adeb50b13c44b2b9d93563582148f231cecca77e78428",
+          "rows": 33,
+          "size": 550,
+          "standalone": null
+        },
+        {
+          "path": [
+            11
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_selmap_en.pac",
+      "sha256": "8bd1bccdcdb9b37714c6c42a6e1e4840cd794004c9b1ef27915bc04e0f22a46f",
+      "raw_sha256": "5e9d2cb93a11f65bb69d65f145b6846aaaa7e84bdd52cb81897c540185bdcf1a",
+      "raw_size": 2257088,
+      "banks": [
+        {
+          "path": [
+            6
+          ],
+          "sha256": "d55e536653f89a002c001ce716ed5cb8f74e9ce057dd14197a00b0d06137cd9a",
+          "rows": 3,
+          "size": 180,
+          "standalone": null
+        },
+        {
+          "path": [
+            7
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_simple_result_en.pac",
+      "sha256": "f389c1beaaedcf572013252b6ea8824f197b188d6904f750d92c9b69eb6bdc95",
+      "raw_sha256": "999619587ab08c9b99e9d2f82006dcb1f8fe4e2ec32db5a3d641d10ded72b37e",
+      "raw_size": 514944,
+      "banks": [
+        {
+          "path": [
+            3
+          ],
+          "sha256": "40c20eaf251c11140572338bb301f3f620a91de6bccb2b7be0bea5d7a470e0bf",
+          "rows": 17,
+          "size": 442,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_snapshot_en.pac",
+      "sha256": "fbc61f4975faa6c5fbc73045cf169215d2080f162f1c6044e36d027cabc7856f",
+      "raw_sha256": "c270170bd06b996aa6d8c1c7df3d1cb5d3f0c10d978f130fafd67b134cc5dca3",
+      "raw_size": 790656,
+      "banks": [
+        {
+          "path": [
+            4
+          ],
+          "sha256": "053a0d0f902955641d91396b5f9686f6fbe174cb4a3f92dcdbe19e43124bcaaf",
+          "rows": 4,
+          "size": 60,
+          "standalone": "snap_shot_en.msbin"
+        },
+        {
+          "path": [
+            5
+          ],
+          "sha256": "5f605d28e9811a8cee3ddd893a7dc4fb2cf3597542a7a8ad4bffa0394e15d1e7",
+          "rows": 8,
+          "size": 399,
+          "standalone": "save_load_en.msbin"
+        },
+        {
+          "path": [
+            9
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        },
+        {
+          "path": [
+            10
+          ],
+          "sha256": "ab4c08d6183468c90a3d01207fb4a997fe04e1ebc8d4e2835323283a49d75ee4",
+          "rows": 25,
+          "size": 1140,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_soft_list_en.pac",
+      "sha256": "9943e8ab4b0f8d9e74c0d270dc4c5ca38a92d2ec450d53b63b20600c28a35f8a",
+      "raw_sha256": "02fe264b6949529aedd4f49258a0d8c155c3a1d6026718f817033aef9cf7bc50",
+      "raw_size": 300896,
+      "banks": [
+        {
+          "path": [
+            0
+          ],
+          "sha256": "5a23e0a3fa753a2505e6e8e5a3b73f6fe78da9c729a40ec982c0492c492ee68c",
+          "rows": 820,
+          "size": 13243,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_strap_en.pac",
+      "sha256": "12522408564da5bc029f3f5bd60c6490f529c129320bd06071657797643b7e41",
+      "raw_sha256": "9bcef12dcfb38f48ef0f5ce27b290847be0c1069007a12c09793d37797c7ac7d",
+      "raw_size": 182976,
+      "banks": [
+        {
+          "path": [
+            0
+          ],
+          "sha256": "4e60ae352b9eba03655e3559c070e70285951b91155f21485a27bdb844d34026",
+          "rows": 3,
+          "size": 176,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_title_en.pac",
+      "sha256": "954d2392daccf30d5672a6c18cf8f1d459259a292b660a0ee73ca6cd04bf2573",
+      "raw_sha256": "a70a2531a9a78f3d16cfd6f60fb90956604b53806cb8c0a61d489ffd2e8db5c7",
+      "raw_size": 5424608,
+      "banks": []
+    },
+    {
+      "file": "menu2/sc_tour_entry_en.pac",
+      "sha256": "580d739906b648b46d01a3ed7d561c490380fa9d18d967c252c401add6cb70de",
+      "raw_sha256": "5e7018aa33134d81e318e63774d951c5988af84e18fc9e9dd0a6c0c0cbc620ab",
+      "raw_size": 1813216,
+      "banks": [
+        {
+          "path": [
+            3
+          ],
+          "sha256": "38c99c606bec2e03afcf67f81747cf9714597c7c233486c057ea52aaacf1b39c",
+          "rows": 13,
+          "size": 276,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_tour_entry_stock_face_en.pac",
+      "sha256": "f2ec00e8381dd2dffb6b9dbed656b39aa90e98f0149d02fd0ad1475085f41ebc",
+      "raw_sha256": "2a610e8721d4eb07bdf5e8992fbca3cb55b9ddff3968515717f43abe3cf73c06",
+      "raw_size": 188768,
+      "banks": []
+    },
+    {
+      "file": "menu2/sc_tour_rule_en.pac",
+      "sha256": "3040312183bd72372b47ab45d7fe4d63ba17f35b2e79d62a0a4ec6371b1c3e9c",
+      "raw_sha256": "e81952cad66d1bcf07578326ff8613b65092c20d12c23ff511077707b9fbf008",
+      "raw_size": 3595904,
+      "banks": [
+        {
+          "path": [
+            8,
+            1
+          ],
+          "sha256": "e8dc74bc78c472b0792c84e867ac21b37714459654152ec9c2c52633cdf784c1",
+          "rows": 147,
+          "size": 4692,
+          "standalone": null
+        },
+        {
+          "path": [
+            8,
+            2
+          ],
+          "sha256": "bb8c26f9302a5bfd65055115d81f72252e8219aa73216d3a1b156d6cc99d8b7a",
+          "rows": 42,
+          "size": 693,
+          "standalone": null
+        },
+        {
+          "path": [
+            9
+          ],
+          "sha256": "b3d4f2f8511d02f05e0adeb50b13c44b2b9d93563582148f231cecca77e78428",
+          "rows": 33,
+          "size": 550,
+          "standalone": null
+        },
+        {
+          "path": [
+            10
+          ],
+          "sha256": "e344d38f17adc519dd3126340ce3a31581f545a3383ee34355b3bd59660eb80b",
+          "rows": 56,
+          "size": 1081,
+          "standalone": null
+        },
+        {
+          "path": [
+            11
+          ],
+          "sha256": "bb8c26f9302a5bfd65055115d81f72252e8219aa73216d3a1b156d6cc99d8b7a",
+          "rows": 42,
+          "size": 693,
+          "standalone": null
+        },
+        {
+          "path": [
+            12
+          ],
+          "sha256": "7034a32b5f18c8148e6384d4da110847f06bbd524caa7727e255fa6c8656a6b1",
+          "rows": 19,
+          "size": 1309,
+          "standalone": null
+        },
+        {
+          "path": [
+            13
+          ],
+          "sha256": "37490c5a9ef86d3ef9e84f6900957ffb70b9abedbcdeca875af84d240e5832b6",
+          "rows": 44,
+          "size": 867,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_tyfig_disp2_en.pac",
+      "sha256": "fa12d17eb7e6baf3c274cc6a97ccd7c8023fb8050a5299376b708d0b39718a72",
+      "raw_sha256": "ecc32b85c6bf8bce82fbba2f64792e2b560dd2b61ddcf0568159ddbf8612a1f6",
+      "raw_size": 2175104,
+      "banks": [
+        {
+          "path": [
+            6
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        },
+        {
+          "path": [
+            7
+          ],
+          "sha256": "161d79152c92eebd7bfabdd43ce6c4ee4905fb1461f354af6701be90518d5afe",
+          "rows": 7,
+          "size": 165,
+          "standalone": null
+        },
+        {
+          "path": [
+            8
+          ],
+          "sha256": "b10758b1b9cd197f265b4278c0cfb867ff3a60fc0f26fa509811df99b73fddbf",
+          "rows": 1088,
+          "size": 26295,
+          "standalone": null
+        },
+        {
+          "path": [
+            9
+          ],
+          "sha256": "9b67f7064abfdd65f58f68fa52ab178c47887873070a0664c952eb0228c7a07f",
+          "rows": 33,
+          "size": 511,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_tyfig_disp_en.pac",
+      "sha256": "28106deac181e5a1897ddd844154c9e28f6c7f2c1a8354cd3dbf89ea8aadefb1",
+      "raw_sha256": "1a09c3cb463a79cc7eb0dd2daa3c9cb291cde9cdb29679bb0a29f8a425304cde",
+      "raw_size": 761824,
+      "banks": []
+    },
+    {
+      "file": "menu2/sc_tyfigget_en.pac",
+      "sha256": "9f05356aa110ee3de15c576b1b1d5e3a7b24b121439107ba0eea8fb2649ce798",
+      "raw_sha256": "79518bcf94c24cdccefce3ffb434888006eb00fb54972bf570bdb0605e824275",
+      "raw_size": 796736,
+      "banks": []
+    },
+    {
+      "file": "menu2/sc_tyfiglist_en.pac",
+      "sha256": "167098c4f6da2874ca1bd9cbace408caf8e9f5d0f791ebe199d6854f6073789f",
+      "raw_sha256": "5f1bef3bcb8221d2ad124e1b48e741c710391ceb4989c4ac776b7be30485d763",
+      "raw_size": 2035328,
+      "banks": [
+        {
+          "path": [
+            12
+          ],
+          "sha256": "b10758b1b9cd197f265b4278c0cfb867ff3a60fc0f26fa509811df99b73fddbf",
+          "rows": 1088,
+          "size": 26295,
+          "standalone": null
+        },
+        {
+          "path": [
+            13
+          ],
+          "sha256": "5909b46bfc403f6cf9eb7ba1099af9c4d6434d40ab2a5fb79ea8ce2c3b171dff",
+          "rows": 544,
+          "size": 193298,
+          "standalone": null
+        },
+        {
+          "path": [
+            14
+          ],
+          "sha256": "9b67f7064abfdd65f58f68fa52ab178c47887873070a0664c952eb0228c7a07f",
+          "rows": 33,
+          "size": 511,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "menu2/sc_vc_trial_en.pac",
+      "sha256": "c27b8ab56d5ef1154a8b23bf56ff1205309bd8704c8cdb0242c7ac65c527ed47",
+      "raw_sha256": "07ad771548e070c98270f097701e12329a40a839930052c127d2a40adf099295",
+      "raw_size": 271136,
+      "banks": [
+        {
+          "path": [
+            2
+          ],
+          "sha256": "e9a66d8338217e3c66461328b1e5ef087eaff33760bdce75641cbb742da1863b",
+          "rows": 29,
+          "size": 1192,
+          "standalone": "vc_trial_en.msbin"
+        }
+      ]
+    },
+    {
+      "file": "info2/if_stgedit_mngr_en.pac",
+      "sha256": "f94d6095f723ba982ebd3b5dcff282426d7721430360ed704c333579616af362",
+      "raw_sha256": "2805e7df586fabfbdfe8d9fb392e71da32d314bef501a9d212bd0901dd0481f0",
+      "raw_size": 106144,
+      "banks": []
+    },
+    {
+      "file": "info2/if_wifipr_mngr_en.pac",
+      "sha256": "3645fadbbb4b5759a2ec0b6213dd442cee0f8beaf3dc5fef4dca004db09d4d09",
+      "raw_sha256": "187a926941c3836104def894426dec7ddeff7cce501f22bd62ba5be32c452fb0",
+      "raw_size": 310944,
+      "banks": [
+        {
+          "path": [
+            4
+          ],
+          "sha256": "8dc9594b23d4c09df2a8cec6f30d48dd46653f245525972ff4aa19e7a81c3769",
+          "rows": 6,
+          "size": 160,
+          "standalone": null
+        },
+        {
+          "path": [
+            5
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "info2/info_boss_battle_en.pac",
+      "sha256": "bb1c70bdb5645380910a24ea389cfe2644e9a08ac840190682d06957baece95a",
+      "raw_sha256": "f6fb727f327ec549e522df46fa83340d6140efc15c107d5bc756dbe37e959b9f",
+      "raw_size": 1398560,
+      "banks": [
+        {
+          "path": [
+            7
+          ],
+          "sha256": "5ba554c6c2912e2f755d907b45bc95ac44ad98e97865c23e0ab48f1a59792b42",
+          "rows": 69,
+          "size": 809,
+          "standalone": "adv_enemy_name_en.msbin"
+        },
+        {
+          "path": [
+            8
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            9
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "info2/info_boss_battle_mg_en.pac",
+      "sha256": "2a9bc853d77d4022b9bd17881f07e3c32a0177a3fd5a365a8770341087dccca0",
+      "raw_sha256": "c468f14f38535b0e03163a9f294a8084e2a7aa9e99d2be4a2d7f460d1ac7e4da",
+      "raw_size": 1435296,
+      "banks": [
+        {
+          "path": [
+            7
+          ],
+          "sha256": "5ba554c6c2912e2f755d907b45bc95ac44ad98e97865c23e0ab48f1a59792b42",
+          "rows": 69,
+          "size": 809,
+          "standalone": "adv_enemy_name_en.msbin"
+        },
+        {
+          "path": [
+            8
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            9
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "info2/info_corps_en.pac",
+      "sha256": "ff6a534d19df013aba1b5145ed783bd891d2cc72edd710b6a6508e1f7ca0b619",
+      "raw_sha256": "ff41c33b65f65c630013453a90519dd65a75a146affae8f0cab5bbd5bc696dfa",
+      "raw_size": 1459136,
+      "banks": [
+        {
+          "path": [
+            7
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            8
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "info2/info_corps_mg_en.pac",
+      "sha256": "1e90daac3562c8d749b64a8a61967bb0fcc7243c5db63a65cfbe8b5c1baaf34b",
+      "raw_sha256": "501e8f6ee62e4f9c56989da891984bbc947abeaef321b1e1756c55efde42cf7a",
+      "raw_size": 1495872,
+      "banks": [
+        {
+          "path": [
+            7
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            8
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "info2/info_en.pac",
+      "sha256": "947489336dd303d3614ea98c40603cd8556a254d3c10331b1faadf3094c474fd",
+      "raw_sha256": "9db56f9ce99485a378c97b4c80fc7e88f919df389656619b5984f4d5a4eb3dc6",
+      "raw_size": 1270432,
+      "banks": [
+        {
+          "path": [
+            6
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            7
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "info2/info_homerun_en.pac",
+      "sha256": "7ba524c45588f4068ba47581708005fd03afc65ea4af32b724ac48e32a03629c",
+      "raw_sha256": "f389e93b53f4822f81dd005ee6ff8a112b62665b0d7fe81a9095d4b5c81ebc30",
+      "raw_size": 1475392,
+      "banks": [
+        {
+          "path": [
+            7
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            8
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "info2/info_homerun_mg_en.pac",
+      "sha256": "9ef104580e0a481fce5cf064516ad8c1c3dc3c87737dd36dc5f7249de9cab6d7",
+      "raw_sha256": "11f68d502546a7958d783dfe610828411e2bc2d444a19d4922d3f12288d6ddb0",
+      "raw_size": 1512128,
+      "banks": [
+        {
+          "path": [
+            7
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            8
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "info2/info_mg_en.pac",
+      "sha256": "9352a2bc73225d1e987eadc5b1624135fd146098fe8cbe705cd4a5ea1f4736ac",
+      "raw_sha256": "20ce2082c0cd63900dc57c6ba0e8fd4b7e4a6d7d29202c35a11db15686de6af1",
+      "raw_size": 1307168,
+      "banks": [
+        {
+          "path": [
+            6
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            7
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "info2/info_training_en.pac",
+      "sha256": "804df67378ff514e4f5a46d0a318b85eb8bea989e5b85c6c10dcf1eb93da8128",
+      "raw_sha256": "854069e4f06739463e42edccda7496c613a83594d4c996e96eb7e8c104db713b",
+      "raw_size": 1385312,
+      "banks": [
+        {
+          "path": [
+            8
+          ],
+          "sha256": "d5142d0c75454d807ff2a9d70ba45e133870558e5d8c457c69424dece2140c2c",
+          "rows": 58,
+          "size": 800,
+          "standalone": "item_name_en.msbin"
+        },
+        {
+          "path": [
+            9
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            10
+          ],
+          "sha256": "ddc1b468f1e66d682c604e348ec6323ed4e2805223ebed3567c53bb2fbd13519",
+          "rows": 25,
+          "size": 505,
+          "standalone": "training_info_en.msbin"
+        },
+        {
+          "path": [
+            11
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "info2/info_training_mg_en.pac",
+      "sha256": "e1e3cacaf81f539fe6e67987ba7905c8402d82237677a6969a9b869d3877732c",
+      "raw_sha256": "674ea7f22a4ca24e0c6fd3f508bf66ba92a993b112debbf3d0466ecfc47899fe",
+      "raw_size": 1422048,
+      "banks": [
+        {
+          "path": [
+            8
+          ],
+          "sha256": "d5142d0c75454d807ff2a9d70ba45e133870558e5d8c457c69424dece2140c2c",
+          "rows": 58,
+          "size": 800,
+          "standalone": "item_name_en.msbin"
+        },
+        {
+          "path": [
+            9
+          ],
+          "sha256": "4fdaee4a4d1e5aa9ed61ee4a73868d606e82edd7812bd590e5d598928c734d22",
+          "rows": 265,
+          "size": 6094,
+          "standalone": "snd_title_en.msbin"
+        },
+        {
+          "path": [
+            10
+          ],
+          "sha256": "ddc1b468f1e66d682c604e348ec6323ed4e2805223ebed3567c53bb2fbd13519",
+          "rows": 25,
+          "size": 505,
+          "standalone": "training_info_en.msbin"
+        },
+        {
+          "path": [
+            11
+          ],
+          "sha256": "a841701afe7c10f3b2cdd11673e47e246537c5978cf132b20e51be3c7acdd498",
+          "rows": 92,
+          "size": 6016,
+          "standalone": null
+        }
+      ]
+    },
+    {
+      "file": "stage/adventure/adventure_common_en.arc",
+      "sha256": "f0000dee12668cebb2f8c646515e7db97e13a42a540eb0388dc7e0d9eee35987",
+      "raw_sha256": "18878b8d517ecb9b2f610857499e8a174f2667fdd1a66d3376fae9419d74c43c",
+      "raw_size": 3919552,
+      "banks": []
+    }
+  ]
+}

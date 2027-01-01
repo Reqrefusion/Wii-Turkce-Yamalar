@@ -1,0 +1,388 @@
+{
+ "labels": {
+  "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437": {
+   "member": "/arc/timg/tx_btn_00.tpl",
+   "translation": "Kapat",
+   "target_sha": "0872024df9cf414b0cadec9bd1fbce5d6f978fd2358fbf3a556e47e5e42670be",
+   "dimensions": [
+    136,
+    40
+   ],
+   "native_sha": "69ed38b5c32800a0f652acf61a7fdc77185cd1a5ab813d88283f6921e6827398",
+   "png": "home_0.png"
+  },
+  "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70": {
+   "member": "/arc/timg/tx_btn_L_00.tpl",
+   "translation": "Wii Menüsü",
+   "target_sha": "344d7b19403b60dc17003e92cef2ae379736fe721cf7b2fc32c0335943ed85fe",
+   "dimensions": [
+    240,
+    64
+   ],
+   "native_sha": "7d44b2e211aa7581280b955e4b577fb670bbbc802b9bdcbf2c0fac7b431030ba",
+   "png": "home_1.png"
+  },
+  "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c": {
+   "member": "/arc/timg/tx_btn_L_11.tpl",
+   "translation": "Sıfırla",
+   "target_sha": "8de529bacd0aaf06035211fa916e23c28883440f79b51ed9174b35beef18dcc0",
+   "dimensions": [
+    240,
+    64
+   ],
+   "native_sha": "81db3a285d05047648aea27ab45290fa665a0d8e8ec033fa2c23e4630cca3e93",
+   "png": "home_2.png"
+  },
+  "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86": {
+   "member": "/arc/timg/tx_cntrl_00.tpl",
+   "translation": "Wii Remote Ayarları",
+   "target_sha": "3436ee85ff30baeab427596bb4a2f1b30fcafa567ddf483720fdeb21d7a28848",
+   "dimensions": [
+    424,
+    32
+   ],
+   "native_sha": "da39b496945b9228024faea743fddae70e574c17475faaea4978e8a9841a1465",
+   "png": "home_3.png"
+  },
+  "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced": {
+   "member": "/arc/timg/tx_cntrl_01.tpl",
+   "translation": "Wii Remote Ayarlarını Kapat",
+   "target_sha": "37a3e84853de58a28d7da42e87e7afe5055d391c1f29d544502d653978414715",
+   "dimensions": [
+    424,
+    32
+   ],
+   "native_sha": "e6f64388eeae2b669e4bcb5622c0834698b169ffda6594a7eb129741d9a48a18",
+   "png": "home_4.png"
+  },
+  "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d": {
+   "member": "/arc/timg/tx_msgBtn_00.tpl",
+   "translation": "Evet",
+   "target_sha": "9031127ed829d033286c9f2d35ebe40baff2643a3968d2a56472f957d4ce6d94",
+   "dimensions": [
+    200,
+    32
+   ],
+   "native_sha": "d1dee8438fa05c7bcf452d6b4e287180c6954a25edbde86f4e7c38266e7e9490",
+   "png": "home_5.png"
+  },
+  "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff": {
+   "member": "/arc/timg/tx_msgBtn_01.tpl",
+   "translation": "Hayır",
+   "target_sha": "e60a1ccbf3191d45614187daeac6e57fc4991644d1cab97d0e7efc9065aacf05",
+   "dimensions": [
+    200,
+    32
+   ],
+   "native_sha": "77650c6c25c860818cb2f4f04c06aa29f66bd61b4d787a897226b1480a788956",
+   "png": "home_6.png"
+  },
+  "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42": {
+   "member": "/arc/timg/tx_optnBtn_10.tpl",
+   "translation": "Açık",
+   "target_sha": "feaaadfd46697161cce3c54796c307bde09bd63218eaa6b6a29914394d8405ac",
+   "dimensions": [
+    128,
+    64
+   ],
+   "native_sha": "6ef11c996b4108cd8a970459304083ea052840408ed6b2eb34da87b5f62d221f",
+   "png": "home_7.png"
+  },
+  "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11": {
+   "member": "/arc/timg/tx_optnBtn_11.tpl",
+   "translation": "Kapalı",
+   "target_sha": "7c10193644628cf863417e88905f0bf8521df8a43bc437d93629fb0ecbe6e300",
+   "dimensions": [
+    128,
+    64
+   ],
+   "native_sha": "24494da037cb5c399c2184e10cb6a16291d4cd0e6d0091b08fd06381e2b36294",
+   "png": "home_8.png"
+  },
+  "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e": {
+   "member": "/arc/timg/tx_optnBtn_20.tpl",
+   "translation": "Yeniden Bağlan",
+   "target_sha": "89a4dfc9b13e4b4e3b032bfac6b1fb2bb1ea2a17a5fa1c8e527e3ff8d5080fb3",
+   "dimensions": [
+    320,
+    64
+   ],
+   "native_sha": "43e3d9eea8c9543bb3846d9894539e2ae3c98c2ffc3f34ba9e35dbef0654bbec",
+   "png": "home_9.png"
+  },
+  "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504": {
+   "member": "/arc/timg/tx_optn_00.tpl",
+   "translation": "Ses",
+   "target_sha": "d1406fe0fe8f53c419e1a62703adb0cecb23b822ffaa5bfa56c064c14a05a023",
+   "dimensions": [
+    112,
+    64
+   ],
+   "native_sha": "db3801156241587783b8dc6b0079b4a4ba1b28a03864612b15bb0425edf7b75d",
+   "png": "home_10.png"
+  },
+  "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362": {
+   "member": "/arc/timg/tx_optn_10.tpl",
+   "translation": "Titreşim",
+   "target_sha": "d3fef5048b6c3a35097677832edfd52cf698c5c459238845d6e32b71cf76d2eb",
+   "dimensions": [
+    112,
+    64
+   ],
+   "native_sha": "4a1ca6f93cd61a8e6078ea751c966c998cb5b720ed27fa955beecc390632066e",
+   "png": "home_11.png"
+  },
+  "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f": {
+   "member": "/arc/timg/tx_optn_20.tpl",
+   "translation": "Bağlantı",
+   "target_sha": "bab3715fe81d58f149063275bfd3afb94c91d27d0c2b3afb90193a8da60bd302",
+   "dimensions": [
+    112,
+    64
+   ],
+   "native_sha": "e01dc387713c8bf67bf00db6ae9b8daefe2045f55f5d91865d71c7080a49d743",
+   "png": "home_12.png"
+  },
+  "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3": {
+   "member": "/arc/timg/tx_ttl_wrd_a.tpl",
+   "translation": "HOME Menüsü",
+   "target_sha": "3e1ed306072abea94bbbec5e0b0ed250c6ef53cd487996519d82b85605262b37",
+   "dimensions": [
+    368,
+    40
+   ],
+   "native_sha": "68d8e2cead923d614da7eb37ffbc02607d00ce873418de76fab5dfc43050c20a",
+   "png": "home_13.png"
+  }
+ },
+ "glyphs": {
+  "75": {
+   "gid": 108,
+   "metric": [
+    0,
+    18,
+    17
+   ],
+   "native_sha": "3cdeed672fa78a7fce1362fa4f8e2099d9be5623cc996b5913c66c836f5de27c",
+   "png": "glyph_004b.png",
+   "dimensions": [
+    29,
+    31
+   ]
+  },
+  "89": {
+   "gid": 109,
+   "metric": [
+    0,
+    18,
+    17
+   ],
+   "native_sha": "136c193c77ad7786622da57d9ed3450afc0a0da54a73eb97fec3c9b6af85a4bc",
+   "png": "glyph_0059.png",
+   "dimensions": [
+    29,
+    31
+   ]
+  },
+  "199": {
+   "gid": 110,
+   "metric": [
+    0,
+    19,
+    19
+   ],
+   "native_sha": "850fb09c33216edf0dedd7b2f824e966ffa85c1350b17a71de70e60e5a2d7551",
+   "png": "glyph_00c7.png",
+   "dimensions": [
+    29,
+    31
+   ]
+  },
+  "214": {
+   "gid": 111,
+   "metric": [
+    0,
+    20,
+    20
+   ],
+   "native_sha": "bc0b66522f072ac4c86ab5d12de218b8528a0632cbb23fe4896f55a9e8b34b5f",
+   "png": "glyph_00d6.png",
+   "dimensions": [
+    29,
+    31
+   ]
+  },
+  "220": {
+   "gid": 112,
+   "metric": [
+    0,
+    19,
+    19
+   ],
+   "native_sha": "e475d92e167b42ed856b5b0db378980890b35bfe1056e59a8f4d171c05b4d5db",
+   "png": "glyph_00dc.png",
+   "dimensions": [
+    29,
+    31
+   ]
+  },
+  "231": {
+   "gid": 113,
+   "metric": [
+    0,
+    13,
+    13
+   ],
+   "native_sha": "b3e9362036ef0ac0a8607dc723a9112d665226346417143d2f74ede6dbbcf67f",
+   "png": "glyph_00e7.png",
+   "dimensions": [
+    29,
+    31
+   ]
+  },
+  "246": {
+   "gid": 114,
+   "metric": [
+    0,
+    14,
+    14
+   ],
+   "native_sha": "d796d0fc37d3a549e32f14c8d4cd76a57bbaa796e504dc0453ecf2f75c9126b4",
+   "png": "glyph_00f6.png",
+   "dimensions": [
+    29,
+    31
+   ]
+  },
+  "286": {
+   "gid": 115,
+   "metric": [
+    0,
+    20,
+    20
+   ],
+   "native_sha": "382e8c55a13a284d1cc9c8e50fe40c5a84178e408dc34f2f66197bce63b5d964",
+   "png": "glyph_011e.png",
+   "dimensions": [
+    29,
+    31
+   ]
+  },
+  "287": {
+   "gid": 116,
+   "metric": [
+    0,
+    14,
+    14
+   ],
+   "native_sha": "1b8dbe016b9485fe0bca4cd0d0f0affc0d93df7682e74a0f22dcd3a85e6966a1",
+   "png": "glyph_011f.png",
+   "dimensions": [
+    29,
+    31
+   ]
+  },
+  "304": {
+   "gid": 117,
+   "metric": [
+    0,
+    7,
+    7
+   ],
+   "native_sha": "cc47e1f25cac3fd496703599ec2456b4cde54a1fedb46532d041750c98fbf48e",
+   "png": "glyph_0130.png",
+   "dimensions": [
+    29,
+    31
+   ]
+  },
+  "305": {
+   "gid": 118,
+   "metric": [
+    0,
+    7,
+    7
+   ],
+   "native_sha": "662c6584b8ba8d871f043b988ad7ea1aeb3933e1e6faebc845db8a4fb669ceb8",
+   "png": "glyph_0131.png",
+   "dimensions": [
+    29,
+    31
+   ]
+  },
+  "350": {
+   "gid": 119,
+   "metric": [
+    0,
+    17,
+    17
+   ],
+   "native_sha": "90b6d320831629b5871cbe09a5a60fe178960ae081f3116a650e6a89ecdba5a5",
+   "png": "glyph_015e.png",
+   "dimensions": [
+    29,
+    31
+   ]
+  },
+  "351": {
+   "gid": 120,
+   "metric": [
+    0,
+    13,
+    13
+   ],
+   "native_sha": "3204d2ac51c440ddda56b9591fd368eebd9b474615e985daae9dd19caf3f781c",
+   "png": "glyph_015f.png",
+   "dimensions": [
+    29,
+    31
+   ]
+  }
+ },
+ "strap": [
+  {
+   "source_sha": "9e3e28125f5433fb85ca8fb79a56183fecc52ed5c013dcbab34d767deea597ec",
+   "target_sha": "529dae37c8107d44ca98e7bcf2c90d1ec54d216235ee9ae2a0e3a2a6f6e00bd7",
+   "roi": [
+    90,
+    20,
+    425,
+    65
+   ],
+   "source_roi_sha": "2c346e9d914bfc9ee83b5bee7644e49e3ccd6e903150208b2ea0320f35afb155",
+   "native_sha": "e14f9cc965c534f34d2b7c2ea3dfbf8bd2a38e13f544fc34c1e86756d8c78edf",
+   "translation": "Hatırlatma:\nBilek kayışını gösterildiği gibi sıkıca takın.",
+   "png": "strap_cyan.png"
+  },
+  {
+   "source_sha": "9e3e28125f5433fb85ca8fb79a56183fecc52ed5c013dcbab34d767deea597ec",
+   "target_sha": "529dae37c8107d44ca98e7bcf2c90d1ec54d216235ee9ae2a0e3a2a6f6e00bd7",
+   "roi": [
+    258,
+    230,
+    444,
+    306
+   ],
+   "source_roi_sha": "8fc34ba02144159e69dd99342a69661874cd7afa7fccd482b62ade62b03dffab",
+   "native_sha": "5db5b5e589cc0ec7b6f09047bac986116eca96afae6e1e23685124aaebd4598d",
+   "translation": "Wii Remote'a bağlı bir\nkumanda kullanırken\nbilek kayışını bağlantı\nkancasından geçirin.",
+   "png": "strap_gray_red.png"
+  }
+ ],
+ "source_font_sha": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+ "target_font_sha": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+ "wpad": {
+  "source_sha": "b4afccd9bf0e05658303646aba349fcaf8bdd67f5ae1b575fe10753411b38366",
+  "target_sha": "4408e5b62eed1c8b309a4aa983588c5f84e6398c13cac38f7e4984fc597dd815",
+  "source_roi_sha": "3d03823b083cbc2ba8dc804457a6cd26658fae95975119e8a6b1354b5374be41",
+  "native_sha": "94a93b0647ab5b5b0ce56f7f0d758eadf887410ed6b5cac6191c404e5451a203",
+  "pixel_sha": "df98b41df36eec2455275d73a21042b63d9cd344518ce8ec367b9a834f7802ea",
+  "translation": "Nunchuk'u Wii Remote'a bağlayın.",
+  "roi": [
+   0,
+   284,
+   512,
+   308
+  ]
+ }
+}

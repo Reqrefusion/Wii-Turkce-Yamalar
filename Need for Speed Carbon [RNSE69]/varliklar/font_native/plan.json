@@ -1,0 +1,972 @@
+{
+  "format_version": 1,
+  "source_zdir_sha256": "58e4c9ade8ac84896e5937bbbeb9b43ce974804a28378a0337c48ef3302ca36a",
+  "debug_mip_source_sha256": "801f0f129424f13b7208d4ba9f3690364871406a12370d7864052af1384db90e",
+  "debug_mip_sizes": [
+    128,
+    64,
+    32,
+    16,
+    8
+  ],
+  "fonts": [
+    {
+      "name": "title",
+      "source_fnt_sha256": "eb45dde386d352f1a6db5c2043b44588f8d19522a52264d9d9a35aaf1ef9f8d4",
+      "source_atlas_sha256": "f3687857c7be0c037e22b322c366940b126451b11562ee1ca649c2c9b04c363c",
+      "source_record_sha256": "cdefa955ebd78805221bf8579874c1cbd3fc10fd517b9582150a7e0c383bbab2",
+      "source_kerning_tail_sha256": "58a243ce395bc67500e9c593bbf8964befd6c27debde3171846a99aa95d616f6",
+      "format": "RGB5A3",
+      "width": 512,
+      "height": 256,
+      "png": "title.png",
+      "cells": [
+        {
+          "rect": [
+            4,
+            148,
+            19,
+            28
+          ],
+          "strip_x": 0,
+          "source_roi_sha256": "f1210eec14bb56a9e168f5008abfec34fe5d8780fff0019ddc8fe00a364271e2",
+          "target_roi_sha256": "7d8939cd936c6aeb4417f3c73c928b78be9af955c07d30daa94d5feaaf79901a"
+        },
+        {
+          "rect": [
+            27,
+            148,
+            7,
+            28
+          ],
+          "strip_x": 19,
+          "source_roi_sha256": "063fdcd839971302fe0bf66969fac158c462365a3a4f09c98d67d83a5fd87c4e",
+          "target_roi_sha256": "291c6adb12f4d96c9b384885bd51c04823be1b34e86cf18362d4cad90e568bac"
+        },
+        {
+          "rect": [
+            38,
+            148,
+            19,
+            31
+          ],
+          "strip_x": 26,
+          "source_roi_sha256": "c1053bcd2a4d15b167faba1029fa79cd54c31160386625003e8711304bd0b8f9",
+          "target_roi_sha256": "4546014678315ce6bd4e32b2628bd39d5dc8139b2ccc4208135f06cbbb3e53eb"
+        }
+      ],
+      "new_records": [
+        {
+          "record": [
+            286,
+            19,
+            28,
+            4,
+            148,
+            0,
+            2,
+            2,
+            0,
+            0,
+            18
+          ],
+          "roi": 0,
+          "donors": [
+            [
+              71,
+              19,
+              23,
+              170,
+              49,
+              0,
+              2,
+              7,
+              0,
+              0,
+              18
+            ]
+          ]
+        },
+        {
+          "record": [
+            287,
+            19,
+            28,
+            4,
+            148,
+            0,
+            2,
+            2,
+            0,
+            0,
+            18
+          ],
+          "roi": 0,
+          "donors": [
+            [
+              71,
+              19,
+              23,
+              170,
+              49,
+              0,
+              2,
+              7,
+              0,
+              0,
+              18
+            ]
+          ]
+        },
+        {
+          "record": [
+            304,
+            7,
+            28,
+            27,
+            148,
+            0,
+            3,
+            2,
+            0,
+            0,
+            8
+          ],
+          "roi": 1,
+          "donors": [
+            [
+              73,
+              7,
+              23,
+              165,
+              25,
+              0,
+              3,
+              7,
+              0,
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "record": [
+            305,
+            7,
+            23,
+            165,
+            25,
+            0,
+            3,
+            7,
+            0,
+            0,
+            8
+          ],
+          "roi": null,
+          "donors": [
+            [
+              73,
+              7,
+              23,
+              165,
+              25,
+              0,
+              3,
+              7,
+              0,
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "record": [
+            350,
+            19,
+            31,
+            38,
+            148,
+            0,
+            2,
+            7,
+            0,
+            0,
+            18
+          ],
+          "roi": 2,
+          "donors": [
+            [
+              83,
+              19,
+              23,
+              354,
+              25,
+              0,
+              2,
+              7,
+              0,
+              0,
+              18
+            ],
+            [
+              199,
+              19,
+              31,
+              282,
+              108,
+              0,
+              2,
+              7,
+              0,
+              0,
+              18
+            ]
+          ]
+        },
+        {
+          "record": [
+            351,
+            19,
+            31,
+            38,
+            148,
+            0,
+            2,
+            7,
+            0,
+            0,
+            18
+          ],
+          "roi": 2,
+          "donors": [
+            [
+              83,
+              19,
+              23,
+              354,
+              25,
+              0,
+              2,
+              7,
+              0,
+              0,
+              18
+            ],
+            [
+              199,
+              19,
+              31,
+              282,
+              108,
+              0,
+              2,
+              7,
+              0,
+              0,
+              18
+            ]
+          ]
+        },
+        {
+          "record": [
+            231,
+            19,
+            31,
+            282,
+            108,
+            0,
+            2,
+            7,
+            0,
+            0,
+            18
+          ],
+          "roi": null,
+          "donors": [
+            [
+              199,
+              19,
+              31,
+              282,
+              108,
+              0,
+              2,
+              7,
+              0,
+              0,
+              18
+            ]
+          ]
+        },
+        {
+          "record": [
+            246,
+            19,
+            28,
+            41,
+            78,
+            0,
+            2,
+            2,
+            0,
+            0,
+            18
+          ],
+          "roi": null,
+          "donors": [
+            [
+              214,
+              19,
+              28,
+              41,
+              78,
+              0,
+              2,
+              2,
+              0,
+              0,
+              18
+            ]
+          ]
+        },
+        {
+          "record": [
+            252,
+            19,
+            28,
+            21,
+            78,
+            0,
+            2,
+            2,
+            0,
+            0,
+            18
+          ],
+          "roi": null,
+          "donors": [
+            [
+              220,
+              19,
+              28,
+              21,
+              78,
+              0,
+              2,
+              2,
+              0,
+              0,
+              18
+            ]
+          ]
+        }
+      ],
+      "baseline_fnt_sha256": "8725b573a6100c4d062877504dd365d9cf4b5fc6565c1ff903866dafcfedd4aa",
+      "baseline_atlas_sha256": "aca9f3e198526a565e39e37bfaf7114d2e2eeabd4afc212f6c331777f7bcef67"
+    },
+    {
+      "name": "body",
+      "source_fnt_sha256": "5b38e1549633e0886271cbe7bd6c805bbcc482694ffaf394e4a74373e37a03c4",
+      "source_atlas_sha256": "bd084525a95db51704c1dc7a3aceff4fb17a40ab99b236ac8a8ff926489dc4fb",
+      "source_record_sha256": "7d9b705d36d0857a3cdd4421c26a7b77731a78961afd173c9374e515b6454dbe",
+      "source_kerning_tail_sha256": "46ecd82b71fafb2697ab5b905d66ff0aa9a8fc6e70d9ce809ea3bc12e2c592ec",
+      "format": "RGB5A3",
+      "width": 256,
+      "height": 256,
+      "png": "body.png",
+      "cells": [
+        {
+          "rect": [
+            4,
+            168,
+            10,
+            20
+          ],
+          "strip_x": 0,
+          "source_roi_sha256": "4305389e69e5b1a60cc3ffec8d9c26d476a7a7a04fa85d2a75c3fee7a8cd4492",
+          "target_roi_sha256": "f48205397ef1fb15e0b0cae573f937ecffb7dbe9c28afaf3a7bc23a9a5be0864"
+        },
+        {
+          "rect": [
+            18,
+            168,
+            9,
+            20
+          ],
+          "strip_x": 10,
+          "source_roi_sha256": "997ae92359ae0256a7f233baa84093e1c474eab089359244a3e88f3bd17b707b",
+          "target_roi_sha256": "19fb634390b5e1d2beabf3be7d3c63bc6bf8943484b2f629a465e34ed8209caa"
+        },
+        {
+          "rect": [
+            31,
+            168,
+            3,
+            19
+          ],
+          "strip_x": 19,
+          "source_roi_sha256": "eaed15eff3ddb59e067015372e596c81102286eb61385572ac36124029b08c87",
+          "target_roi_sha256": "f90322535f3cbab1e8b2bc9521c38a304935b3059f6239cdb276b4960fe9fa19"
+        },
+        {
+          "rect": [
+            38,
+            168,
+            3,
+            11
+          ],
+          "strip_x": 22,
+          "source_roi_sha256": "d58eb6bef600e4f35c8b3494b16dbaffeebcec4a29a6ca7f86f845d66f19b176",
+          "target_roi_sha256": "87b9dc2308d6a738fe1cae7a5277afcd418c580c83593fdf89edc90e2b1f19eb"
+        },
+        {
+          "rect": [
+            45,
+            168,
+            10,
+            20
+          ],
+          "strip_x": 25,
+          "source_roi_sha256": "4305389e69e5b1a60cc3ffec8d9c26d476a7a7a04fa85d2a75c3fee7a8cd4492",
+          "target_roi_sha256": "73b255ff5cad7f22cc34e970733b3de80bf5bf2143ea281ce32796507fb7529a"
+        },
+        {
+          "rect": [
+            59,
+            168,
+            9,
+            17
+          ],
+          "strip_x": 35,
+          "source_roi_sha256": "ed6829da11514fbefea0cfd5cfabb27883baf1d4889db1b0f974a440bcb40584",
+          "target_roi_sha256": "3f408d89e725cb1ea6ae0e740944d407236969d1314cced7da8e93730c8756af"
+        }
+      ],
+      "new_records": [
+        {
+          "record": [
+            286,
+            10,
+            20,
+            4,
+            168,
+            0,
+            1,
+            -4,
+            0,
+            0,
+            10
+          ],
+          "roi": 0,
+          "donors": [
+            [
+              71,
+              10,
+              16,
+              191,
+              45,
+              0,
+              1,
+              0,
+              3,
+              13,
+              10
+            ]
+          ]
+        },
+        {
+          "record": [
+            287,
+            9,
+            20,
+            18,
+            168,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            9
+          ],
+          "roi": 1,
+          "donors": [
+            [
+              103,
+              9,
+              16,
+              106,
+              62,
+              0,
+              1,
+              3,
+              3,
+              57,
+              9
+            ]
+          ]
+        },
+        {
+          "record": [
+            304,
+            3,
+            19,
+            31,
+            168,
+            0,
+            2,
+            -4,
+            0,
+            0,
+            5
+          ],
+          "roi": 2,
+          "donors": [
+            [
+              73,
+              3,
+              15,
+              33,
+              45,
+              0,
+              2,
+              0,
+              3,
+              16,
+              5
+            ]
+          ]
+        },
+        {
+          "record": [
+            305,
+            3,
+            11,
+            38,
+            168,
+            0,
+            2,
+            4,
+            0,
+            0,
+            5
+          ],
+          "roi": 3,
+          "donors": [
+            [
+              105,
+              3,
+              15,
+              209,
+              29,
+              0,
+              2,
+              0,
+              6,
+              62,
+              5
+            ]
+          ]
+        },
+        {
+          "record": [
+            350,
+            10,
+            20,
+            45,
+            168,
+            0,
+            1,
+            0,
+            0,
+            0,
+            10
+          ],
+          "roi": 4,
+          "donors": [
+            [
+              83,
+              10,
+              16,
+              183,
+              62,
+              0,
+              1,
+              0,
+              1,
+              30,
+              10
+            ],
+            [
+              199,
+              10,
+              20,
+              241,
+              117,
+              0,
+              1,
+              0,
+              0,
+              0,
+              11
+            ]
+          ]
+        },
+        {
+          "record": [
+            351,
+            9,
+            17,
+            59,
+            168,
+            0,
+            0,
+            3,
+            0,
+            0,
+            8
+          ],
+          "roi": 5,
+          "donors": [
+            [
+              115,
+              8,
+              13,
+              128,
+              13,
+              0,
+              1,
+              3,
+              0,
+              0,
+              8
+            ],
+            [
+              231,
+              9,
+              17,
+              21,
+              97,
+              0,
+              1,
+              3,
+              0,
+              0,
+              8
+            ]
+          ]
+        }
+      ],
+      "baseline_fnt_sha256": "7c9808ed4d69a862fcf00d25f8940dabbe35df1b91c36677e18e675d01669093",
+      "baseline_atlas_sha256": "ab518b2c781cd0d4cece0fa2e9d72646f45a4b6e7313b6e4704d28ea60164bb4"
+    },
+    {
+      "name": "debug",
+      "source_fnt_sha256": "ec62971f0741453eea1275511f6ea8d9e2d22d9255dae3d42cab04ccc2fe44e5",
+      "source_atlas_sha256": "058edf5a5fd7a843992566b2e7f261e2edfffeb7ab128494050bd8717fda4ceb",
+      "source_record_sha256": "37b80f91c9a613444ff689146b77705559f446a0a82ace51c9d833dc59bc5400",
+      "source_kerning_tail_sha256": "5f885bf92c6b5ad7280f1f5ce565ecee6bdc1a744b54d35e0a3ffc3795fa4286",
+      "format": "RGBA8",
+      "width": 256,
+      "height": 256,
+      "png": "debug.png",
+      "cells": [
+        {
+          "rect": [
+            4,
+            168,
+            14,
+            19
+          ],
+          "strip_x": 0,
+          "source_roi_sha256": "56d217499658fc0f634effdf6dc14158c5a0a0648e84e53521f097f9d34c56e9",
+          "target_roi_sha256": "59ef42c9b81d5915a2a80af07f128558c038df3d2bcbce3cdebe5d616b2744d4"
+        },
+        {
+          "rect": [
+            22,
+            168,
+            12,
+            19
+          ],
+          "strip_x": 14,
+          "source_roi_sha256": "74fd8c9ef563bded48b058b5810ce4cca95cddc8a210fac82e62fbd7ca7b52b2",
+          "target_roi_sha256": "f8da1c4d865429fa29bebd3e8f1cdb67926ebf199aba1ee09119fc8022b0d714"
+        },
+        {
+          "rect": [
+            38,
+            168,
+            6,
+            17
+          ],
+          "strip_x": 26,
+          "source_roi_sha256": "0c9522e6d3ed431128b0cbcf6442b3adb77201e6d378449b0edd3530a6e0a5a0",
+          "target_roi_sha256": "448ae8df848a455e2092f95f50a76aa458e48782c9147587707afcf4289857e2"
+        },
+        {
+          "rect": [
+            48,
+            168,
+            6,
+            12
+          ],
+          "strip_x": 32,
+          "source_roi_sha256": "37f1e3d1ddc85d8403915b69a592e7c96dbdae137cd7ff8f4cd63d605380a702",
+          "target_roi_sha256": "70d5584276250eb90367572793f2005ca9bb0887c64d7501c063a77966720912"
+        },
+        {
+          "rect": [
+            58,
+            168,
+            14,
+            18
+          ],
+          "strip_x": 38,
+          "source_roi_sha256": "03e4e746457a5a8bbf93e7917c3819e73d58277ee0aea825a953aaac4d0103d2",
+          "target_roi_sha256": "458a654085d607263ad9bd99ba313b74587db65d306db093712765298aafd58c"
+        },
+        {
+          "rect": [
+            76,
+            168,
+            11,
+            15
+          ],
+          "strip_x": 52,
+          "source_roi_sha256": "b9fd68e3e584c58a162234aa5972b91ec62a2832e4881e89f7b7602b01140e62",
+          "target_roi_sha256": "866b6506b4cf4ffd2d2fe41402852285197beecd005655f6a742c92022c3e9d0"
+        }
+      ],
+      "new_records": [
+        {
+          "record": [
+            286,
+            14,
+            19,
+            4,
+            168,
+            0,
+            1,
+            -1,
+            0,
+            0,
+            13
+          ],
+          "roi": 0,
+          "donors": [
+            [
+              71,
+              14,
+              15,
+              44,
+              70,
+              0,
+              1,
+              3,
+              0,
+              0,
+              13
+            ]
+          ]
+        },
+        {
+          "record": [
+            287,
+            12,
+            19,
+            22,
+            168,
+            0,
+            1,
+            2,
+            0,
+            0,
+            10
+          ],
+          "roi": 1,
+          "donors": [
+            [
+              103,
+              12,
+              15,
+              97,
+              70,
+              0,
+              1,
+              6,
+              0,
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "record": [
+            304,
+            6,
+            17,
+            38,
+            168,
+            0,
+            1,
+            0,
+            0,
+            0,
+            5
+          ],
+          "roi": 2,
+          "donors": [
+            [
+              73,
+              6,
+              14,
+              235,
+              39,
+              0,
+              1,
+              3,
+              0,
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "record": [
+            305,
+            6,
+            12,
+            48,
+            168,
+            0,
+            1,
+            5,
+            0,
+            0,
+            5
+          ],
+          "roi": 3,
+          "donors": [
+            [
+              105,
+              6,
+              14,
+              117,
+              39,
+              0,
+              1,
+              3,
+              0,
+              0,
+              5
+            ],
+            [
+              73,
+              6,
+              14,
+              235,
+              39,
+              0,
+              1,
+              3,
+              0,
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "record": [
+            350,
+            14,
+            18,
+            58,
+            168,
+            0,
+            0,
+            3,
+            0,
+            0,
+            11
+          ],
+          "roi": 4,
+          "donors": [
+            [
+              83,
+              13,
+              15,
+              140,
+              86,
+              0,
+              1,
+              3,
+              0,
+              0,
+              11
+            ],
+            [
+              199,
+              14,
+              18,
+              131,
+              120,
+              0,
+              1,
+              3,
+              0,
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "record": [
+            351,
+            11,
+            15,
+            76,
+            168,
+            0,
+            1,
+            6,
+            0,
+            0,
+            9
+          ],
+          "roi": 5,
+          "donors": [
+            [
+              115,
+              11,
+              12,
+              192,
+              11,
+              0,
+              1,
+              6,
+              0,
+              0,
+              9
+            ],
+            [
+              231,
+              11,
+              15,
+              154,
+              86,
+              0,
+              1,
+              6,
+              0,
+              0,
+              9
+            ]
+          ]
+        }
+      ],
+      "baseline_fnt_sha256": "685e3aa73e059421e3dbdf8253b46f03e64b05a17b9e7830fde09ac10284f864",
+      "baseline_atlas_sha256": "6e732791f57c94ca25762fa735fde0c1f8966aa68b227e11828fb1ba7a96e2d6"
+    }
+  ]
+}

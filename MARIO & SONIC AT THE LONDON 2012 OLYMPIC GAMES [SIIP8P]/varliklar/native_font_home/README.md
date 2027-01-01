@@ -1,0 +1,1 @@
+Gerçek ana RFNT ve HOME RFNT native intensity/alpha glif hücreleri ve 14 HOME I4 text-only maskesi. Kaynak CPK native üye SHA, GID/metric/ROI/donor. SIIP8P_FONT_MODE=generated eski render; font_home_work.py --capture mevcut doğrulanmış çıktıları kaydeder. Önceki SurfRide ve donor NPZ verileri korunur.

@@ -1,0 +1,1867 @@
+{
+ "motionplus": {
+  "wbf1_mp.brfnt": {
+   "source_sha": "e61dc0573bb1fc42ae8809f018abd00eaddbad2ac469415d6ba0c7ebab44a0c0",
+   "target_sha": "b167a3e77a632a004d79dca5b23e235c1f0b39a9df3cf0a69266e2a1a63fd68f",
+   "dimensions": [
+    26,
+    29
+   ],
+   "source_atlas_sha": "2c5a354a94a170cfa5235a3606185c60d81fb76903916a5a062f3f9ad2620d51",
+   "target_atlas_sha": "40bdd27c64510e67ed2cf0a587c9207f844aeb498615fbe7a39932c4d015f5aa",
+   "prefix": "52464e54feff0104000082ac0010000746494e460000002001260000001e1e0100000038000080680000814c26201f0054474c50000080301a1d171c000010000008000000090001010000200000006000000000000000000000000000000000",
+   "suffix": "43574448000000e400000045000000000e000e03040a03040a01111404040c001515031015011315021317020f12011317030409011214020f1203151b031117011417031014021215021117001a1c011011020f12010f11010f13010f1200090a010f13020e13020408020e1002040802151a020e13011013020f1202090b010e10010a0b020e1300101000171700100f03090e020c10030810020c10030a10010e10010a0c011114001212001414001010000d0d010e1003040a001a1a010f13011317020408030409010e10011114010f11011315011013011417020e130211170000434d4150000000b0002c007800010000000081fc0001ffff0002ffffffffffffffff0003ffffffffffffffffffffffff0004ffffffffffffffffffffffff0005000600070008ffff0009000affff000bffff000c000d000e000f00100011ffff0012ffffffff0013ffff0014ffffffffffffffffffffffffffffffffffff00150016001700180019001a001b001c001dffff001e001f0020002100220023ffff002400250026002700280029002a0000434d41500000001c0000ffff00020000000082180001002000000000434d415000000054002fe042000200000000826c000f002f002b0030002c0031002d0039002e003f002f00450030004a00310053003200540033005600340059003500790036007a003720190038e04200390000434d41500000004800c7015f0002000000000000000c00c7004100d6004300dc004500e7004000f6004200fc0044011e003b011f003a0130003d0131003c015e003f015f003e0000",
+   "atlas_size": 32768,
+   "glyphs": [
+    {
+     "gid": 43,
+     "metric": [
+      3,
+      9,
+      14
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "379e1546f3ddc89cba697793a294111cffca6f72a11a9acc5fca07af1e7a137c",
+     "png": "wbf1_mp.brfnt_002f.png",
+     "roi": [
+      4,
+      190,
+      1
+     ],
+     "code": 47,
+     "source_donor": {
+      "file": "en/wbf2_mp.brfnt",
+      "sha": "9c1c67ed447a24562144ca7313dabfe436ff331faefce04ac0c5d7a85b391b2e",
+      "code": 47,
+      "gid": 3,
+      "metric": [
+       3,
+       10,
+       16
+      ]
+     }
+    },
+    {
+     "gid": 44,
+     "metric": [
+      2,
+      12,
+      16
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "c91d51858c9cd58ae9597184a3d9b7e8ffa328e9d3c8a69e9f07ef7aab12e2bd",
+     "png": "wbf1_mp.brfnt_0030.png",
+     "roi": [
+      4,
+      217,
+      1
+     ],
+     "code": 48,
+     "source_donor": {
+      "file": "en/wbf2_mp.brfnt",
+      "sha": "9c1c67ed447a24562144ca7313dabfe436ff331faefce04ac0c5d7a85b391b2e",
+      "code": 48,
+      "gid": 4,
+      "metric": [
+       2,
+       14,
+       18
+      ]
+     }
+    },
+    {
+     "gid": 45,
+     "metric": [
+      3,
+      8,
+      16
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "2a4eb643d1fdc30ff81aa2712b662ff5a5cc8f3e48b7f2027a1534bd1af09617",
+     "png": "wbf1_mp.brfnt_0031.png",
+     "roi": [
+      5,
+      1,
+      1
+     ],
+     "code": 49,
+     "source_donor": {
+      "file": "en/wbf2_mp.brfnt",
+      "sha": "9c1c67ed447a24562144ca7313dabfe436ff331faefce04ac0c5d7a85b391b2e",
+      "code": 49,
+      "gid": 5,
+      "metric": [
+       4,
+       9,
+       18
+      ]
+     }
+    },
+    {
+     "gid": 46,
+     "metric": [
+      2,
+      12,
+      16
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "326b96a9510557ff72a7e23bf1fa7c3d7091a84a18458b5790ede4cbb138a9b1",
+     "png": "wbf1_mp.brfnt_0039.png",
+     "roi": [
+      5,
+      28,
+      1
+     ],
+     "code": 57,
+     "source_donor": {
+      "file": "en/wbf2_mp.brfnt",
+      "sha": "9c1c67ed447a24562144ca7313dabfe436ff331faefce04ac0c5d7a85b391b2e",
+      "code": 57,
+      "gid": 7,
+      "metric": [
+       2,
+       14,
+       18
+      ]
+     }
+    },
+    {
+     "gid": 47,
+     "metric": [
+      3,
+      10,
+      16
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "945dfa8fc4896fb46a22d2dd0efb76dcacab7c2e7a2b7390f183258710dd7c62",
+     "png": "wbf1_mp.brfnt_003f.png",
+     "roi": [
+      5,
+      55,
+      1
+     ],
+     "code": 63,
+     "source_donor": {
+      "file": "en/wbf2_mp.brfnt",
+      "sha": "9c1c67ed447a24562144ca7313dabfe436ff331faefce04ac0c5d7a85b391b2e",
+      "code": 63,
+      "gid": 8,
+      "metric": [
+       3,
+       12,
+       18
+      ]
+     }
+    },
+    {
+     "gid": 48,
+     "metric": [
+      1,
+      14,
+      16
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "b2b969ee91ff4ed2d15d9a05e5c691d395b2621cda6c1b0ceab17d6db08dd871",
+     "png": "wbf1_mp.brfnt_0045.png",
+     "roi": [
+      5,
+      82,
+      1
+     ],
+     "code": 69,
+     "source_donor": {
+      "file": "en/wbf2_mp.brfnt",
+      "sha": "9c1c67ed447a24562144ca7313dabfe436ff331faefce04ac0c5d7a85b391b2e",
+      "code": 69,
+      "gid": 13,
+      "metric": [
+       1,
+       16,
+       18
+      ]
+     }
+    },
+    {
+     "gid": 49,
+     "metric": [
+      1,
+      10,
+      12
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "a7071f6de1e77c262261e70393b572aec70942b9da8d868925938518a7fac80e",
+     "png": "wbf1_mp.brfnt_004a.png",
+     "roi": [
+      5,
+      109,
+      1
+     ],
+     "code": 74,
+     "source_donor": {
+      "file": "en/wbf2_mp.brfnt",
+      "sha": "9c1c67ed447a24562144ca7313dabfe436ff331faefce04ac0c5d7a85b391b2e",
+      "code": 74,
+      "gid": 14,
+      "metric": [
+       1,
+       11,
+       14
+      ]
+     }
+    },
+    {
+     "gid": 50,
+     "metric": [
+      1,
+      17,
+      20
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "8d89388260a0c0fe50e236c26a7f5aaec240614c934bb701c4a8adeac0d9d83e",
+     "png": "wbf1_mp.brfnt_0053.png",
+     "roi": [
+      5,
+      136,
+      1
+     ],
+     "code": 83,
+     "source_donor": {
+      "file": "ge/wbf1_mp.brfnt",
+      "sha": "4e35bd6e05aed82a28cf98b3802ecb98f0f07edef2f50782deca7511c0c8de53",
+      "code": 83,
+      "gid": 16,
+      "metric": [
+       1,
+       17,
+       20
+      ]
+     }
+    },
+    {
+     "gid": 51,
+     "metric": [
+      0,
+      18,
+      18
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "c58071329307d1204b5f217ec439c1f6728a2a00c2d60a0b7ed9a0e469efb02b",
+     "png": "wbf1_mp.brfnt_0054.png",
+     "roi": [
+      5,
+      163,
+      1
+     ],
+     "code": 84,
+     "source_donor": {
+      "file": "it/wbf1_mp.brfnt",
+      "sha": "74f377da1a14e52aed48df9838da2413884d50f147e9025260a37e9c9b0a7c22",
+      "code": 84,
+      "gid": 16,
+      "metric": [
+       0,
+       18,
+       18
+      ]
+     }
+    },
+    {
+     "gid": 52,
+     "metric": [
+      0,
+      20,
+      20
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "67199150049ec3c1cc12a0cd293d6d90f1b6bec294587b2990e9487b390221ef",
+     "png": "wbf1_mp.brfnt_0056.png",
+     "roi": [
+      5,
+      190,
+      1
+     ],
+     "code": 86,
+     "source_donor": {
+      "file": "nl/wbf1_mp.brfnt",
+      "sha": "dd60b468baf59f46ea8039a0d865a69fd5d24054560063637cd2e1fdca8ba4b1",
+      "code": 86,
+      "gid": 13,
+      "metric": [
+       0,
+       20,
+       20
+      ]
+     }
+    },
+    {
+     "gid": 53,
+     "metric": [
+      0,
+      16,
+      16
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "a983d93336fd1bed2fe77315712e5acdd1c604f61f1ff70125939a49a9a71d30",
+     "png": "wbf1_mp.brfnt_0059.png",
+     "roi": [
+      5,
+      217,
+      1
+     ],
+     "code": 89,
+     "source_donor": {
+      "file": "en/wbf2_mp.brfnt",
+      "sha": "9c1c67ed447a24562144ca7313dabfe436ff331faefce04ac0c5d7a85b391b2e",
+      "code": 89,
+      "gid": 21,
+      "metric": [
+       0,
+       18,
+       18
+      ]
+     }
+    },
+    {
+     "gid": 54,
+     "metric": [
+      0,
+      13,
+      13
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "b5dbc9575009e03b5da4972d1973bda4c455c8b379824b1651e0d7fb901fd35d",
+     "png": "wbf1_mp.brfnt_0079.png",
+     "roi": [
+      6,
+      1,
+      1
+     ],
+     "code": 121,
+     "source_donor": {
+      "file": "en/wbf2_mp.brfnt",
+      "sha": "9c1c67ed447a24562144ca7313dabfe436ff331faefce04ac0c5d7a85b391b2e",
+      "code": 121,
+      "gid": 43,
+      "metric": [
+       0,
+       15,
+       15
+      ]
+     }
+    },
+    {
+     "gid": 55,
+     "metric": [
+      1,
+      14,
+      16
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "ed1d9d87762ac641519efe3dcf762a4f3291d48eb9518ce15f608944b94b3020",
+     "png": "wbf1_mp.brfnt_007a.png",
+     "roi": [
+      6,
+      28,
+      1
+     ],
+     "code": 122,
+     "source_donor": {
+      "file": "fr/wbf1_mp.brfnt",
+      "sha": "56d65790d5b3b64131e150824d6e70082b00864483d4597efc9f886bcc70eb97",
+      "code": 122,
+      "gid": 36,
+      "metric": [
+       1,
+       14,
+       16
+      ]
+     }
+    },
+    {
+     "gid": 56,
+     "metric": [
+      3,
+      4,
+      10
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "2ea7238acf5df25d0494271d575a0ad852c07e4f9777cfa715db3f6e8d2a1725",
+     "png": "wbf1_mp.brfnt_2019.png",
+     "roi": [
+      6,
+      55,
+      1
+     ],
+     "code": 8217,
+     "source_donor": {
+      "file": "fr/wbf1_mp.brfnt",
+      "sha": "56d65790d5b3b64131e150824d6e70082b00864483d4597efc9f886bcc70eb97",
+      "code": 39,
+      "gid": 1,
+      "metric": [
+       3,
+       4,
+       10
+      ]
+     }
+    },
+    {
+     "gid": 57,
+     "metric": [
+      0,
+      26,
+      26
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "3ed907154d51b87e725e3b6897f41d3a073433ad501f02a2458a5f9e752def8f",
+     "png": "wbf1_mp.brfnt_e042.png",
+     "roi": [
+      6,
+      82,
+      1
+     ],
+     "code": 57410,
+     "source_donor": {
+      "file": "en/wbf2_mp.brfnt",
+      "sha": "9c1c67ed447a24562144ca7313dabfe436ff331faefce04ac0c5d7a85b391b2e",
+      "code": 57410,
+      "gid": 44,
+      "metric": [
+       0,
+       30,
+       30
+      ]
+     }
+    },
+    {
+     "gid": 65,
+     "metric": [
+      1,
+      19,
+      21
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "439926028f32fc30e9f0c50aa9ca310413b76cd2720cd9baf47175f26a420db0",
+     "png": "wbf1_mp.brfnt_00c7.png",
+     "roi": [
+      7,
+      55,
+      1
+     ],
+     "code": 199
+    },
+    {
+     "gid": 67,
+     "metric": [
+      1,
+      20,
+      23
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "fd09bddebd719626f766b515a9333e29cefe0d0c5c1cca4ef67faa3d50a3ddd2",
+     "png": "wbf1_mp.brfnt_00d6.png",
+     "roi": [
+      7,
+      109,
+      1
+     ],
+     "code": 214
+    },
+    {
+     "gid": 69,
+     "metric": [
+      2,
+      17,
+      23
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "0061e0f34750d3bd45254819df73d3380fe0e39a12218450ef487b53c8b58914",
+     "png": "wbf1_mp.brfnt_00dc.png",
+     "roi": [
+      7,
+      163,
+      1
+     ],
+     "code": 220
+    },
+    {
+     "gid": 64,
+     "metric": [
+      1,
+      15,
+      17
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "ba1bed8e061602edf6368d6481906528ef66d18ab2a30bcee0403b58b2472669",
+     "png": "wbf1_mp.brfnt_00e7.png",
+     "roi": [
+      7,
+      28,
+      1
+     ],
+     "code": 231
+    },
+    {
+     "gid": 66,
+     "metric": [
+      1,
+      16,
+      19
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "b55ff65543b5ca6b6478aa521dec5063b1999b35fadf2fcf3da5e105b37efa0f",
+     "png": "wbf1_mp.brfnt_00f6.png",
+     "roi": [
+      7,
+      82,
+      1
+     ],
+     "code": 246
+    },
+    {
+     "gid": 68,
+     "metric": [
+      2,
+      14,
+      19
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "50336ce0ed8b6fc6c2745f39f8b3d4d908bd1d34811119ec5fe56b3f65ecddc1",
+     "png": "wbf1_mp.brfnt_00fc.png",
+     "roi": [
+      7,
+      136,
+      1
+     ],
+     "code": 252
+    },
+    {
+     "gid": 59,
+     "metric": [
+      1,
+      19,
+      23
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "a68c753932664da4382a2612ef90105966a952b819930f45a6d33f0357414c96",
+     "png": "wbf1_mp.brfnt_011e.png",
+     "roi": [
+      6,
+      136,
+      1
+     ],
+     "code": 286
+    },
+    {
+     "gid": 58,
+     "metric": [
+      1,
+      15,
+      19
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "5c5a3292a8892d5b6d0da1cf7a2c79f65fc485bd30ada12cfe70e6c2658650f9",
+     "png": "wbf1_mp.brfnt_011f.png",
+     "roi": [
+      6,
+      109,
+      1
+     ],
+     "code": 287
+    },
+    {
+     "gid": 61,
+     "metric": [
+      3,
+      4,
+      9
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "a3b9108fa2c99a5fb829949561690f9178cc6ec22e72da38cd3cee1f700e0362",
+     "png": "wbf1_mp.brfnt_0130.png",
+     "roi": [
+      6,
+      190,
+      1
+     ],
+     "code": 304
+    },
+    {
+     "gid": 60,
+     "metric": [
+      2,
+      4,
+      8
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "f3fa871bfb0c7f5891c9a3966e4cddeb9ef052e0af5492742e7ec9e5a7f646fe",
+     "png": "wbf1_mp.brfnt_0131.png",
+     "roi": [
+      6,
+      163,
+      1
+     ],
+     "code": 305
+    },
+    {
+     "gid": 63,
+     "metric": [
+      1,
+      17,
+      20
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "a0a63132ac26e77e3d2d6e0601855957c9e662844767e0e4f81645fba8c2495c",
+     "png": "wbf1_mp.brfnt_015e.png",
+     "roi": [
+      7,
+      1,
+      1
+     ],
+     "code": 350
+    },
+    {
+     "gid": 62,
+     "metric": [
+      1,
+      14,
+      16
+     ],
+     "dimensions": [
+      26,
+      29
+     ],
+     "native_sha": "55dd463252519a842c05e58cbe7aba0aa841ba6960df06d3bd00e19770099099",
+     "png": "wbf1_mp.brfnt_015f.png",
+     "roi": [
+      6,
+      217,
+      1
+     ],
+     "code": 351
+    }
+   ]
+  },
+  "wbf2_mp.brfnt": {
+   "source_sha": "9c1c67ed447a24562144ca7313dabfe436ff331faefce04ac0c5d7a85b391b2e",
+   "target_sha": "bec9c0ac7419899715da2b04cab23bf191f86768f0800ac429159a5ccd400846",
+   "dimensions": [
+    30,
+    32
+   ],
+   "source_atlas_sha": "26c45b3971161b2cc55688abd467ce65a2f18486a49fce47ac08a1410e356666",
+   "target_atlas_sha": "68fe002303a6220e6c57d895138ef72c8da084122d80330df36afe0d2b2d9f9e",
+   "prefix": "52464e54feff01040000a2a00010000746494e460000002001250000001f1f01000000380000a0680000a14825221d0054474c500000a0301e201a1e00002000000500000001000f002002000000006000000000000000000000000000000000",
+   "suffix": "43574448000000e000000044000000000c000c03050b030309030a10020e12040912020d12020e12030c12011517011013011115011316011012010b0e01191b011417011013011314011113001c1c001212010d0f010d10010c0e010d10010c0f01090a010d0f010f11010709010f0f010709011517010f11010d10010e10010a0c020a0d00090a010f11000e0e001515000f0f001e1e05050e010f1101141601080a011315011012011417020e12011416001515010c0e04020a010d0f01141601070901080a020a0d020e12010c0e011115010d10011417010f1101141600434d4150000000ac002e0079000100000000a1f40002000300040005ffff0006ffffffffffffffffffff0007ffffffffffffffffffff0008ffff0009000a000b000c000dffffffffffffffff000effffffff000fffff00100011ffff0012ffff0013ffffffff0014ffff0015ffffffffffffffffffffffffffff0016001700180019001a001b001c001d001effff001f00200021002200230024ffff00250026002700280029002affff002b434d4150000000240000ffff000200000000a218000300200000002c0001e042002c0000434d415000000048003a2019000200000000a260000c003a002d0046002e0047002f00490030004b0031004c0032004e0033005300340055003500560036007a0037201900380000434d41500000004800c7015f0002000000000000000c00c7004000d6004200dc004400e7003f00f6004100fc0043011e003a011f00390130003c0131003b015e003e015f003d0000",
+   "atlas_size": 40960,
+   "glyphs": [
+    {
+     "gid": 45,
+     "metric": [
+      5,
+      5,
+      14
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "0399521fd50af3d0f3e2f52ab280a711d4a9a8bb0e182ef510bb0dac0088ce6d",
+     "png": "wbf2_mp.brfnt_003a.png",
+     "roi": [
+      3,
+      1,
+      1
+     ],
+     "code": 58,
+     "source_donor": {
+      "file": "en/wbf1_mp.brfnt",
+      "sha": "e61dc0573bb1fc42ae8809f018abd00eaddbad2ac469415d6ba0c7ebab44a0c0",
+      "code": 58,
+      "gid": 4,
+      "metric": [
+       4,
+       4,
+       12
+      ]
+     }
+    },
+    {
+     "gid": 46,
+     "metric": [
+      1,
+      15,
+      17
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "143c9a84881e02db8b0231e7d9b4959b899a0623ed38443249ffa15daaf94aa8",
+     "png": "wbf2_mp.brfnt_0046.png",
+     "roi": [
+      3,
+      1,
+      34
+     ],
+     "code": 70,
+     "source_donor": {
+      "file": "ge/wbf2_mp.brfnt",
+      "sha": "58dc62c8433c69c7fedc459e3522e8396107274441bf69312da8ace1ae5cb124",
+      "code": 70,
+      "gid": 14,
+      "metric": [
+       1,
+       15,
+       17
+      ]
+     }
+    },
+    {
+     "gid": 47,
+     "metric": [
+      1,
+      20,
+      22
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "2815fd9c82892a00fa88e930604cdf2e9b71d41b09d72e39145046d66b1e58fd",
+     "png": "wbf2_mp.brfnt_0047.png",
+     "roi": [
+      3,
+      1,
+      67
+     ],
+     "code": 71,
+     "source_donor": {
+      "file": "it/wbf2_mp.brfnt",
+      "sha": "3b9daee79dd9233182094ebdf2b29a6b650f519a93d11de1a94e158eac408b15",
+      "code": 71,
+      "gid": 10,
+      "metric": [
+       1,
+       20,
+       22
+      ]
+     }
+    },
+    {
+     "gid": 48,
+     "metric": [
+      1,
+      8,
+      10
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "bff5579c3afac2272d1b41f5e57d3589369eace6802bd2ac3e1aa00bfb82144e",
+     "png": "wbf2_mp.brfnt_0049.png",
+     "roi": [
+      3,
+      1,
+      100
+     ],
+     "code": 73,
+     "source_donor": {
+      "file": "fr/wbf2_mp.brfnt",
+      "sha": "99ed5ae33e3d266d51d5e99c030a60e0a866bb24d2b12c906b349ab1a04b0897",
+      "code": 73,
+      "gid": 13,
+      "metric": [
+       1,
+       8,
+       10
+      ]
+     }
+    },
+    {
+     "gid": 49,
+     "metric": [
+      1,
+      19,
+      21
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "02c48abef664f40e15333e35a912562818646dbff59097d04f6255bebbfc7ada",
+     "png": "wbf2_mp.brfnt_004b.png",
+     "roi": [
+      3,
+      1,
+      133
+     ],
+     "code": 75,
+     "source_donor": {
+      "file": "ge/wbf2_mp.brfnt",
+      "sha": "58dc62c8433c69c7fedc459e3522e8396107274441bf69312da8ace1ae5cb124",
+      "code": 75,
+      "gid": 16,
+      "metric": [
+       1,
+       19,
+       21
+      ]
+     }
+    },
+    {
+     "gid": 50,
+     "metric": [
+      1,
+      16,
+      18
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "8fd6f4071452fd52890257eb18cd5206a5431fdc3c32b4eaca107c3cee247a18",
+     "png": "wbf2_mp.brfnt_004c.png",
+     "roi": [
+      3,
+      1,
+      166
+     ],
+     "code": 76,
+     "source_donor": {
+      "file": "fr/wbf2_mp.brfnt",
+      "sha": "99ed5ae33e3d266d51d5e99c030a60e0a866bb24d2b12c906b349ab1a04b0897",
+      "code": 76,
+      "gid": 15,
+      "metric": [
+       1,
+       16,
+       18
+      ]
+     }
+    },
+    {
+     "gid": 51,
+     "metric": [
+      1,
+      20,
+      23
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "89e7eb075dafbb949f07ba16adb3d65925d9e24afa7446a29526bd45c6d1d800",
+     "png": "wbf2_mp.brfnt_004e.png",
+     "roi": [
+      3,
+      1,
+      199
+     ],
+     "code": 78,
+     "source_donor": {
+      "file": "fr/wbf2_mp.brfnt",
+      "sha": "99ed5ae33e3d266d51d5e99c030a60e0a866bb24d2b12c906b349ab1a04b0897",
+      "code": 78,
+      "gid": 17,
+      "metric": [
+       1,
+       20,
+       23
+      ]
+     }
+    },
+    {
+     "gid": 52,
+     "metric": [
+      2,
+      14,
+      18
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "18bad3b07da9d4e0201d047e2312bb26ac20976e5b2146515ff12b5d2376fe61",
+     "png": "wbf2_mp.brfnt_0053.png",
+     "roi": [
+      3,
+      1,
+      232
+     ],
+     "code": 83,
+     "source_donor": {
+      "file": "ge/wbf2_mp.brfnt",
+      "sha": "58dc62c8433c69c7fedc459e3522e8396107274441bf69312da8ace1ae5cb124",
+      "code": 83,
+      "gid": 20,
+      "metric": [
+       2,
+       14,
+       18
+      ]
+     }
+    },
+    {
+     "gid": 53,
+     "metric": [
+      1,
+      20,
+      22
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "dd9e7cf2e3dbe8a7e24240656b887332af7b4bfc48a7f4e78bccfe9626294c15",
+     "png": "wbf2_mp.brfnt_0055.png",
+     "roi": [
+      3,
+      1,
+      265
+     ],
+     "code": 85,
+     "source_donor": {
+      "file": "fr/wbf2_mp.brfnt",
+      "sha": "99ed5ae33e3d266d51d5e99c030a60e0a866bb24d2b12c906b349ab1a04b0897",
+      "code": 85,
+      "gid": 21,
+      "metric": [
+       1,
+       20,
+       22
+      ]
+     }
+    },
+    {
+     "gid": 54,
+     "metric": [
+      0,
+      21,
+      21
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "3dd2541ec7b8fd77ff9e7a219d2b7637dea30f4e063e1aa0628c284342f98edf",
+     "png": "wbf2_mp.brfnt_0056.png",
+     "roi": [
+      3,
+      1,
+      298
+     ],
+     "code": 86,
+     "source_donor": {
+      "file": "fr/wbf2_mp.brfnt",
+      "sha": "99ed5ae33e3d266d51d5e99c030a60e0a866bb24d2b12c906b349ab1a04b0897",
+      "code": 86,
+      "gid": 22,
+      "metric": [
+       0,
+       21,
+       21
+      ]
+     }
+    },
+    {
+     "gid": 55,
+     "metric": [
+      1,
+      12,
+      14
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "721862f2c0bdcfeac72a6dffa764b5627d42c9858d06c1ac3da78e4829998c76",
+     "png": "wbf2_mp.brfnt_007a.png",
+     "roi": [
+      3,
+      1,
+      331
+     ],
+     "code": 122,
+     "source_donor": {
+      "file": "fr/wbf2_mp.brfnt",
+      "sha": "99ed5ae33e3d266d51d5e99c030a60e0a866bb24d2b12c906b349ab1a04b0897",
+      "code": 122,
+      "gid": 46,
+      "metric": [
+       1,
+       12,
+       14
+      ]
+     }
+    },
+    {
+     "gid": 56,
+     "metric": [
+      4,
+      2,
+      10
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "0ce2ff02e9c5f5300d98f2545d02ac3b1c0e38fcdba942bdb92d4732d2e192f7",
+     "png": "wbf2_mp.brfnt_2019.png",
+     "roi": [
+      3,
+      1,
+      364
+     ],
+     "code": 8217,
+     "source_donor": {
+      "file": "fr/wbf2_mp.brfnt",
+      "sha": "99ed5ae33e3d266d51d5e99c030a60e0a866bb24d2b12c906b349ab1a04b0897",
+      "code": 39,
+      "gid": 1,
+      "metric": [
+       4,
+       2,
+       10
+      ]
+     }
+    },
+    {
+     "gid": 64,
+     "metric": [
+      1,
+      17,
+      21
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "25b7e9a731ddc405535e37c1e87c9803f93765cba22ef17e1c7fe902fc06df4c",
+     "png": "wbf2_mp.brfnt_00c7.png",
+     "roi": [
+      4,
+      1,
+      133
+     ],
+     "code": 199
+    },
+    {
+     "gid": 66,
+     "metric": [
+      1,
+      20,
+      23
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "d20d18cb1c16e366fb362c2d58e4187ec04967ac722dfd9073055c41eeb19d67",
+     "png": "wbf2_mp.brfnt_00d6.png",
+     "roi": [
+      4,
+      1,
+      199
+     ],
+     "code": 214
+    },
+    {
+     "gid": 68,
+     "metric": [
+      1,
+      20,
+      22
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "51c2386cdaa80b96f2c39275ca97f415d84ca3d2250f4e0d90e1aa83365076e4",
+     "png": "wbf2_mp.brfnt_00dc.png",
+     "roi": [
+      4,
+      1,
+      265
+     ],
+     "code": 220
+    },
+    {
+     "gid": 63,
+     "metric": [
+      1,
+      12,
+      14
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "a3236126ce2d881bfe1b42430197c2cd2271e85171cc2a9eda7d6f227b57469d",
+     "png": "wbf2_mp.brfnt_00e7.png",
+     "roi": [
+      4,
+      1,
+      100
+     ],
+     "code": 231
+    },
+    {
+     "gid": 65,
+     "metric": [
+      1,
+      13,
+      16
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "e9ef2fb8eda1029a3865225c42baffa96932dbea71dbafc9f6dc12de1d9f3d9e",
+     "png": "wbf2_mp.brfnt_00f6.png",
+     "roi": [
+      4,
+      1,
+      166
+     ],
+     "code": 246
+    },
+    {
+     "gid": 67,
+     "metric": [
+      1,
+      15,
+      17
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "9ba1030ae00f0ff40ed339d1f0ec74a47f12ce66c0a8a32a9d8c02fbeb6da4e5",
+     "png": "wbf2_mp.brfnt_00fc.png",
+     "roi": [
+      4,
+      1,
+      232
+     ],
+     "code": 252
+    },
+    {
+     "gid": 58,
+     "metric": [
+      1,
+      20,
+      22
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "b5521269cfa80eb43d77e07e018216fed6d7b700a14b9fbe66b71c6a69d4c79f",
+     "png": "wbf2_mp.brfnt_011e.png",
+     "roi": [
+      3,
+      1,
+      430
+     ],
+     "code": 286
+    },
+    {
+     "gid": 57,
+     "metric": [
+      1,
+      13,
+      15
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "2eabb06a476875ce34d554a090206acecb97f7a4c75925b350350f6967035600",
+     "png": "wbf2_mp.brfnt_011f.png",
+     "roi": [
+      3,
+      1,
+      397
+     ],
+     "code": 287
+    },
+    {
+     "gid": 60,
+     "metric": [
+      1,
+      8,
+      10
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "383e7be5a66d71df74bef40d8cff486530cf36b8b7b2fdaaa05cac57054f0abe",
+     "png": "wbf2_mp.brfnt_0130.png",
+     "roi": [
+      4,
+      1,
+      1
+     ],
+     "code": 304
+    },
+    {
+     "gid": 59,
+     "metric": [
+      1,
+      7,
+      9
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "99626f0404dd3c4629595a4b8ce34f7dbb9a905dd77213078543ae1a7caa4b5a",
+     "png": "wbf2_mp.brfnt_0131.png",
+     "roi": [
+      3,
+      1,
+      463
+     ],
+     "code": 305
+    },
+    {
+     "gid": 62,
+     "metric": [
+      2,
+      14,
+      18
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "ebb5fee1e625a6f123a7c75c0c19f9726592bec1442fe2deca20a56d9f32cf80",
+     "png": "wbf2_mp.brfnt_015e.png",
+     "roi": [
+      4,
+      1,
+      67
+     ],
+     "code": 350
+    },
+    {
+     "gid": 61,
+     "metric": [
+      2,
+      10,
+      13
+     ],
+     "dimensions": [
+      30,
+      32
+     ],
+     "native_sha": "6087d546edebc6597d811d499b85f492ec99aa8452cefe83182dc9eae64fc5e0",
+     "png": "wbf2_mp.brfnt_015f.png",
+     "roi": [
+      4,
+      1,
+      34
+     ],
+     "code": 351
+    }
+   ]
+  }
+ },
+ "home_labels": {
+  "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437": {
+   "member": "tx_btn_00.tpl",
+   "translation": "Kapat",
+   "target_sha": "c9e03af25097823995a8a3e2e73550e51785212786fd8f456f9a2ac3cda27f7a",
+   "dimensions": [
+    136,
+    40
+   ],
+   "native_sha": "3ae206df186b5b055c6165aa4188b5bad845206839b51079131bb001de3127f2",
+   "png": "home_00.png"
+  },
+  "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70": {
+   "member": "tx_btn_L_00.tpl",
+   "translation": "Wii Menüsü",
+   "target_sha": "95e001f8506b4e4785aaa58d86bfdd8a16daedf75b87467ccf7012fa953aa053",
+   "dimensions": [
+    240,
+    64
+   ],
+   "native_sha": "26fcd25f89bd48c23fd243cb8842a91156223ea8d15254da631864de75064ace",
+   "png": "home_01.png"
+  },
+  "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c": {
+   "member": "tx_btn_L_11.tpl",
+   "translation": "Sıfırla",
+   "target_sha": "7a27285b46702f491eb2afbccab5cd544cb69a61a31336008be8c803dd6600ef",
+   "dimensions": [
+    240,
+    64
+   ],
+   "native_sha": "e402a50150da796980d1daa6a0d8e268d79d5b99ea575d2d6b92e9f61dc50aae",
+   "png": "home_02.png"
+  },
+  "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86": {
+   "member": "tx_cntrl_00.tpl",
+   "translation": "Wii Kumandası Ayarları",
+   "target_sha": "36bc25ece9c38d720bf21852a901c839763a27a16267126c5f7cc88fa950bc13",
+   "dimensions": [
+    424,
+    32
+   ],
+   "native_sha": "3064da64fc052c0f2ed21096b89af7458f6b011d904a5a6e9fae4609a23a2fa1",
+   "png": "home_03.png"
+  },
+  "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced": {
+   "member": "tx_cntrl_01.tpl",
+   "translation": "Wii Kumandası Ayarlarını Kapat",
+   "target_sha": "c52bf8d2dc11610a0f5412068ed550d46889825fec9fc8520eb0a9d7114486f2",
+   "dimensions": [
+    424,
+    32
+   ],
+   "native_sha": "828cdd99089aef186b0255aa8920a6a820c3e928dbef88674ef7b1d8859954b4",
+   "png": "home_04.png"
+  },
+  "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d": {
+   "member": "tx_msgBtn_00.tpl",
+   "translation": "Evet",
+   "target_sha": "e95848e319b617df5b906904ea245d3442daa1991fbf14b262b939fdff0b73bb",
+   "dimensions": [
+    200,
+    32
+   ],
+   "native_sha": "84ffbfc02cfdb8d9d3a9bd185674b3d91e3b201b3ee4e7fd610141068a2506f7",
+   "png": "home_05.png"
+  },
+  "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff": {
+   "member": "tx_msgBtn_01.tpl",
+   "translation": "Hayır",
+   "target_sha": "f91a31a86f3c97d25528339f2df71d6b7bfe9dfcfb41cd4d0fd73c7b0a2ef578",
+   "dimensions": [
+    200,
+    32
+   ],
+   "native_sha": "c98029281d495122e622ec04361b22985a44bd613d44464d33796e8e5a7fd8cc",
+   "png": "home_06.png"
+  },
+  "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42": {
+   "member": "tx_optnBtn_10.tpl",
+   "translation": "Açık",
+   "target_sha": "e8b28d9507c1a54044c9a25bfbe9796b8de2f522bdc3c290ece956a3d3cda460",
+   "dimensions": [
+    128,
+    64
+   ],
+   "native_sha": "a2673270b861492b288d75e1a385a4daac7228bd01063cd32d554d0c820c7e44",
+   "png": "home_07.png"
+  },
+  "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11": {
+   "member": "tx_optnBtn_11.tpl",
+   "translation": "Kapalı",
+   "target_sha": "3f74c8045e5d33adad8cb9e0c3e17fb5cf4a207576efea01796afe365dffa5e2",
+   "dimensions": [
+    128,
+    64
+   ],
+   "native_sha": "5a6a0044d894cb6b2e6a991abe2acc3d75d6bc0b048239b66b34c84284bd6e94",
+   "png": "home_08.png"
+  },
+  "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e": {
+   "member": "tx_optnBtn_20.tpl",
+   "translation": "Yeniden Bağlan",
+   "target_sha": "4279d7c1c7f7fab6aea03952dbfaa67ab2e4fd1f60a4f8ac1b5c060e77a73c19",
+   "dimensions": [
+    320,
+    64
+   ],
+   "native_sha": "6c311b9da612bb9e08902d0286e0d5b797300cce1b349378e7787f29ece63ed9",
+   "png": "home_09.png"
+  },
+  "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504": {
+   "member": "tx_optn_00.tpl",
+   "translation": "Ses",
+   "target_sha": "6c365ae6ab8881ee43fb1710b62cb3ab9f5b94e2f476386931ff2f4788aab87b",
+   "dimensions": [
+    112,
+    64
+   ],
+   "native_sha": "b6ba5b63b4e2ea401e437332c0b68767214691287fcca8e1d4571f5ecd44ffe6",
+   "png": "home_10.png"
+  },
+  "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362": {
+   "member": "tx_optn_10.tpl",
+   "translation": "Titreşim",
+   "target_sha": "fbbdc7739d98f44225b5e551190a4605928f2bed4067ec483d0870df09455633",
+   "dimensions": [
+    112,
+    64
+   ],
+   "native_sha": "a9c0167f659e4915f7c4c9c1e584afc2614118fdaecd9df5be8353f5c859a956",
+   "png": "home_11.png"
+  },
+  "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f": {
+   "member": "tx_optn_20.tpl",
+   "translation": "Bağlantı",
+   "target_sha": "b3d30b528a82bc08a890a8b36dc05bbbe73010a66955fdd6b47403c39ccc0d7d",
+   "dimensions": [
+    112,
+    64
+   ],
+   "native_sha": "e1e84d59febebf0bf78b30c3804702ec6866edef1540064bccf97323745aa46d",
+   "png": "home_12.png"
+  },
+  "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3": {
+   "member": "tx_ttl_wrd_a.tpl",
+   "translation": "HOME Menüsü",
+   "target_sha": "e6354a91133e17db23b5ad4896b3f32d2a1740942dd2f34831874d4956dc6c27",
+   "dimensions": [
+    368,
+    40
+   ],
+   "native_sha": "cd2c05cb32220014b3c7eb31996d8f0514cb47d3c63e53475622fe4f2c591309",
+   "png": "home_13.png"
+  }
+ },
+ "home_glyphs": {
+  "246": {
+   "gid": 108,
+   "metric": [
+    1,
+    13,
+    16
+   ],
+   "dimensions": [
+    29,
+    31
+   ],
+   "native_sha": "f8ca6056925d60b647eb6787843e60667dfe1288c7cb742388200d9def734326",
+   "png": "home_glyph_00f6.png",
+   "roi": [
+    13,
+    1,
+    129
+   ],
+   "source_sha": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+   "target_sha": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+   "donor": 111,
+   "donor_gid": 37,
+   "donor_metric": [
+    1,
+    13,
+    16
+   ],
+   "blank_sha": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89"
+  },
+  "287": {
+   "gid": 109,
+   "metric": [
+    1,
+    13,
+    15
+   ],
+   "dimensions": [
+    29,
+    31
+   ],
+   "native_sha": "515f8f96c491b9aea9ae83ddce8e13c3a04d032c6a18efdb1fe47af36573a695",
+   "png": "home_glyph_011f.png",
+   "roi": [
+    13,
+    1,
+    161
+   ],
+   "source_sha": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+   "target_sha": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+   "donor": 103,
+   "donor_gid": 29,
+   "donor_metric": [
+    1,
+    13,
+    15
+   ],
+   "blank_sha": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89"
+  },
+  "305": {
+   "gid": 110,
+   "metric": [
+    1,
+    7,
+    9
+   ],
+   "dimensions": [
+    29,
+    31
+   ],
+   "native_sha": "75935eba168eb9899cadacc8bc767853fbb7412e8ed89f0e6c017ece0fc01710",
+   "png": "home_glyph_0131.png",
+   "roi": [
+    13,
+    1,
+    193
+   ],
+   "source_sha": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+   "target_sha": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+   "donor": 105,
+   "donor_gid": 31,
+   "donor_metric": [
+    1,
+    7,
+    9
+   ],
+   "blank_sha": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89"
+  },
+  "351": {
+   "gid": 111,
+   "metric": [
+    2,
+    10,
+    13
+   ],
+   "dimensions": [
+    29,
+    31
+   ],
+   "native_sha": "bf0124d5a86c0322ab1ff7b97b5482c3005d6ad83896c2403dd5cf12635b86f1",
+   "png": "home_glyph_015f.png",
+   "roi": [
+    13,
+    1,
+    225
+   ],
+   "source_sha": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+   "target_sha": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+   "donor": 115,
+   "donor_gid": 41,
+   "donor_metric": [
+    2,
+    10,
+    13
+   ],
+   "blank_sha": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89"
+  }
+ },
+ "strap": {
+  "strap_en_169_0.tpl": {
+   "source_sha": "c03c9623f397b49b6eaadaec45f378cda1986e2535685adaef6f2fe1e66973e8",
+   "target_sha": "ccdbbc26fbd47baca2e412db6d712d40a3cdaa7107404c30e8012cf2ec8e5d71",
+   "rows": [
+    {
+     "roi": [
+      379,
+      224,
+      707,
+      276
+     ],
+     "source_roi_sha": "38d40f4e76100264e73e7ab09ca0431323582d61dca826ad62e677074c250fa9",
+     "native_sha": "9f5c53cd04d317c670cca6afd05600d223a8fb24b2289d1e9d033fcd7762e332",
+     "translation": "Oynarken etrafınızda yeterli\nboş alan bırakın.",
+     "png": "strap_00_gray.png"
+    },
+    {
+     "roi": [
+      147,
+      360,
+      717,
+      438
+     ],
+     "source_roi_sha": "cab56576c5f8c641c8377719556dae4c1aa71ec5ce747fbaded1c8453033679f",
+     "native_sha": "f251c25f583e9e10a2b6258ac7b121f3f74ab6a2b08e7f84d4df1daa0b606bee",
+     "translation": "Wii Remote'un bilek kayışını takıp sıkın.\nWii Remote'u sıkıca tutun ve bırakmayın.\nWii Remote koruyucu kılıfını kullanın.",
+     "png": "strap_01_cyan.png"
+    }
+   ]
+  },
+  "strap_en_169_1.tpl": {
+   "source_sha": "6207a4f98aadc6ff36b8018e5c0345bd4601a4b2a82b332561498f7963196cd0",
+   "target_sha": "921db558adeecec991868cc6706c27e1f8600fb265fd1bb4db73c89fe38aadde",
+   "rows": [
+    {
+     "roi": [
+      401,
+      224,
+      707,
+      324
+     ],
+     "source_roi_sha": "b5cfb459d4497edf7da2a43bbd79831165b105eb0d386e90d061e20c98af6b21",
+     "native_sha": "572a159bfcde75b1a7eff90c027384841e6053c324d4ad358fb140b149ae183f",
+     "translation": "Wii Remote'a bağlı bir\nkumanda kullanırken bilek\nkayışını bağlantı\nkancasından geçirin.",
+     "png": "strap_01_gray.png"
+    },
+    {
+     "roi": [
+      147,
+      360,
+      717,
+      438
+     ],
+     "source_roi_sha": "cab56576c5f8c641c8377719556dae4c1aa71ec5ce747fbaded1c8453033679f",
+     "native_sha": "f251c25f583e9e10a2b6258ac7b121f3f74ab6a2b08e7f84d4df1daa0b606bee",
+     "translation": "Wii Remote'un bilek kayışını takıp sıkın.\nWii Remote'u sıkıca tutun ve bırakmayın.\nWii Remote koruyucu kılıfını kullanın.",
+     "png": "strap_02_cyan.png"
+    }
+   ]
+  },
+  "strap_en_43_0.tpl": {
+   "source_sha": "1f289ff431da5aa6e1169c8fd3981b86b790b3c81675dbce466b67bf20c4576e",
+   "target_sha": "d99ae97b400ac8dbef3ab361a781dffd4d8d95898e828deb96719432b4470f81",
+   "rows": [
+    {
+     "roi": [
+      272,
+      224,
+      600,
+      276
+     ],
+     "source_roi_sha": "38d40f4e76100264e73e7ab09ca0431323582d61dca826ad62e677074c250fa9",
+     "native_sha": "9f5c53cd04d317c670cca6afd05600d223a8fb24b2289d1e9d033fcd7762e332",
+     "translation": "Oynarken etrafınızda yeterli\nboş alan bırakın.",
+     "png": "strap_02_gray.png"
+    },
+    {
+     "roi": [
+      40,
+      360,
+      610,
+      438
+     ],
+     "source_roi_sha": "cab56576c5f8c641c8377719556dae4c1aa71ec5ce747fbaded1c8453033679f",
+     "native_sha": "f251c25f583e9e10a2b6258ac7b121f3f74ab6a2b08e7f84d4df1daa0b606bee",
+     "translation": "Wii Remote'un bilek kayışını takıp sıkın.\nWii Remote'u sıkıca tutun ve bırakmayın.\nWii Remote koruyucu kılıfını kullanın.",
+     "png": "strap_03_cyan.png"
+    }
+   ]
+  },
+  "strap_en_43_1.tpl": {
+   "source_sha": "d53cac332f7890c537361c5fcbfa6ba8fd6710bc13a8dad456b473313d02c406",
+   "target_sha": "4e0480596c065072fa8d8e9ebb01df13cd28db46528cfd737a545c1837033dcb",
+   "rows": [
+    {
+     "roi": [
+      294,
+      224,
+      600,
+      324
+     ],
+     "source_roi_sha": "b5cfb459d4497edf7da2a43bbd79831165b105eb0d386e90d061e20c98af6b21",
+     "native_sha": "572a159bfcde75b1a7eff90c027384841e6053c324d4ad358fb140b149ae183f",
+     "translation": "Wii Remote'a bağlı bir\nkumanda kullanırken bilek\nkayışını bağlantı\nkancasından geçirin.",
+     "png": "strap_03_gray.png"
+    },
+    {
+     "roi": [
+      40,
+      360,
+      610,
+      438
+     ],
+     "source_roi_sha": "cab56576c5f8c641c8377719556dae4c1aa71ec5ce747fbaded1c8453033679f",
+     "native_sha": "f251c25f583e9e10a2b6258ac7b121f3f74ab6a2b08e7f84d4df1daa0b606bee",
+     "translation": "Wii Remote'un bilek kayışını takıp sıkın.\nWii Remote'u sıkıca tutun ve bırakmayın.\nWii Remote koruyucu kılıfını kullanın.",
+     "png": "strap_04_cyan.png"
+    }
+   ]
+  },
+  "strap_en_MP_169_0.tpl": {
+   "source_sha": "4d80360cad63f463e5ffd3e5d694f4933916d66d813e483fd8fc25fb18157845",
+   "target_sha": "79a6b6da42d207cb9b45d5f6d801d91f576db5c6b83fb98655873e18084ff07b",
+   "rows": [
+    {
+     "roi": [
+      379,
+      224,
+      707,
+      276
+     ],
+     "source_roi_sha": "9ac3fb5df143b53cb0a29f34d757cf731e33464c7b050b1a78c4873b602a6254",
+     "native_sha": "9f5c53cd04d317c670cca6afd05600d223a8fb24b2289d1e9d033fcd7762e332",
+     "translation": "Oynarken etrafınızda yeterli\nboş alan bırakın.",
+     "png": "strap_04_gray.png"
+    },
+    {
+     "roi": [
+      147,
+      356,
+      717,
+      438
+     ],
+     "source_roi_sha": "b18cedff5610744addb67d5bad52dc5342290af367d9107235d401fcc8f0a638",
+     "native_sha": "4b3a3785c8e839b7cbfc2db9a2643584a87677d9f3f2091cf45f14230b9b06e8",
+     "translation": "Wii Remote'un bilek kayışını takıp sıkın.\nWii Remote'u sıkıca tutun ve bırakmayın.\nKoruyucu kılıfı kullanın.",
+     "png": "strap_05_cyan.png"
+    }
+   ]
+  },
+  "strap_en_MP_169_1.tpl": {
+   "source_sha": "f36b90bb746083fae4b86a0c7f51d03270f455c99a57fbd2892860240d4fcc57",
+   "target_sha": "99a64f609784f6a9350d6606856ff6c39819a26580050903e737b841e126770e",
+   "rows": [
+    {
+     "roi": [
+      419,
+      224,
+      707,
+      343
+     ],
+     "source_roi_sha": "ed8daa529f1eb50cd61ebdf7a66df2fd378678e7924bb116b79c1f0d00622e06",
+     "native_sha": "2ac88fb4ba9458a870ce69c85a60a1067006d8e1e6b27131e1a7659fe7aee764",
+     "translation": "Wii MotionPlus aksesuarına\nbağlı bir kumanda kullanırken\nbağlantı kapağını iyice\nsabitlediğinizden emin olun.",
+     "png": "strap_05_gray.png"
+    },
+    {
+     "roi": [
+      147,
+      356,
+      717,
+      438
+     ],
+     "source_roi_sha": "b18cedff5610744addb67d5bad52dc5342290af367d9107235d401fcc8f0a638",
+     "native_sha": "4b3a3785c8e839b7cbfc2db9a2643584a87677d9f3f2091cf45f14230b9b06e8",
+     "translation": "Wii Remote'un bilek kayışını takıp sıkın.\nWii Remote'u sıkıca tutun ve bırakmayın.\nKoruyucu kılıfı kullanın.",
+     "png": "strap_06_cyan.png"
+    }
+   ]
+  },
+  "strap_en_MP_43_0.tpl": {
+   "source_sha": "0c6ecf11e35b034973fde97194425eed22e908451047a9c45cfd403b212733dd",
+   "target_sha": "89e46dd8bb8361daabd8dad3b327550c64fd272e206c9165b4a057f1272c99ab",
+   "rows": [
+    {
+     "roi": [
+      272,
+      224,
+      600,
+      276
+     ],
+     "source_roi_sha": "9ac3fb5df143b53cb0a29f34d757cf731e33464c7b050b1a78c4873b602a6254",
+     "native_sha": "9f5c53cd04d317c670cca6afd05600d223a8fb24b2289d1e9d033fcd7762e332",
+     "translation": "Oynarken etrafınızda yeterli\nboş alan bırakın.",
+     "png": "strap_06_gray.png"
+    },
+    {
+     "roi": [
+      40,
+      356,
+      610,
+      438
+     ],
+     "source_roi_sha": "b18cedff5610744addb67d5bad52dc5342290af367d9107235d401fcc8f0a638",
+     "native_sha": "4b3a3785c8e839b7cbfc2db9a2643584a87677d9f3f2091cf45f14230b9b06e8",
+     "translation": "Wii Remote'un bilek kayışını takıp sıkın.\nWii Remote'u sıkıca tutun ve bırakmayın.\nKoruyucu kılıfı kullanın.",
+     "png": "strap_07_cyan.png"
+    }
+   ]
+  },
+  "strap_en_MP_43_1.tpl": {
+   "source_sha": "abeca1f3639f68efa17075242983f8fa8ec66ebc0a5816ab820a8d9f07e99c78",
+   "target_sha": "709b22379cbe20defbf18d53f9e0976e9dfc1a6dd640fd27a6ac5b9fe7894965",
+   "rows": [
+    {
+     "roi": [
+      312,
+      224,
+      600,
+      343
+     ],
+     "source_roi_sha": "ed8daa529f1eb50cd61ebdf7a66df2fd378678e7924bb116b79c1f0d00622e06",
+     "native_sha": "2ac88fb4ba9458a870ce69c85a60a1067006d8e1e6b27131e1a7659fe7aee764",
+     "translation": "Wii MotionPlus aksesuarına\nbağlı bir kumanda kullanırken\nbağlantı kapağını iyice\nsabitlediğinizden emin olun.",
+     "png": "strap_07_gray.png"
+    },
+    {
+     "roi": [
+      40,
+      356,
+      610,
+      438
+     ],
+     "source_roi_sha": "b18cedff5610744addb67d5bad52dc5342290af367d9107235d401fcc8f0a638",
+     "native_sha": "4b3a3785c8e839b7cbfc2db9a2643584a87677d9f3f2091cf45f14230b9b06e8",
+     "translation": "Wii Remote'un bilek kayışını takıp sıkın.\nWii Remote'u sıkıca tutun ve bırakmayın.\nKoruyucu kılıfı kullanın.",
+     "png": "strap_08_cyan.png"
+    }
+   ]
+  }
+ }
+}

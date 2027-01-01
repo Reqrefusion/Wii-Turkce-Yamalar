@@ -1,0 +1,1813 @@
+﻿	
+;	
+20	"LEGO Star Wars: Tüm Seri"
+;	
+35	"GÖREV 11: R2-D2"
+36	"GÖREV 12: Obi-Wan Kenobi"
+37	"GÖREV 13: Chewbacca"
+38	"GÖREV 14: Prenses Leia"
+39	"GÖREV 15: Amiral Ackbar"
+40	"GÖREV 16: Yoda"
+41	"GÖREV 17: C-3PO"
+42	"GÖREV 18: Lando Calrissian"
+43	"GÖREV 19: Luke Skywalker"
+44	"GÖREV 20: Han Solo"
+	
+; Demo only	
+;	
+45	"Bu demodaki bonus karakterler:"
+46	"%s - %s LEGO parçası toplayın"
+47	"Ayrıca oyunun tam sürümünde bu karakterlerin kilidini açacak gizli kodlar alacaksınız."
+48	"Gizli LEGO parçalarını bulmak için duraklatma menüsündeki 'İpuçları' seçeneğine bakın."
+;	
+; Miscellaneous/temporary	
+;	
+49	"Görev tamamlandı"
+50	"Meydan okuma tamamlandı"
+51	"Hikâyenin Özeti"
+52	"Uzun zaman önce, çok çok uzak bir galakside..."
+53	"Devam edecek..."
+54	"Süre doldu"
+55	"Mos Eisley Kantini"
+56	"Mos Eisley Kantini'ne dönülsün mü?"
+57	"Hikâyeye Devam Et"
+58	"Kilitli"
+59	"Karakterler"
+60	"Bölüm"
+61	"Bonusun kilidi açıldı"
+62	"En iyi süre"
+63	"En yüksek puan"
+64	"Yeni süre rekoru"
+65	"Yeni puan rekoru"
+66	"Süper Hikâye"
+67	"Karakter Bonusu"
+68	"Minikit Bonusu"
+69	"Seviye tamamlandı"
+70	"Serbest Oyun açıldı"
+71	"Süper Hikâye açıldı"
+72	"Süre rekoru kırılmadı"
+73	"Puan rekoru kırılmadı"
+74	"Süper Hikâye tamamlandı"
+75	"Tüm minikitler yapıldı"
+76	"Karakteri Değiştir"
+77	"Gerçek Jedi"
+78	"Hikâyeyi Bitir"
+79	"Kilidi açıldı"
+80	"Güç Parçası"
+81	"Değiştir"
+82	"Kaydet ve Çık"
+83	"Rastgele"
+84	"Kazanan!"
+85	"Yabancı"
+86	"Onayla"
+87	"Çift Puan Bölgesi!"
+88	"Satın alınabilir"
+89	"İpuçları"
+90	"Kilidi aç"
+91	"Bonus karakterin kilidi açıldı"
+92	"LEGO parçası bonusu kazanmak için ekranın üstündeki çubuğu doldurun."
+93	"Yüksek yerlere ulaşmak için araçların ve yaratıkların üzerinden atlayın."
+94	"Motorlarınızla kumu savurup gizli ızgaraları ortaya çıkarın."
+95	"Kara hız aracınızı satın alacak birini bulmaya çalışın."
+96	"Greedo'nun termal patlatıcılarıyla gümüş nesneleri yok edin."
+97	"Jawalar erişim panellerinden gizli bölgelere sızabilir."
+98	"Tüm LEGO parçaları toplandı"
+99	"Meydan Okuma"
+;	
+; Character names	
+;	
+100	"Prenses Leia"
+101	"Prenses Leia (Hoth)"
+102	"Asi Asker"
+103	"R2-D2"
+104	"C-3PO"
+105	"Obi-Wan Kenobi"
+106	"İmparator"
+107	"Darth Vader"
+108	"Tusken Akıncısı"
+109	"Yoda"
+110	"Gonk Droidi"
+111	"Stormtrooper"
+112	"Luke Skywalker (Bespin)"
+113	"Luke Skywalker (Endor)"
+114	"Luke Skywalker (Jedi)"
+115	"Luke Skywalker (Tatooine)"
+116	"Han Solo"
+117	"Lando Calrissian"
+118	"X-Wing"
+119	"Y-Wing"
+120	"Kar Hız Aracı"
+121	"Milenyum Şahini"
+122	"Hız Motosikleti"
+123	"TIE Avcı Uçağı"
+124	"Chewbacca"
+125	"Jawa"
+126	"Kar Askeri"
+127	"Plaj Askeri"
+128	"Luke Skywalker (Stormtrooper)"
+129	"Han Solo (Stormtrooper)"
+130	"Ölüm Yıldızı Askeri"
+131	"TIE Avcı Uçağı Pilotu"
+132	"Kum Askeri"
+133	"İzci Askeri"
+134	"İmparatorluk Subayı"
+135	"İmparatorluk Mekiği Pilotu"
+136	"Boba Fett"
+137	"Ben Kenobi"
+138	"Prenses Leia (Bespin)"
+139	"Hız Motosikleti (Kar)"
+140	"Jango Fett"
+141	"General Grievous"
+142	"Darth Maul"
+143	"Mace Windu"
+144	"Mace Windu (Bölüm III)"
+145	"Grievous'un Koruması"
+146	"Droideka"
+147	"Fare Droidi"
+148	"R4-P17"
+149	"Savaş Droidi"
+150	"Savaş Droidi (Komutan)"
+151	"Savaş Droidi (Geonosis)"
+152	"Savaş Droidi (Güvenlik)"
+153	"TC-14"
+154	"Wookiee"
+155	"Şansölye Palpatine"
+156	"Obi-Wan Kenobi (Bölüm III)"
+157	"Obi-Wan Kenobi (Jedi Ustası)"
+158	"Padmé"
+159	"Padmé (Savaş)"
+160	"Padmé (Pençe İzli)"
+161	"Padmé (Geonosis)"
+162	"Kraliçe Amidala"
+163	"Süper Savaş Droidi"
+164	"Ki-Adi Mundi"
+165	"Kit Fisto"
+166	"Luminara"
+167	"Shaak Ti"
+168	"Klon"
+169	"Klon (Bölüm III)"
+170	"Klon (Bölüm III, Pilot)"
+171	"Komutan Cody"
+172	"Klon (Bölüm III, Bataklık)"
+173	"Klon (Bölüm III, Yürüyücü)"
+174	"Kılık Değiştirmiş Klon"
+175	"Anakin Skywalker (Çocuk)"
+176	"Boba Fett (Çocuk)"
+177	"Geonosisli"
+178	"Anakin Skywalker (Jedi)"
+179	"Anakin Skywalker (Padawan)"
+180	"Droid 1"
+181	"Kaptan Panaka"
+182	"Jar Jar Binks"
+183	"PK Droidi"
+184	"Kraliyet Muhafızı"
+185	"Gamorrean Muhafızı"
+186	"Kont Dooku"
+187	"Qui-Gon Jinn"
+188	"Droid 2"
+189	"Slave I"
+190	"Asi Pilot"
+191	"Han Solo (Karbonit içinde dondurulmuş)"
+192	"Asi Asker (Hoth)"
+193	"TIE Önleme Uçağı"
+194	"Prenses Leia (Boushh)"
+195	"Büyük Moff Tarkin"
+196	"Han Solo (Skiff)"
+197	"Han Solo (Kapüşonlu)"
+198	"Han Solo (Hoth)"
+199	"Luke Skywalker (Pilot)"
+200	"Luke Skywalker (Dagobah)"
+201	"Ugnaught"
+202	"Prenses Leia (Köle)"
+203	"Prenses Leia (Endor)"
+204	"Yabancı 1"
+205	"Yabancı 2"
+206	"Greedo"
+207	"İmparatorluk Casusu"
+208	"TIE Avcı Uçağı (Darth Vader)"
+209	"Bib Fortuna"
+210	"Skiff Muhafızı"
+211	"Womp Sıçanı"
+212	"Asi Arkadaş"
+213	"Droid 3"
+214	"Droid 4"
+215	"Lobot"
+216	"Bespin Muhafızı"
+217	"İmparatorluk Muhafızı"
+218	"Ben Kenobi (Hayalet)"
+219	"Saray Muhafızı"
+220	"IG-88"
+221	"İmparatorluk Mekiği"
+222	"Ewok"
+223	"Lando (Saray Muhafızı)"
+224	"Luke Skywalker (Hoth)"
+225	"Prenses Leia (Mahkûm)"
+226	"Han Solo (Endor)"
+227	"Kaptan Antilles"
+228	"TIE Bombardıman Uçağı"
+229	"Amiral Ackbar"
+230	"Bossk"
+231	"Dengar"
+232	"Wicket"
+233	"4-LOM"
+234	"Anakin Skywalker (Hayalet)"
+235	"Yoda (Hayalet)"
+236	"İmparatorluk Keşif Droidi"
+237	"Asi Mühendis"
+238	"İskelet"
+239	"AT-AT Sürücüsü"
+240	"İmparatorluk Mühendisi"
+241	"Bakım Droidi"
+242	"Boss Nass"
+243	"Zam Wesell"
+244	"Watto"
+245	"Indiana Jones"
+246	"Satipo"
+247	"Jock"
+248	"Belloq"
+249	"Hovitos Kabilesi Üyesi"
+250	"Barranca"
+251	"Lama Su"
+252	"Taun We"
+253	"Kaptan Tarpals"
+254	"R2-Q5"
+255	"Aayla Secura"
+256	"Plo Koon"
+258	"Anakin'in Hız Aracı"
+259	"Anakin'in Hız Aracı (Yeşil)"
+260	"Naboo Yıldız Avcısı"
+261	"Naboo Yıldız Avcısı (Mavi)"
+262	"Cumhuriyet Savaş Gemisi"
+263	"Cumhuriyet Savaş Gemisi (Yeşil)"
+264	"Anakin'in Yarış Aracı"
+265	"Anakin'in Yarış Aracı (Yeşil)"
+266	"Jedi Yıldız Avcısı (Sarı)"
+267	"Jedi Yıldız Avcısı (Kırmızı)"
+268	"Naboo Yıldız Avcısı (Yeşil)"
+269	"Dexter Jettster"
+270	"Sebulba'nın Yarış Aracı"
+271	"Droid Üçlü Avcı Uçağı"
+272	"Klon ARC Avcı Uçağı"
+273	"Akbaba Droidi"
+274	"Vızıltı Droidi"
+275	"Wampa"
+276	"Rancor"
+277	"Gungan"
+278	"Eğitim Droidi"
+
+
+; LSW I Mission names	
+;	
+280	"GÖREV 1: Qui-Gon Jinn"
+281	"GÖREV 2: Kraliçe Amidala"
+282	"GÖREV 3: Jar Jar Binks"
+283	"GÖREV 4: Mace Windu"
+284	"GÖREV 5: Kit Fisto"
+285	"GÖREV 6: Luminara"
+286	"GÖREV 7: Ki-Adi Mundi"
+287	"GÖREV 8: Asi Asker"
+288	"GÖREV 9: Shaak Ti"
+289	"GÖREV 10: Komutan Cody"
+	
+;	
+; New game text	
+;	
+295	"Güç Artışı"
+296	"Kaka Parası"
+297	"LEGO Parçası Mıknatısı"
+298	"Bip Bip"
+299	"Kaydetmeden Çık"
+	
+;	
+;	
+;	
+300	"Ödül"
+;	
+; Mission 11	
+;	
+301	"Acımasız suç lordu Jabba the Hutt, Asi İttifakı'nın önde gelen isimlerini kaçırmayı ve fidye ödenmezse onları İmparatorluk güçlerine teslim etmekle tehdit etmeyi planlıyor."
+302	"Elbette kötü kalpli Hutt, fidyeyi aldıktan sonra yine de tutsakları İmparatorluğa teslim edip iki kat ödül kazanmayı amaçlıyor."
+303	"Bir grup acımasız ödül avcısı, Jabba'nın planını gerçekleştirmek için bir araya geldi. İlk hedefleri, içerdiği gizli bilgilerle değer kazanan sıradan bir droid: Tatooine'in çok üzerinde, Asi Abluka Gemisi'ndeki R2-D2...."
+;	
+; Mission 12	
+;	
+304	"Acımasız suç lordu Jabba the Hutt, Asi İttifakı'nın önde gelen isimlerini kaçırmayı ve fidye ödenmezse onları İmparatorluk güçlerine teslim etmekle tehdit etmeyi planlıyor."
+305	"Elbette kötü kalpli Hutt, fidyeyi aldıktan sonra yine de tutsakları İmparatorluğa teslim edip iki kat ödül kazanmayı amaçlıyor."
+306	"Sıradaki hedefleri, artık Tatooine'de bir yerlerde saklanan yaşlı bir adam olan efsanevi Jedi Şövalyesi Obi-Wan Kenobi...."
+;	
+; Mission 13	
+;	
+307	"Acımasız suç lordu Jabba the Hutt, Asi İttifakı'nın önde gelen isimlerini kaçırmayı ve fidye ödenmezse onları İmparatorluk güçlerine teslim etmekle tehdit etmeyi planlıyor."
+308	"Elbette kötü kalpli Hutt, fidyeyi aldıktan sonra yine de tutsakları İmparatorluğa teslim edip iki kat ödül kazanmayı amaçlıyor."
+309	"Sıradaki hedefleri, en son Mos Eisley Uzay Limanı'nın kuytu sokaklarında görülen cesur Wookiee Chewbacca...."
+;	
+; Mission 14	
+;	
+310	"Acımasız suç lordu Jabba the Hutt, Asi İttifakı'nın önde gelen isimlerini kaçırmayı ve fidye ödenmezse onları İmparatorluk güçlerine teslim etmekle tehdit etmeyi planlıyor."
+311	"Elbette kötü kalpli Hutt, fidyeyi aldıktan sonra yine de tutsakları İmparatorluğa teslim edip iki kat ödül kazanmayı amaçlıyor."
+312	"Sıradaki hedefleri, devasa Ölüm Yıldızı savaş istasyonunda Darth Vader'ın tutsağı olan Alderaan Senatörü Prenses Leia...."
+;	
+; Mission 15	
+;	
+313	"Acımasız suç lordu Jabba the Hutt, Asi İttifakı'nın önde gelen isimlerini kaçırmayı ve fidye ödenmezse onları İmparatorluk güçlerine teslim etmekle tehdit etmeyi planlıyor."
+314	"Elbette kötü kalpli Hutt, fidyeyi aldıktan sonra yine de tutsakları İmparatorluğa teslim edip iki kat ödül kazanmayı amaçlıyor."
+315	"Sıradaki hedefleri, Hoth'taki Asi üssünde görev yapan Asi komutanı Amiral Ackbar...."
+;	
+; Mission 16	
+;	
+316	"Acımasız suç lordu Jabba the Hutt, Asi İttifakı'nın önde gelen isimlerini kaçırmayı ve fidye ödenmezse onları İmparatorluk güçlerine teslim etmekle tehdit etmeyi planlıyor."
+317	"Elbette kötü kalpli Hutt, fidyeyi aldıktan sonra yine de tutsakları İmparatorluğa teslim edip iki kat ödül kazanmayı amaçlıyor."
+318	"Sıradaki hedefleri, Cumhuriyet yıkılınca saklanmak zorunda kalan ve yakın zamanda Endor'un orman ayındaki varlığı belirlenen Jedi Ustası Yoda...."
+;	
+; Mission 17	
+;	
+319	"Acımasız suç lordu Jabba the Hutt, Asi İttifakı'nın önde gelen isimlerini kaçırmayı ve fidye ödenmezse onları İmparatorluk güçlerine teslim etmekle tehdit etmeyi planlıyor."
+320	"Elbette kötü kalpli Hutt, fidyeyi aldıktan sonra yine de tutsakları İmparatorluğa teslim edip iki kat ödül kazanmayı amaçlıyor."
+321	"Sıradaki hedefleri, Asi personeli hakkında bildikleriyle değer kazanan mütevazı bir protokol droidi: En son Bulut Şehri'nde görülen C-3PO...."
+;	
+; Mission 18	
+;	
+322	"Acımasız suç lordu Jabba the Hutt, Asi İttifakı'nın önde gelen isimlerini kaçırmayı ve fidye ödenmezse onları İmparatorluk güçlerine teslim etmekle tehdit etmeyi planlıyor."
+323	"Elbette kötü kalpli Hutt, fidyeyi aldıktan sonra yine de tutsakları İmparatorluğa teslim edip iki kat ödül kazanmayı amaçlıyor."
+324	"Sıradaki hedefleri, Asileri desteklediği bilinen Bulut Şehri'nin Baron Yöneticisi Lando Calrissian...."
+;	
+; Mission 19	
+;	
+325	"Acımasız suç lordu Jabba the Hutt, Asi İttifakı'nın önde gelen isimlerini kaçırmayı ve fidye ödenmezse onları İmparatorluk güçlerine teslim etmekle tehdit etmeyi planlıyor."
+326	"Elbette kötü kalpli Hutt, fidyeyi aldıktan sonra yine de tutsakları İmparatorluğa teslim edip iki kat ödül kazanmayı amaçlıyor."
+327	"Sıradaki hedefleri, İttifak'ın büyük Jedi kahramanı ve en son Mos Eisley Uzay Limanı'nın kuytu sokaklarında görülen Luke Skywalker...."
+;	
+; Mission 20	
+;	
+328	"Acımasız suç lordu Jabba the Hutt, Asi İttifakı'nın önde gelen isimlerini kaçırmayı ve fidye ödenmezse onları İmparatorluk güçlerine teslim etmekle tehdit etmeyi planlıyor."
+329	"Elbette kötü kalpli Hutt, fidyeyi aldıktan sonra yine de tutsakları İmparatorluğa teslim edip iki kat ödül kazanmayı amaçlıyor."
+330	"Son hedefleri, Hoth'taki Asi üssünde görev yapan, eski bir kaçakçı ve artık İttifak kahramanı olan Han Solo...."
+;
+331	"Altın Parça"
+332	"Altın Parçalar"
+;
+333	"Adı Düzenle"
+334	"Düzenlenen Adı Kullan"
+335	"Otomatik Adı Kullan"
+336	"Fragmanlar"
+337 	"BIONICLE Heroes"
+338 	"Star Wars"
+339 	"Thrillville"
+340	"Son bölüm kilitli"
+341	"Bölüm I-III karakterleri satın alındı"
+342	"10 kapsülün tamamını toplamadınız!"
+343	"Sonraki bölüm kilitli"
+344	"Son kayıttan sonraki ilerlemeniz kaybolacak."
+345	"Ödül Avcısı Görevleri"
+346	"Hikâye Sahneleri"
+347	"Klip %i"
+348	"Giriş"
+349	"Ara Sahne"
+350	"Kapanış"
+351	"Bitiş"
+
+;	
+;	
+; New mini-kit names	
+;	
+380	"Milenyum Şahini"
+381	"X-Wing"
+382	"TIE Önleme Uçağı"
+383	"İmparatorluk Mekiği"
+384	"Slave I"
+385	"TIE Advanced"
+386	"TIE Avcı Uçağı"
+387	"Sandcrawler"
+388	"AT-ST"
+389	"AT-AT"
+390	"Yıldız Destroyeri"
+391	"Y-Wing"
+392	"Kar Hız Aracı"
+393	"Kara Hız Aracı"
+394	"Yelken Mavnası"
+395	"Çöl Kayığı"
+396	"Bulut Arabası"
+397	"TIE Bombardıman Uçağı"
+398	"Süper Yıldız Destroyeri"
+;@@@
+399	"Zam'ın Hava Hız Aracı"
+	
+
+;	
+; Text crawls - use up to 5 paragraphs, max 256 characters each...	
+;	
+	
+; Blockade Runner	
+400	"İç savaş sürüyor. Gizli bir üsten saldıran Asi uzay gemileri, zalim Galaktik İmparatorluğa karşı ilk zaferlerini kazandı."
+401	"Çatışma sırasında Asi casusları, İmparatorluğun en güçlü silahı olan Ölüm Yıldızı'nın gizli planlarını çalmayı başardı. Bu zırhlı uzay istasyonu, bir gezegeni tümüyle yok edecek güce sahip."
+402	"İmparatorluğun karanlık ajanları tarafından takip edilen Prenses Leia, halkını kurtarabilecek ve galaksiye özgürlüğü geri getirebilecek çalıntı planları taşıyan gemisiyle evine doğru yol alıyor...."
+	
+; Tatooine	
+403	"Darth Vader, Prenses Leia'nın gemisinde Asilerin gizli planlarını boşuna arıyor. Droid R2-D2, Ölüm Yıldızı'nın planlarıyla aşağıdaki Tatooine gezegenine kaçtı."
+404	"Ne var ki R2-D2 ve yoldaşı C-3PO, mekanik hurda ticareti yapan küçük yaratıkların, Jawaların eline düştü."
+405	"Önündeki büyük kaderden habersiz genç Luke Skywalker, amcasının nem çiftliğinde çalışacak droidler arıyor. Jawaların kum aracına yaklaşırken hayatı sonsuza dek değişmek üzere...."
+	
+; Mos Eisley	
+406	"Kendilerini uzak Alderaan gezegenine götürecek bir pilot arayan Luke Skywalker ile yaşlı Ben Kenobi, kara hız aracıyla Mos Eisley Uzay Limanı'na doğru yol alıyor."
+407	"Tatooine'in en tehlikeli ve gözü kara insanları arasında, R2-D2'nin gizli verilerini Asi İttifakı'na ulaştırmalarına yardım edecek kadar cesur veya çılgın birini bulmayı umuyorlar. Ancak İmparatorluk güçleri her yerde...."
+408	
+	
+; Death Star Rescue	
+409	"Ölüm Yıldızı'nda tutsak edilen Prenses Leia, Asi üssünün yerini zalim Darth Vader'a söylemeyi hâlâ reddediyor."
+410	"Bu sırada Luke Skywalker ve Obi-Wan Kenobi, Han Solo ile kendilerini Leia'nın memleketi Alderaan'a götürmesi için anlaştı. Tatooine'deki İmparatorluk güçlerinden kaçıp hiperuzaya sıçrıyorlar."
+411	"Ancak Alderaan yok olmuş; halkı Darth Vader'ın sabırsızlığına kurban gitmiş. Yerinde yalnızca Ölüm Yıldızı'nın uğursuz gölgesini buluyorlar...."	
+	
+; Death Star Escape	
+412	"Luke Skywalker, Han Solo ve Chewbacca, Prenses Leia'yı Darth Vader ve İmparatorluk güçlerinin elinden kurtardı. Şimdi de Ölüm Yıldızı'ndan kaçmanın yolunu bulmaları gerekiyor."
+413	"Ölüm Yıldızı'nın kontrol sistemlerine uzaktan bağlanabilen R2-D2'nin yardımıyla savaşarak Milenyum Şahini'ne doğru ilerliyorlar."
+414	"Bu sırada Jedi Şövalyesi Obi-Wan Kenobi, kaderinin son durağına yaklaşıyor...."	
+	
+; Death Star Battle	
+415	"Ölüm Yıldızı'nın planlarını sonunda ele geçiren Asi İttifakı, İmparatorluğun uzay istasyonuna umutsuz bir saldırı hazırlığında."
+416	"Ancak Milenyum Şahini'ne gizlice yerleştirilmiş takip vericisi, Darth Vader'ı Yavin IV uydusundaki gizli Asi üssüne götürdü."
+417	"Uydu çok yakında devasa Ölüm Yıldızı'nın süper lazerinin menziline girecek. Bir avuç korkusuz pilot, bütün galaksinin umutlarını taşıyor...."	
+	
+; Hoth Battle	
+418	"İsyan için karanlık günler. Ölüm Yıldızı yok edilmiş olsa da İmparatorluk birlikleri Asileri gizli üslerinden çıkardı ve galaksi boyunca takip etti."
+419	"Korkulan İmparatorluk Yıldız Filosu'ndan kaçan Luke Skywalker önderliğindeki özgürlük savaşçıları, uzak buz gezegeni Hoth'ta yeni bir gizli üs kurdu."
+420	"Genç Skywalker'ı bulma takıntısına kapılan zalim lord Darth Vader, uzayın en uç noktalarına binlerce keşif sondası gönderdi...."	
+	
+; Hoth Escape	
+421	"İmparatorluk güçleri Hoth'taki Asi üssüne amansız bir saldırı başlattı. Asi savaşçılar cesurca direniyor ama düşmanın üstünlüğü ezici."
+422	"Buz gezegeninin derinliklerine oyulmuş Yankı Üssü'nün komuta merkezinde Han Solo ve Prenses Leia, Asi personelinin tahliyesini izliyor."
+423	"Ancak Stormtrooper birlikleri dış savunmayı aşarken kendilerine acilen bir kaçış yolu bulmaları gerekiyor...."	
+	
+; Asteroid Chase	
+424	"Zalim Darth Vader önderliğindeki İmparatorluk güçleri buz gezegeni Hoth'taki Asi üssünü ele geçirdi."
+425	"Düşmanın ilerleyişini cesurca yavaşlatan Luke Skywalker, X-Wing avcı uçağıyla kaçmayı başardı."
+426	"Son Asi nakliye gemileri gezegenden ayrılırken Han Solo, Milenyum Şahini'yle yörüngedeki İmparatorluk gemileriyle çatışmaya giriyor...."	
+	
+; Dagobah	
+427	"Han Solo ve Prenses Leia, Milenyum Şahini'yle İmparatorluk filosunun elinden sonunda kurtulup Bulut Şehri'ne doğru yola çıktı. Ödül avcısı Boba Fett, onları gizlice takip ediyor."
+428	"Bu sırada Luke Skywalker, Obi-Wan Kenobi'nin ruhunun verdiği talimatlar doğrultusunda X-Wing'iyle unutulmuş Dagobah gezegenine ulaştı."
+429	"Sadık droidi R2-D2 ile Luke, kaderini aramak üzere karanlık bataklık gezegenine yöneliyor...."	
+	
+; Cloud City Escape	
+430	"Asilerin Hoth'taki yenilgisinden kaçan Han Solo, Bespin gezegeninin üzerindeki Bulut Şehri'ne sığındı."
+431	"Eski dostu Lando Calrissian, bu özerk koloninin artık Baron Yöneticisi. Han, sıcak karşılanacağını umuyor."
+432	"Ancak galaksinin çalkantı içindeki bu günlerinde hiçbir şey göründüğü gibi değil...."	
+	
+; Cloud City Trap	
+433	"Yoda'yla Jedi eğitimine başlayalı henüz birkaç hafta olmuşken Luke Skywalker, arkadaşlarının Darth Vader'ın eline düştüğünü gördüğü bir görü yaşıyor."
+434	"Yoda'nın öğüdüne karşı gelen tez canlı genç Jedi, X-Wing avcı uçağıyla Bulut Şehri'ne doğru yola çıkıyor."
+435	"Han Solo ve Prenses Leia'yı orada bulmayı umuyor. Ancak Vader'ın tuzağının asıl hedefinin kendisi olduğundan habersiz...."	
+	
+; Jabba's Palace	
+436	"Luke Skywalker, dostu Han Solo'yu acımasız suç lordu Jabba the Hutt'ın elinden kurtarmak için memleketi Tatooine'e döndü."
+437	"Luke'un bilmediği bir şey var: Galaktik İmparatorluk, ilk korkunç Ölüm Yıldızı'ndan daha güçlü yeni bir zırhlı uzay istasyonu inşa etmeye gizlice başladı."
+438	"Tamamlandığında bu nihai silah, galaksiye özgürlüğü geri kazandırmak için mücadele eden bir avuç Asinin sonunu getirecek...."	
+	
+; Sarlacc Pit	
+439	"Yeni Ölüm Yıldızı'nın yapımı sürüyor ve galaksinin geleceği gitgide kararıyor. Tatooine'de Luke Skywalker, Han Solo, Chewbacca ve Prenses Leia, Jabba the Hutt'ın elinde."
+440	"Jabba, tutsaklarını Tatooine'in kum tepelerinin ötesindeki Büyük Carkoon Çukuru'na götürüyor. Burada onları korkunç Sarlacc'a yem etmeyi planlıyor."
+441	"Ama Boba Fett'in desteğine rağmen Jabba, bir Jedi'ın güçlerini fazlasıyla hafife almış...."	
+	
+; Speeder Chase	
+442	"Asi İttifakı yeni Ölüm Yıldızı'nın varlığını öğrendi ve bu uğursuz silahı inşası tamamlanmadan yok etmek için cesur bir planı uygulamaya koydu."
+443	"Asi filosu saldırıya hazırlanırken küçük bir birlik yakındaki orman uydusu Endor'a iniyor."
+444	"Luke Skywalker ve Han Solo'nun önderliğindeki görevleri, ölümcül İmparatorluk uzay istasyonunu koruyan kalkan jeneratörünü yok etmek...."	
+	
+; Endor Battle	
+445	"Asi filosu Ölüm Yıldızı'na yaklaşırken Luke Skywalker, İmparatorluk güçlerine teslim olup Darth Vader ile son kez yüzleşmek üzere Ölüm Yıldızı'na yöneldi. Han Solo önderliğindeki komando ekibiyse Endor'daki İmparatorluk kalkan jeneratörüne ilerliyor."
+446	"Ancak Asi güçleri tuzağa çekildi. Tamamlanmamış gibi görünse de Ölüm Yıldızı çoktan tamamen çalışır durumda."
+447	"Üstelik korkusuz Asi hücum ekibini ölümcül bir sürpriz bekliyor...."	
+	
+; Death Star 2 Battle	
+448	"Ewokların yardımıyla Asiler sonunda Endor'daki Ölüm Yıldızı kalkan jeneratörünü yok etmeyi başardı."
+449	"Yörüngede Asi filosu, İmparatorluk gemilerinin ve Ölüm Yıldızı'nın yoğun ateşi altında. Birçok gemi yok edildi."
+450	"Ancak General Lando Calrissian, İmparatorluğun en güçlü silahına son saldırıyı artık yönetebilir ve Milenyum Şahini'ni onun karanlık kalbine kadar uçurabilir...."
+	
+; Emperor Fight	
+451	"İkinci Ölüm Yıldızı'nın etrafında İmparatorluk ve Asi güçleri arasındaki savaş tüm hızıyla devam ederken Luke Skywalker, bir zamanlar Anakin Skywalker olan babası Darth Vader ile yüzleşir."
+452	"Tatooine'de köle bir çocukken Klon Savaşları'nın kahramanı, ardından galaksi çapında korkulan bir Sith Lordu olan Anakin Skywalker'ın izlediği yol gerçekten karanlık."
+453	"Vader, zalim efendisi İmparator Palpatine'in önünde şimdi oğluyla yüzleşmeli ve kaderini yeniden kendi ellerine almalı...."	
+	
+; Bonus	
+454	"Sonsuz bir evrende her şey mümkündür."
+455	"Skywalker ailesinin destansı mücadelesi Güç'ü derinden sarsıyor."
+456	"Ancak çok çok uzak BAŞKA bir galakside bu dramın yankıları sürüyor ve yeni bir dünya uyanıyor...."
+
+;
+; Episode I
+;
+; Negotiations	
+457	"Galaktik Cumhuriyet'i kargaşa sardı! Ticaret Federasyonu, ölümcül savaş gemileriyle küçük Naboo gezegenini ablukaya alarak tüm taşımacılığı durdurdu."
+458	"Yüce Şansölye, anlaşmazlığı çözmek için Jedi Şövalyeleri Qui-Gon Jinn ve Obi-Wan Kenobi'yi gizlice gönderdi...."	
+	
+; Invasion Of Naboo	
+459	"Ticaret Federasyonu, Naboo'nun barışçıl dünyasına karşı geniş çaplı bir saldırı başlattı."
+460	"Çıkarma gemisinde saklanan Qui-Gon Jinn ve Obi-Wan Kenobi, işgal güçleriyle gizlice yolculuk etti. Çok geç olmadan yerel güçlerle bağlantı kurmaları gerekiyor...."	
+	
+; Escape From Naboo	
+461	"Gungan hükümdarı Boss Nass, Naboo halkına yardım etmeyi reddetti. Qui-Gon Jinn ve Obi-Wan Kenobi, su altı şehrinden Theed'deki Kraliyet Sarayı'na yola çıktı."
+462	"Ticaret Federasyonu savaş droidleri Naboo başkentinin kontrolünü ele geçirirken, Kraliçe Amidala ve onun sadık koruyucusu Kaptan Panaka, istilayı püskürtme konusunda güçsüzdür...."	
+	
+; Mos Espa Pod Race	
+463	"Kraliçe Amidala ve Jedi koruyucuları Naboo'dan kaçarak Coruscant'a doğru yola çıktılar. Ticaret Federasyonu istilasını Galaktik Senato'ya bildirmeyi planlıyorlar."
+464	"Ancak kraliyet gemisinin hiper sürücüsü kaçış sırasında hasar gördü ve onarım için uzak Tatooine gezegenine inmek zorunda kaldılar...."	
+	
+; Retake Theed Palace	
+465	"Kraliçe Amidala, Coruscant'ta Galaktik Senato'nun Ticaret Federasyonu'nun etkisiyle yozlaştığını ve bürokrasiye saplandığını gördü."
+466	"Hayal kırıklığı içinde Naboo'ya döndü. Kraliçe Amidala, Qui-Gon Jinn, Obi-Wan Kenobi, Kaptan Panaka, R2-D2 ve Tatooine'li genç yarışçı Anakin Skywalker'la birlikte Kraliyet Sarayı'na sızıp zalim Ticaret Federasyonu Genel Valisi'ni yakalamayı planlıyor...."	
+	
+; Darth Maul	
+467	"Ticaret Federasyonu ordusu Anakin Skywalker tarafından etkisiz hale getirildi ancak savaş Kraliyet Sarayı'nda devam ediyor."
+468	"Qui-Gon Jinn ve Obi-Wan Kenobi'nin karşı karşıya kalacağı bir düşman daha var...."	
+	
+; Discovery On Kamino	
+469	"Ayrılıkçı faaliyetler galaksiyi istikrarsızlaştırmaya devam ederken Obi-Wan Kenobi, Senatör Padmé Amidala'ya düzenlenen suikast girişimini araştırıyor."
+470	"Jedi Şövalyesi, astromek droidi R4-P17 ile zehirli iğnenin izini sürerek uzak Kamino gezegenine ulaşıyor...."
+	
+	
+; Droid Factory	
+471	"Obi-Wan Kenobi, ödül avcısı Jango Fett'in izini Geonosis gezegenine kadar sürdü. Droid fabrikalarıyla tanınan bu kayalık gezegen, Ayrılıkçı hareketin merkezi."
+472	"Anakin Skywalker, Senatör Padmé Amidala'yı korurken Obi-Wan, Jedi Yıldız Avcısı'yla gezegenin yüzeyine iniyor...."	
+	
+; Jedi Battle	
+473	"Geonosis'te Obi-Wan Kenobi'yi kurtarmaya çalışan Anakin Skywalker ve Padmé Amidala, Jango Fett'e esir düştü."
+474	"Obi-Wan, Jedi Konseyi'ne yardım çağrısı gönderdi. Ancak zalim Ayrılıkçı lider Kont Dooku, infazlarını izlerken kurtuluş umutları tükeniyor...."	
+
+; Gunship Cavalry
+475 "Büyük Cumhuriyet Ordusu göreve çağrıldı. Mace Windu ve Yoda'nın önderliğindeki yeni Klon birlikleri, Geonosis'te Ayrılıkçı droid ordularıyla savaşıyor."
+476 "Obi-Wan Kenobi ve Anakin Skywalker, Cumhuriyet hücum gemisiyle Kont Dooku'nun peşine düşerken düşmanla çatışıyor...."	
+
+; Count Dooku	
+477	"Cumhuriyet'in Klon güçleri ile Ayrılıkçı droid ordusu arasındaki savaş sürerken Ayrılıkçı lider Kont Dooku gizli hangarına kaçıyor."
+478	"Obi-Wan Kenobi ve Anakin Skywalker, Sith Lordu'yla son kez hesaplaşmak üzere hemen peşinden gidiyor...."	
+	
+; Battle Over Coruscant	
+479	"Cumhuriyet, Kont Dooku ve General Grievous önderliğindeki Ayrılıkçı saldırı altında çöküyor. Ayrılıkçı güçler ani bir hamleyle Coruscant'a girip Yüce Şansölye Palpatine'i kaçırdı."
+480	"Droid Ordusu rehinesiyle kaçmaya çalışırken Obi-Wan Kenobi ve Anakin Skywalker, Şansölye'yi kurtarmak için son çare olarak harekete geçiyor...."	
+	
+; Chancellor In Peril	
+481	"Coruscant gezegeninin yukarılarında Ayrılıkçı güçlerle Cumhuriyet Ordusu arasında ölümcül bir savaş sürüyor."
+482	"Ayrılıkçı amiral gemisinde Kont Dooku ve General Grievous, Şansölye Palpatine'i tutsak tutuyor. Jedi Yıldız Avcıları'yla ana hangara dalan Obi-Wan Kenobi ve Anakin Skywalker'ın etrafını düşman droidleri sarıyor...."	
+	
+; General Grievous	
+483	"Obi-Wan Kenobi ve Anakin Skywalker, Şansölye Palpatine'i kurtardı. Ancak onu esir alan General Grievous kaçtı."
+484	"Jedi Konseyi, Obi-Wan Kenobi'ye dev obruklarla kaplı Utapau gezegeninde saklanan Grievous'u bulma görevini veriyor...."	
+	
+; Defence Of Kashyyyk	
+485	"Obi-Wan Kenobi, General Grievous'u alt etti ama Klon Savaşları sürüyor. Galaksinin dört bir yanında Jedi Şövalyeleri, Cumhuriyet Ordusu'nu Ayrılıkçılara karşı savaşa götürüyor."
+486	"Jedi Ustası Yoda, Wookieelerin gezegeni Kashyyyk'te savaşıyor. Ancak Sith Lordu Darth Sidious, gerçek kimliğini açığa çıkarıp galaksiyi yeni bir karanlığa sürüklemek üzere...."	
+	
+; Ruin Of The Jedi	
+487	"Palpatine, Klon Ordusu'nu Jedi'lara karşı döndüren 66. Emri verdi. Galaksi çapında klonlar, Jedi generallerini vurarak öldürdü."
+488	"Hayatta kalan Yoda ve Obi-Wan Kenobi, Coruscant'taki Jedi Tapınağı'na doğru yola çıktı. Bu sarsıcı olayların yanıtını Jedi Arşivi'nde aramayı umuyorlar...."	
+	
+; Darth Vader	
+489	"Bir zamanlar Tatooine'in genç yarış şampiyonu, Obi-Wan Kenobi'nin Padawan'ı ve Klon Savaşları'nın kahramanı olan Anakin Skywalker, sonunda gizlediği duygularına yenik düşerek Karanlık Taraf'a geçti."
+490	"Eşi Padmé, Anakin'i karanlık yolundan döndürme umuduyla volkanik Mustafar gezegenine koşuyor. Anakin'in eski ustası Obi-Wan'ın kendi gemisinde saklandığından habersiz...."	
+	
+; Anakin's Flight	
+491	"Naboo'nun yüzeyinde savaş sürerken yörüngedeki Ticaret Federasyonu savaş gemilerine son bir saldırı başlatıldı."
+492	"Anakin Skywalker kendini bir N-1 Yıldız Avcısı'nın kumandasında, Droid Kontrol Gemisi'ne doğru uçarken buluyor...."
+	
+; Bounty Hunter Pursuit	
+493	"Galaktik Cumhuriyet giderek daha da derin bir krize giriyor. Kont Dooku, Cumhuriyetin geleceğini tehdit eden Ayrılıkçı bir harekete liderlik ediyor."
+494	"Işıl ışıl şehir gezegeni Coruscant'ta Obi-Wan Kenobi ve Anakin Skywalker, gizemli suikastçıların hedefindeki Senatör Padmé Amidala'yı koruyor...."
+
+497	"Galaksi kargaşa içinde. Hayatlar çatışmalarla sarsılıyor."
+498	"Bir zamanların dostları şimdi düşman. Önlerindeki karanlık günlere hazırlanmak için becerilerini geliştiriyorlar...."
+
+;	
+; Episode IV text	
+;	
+500	"Bölüm IV"
+501	"YENİ BİR UMUT"
+502	"GİZLİ PLANLAR"
+503	"JUNDLAND ÇORAK TOPRAKLARI"
+504	"MOS EISLEY UZAY LİMANI"
+505	"PRENSESİ KURTAR"
+506	"ÖLÜM YILDIZI'NDAN KAÇIŞ"
+507	"ASİ SALDIRISI"
+508	"MOS EISLEY"
+509	"ÖLÜM YILDIZI"
+510	"Bölüm IV tamamlandı"
+511	"BÖLÜM IV BONUSU"
+;	
+512	"Asi İttifakı baskıcı İmparatorlukla kahramanca mücadele ederken ve Luke Skywalker destansı kaderine yaklaşırken galakside günlük hayat devam ediyor."
+513	"Mos Eisley'nin labirent gibi sokaklarında cesur maceracılar, bir milyon LEGO parçasını en kısa sürede toplamak için yarışıyor."
+514	"Kargaşa içindeki bir dünyanın çetin, acımasız yaşamı...."
+;	
+515	"Asi İttifakı baskıcı İmparatorlukla kahramanca mücadele ederken ve Luke Skywalker destansı kaderine yaklaşırken galakside günlük hayat devam ediyor."
+516	"Ölüm Yıldızı'nın tehlikeli yüzeyinde cesur maceracılar, bir milyon LEGO parçasını en kısa sürede toplamak için yarışıyor."
+517	"Kargaşa içindeki bir dünyanın çetin, acımasız yaşamı...."
+;	
+; Episode V text	
+;	
+520	"Bölüm V"
+521	"İMPARATORLUK KARŞILIK VERİYOR"
+522	"HOTH SAVAŞI"
+523	"ECHO ÜSSÜNDEN KAÇIŞ"
+524	"ŞAHİN'İN UÇUŞU"
+525	"DAGOBAH"
+526	"BESPIN'DE İHANET"
+527	"BULUT ŞEHRİ TUZAĞI"
+528	"BESPIN"
+529	"HOTH"
+530	"Bölüm V tamamlandı"
+531	"BÖLÜM V BONUSU"
+;	
+532	"Asi İttifakı baskıcı İmparatorlukla kahramanca mücadele ederken ve Luke Skywalker destansı kaderine yaklaşırken galakside günlük hayat devam ediyor."
+533	"Bulut Şehri'nin tehlikeli koridorlarında cesur maceracılar, bir milyon LEGO parçasını en kısa sürede toplamak için yarışıyor."
+534	"Kargaşa içindeki bir dünyanın çetin, acımasız yaşamı...."
+;	
+535	"Asi İttifakı baskıcı İmparatorlukla kahramanca mücadele ederken ve Luke Skywalker destansı kaderine yaklaşırken galakside günlük hayat devam ediyor."
+536	"Buz gezegeni Hoth'ta cesur maceracılar, bir milyon LEGO parçasını en kısa sürede toplamak için yarışıyor."
+537	"Kargaşa içindeki bir dünyanın çetin, acımasız yaşamı...."
+;	
+; Episode VI text	
+;	
+540	"Bölüm VI"
+541	"JEDI'NİN DÖNÜŞÜ"
+542	"JABBA'NIN SARAYI"
+543	"CARKOON'UN BÜYÜK ÇUKURU"
+544	"HIZ ARAÇLARI KAPIŞMASI"
+545	"ENDOR SAVAŞI"
+546	"ÖLÜM YILDIZI'NIN İÇİNE"
+547	"JEDI'IN KADERİ"
+548	"ENDOR"
+549	"ENDOR"
+550	"Bölüm VI tamamlandı"
+551	"BÖLÜM VI BONUSU"
+;	
+552	"Asi İttifakı baskıcı İmparatorlukla kahramanca mücadele ederken ve Luke Skywalker destansı kaderine yaklaşırken galakside günlük hayat devam ediyor."
+553	"Endor'un savaşla harap olmuş ormanında cesur maceracılar, bir milyon LEGO parçasını en kısa sürede toplamak için yarışıyor."
+554	"Kargaşa içindeki bir dünyanın çetin, acımasız yaşamı...."
+;	
+555	"Asi İttifakı baskıcı İmparatorlukla kahramanca mücadele ederken ve Luke Skywalker destansı kaderine yaklaşırken galakside günlük hayat devam ediyor."
+556	"Endor'un savaşla harap olmuş ormanında cesur maceracılar, bir milyon LEGO parçasını en kısa sürede toplamak için yarışıyor."
+557	"Kargaşa içindeki bir dünyanın çetin, acımasız yaşamı...."
+;	
+559	"POD YARIŞI (ORİJİNAL)"
+560	"Bölüm I"
+561	"GİZLİ TEHLİKE"
+562	"MÜZAKERELER"
+563	"NABOO'NUN İSTİLASI"
+564	"NABOO'DAN KAÇIŞ"
+565	"MOS ESPA POD YARIŞI"
+566	"THEED SARAYINI GERİ AL"
+567	"DARTH MAUL"	
+568 "Bölüm I tamamlandı"
+569	"BÖLÜM I BONUSU"
+
+570	"ANAKIN'İN UÇUŞU"
+571	"ÖDÜL AVCISININ PEŞİNDE"
+572	"LEGO ŞEHRİ"
+573	"KAYIP TAPINAK"
+	
+;	
+; Bonus text	
+;	
+575	"YENİ ŞEHİR"
+;	
+; Old mini-kit names...	
+;	
+580	"Cumhuriyet Kruvazörü"
+581	"Gungan Bongo"
+582	"Kraliyet Yıldız Gemisi"
+583	"Sebulba'nın Yarış Aracı"
+584	"Naboo Yıldız Avcısı"
+585	"Sith Sızma Gemisi"
+586	"Jedi Yıldız Avcısı"
+587	"Droideka"
+588	"Cumhuriyet Savaş Gemisi"
+589	"AT-TE"
+590	"Güneş Yelkenlisi"
+591	"Çıkarma Gemisi"
+592	"Acil Durum Gemisi"
+593	"Jedi Yıldız Avcısı (Bölüm III)"
+594	"Wookiee Kedi"
+595	"ARC Avcı Uçağı" // noto anche come MINI X-WING E3
+596	"V-Wing"
+	
+;	
+; Hints - slots 600-659	
+;	
+	
+;	
+; Automated (done)	
+;	
+600	"Serbest Oyun'da farklı bir karakter seçmek için [TOGGLELEFT] veya [TOGGLERIGHT] tuşuna basın."
+601	"Parlayan LEGO nesnelerinde Güç'ü kullanmak için [SPECIAL] tuşunu basılı tutun."
+602	"Dost karakterlerin yanına gidip kontrolü devralmak için [TAG] tuşuna basın."
+603	"Diğer karakterlerinizi yeniden kontrol etmek için yanlarına gidip [TAG] tuşuna basın."
+604	"LEGO yığınlarına yaklaşın ve inşa etmek için [SPECIAL] tuşunu basılı tutun. Droidler dışında tüm karakterler inşa edebilir."
+;	
+;Just for the first time you come accross a vehicle, not creature.	
+;	
+605	"Droidler dışında tüm karakterler araçlara binebilir. Araca yaklaştığınızda [TAG] tuşuna basın."
+606	"Araçtan atlamak için [JUMP] veya [TAG] tuşuna basabilirsiniz."
+607	"Droidler LEGO panellerini çalıştırabilir. Etkinleştirmek için [SPECIAL] tuşuna basın."
+608	"Stormtrooperlar ve üstleri bazı kontrol panellerini kullanabilir. Etkinleştirmek için [SPECIAL] tuşuna basın."
+609	"Ödül avcıları bazı kontrol panellerini kullanabilir. Etkinleştirmek için [SPECIAL] tuşuna basın."
+610	"Blaster kullanan karakterler kancalarıyla başka bölgelere geçebilir. Kırmızı halkaların üzerinde durup [SPECIAL] tuşuna basın."
+611	"Droidler dışında tüm karakterler yaratıklara binebilir. Yaklaştığınızda [TAG] tuşuna basın."
+;	
+; Automated (not done yet - need coding and re-writing as appropriate)	
+;	
+612	"Bazı bölgelere girmek için Stormtrooper gibi görünmeniz gerekir. Kılık değiştirmek için şapka makinesinin yanında [SPECIAL] tuşuna basın."
+613	"Blaster atışlarından kaçmak veya onları sektirmek için [ACTION] tuşuna basın."
+614	"Daha fazla düşmanın varlığınızdan haberdar olmaması için kameraları vurun."
+615	"Siyah ve sarı çizgili nesneleri itebilirsiniz."
+616	"Küçük karakterler geçit kapaklarından sürünerek geçebilir. Bunun için [SPECIAL] tuşuna basın."
+617	"Bu bölgelere yalnızca Stormtrooperlar girebilir."
+618	"Bu bölgelere yalnızca ödül avcıları girebilir."
+619	"Karanlık Güç nesnelerini yalnızca Sith karakterleri kullanabilir."
+	
+;	
+; Hard-coded (generic)	
+;	
+620	"Artık tüm bölümlerin kilidi açıldı"
+621	"Gizli oyun kodu için demodaki 10 LEGO kapsülünün tamamını toplayın..."
+622	"Tebrikler! 10 LEGO kapsülünün tamamını topladınız. Gizli oyun kodunuz NAH118. Özel bir bonus için bunu oyunun tam sürümünde kullanın."
+623	"Buraya Serbest Oyun'da döndüğünüzde yeni karakterinize geçebilirsiniz."
+; 	
+624	"Tebrikler, bir Güç Parçası topladınız! Işın kılıcı saldırıları artık iki kat hasar veriyor."
+	
+625	"Bu bir Güç Parçası! Hilelerin kilidini açmak için her seviyede bir tane toplayın."
+626	"Bunu inşa etmek için diğer seviyelerdeki altın parçaları toplayın."
+627	"Bu bölümdeki diğer seviyeleri tamamlayın."
+628	"LEGO yığınlarını birleştirmek için [CIRCLE] tuşunu basılı tutun."
+629	"Bu kapıyı inşa etmek için diğer seviyelerdeki altın parçaları toplayın."
+	
+;	
+; Shop	
+;	
+630	"Özel bir Jedi saldırısı için çift zıplayıp havadayken [SQUARE] tuşuna basın."
+631	"Saldırmak için [SQUARE] tuşuna basın."
+632	"Zıplamak için [X] tuşuna basın. Çift zıplamak için havadayken [X] tuşuna tekrar basın."
+633	"Ne kadar çok LEGO parçası toplarsanız, burada o kadar çok şey satın alabilirsiniz."
+634	"Minikit modelleri yapmak için her seviyedeki tüm LEGO kapsüllerini toplayın. Modelleri kantinin dışında görebilirsiniz."
+635	"Seviyelerdeki birçok bölgeye yalnızca belirli karakterlerle ulaşılabilir. Bu seviyelere Serbest Oyun'da dönüp tüm sırları bulmaya çalışın!"
+636	"Bir seviyede yendiğiniz düşman karakterini daha sonra buradan satın alabilirsiniz. Tüm karakterleri toplamaya çalışın!"
+637	"Astromek droidleri kısa süre havada kalabilir. İticileri çalıştırmak için [x] tuşunu basılı tutun."
+638	"Siyah LEGO nesnelerine dikkat edin. Güç'ün karanlık tarafındaki karakterler, bu nesneler üzerinde Güç'ü kullanabilir."
+639	"Serbest Oyun modunda bitirdiğiniz bir seviyeyi kilidini açtığınız herhangi bir karakterle yeniden oynayabilirsiniz!"
+640	"Serbest Oyun'da başka karakterleri seviyeye götürmek için kantinde onların kontrolünü devralıp oynamak istediğiniz seviyenin kapısından geçin."
+641	"Altın parça kazanmak için her seviyede Jedi göstergesini doldurun. Ne kadar çok altın parçanız olursa o kadar çok seviyenin kilidini açabilirsiniz!"
+642	"Gerçek Jedi göstergesi her seviyede ekranın üstünde görünür. LEGO parçaları toplayarak doldurun. Dikkat edin, ölürseniz LEGO parçalarınızı kaybedersiniz!"
+643	"Parlak metalik nesneler yalnızca ödül avcılarının termal patlatıcılarıyla yok edilebilir."
+;More
+644	"Bu bölümdeki tüm seviyeleri tamamlayın."
+645	"Bu bölümdeki önceki tüm seviyeleri tamamlayın."
+646	"Üç bölümü de tamamlamanız gerekiyor."
+647	"Takla atıp düşman hız araçlarının arkasına geçmek için [X] tuşuna basın."
+648	"Süre dolmadan 10 kapsülün tamamını toplayın."
+649	"Hedeflenen nesnelere torpido ateşlemek için [O] tuşuna basın."
+	
+;	
+; Automated (more)	
+;	
+650	"Droidler dışında tüm karakterler vinçleri kullanabilir. Yaklaştığınızda binmek için [T] tuşuna basın."
+651	"Vinci çalıştırırken eşyaları almak veya bırakmak için [S] veya [O] tuşuna basın."
+652	"Yoda yakındayken Güç'ün nasıl kullanıldığını öğrenmek için [T] tuşuna basın."
+653	"Beyaz platformda [T] tuşuna basarak AT-AT'yi kullanın"
+654	"Çekme halatınızı hedeflenen nesnelerde kullanmak için [O] tuşuna basın."
+655	"Bir AT-AT devre dışı bırakılırsa, onu bir sürükleme bombasıyla yok edebilirsiniz."
+656	"Bir droidi kontrol etmiyorsanız kolları çekmek için [O] tuşuna basın."
+;@@@
+657	"Kantinin içinde ve dışında yeni altın parçalar bulabilirsiniz."
+658	"Yeni altın parçalar için kantinin içini ve dışını araştırmayı unutmayın."
+659	"Altın parçalar, kantinin içinde ve dışında faydalı nesneler inşa etmek için kullanılır."
+
+	
+;	
+; Cheats - slots 660-699	
+;	
+660	"İpuçları"
+661	"Kodu Gir"
+662	"Ekstralar"
+663	"Kayıt bulunamadı"
+664	"Yenilmezlik"
+665	"Minikit bulucu"
+666	"Puan x2"
+667	"Süper ışın kılıçları"
+668	"Kılık değiştirme"
+669	"C-3PO taşıyan Chewbacca"
+670	"Puan x4"
+671	"Gübre"
+672	"Ek karakter seçimi"
+673	"Ödül avcısı roketleri"
+674	"Eski kaydı kullan"
+675	"Eski karakterleri kullan"
+676	"Puan x6"
+677	"Papatya zincirleri"
+678	"Ölüm Yıldızı'nı çek"
+679	"Puan x8"
+680	"Puan x10"
+681	"Kendini imha et"
+682	"Süper blasterlar"
+683	"Kalpleri yenile"
+684	"Hızlı inşa"
+685	"Hızlı Güç"
+686	"Sonsuz torpidolar"
+687	"Çekici ışın"
+688	"Süper şok cihazı"
+689	"Süper Ewok mancınığı"
+690	"Uyarlanabilir zorluk"
+;unused extra gold brick hints
+691	"Altın parçalarla bu kapıyı inşa edin. Altın parça kazanmak için seviye görevlerini tamamlayın: seviyeyi bitirin, minikiti tamamlayın ve Gerçek Jedi olun."
+692	"Mağazadan daha fazla altın parça satın alabilirsiniz."
+693	"Bazı seviye kapıları henüz yapılmadı. Onları inşa etmek için altın parçalar toplayın."
+694	"Ne kadar çok altın parçanız olursa o kadar çok seviyenin kilidini açabilirsiniz!"
+695	"Olabildiğince çok altın parça toplayın. Bazı seviyelerin kapılarını açmak için bunlara ihtiyacınız var."
+696	"Ödül avcısı oynuyorsanız termal patlatıcı fırlatmak için [O] tuşuna basın."
+697	"Bazı ödül avcıları droid erişim panellerini kullanabilir."
+698	"Siluetler"
+699	"Süper Gonk"
+;	
+; Miscellaneouss game text	
+;	
+700	"Oyun"
+701	"Yeni Oyun"
+702	"DEMO"
+703	"Bonus"
+704	"Ekstra"
+705	"Duraklatıldı"
+706	"Devam Et"
+707	"Yeniden Başlat"
+708	"Seviye yeniden başlatılsın mı?"
+709	"Çıkış"
+710	"Seviyeden çıkılsın mı?"
+711	"Oyundan çıkılsın mı?"
+712	"Seçenekler"
+713	"Bitiş!"
+714	"Devam Et"
+715	"Yeniden Dene"
+716	"Çıkış"
+717	"Evet"
+718	"Hazır..."
+719	"Başla!"
+720	"Kazandınız!"
+721	"Hayır"
+722	"Açık"
+723	"Kapalı"
+724	"Tamam"
+725	"Kabul Et"
+726	"Seç"
+727	"Geri"
+728	"İptal"
+729	"Titreşim"
+730	"Çevresel Ses"
+731	"Ses Seviyesi"
+732	"Ses"
+733	"Müzik Seviyesi"
+734	"Müzik"
+735	"START'a basın"
+736	"Kontrol cihazını 1. girişe takın"
+737	"Stereo"
+738	"Mono"
+739	"Kontrol cihazını 2. girişe takın"
+740	"Seviye"
+741	"Tamamlandı!"
+742	"Süre"
+743	"Mevcut Oyun"
+744	"Çok Yavaş!"
+745	"START düğmesine basın"
+746	"START düğmesine basın"
+747	"Ekranı Ayarla"
+748	"Ekranı sola/sağa kaydır"
+749	"Ekranı yukarı/aşağı kaydır"
+750	"1. girişteki kontrol cihazı çıkarıldı. Oyuna devam etmek için 1. girişe bir kontrol cihazı takın."
+751	"Hafıza Kartı Yuvası 1"
+752	"1. yuvadaki hafıza kartı (PS2) denetleniyor"
+753	"Boş"
+754	"Yükle"
+755	"Kaydet"
+756	"Sil"
+757	"Oyunu Yükle"
+758	"Oyunu Kaydet"
+759	"Kayıtlı Oyunu Sil"
+760	"1. yuvada hafıza kartı (PS2) yok"
+761	"1. yuvaya takılı hafıza kartında (PS2) %s kayıt verisi yok"
+762	"Biçimlendir"
+763	"Üzerine Yaz"
+764	"Hafıza Kartı dolu"
+765	"Yükleme onaylansın mı?"
+766	"Kaydetmeyi onaylıyor musunuz?"
+767	"Silme işlemi onaylansın mı?"
+768	"Hafıza kartı (PS2) biçimlendirilsin mi?"
+769	"Önceki kaydın üzerine yazmak istiyor musunuz?"
+770	"Yükleniyor"
+771	"Kaydediliyor"
+772	"Siliniyor"
+773	"Biçimlendiriliyor"
+774	"Oyun yüklendi"
+775	"Oyun kaydedildi"
+776	"Kayıtlı oyun silindi"
+777	"Yüklenemedi"
+778	"Kaydedilemedi"
+779	"Silinemedi"
+780	"Biçimlendirilemedi"
+781	"1. yuvadaki hafıza kartı (PS2) biçimlendirilmemiş"
+782	"Kayıt yapabilmek için 1. yuvaya en az %i KB boş alanı olan bir hafıza kartı (PS2) takın."
+783	"LEGO Star Wars için %i KB gerekir"
+784	"Hafıza Kartını Biçimlendir"
+785	"Biçimlendirme tamamlandı"
+786	"Yetersiz boş alan"
+787	"Kontrol cihazını veya 1. yuvadaki hafıza kartını (PS2) çıkarmayın; konsolu yeniden başlatmayın veya kapatmayın."
+788	"1. yuvada hafıza kartı (PS2) yok."
+789	"1. yuvadaki hafıza kartında (PS2) yeterli alan yok."
+790	"Bu seviyedeki tüm ilerleme kaybolacak."
+791	"Duraklatıldı - devam etmek için START'a basın"
+792	"Sabit Diskteki Kayıtlı Oyunlar"
+793	"Boş bloklar"
+794	"Oyun kaydediliyor..."
+795	"Oyun yüklenemiyor."
+796	"Hasarlı kayıt"
+797	"Disk Kapağı Açık"
+798	"Yanlış Oyun Diski"
+799	"Oyun Diski Yok"
+800	"Yeniden Deneme Hatası"
+801	"Kritik Hata"
+802	"Nintendo tarafından lisanslanmıştır"
+803	"Kaydetmeden devam et"
+804	"Hafıza Kartını Yönet"
+805	"A yuvasında yanlış cihaz var. Lütfen bir hafıza kartı takın."
+806	"A yuvasındaki hafıza kartı hasarlı ve kullanılamıyor."
+807	"A yuvasındaki hafıza kartı bozuk, silinmesi gerekiyor."
+808	"A yuvasındaki hafıza kartı bozuk, biçimlendirilmesi gerekiyor. Biçimlendirilsin mi?"
+809	"Daha önce kaydedilen veriler kaybolacaktır. Biçimlendirmeye devam etmek ister misiniz?"
+810	"Hafıza kartı biçimlendirilemedi."
+811	"Daha önce kaydedilen veriler kaybolacaktır. Silmeye devam etmek ister misiniz?"
+812	"Hafıza kartındaki veriler silinemedi."
+813	"Oyuna başladıktan sonra kayıt yapamayacaksınız."
+814	"LEGO Star Wars"
+815	"Oyun kayıt yuvaları"
+816	"Oyuncu 1"
+817	"Oyuncu 2"
+818	"2. girişteki kontrol cihazı çıkarıldı. Oyuna devam etmek için 2. girişe bir kontrol cihazı takın."
+819	"Oyundan Ayrıl"
+820	"Oyundan ayrılsın mı?"
+821	"Çıkarma Gemisi"
+822	"Karakter Görüntüleyici"
+823	"Hikâye"
+824	"Serbest Oyun"
+825	"Kamera Görünümü"
+826	"Kumanda 1"
+827	"Kumanda 2"
+828	"Bölüm V'in kilidi açıldı"
+829	"Bölüm VI'nın kilidi açıldı"
+830	"Kontrol cihazını takın"
+831	"Hikâyeyi Yeniden Oyna"
+832	"Değiştir"
+833	"Oyna"
+834	"Satın Al"
+835	"Oyun Yükleniyor..."
+836	"Bozuk kayıt"
+837	"TAMAM"
+838	"Yuva"
+839	"Mevcut"
+840	"Otomatik kayıt artık 1. yuvadaki hafıza kartının (PS2) %i numaralı kaydını kullanacak."
+841	"Yukarıdaki simge ekrandayken kontrol cihazını veya 1. yuvadaki hafıza kartını (PS2) çıkarmayın; konsolu yeniden başlatmayın veya kapatmayın."
+842	"1. yuvadaki hafıza kartı (PS2) çıkarıldı."
+843	"Otomatik kayıt devre dışı bırakıldı."
+844	"Herhangi bir oyunu yüklediğinizde veya kaydettiğinizde otomatik kayıt yeniden etkinleşecek."
+845	"Oyunu başlatmak istiyor musunuz?"
+;***************************	
+846	"Hikâyedeki tüm ilerleme kaybolacak."
+847	"Alan yok"
+848	"Ses Seviyesi"
+849	"Ses"
+850	"Süperkit Parçası"
+851	"Minikit"
+852	"Toplam LEGO Parçası"
+853	"LEGO Parçaları"
+854	"Verilerin üzerine yazılıyor..."
+855	"Üzerine yazılamadı"
+856	"Geniş ekran"
+857	"Demoyu Yeniden Başlat"
+858	"Demo yeniden başlatılsın mı?"
+859	"A yuvasına takılı hafıza kartında kayıt verisi yok"
+860	"Oyun kaydediliyor..."
+861	"Oyun yükleniyor..."
+862	"A yuvasındaki hafıza kartından yükleme yapılamadı"
+863	"A yuvasındaki hafıza kartına kayıt yapılamadı"
+864	"A yuvasındaki hafıza kartındaki dosya silinemedi"
+865	"A yuvasındaki hafıza kartındaki dosyanın üzerine yazılamadı"
+866	"A yuvasındaki hafıza kartında yeni bir dosya oluşturulamadı"
+867	"A yuvasındaki hafıza kartı biçimlendirilemedi"
+868	"Hafıza kartına veya POWER düğmesine dokunmayın."
+869	"A yuvasında hafıza kartı bulunamadı."
+870	"A yuvasındaki hafıza kartı bozuk, biçimlendirilmesi gerekiyor."
+871	"Biçimlendirilsin mi?"
+872	"%s için kayıt yapmaya 1 dosya ve %i blok gerekir."
+873	"A yuvasındaki hafıza kartı denetleniyor"
+874	"A yuvasındaki hafıza kartında yeterli boş alan yok."
+875	"%s ilerlemenizi otomatik kaydeder. Bu simgeyi gördüğünüzde"
+876	"oyun A yuvasındaki hafıza kartına kaydediliyordur. Simge ekrandayken hafıza kartına veya POWER düğmesine dokunmayın."
+877	"A yuvasındaki hafıza kartı çıkarıldı veya değiştirildi."
+878	"Otomatik kayıt devre dışı bırakıldı."
+879	"Herhangi bir oyunu yüklediğinizde veya kaydettiğinizde otomatik kayıt yeniden etkinleşecek."
+880	"Dosya oluşturuluyor..."
+881	"Dosya oluşturma tamamlandı"
+882	"A yuvasındaki hafıza kartında dosya bulunamadı"
+883	"A yuvasındaki hafıza kartında yeni dosya oluşturulsun mu?"
+884	"A yuvasındaki hafıza kartında bulunan %s dosyası bozuk. Bu dosyanın silinmesi gerekiyor."
+885	"Dosyayı sil"
+886	"A yuvasındaki hafıza kartı biçimlendirilirse tüm eski kayıtlar silinecek. Devam edilsin mi?"
+887	"Hafıza Kartını Yönet"
+888	"A yuvasındaki hafıza kartı hasarlı ve kullanılamıyor."
+889	"A yuvasındaki hafıza kartı değiştirildi."
+890	"Hafıza Kartını Biçimlendir"
+891	"A yuvasındaki hafıza kartı başarıyla biçimlendirildi"
+892	"A yuvasındaki hafıza kartında bulunan dosya başarıyla silindi"
+893	"%s otomatik kayıt özelliğini kullanır."
+894	"Oyun verilerini kaydetmek için A yuvasında bir hafıza kartı bulunmalıdır."
+895	"Hafıza kartını çıkarırsanız otomatik kayıt devre dışı kalır."
+896	"Otomatik kaydı yeniden etkinleştirmek için A yuvasına hafıza kartını tekrar takıp oyun verilerini kaydedin, yükleyin veya Seçenekler menüsünden otomatik kaydı açın."
+897	"Kaydetmeyi iptal etmek istiyor musunuz?"
+898	"Yüklemeyi iptal etmek istiyor musunuz?"
+899	"1. yuvadaki hafıza kartında (PS2) ek kayıtlar için yeterli boş alan yok. Her ek kayıt için en az %iKB gerekiyor."
+	
+; pc installer .......	
+	
+900	"DirectX 9.0c kurulumu başlıyor"
+901	"Kurulum neredeyse tamamlandı."
+902	"Aşağıdan istediğiniz seçenekleri seçin."
+903	"Devam etmek için Bitir'i tıklayın."
+904	"LEGO Star Wars kurulumunu tamamlamak için Bitir'e tıklayın."
+905	"README dosyasını görüntülemek istiyorum."
+906	"Masaüstü kısayolu istiyorum."
+907	"LEGO Star Wars'u başlatmak istiyorum."
+	
+908	"LEGO Star Wars'u Kaldır"
+	
+; pc game menus.....	
+	
+909	"SABİT DİSK"
+910	"Windows'a Çıkış"
+911	"Kontrol Cihazı Seçenekleri"
+912	"Video Seçenekleri"
+	
+; pc screen resolution options.....	
+	
+913	"DÜŞÜK  640x480"
+914	"ORTA  800x600"
+915	"YÜKSEK  1024x768"
+916	"ULTRA  1280x1024"
+917	"DÜŞÜK  640x480  (MEVCUT)"
+918	"ORTA  800x600  (MEVCUT)"
+919	"YÜKSEK  1024x768  (MEVCUT)"
+920	"ULTRA  1280x1024  (MEVCUT)"
+	
+; pc controller setup.....	
+	
+921	"İMLEÇ-HAREKET"
+922	"ENTER-SEÇ"
+923	"F1-OYUNCU 2"
+924	"F1-OYUNCU 1"
+925	"OYUNCU 1 KONTROL AYARLARI"
+926	"OYUNCU 2 KONTROL AYARLARI"
+927	"F2-GERİ YÜKLE"
+928	"F3-VARSAYILAN TUŞLAR"
+929	"ESC-OYNA"
+930	"BOŞ YUVA"
+931	"OYUNCU 2 İLE AYNI TUŞ"
+	
+; key selection display text....	
+	
+932	"ESC"
+933	"1"
+934	"2"          
+935	"3"            
+936	"4"          
+937	"5"         
+938	"6"
+939	"7"            
+940	"8"           
+941	"9"            
+942	"0"           
+	
+943	"EKSİ"               
+; - on main keyboard 	
+	
+944	"EŞİTTİR"        
+  	  
+945	"GERİ SİL"                
+; backspace 	
+	
+946	"TAB"             
+947	"Q"               
+948	"W"               
+949	"E"              
+950	"R"               
+951	"T"               
+952	"Y"               
+953	"U"               
+954	"I"               
+955	"O"               
+956	"P"       
+957	"SOL KÖŞELİ PARANTEZ"
+958	"SAĞ KÖŞELİ PARANTEZ"        
+	
+959	"ENTER"              
+; Enter on main keyboard 	
+	
+960	"SOL CTRL"        
+961	"A"               
+962	"S"               
+963	"D"               
+964	"F"               
+965	"G"               
+966	"H"               
+967	"J"               
+968	"K"               
+969	"L"               
+970	"NOKTALI VİRGÜL"       
+971	"KESME İŞARETİ"      
+	
+972	"TERS TIRNAK"               
+; accent grave 	
+	
+973	"SOL SHIFT"          
+974	"TERS EĞİK ÇİZGİ"       
+975	"Z"               
+976	"X"               
+977	"C"               
+978	"V"               
+979	"B"               
+980	"N"               
+981	"M"               
+982	"VİRGÜL"         
+  	  
+983	"NOKTA"    
+; . on main keyboard 	
+	
+984	"EĞİK ÇİZGİ"               
+; / on main keyboard 	
+	
+985	"SAĞ SHIFT"          
+	
+986	"ÇARPMA"            
+; * on numeric keypad 	
+	
+987	"SOL ALT"               
+	; left Alt 
+	
+988	"BOŞLUK"           
+989	"CAPS LOCK"          
+990	"F1"              
+991	"F2"              
+992	"F3"              
+993	"F4"              
+994	"F5"              
+995	"F6"              
+996	"F7"              
+997	"F8"              
+998	"F9"              
+999	"F10"             
+1000	"NUMLOCK"
+	
+1001	"KAYDIRMA KİLİDİ"
+	; Scroll Lock 
+	
+1002	"NUM 7"         
+1003	"NUM 8"         
+1004	"NUM 9"         
+	
+1005	"NUM EKSİ"            
+	; - on numeric keypad 
+	
+1006	"NUM 4"         
+1007	"NUM 5"         
+1008	"NUM 6"         
+	
+1009	"NUM ARTI"                 
+	; + on numeric keypad 
+	
+1010	"NUM 1"         
+1011	"NUM 2"         
+1012	"NUM 3"         
+1013	"NUM 0"         
+	
+1014	"NUM NOKTA"             
+	; . on numeric kypad 
+	
+1017	"OEM_102"             
+1018	"F11"      
+	
+1030	"F13"     
+1031	"F13"                 
+1032	"F14"                 
+	
+1042	"KANA"                
+	; (Japanese keyboard)            
+	
+1044	"ABNT_C1"             
+	; /? on Brazilian keyboard 
+	
+1050	"CONVERT"             
+	; (Japanese keyboard)            
+	
+1052	"CONVERT"          
+	; (Japanese keyboard)            
+	
+1054	"NOCONVERT"                 
+	; (Japanese keyboard)            
+	
+1055	"ABNT_C2"             
+	; 7e  Numpad . on Brazilian keyboard 
+	
+1070	"= TN"        
+	; 8d  = on numeric keypad (NEC PC98) 
+	
+1073	"TRACCIA PREC."           
+	; Previous Track (DIK_CIRCUMFLEX on Japanese keyboard) 
+	
+1074	"@"                  
+1075	"ÖNCEKİ PARÇA"               
+1076	"AT"          
+	
+1077	"İKİ NOKTA"               
+	; (Japanese keyboard)            
+	
+1078	"ALT ÇİZGİ"                
+1079	"KANJI"                  
+	;                     (Japan AX) 
+	
+1080	"DURDUR"           
+	;                        (J3100) 
+	
+1082	"ETİKETSİZ"           
+	; Next Track 
+	
+1085	"INVIO TN"         
+	; Enter on numeric keypad 
+	
+1086	"CTRL DX"       
+	; right control key 
+	
+1090	"NO AUDIO"                
+	
+1091	"SESSİZ"          
+	; calculator 
+	
+1092	"HESAP MAKİNESİ"           
+	""
+1094	"FERMA"           
+	
+1104	"VOLUME -"          
+	; volume down / up
+1106	"VOLUME +"            
+	
+1108	"WWW HOME"   
+1109	"WEB ANA SAYFA"         
+	; , on numeric keypad 
+	
+1111	"/ TN"              
+	; / on numeric keypad */
+	
+1113	"R SIST"           
+	
+1114	"SYSRQ"              
+	;  right Alt 
+	
+1127	"PAUSA"               
+	
+	; arrow keypad
+1129	"HOME"               
+1130	"HOME"                  
+1131	"YUKARI"                     
+	
+1133	"SINISTRA"                
+	
+1135	"DESTRA"               
+	
+1137	"FINE"                 
+1138	"END"                
+1139	"AŞAĞI"             
+1140	"PAGE DOWN"              
+1141	"INSERT"              
+	
+1149	"WIN SX"               
+	; Left / right  Windows key 
+1150	"SOL WIN"               
+1151	"SAĞ WIN"                
+	; AppMenu key 
+	
+1152	"UYGULAMALAR"
+	
+1153	"J1 SOL"
+1154	"J1 SAĞ"
+1155	"J1 YUKARI"
+1156	"J1 AŞAĞI"
+1157	"J1 Z YUKARI"
+1158	"J1 Z AŞAĞI"
+1159	"J1 Z SOL"
+1160	"J1 Z SAĞ"
+1161	"J1 YÖN PEDİ SOL"
+1162	"J1 YÖN PEDİ SAĞ"
+1163	"J1 YÖN PEDİ YUKARI"
+1164	"J1 YÖN PEDİ AŞAĞI"
+1165	"J1 Düğmesi 1"
+1166	"J1 Düğmesi 2"
+1167	"J1 Düğmesi 3"
+1168	"J1 Düğmesi 4"
+1169	"J1 Düğmesi 5"
+1170	"J1 Düğmesi 6"
+1171	"J1 Düğmesi 7"
+1172	"J1 Düğmesi 8"
+1173	"J1 Düğmesi 9"
+1174	"J1 Düğmesi 10"
+1175	"J1 Düğmesi 11"
+1176	"J1 Düğmesi 12"
+1177	"J1 Düğmesi 13"
+1178	"J1 Düğmesi 14"
+1179	"J1 Düğmesi 15"
+1180	"J1 Düğmesi 16"
+1181	"Kayıt Verisi Yok"
+	
+1182	"Oyna"
+1183	"Kontrol cihazı seçenekleri"
+1184	"Oyuncu 1 kontrol ayarları"
+1185	"ESC tuşuna basın"
+1186	"Oyuncu 2"
+1187	"Sola git"
+1188	"Sağa git"
+1189	"Yukarı git"
+1190	"Aşağı git"
+1191	"Karakter değiştir"
+1192	"Özel"
+1193	"Zıpla"
+1194	"Eylem"
+1195	"Sonraki karakter"
+1196	"Önceki karakter"
+1197	"Başlat/duraklat"
+1198	"boş"
+1199	"İmleç hareketi"
+1200	"ENTER-seç"
+1201	"Eski ayarlara dön"
+1202	"Varsayılan tuşlar"
+1203	"Oyna"
+1204	"Sol"
+1205	"Sağ"
+1206	"Aşağı"
+1207	"Yukarı"
+1208	"Düğme"
+1209	"ESC'ye basın"
+1210	"Video Seçenekleri"
+1211	"Düşük"
+1212	"Orta"
+1213	"Yüksek"
+1214	"Ultra"
+1215	"Geri"
+1216	"Önceki görüntü ayarını geri yükle"
+1217	"Bu görüntü ayarını koru"
+1218	"Windows'a çıkış"
+	
+1219	"J1 Kaydırıcı 1"
+1220	"J1 Kaydırıcı 2"
+1221	"J1 Kaydırıcı 3"
+1222	"J1 Kaydırıcı 4"
+1223	"Ses Seçenekleri"
+	
+1225	"DEVAM ETMEK İÇİN KONTROL CİHAZINI YENİDEN BAĞLAYIP START'A BASIN"
+1226	"DEVAM ETMEK İÇİN KONTROL CİHAZINI YENİDEN BAĞLAYIP START'A BASIN"
+	
+1227	"Değişikliklerden Vazgeç"
+1228	"Varsayılanlara Sıfırla"
+1229	"Oyuna Geri Dön"
+1230	"Işıma filtresi"
+1231	"Arazi Yansımaları"
+1232	"Plastik Yansımalar"
+1233	"Gölge haritalama"
+1234	"Kabartma haritalama"
+1235	"LEGO Star Wars'u Başlat"
+1236	"LEGO Star Wars'u Kaldır"
+1237	"LEGO Star Wars Oyun Sitesi"
+1238	"Gelişmiş Seçenekler"
+1239	"Otomatik Kayıt"
+1240	"Sabit diskte %d%s boş blok var"
+1241	"Oyun yükleniyor. Lütfen Xbox konsolunuzu kapatmayın."
+1242	"Oyun kaydediliyor. Lütfen Xbox konsolunuzu kapatmayın."
+1243	"Xbox'ınızda oyunları kaydetmeye yetecek kadar boş blok yok. Kaydetmeden devam etmek için A'ya veya daha fazla blok boşaltmak için B'ye basın."
+1244	"Xbox kontrol paneline git"
+1245	"Kaydedilen oyun hasarlı görünüyor ve kullanılamıyor. Devam etmek için A'ya basın."
+1246	"Otomatik kayıt artık sabit diskteki %i numaralı kaydı kullanacak."
+1247	"Efekt Seçenekleri"
+1249	"Efekt Seçeneklerine İhtiyacınız Var"
+1250	"KENAR YUMUŞATMA"
+1251	"Kontrol cihazı ayarlarını değiştirmek için ENTER'a basın"
+1252	"Kayıtlı oyun yok."
+1253	"Kaydedilen oyun hasarlı görünüyor ve kullanılamıyor."
+1254	"Depolama Cihazını Seçin"
+1255	"Yeni kayıt"
+1256	"Kontrol Paneline Dön"
+1257	"Xbox'ınızda oyun kaydetmeye yetecek boş blok yok. %d blok daha boşaltmanız gerekiyor. Kaydetmeden devam etmek için A'ya, yer açmak için B'ye basın."
+1258	"Xbox kontrol paneline dönmek istediğinizden emin misiniz? Kaydedilmemiş tüm ilerleme kaybolacak."
+1259	"Xbox'ınızda oyunları kaydetmeye yetecek kadar boş blok yok."
+1260	"Xbox'ınızda ek oyun kaydetmeye yetecek boş blok yok. Her ek kayıt için %d boş blok gerekiyor."
+1261	"%s için izin verilen en fazla kayıt sayısına ulaştınız. Yeni kayıt oluşturmak için bazı mevcut kayıtları silmeniz gerekiyor."
+1262	"Kontrol cihazı bağlayın"
+1263 "Devam etmek için A'ya, daha fazla yer açmak için B'ye basın."
+1264 "Yer açmak için B'ye basarsanız kaydedilmemiş tüm ilerleme kaybolacak."
+1265 "Silme tamamlandı"
+1266	"Yukarıdaki simgeyi ekranda gördüğünüzde Xbox konsolunuzu kapatmayın"
+1267	"Kontrol cihazı ata"
+
+;	
+; Customiser pieces 1300...1399	
+;	
+1300	"Prenses"
+1301	"Maul"
+1302	"Bikini"
+1303	"Tarkin"
+1304	"Casus"
+1305	"Tusken"
+1306	"Akıncı"
+1307	"Ben"
+1308	"Büyük Moff"
+1309	"C"
+1310	"3PO"
+1311	"Asi"
+1312	"Pilot"
+1313	"Darth"
+1314	"Vader"
+1315	"Boba"
+1316	"Fett"
+1317	"Leia"
+1318	"Han"
+1319	"Solo"
+1320	"Luke"
+1321	"Skywalker"
+1322	"Kenobi"
+1323	"Ölüm Yıldızı"
+1324	"İmparator"
+1325	"Chew"
+1326	"Bacca"
+1327	"Fırtına"
+1328	"Asker"
+1329	"Subay"
+1330	"Obi-Wan"
+1331	"Işın Kılıcı"
+1332	"Palpatine"
+1333	"İmparatorluk"
+1334	"Bith"
+1335	"Trompetçi"
+1336	"Ponda"
+1337	"Baba"
+1338	"Dave"
+1339	"Bob"
+1340	"Safari"
+1341	"Kapüşonlu"
+1342	"Bespin"
+
+
+1349	"SAVAŞ GEMİSİ BİRLİĞİ (ORİJİNAL)"
+1350	"Bölüm II"
+1351	"KLONLARIN SALDIRISI"
+1352	"KAMINO'DA KEŞİF"
+1353	"DROID FABRİKASI"
+1354	"JEDI SAVAŞI"
+1355	"SAVAŞ GEMİSİ BİRLİĞİ"
+1356	"KONT DOOKU"
+1357	"Bölüm II tamamlandı"
+1358	"BÖLÜM II BONUSU"
+	
+1359	"Bölüm III"
+1360	"SITH'İN İNTİKAMI"
+1361	"CORUSCANT YÖRÜNGESİNDE SAVAŞ"
+1362	"ŞANSÖLYE TEHLİKEDE"
+1363	"GENERAL GRIEVOUS"
+1364	"KASHYYYK'İN SAVUNMASI"
+1365	"JEDI'IN ÇÖKÜŞÜ"
+1366	"DARTH VADER"
+1367	"Bölüm III tamamlandı"
+1368	"BÖLÜM III BONUSU"
+
+	
+1400	"Beyaz"
+1401	"Gri"
+1402	"Siyah"
+1403	"Kahverengi"
+1404	"Yeşil"
+1405	"Mavi"
+1406	"Turuncu"
+1407	"Pembe"
+1408	"Kırmızı"
+1409	"Bej"
+1410	"Sarı"
+
+1411 "SENATO"
+1412 "UTAPAU"
+1413 "HOTH"
+1414 "KASHYYYK"
+1415 "KAMINO"
+1416 "DAGOBAH"
+1417 "Oyuncuların puanları kaybolacak."
+1418 "Tüm Karakterler"
+1419 "Jedi Karakterleri"
+1420 "Blaster Kullanan Karakterler"
+1421 "Ödül Avcıları"
+1422 "Düello"
+1423 "Düşmanlarla Savaş"
+1424 "LEGO Parçaları Topla"
+1425 "İKİ KİŞİLİK ARCADE"
+1426 "Her iki oyuncu da oyunda olmalıdır"
+1427 "Seviye kilitli"
+1428 "Yeterli karakter yok"
+1429 "Puanları Sıfırla"
+1430 "Tümü"
+1431 "Blaster"
+1432 "Mod"
+1433	"BONUS"
+1434	"FRAGMANLAR"
+1435	"Tanıtım Gösterimi"
+1436	"Thrillville"
+1437	"LEGO Star Wars Fragmanı"
+1438	"LEGO Star Wars 2: Fragman 1"
+1439	"LEGO Star Wars 2: Fragman 2"
+1440	"LEGO Star Wars 2: Fragman 3"
+1441 "Yukarı/Aşağı Yönünü Ters Çevir"
+1442	"Hedef"
+1443	"Puanlar"
+1444	"Rakibiniz kazanacak."
+1445	"Galibiyet kazanamayacaksınız."
+1446	"Kazanmak için belirlenen hedefe ulaşmalısınız."
+
+1447	"Indiana Jones artık mağazadan satın alınabiliyor."
+1449 "%100 Tamamlandı! Artık karakter düzenleyicide Süper Jedi Güçlerinin sırrını bulabilirsiniz..."
+
+; TRCs ran out of space - continued at 1450...	
+	
+1450	"Titreşim"
+1451	"Sol Tetik"
+1452	"Sağ Tetik"
+1453	"1. yuvadaki hafıza kartında (PS2) bulunan %s verisi bozuk."
+1454	"Bozuk verileri silmeden ilerlemenizi kaydedemezsiniz."
+1455	"Etkin oyuncu profiliniz yok. Etkin bir profil olmadan oyun ilerlemenizi kaydedemezsiniz. Profil oluşturmak veya yüklemek için Xbox Guide düğmesine basın. Devam etmek için ~0ý~~ tuşuna basın."
+1456	"%s için izin verilen en fazla kayıt sayısına ulaştınız. Yeni kayıt oluşturmak için bazı mevcut kayıtları silmeniz gerekiyor."
+1457	"Mevcut bir kaydın üzerine yazmadığınız sürece ilerlemenizi kaydedemezsiniz."
+1458	"Seçilen depolama cihazında %s kaydı yok"
+1459	"Otomatik kayıt artık %i numaralı kaydı kullanacak."
+1460	"Yukarıdaki simgeyi ekranda gördüğünüzde konsolunuzu kapatmayın veya depolama cihazını çıkarmayın."
+1461	"Mevcut depolama cihazında yeni kayıt için yeterli alan yok. Her ek kayıt için %i KB gerekiyor."
+1462	"Depolama Cihazını Seçin"
+1463	"Kayıt yapabilmek için en az %i KB boş alanı olan bir depolama cihazı seçin."
+1464	"Geçerli bir depolama cihazı seçilmedi."
+1465	"Mevcut depolama cihazında oyunları kaydetmek için yeterli alan yok."
+1466	"Bu depolama cihazına yeni kayıt eklenemez. Oyunda yalnızca %i kayıt yuvasına erişilebilir. Sayıyı azaltmak için kontrol panelini kullanın."
+1467	"Bu depolama cihazında çok fazla kayıt var. Oyunda yalnızca ilk %i kayıt yuvasına erişilebilir. Sayıyı azaltmak için kontrol panelini kullanın."
+1468	"Depolama cihazı çıkarıldı veya değiştirildi."
+1469	"İçerik kaydediliyor. Lütfen konsolunuzu kapatmayın."
+
+	
+; PSP Messages	
+	
+1500	"Memory Stick™ takılı değil"
+1501	"Memory Stick™'te yeterli alan yok"
+1502	"Kayıt yapabilmek için en az %i KB boş alanı olan bir Memory Stick™ takın."
+1503	"Otomatik kayıt artık Memory Stick™ üzerindeki %i numaralı kaydı kullanacak."
+1504	"Yukarıdaki simge ekrandayken Memory Stick™'i çıkarmayın; sistemi yeniden başlatmayın veya kapatmayın."
+1505	"Memory Stick™ çıkarıldı veya sistem uyku moduna girip çıktı."
+1506	"Oyun Oluştur"
+1507	"WLAN anahtarı kapalı"
+1508	"Ağa bağlanılıyor..."
+1509	"Ağ bağlantısı kesildi"
+1510	"Oyun sahibine bağlanılıyor..."
+1511	"Oyun sahibiyle bağlantı kesildi"
+1512	"Ağa erişiliyor..."
+1513	"Ağla iletişim kuruluyor..."
+1514	"Ağ bağlantısı kesiliyor..."
+1515	"Oyun sahibi bağlantınızı reddetti"
+1516	"Sistem askıya alındı"
+1517	"Ağa bağlanılamadı"
+1518	"Bağlantı Hatası: WLAN anahtarı kapalı. Lütfen WLAN anahtarını açın."
+1519	"Tüm kayıt verileri arasından silmek istediklerinizi seçin."
+1520	"İlerleme: %.1f%%"
+1521	"Oynanan Süre: %s"
+1522	"Kablosuz Lobi"
+1523	"Lütfen bekleyin, oyun sahibi ilerlemeyi kaydediyor."
+1524	"Oyuna Katıl"
+1525	"Sistem uyku moduna girip çıktığı için yükleme kesildi. Tekrar denemek ister misiniz?"
+1526	"Sistem uyku moduna girip çıktığı için kayıt işlemi kesildi. Tekrar denemek ister misiniz?"
+1527	"%s her kayıt için Memory Stick™ üzerinde %i KB yer kullanır."
+1528	"Diğer oyuncuyla bağlantı kesildi."
+
+; Mission 1	
+;	
+1600	"Acımasız suç lordu Jabba the Hutt, galaksinin önde gelen isimlerini kaçırıp fidye karşılığında alıkoymayı planlıyor."
+1601	"Bir grup acımasız ödül avcısı, Jabba'nın planını gerçekleştirmek için bir araya geldi."
+1602	"İlk hedefleri, şu anda Naboo gezegeninin yörüngesinde gizli bir görevde olan Jedi Qui-Gon Jinn...."
+;	
+; Mission 2	
+;	
+1603	"Acımasız suç lordu Jabba the Hutt, galaksinin önde gelen isimlerini kaçırıp fidye karşılığında alıkoymayı planlıyor."
+1604	"Naboo'nun kraliçesi de artık Hutt'un uğursuz hırslarının hedefi."
+1605	"Bir grup acımasız ödül avcısı, Jabba'nın planını uygulayıp Kraliçe Amidala'yı yakalamak için bir araya geldi...."
+;	
+; Mission 3	
+;	
+1606	"Acımasız suç lordu Jabba the Hutt, galaksinin önde gelen isimlerini kaçırıp fidye karşılığında alıkoymayı planlıyor."
+1607	"Ancak bu kez Jabba'nın aldığı bilgi yanlış."
+1608	"Ödül avcılarını, aslında hiçbir önemi olmayan Gungan Jar Jar Binks'i bulup yakalamaları için Naboo'ya gönderdi...."
+;	
+; Mission 4	
+;	
+1609	"Acımasız suç lordu Jabba the Hutt, galaksinin önde gelen isimlerini kaçırıp fidye karşılığında alıkoymayı planlıyor."
+1610	"Soylu Jedi'lar bile Hutt'un uğursuz hırslarının hedefi hâline geldi."
+1611	"Bir grup acımasız ödül avcısı, Jabba'nın planını gerçekleştirmek için bir araya geldi. Sıradaki hedefleri, şu anda Geonosis'teki Mace Windu...."
+;	
+; Mission 5	
+;	
+1612	"Acımasız suç lordu Jabba the Hutt, galaksinin önde gelen isimlerini kaçırıp fidye karşılığında alıkoymayı planlıyor."
+1613	"Soylu Jedi'lar bile Hutt'un uğursuz hırslarının hedefi hâline geldi."
+1614	"Bir grup acımasız ödül avcısı, Jabba'nın planını gerçekleştirmek için bir araya geldi. Sıradaki hedefleri, şu anda Kamino'daki Kit Fisto...."
+;	
+; Mission 6	
+;	
+1615	"Acımasız suç lordu Jabba the Hutt, galaksinin önde gelen isimlerini kaçırıp fidye karşılığında alıkoymayı planlıyor."
+1616	"Soylu Jedi'lar bile Hutt'un uğursuz hırslarının hedefi hâline geldi."
+1617	"Bir grup acımasız ödül avcısı, Jabba'nın planını gerçekleştirmek için bir araya geldi. Sıradaki hedefleri, Geonosis savaş arenasındaki Luminara Unduli...."
+;	
+; Mission 7	
+;	
+1618	"Acımasız suç lordu Jabba the Hutt, galaksinin önde gelen isimlerini kaçırıp fidye karşılığında alıkoymayı planlıyor."
+1619	"Soylu Jedi'lar bile Hutt'un uğursuz hırslarının hedefi hâline geldi."
+1620	"Bir grup acımasız ödül avcısı, Jabba'nın planını gerçekleştirmek için bir araya geldi. Sıradaki hedefleri, Cumhuriyet hücum kruvazörüne komuta eden Ki-Adi Mundi...."
+;	
+; Mission 8	
+;	
+1621	"Acımasız suç lordu Jabba the Hutt, Asi İttifakı üyelerini kaçırmaları için bir grup acımasız ödül avcısı görevlendirdi."
+1622	"Açgözlü paralı askerler, ödül peşinde sınır tanımıyor."
+1623	"Kashyyyk gezegeninde, evinden çok uzakta bulunan tek başına bir Asi askerinin bile peşine düşecekler...."
+;	
+; Mission 9	
+;	
+1624	"Acımasız suç lordu Jabba the Hutt, galaksinin önde gelen isimlerini kaçırıp fidye karşılığında alıkoymayı planlıyor."
+1625	"Soylu Jedi'lar bile Hutt'un uğursuz hırslarının hedefi hâline geldi."
+1626	"Bir grup acımasız ödül avcısı, Jabba'nın planını gerçekleştirmek için bir araya geldi. Sıradaki hedefleri, Jedi Tapınağı'ndaki Shaak Ti...."
+;	
+; Mission 10	
+;	
+1627	"Acımasız suç lordu Jabba the Hutt, galaksinin önde gelen isimlerini kaçırıp fidye karşılığında alıkoymayı planlıyor."
+1628	"Bir grup acımasız ödül avcısı, Jabba'nın planını gerçekleştirmek için bir araya geldi. "
+1629	"Utapau gezegenindeki Komutan Cody'nin Cumhuriyet ordusundaki yüksek rütbesi, onu değerli bir hedef yapıyor...."
+
+;
+;Ep 1
+	
+1630	"THEED SARAYI"
+1631	"Cumhuriyet, Ticaret Federasyonu tehdidiyle uğraşırken ve zalim Sith, Jedi'ları yok etmeyi planlarken galakside günlük yaşam sürüyor."
+1632	"Naboo'daki Theed Sarayı'nda cesur maceracılar, bir milyon LEGO parçasını en kısa sürede toplamak için yarışıyor."
+1633	"Kargaşa içindeki bir dünyanın çetin, acımasız yaşamı...."
+
+;Ep1
+
+1634	"TATOOINE"
+1635	"Cumhuriyet, Ticaret Federasyonu tehdidiyle uğraşırken ve zalim Sith, Jedi'ları yok etmeyi planlarken galakside günlük yaşam sürüyor."
+1636	"Tatooine'deki Pod yarış arenasında cesur maceracılar, bir milyon LEGO parçasını en kısa sürede toplamak için yarışıyor."
+1637	"Kargaşa içindeki bir dünyanın çetin, acımasız yaşamı...."
+;	
+;Ep2
+1638	"GEONOSIS"
+1639	"Cumhuriyet, Ticaret Federasyonu tehdidiyle uğraşırken ve zalim Sith, Jedi'ları yok etmeyi planlarken galakside günlük yaşam sürüyor."
+1640	"Geonosis'teki droid fabrikasında cesur maceracılar, bir milyon LEGO parçasını en kısa sürede toplamak için yarışıyor."
+1641	"Kargaşa içindeki bir dünyanın çetin, acımasız yaşamı...."
+
+;Ep2
+
+1642	"CORUSCANT"
+1643	"Cumhuriyet, Ticaret Federasyonu tehdidiyle uğraşırken ve zalim Sith, Jedi'ları yok etmeyi planlarken galakside günlük yaşam sürüyor."
+1644	"Şehir gezegeni Coruscant'ta cesur maceracılar, bir milyon LEGO parçasını en kısa sürede toplamak için yarışıyor."
+1645	"Kargaşa içindeki bir dünyanın çetin, acımasız yaşamı...."
+;
+;Ep3
+
+1646	"MUSTAFAR"
+1647	"Cumhuriyet, Ticaret Federasyonu tehdidiyle uğraşırken ve zalim Sith, Jedi'ları yok etmeyi planlarken galakside günlük yaşam sürüyor."
+1648	"Dış Halka'daki volkanik Mustafar sisteminde cesur maceracılar, bir milyon LEGO parçasını en kısa sürede toplamak için yarışıyor."
+1649	"Kargaşa içindeki bir dünyanın çetin, acımasız yaşamı...."
+
+;Ep3
+1650	"KASHYYYK"
+1651	"Cumhuriyet, Ticaret Federasyonu tehdidiyle uğraşırken ve zalim Sith, Jedi'ları yok etmeyi planlarken galakside günlük yaşam sürüyor."
+1652	"Wookieelerin ana gezegeni Kashyyyk'te cesur maceracılar, bir milyon LEGO parçasını en kısa sürede toplamak için yarışıyor."
+
+
+; Bonus	
+1654	"İç savaş sürüyor. Gizli bir üsten saldıran Asi uzay gemileri, zalim Galaktik İmparatorluğa karşı ilk zaferlerini kazandı."
+1655	"Prenses Leia Organa artık İmparatorluğun yeni silahı Ölüm Yıldızı'nın planlarını elinde tutuyor. Ancak gemisi Darth Vader ve Stormtrooper birlikleri tarafından durdurulup ele geçiriliyor...."
+
+1656	"BONUS SEVİYELERİ"
+1657	"Güç Parçası dedektörü"
+1658	"Süper tokat"
+1659	"Atış sektirme"
+1660	"Güç'le kanca sıçrayışı"
+1661	"Süper termal patlatıcı"
+1662	"Askerleri silahsızlandırma"
+1663	"Patlayan blaster atışları"
+1664	"Akıllı araç bombası"
+1665	"Telsiz engelleme"
+1666	"Kusursuz sektirme"
+1667	"Güç'le çekme"
+1668	"Süper astromek"
+1669	"Karanlık Taraf"
+1670	"Süper Jedi darbesi"
+1671	"Karakterlerden LEGO parçaları"
+;@@@
+1672	"Güney Amerika, 1936"
+1673 "Fragman"
+
+;Motion sensor
+1675	"Bu seviyede hareket sensörü kullanılabilir"
+1676	"Yön vermek için kontrol cihazını sola/sağa eğin"
+1677	"Hızlanmak veya yavaşlamak için kontrol cihazını yukarı/aşağı eğin"
+1678	"Aracı hareket ettirmek için kontrol cihazını eğin"
+
+;
+;Online messages
+;
+1700	"Oyun Ara"
+1701	"Arama ölçütleri"
+1702	"Mevcut Oyunlar"
+1703	"Oyun adı"
+1704	"Oyuncu adı"
+1705	"Gecikme süresi"
+1706	"Oyun bağlantısı kesildi"
+1707	"Diğer oyuncu oyunu terk etti"
+1708	"Diğer oyuncuyu oyundan çıkar"
+1709	"Diğer Oyuncuyu Çıkar"
+;@@@
+1710	"Xbox LIVE"
+1711	"Herhangi"
+1712	"[player name] oyununuza katılmak istiyor"
+1713	"Bağlan"
+1714	"Bağlanıyor..."
+1715	"Oyunlar aranıyor..."
+1716	"Eşitleniyor..."
+1717	"Diğer oyuncuyla eşitleniyor"
+1718	"Ağ hatası"
+1719	"Davetlerimi Gör"
+1720	"Uygun Oyun Yok"
+1721	"[player name] oyundan ayrıldı"
+1722	"Oyun şimdi kapanacak"
+1723	"Bağlantı başarısız oldu"
+1724	"Yalnızca Davetle"
+1725	"Herkes Katılabilir"
+1726	"Herkese Açık Oyun"
+1727	"Arkadaş Davet Et"
+1728	"Xbox LIVE Ayarları"
+1729	"Bağlı"
+;@@@
+1730	"Bölüm Ara"
+1731	"Arama Alanı"
+1732	"Hiçbir arkadaşınız çevrimiçi değil"
+1733	"PLAYSTATION®Network"
+;Live	
+	
+1734	"Oyundan çıkarıldınız"
+1735	"İkinci oyuncu çıkarılacak ve oyun bağlantısı kesilecek. Emin misiniz?"
+1736	"Xbox LIVE'a bağlandınız. Xbox LIVE oyuncu profillerini oyununuza katılmaya davet edebilirsiniz"
+1737	"Xbox LIVE'a bağlandınız. Xbox LIVE oyuncu profilleri oyununuza katılabilecek"
+1738	"Xbox LIVE'a bağlı değilsiniz. Xbox LIVE oyuncu profilleri oyununuza katılamayacak"
+1739	" yine barda takılıyor"
+1740	" oynuyor "
+1741	"Hareket Sensörü İşlevi"
+1742	"Bağlantı başarısız oldu. Oyun dolu."
+1743	"Seçiliyor"
+1744	"Seçildi"
+1745	"Onaylandı"
+1746	"PLAYSTATION®Network'e bağlandınız. Arkadaşlarınızı oyununuza katılmaya davet edebilirsiniz"
+1747	"PLAYSTATION®Network'e bağlandınız. Diğer oyuncular oyununuza katılabilecek"
+1748	"PLAYSTATION®Network'e bağlı değilsiniz. Diğer oyuncular oyununuza katılamayacak"
+1749	"PLAYSTATION®Network Ayarları"
+1750	"sizi LEGO Star Wars: Tüm Seri oynamaya davet etti"
+1751	"Bu simgeyi gördüğünüzde diğer oyuncuyu bekliyorsunuz demektir..."
+1752	"Arama Modu"
+1753	"Oyuncu Kartı"
+1754	"Yenile"
+1755	"PLAYSTATION®Network'te Oturum Açın"
+1756	"Xbox LIVE oyununun bağlantısı kesildi"
+1757	"Oyuncunun bağlantısı kesildi"
+
+
+; Wii hints
+;instead of 631
+1800	"Jedi olarak oynarken ışın kılıcınızı savurmak için [ACTION] tuşuna basın veya Wii Remote'u sallayın."
+;instead of 601
+1801	"Parlayan LEGO nesnelerinde Güç'ü kullanmak için [SPECIAL] tuşunu basılı tutun. Güç'ü daha hızlı kullanmak için Nunchuk'u sallayın."
+;instead of 604
+1802	"LEGO yığınlarına yaklaşıp inşa etmek için [SPECIAL] tuşunu basılı tutun. Daha hızlı inşa etmek için Wii Remote ve Nunchuk'u sırayla yukarı aşağı hareket ettirin."
+;instead of 610
+1803	"Blaster kullanan karakterler kancalarıyla başka bölgelere geçebilir. Kırmızı halkaların üzerinde durup [SPECIAL] tuşuna basın veya Wii Remote'u kancaya doğru yukarı sallayın."
+;instead of 613
+1804	"Blaster atışlarından kaçmak veya onları sektirmek için [ACTION] tuşuna basın ya da Wii Remote'u yatay tutun."
+
+; Indy Demo	
+2001	"Bazı nesneler taşınabilir. Almak için [SPECIAL] tuşuna basın."
+2002	"Nesneleri bırakmak için [SPECIAL] tuşuna tekrar basın. Fırlatmak için [ACTION] tuşuna basın."
+2003	"Sarmaşıklara ve iplere tutunmak için [JUMP] tuşuyla zıplayın."
+2004	"Bırakıp atlamak için [JUMP] tuşuna tekrar basın."
+2005	"Bazı bloklar çekilebilir. [SPECIAL] tuşuyla tutun"
+2006	"Sarmaşık veya ip bulunmadığında boşlukları kırbaçla aşın"
+2007	"Bir çıkıntıya asılıyken yukarı tırmanmak için [UP], aşağı bırakmak için [DOWN] tuşuna basın. Ayrıca sağa sola hareket edebilirsiniz."
+2008	"Antik rünleri yalnızca akademisyen karakterler anlayabilir. Çevirmek için [SPECIAL] tuşuna basın"

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SRXE" developer="52" />
+  <options>
+    <section name="Generator Rex">
+      <option name="Türkçe" id="tr" default="1">
+        <choice name="Etkin">
+          <patch id="tr" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr">
+    <file disc="/StrapReminder/en.tpl" external="SRXE52/files/StrapReminder/en.tpl" resize="false" />
+    <file disc="/Data.pak" external="SRXE52/files/Data.pak" resize="false" />
+    <file disc="/Data.dat" external="SRXE52/files/Data.dat.tail" offset="0xe4b2f40" length="0x33e692" resize="true" />
+    <file disc="/hbm/message" external="SRXE52/files/hbm/message" resize="true" />
+    <file disc="/hbm/layout/ENG" external="SRXE52/files/hbm/layout/ENG" resize="true" />
+  </patch>
+</wiidisc>

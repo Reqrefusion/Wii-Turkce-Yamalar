@@ -1,0 +1,745 @@
+{
+  "version": 1,
+  "fonts": {
+    "Shell/CommonGUI.bdg#17:18": {
+      "name": "ARIALBLACK24",
+      "kind": 1,
+      "source": {
+        "meta": "5edfa6268b9a3627e2be5400df9a2492b0cdad0cda1a060a2b94dc9e84601b71",
+        "atlas": "b9d6e02575cf0db9e4e59eac7406fe60723d5affa2a5071c6a1f29116630585b",
+        "descriptor": "9ccb864b2bf95fdaaeb869e06572d01babcf20245e29cda45516b3195994cfc1"
+      },
+      "baseline": {
+        "meta": "b370651ac1d39f1d2a20a0120e384b7e305f83916b436f86b90efa561c475c0a",
+        "atlas": "a02dcc5b9d1b9de69b676e1542b039a312f6b4bd5e80ea825b79318ce41fdcc5",
+        "descriptor": "ee6a8687ce10410598d4ee9a101a2dd332bbbf5687f950195ed588d2ed834753"
+      },
+      "source_size": [
+        260,
+        210
+      ],
+      "output_size": [
+        260,
+        244
+      ],
+      "source_characters_hex": "204142434445464748494a4b4c4d4e4f505152535455565758595a6162636465666768696a6b6c6d6e6f707172737475767778797a30313233343536373839212e2c28292324252b2d3d3a3b3f5b5d5f2fae27c4e4e0e3e8e9eaedf3f6fcf1c1c3c9d3c0dfdc817dd6f2bfe1a1d1eef4cee2cccafbc8fa2020202020202020",
+      "output_characters_hex": "204142434445464748494a4b4c4d4e4f505152535455565758595a6162636465666768696a6b6c6d6e6f707172737475767778797a30313233343536373839212e2c28292324252b2d3d3a3b3f5b5d5f2fae27c4e4e0e3e8e9eaedf3f6fcf1c1c3c9d3c0dfdc817dd6f2bfe1a1d1eef4cee2cccafbc8fa2020202020202020c7e7d0f0ddfddefe",
+      "source_alias_hex": "816627",
+      "output_alias_hex": "816627",
+      "source_records_sha256": "7ca8d159ced4c777b8f8b3aa3660fb35f757f26de50cdf30d94e9ec1e4b9f140",
+      "glyphs": [
+        {
+          "code": 199,
+          "char": "Ç",
+          "donor": "C",
+          "donor_record_hex": "d54a2d3e6227763e2549923ea435da3e0000803f00009041000000000000c84143000000",
+          "output_record_hex": "000000001cb9913d1d6d5e3f86607d3f0000803f00009041000000000000c841c7000000",
+          "source_roi": [
+            44,
+            63,
+            60,
+            90
+          ],
+          "output_roi": [
+            0,
+            19,
+            212,
+            242
+          ],
+          "size": [
+            19,
+            30
+          ],
+          "mask": "ARIALBLACK24/c7.png",
+          "source_crop_sha256": "7632b7b87641f194dec1f93e2d9839b09750b610d45c849157d6c8ba1958e83a",
+          "baseline_crop_sha256": "3d6196c745401b2293aa2ea39c0c59408243b4b7958b4ca6973630b48a2530ec"
+        },
+        {
+          "code": 231,
+          "char": "ç",
+          "donor": "c",
+          "donor_record_hex": "4fecc43e3772e33e00000000fed80f3e0000803f00007041000000000000a04163000000",
+          "output_record_hex": "d9899d3dbdd00b3e1d6d5e3f86607d3f0000803f00007041000000000000a041e7000000",
+          "source_roi": [
+            100,
+            116,
+            0,
+            30
+          ],
+          "output_roi": [
+            20,
+            36,
+            212,
+            242
+          ],
+          "size": [
+            16,
+            30
+          ],
+          "mask": "ARIALBLACK24/e7.png",
+          "source_crop_sha256": "f30f73405272e7b39676f5228f76e9484a3f7516acaf0e57f7b9be977fa050e4",
+          "baseline_crop_sha256": "b2c44bcb538bbfcfc0ea7f596ae1d098212ed3383efc2eaa29752d498184d87b"
+        },
+        {
+          "code": 208,
+          "char": "Ğ",
+          "donor": "G",
+          "donor_record_hex": "143b313ea1177a3e2549123e1111913e0000803f00009041000000000000c84147000000",
+          "output_record_hex": "1cb9113ea9955a3e1d6d5e3f86607d3f0000803f00009041000000000000c841d0000000",
+          "source_roi": [
+            45,
+            64,
+            30,
+            60
+          ],
+          "output_roi": [
+            37,
+            56,
+            212,
+            242
+          ],
+          "size": [
+            19,
+            30
+          ],
+          "mask": "ARIALBLACK24/d0.png",
+          "source_crop_sha256": "755f9800300a8a2b4aadfc21c9f3f7d68afcf8734a63084b0d1982986cdeac38",
+          "baseline_crop_sha256": "90aba80efc0ca25b03cc686c47d1522ff32bbe6d894aa182b2999d62e61b09d6"
+        },
+        {
+          "code": 240,
+          "char": "ğ",
+          "donor": "g",
+          "donor_record_hex": "043f303fe8853e3f6edb363faed15a3f0000803f00006041000000000000a04167000000",
+          "output_record_hex": "087e603ecdcc8c3e1d6d5e3f86607d3f0000803f00006041000000000000a041f0000000",
+          "source_roi": [
+            179,
+            194,
+            150,
+            180
+          ],
+          "output_roi": [
+            57,
+            72,
+            212,
+            242
+          ],
+          "size": [
+            15,
+            30
+          ],
+          "mask": "ARIALBLACK24/f0.png",
+          "source_crop_sha256": "4f4724634919a79f5b6444dfe0249e864d72a30c0254fb1fa757f2ce8da8b685",
+          "baseline_crop_sha256": "f627294df43a8f887bf6fe09d8308e74e43635f38f8df75bde8e8e54fd54e1da"
+        },
+        {
+          "code": 221,
+          "char": "İ",
+          "donor": "I",
+          "donor_record_hex": "f4426f3f5ba9753f2549123f643f363f0000803f0000c040000000000000c84149000000",
+          "output_record_hex": "fcc08f3ec98d9c3e1d6d5e3f86607d3f0000803f0000c040000000000000c841dd000000",
+          "source_roi": [
+            243,
+            250,
+            120,
+            150
+          ],
+          "output_roi": [
+            73,
+            80,
+            212,
+            242
+          ],
+          "size": [
+            7,
+            30
+          ],
+          "mask": "ARIALBLACK24/dd.png",
+          "source_crop_sha256": "ff789daa18a202889c2915794f599325fe6a7a68690e862f8410edc268fe3c9d",
+          "baseline_crop_sha256": "5945235efb536511dbccd87ac199678dcd0614a17fb206414aade59f1b7101f1"
+        },
+        {
+          "code": 253,
+          "char": "ı",
+          "donor": "i",
+          "donor_record_hex": "7223773fc98d7c3f00000000fed80f3e0000803f0000a040000000000000c84169000000",
+          "output_record_hex": "f8819f3ea556aa3e1d6d5e3f86607d3f0000803f0000a040000000000000c841fd000000",
+          "source_roi": [
+            251,
+            257,
+            0,
+            30
+          ],
+          "output_roi": [
+            81,
+            87,
+            212,
+            242
+          ],
+          "size": [
+            6,
+            30
+          ],
+          "mask": "ARIALBLACK24/fd.png",
+          "source_crop_sha256": "3346854252562ff65d89ccb04752f6deb69fb2ae4697f27883b3fcaf8294395a",
+          "baseline_crop_sha256": "4255736e0374d142df5b862758b319292b37ca10220be0e79f60e123bd960954"
+        },
+        {
+          "code": 222,
+          "char": "Ş",
+          "donor": "S",
+          "donor_record_hex": "f8819f3e0000c03e6edb363faed15a3f0000803f00008041000000000000c84153000000",
+          "output_record_hex": "d54aad3eddc8cd3e1d6d5e3f86607d3f0000803f00008041000000000000c841de000000",
+          "source_roi": [
+            81,
+            98,
+            150,
+            180
+          ],
+          "output_roi": [
+            88,
+            105,
+            212,
+            242
+          ],
+          "size": [
+            17,
+            30
+          ],
+          "mask": "ARIALBLACK24/de.png",
+          "source_crop_sha256": "72183945f5db5d704974fd16c5077f06519cd18f9c337d6daeffe0b820b278ff",
+          "baseline_crop_sha256": "fd916be1571a0d3ee2360d523405c6c3903a18f8081b13301f7c0814f2589398"
+        },
+        {
+          "code": 254,
+          "char": "ş",
+          "donor": "s",
+          "donor_record_hex": "143b313ff8813f3f00000000fed80f3e0000803f00006041000000000000a04173000000",
+          "output_record_hex": "0cbdd03ed54aed3e1d6d5e3f86607d3f0000803f00006041000000000000a041fe000000",
+          "source_roi": [
+            180,
+            195,
+            0,
+            30
+          ],
+          "output_roi": [
+            106,
+            121,
+            212,
+            242
+          ],
+          "size": [
+            15,
+            30
+          ],
+          "mask": "ARIALBLACK24/fe.png",
+          "source_crop_sha256": "b53021f6574cfb9dc5149f2920e0804c835aca6dcef193e121170c75a7d497c1",
+          "baseline_crop_sha256": "e42b2a237e00f6ad0b82c11896bdad79af552a53e966c78a17f56c4c8e816e1d"
+        }
+      ]
+    },
+    "Shell/CommonGUI.bdg#19:20": {
+      "name": "ATROX60",
+      "kind": 1,
+      "source": {
+        "meta": "cc33e5eb4a9250cbb955b82452b6f88d82da0c5373911eb5606d03b035b21eff",
+        "atlas": "5e73560bfeffaddbd1f9d97d0f8b831443565b59133c6d3f3fa0c0fbc555d94d",
+        "descriptor": "6f1146f2c4b058955c82de45084ccafd1df5553b556d80f1d15c3f1a13fb96a5"
+      },
+      "baseline": {
+        "meta": "9ea837a6ba1819c5de60ae3b72e264fed043a3075b414d820b38364df0315ee4",
+        "atlas": "4a44a7f4b761ca9a32cd7e97cd9855a55abfa6448925bfea757b00fe5f668132",
+        "descriptor": "ed4181d726265f46990a2ad87f7efca28e89b13e22ed8f8fcb0fbf73cf5e8a03"
+      },
+      "source_size": [
+        260,
+        300
+      ],
+      "output_size": [
+        260,
+        360
+      ],
+      "source_characters_hex": "204142434445464748494a4b4c4d4e4f505152535455565758595a5b5d2c2e31323334353637383930c0212fc92d7c3ad6d1dca1c4c1d32020202020",
+      "output_characters_hex": "204142434445464748494a4b4c4d4e4f505152535455565758595a5b5d2c2e31323334353637383930c0212fc92d7c3ad6d1dca1c4c1d32020202020c7d0ddde",
+      "source_alias_hex": "6141624263436444654566466747684869496a4a6b4b6c4c6d4d6e4e6f4f70507151725273537454755576567757785879597a5a285b295de9c9e0c0f6d6f1d1fcdce4c4e1c1f3d3",
+      "output_alias_hex": "6141624263436444654566466747684869496a4a6b4b6c4c6d4d6e4e6f4f70507151725273537454755576567757785879597a5a285b295de9c9e0c0f6d6f1d1fcdce4c4e1c1f3d3e7c7f0d0fedefd49",
+      "source_records_sha256": "91605ac14e6a7b03db1ee0fe8a8a14c235215b61bd60e0ec9e25b11d4c5d6d8d",
+      "glyphs": [
+        {
+          "code": 199,
+          "char": "Ç",
+          "donor": "C",
+          "donor_record_hex": "187a213f9a99393fcdcc4c3fc6927f3f0000803f0000c041000000000000444243000000",
+          "output_record_hex": "0000000010fcc03d5555553ffaa47f3f0000803f0000c0410000000000004442c7000000",
+          "source_roi": [
+            164,
+            189,
+            240,
+            300
+          ],
+          "output_roi": [
+            0,
+            25,
+            300,
+            360
+          ],
+          "size": [
+            25,
+            60
+          ],
+          "mask": "ATROX60/c7.png",
+          "source_crop_sha256": "4c88da917639f54e419fec4ba1cfaf7c54bec754e7bea542b3307759feae8851",
+          "baseline_crop_sha256": "8b1893fa78d0f5116e765cda131682bb34e261fc20417faf490dd250cf759a55"
+        },
+        {
+          "code": 208,
+          "char": "Ğ",
+          "donor": "G",
+          "donor_record_hex": "965aa93eb991db3ecdcc4c3fc6927f3f0000803f0000c841000000000000444247000000",
+          "output_record_hex": "cdcccc3dadd44a3e5555553ffaa47f3f0000803f0000c8410000000000004442d0000000",
+          "source_roi": [
+            86,
+            112,
+            240,
+            300
+          ],
+          "output_roi": [
+            26,
+            52,
+            300,
+            360
+          ],
+          "size": [
+            26,
+            60
+          ],
+          "mask": "ATROX60/d0.png",
+          "source_crop_sha256": "a95b2c5900b95286c5038c1102289d8bfe03ff0fb4abb1146cb8d35b43694851",
+          "baseline_crop_sha256": "f786f61a7133a974e38b471939fb2d81e70e4432f114e00b7b7ebd5947d4db26"
+        },
+        {
+          "code": 221,
+          "char": "İ",
+          "donor": "I",
+          "donor_record_hex": "6666663f1cb9713fcdcc4c3fc6927f3f0000803f00003041000000000000444249000000",
+          "output_record_hex": "0cbd503ee0077e3e5555553ffaa47f3f0000803f000030410000000000004442dd000000",
+          "source_roi": [
+            234,
+            246,
+            240,
+            300
+          ],
+          "output_roi": [
+            53,
+            65,
+            300,
+            360
+          ],
+          "size": [
+            12,
+            60
+          ],
+          "mask": "ATROX60/dd.png",
+          "source_crop_sha256": "070b738f3160948760fa53582bb9fd20b1aaf66322e4f9198d450a5a4e7d3b7e",
+          "baseline_crop_sha256": "ef9c3b6e957f3eaef7a20d003394eece83b6e887a6c6b199d6337477ef3914ed"
+        },
+        {
+          "code": 222,
+          "char": "Ş",
+          "donor": "S",
+          "donor_record_hex": "e885de3e865e083fcdcc4c3e59f2cb3e0000803f0000c841000000000000444253000000",
+          "output_record_hex": "20f8813e432fb43e5555553ffaa47f3f0000803f0000c8410000000000004442de000000",
+          "source_roi": [
+            113,
+            139,
+            60,
+            120
+          ],
+          "output_roi": [
+            66,
+            92,
+            300,
+            360
+          ],
+          "size": [
+            26,
+            60
+          ],
+          "mask": "ATROX60/de.png",
+          "source_crop_sha256": "e964efb4a3ff0bd59d5f79bf7d8f1e4400cd690636ac429b88e2fc26ee1d7f3c",
+          "baseline_crop_sha256": "7fd1aa373573d185ba3d95f56baeb66be58893aaddef38854c1e4152d51590b2"
+        }
+      ]
+    },
+    "Shell/Shell.bdg#32:33": {
+      "name": "TITLEFONT24",
+      "kind": 1,
+      "source": {
+        "meta": "27f39fa1c1b0f8699eb9fd5ae10d50e356a84276e637533267fd90d9bc9f900d",
+        "atlas": "75cb82d5479a46186d40c2ff10ff930f306bd35a55eadb8f419caf05876825ba",
+        "descriptor": "238757ab9215ecfbb8d74469eda24aa2a6c38759669573dde0357a321ed99c4c"
+      },
+      "baseline": {
+        "meta": "502223ca64d66b98c5fca61b1ac63dd1f3ce0e8a3c1b6afe2ddf8b7f366bbcf0",
+        "atlas": "c0185cd1ce4a66e5001b312b3fd593fcc39900f97d07b6e418fe38af177ae1f7",
+        "descriptor": "7e24e8c897c6b57ec2a4822eca1a18635785c33e11f51fc53d5a45d24956118c"
+      },
+      "source_size": [
+        228,
+        78
+      ],
+      "output_size": [
+        228,
+        108
+      ],
+      "source_characters_hex": "204142434445464748494a4b4c4d4e4f505152535455565758595a303132333435363738392020202020202020",
+      "output_characters_hex": "204142434445464748494a4b4c4d4e4f505152535455565758595a303132333435363738392020202020202020c7d0ddd6dedc",
+      "source_alias_hex": "6141624263436444654566466747684869496a4a6b4b6c4c6d4d6e4e6f4f70507151725273537454755576567757785879597a5a",
+      "output_alias_hex": "6141624263436444654566466747684869496a4a6b4b6c4c6d4d6e4e6f4f70507151725273537454755576567757785879597a5ae7c7f0d0f6d6fedefcdcfd49",
+      "source_records_sha256": "9a8e13153eb3a30149c10e578d0322abf27b7190bb3de8656a8dcdae13acf90c",
+      "glyphs": [
+        {
+          "code": 199,
+          "char": "Ç",
+          "donor": "C",
+          "donor_record_hex": "9dc5f43e6c280f3fabaa2a3fe65b7e3f0000803f00009041000000000000d04143000000",
+          "output_record_hex": "00000000ea2ca63d2fa13d3ff7127a3f0000803f00009041000000000000d041c7000000",
+          "source_roi": [
+            109,
+            128,
+            52,
+            78
+          ],
+          "output_roi": [
+            0,
+            19,
+            80,
+            106
+          ],
+          "size": [
+            19,
+            26
+          ],
+          "mask": "TITLEFONT24/c7.png",
+          "source_crop_sha256": "3a05278b81ea3c80b44e8e5dcc7294bd26fccd080e5ef5ad6770bce071095273",
+          "baseline_crop_sha256": "42a27147c74d89ae6f2771591dd23a9cf7c728a1c02506ddcda8908103f95f7d"
+        },
+        {
+          "code": 208,
+          "char": "Ğ",
+          "donor": "G",
+          "donor_record_hex": "7e04f73edc47103fabaaaa3e9106293f0000803f00009041000000000000d04147000000",
+          "output_record_hex": "2da6b33d8be92c3e2fa13d3ff7127a3f0000803f00009041000000000000d041d0000000",
+          "source_roi": [
+            110,
+            129,
+            26,
+            52
+          ],
+          "output_roi": [
+            20,
+            39,
+            80,
+            106
+          ],
+          "size": [
+            19,
+            26
+          ],
+          "mask": "TITLEFONT24/d0.png",
+          "source_crop_sha256": "6a0ab1bfe9a3b185a156ab3b4b570bd3635586d5d2db16b3163888c2ff1d86e0",
+          "baseline_crop_sha256": "394ce69dd25d1cc5ed09c042d1f0b3450df1381f57bf7973cd9a76be6403b1d9"
+        },
+        {
+          "code": 221,
+          "char": "İ",
+          "donor": "I",
+          "donor_record_hex": "4c67713ff7117c3f000000007662a73e0000803f00001041000000000000d04149000000",
+          "output_record_hex": "2da6333ed8505e3e2fa13d3ff7127a3f0000803f00001041000000000000d041dd000000",
+          "source_roi": [
+            215,
+            225,
+            0,
+            26
+          ],
+          "output_roi": [
+            40,
+            50,
+            80,
+            106
+          ],
+          "size": [
+            10,
+            26
+          ],
+          "mask": "TITLEFONT24/dd.png",
+          "source_crop_sha256": "48d7a662a4d98ab33a232b25f03b141d1cdb6a7d798441e64bd47fffee2d7beb",
+          "baseline_crop_sha256": "231c1793274e4bccadf0608fd74c281bf29a93529ae78c08070d3eb7574356c4"
+        },
+        {
+          "code": 214,
+          "char": "Ö",
+          "donor": "O",
+          "donor_record_hex": "b88fe03d94d7503eabaaaa3e9106293f0000803f0000a841000000000000d0414f000000",
+          "output_record_hex": "790d653e99cea23e2fa13d3ff7127a3f0000803f0000a841000000000000d041d6000000",
+          "source_roi": [
+            25,
+            47,
+            26,
+            52
+          ],
+          "output_roi": [
+            51,
+            73,
+            80,
+            106
+          ],
+          "size": [
+            22,
+            26
+          ],
+          "mask": "TITLEFONT24/d6.png",
+          "source_crop_sha256": "34cc634c97c938c22c488d097c623e373ecd63bb61e372d6fc26995e35a870d6",
+          "baseline_crop_sha256": "c55d272ea180b615fbaa031a416701084d285633ce4bfb6951276ec71edaf328"
+        },
+        {
+          "code": 222,
+          "char": "Ş",
+          "donor": "S",
+          "donor_record_hex": "1bca2b3f67313d3f000000007662a73e0000803f00007041000000000000d04153000000",
+          "output_record_hex": "ea2ca63e82fbc83e2fa13d3ff7127a3f0000803f00007041000000000000d041de000000",
+          "source_roi": [
+            153,
+            169,
+            0,
+            26
+          ],
+          "output_roi": [
+            74,
+            90,
+            80,
+            106
+          ],
+          "size": [
+            16,
+            26
+          ],
+          "mask": "TITLEFONT24/de.png",
+          "source_crop_sha256": "47e2febab9e3143cf1fb6863941f993a2af59bb48fb920251d569d445281754e",
+          "baseline_crop_sha256": "26d1fbd7ce0637676f282dc6972efa045ca4ae0ced9bef1231e574df6b6d0502"
+        },
+        {
+          "code": 220,
+          "char": "Ü",
+          "donor": "U",
+          "donor_record_hex": "17d3d93e99ce023f000000007662a73e0000803f00009841000000000000d04155000000",
+          "output_record_hex": "d359cc3eee23f83e2fa13d3ff7127a3f0000803f00009841000000000000d041dc000000",
+          "source_roi": [
+            97,
+            117,
+            0,
+            26
+          ],
+          "output_roi": [
+            91,
+            111,
+            80,
+            106
+          ],
+          "size": [
+            20,
+            26
+          ],
+          "mask": "TITLEFONT24/dc.png",
+          "source_crop_sha256": "7510a163d343506a8c6d57a1d7a3f043699e56f2ecc00882c6ad6f39c5573d15",
+          "baseline_crop_sha256": "849b8737c22739e3d460897dff2600f95f35f5858cd9a9e637a7a8e2ff455f0e"
+        }
+      ]
+    },
+    "Shell/Shell.bdg#106:107": {
+      "name": "LEMIESZ36",
+      "kind": 5,
+      "source": {
+        "meta": "ed61bf955ff72d4fcf867d0b7d80b8a0a936d77a5055178145c90b1493ba1502",
+        "atlas": "e3f48d32d02579fed475f3dbcd4df0a45d42ca3917fe6a28eed68f309b87f794",
+        "descriptor": "35e33df95aeb0991e21ebb39d8b3a6bcf17c443b862e73a8c91b0225ce090729"
+      },
+      "baseline": {
+        "meta": "37cc2faca6018fb9209dfeb52dd6447378900b4ebf5509708d267eb461bf5ff6",
+        "atlas": "b5492755161cbd89ab0aca436173db07b926027aec66cb48c8c9c2d40384c3c3",
+        "descriptor": "3e278261b30e15e9d850967aca26923240d2b00923b463d435e28d07b3878f29"
+      },
+      "source_size": [
+        264,
+        192
+      ],
+      "output_size": [
+        264,
+        240
+      ],
+      "source_characters_hex": "204142434445464748494a4b4c4d4e4f505152535455565758595a30313233343536373839212e2c3ac12020",
+      "output_characters_hex": "204142434445464748494a4b4c4d4e4f505152535455565758595a30313233343536373839212e2c3ac12020c7d0ddd6dedc",
+      "source_alias_hex": "6141624263436444654566466747684869496a4a6b4b6c4c6d4d6e4e6f4f70507151725273537454755576567757785879597a5ae1c1",
+      "output_alias_hex": "6141624263436444654566466747684869496a4a6b4b6c4c6d4d6e4e6f4f70507151725273537454755576567757785879597a5ae1c1e7c7f0d0f6d6fedefcdcfd49",
+      "source_records_sha256": "e88e83ee56d9484c484f579aa9b0cd79f279fcff0d4748de2797e14c78290c1b",
+      "glyphs": [
+        {
+          "code": 199,
+          "char": "Ç",
+          "donor": "C",
+          "donor_record_hex": "37d9e43eca260b3f0000803eabaafe3e0000803f0000c841000000000000084243000000",
+          "output_record_hex": "0000000074d1c53dcdcc4c3f77777f3f0000803f0000c8410000000000000842c7000000",
+          "source_roi": [
+            118,
+            144,
+            48,
+            96
+          ],
+          "output_roi": [
+            0,
+            26,
+            192,
+            240
+          ],
+          "size": [
+            26,
+            48
+          ],
+          "mask": "LEMIESZ36/c7.png",
+          "source_crop_sha256": "588bb101616c6098f40ff4c931afd37be173cdb67a45c4223c5ae8e163519674",
+          "baseline_crop_sha256": "64d58a8e0653e9c6931489422d7cf5eb4deaaf4ef27b6c1713fecfe466c5fcdd"
+        },
+        {
+          "code": 208,
+          "char": "Ğ",
+          "donor": "G",
+          "donor_record_hex": "65938d3e3ef8c03e0000000056557d3e0000803f0000d041000000000000084247000000",
+          "output_record_hex": "5d74d13de1834f3ecdcc4c3f77777f3f0000803f0000d0410000000000000842d0000000",
+          "source_roi": [
+            73,
+            100,
+            0,
+            48
+          ],
+          "output_roi": [
+            27,
+            54,
+            192,
+            240
+          ],
+          "size": [
+            27,
+            48
+          ],
+          "mask": "LEMIESZ36/d0.png",
+          "source_crop_sha256": "1d13bbbf6f0e65ee342ee5316674ad3eab97a4cd75e8b8c84b1f3ff3889f6c06",
+          "baseline_crop_sha256": "bc9b4eb0647f784a3c73256dc61580f8ac4bf258264b403a244222c047e43144"
+        },
+        {
+          "code": 221,
+          "char": "İ",
+          "donor": "I",
+          "donor_record_hex": "5655553f185d643f0000000056557d3e0000803f00007041000000000000084249000000",
+          "output_record_hex": "5555553e2fba883ecdcc4c3f77777f3f0000803f000070410000000000000842dd000000",
+          "source_roi": [
+            220,
+            236,
+            0,
+            48
+          ],
+          "output_roi": [
+            55,
+            71,
+            192,
+            240
+          ],
+          "size": [
+            16,
+            48
+          ],
+          "mask": "LEMIESZ36/dd.png",
+          "source_crop_sha256": "8e5ab606b86fb8f55e04922adff6d3c9c908d4a7d000b4762dcfd4afd3462c8b",
+          "baseline_crop_sha256": "dd37dc7c8aea0a35821fb7048c8ddc5bbc5dfc7bb1a95687b1d66197484925c1"
+        },
+        {
+          "code": 214,
+          "char": "Ö",
+          "donor": "O",
+          "donor_record_hex": "103ef83da38b6e3e0000003f56553f3f0000803f0000e84100000000000008424f000000",
+          "output_record_hex": "e9a28b3e36d9c43ecdcc4c3f77777f3f0000803f0000e8410000000000000842d6000000",
+          "source_roi": [
+            32,
+            62,
+            96,
+            144
+          ],
+          "output_roi": [
+            72,
+            102,
+            192,
+            240
+          ],
+          "size": [
+            30,
+            48
+          ],
+          "mask": "LEMIESZ36/d6.png",
+          "source_crop_sha256": "c58d5c56229810a6a36c83e6ad9c3e662ea73e7e2622ddb6ed1dd7960544a816",
+          "baseline_crop_sha256": "79f13325642eb8c53a8b4eabafce158e582bb25527c19994be5c5228643bc893"
+        },
+        {
+          "code": 222,
+          "char": "Ş",
+          "donor": "S",
+          "donor_record_hex": "e9a22b3f1f7c403f0000000056557d3e0000803f0000a841000000000000084253000000",
+          "output_record_hex": "f0c1c73e5d74f13ecdcc4c3f77777f3f0000803f0000a8410000000000000842de000000",
+          "source_roi": [
+            177,
+            199,
+            0,
+            48
+          ],
+          "output_roi": [
+            103,
+            125,
+            192,
+            240
+          ],
+          "size": [
+            22,
+            48
+          ],
+          "mask": "LEMIESZ36/de.png",
+          "source_crop_sha256": "05ea95861f907916bf2e4f99bc1b419f638a0c5f81f306a34d255e9b5c17a026",
+          "baseline_crop_sha256": "d7b2060d0bd96707cb92b8021a31ea75f9701d2b418e6a213edbbada36dc0b79"
+        },
+        {
+          "code": 220,
+          "char": "Ü",
+          "donor": "U",
+          "donor_record_hex": "7cf0c13e5655f53e0000000056557d3e0000803f0000d041000000000000084255000000",
+          "output_record_hex": "175df43ef8e0133fcdcc4c3f77777f3f0000803f0000d0410000000000000842dc000000",
+          "source_roi": [
+            100,
+            127,
+            0,
+            48
+          ],
+          "output_roi": [
+            126,
+            153,
+            192,
+            240
+          ],
+          "size": [
+            27,
+            48
+          ],
+          "mask": "LEMIESZ36/dc.png",
+          "source_crop_sha256": "c4f0a3b6941c9cf2813c2a6dc3d3f13eb5f3b46a5cfaa371b2fee884aee53bc4",
+          "baseline_crop_sha256": "8aaf4b4978fafbe0ae2afd90cfbe87a29264d4a0e955485529fa29b81134326b"
+        }
+      ]
+    }
+  }
+}

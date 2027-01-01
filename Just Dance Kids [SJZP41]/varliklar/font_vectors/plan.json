@@ -1,0 +1,74 @@
+{
+  "source_swf_sha256": "24e641f963ede47d272286a0927cb9fbd779932ea7e2fa95e76dbc8a1930bfbb",
+  "target_swf_sha256": "fe8cabc190131ec5ac1c6dd8482ae1cb2232523822b57d64fccadc51811b6d9b",
+  "source_font_sha256": "7536fbe28c5c8855e975fbb54844eb870d5e637ef75e6c817841bb29add9e7b1",
+  "font_name": "Rockwell Std ExtraBold",
+  "source_kerning_sha256": "a7bffdc4857f6d93d40076ae6afb71d3031484d5e7be4ca0a46e7ecdc93b948a",
+  "glyphs": [
+    {
+      "old_code": 272,
+      "text": "ğ",
+      "source_code": 103,
+      "source_gid": 71,
+      "gid": 190,
+      "source_native_sha256": "c7a6aa0ca59790d9219940168df130b83e38eebb44aea00a48348f0f8791ecb4",
+      "reused_slot_sha256": "4fd28289f9ca2c976856bb3ce90a16155c553086fa5c39fd1f3908a1eec98059",
+      "target_native_sha256": "f0deb014974458c951416273b80890f2876b9e1a54fc92be81bbe673ef06ffe9",
+      "old_advance": 10240,
+      "advance": 16220,
+      "file": "011f.json"
+    },
+    {
+      "old_code": 321,
+      "text": "Ğ",
+      "source_code": 71,
+      "source_gid": 39,
+      "gid": 192,
+      "source_native_sha256": "275f00348d17f86a6fbc9d564d324997a322d676f3482fc19013c4e2d12104ef",
+      "reused_slot_sha256": "f323ffe22c97aabd2a46c0a3e026ce6d14122e1122d50631938c6c59a29e05f7",
+      "target_native_sha256": "623d953edf983ab64ff6aa4f34d59ccf7dcb8db8a3cd597156de4fe4ba9765e2",
+      "old_advance": 14300,
+      "advance": 17280,
+      "file": "011e.json"
+    },
+    {
+      "old_code": 322,
+      "text": "İ",
+      "source_code": 73,
+      "source_gid": 41,
+      "gid": 193,
+      "source_native_sha256": "b91e95bed3ea034fccdf184e4c19a31c56712615e72e5ad693d483e3c875201c",
+      "reused_slot_sha256": "c7b6030262c8601a1cc8e3de31b732284da2cc9b226ae80d635363307ab2cdc0",
+      "target_native_sha256": "750ed7b63a82f8ba670f19900e5a920a0ebbf7705bb326987776e8cc5a9377de",
+      "old_advance": 8320,
+      "advance": 9380,
+      "file": "0130.json"
+    },
+    {
+      "old_code": 338,
+      "text": "ş",
+      "source_code": 115,
+      "source_gid": 83,
+      "gid": 194,
+      "source_native_sha256": "bad3f5d83aed6fd22001949e4aec1a387985d1491e2b10a42db45ac1cca62110",
+      "reused_slot_sha256": "a47de73b6a4b3b34a8f17e7b8de3756aec6d6dd26619578adee05e4c183ac45e",
+      "target_native_sha256": "3417cde232a4a0bf9fc4f9bdd315568fc06c4d725ff7ba6ff35046434db455cc",
+      "old_advance": 23680,
+      "advance": 12600,
+      "file": "015f.json"
+    },
+    {
+      "old_code": 339,
+      "text": "Ş",
+      "source_code": 83,
+      "source_gid": 51,
+      "gid": 195,
+      "source_native_sha256": "a410e74bfd4f45a8893134d2b16251602c8e811bcac67ee7952caa0489bf6744",
+      "reused_slot_sha256": "3120be8361958efb213d55413059c242c55aa56fe7cd3eb8c614875e74ca82dc",
+      "target_native_sha256": "8d7e091d3af352614023534d83b76ac24f6b46f5046a269f6a166e8d0e0e9fbe",
+      "old_advance": 22840,
+      "advance": 12800,
+      "file": "015e.json"
+    }
+  ]
+}

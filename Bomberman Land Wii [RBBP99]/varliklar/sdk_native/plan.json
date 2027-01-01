@@ -1,0 +1,178 @@
+{
+ "source_group_sha": "cec40b0391003dc52ea02ba1405d949badd279c4d69fd92d2668fea12f04c9b5",
+ "target_group_sha": "ffa8f6733297975e0617730c8aca0d52fd7bf5078ead068bc7d8bc206575fe4d",
+ "fonts": {
+  "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb": {
+   "source_sha": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+   "target_sha": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+   "glyphs": {
+    "246": {
+     "gid": 108,
+     "metric": [
+      1,
+      13,
+      16
+     ],
+     "donor": 111,
+     "donor_gid": 37,
+     "donor_metric": [
+      1,
+      13,
+      16
+     ],
+     "blank_sha": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89",
+     "dimensions": [
+      29,
+      31
+     ],
+     "native_sha": "f8ca6056925d60b647eb6787843e60667dfe1288c7cb742388200d9def734326",
+     "png": "glyph_00f6_f8ca6056.png"
+    },
+    "287": {
+     "gid": 109,
+     "metric": [
+      1,
+      13,
+      15
+     ],
+     "donor": 103,
+     "donor_gid": 29,
+     "donor_metric": [
+      1,
+      13,
+      15
+     ],
+     "blank_sha": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89",
+     "dimensions": [
+      29,
+      31
+     ],
+     "native_sha": "515f8f96c491b9aea9ae83ddce8e13c3a04d032c6a18efdb1fe47af36573a695",
+     "png": "glyph_011f_515f8f96.png"
+    },
+    "305": {
+     "gid": 110,
+     "metric": [
+      1,
+      7,
+      9
+     ],
+     "donor": 105,
+     "donor_gid": 31,
+     "donor_metric": [
+      1,
+      7,
+      9
+     ],
+     "blank_sha": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89",
+     "dimensions": [
+      29,
+      31
+     ],
+     "native_sha": "75935eba168eb9899cadacc8bc767853fbb7412e8ed89f0e6c017ece0fc01710",
+     "png": "glyph_0131_75935eba.png"
+    },
+    "351": {
+     "gid": 111,
+     "metric": [
+      2,
+      10,
+      13
+     ],
+     "donor": 115,
+     "donor_gid": 41,
+     "donor_metric": [
+      2,
+      10,
+      13
+     ],
+     "blank_sha": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89",
+     "dimensions": [
+      29,
+      31
+     ],
+     "native_sha": "bf0124d5a86c0322ab1ff7b97b5482c3005d6ad83896c2403dd5cf12635b86f1",
+     "png": "glyph_015f_bf0124d5.png"
+    }
+   }
+  }
+ },
+ "physical_font_members": [
+  [
+   0,
+   "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb"
+  ],
+  [
+   8,
+   "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb"
+  ]
+ ],
+ "strap": [
+  {
+   "texture": 0,
+   "roi": [
+    272,
+    224,
+    608,
+    272
+   ],
+   "translation": "Oyun sırasında çevrenizde\nyeterli boşluk bırakın.",
+   "kind": "grey",
+   "source_roi_sha": "8299c0d16c7e9928d9a34821b3a9fa43a74ee89cf40fa1615845ed446a9f9dc3",
+   "native_sha": "a0900e4ec827e1ce5c5878fdb8a7a2cbf9f3c8e66d26c9bb817eb10523eee6d0",
+   "pixel_sha": "52b4111bb9ad3c28cb07b802e92539fc9efd1b776045a01a47bb84046a97319d",
+   "png": "strap_0.png",
+   "blocks": "strap_0.cmpr"
+  },
+  {
+   "texture": 1,
+   "roi": [
+    296,
+    224,
+    608,
+    328
+   ],
+   "translation": "Wii kumandasına bağlı bir\nkontrol cihazı kullanırken\nbilek kayışını bağlantı\nkancasından geçirin.",
+   "kind": "grey",
+   "source_roi_sha": "42d58750246f8fd2b39db2fb8a654314f35151d0c19eedf74babd2ebe724e29a",
+   "native_sha": "a562432cd42eb36e03ca8365dc1a983ab98fd877a11783137923c1b1c1f438fc",
+   "pixel_sha": "557feac231b79426c0f489f67dcf1c12d86622526952d806fb9480ef53327129",
+   "png": "strap_1.png",
+   "blocks": "strap_1.cmpr"
+  },
+  {
+   "texture": 0,
+   "roi": [
+    40,
+    360,
+    608,
+    440
+   ],
+   "translation": "Bilek kayışını takıp sıkın.\nWii kumandasını sıkıca tutun, elinizden bırakmayın.\nWii kumandası kılıfını kullanın.",
+   "kind": "blue",
+   "source_roi_sha": "1a92fa55e928975a1b74a5d852c135b961cb7987a7efe91333c658289b12e62e",
+   "native_sha": "f61eada99ff406cc8923bdd5fe8e35cc1cfab8f1fec29bf7c7891621ef8a350b",
+   "pixel_sha": "dcd2c9432d3a3f5f741508c58be326e0f6047cf86a7969cfe8b20bd078b809eb",
+   "png": "strap_2.png",
+   "blocks": "strap_2.cmpr"
+  },
+  {
+   "texture": 1,
+   "roi": [
+    40,
+    360,
+    608,
+    440
+   ],
+   "translation": "Bilek kayışını takıp sıkın.\nWii kumandasını sıkıca tutun, elinizden bırakmayın.\nWii kumandası kılıfını kullanın.",
+   "kind": "blue",
+   "source_roi_sha": "1a92fa55e928975a1b74a5d852c135b961cb7987a7efe91333c658289b12e62e",
+   "native_sha": "f61eada99ff406cc8923bdd5fe8e35cc1cfab8f1fec29bf7c7891621ef8a350b",
+   "pixel_sha": "dcd2c9432d3a3f5f741508c58be326e0f6047cf86a7969cfe8b20bd078b809eb",
+   "png": "strap_3.png",
+   "blocks": "strap_3.cmpr"
+  }
+ ],
+ "strap_source_sha": "cc3379ed6723db8b810e3a48ea7eba14e2f574e4a53628f323fcd80c49a085ac",
+ "strap_target_sha": "3083237c9c303c152f9a1cdebaa6c13f27a7613f66c1a6c3222a6eaa2cc6d4df"
+}

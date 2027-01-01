@@ -1,0 +1,3129 @@
+{
+  "schema": 1,
+  "archives": {
+    "EuEnglish": {
+      "source_sha256": "990e1828f8fcc365d191874c91430e66912702820f12ddf909b036b4f2303485",
+      "initial_output_sha256": "c4e7a34df15a62626aac55f84b151ca13c382dce271edc0c2e2a52ad4a3fc3a4"
+    },
+    "EuFrench": {
+      "source_sha256": "7d6ce7f406a82467215afe477e1150ee25915a8cda0b4493a85f19d6bc67ba16",
+      "initial_output_sha256": "782e26f6d09e5998167c21b71e4232fc43ce4bb1ffa4a7775a153bc5802a8f5e"
+    },
+    "EuGerman": {
+      "source_sha256": "52b111e216c4a7c1549910c74a73cf473e74ac6e295c5ab92e6674d681d541ab",
+      "initial_output_sha256": "d0d44842b92098c3f8c72b05369f2f083393255553d9fdf04ed668caaede5dee"
+    },
+    "EuItalian": {
+      "source_sha256": "8d19afdd69d032691b871767ae4453009c8df5ca2e8086e667969abdd7066852",
+      "initial_output_sha256": "ec4c94b7eb8d5c4eeb38cfc9b60d9a213483a7fd03c412c407a71fe138a0eb39"
+    },
+    "EuSpanish": {
+      "source_sha256": "2289ea122bca9b985385758c6baea2d09ffcec75f798dd89a1f20bf6cd44b738",
+      "initial_output_sha256": "1df101a392606f537bc885ccf57254e44d20afc3595639b1410ae902ee3c7ae4"
+    },
+    "EuDutch": {
+      "source_sha256": "990e1828f8fcc365d191874c91430e66912702820f12ddf909b036b4f2303485",
+      "initial_output_sha256": "c4e7a34df15a62626aac55f84b151ca13c382dce271edc0c2e2a52ad4a3fc3a4"
+    }
+  },
+  "fonts": {
+    "menufont48.brfnt:5597018646a626e28a69fb94cb80e52025762fea8a1b5b4076ba2f95f8e09414": {
+      "name": "menufont48.brfnt",
+      "source_sha256": "5597018646a626e28a69fb94cb80e52025762fea8a1b5b4076ba2f95f8e09414",
+      "initial_output_sha256": "90fc0c40b0685b48699f01e7b7f0508bc69412d43560f437a7759aa61f640c45",
+      "source_geometry": {
+        "cw": 50,
+        "ch": 51,
+        "fmt": 2,
+        "rows": 5,
+        "cols": 1,
+        "tw": 256,
+        "th": 64,
+        "ptr": 96,
+        "sheet_size": 16384,
+        "sheets": 21
+      },
+      "output_geometry": {
+        "cw": 50,
+        "ch": 51,
+        "fmt": 2,
+        "rows": 5,
+        "cols": 1,
+        "tw": 256,
+        "th": 64,
+        "ptr": 96,
+        "sheet_size": 16384,
+        "sheets": 23
+      },
+      "source_block_count": 5,
+      "output_block_count": 6,
+      "locales": [
+        "EuEnglish",
+        "EuDutch"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 199,
+          "gid": 104,
+          "masks": [
+            "menufont48-5597018646a626e2/U+00C7-high.pgm",
+            "menufont48-5597018646a626e2/U+00C7-low.pgm"
+          ],
+          "roi": [
+            20,
+            205,
+            1
+          ],
+          "metrics": [
+            -3,
+            41,
+            35
+          ],
+          "initial_mask_sha256": [
+            "1ebf20367bd6e4dc43712c701c259089187d1dea466cbfc0c42b917078b1e4a2",
+            "3e8eec14acb0bba3367977230e16ec6b7144730987f65d36d4110c062e8534cf"
+          ]
+        },
+        {
+          "codepoint": 214,
+          "gid": 110,
+          "masks": [
+            "menufont48-5597018646a626e2/U+00D6-high.pgm",
+            "menufont48-5597018646a626e2/U+00D6-low.pgm"
+          ],
+          "roi": [
+            22,
+            1,
+            1
+          ],
+          "metrics": [
+            -3,
+            43,
+            37
+          ],
+          "initial_mask_sha256": [
+            "e1e028557a1a933364e465802259776b44607afed1026fe520f5dac4bc148c9f",
+            "b328b872ba45c046a954dcca0577d6518dfb08deddaf5298b56fb3a32ab5c1b1"
+          ]
+        },
+        {
+          "codepoint": 220,
+          "gid": 114,
+          "masks": [
+            "menufont48-5597018646a626e2/U+00DC-high.pgm",
+            "menufont48-5597018646a626e2/U+00DC-low.pgm"
+          ],
+          "roi": [
+            22,
+            205,
+            1
+          ],
+          "metrics": [
+            -3,
+            35,
+            29
+          ],
+          "initial_mask_sha256": [
+            "8a73f09d1be500ac5bcb8700f98af0c20c0d6742204a8aa4d59d57d8331157da",
+            "361b610b97441005e5e4a203f6d055cc093868d97a0ce75bd298cb5f7e10eb61"
+          ]
+        },
+        {
+          "codepoint": 231,
+          "gid": 103,
+          "masks": [
+            "menufont48-5597018646a626e2/U+00E7-high.pgm",
+            "menufont48-5597018646a626e2/U+00E7-low.pgm"
+          ],
+          "roi": [
+            20,
+            154,
+            1
+          ],
+          "metrics": [
+            -3,
+            33,
+            27
+          ],
+          "initial_mask_sha256": [
+            "4f54fa93f571c584ce3ad53c3b1e648cf9f29a33c66a6732b1785fc4b07a55ad",
+            "25f0e482309e2578100114beaa0616c13e4ab46be88f2179b04aa66d345a8c42"
+          ]
+        },
+        {
+          "codepoint": 246,
+          "gid": 109,
+          "masks": [
+            "menufont48-5597018646a626e2/U+00F6-high.pgm",
+            "menufont48-5597018646a626e2/U+00F6-low.pgm"
+          ],
+          "roi": [
+            21,
+            205,
+            1
+          ],
+          "metrics": [
+            -3,
+            34,
+            28
+          ],
+          "initial_mask_sha256": [
+            "5eea05cbe933d4cb5b0a798d076ee49ae02594228dd4fb138dfbacc73816ee42",
+            "2c327ebfc052c0369af0398d199aec9473593ef24cc537a1c6b42d0bf9c5ad8a"
+          ]
+        },
+        {
+          "codepoint": 252,
+          "gid": 113,
+          "masks": [
+            "menufont48-5597018646a626e2/U+00FC-high.pgm",
+            "menufont48-5597018646a626e2/U+00FC-low.pgm"
+          ],
+          "roi": [
+            22,
+            154,
+            1
+          ],
+          "metrics": [
+            -3,
+            32,
+            26
+          ],
+          "initial_mask_sha256": [
+            "a3fbf785147554b1b62ea17c95f01ed1cdfad7b8340332bbc3f4bdb0f3696f07",
+            "1285e0a2a2552a31f806e8ad181b89424ee34f79cbbabe89fbb09e9e242c6ac6"
+          ]
+        },
+        {
+          "codepoint": 286,
+          "gid": 106,
+          "masks": [
+            "menufont48-5597018646a626e2/U+011E-high.pgm",
+            "menufont48-5597018646a626e2/U+011E-low.pgm"
+          ],
+          "roi": [
+            21,
+            52,
+            1
+          ],
+          "metrics": [
+            -3,
+            41,
+            35
+          ],
+          "initial_mask_sha256": [
+            "3e93522304d0586246d455617ff589a0b5fa85115e5da4e1b2e1fb13ee54b497",
+            "eec78081d2a160e17e0ad53fb1be7a1243f67d0b8dccc5f8b01ccf24c18dd229"
+          ]
+        },
+        {
+          "codepoint": 287,
+          "gid": 105,
+          "masks": [
+            "menufont48-5597018646a626e2/U+011F-high.pgm",
+            "menufont48-5597018646a626e2/U+011F-low.pgm"
+          ],
+          "roi": [
+            21,
+            1,
+            1
+          ],
+          "metrics": [
+            -3,
+            33,
+            27
+          ],
+          "initial_mask_sha256": [
+            "2a999ad98658da13d0537f53e3f8884a2266a58d2a4782fad3ee778db8aad6bc",
+            "c5daae988989e0cc7760824e5d71769a00861e25750d64e3bdc860f047663218"
+          ]
+        },
+        {
+          "codepoint": 304,
+          "gid": 108,
+          "masks": [
+            "menufont48-5597018646a626e2/U+0130-high.pgm",
+            "menufont48-5597018646a626e2/U+0130-low.pgm"
+          ],
+          "roi": [
+            21,
+            154,
+            1
+          ],
+          "metrics": [
+            -3,
+            16,
+            10
+          ],
+          "initial_mask_sha256": [
+            "dd5dc1b9175117168f64f241f275937bcd53ef3b88a56c6d6545e537676be489",
+            "db9b7d5fceeb7aa9ad4cb51b78a9509cbb3aec6a97c12ce793ce1cd70d4cbca9"
+          ]
+        },
+        {
+          "codepoint": 305,
+          "gid": 107,
+          "masks": [
+            "menufont48-5597018646a626e2/U+0131-high.pgm",
+            "menufont48-5597018646a626e2/U+0131-low.pgm"
+          ],
+          "roi": [
+            21,
+            103,
+            1
+          ],
+          "metrics": [
+            -3,
+            16,
+            10
+          ],
+          "initial_mask_sha256": [
+            "f6d950f9ec6fdb44297837f3ead1dba1900cd54df22d58ff330def0594c0189b",
+            "d8f6224b5dc0ce7698314828d3e7b0929dedd3e3b33d6e5f4ff08264a10f30c0"
+          ]
+        },
+        {
+          "codepoint": 350,
+          "gid": 112,
+          "masks": [
+            "menufont48-5597018646a626e2/U+015E-high.pgm",
+            "menufont48-5597018646a626e2/U+015E-low.pgm"
+          ],
+          "roi": [
+            22,
+            103,
+            1
+          ],
+          "metrics": [
+            -3,
+            37,
+            31
+          ],
+          "initial_mask_sha256": [
+            "de490084d6e9d61e2995fe281c429be16d396e6291a9d13d60069269ab8ee18d",
+            "d55f01df7f108364d95277534b3a2ad9f609df3504146460004912141ad9925a"
+          ]
+        },
+        {
+          "codepoint": 351,
+          "gid": 111,
+          "masks": [
+            "menufont48-5597018646a626e2/U+015F-high.pgm",
+            "menufont48-5597018646a626e2/U+015F-low.pgm"
+          ],
+          "roi": [
+            22,
+            52,
+            1
+          ],
+          "metrics": [
+            -3,
+            30,
+            24
+          ],
+          "initial_mask_sha256": [
+            "937e202658a03f45e6effda58414b1a1bd93b84d4e423c11674449135c1ca8c9",
+            "2a2e552ed36fe7275594e1b55c23b99be5caaf600de005317107a4787a3e8916"
+          ]
+        }
+      ]
+    },
+    "messagefont28.brfnt:915e4f710d54ea5410815e6aaa0733f13395c847ddf47442eee91c8af46cf40e": {
+      "name": "messagefont28.brfnt",
+      "source_sha256": "915e4f710d54ea5410815e6aaa0733f13395c847ddf47442eee91c8af46cf40e",
+      "initial_output_sha256": "10b93941712629ed04a6a1eeb392462f94e8ef9eac6cdc30b094c342a1253dc0",
+      "source_geometry": {
+        "cw": 32,
+        "ch": 40,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 3,
+        "tw": 256,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 6
+      },
+      "output_geometry": {
+        "cw": 32,
+        "ch": 40,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 3,
+        "tw": 256,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 6
+      },
+      "source_block_count": 5,
+      "output_block_count": 6,
+      "locales": [
+        "EuEnglish",
+        "EuDutch"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 199,
+          "gid": 110,
+          "masks": [
+            "messagefont28-915e4f710d54ea54/U+00C7-high.pgm",
+            "messagefont28-915e4f710d54ea54/U+00C7-low.pgm"
+          ],
+          "roi": [
+            5,
+            166,
+            1
+          ],
+          "metrics": [
+            -2,
+            25,
+            21
+          ],
+          "initial_mask_sha256": [
+            "7e1ff787e80db7eee731c321e717a73a497a856221e4c50221d016ac3574b726",
+            "482e637baf6ff72a30d6723ee3c0d49e2c1db77009e23476b4021e166fd72151"
+          ]
+        },
+        {
+          "codepoint": 214,
+          "gid": 115,
+          "masks": [
+            "messagefont28-915e4f710d54ea54/U+00D6-high.pgm",
+            "messagefont28-915e4f710d54ea54/U+00D6-low.pgm"
+          ],
+          "roi": [
+            5,
+            100,
+            42
+          ],
+          "metrics": [
+            -2,
+            27,
+            24
+          ],
+          "initial_mask_sha256": [
+            "4e1c41b542909a28c6a0e17f85553ee63a0c7356f969b5a778450e51c9ad9f2c",
+            "cb1dbfbac596583634a7c750b27d11d7ec4ad913b6f72f8fda7e9b650476b50f"
+          ]
+        },
+        {
+          "codepoint": 220,
+          "gid": 119,
+          "masks": [
+            "messagefont28-915e4f710d54ea54/U+00DC-high.pgm",
+            "messagefont28-915e4f710d54ea54/U+00DC-low.pgm"
+          ],
+          "roi": [
+            5,
+            1,
+            83
+          ],
+          "metrics": [
+            -2,
+            25,
+            23
+          ],
+          "initial_mask_sha256": [
+            "cf6c68a8dad725ca1e453cd4240fc7df998e00cd226a62e8a16306f667dd3be6",
+            "207e5e21e7070aeb0c220095e7b0ee1813a12e2aefe35455b832884b84b670ce"
+          ]
+        },
+        {
+          "codepoint": 231,
+          "gid": 109,
+          "masks": [
+            "messagefont28-915e4f710d54ea54/U+00E7-high.pgm",
+            "messagefont28-915e4f710d54ea54/U+00E7-low.pgm"
+          ],
+          "roi": [
+            5,
+            133,
+            1
+          ],
+          "metrics": [
+            -2,
+            20,
+            16
+          ],
+          "initial_mask_sha256": [
+            "0a34dc84c20bea40018c52b5d3594ae5f004e4f6031a5837baf6f001bf8cee0d",
+            "067a7ccb0a6e37c86caa7b345af981dbbc60d9931309a64ab169f8e712f06fc0"
+          ]
+        },
+        {
+          "codepoint": 252,
+          "gid": 118,
+          "masks": [
+            "messagefont28-915e4f710d54ea54/U+00FC-high.pgm",
+            "messagefont28-915e4f710d54ea54/U+00FC-low.pgm"
+          ],
+          "roi": [
+            5,
+            199,
+            42
+          ],
+          "metrics": [
+            -2,
+            21,
+            18
+          ],
+          "initial_mask_sha256": [
+            "d442733da846d5cdf96dac073a38ae6571b38acd11abdf9cce3df3d0aceb2c6e",
+            "2225b3863572f479e82f85c417aa4ce1c6704b7fc7e721069228c358cc415593"
+          ]
+        },
+        {
+          "codepoint": 286,
+          "gid": 112,
+          "masks": [
+            "messagefont28-915e4f710d54ea54/U+011E-high.pgm",
+            "messagefont28-915e4f710d54ea54/U+011E-low.pgm"
+          ],
+          "roi": [
+            5,
+            1,
+            42
+          ],
+          "metrics": [
+            -2,
+            26,
+            23
+          ],
+          "initial_mask_sha256": [
+            "ab87041de4fda49495c37cb8ef29dac105dd1905e7ef1a59a9908855553b7639",
+            "4990128b7127115e56383ab1d19ee88b8a307b4bca939f5490933052a74e8cc1"
+          ]
+        },
+        {
+          "codepoint": 287,
+          "gid": 111,
+          "masks": [
+            "messagefont28-915e4f710d54ea54/U+011F-high.pgm",
+            "messagefont28-915e4f710d54ea54/U+011F-low.pgm"
+          ],
+          "roi": [
+            5,
+            199,
+            1
+          ],
+          "metrics": [
+            -2,
+            21,
+            18
+          ],
+          "initial_mask_sha256": [
+            "15d5f7d4caa9daf9b3a1abaa0db553fa0aced4bc269ead9d73406f1ffeea6901",
+            "1e6824da94858007cd72e23b590e04f6e27318458081a7ee96aa303e74cf95cd"
+          ]
+        },
+        {
+          "codepoint": 304,
+          "gid": 114,
+          "masks": [
+            "messagefont28-915e4f710d54ea54/U+0130-high.pgm",
+            "messagefont28-915e4f710d54ea54/U+0130-low.pgm"
+          ],
+          "roi": [
+            5,
+            67,
+            42
+          ],
+          "metrics": [
+            -1,
+            12,
+            10
+          ],
+          "initial_mask_sha256": [
+            "05fb4c249273a6d381b46601e00b41dcba67719a6d58c4fe8d18cd9d9948147e",
+            "b76a6be3e64b5fe51ae13317c0b1e4d78ef64de948f713fe56a0faff4f9a1d1f"
+          ]
+        },
+        {
+          "codepoint": 305,
+          "gid": 113,
+          "masks": [
+            "messagefont28-915e4f710d54ea54/U+0131-high.pgm",
+            "messagefont28-915e4f710d54ea54/U+0131-low.pgm"
+          ],
+          "roi": [
+            5,
+            34,
+            42
+          ],
+          "metrics": [
+            -2,
+            12,
+            8
+          ],
+          "initial_mask_sha256": [
+            "83439cb92b325112f863af18019cf55222459d70e8a609d59aa682bf7c91c94a",
+            "3d8d62ecb68ed044d6dd066442b77a5e6d3f786329e943754ca123b210c11b50"
+          ]
+        },
+        {
+          "codepoint": 350,
+          "gid": 117,
+          "masks": [
+            "messagefont28-915e4f710d54ea54/U+015E-high.pgm",
+            "messagefont28-915e4f710d54ea54/U+015E-low.pgm"
+          ],
+          "roi": [
+            5,
+            166,
+            42
+          ],
+          "metrics": [
+            -2,
+            22,
+            19
+          ],
+          "initial_mask_sha256": [
+            "1164808a6d62612954914681b89436e6a83c09e5148bcf95735abe69975af0a8",
+            "4f2ceb764be68340b5a7e94a9c9e30ecd7b3c33a84add0a15a9c0c45239493eb"
+          ]
+        },
+        {
+          "codepoint": 351,
+          "gid": 116,
+          "masks": [
+            "messagefont28-915e4f710d54ea54/U+015F-high.pgm",
+            "messagefont28-915e4f710d54ea54/U+015F-low.pgm"
+          ],
+          "roi": [
+            5,
+            133,
+            42
+          ],
+          "metrics": [
+            -2,
+            20,
+            16
+          ],
+          "initial_mask_sha256": [
+            "b580e035889ab18c68aefdd4f70e3dbf19e39011030d85abaf56d859dcdc375b",
+            "23894948533dc70d1d188324c2a665d6a951d8ff3978501a06e77a8c292a9622"
+          ]
+        }
+      ]
+    },
+    "messagefontsimple28.brfnt:77425ac8908e9594a421a9b1df78e523ebb8315e36fa24d70f43f64d936fd657": {
+      "name": "messagefontsimple28.brfnt",
+      "source_sha256": "77425ac8908e9594a421a9b1df78e523ebb8315e36fa24d70f43f64d936fd657",
+      "initial_output_sha256": "03394b12fb4642b5649222abc8af834b3382a3f882a4494d926f3050d82a15fb",
+      "source_geometry": {
+        "cw": 28,
+        "ch": 35,
+        "fmt": 0,
+        "rows": 1,
+        "cols": 7,
+        "tw": 32,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 4096,
+        "sheets": 71
+      },
+      "output_geometry": {
+        "cw": 28,
+        "ch": 35,
+        "fmt": 0,
+        "rows": 1,
+        "cols": 7,
+        "tw": 32,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 4096,
+        "sheets": 72
+      },
+      "source_block_count": 8,
+      "output_block_count": 9,
+      "locales": [
+        "EuEnglish",
+        "EuDutch"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 286,
+          "gid": 494,
+          "masks": [
+            "messagefontsimple28-77425ac8908e9594/U+011E-i4.pgm"
+          ],
+          "roi": [
+            70,
+            1,
+            145
+          ],
+          "metrics": [
+            1,
+            20,
+            23
+          ],
+          "initial_mask_sha256": [
+            "e53267c54e1bab218f9da40af8c076432be7944ca3b7d05774ed4cc48d936a8a"
+          ]
+        },
+        {
+          "codepoint": 287,
+          "gid": 493,
+          "masks": [
+            "messagefontsimple28-77425ac8908e9594/U+011F-i4.pgm"
+          ],
+          "roi": [
+            70,
+            1,
+            109
+          ],
+          "metrics": [
+            1,
+            15,
+            18
+          ],
+          "initial_mask_sha256": [
+            "336df9cd80aba3605fe2aee787affccb5ac1c8c13f17b51095c049cac1906742"
+          ]
+        },
+        {
+          "codepoint": 304,
+          "gid": 496,
+          "masks": [
+            "messagefontsimple28-77425ac8908e9594/U+0130-i4.pgm"
+          ],
+          "roi": [
+            70,
+            1,
+            217
+          ],
+          "metrics": [
+            2,
+            6,
+            10
+          ],
+          "initial_mask_sha256": [
+            "62f68e7e091984a4e02e1b6ef95a49f027056803ac4a779785ba3c28054cc427"
+          ]
+        },
+        {
+          "codepoint": 305,
+          "gid": 495,
+          "masks": [
+            "messagefontsimple28-77425ac8908e9594/U+0131-i4.pgm"
+          ],
+          "roi": [
+            70,
+            1,
+            181
+          ],
+          "metrics": [
+            1,
+            6,
+            8
+          ],
+          "initial_mask_sha256": [
+            "77980d46444473aa03028c6695eac376c63cbd43c5226e89f1ed3c56a104e75f"
+          ]
+        },
+        {
+          "codepoint": 350,
+          "gid": 498,
+          "masks": [
+            "messagefontsimple28-77425ac8908e9594/U+015E-i4.pgm"
+          ],
+          "roi": [
+            71,
+            1,
+            37
+          ],
+          "metrics": [
+            1,
+            16,
+            19
+          ],
+          "initial_mask_sha256": [
+            "d70aa4245ae7b5b0330d0e0e0cf23ddeda58ddde6435b1d564be6030c7aba302"
+          ]
+        },
+        {
+          "codepoint": 351,
+          "gid": 497,
+          "masks": [
+            "messagefontsimple28-77425ac8908e9594/U+015F-i4.pgm"
+          ],
+          "roi": [
+            71,
+            1,
+            1
+          ],
+          "metrics": [
+            1,
+            14,
+            16
+          ],
+          "initial_mask_sha256": [
+            "929901cbc507367fca1d96119553ee7579a25b9627706d14f518b07ddde6e324"
+          ]
+        }
+      ]
+    },
+    "menufont48.brfnt:5a5470bb2e31055177cd66cf6fef51420c0e02c05c218cf0c5c9cb8e37e2e44f": {
+      "name": "menufont48.brfnt",
+      "source_sha256": "5a5470bb2e31055177cd66cf6fef51420c0e02c05c218cf0c5c9cb8e37e2e44f",
+      "initial_output_sha256": "c0396a3e04b5300eb0274f07596d13d94cfa4c88f3190e1c8849fbb0784ebfb7",
+      "source_geometry": {
+        "cw": 50,
+        "ch": 52,
+        "fmt": 2,
+        "rows": 5,
+        "cols": 1,
+        "tw": 256,
+        "th": 64,
+        "ptr": 96,
+        "sheet_size": 16384,
+        "sheets": 21
+      },
+      "output_geometry": {
+        "cw": 50,
+        "ch": 52,
+        "fmt": 2,
+        "rows": 5,
+        "cols": 1,
+        "tw": 256,
+        "th": 64,
+        "ptr": 96,
+        "sheet_size": 16384,
+        "sheets": 23
+      },
+      "source_block_count": 5,
+      "output_block_count": 6,
+      "locales": [
+        "EuFrench"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 199,
+          "gid": 102,
+          "masks": [
+            "menufont48-5a5470bb2e310551/U+00C7-high.pgm",
+            "menufont48-5a5470bb2e310551/U+00C7-low.pgm"
+          ],
+          "roi": [
+            20,
+            103,
+            1
+          ],
+          "metrics": [
+            -3,
+            41,
+            35
+          ],
+          "initial_mask_sha256": [
+            "80e0130755f4305c8be1527e5261b96d46b7695f020b70209fcd848917dc472e",
+            "a02476c434170742c47e12ce6ffe71893ca69e75415b1facf6c7ce26b09d9f76"
+          ]
+        },
+        {
+          "codepoint": 214,
+          "gid": 108,
+          "masks": [
+            "menufont48-5a5470bb2e310551/U+00D6-high.pgm",
+            "menufont48-5a5470bb2e310551/U+00D6-low.pgm"
+          ],
+          "roi": [
+            21,
+            154,
+            1
+          ],
+          "metrics": [
+            -3,
+            43,
+            37
+          ],
+          "initial_mask_sha256": [
+            "8225f4472fb0e8144456b04e449713936b962a80bdc059ccb5188fa426a3bb6d",
+            "c00c1c8e08aa609a26d46b7da7ccb9f0ffbc1ca5fb71dbd41506ee994f7ab7ca"
+          ]
+        },
+        {
+          "codepoint": 220,
+          "gid": 112,
+          "masks": [
+            "menufont48-5a5470bb2e310551/U+00DC-high.pgm",
+            "menufont48-5a5470bb2e310551/U+00DC-low.pgm"
+          ],
+          "roi": [
+            22,
+            103,
+            1
+          ],
+          "metrics": [
+            -3,
+            35,
+            29
+          ],
+          "initial_mask_sha256": [
+            "7ce2c255ba1f7cf0a26576926a56f7dde2300d9ed137ab5a83abb0bdd114b5e0",
+            "cf0b3a9efcf97996543babdc373fae6bc60976071499093b0cfa6654dfb187fd"
+          ]
+        },
+        {
+          "codepoint": 231,
+          "gid": 101,
+          "masks": [
+            "menufont48-5a5470bb2e310551/U+00E7-high.pgm",
+            "menufont48-5a5470bb2e310551/U+00E7-low.pgm"
+          ],
+          "roi": [
+            20,
+            52,
+            1
+          ],
+          "metrics": [
+            -3,
+            33,
+            27
+          ],
+          "initial_mask_sha256": [
+            "19c07fd7ff970a6caf1a61ea8a1964e89c36fff6f12b18da70e77be514d0f2e6",
+            "661fc10a81594cb493b1cce195279ea9f26c6aa1700f847ac5defd6b7c2c7f80"
+          ]
+        },
+        {
+          "codepoint": 246,
+          "gid": 107,
+          "masks": [
+            "menufont48-5a5470bb2e310551/U+00F6-high.pgm",
+            "menufont48-5a5470bb2e310551/U+00F6-low.pgm"
+          ],
+          "roi": [
+            21,
+            103,
+            1
+          ],
+          "metrics": [
+            -3,
+            34,
+            28
+          ],
+          "initial_mask_sha256": [
+            "d87b0be78bc2c1d300980a2c90a076b0842303866eaa4617e2eedc2070be0da0",
+            "4d375ed4f493539686ab1a1d2beb0191e750cd9f4a9ea7cf72d41f3182a94207"
+          ]
+        },
+        {
+          "codepoint": 252,
+          "gid": 111,
+          "masks": [
+            "menufont48-5a5470bb2e310551/U+00FC-high.pgm",
+            "menufont48-5a5470bb2e310551/U+00FC-low.pgm"
+          ],
+          "roi": [
+            22,
+            52,
+            1
+          ],
+          "metrics": [
+            -3,
+            32,
+            26
+          ],
+          "initial_mask_sha256": [
+            "25d325142d86766c07f47ab49bef05e4e4232b0bc090df9a6f946a4234298b14",
+            "0ec16be230f7cb5246dcde5dc00824b1074de583dba6b71f4f194374ee5c8f74"
+          ]
+        },
+        {
+          "codepoint": 286,
+          "gid": 104,
+          "masks": [
+            "menufont48-5a5470bb2e310551/U+011E-high.pgm",
+            "menufont48-5a5470bb2e310551/U+011E-low.pgm"
+          ],
+          "roi": [
+            20,
+            205,
+            1
+          ],
+          "metrics": [
+            -3,
+            41,
+            35
+          ],
+          "initial_mask_sha256": [
+            "f2df7698a445b10793def895c6bc2f311728461448210a29d0695bbcb96eb8d5",
+            "88a4108c9c07e5caa43da1956d2f841004b8770cd857ad0c9a146720f9ded28d"
+          ]
+        },
+        {
+          "codepoint": 287,
+          "gid": 103,
+          "masks": [
+            "menufont48-5a5470bb2e310551/U+011F-high.pgm",
+            "menufont48-5a5470bb2e310551/U+011F-low.pgm"
+          ],
+          "roi": [
+            20,
+            154,
+            1
+          ],
+          "metrics": [
+            -3,
+            33,
+            27
+          ],
+          "initial_mask_sha256": [
+            "9243614318f76c663859fb2ef71b8c44c373f57eb0101e7af68d84d13bc16b60",
+            "3760ce4df3e30bf5516a00dc72f6acd7029902d7871763c5ab20377562ab9fb8"
+          ]
+        },
+        {
+          "codepoint": 304,
+          "gid": 106,
+          "masks": [
+            "menufont48-5a5470bb2e310551/U+0130-high.pgm",
+            "menufont48-5a5470bb2e310551/U+0130-low.pgm"
+          ],
+          "roi": [
+            21,
+            52,
+            1
+          ],
+          "metrics": [
+            -3,
+            16,
+            10
+          ],
+          "initial_mask_sha256": [
+            "affbb38903d6e8ffda583c0ad60ed6456512ea1cfa5f15cca4088bb331765928",
+            "0478598f9f0bd26ea88894f614da14be88aa1ba9ee8c0c17a90f86cf31b3199f"
+          ]
+        },
+        {
+          "codepoint": 305,
+          "gid": 105,
+          "masks": [
+            "menufont48-5a5470bb2e310551/U+0131-high.pgm",
+            "menufont48-5a5470bb2e310551/U+0131-low.pgm"
+          ],
+          "roi": [
+            21,
+            1,
+            1
+          ],
+          "metrics": [
+            -3,
+            16,
+            10
+          ],
+          "initial_mask_sha256": [
+            "b9084b0e05b10e4ab499eb79e6533e5778a25401495b4c82e71837fb49dbcf14",
+            "f8a9e4b1ba6e31c1a3ae19fb50018f6276e1b6f01a0c67cdd7d604ad3a3b0c68"
+          ]
+        },
+        {
+          "codepoint": 350,
+          "gid": 110,
+          "masks": [
+            "menufont48-5a5470bb2e310551/U+015E-high.pgm",
+            "menufont48-5a5470bb2e310551/U+015E-low.pgm"
+          ],
+          "roi": [
+            22,
+            1,
+            1
+          ],
+          "metrics": [
+            -3,
+            37,
+            31
+          ],
+          "initial_mask_sha256": [
+            "7e13ae6e7366f894f64916418ff0e6c8ccacf3b1d87b73216854f327c63a66cf",
+            "c70c2e3d3253d6b47e3b6129aa0986708b8c186b98b6cd389257c76f1d527b81"
+          ]
+        },
+        {
+          "codepoint": 351,
+          "gid": 109,
+          "masks": [
+            "menufont48-5a5470bb2e310551/U+015F-high.pgm",
+            "menufont48-5a5470bb2e310551/U+015F-low.pgm"
+          ],
+          "roi": [
+            21,
+            205,
+            1
+          ],
+          "metrics": [
+            -3,
+            30,
+            24
+          ],
+          "initial_mask_sha256": [
+            "f61aeaa46a2b944670893ce2629f281e870572d585d0370850d86cbc52b70009",
+            "0f2cc97483386d61ec40f9928dd1af60930c1d4df939e08a0ebcd0a3197db177"
+          ]
+        }
+      ]
+    },
+    "messagefont28.brfnt:620d0138571594f2ffec35c105e508ea5d44ddbabc455400d09e1fcb4a358778": {
+      "name": "messagefont28.brfnt",
+      "source_sha256": "620d0138571594f2ffec35c105e508ea5d44ddbabc455400d09e1fcb4a358778",
+      "initial_output_sha256": "a7e8ded5ba72064850997750240e372feadd3a833ae106e804efa3bc60bffafc",
+      "source_geometry": {
+        "cw": 32,
+        "ch": 40,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 3,
+        "tw": 256,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 6
+      },
+      "output_geometry": {
+        "cw": 32,
+        "ch": 40,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 3,
+        "tw": 256,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 6
+      },
+      "source_block_count": 5,
+      "output_block_count": 6,
+      "locales": [
+        "EuFrench"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 199,
+          "gid": 110,
+          "masks": [
+            "messagefont28-620d0138571594f2/U+00C7-high.pgm",
+            "messagefont28-620d0138571594f2/U+00C7-low.pgm"
+          ],
+          "roi": [
+            5,
+            166,
+            1
+          ],
+          "metrics": [
+            -2,
+            25,
+            21
+          ],
+          "initial_mask_sha256": [
+            "7e1ff787e80db7eee731c321e717a73a497a856221e4c50221d016ac3574b726",
+            "482e637baf6ff72a30d6723ee3c0d49e2c1db77009e23476b4021e166fd72151"
+          ]
+        },
+        {
+          "codepoint": 214,
+          "gid": 115,
+          "masks": [
+            "messagefont28-620d0138571594f2/U+00D6-high.pgm",
+            "messagefont28-620d0138571594f2/U+00D6-low.pgm"
+          ],
+          "roi": [
+            5,
+            100,
+            42
+          ],
+          "metrics": [
+            -2,
+            27,
+            24
+          ],
+          "initial_mask_sha256": [
+            "4e1c41b542909a28c6a0e17f85553ee63a0c7356f969b5a778450e51c9ad9f2c",
+            "cb1dbfbac596583634a7c750b27d11d7ec4ad913b6f72f8fda7e9b650476b50f"
+          ]
+        },
+        {
+          "codepoint": 220,
+          "gid": 119,
+          "masks": [
+            "messagefont28-620d0138571594f2/U+00DC-high.pgm",
+            "messagefont28-620d0138571594f2/U+00DC-low.pgm"
+          ],
+          "roi": [
+            5,
+            1,
+            83
+          ],
+          "metrics": [
+            -2,
+            25,
+            23
+          ],
+          "initial_mask_sha256": [
+            "cf6c68a8dad725ca1e453cd4240fc7df998e00cd226a62e8a16306f667dd3be6",
+            "207e5e21e7070aeb0c220095e7b0ee1813a12e2aefe35455b832884b84b670ce"
+          ]
+        },
+        {
+          "codepoint": 231,
+          "gid": 109,
+          "masks": [
+            "messagefont28-620d0138571594f2/U+00E7-high.pgm",
+            "messagefont28-620d0138571594f2/U+00E7-low.pgm"
+          ],
+          "roi": [
+            5,
+            133,
+            1
+          ],
+          "metrics": [
+            -2,
+            20,
+            16
+          ],
+          "initial_mask_sha256": [
+            "0a34dc84c20bea40018c52b5d3594ae5f004e4f6031a5837baf6f001bf8cee0d",
+            "067a7ccb0a6e37c86caa7b345af981dbbc60d9931309a64ab169f8e712f06fc0"
+          ]
+        },
+        {
+          "codepoint": 252,
+          "gid": 118,
+          "masks": [
+            "messagefont28-620d0138571594f2/U+00FC-high.pgm",
+            "messagefont28-620d0138571594f2/U+00FC-low.pgm"
+          ],
+          "roi": [
+            5,
+            199,
+            42
+          ],
+          "metrics": [
+            -2,
+            21,
+            18
+          ],
+          "initial_mask_sha256": [
+            "d442733da846d5cdf96dac073a38ae6571b38acd11abdf9cce3df3d0aceb2c6e",
+            "2225b3863572f479e82f85c417aa4ce1c6704b7fc7e721069228c358cc415593"
+          ]
+        },
+        {
+          "codepoint": 286,
+          "gid": 112,
+          "masks": [
+            "messagefont28-620d0138571594f2/U+011E-high.pgm",
+            "messagefont28-620d0138571594f2/U+011E-low.pgm"
+          ],
+          "roi": [
+            5,
+            1,
+            42
+          ],
+          "metrics": [
+            -2,
+            26,
+            23
+          ],
+          "initial_mask_sha256": [
+            "ab87041de4fda49495c37cb8ef29dac105dd1905e7ef1a59a9908855553b7639",
+            "4990128b7127115e56383ab1d19ee88b8a307b4bca939f5490933052a74e8cc1"
+          ]
+        },
+        {
+          "codepoint": 287,
+          "gid": 111,
+          "masks": [
+            "messagefont28-620d0138571594f2/U+011F-high.pgm",
+            "messagefont28-620d0138571594f2/U+011F-low.pgm"
+          ],
+          "roi": [
+            5,
+            199,
+            1
+          ],
+          "metrics": [
+            -2,
+            21,
+            18
+          ],
+          "initial_mask_sha256": [
+            "15d5f7d4caa9daf9b3a1abaa0db553fa0aced4bc269ead9d73406f1ffeea6901",
+            "1e6824da94858007cd72e23b590e04f6e27318458081a7ee96aa303e74cf95cd"
+          ]
+        },
+        {
+          "codepoint": 304,
+          "gid": 114,
+          "masks": [
+            "messagefont28-620d0138571594f2/U+0130-high.pgm",
+            "messagefont28-620d0138571594f2/U+0130-low.pgm"
+          ],
+          "roi": [
+            5,
+            67,
+            42
+          ],
+          "metrics": [
+            -1,
+            12,
+            10
+          ],
+          "initial_mask_sha256": [
+            "05fb4c249273a6d381b46601e00b41dcba67719a6d58c4fe8d18cd9d9948147e",
+            "b76a6be3e64b5fe51ae13317c0b1e4d78ef64de948f713fe56a0faff4f9a1d1f"
+          ]
+        },
+        {
+          "codepoint": 305,
+          "gid": 113,
+          "masks": [
+            "messagefont28-620d0138571594f2/U+0131-high.pgm",
+            "messagefont28-620d0138571594f2/U+0131-low.pgm"
+          ],
+          "roi": [
+            5,
+            34,
+            42
+          ],
+          "metrics": [
+            -2,
+            12,
+            8
+          ],
+          "initial_mask_sha256": [
+            "83439cb92b325112f863af18019cf55222459d70e8a609d59aa682bf7c91c94a",
+            "3d8d62ecb68ed044d6dd066442b77a5e6d3f786329e943754ca123b210c11b50"
+          ]
+        },
+        {
+          "codepoint": 350,
+          "gid": 117,
+          "masks": [
+            "messagefont28-620d0138571594f2/U+015E-high.pgm",
+            "messagefont28-620d0138571594f2/U+015E-low.pgm"
+          ],
+          "roi": [
+            5,
+            166,
+            42
+          ],
+          "metrics": [
+            -2,
+            22,
+            19
+          ],
+          "initial_mask_sha256": [
+            "1164808a6d62612954914681b89436e6a83c09e5148bcf95735abe69975af0a8",
+            "4f2ceb764be68340b5a7e94a9c9e30ecd7b3c33a84add0a15a9c0c45239493eb"
+          ]
+        },
+        {
+          "codepoint": 351,
+          "gid": 116,
+          "masks": [
+            "messagefont28-620d0138571594f2/U+015F-high.pgm",
+            "messagefont28-620d0138571594f2/U+015F-low.pgm"
+          ],
+          "roi": [
+            5,
+            133,
+            42
+          ],
+          "metrics": [
+            -2,
+            20,
+            16
+          ],
+          "initial_mask_sha256": [
+            "b580e035889ab18c68aefdd4f70e3dbf19e39011030d85abaf56d859dcdc375b",
+            "23894948533dc70d1d188324c2a665d6a951d8ff3978501a06e77a8c292a9622"
+          ]
+        }
+      ]
+    },
+    "messagefontsimple28.brfnt:64c5189258f9cb8e880f5d6262db44e9a901eab55cbc32781bc6bc0ae9aaef12": {
+      "name": "messagefontsimple28.brfnt",
+      "source_sha256": "64c5189258f9cb8e880f5d6262db44e9a901eab55cbc32781bc6bc0ae9aaef12",
+      "initial_output_sha256": "36935ab72d216d0e8d28098d6a7e9091e8ba3d1fedae173d1c74364e9613add6",
+      "source_geometry": {
+        "cw": 28,
+        "ch": 35,
+        "fmt": 0,
+        "rows": 35,
+        "cols": 7,
+        "tw": 1024,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 131072,
+        "sheets": 2
+      },
+      "output_geometry": {
+        "cw": 28,
+        "ch": 35,
+        "fmt": 0,
+        "rows": 35,
+        "cols": 7,
+        "tw": 1024,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 131072,
+        "sheets": 3
+      },
+      "source_block_count": 8,
+      "output_block_count": 9,
+      "locales": [
+        "EuFrench",
+        "EuGerman",
+        "EuItalian",
+        "EuSpanish"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 286,
+          "gid": 487,
+          "masks": [
+            "messagefontsimple28-64c5189258f9cb8e/U+011E-i4.pgm"
+          ],
+          "roi": [
+            1,
+            929,
+            217
+          ],
+          "metrics": [
+            1,
+            20,
+            23
+          ],
+          "initial_mask_sha256": [
+            "e53267c54e1bab218f9da40af8c076432be7944ca3b7d05774ed4cc48d936a8a"
+          ]
+        },
+        {
+          "codepoint": 287,
+          "gid": 486,
+          "masks": [
+            "messagefontsimple28-64c5189258f9cb8e/U+011F-i4.pgm"
+          ],
+          "roi": [
+            1,
+            900,
+            217
+          ],
+          "metrics": [
+            1,
+            15,
+            18
+          ],
+          "initial_mask_sha256": [
+            "336df9cd80aba3605fe2aee787affccb5ac1c8c13f17b51095c049cac1906742"
+          ]
+        },
+        {
+          "codepoint": 304,
+          "gid": 489,
+          "masks": [
+            "messagefontsimple28-64c5189258f9cb8e/U+0130-i4.pgm"
+          ],
+          "roi": [
+            1,
+            987,
+            217
+          ],
+          "metrics": [
+            2,
+            6,
+            10
+          ],
+          "initial_mask_sha256": [
+            "62f68e7e091984a4e02e1b6ef95a49f027056803ac4a779785ba3c28054cc427"
+          ]
+        },
+        {
+          "codepoint": 305,
+          "gid": 488,
+          "masks": [
+            "messagefontsimple28-64c5189258f9cb8e/U+0131-i4.pgm"
+          ],
+          "roi": [
+            1,
+            958,
+            217
+          ],
+          "metrics": [
+            1,
+            6,
+            8
+          ],
+          "initial_mask_sha256": [
+            "77980d46444473aa03028c6695eac376c63cbd43c5226e89f1ed3c56a104e75f"
+          ]
+        },
+        {
+          "codepoint": 350,
+          "gid": 491,
+          "masks": [
+            "messagefontsimple28-64c5189258f9cb8e/U+015E-i4.pgm"
+          ],
+          "roi": [
+            2,
+            30,
+            1
+          ],
+          "metrics": [
+            1,
+            16,
+            19
+          ],
+          "initial_mask_sha256": [
+            "d70aa4245ae7b5b0330d0e0e0cf23ddeda58ddde6435b1d564be6030c7aba302"
+          ]
+        },
+        {
+          "codepoint": 351,
+          "gid": 490,
+          "masks": [
+            "messagefontsimple28-64c5189258f9cb8e/U+015F-i4.pgm"
+          ],
+          "roi": [
+            2,
+            1,
+            1
+          ],
+          "metrics": [
+            1,
+            14,
+            16
+          ],
+          "initial_mask_sha256": [
+            "929901cbc507367fca1d96119553ee7579a25b9627706d14f518b07ddde6e324"
+          ]
+        }
+      ]
+    },
+    "menufont48.brfnt:f67f5d2a16b77312e118fef21b011a969074cd9786b862005a47cf3082701c94": {
+      "name": "menufont48.brfnt",
+      "source_sha256": "f67f5d2a16b77312e118fef21b011a969074cd9786b862005a47cf3082701c94",
+      "initial_output_sha256": "bb61ef18798e0e71bc5fd8a89f3444fd0b4dfb26fc48dafec6f3bde376acc68a",
+      "source_geometry": {
+        "cw": 50,
+        "ch": 57,
+        "fmt": 2,
+        "rows": 5,
+        "cols": 1,
+        "tw": 256,
+        "th": 64,
+        "ptr": 96,
+        "sheet_size": 16384,
+        "sheets": 20
+      },
+      "output_geometry": {
+        "cw": 50,
+        "ch": 57,
+        "fmt": 2,
+        "rows": 5,
+        "cols": 1,
+        "tw": 256,
+        "th": 64,
+        "ptr": 96,
+        "sheet_size": 16384,
+        "sheets": 22
+      },
+      "source_block_count": 5,
+      "output_block_count": 6,
+      "locales": [
+        "EuGerman"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 199,
+          "gid": 100,
+          "masks": [
+            "menufont48-f67f5d2a16b77312/U+00C7-high.pgm",
+            "menufont48-f67f5d2a16b77312/U+00C7-low.pgm"
+          ],
+          "roi": [
+            20,
+            1,
+            1
+          ],
+          "metrics": [
+            -3,
+            41,
+            35
+          ],
+          "initial_mask_sha256": [
+            "f995ee2c30487ea1469c63797b292fb5993a3adf4eb3a4af263e5bfad391a580",
+            "b8af774f0d6718337f0f255548461f8d408a6daf891d2f12c9ddeb7255bd3bb2"
+          ]
+        },
+        {
+          "codepoint": 214,
+          "gid": 105,
+          "masks": [
+            "menufont48-f67f5d2a16b77312/U+00D6-high.pgm",
+            "menufont48-f67f5d2a16b77312/U+00D6-low.pgm"
+          ],
+          "roi": [
+            21,
+            1,
+            1
+          ],
+          "metrics": [
+            -3,
+            43,
+            37
+          ],
+          "initial_mask_sha256": [
+            "ea21a1636e79abbeed41bf6832e38c057b7de645d024dfc4834749812740e753",
+            "f469b4a8839cc5987971996ede5909dc39323add74c9ad7bcc41bf65f832941b"
+          ]
+        },
+        {
+          "codepoint": 220,
+          "gid": 108,
+          "masks": [
+            "menufont48-f67f5d2a16b77312/U+00DC-high.pgm",
+            "menufont48-f67f5d2a16b77312/U+00DC-low.pgm"
+          ],
+          "roi": [
+            21,
+            154,
+            1
+          ],
+          "metrics": [
+            -3,
+            35,
+            29
+          ],
+          "initial_mask_sha256": [
+            "97c37c9652201e266a4d9e97f0b3f7ad8ad8badf8b6c07ae0111f8c2aead8449",
+            "1cfe850069fd9bdfcf13ce1e08eeccefbdef1967be02de10461fedd258bf9d00"
+          ]
+        },
+        {
+          "codepoint": 231,
+          "gid": 99,
+          "masks": [
+            "menufont48-f67f5d2a16b77312/U+00E7-high.pgm",
+            "menufont48-f67f5d2a16b77312/U+00E7-low.pgm"
+          ],
+          "roi": [
+            19,
+            205,
+            1
+          ],
+          "metrics": [
+            -3,
+            33,
+            27
+          ],
+          "initial_mask_sha256": [
+            "29591faa578dba6f9abbf6c1001f61804bc99f107339291b993baf5314240dcf",
+            "630741c2a7cea752250fb85466531f2d9c5421fc6edf1006ff934b7790a90b65"
+          ]
+        },
+        {
+          "codepoint": 286,
+          "gid": 102,
+          "masks": [
+            "menufont48-f67f5d2a16b77312/U+011E-high.pgm",
+            "menufont48-f67f5d2a16b77312/U+011E-low.pgm"
+          ],
+          "roi": [
+            20,
+            103,
+            1
+          ],
+          "metrics": [
+            -3,
+            41,
+            35
+          ],
+          "initial_mask_sha256": [
+            "3b0b47f16d47cec163cf2be768f9a3dca830981511a86afd8f12af8e9bd30780",
+            "76c1aa99929fce254193f615630cd35c576da39db210b47ae5314b171f9aacdc"
+          ]
+        },
+        {
+          "codepoint": 287,
+          "gid": 101,
+          "masks": [
+            "menufont48-f67f5d2a16b77312/U+011F-high.pgm",
+            "menufont48-f67f5d2a16b77312/U+011F-low.pgm"
+          ],
+          "roi": [
+            20,
+            52,
+            1
+          ],
+          "metrics": [
+            -3,
+            33,
+            27
+          ],
+          "initial_mask_sha256": [
+            "8dae5bec0497e1b9a6f0533acac66a0a95db5049f474dc8fd4b1f9a8a4f61f0e",
+            "b5ea23d2cd00dc0718cdd8cab172653bd16baeb8d86d91bc58041e1e74cb6f48"
+          ]
+        },
+        {
+          "codepoint": 304,
+          "gid": 104,
+          "masks": [
+            "menufont48-f67f5d2a16b77312/U+0130-high.pgm",
+            "menufont48-f67f5d2a16b77312/U+0130-low.pgm"
+          ],
+          "roi": [
+            20,
+            205,
+            1
+          ],
+          "metrics": [
+            -3,
+            16,
+            10
+          ],
+          "initial_mask_sha256": [
+            "9d739a47d8b0e2e44da97dfbab7cd0681e589f786ed8e2b4156dee96e863ed48",
+            "34d7a51f063936373384dde13a7d4f1e9412d4677d47066f9ee295bd7e1fd9f7"
+          ]
+        },
+        {
+          "codepoint": 305,
+          "gid": 103,
+          "masks": [
+            "menufont48-f67f5d2a16b77312/U+0131-high.pgm",
+            "menufont48-f67f5d2a16b77312/U+0131-low.pgm"
+          ],
+          "roi": [
+            20,
+            154,
+            1
+          ],
+          "metrics": [
+            -3,
+            16,
+            10
+          ],
+          "initial_mask_sha256": [
+            "7d5a20762e1394d04d9d8f0ce2681eef63df8a9a04e5aeb79c1586308698f087",
+            "5649bc5cc8a67d29ae48a315bfac9596f15045d284de0c9897afd6762db67387"
+          ]
+        },
+        {
+          "codepoint": 350,
+          "gid": 107,
+          "masks": [
+            "menufont48-f67f5d2a16b77312/U+015E-high.pgm",
+            "menufont48-f67f5d2a16b77312/U+015E-low.pgm"
+          ],
+          "roi": [
+            21,
+            103,
+            1
+          ],
+          "metrics": [
+            -3,
+            37,
+            31
+          ],
+          "initial_mask_sha256": [
+            "8d736874be7f789f0a3f718e85b18e051bea90d1d6450c8ca95f8f64359b44de",
+            "4ab67c247333053f83b27fb47cb4bde7f3b47fddaa6a8c40a62fac093c05be56"
+          ]
+        },
+        {
+          "codepoint": 351,
+          "gid": 106,
+          "masks": [
+            "menufont48-f67f5d2a16b77312/U+015F-high.pgm",
+            "menufont48-f67f5d2a16b77312/U+015F-low.pgm"
+          ],
+          "roi": [
+            21,
+            52,
+            1
+          ],
+          "metrics": [
+            -3,
+            30,
+            24
+          ],
+          "initial_mask_sha256": [
+            "ff3576ace9bf78f9bb4b352e58e0e942e9af8f9894c5d40ac4edbd35d1f14034",
+            "c4fb94b41690064968d1aadc0e114c8a0141fa9edcfa8345b29be88761cb5c08"
+          ]
+        }
+      ]
+    },
+    "messagefont28.brfnt:6e4718466078404d448313f1799336853b8d49975b9385ce1a76b7b377283d90": {
+      "name": "messagefont28.brfnt",
+      "source_sha256": "6e4718466078404d448313f1799336853b8d49975b9385ce1a76b7b377283d90",
+      "initial_output_sha256": "ab500082ed49ffc118b612823a47991199969eac83062f6410840fdaeaa8eb69",
+      "source_geometry": {
+        "cw": 32,
+        "ch": 40,
+        "fmt": 2,
+        "rows": 3,
+        "cols": 3,
+        "tw": 128,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 16384,
+        "sheets": 12
+      },
+      "output_geometry": {
+        "cw": 32,
+        "ch": 40,
+        "fmt": 2,
+        "rows": 3,
+        "cols": 3,
+        "tw": 128,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 16384,
+        "sheets": 13
+      },
+      "source_block_count": 5,
+      "output_block_count": 6,
+      "locales": [
+        "EuGerman"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 199,
+          "gid": 109,
+          "masks": [
+            "messagefont28-6e4718466078404d/U+00C7-high.pgm",
+            "messagefont28-6e4718466078404d/U+00C7-low.pgm"
+          ],
+          "roi": [
+            12,
+            34,
+            1
+          ],
+          "metrics": [
+            -2,
+            25,
+            21
+          ],
+          "initial_mask_sha256": [
+            "7e1ff787e80db7eee731c321e717a73a497a856221e4c50221d016ac3574b726",
+            "482e637baf6ff72a30d6723ee3c0d49e2c1db77009e23476b4021e166fd72151"
+          ]
+        },
+        {
+          "codepoint": 231,
+          "gid": 108,
+          "masks": [
+            "messagefont28-6e4718466078404d/U+00E7-high.pgm",
+            "messagefont28-6e4718466078404d/U+00E7-low.pgm"
+          ],
+          "roi": [
+            12,
+            1,
+            1
+          ],
+          "metrics": [
+            -2,
+            20,
+            16
+          ],
+          "initial_mask_sha256": [
+            "0a34dc84c20bea40018c52b5d3594ae5f004e4f6031a5837baf6f001bf8cee0d",
+            "067a7ccb0a6e37c86caa7b345af981dbbc60d9931309a64ab169f8e712f06fc0"
+          ]
+        },
+        {
+          "codepoint": 286,
+          "gid": 111,
+          "masks": [
+            "messagefont28-6e4718466078404d/U+011E-high.pgm",
+            "messagefont28-6e4718466078404d/U+011E-low.pgm"
+          ],
+          "roi": [
+            12,
+            1,
+            42
+          ],
+          "metrics": [
+            -2,
+            26,
+            23
+          ],
+          "initial_mask_sha256": [
+            "ab87041de4fda49495c37cb8ef29dac105dd1905e7ef1a59a9908855553b7639",
+            "4990128b7127115e56383ab1d19ee88b8a307b4bca939f5490933052a74e8cc1"
+          ]
+        },
+        {
+          "codepoint": 287,
+          "gid": 110,
+          "masks": [
+            "messagefont28-6e4718466078404d/U+011F-high.pgm",
+            "messagefont28-6e4718466078404d/U+011F-low.pgm"
+          ],
+          "roi": [
+            12,
+            67,
+            1
+          ],
+          "metrics": [
+            -2,
+            21,
+            18
+          ],
+          "initial_mask_sha256": [
+            "15d5f7d4caa9daf9b3a1abaa0db553fa0aced4bc269ead9d73406f1ffeea6901",
+            "1e6824da94858007cd72e23b590e04f6e27318458081a7ee96aa303e74cf95cd"
+          ]
+        },
+        {
+          "codepoint": 304,
+          "gid": 113,
+          "masks": [
+            "messagefont28-6e4718466078404d/U+0130-high.pgm",
+            "messagefont28-6e4718466078404d/U+0130-low.pgm"
+          ],
+          "roi": [
+            12,
+            67,
+            42
+          ],
+          "metrics": [
+            -1,
+            12,
+            10
+          ],
+          "initial_mask_sha256": [
+            "05fb4c249273a6d381b46601e00b41dcba67719a6d58c4fe8d18cd9d9948147e",
+            "b76a6be3e64b5fe51ae13317c0b1e4d78ef64de948f713fe56a0faff4f9a1d1f"
+          ]
+        },
+        {
+          "codepoint": 305,
+          "gid": 112,
+          "masks": [
+            "messagefont28-6e4718466078404d/U+0131-high.pgm",
+            "messagefont28-6e4718466078404d/U+0131-low.pgm"
+          ],
+          "roi": [
+            12,
+            34,
+            42
+          ],
+          "metrics": [
+            -2,
+            12,
+            8
+          ],
+          "initial_mask_sha256": [
+            "83439cb92b325112f863af18019cf55222459d70e8a609d59aa682bf7c91c94a",
+            "3d8d62ecb68ed044d6dd066442b77a5e6d3f786329e943754ca123b210c11b50"
+          ]
+        },
+        {
+          "codepoint": 350,
+          "gid": 115,
+          "masks": [
+            "messagefont28-6e4718466078404d/U+015E-high.pgm",
+            "messagefont28-6e4718466078404d/U+015E-low.pgm"
+          ],
+          "roi": [
+            12,
+            34,
+            83
+          ],
+          "metrics": [
+            -2,
+            22,
+            19
+          ],
+          "initial_mask_sha256": [
+            "1164808a6d62612954914681b89436e6a83c09e5148bcf95735abe69975af0a8",
+            "4f2ceb764be68340b5a7e94a9c9e30ecd7b3c33a84add0a15a9c0c45239493eb"
+          ]
+        },
+        {
+          "codepoint": 351,
+          "gid": 114,
+          "masks": [
+            "messagefont28-6e4718466078404d/U+015F-high.pgm",
+            "messagefont28-6e4718466078404d/U+015F-low.pgm"
+          ],
+          "roi": [
+            12,
+            1,
+            83
+          ],
+          "metrics": [
+            -2,
+            20,
+            16
+          ],
+          "initial_mask_sha256": [
+            "b580e035889ab18c68aefdd4f70e3dbf19e39011030d85abaf56d859dcdc375b",
+            "23894948533dc70d1d188324c2a665d6a951d8ff3978501a06e77a8c292a9622"
+          ]
+        }
+      ]
+    },
+    "menufont48.brfnt:d5a3df44096e91970b26d979e9a7d4be916fd1296dbb9cca8e9d5a3c6fb9bc07": {
+      "name": "menufont48.brfnt",
+      "source_sha256": "d5a3df44096e91970b26d979e9a7d4be916fd1296dbb9cca8e9d5a3c6fb9bc07",
+      "initial_output_sha256": "81206b725eabffd03c5cb6d7072a8d4cfd6939e2462d36071e20cf6006c911b7",
+      "source_geometry": {
+        "cw": 50,
+        "ch": 58,
+        "fmt": 2,
+        "rows": 5,
+        "cols": 1,
+        "tw": 256,
+        "th": 64,
+        "ptr": 96,
+        "sheet_size": 16384,
+        "sheets": 20
+      },
+      "output_geometry": {
+        "cw": 50,
+        "ch": 58,
+        "fmt": 2,
+        "rows": 5,
+        "cols": 1,
+        "tw": 256,
+        "th": 64,
+        "ptr": 96,
+        "sheet_size": 16384,
+        "sheets": 23
+      },
+      "source_block_count": 5,
+      "output_block_count": 6,
+      "locales": [
+        "EuItalian"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 199,
+          "gid": 100,
+          "masks": [
+            "menufont48-d5a3df44096e9197/U+00C7-high.pgm",
+            "menufont48-d5a3df44096e9197/U+00C7-low.pgm"
+          ],
+          "roi": [
+            20,
+            1,
+            1
+          ],
+          "metrics": [
+            -3,
+            41,
+            35
+          ],
+          "initial_mask_sha256": [
+            "dca29fcba0c14608d48d577cb3545796280378f0f33ffe976642f001f6e1c22d",
+            "bb3c55a2e73b1bd806ad49033527d28d62e5d05983f134125e4dbc89111912ed"
+          ]
+        },
+        {
+          "codepoint": 214,
+          "gid": 106,
+          "masks": [
+            "menufont48-d5a3df44096e9197/U+00D6-high.pgm",
+            "menufont48-d5a3df44096e9197/U+00D6-low.pgm"
+          ],
+          "roi": [
+            21,
+            52,
+            1
+          ],
+          "metrics": [
+            -3,
+            43,
+            37
+          ],
+          "initial_mask_sha256": [
+            "aa26d870a289f77b87fab8828522068e5319b575337b09d9c2cfec0bc0e281ba",
+            "e89d4a79a523336a415e5854cf3e9a185d084a29d602b75504d7d0be902eb232"
+          ]
+        },
+        {
+          "codepoint": 220,
+          "gid": 110,
+          "masks": [
+            "menufont48-d5a3df44096e9197/U+00DC-high.pgm",
+            "menufont48-d5a3df44096e9197/U+00DC-low.pgm"
+          ],
+          "roi": [
+            22,
+            1,
+            1
+          ],
+          "metrics": [
+            -3,
+            35,
+            29
+          ],
+          "initial_mask_sha256": [
+            "e161e3c0140500d04dddd759469a7700d33ba1770bb9b2503f3a7f9dc02f5807",
+            "1687534d95b31a85b86d92bb6ac5acf30bed85920cea9bb753409f38b41d53c0"
+          ]
+        },
+        {
+          "codepoint": 231,
+          "gid": 99,
+          "masks": [
+            "menufont48-d5a3df44096e9197/U+00E7-high.pgm",
+            "menufont48-d5a3df44096e9197/U+00E7-low.pgm"
+          ],
+          "roi": [
+            19,
+            205,
+            1
+          ],
+          "metrics": [
+            -3,
+            33,
+            27
+          ],
+          "initial_mask_sha256": [
+            "f7019546307851b18149408eec169ffab05ff77d1d4751a1ddbe77ac920879c4",
+            "154f366f3ffa0f2bdf6bf682cd6fba76864e4d602314012546effc7a5604b72d"
+          ]
+        },
+        {
+          "codepoint": 246,
+          "gid": 105,
+          "masks": [
+            "menufont48-d5a3df44096e9197/U+00F6-high.pgm",
+            "menufont48-d5a3df44096e9197/U+00F6-low.pgm"
+          ],
+          "roi": [
+            21,
+            1,
+            1
+          ],
+          "metrics": [
+            -3,
+            34,
+            28
+          ],
+          "initial_mask_sha256": [
+            "86915700f83b3ce849adbb9d87275b54fb140a818e3e02405c1cf3da2789902f",
+            "2aac091ee3b99c637ed46aaca405f2ba17ffba16614ad304d32f7a5351aca245"
+          ]
+        },
+        {
+          "codepoint": 252,
+          "gid": 109,
+          "masks": [
+            "menufont48-d5a3df44096e9197/U+00FC-high.pgm",
+            "menufont48-d5a3df44096e9197/U+00FC-low.pgm"
+          ],
+          "roi": [
+            21,
+            205,
+            1
+          ],
+          "metrics": [
+            -3,
+            32,
+            26
+          ],
+          "initial_mask_sha256": [
+            "ecb11e723d94609db250409dbe55c87e2d87df79b6db7ae09151cdffeea2eb37",
+            "5c9f3c7c2724c3c6220cec6d8132f3e91621bc6cef21840837bd6729b3d3a8e4"
+          ]
+        },
+        {
+          "codepoint": 286,
+          "gid": 102,
+          "masks": [
+            "menufont48-d5a3df44096e9197/U+011E-high.pgm",
+            "menufont48-d5a3df44096e9197/U+011E-low.pgm"
+          ],
+          "roi": [
+            20,
+            103,
+            1
+          ],
+          "metrics": [
+            -3,
+            41,
+            35
+          ],
+          "initial_mask_sha256": [
+            "d19b4fe6906f9b34eb61bd63521271093d039eee192c67996c566c481021210f",
+            "8535e6c2e8532083c27d4a981febbab44d87f63bd347e75c9cae31d8f5164ac9"
+          ]
+        },
+        {
+          "codepoint": 287,
+          "gid": 101,
+          "masks": [
+            "menufont48-d5a3df44096e9197/U+011F-high.pgm",
+            "menufont48-d5a3df44096e9197/U+011F-low.pgm"
+          ],
+          "roi": [
+            20,
+            52,
+            1
+          ],
+          "metrics": [
+            -3,
+            33,
+            27
+          ],
+          "initial_mask_sha256": [
+            "aeafe2bdfab56018fcdce5fa45106f9b52cfba013fa82c61e5882d028705b0f4",
+            "ef0258cd728e3270804b9c12a2b7158b7c6110de4f06bb626d4ff835288a7f11"
+          ]
+        },
+        {
+          "codepoint": 304,
+          "gid": 104,
+          "masks": [
+            "menufont48-d5a3df44096e9197/U+0130-high.pgm",
+            "menufont48-d5a3df44096e9197/U+0130-low.pgm"
+          ],
+          "roi": [
+            20,
+            205,
+            1
+          ],
+          "metrics": [
+            -3,
+            16,
+            10
+          ],
+          "initial_mask_sha256": [
+            "039d2739acb0607e967c5e00460bdaaaae0d4460194db732176ec6508432b8b8",
+            "ae1a1a79d40dc7c97bff836c538fe0e72541c063780ab66dfdd46f7ae204e431"
+          ]
+        },
+        {
+          "codepoint": 305,
+          "gid": 103,
+          "masks": [
+            "menufont48-d5a3df44096e9197/U+0131-high.pgm",
+            "menufont48-d5a3df44096e9197/U+0131-low.pgm"
+          ],
+          "roi": [
+            20,
+            154,
+            1
+          ],
+          "metrics": [
+            -3,
+            16,
+            10
+          ],
+          "initial_mask_sha256": [
+            "b3a188b2da5ada2ad907b68027f74f7a88898f26eb6dd0df78c4bca079e73e71",
+            "eb01aaeef007d0531dd6e30e7516dd0710d8635a65c7a2a6e5de012252f1c4ee"
+          ]
+        },
+        {
+          "codepoint": 350,
+          "gid": 108,
+          "masks": [
+            "menufont48-d5a3df44096e9197/U+015E-high.pgm",
+            "menufont48-d5a3df44096e9197/U+015E-low.pgm"
+          ],
+          "roi": [
+            21,
+            154,
+            1
+          ],
+          "metrics": [
+            -3,
+            37,
+            31
+          ],
+          "initial_mask_sha256": [
+            "0a933aa5ec1fcca18dd7968bbace126a17a5acd85cc6047e72260b3136924b0a",
+            "d1cdc0654b61f0a7979514238775bc5125e2b73a666594304a15103edf4d15ec"
+          ]
+        },
+        {
+          "codepoint": 351,
+          "gid": 107,
+          "masks": [
+            "menufont48-d5a3df44096e9197/U+015F-high.pgm",
+            "menufont48-d5a3df44096e9197/U+015F-low.pgm"
+          ],
+          "roi": [
+            21,
+            103,
+            1
+          ],
+          "metrics": [
+            -3,
+            30,
+            24
+          ],
+          "initial_mask_sha256": [
+            "3c0e5e44484d2f7bb7699c5ad4393165163f9d3d3acb5938c538c4a2ffc768fc",
+            "4205f4f2723dfa71a42780dd93dc20769011cc482e05cbee1e97b63ed7b2f942"
+          ]
+        }
+      ]
+    },
+    "messagefont28.brfnt:18785926297b1fab453dd60c01224a54286e925ff8cf2e8bb0197cbe569e17fe": {
+      "name": "messagefont28.brfnt",
+      "source_sha256": "18785926297b1fab453dd60c01224a54286e925ff8cf2e8bb0197cbe569e17fe",
+      "initial_output_sha256": "39fd6318e299822fe13c051b8e822942438deed989152b953fbeb0a1ad405871",
+      "source_geometry": {
+        "cw": 32,
+        "ch": 40,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 3,
+        "tw": 256,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 5
+      },
+      "output_geometry": {
+        "cw": 32,
+        "ch": 40,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 3,
+        "tw": 256,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 6
+      },
+      "source_block_count": 5,
+      "output_block_count": 6,
+      "locales": [
+        "EuItalian"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 199,
+          "gid": 106,
+          "masks": [
+            "messagefont28-18785926297b1fab/U+00C7-high.pgm",
+            "messagefont28-18785926297b1fab/U+00C7-low.pgm"
+          ],
+          "roi": [
+            5,
+            34,
+            1
+          ],
+          "metrics": [
+            -2,
+            25,
+            21
+          ],
+          "initial_mask_sha256": [
+            "7e1ff787e80db7eee731c321e717a73a497a856221e4c50221d016ac3574b726",
+            "482e637baf6ff72a30d6723ee3c0d49e2c1db77009e23476b4021e166fd72151"
+          ]
+        },
+        {
+          "codepoint": 214,
+          "gid": 111,
+          "masks": [
+            "messagefont28-18785926297b1fab/U+00D6-high.pgm",
+            "messagefont28-18785926297b1fab/U+00D6-low.pgm"
+          ],
+          "roi": [
+            5,
+            199,
+            1
+          ],
+          "metrics": [
+            -2,
+            27,
+            24
+          ],
+          "initial_mask_sha256": [
+            "4e1c41b542909a28c6a0e17f85553ee63a0c7356f969b5a778450e51c9ad9f2c",
+            "cb1dbfbac596583634a7c750b27d11d7ec4ad913b6f72f8fda7e9b650476b50f"
+          ]
+        },
+        {
+          "codepoint": 220,
+          "gid": 115,
+          "masks": [
+            "messagefont28-18785926297b1fab/U+00DC-high.pgm",
+            "messagefont28-18785926297b1fab/U+00DC-low.pgm"
+          ],
+          "roi": [
+            5,
+            100,
+            42
+          ],
+          "metrics": [
+            -2,
+            25,
+            23
+          ],
+          "initial_mask_sha256": [
+            "cf6c68a8dad725ca1e453cd4240fc7df998e00cd226a62e8a16306f667dd3be6",
+            "207e5e21e7070aeb0c220095e7b0ee1813a12e2aefe35455b832884b84b670ce"
+          ]
+        },
+        {
+          "codepoint": 231,
+          "gid": 105,
+          "masks": [
+            "messagefont28-18785926297b1fab/U+00E7-high.pgm",
+            "messagefont28-18785926297b1fab/U+00E7-low.pgm"
+          ],
+          "roi": [
+            5,
+            1,
+            1
+          ],
+          "metrics": [
+            -2,
+            20,
+            16
+          ],
+          "initial_mask_sha256": [
+            "0a34dc84c20bea40018c52b5d3594ae5f004e4f6031a5837baf6f001bf8cee0d",
+            "067a7ccb0a6e37c86caa7b345af981dbbc60d9931309a64ab169f8e712f06fc0"
+          ]
+        },
+        {
+          "codepoint": 252,
+          "gid": 114,
+          "masks": [
+            "messagefont28-18785926297b1fab/U+00FC-high.pgm",
+            "messagefont28-18785926297b1fab/U+00FC-low.pgm"
+          ],
+          "roi": [
+            5,
+            67,
+            42
+          ],
+          "metrics": [
+            -2,
+            21,
+            18
+          ],
+          "initial_mask_sha256": [
+            "d442733da846d5cdf96dac073a38ae6571b38acd11abdf9cce3df3d0aceb2c6e",
+            "2225b3863572f479e82f85c417aa4ce1c6704b7fc7e721069228c358cc415593"
+          ]
+        },
+        {
+          "codepoint": 286,
+          "gid": 108,
+          "masks": [
+            "messagefont28-18785926297b1fab/U+011E-high.pgm",
+            "messagefont28-18785926297b1fab/U+011E-low.pgm"
+          ],
+          "roi": [
+            5,
+            100,
+            1
+          ],
+          "metrics": [
+            -2,
+            26,
+            23
+          ],
+          "initial_mask_sha256": [
+            "ab87041de4fda49495c37cb8ef29dac105dd1905e7ef1a59a9908855553b7639",
+            "4990128b7127115e56383ab1d19ee88b8a307b4bca939f5490933052a74e8cc1"
+          ]
+        },
+        {
+          "codepoint": 287,
+          "gid": 107,
+          "masks": [
+            "messagefont28-18785926297b1fab/U+011F-high.pgm",
+            "messagefont28-18785926297b1fab/U+011F-low.pgm"
+          ],
+          "roi": [
+            5,
+            67,
+            1
+          ],
+          "metrics": [
+            -2,
+            21,
+            18
+          ],
+          "initial_mask_sha256": [
+            "15d5f7d4caa9daf9b3a1abaa0db553fa0aced4bc269ead9d73406f1ffeea6901",
+            "1e6824da94858007cd72e23b590e04f6e27318458081a7ee96aa303e74cf95cd"
+          ]
+        },
+        {
+          "codepoint": 304,
+          "gid": 110,
+          "masks": [
+            "messagefont28-18785926297b1fab/U+0130-high.pgm",
+            "messagefont28-18785926297b1fab/U+0130-low.pgm"
+          ],
+          "roi": [
+            5,
+            166,
+            1
+          ],
+          "metrics": [
+            -1,
+            12,
+            10
+          ],
+          "initial_mask_sha256": [
+            "05fb4c249273a6d381b46601e00b41dcba67719a6d58c4fe8d18cd9d9948147e",
+            "b76a6be3e64b5fe51ae13317c0b1e4d78ef64de948f713fe56a0faff4f9a1d1f"
+          ]
+        },
+        {
+          "codepoint": 305,
+          "gid": 109,
+          "masks": [
+            "messagefont28-18785926297b1fab/U+0131-high.pgm",
+            "messagefont28-18785926297b1fab/U+0131-low.pgm"
+          ],
+          "roi": [
+            5,
+            133,
+            1
+          ],
+          "metrics": [
+            -2,
+            12,
+            8
+          ],
+          "initial_mask_sha256": [
+            "83439cb92b325112f863af18019cf55222459d70e8a609d59aa682bf7c91c94a",
+            "3d8d62ecb68ed044d6dd066442b77a5e6d3f786329e943754ca123b210c11b50"
+          ]
+        },
+        {
+          "codepoint": 350,
+          "gid": 113,
+          "masks": [
+            "messagefont28-18785926297b1fab/U+015E-high.pgm",
+            "messagefont28-18785926297b1fab/U+015E-low.pgm"
+          ],
+          "roi": [
+            5,
+            34,
+            42
+          ],
+          "metrics": [
+            -2,
+            22,
+            19
+          ],
+          "initial_mask_sha256": [
+            "1164808a6d62612954914681b89436e6a83c09e5148bcf95735abe69975af0a8",
+            "4f2ceb764be68340b5a7e94a9c9e30ecd7b3c33a84add0a15a9c0c45239493eb"
+          ]
+        },
+        {
+          "codepoint": 351,
+          "gid": 112,
+          "masks": [
+            "messagefont28-18785926297b1fab/U+015F-high.pgm",
+            "messagefont28-18785926297b1fab/U+015F-low.pgm"
+          ],
+          "roi": [
+            5,
+            1,
+            42
+          ],
+          "metrics": [
+            -2,
+            20,
+            16
+          ],
+          "initial_mask_sha256": [
+            "b580e035889ab18c68aefdd4f70e3dbf19e39011030d85abaf56d859dcdc375b",
+            "23894948533dc70d1d188324c2a665d6a951d8ff3978501a06e77a8c292a9622"
+          ]
+        }
+      ]
+    },
+    "menufont48.brfnt:b715862b6634d7a482dda408cefd91e3e76085b6cb5a5e3b0f91f7a6e3669246": {
+      "name": "menufont48.brfnt",
+      "source_sha256": "b715862b6634d7a482dda408cefd91e3e76085b6cb5a5e3b0f91f7a6e3669246",
+      "initial_output_sha256": "0b290d731c086304fff501565a530da414fa964abb588c482d40083dfdb777dc",
+      "source_geometry": {
+        "cw": 50,
+        "ch": 58,
+        "fmt": 2,
+        "rows": 5,
+        "cols": 1,
+        "tw": 256,
+        "th": 64,
+        "ptr": 96,
+        "sheet_size": 16384,
+        "sheets": 21
+      },
+      "output_geometry": {
+        "cw": 50,
+        "ch": 58,
+        "fmt": 2,
+        "rows": 5,
+        "cols": 1,
+        "tw": 256,
+        "th": 64,
+        "ptr": 96,
+        "sheet_size": 16384,
+        "sheets": 24
+      },
+      "source_block_count": 5,
+      "output_block_count": 6,
+      "locales": [
+        "EuSpanish"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 199,
+          "gid": 106,
+          "masks": [
+            "menufont48-b715862b6634d7a4/U+00C7-high.pgm",
+            "menufont48-b715862b6634d7a4/U+00C7-low.pgm"
+          ],
+          "roi": [
+            21,
+            52,
+            1
+          ],
+          "metrics": [
+            -3,
+            41,
+            35
+          ],
+          "initial_mask_sha256": [
+            "dca29fcba0c14608d48d577cb3545796280378f0f33ffe976642f001f6e1c22d",
+            "bb3c55a2e73b1bd806ad49033527d28d62e5d05983f134125e4dbc89111912ed"
+          ]
+        },
+        {
+          "codepoint": 214,
+          "gid": 112,
+          "masks": [
+            "menufont48-b715862b6634d7a4/U+00D6-high.pgm",
+            "menufont48-b715862b6634d7a4/U+00D6-low.pgm"
+          ],
+          "roi": [
+            22,
+            103,
+            1
+          ],
+          "metrics": [
+            -3,
+            43,
+            37
+          ],
+          "initial_mask_sha256": [
+            "aa26d870a289f77b87fab8828522068e5319b575337b09d9c2cfec0bc0e281ba",
+            "e89d4a79a523336a415e5854cf3e9a185d084a29d602b75504d7d0be902eb232"
+          ]
+        },
+        {
+          "codepoint": 220,
+          "gid": 116,
+          "masks": [
+            "menufont48-b715862b6634d7a4/U+00DC-high.pgm",
+            "menufont48-b715862b6634d7a4/U+00DC-low.pgm"
+          ],
+          "roi": [
+            23,
+            52,
+            1
+          ],
+          "metrics": [
+            -3,
+            35,
+            29
+          ],
+          "initial_mask_sha256": [
+            "e161e3c0140500d04dddd759469a7700d33ba1770bb9b2503f3a7f9dc02f5807",
+            "1687534d95b31a85b86d92bb6ac5acf30bed85920cea9bb753409f38b41d53c0"
+          ]
+        },
+        {
+          "codepoint": 231,
+          "gid": 105,
+          "masks": [
+            "menufont48-b715862b6634d7a4/U+00E7-high.pgm",
+            "menufont48-b715862b6634d7a4/U+00E7-low.pgm"
+          ],
+          "roi": [
+            21,
+            1,
+            1
+          ],
+          "metrics": [
+            -3,
+            33,
+            27
+          ],
+          "initial_mask_sha256": [
+            "f7019546307851b18149408eec169ffab05ff77d1d4751a1ddbe77ac920879c4",
+            "154f366f3ffa0f2bdf6bf682cd6fba76864e4d602314012546effc7a5604b72d"
+          ]
+        },
+        {
+          "codepoint": 246,
+          "gid": 111,
+          "masks": [
+            "menufont48-b715862b6634d7a4/U+00F6-high.pgm",
+            "menufont48-b715862b6634d7a4/U+00F6-low.pgm"
+          ],
+          "roi": [
+            22,
+            52,
+            1
+          ],
+          "metrics": [
+            -3,
+            34,
+            28
+          ],
+          "initial_mask_sha256": [
+            "86915700f83b3ce849adbb9d87275b54fb140a818e3e02405c1cf3da2789902f",
+            "2aac091ee3b99c637ed46aaca405f2ba17ffba16614ad304d32f7a5351aca245"
+          ]
+        },
+        {
+          "codepoint": 252,
+          "gid": 115,
+          "masks": [
+            "menufont48-b715862b6634d7a4/U+00FC-high.pgm",
+            "menufont48-b715862b6634d7a4/U+00FC-low.pgm"
+          ],
+          "roi": [
+            23,
+            1,
+            1
+          ],
+          "metrics": [
+            -3,
+            32,
+            26
+          ],
+          "initial_mask_sha256": [
+            "ecb11e723d94609db250409dbe55c87e2d87df79b6db7ae09151cdffeea2eb37",
+            "5c9f3c7c2724c3c6220cec6d8132f3e91621bc6cef21840837bd6729b3d3a8e4"
+          ]
+        },
+        {
+          "codepoint": 286,
+          "gid": 108,
+          "masks": [
+            "menufont48-b715862b6634d7a4/U+011E-high.pgm",
+            "menufont48-b715862b6634d7a4/U+011E-low.pgm"
+          ],
+          "roi": [
+            21,
+            154,
+            1
+          ],
+          "metrics": [
+            -3,
+            41,
+            35
+          ],
+          "initial_mask_sha256": [
+            "d19b4fe6906f9b34eb61bd63521271093d039eee192c67996c566c481021210f",
+            "8535e6c2e8532083c27d4a981febbab44d87f63bd347e75c9cae31d8f5164ac9"
+          ]
+        },
+        {
+          "codepoint": 287,
+          "gid": 107,
+          "masks": [
+            "menufont48-b715862b6634d7a4/U+011F-high.pgm",
+            "menufont48-b715862b6634d7a4/U+011F-low.pgm"
+          ],
+          "roi": [
+            21,
+            103,
+            1
+          ],
+          "metrics": [
+            -3,
+            33,
+            27
+          ],
+          "initial_mask_sha256": [
+            "aeafe2bdfab56018fcdce5fa45106f9b52cfba013fa82c61e5882d028705b0f4",
+            "ef0258cd728e3270804b9c12a2b7158b7c6110de4f06bb626d4ff835288a7f11"
+          ]
+        },
+        {
+          "codepoint": 304,
+          "gid": 110,
+          "masks": [
+            "menufont48-b715862b6634d7a4/U+0130-high.pgm",
+            "menufont48-b715862b6634d7a4/U+0130-low.pgm"
+          ],
+          "roi": [
+            22,
+            1,
+            1
+          ],
+          "metrics": [
+            -3,
+            16,
+            10
+          ],
+          "initial_mask_sha256": [
+            "039d2739acb0607e967c5e00460bdaaaae0d4460194db732176ec6508432b8b8",
+            "ae1a1a79d40dc7c97bff836c538fe0e72541c063780ab66dfdd46f7ae204e431"
+          ]
+        },
+        {
+          "codepoint": 305,
+          "gid": 109,
+          "masks": [
+            "menufont48-b715862b6634d7a4/U+0131-high.pgm",
+            "menufont48-b715862b6634d7a4/U+0131-low.pgm"
+          ],
+          "roi": [
+            21,
+            205,
+            1
+          ],
+          "metrics": [
+            -3,
+            16,
+            10
+          ],
+          "initial_mask_sha256": [
+            "b3a188b2da5ada2ad907b68027f74f7a88898f26eb6dd0df78c4bca079e73e71",
+            "eb01aaeef007d0531dd6e30e7516dd0710d8635a65c7a2a6e5de012252f1c4ee"
+          ]
+        },
+        {
+          "codepoint": 350,
+          "gid": 114,
+          "masks": [
+            "menufont48-b715862b6634d7a4/U+015E-high.pgm",
+            "menufont48-b715862b6634d7a4/U+015E-low.pgm"
+          ],
+          "roi": [
+            22,
+            205,
+            1
+          ],
+          "metrics": [
+            -3,
+            37,
+            31
+          ],
+          "initial_mask_sha256": [
+            "0a933aa5ec1fcca18dd7968bbace126a17a5acd85cc6047e72260b3136924b0a",
+            "d1cdc0654b61f0a7979514238775bc5125e2b73a666594304a15103edf4d15ec"
+          ]
+        },
+        {
+          "codepoint": 351,
+          "gid": 113,
+          "masks": [
+            "menufont48-b715862b6634d7a4/U+015F-high.pgm",
+            "menufont48-b715862b6634d7a4/U+015F-low.pgm"
+          ],
+          "roi": [
+            22,
+            154,
+            1
+          ],
+          "metrics": [
+            -3,
+            30,
+            24
+          ],
+          "initial_mask_sha256": [
+            "3c0e5e44484d2f7bb7699c5ad4393165163f9d3d3acb5938c538c4a2ffc768fc",
+            "4205f4f2723dfa71a42780dd93dc20769011cc482e05cbee1e97b63ed7b2f942"
+          ]
+        }
+      ]
+    },
+    "messagefont28.brfnt:ad92bf5534d2ebf6f405da57c3f314c990bb9eab48f3378f68645789d51fbdcc": {
+      "name": "messagefont28.brfnt",
+      "source_sha256": "ad92bf5534d2ebf6f405da57c3f314c990bb9eab48f3378f68645789d51fbdcc",
+      "initial_output_sha256": "983ab617c54e70d87098d8bfc09b69e27510d8b02b81bbf4f1de475da9d0a426",
+      "source_geometry": {
+        "cw": 32,
+        "ch": 40,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 3,
+        "tw": 256,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 6
+      },
+      "output_geometry": {
+        "cw": 32,
+        "ch": 40,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 3,
+        "tw": 256,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 6
+      },
+      "source_block_count": 5,
+      "output_block_count": 6,
+      "locales": [
+        "EuSpanish"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 199,
+          "gid": 110,
+          "masks": [
+            "messagefont28-ad92bf5534d2ebf6/U+00C7-high.pgm",
+            "messagefont28-ad92bf5534d2ebf6/U+00C7-low.pgm"
+          ],
+          "roi": [
+            5,
+            166,
+            1
+          ],
+          "metrics": [
+            -2,
+            25,
+            21
+          ],
+          "initial_mask_sha256": [
+            "7e1ff787e80db7eee731c321e717a73a497a856221e4c50221d016ac3574b726",
+            "482e637baf6ff72a30d6723ee3c0d49e2c1db77009e23476b4021e166fd72151"
+          ]
+        },
+        {
+          "codepoint": 214,
+          "gid": 115,
+          "masks": [
+            "messagefont28-ad92bf5534d2ebf6/U+00D6-high.pgm",
+            "messagefont28-ad92bf5534d2ebf6/U+00D6-low.pgm"
+          ],
+          "roi": [
+            5,
+            100,
+            42
+          ],
+          "metrics": [
+            -2,
+            27,
+            24
+          ],
+          "initial_mask_sha256": [
+            "4e1c41b542909a28c6a0e17f85553ee63a0c7356f969b5a778450e51c9ad9f2c",
+            "cb1dbfbac596583634a7c750b27d11d7ec4ad913b6f72f8fda7e9b650476b50f"
+          ]
+        },
+        {
+          "codepoint": 220,
+          "gid": 119,
+          "masks": [
+            "messagefont28-ad92bf5534d2ebf6/U+00DC-high.pgm",
+            "messagefont28-ad92bf5534d2ebf6/U+00DC-low.pgm"
+          ],
+          "roi": [
+            5,
+            1,
+            83
+          ],
+          "metrics": [
+            -2,
+            25,
+            23
+          ],
+          "initial_mask_sha256": [
+            "cf6c68a8dad725ca1e453cd4240fc7df998e00cd226a62e8a16306f667dd3be6",
+            "207e5e21e7070aeb0c220095e7b0ee1813a12e2aefe35455b832884b84b670ce"
+          ]
+        },
+        {
+          "codepoint": 231,
+          "gid": 109,
+          "masks": [
+            "messagefont28-ad92bf5534d2ebf6/U+00E7-high.pgm",
+            "messagefont28-ad92bf5534d2ebf6/U+00E7-low.pgm"
+          ],
+          "roi": [
+            5,
+            133,
+            1
+          ],
+          "metrics": [
+            -2,
+            20,
+            16
+          ],
+          "initial_mask_sha256": [
+            "0a34dc84c20bea40018c52b5d3594ae5f004e4f6031a5837baf6f001bf8cee0d",
+            "067a7ccb0a6e37c86caa7b345af981dbbc60d9931309a64ab169f8e712f06fc0"
+          ]
+        },
+        {
+          "codepoint": 252,
+          "gid": 118,
+          "masks": [
+            "messagefont28-ad92bf5534d2ebf6/U+00FC-high.pgm",
+            "messagefont28-ad92bf5534d2ebf6/U+00FC-low.pgm"
+          ],
+          "roi": [
+            5,
+            199,
+            42
+          ],
+          "metrics": [
+            -2,
+            21,
+            18
+          ],
+          "initial_mask_sha256": [
+            "d442733da846d5cdf96dac073a38ae6571b38acd11abdf9cce3df3d0aceb2c6e",
+            "2225b3863572f479e82f85c417aa4ce1c6704b7fc7e721069228c358cc415593"
+          ]
+        },
+        {
+          "codepoint": 286,
+          "gid": 112,
+          "masks": [
+            "messagefont28-ad92bf5534d2ebf6/U+011E-high.pgm",
+            "messagefont28-ad92bf5534d2ebf6/U+011E-low.pgm"
+          ],
+          "roi": [
+            5,
+            1,
+            42
+          ],
+          "metrics": [
+            -2,
+            26,
+            23
+          ],
+          "initial_mask_sha256": [
+            "ab87041de4fda49495c37cb8ef29dac105dd1905e7ef1a59a9908855553b7639",
+            "4990128b7127115e56383ab1d19ee88b8a307b4bca939f5490933052a74e8cc1"
+          ]
+        },
+        {
+          "codepoint": 287,
+          "gid": 111,
+          "masks": [
+            "messagefont28-ad92bf5534d2ebf6/U+011F-high.pgm",
+            "messagefont28-ad92bf5534d2ebf6/U+011F-low.pgm"
+          ],
+          "roi": [
+            5,
+            199,
+            1
+          ],
+          "metrics": [
+            -2,
+            21,
+            18
+          ],
+          "initial_mask_sha256": [
+            "15d5f7d4caa9daf9b3a1abaa0db553fa0aced4bc269ead9d73406f1ffeea6901",
+            "1e6824da94858007cd72e23b590e04f6e27318458081a7ee96aa303e74cf95cd"
+          ]
+        },
+        {
+          "codepoint": 304,
+          "gid": 114,
+          "masks": [
+            "messagefont28-ad92bf5534d2ebf6/U+0130-high.pgm",
+            "messagefont28-ad92bf5534d2ebf6/U+0130-low.pgm"
+          ],
+          "roi": [
+            5,
+            67,
+            42
+          ],
+          "metrics": [
+            -1,
+            12,
+            10
+          ],
+          "initial_mask_sha256": [
+            "05fb4c249273a6d381b46601e00b41dcba67719a6d58c4fe8d18cd9d9948147e",
+            "b76a6be3e64b5fe51ae13317c0b1e4d78ef64de948f713fe56a0faff4f9a1d1f"
+          ]
+        },
+        {
+          "codepoint": 305,
+          "gid": 113,
+          "masks": [
+            "messagefont28-ad92bf5534d2ebf6/U+0131-high.pgm",
+            "messagefont28-ad92bf5534d2ebf6/U+0131-low.pgm"
+          ],
+          "roi": [
+            5,
+            34,
+            42
+          ],
+          "metrics": [
+            -2,
+            12,
+            8
+          ],
+          "initial_mask_sha256": [
+            "83439cb92b325112f863af18019cf55222459d70e8a609d59aa682bf7c91c94a",
+            "3d8d62ecb68ed044d6dd066442b77a5e6d3f786329e943754ca123b210c11b50"
+          ]
+        },
+        {
+          "codepoint": 350,
+          "gid": 117,
+          "masks": [
+            "messagefont28-ad92bf5534d2ebf6/U+015E-high.pgm",
+            "messagefont28-ad92bf5534d2ebf6/U+015E-low.pgm"
+          ],
+          "roi": [
+            5,
+            166,
+            42
+          ],
+          "metrics": [
+            -2,
+            22,
+            19
+          ],
+          "initial_mask_sha256": [
+            "1164808a6d62612954914681b89436e6a83c09e5148bcf95735abe69975af0a8",
+            "4f2ceb764be68340b5a7e94a9c9e30ecd7b3c33a84add0a15a9c0c45239493eb"
+          ]
+        },
+        {
+          "codepoint": 351,
+          "gid": 116,
+          "masks": [
+            "messagefont28-ad92bf5534d2ebf6/U+015F-high.pgm",
+            "messagefont28-ad92bf5534d2ebf6/U+015F-low.pgm"
+          ],
+          "roi": [
+            5,
+            133,
+            42
+          ],
+          "metrics": [
+            -2,
+            20,
+            16
+          ],
+          "initial_mask_sha256": [
+            "b580e035889ab18c68aefdd4f70e3dbf19e39011030d85abaf56d859dcdc375b",
+            "23894948533dc70d1d188324c2a665d6a951d8ff3978501a06e77a8c292a9622"
+          ]
+        }
+      ]
+    }
+  }
+}

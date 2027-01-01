@@ -1,0 +1,136 @@
+{
+  "game": "R49P01",
+  "format": "Yaz0 RARC / native BCSV messageid.tbl + UTF16BE BMG",
+  "identity": "same full byte-exact BCSV messageid.tbl and struct.tbl; native numeric index and unique ASCII key",
+  "missing": [
+    "JP"
+  ],
+  "files": {
+    "/EuEnglish/MessageData/Message.arc": {
+      "sha256": "09cca20fd71f68640ee0f82f645dfab6165dfff635890c386c195313fe949d35",
+      "bytes": 12480,
+      "RARC_header_SHA256": "bc4922fcb9c46fa2f56c18fa177450ff1a25fc5748085576e694a2ec33a7d070",
+      "members": {
+        "messageid.tbl": {
+          "sha256": "25dc7aaaeceba862d951514440336910bf120181b8134a37465adb913b16bf2e",
+          "bytes": 7712
+        },
+        "struct.tbl": {
+          "sha256": "5446adf8b30cd070d85b5c2694d46c8adbc9eab58318728f45b4461bbbb4051d",
+          "bytes": 32
+        },
+        "message.bmg": {
+          "sha256": "7250b2903740a5f648e7afbc08c3592abeef11bafe742bcfbf12d4a02e9793f1",
+          "bytes": 25952
+        }
+      },
+      "BMG_metadata_SHA256": "090d15f9610ee9e31b421077f93fd3a8e745d0e5920438a21bc82d0e5466897d"
+    },
+    "/EuFrench/MessageData/Message.arc": {
+      "sha256": "3f77d0f6465faf53652755575c8db97711d9d3cbfdc22f48e0446de3ed7aee44",
+      "bytes": 12512,
+      "RARC_header_SHA256": "1fcfe008fb3051f1b3b5839eefc67b634910c7664e21fcc359f9d91c627e1c80",
+      "members": {
+        "messageid.tbl": {
+          "sha256": "25dc7aaaeceba862d951514440336910bf120181b8134a37465adb913b16bf2e",
+          "bytes": 7712
+        },
+        "struct.tbl": {
+          "sha256": "5446adf8b30cd070d85b5c2694d46c8adbc9eab58318728f45b4461bbbb4051d",
+          "bytes": 32
+        },
+        "message.bmg": {
+          "sha256": "2322f7dee69fe643dae6f1bce6529e8bf37c81b0220380522ef22ebabb8a9f81",
+          "bytes": 26784
+        }
+      },
+      "BMG_metadata_SHA256": "090d15f9610ee9e31b421077f93fd3a8e745d0e5920438a21bc82d0e5466897d"
+    },
+    "/EuGerman/MessageData/Message.arc": {
+      "sha256": "d46dfb07c7e973f2024c30310ff4f77535f13d854226418c5cbcbb754dd7dd98",
+      "bytes": 12832,
+      "RARC_header_SHA256": "cbe4e39ace058ad6a170cd8aa50aa44cc1c66c83d6ca2a6fcf18ed0c4a57f8d2",
+      "members": {
+        "messageid.tbl": {
+          "sha256": "25dc7aaaeceba862d951514440336910bf120181b8134a37465adb913b16bf2e",
+          "bytes": 7712
+        },
+        "struct.tbl": {
+          "sha256": "5446adf8b30cd070d85b5c2694d46c8adbc9eab58318728f45b4461bbbb4051d",
+          "bytes": 32
+        },
+        "message.bmg": {
+          "sha256": "c6a80023a6dedb7b824a49f2ca0ed77c55882092da4100ecd1e5e7b3ef1a51f4",
+          "bytes": 27040
+        }
+      },
+      "BMG_metadata_SHA256": "090d15f9610ee9e31b421077f93fd3a8e745d0e5920438a21bc82d0e5466897d"
+    },
+    "/EuItalian/MessageData/Message.arc": {
+      "sha256": "fa0c29975cdac3c73a62f000b370a935b1cc62cb50cda36ffda430bc5960b94e",
+      "bytes": 12800,
+      "RARC_header_SHA256": "adc7092d0abd81b76a16d4b581584c3f6b21904a3485fd424d32d706ac921dcd",
+      "members": {
+        "messageid.tbl": {
+          "sha256": "25dc7aaaeceba862d951514440336910bf120181b8134a37465adb913b16bf2e",
+          "bytes": 7712
+        },
+        "struct.tbl": {
+          "sha256": "5446adf8b30cd070d85b5c2694d46c8adbc9eab58318728f45b4461bbbb4051d",
+          "bytes": 32
+        },
+        "message.bmg": {
+          "sha256": "f5e88bf71a2dcadacdd780bb7d6541fa3945251d48bded7d94de7b801962657a",
+          "bytes": 27232
+        }
+      },
+      "BMG_metadata_SHA256": "090d15f9610ee9e31b421077f93fd3a8e745d0e5920438a21bc82d0e5466897d"
+    },
+    "/EuSpanish/MessageData/Message.arc": {
+      "sha256": "e4086483a28f2a61cf360f9ffb975065aad7b34a858a88f052a4a9c730c256c8",
+      "bytes": 12768,
+      "RARC_header_SHA256": "69a14ba287f1b75d5e8477bebdb5b5bde93518d0f6e1770b37a8245c9d5641b3",
+      "members": {
+        "messageid.tbl": {
+          "sha256": "25dc7aaaeceba862d951514440336910bf120181b8134a37465adb913b16bf2e",
+          "bytes": 7712
+        },
+        "struct.tbl": {
+          "sha256": "5446adf8b30cd070d85b5c2694d46c8adbc9eab58318728f45b4461bbbb4051d",
+          "bytes": 32
+        },
+        "message.bmg": {
+          "sha256": "426db113691f7cd575aa76f2dcfcdd5194d093c85f33617218f2d34af9b52f34",
+          "bytes": 27424
+        }
+      },
+      "BMG_metadata_SHA256": "090d15f9610ee9e31b421077f93fd3a8e745d0e5920438a21bc82d0e5466897d"
+    },
+    "/EuDutch/MessageData/Message.arc": {
+      "sha256": "14681b970ff064bfdcd8e725151b7bd6ab64cfdad71cd587f8c11d1c034d1c90",
+      "bytes": 12480,
+      "RARC_header_SHA256": "ef395ef2093ddc4d8fe815d5324607580cafc3fbe6379789c62df6b22a9f6458",
+      "members": {
+        "messageid.tbl": {
+          "sha256": "25dc7aaaeceba862d951514440336910bf120181b8134a37465adb913b16bf2e",
+          "bytes": 7712
+        },
+        "struct.tbl": {
+          "sha256": "5446adf8b30cd070d85b5c2694d46c8adbc9eab58318728f45b4461bbbb4051d",
+          "bytes": 32
+        },
+        "message.bmg": {
+          "sha256": "7250b2903740a5f648e7afbc08c3592abeef11bafe742bcfbf12d4a02e9793f1",
+          "bytes": 25952
+        }
+      },
+      "BMG_metadata_SHA256": "090d15f9610ee9e31b421077f93fd3a8e745d0e5920438a21bc82d0e5466897d"
+    }
+  },
+  "counts": {
+    "native_keys": 269,
+    "physical": 1614,
+    "nonempty": 1614,
+    "NL_alias": "EN byte-identical source BMG"
+  }
+}

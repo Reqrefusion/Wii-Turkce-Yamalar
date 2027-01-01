@@ -1,0 +1,193 @@
+{
+  "base_manifest_sha": "d4f4c6ce28986e64ebcd1535b29ad005c05cc7cb6738cb57ecc4481e84c6f5e0",
+  "base_index_sha": "d3549476c32bdca96bd1cbd08ecbd5726e22a390089b1bb0a0abf5539154f35f",
+  "base_tail_sha": "b9853f297fd6c42124a11b033ea6a78fbf730dec1bd87d3a343be98b19ea3175",
+  "base_tail_size": 1901719,
+  "index_sha": "aa8d2db4f387712d03c3cc2e087420f7b5d1559cc91d3022a9796f66f239cbf8",
+  "tail_sha": "1ecfc6ff4f258bececa18d7750989d00dd851434fb8b68161c859fd9b3d3bd2f",
+  "labels": 111,
+  "assets": [
+    {
+      "name": "evoinfo~evoinfo_wii_flash",
+      "prior_offset": 239840143,
+      "index_offset": 576138,
+      "offset": 241710039,
+      "size": 108755,
+      "prior_binary": "6f506656e796c0828d0c40b750bcc0f114db3fe9e6b6c3cc69d8d68e24170955",
+      "binary": "523574bb9717db857df87aa53ff332295af3b0bd2f33f449f2aebb670392f484",
+      "labels": 3
+    },
+    {
+      "name": "loadingpage_ph~loadingpage_ph_wii_flash",
+      "prior_offset": 239948889,
+      "index_offset": 613940,
+      "offset": 241818794,
+      "size": 32825,
+      "prior_binary": "3de038a69fc3088658f9fbd53a13a3e8cc0adcc3a6f74f6aa849bc5e54bddcb6",
+      "binary": "a168f295e579605116198321564bda82c8fc064e34f4fbad8ed93c4d50a41c37",
+      "labels": 1
+    },
+    {
+      "name": "newupgrademenu~rexupgrad_wii_flash",
+      "prior_offset": 240116050,
+      "index_offset": 4162448,
+      "offset": 241851619,
+      "size": 98655,
+      "prior_binary": "02b891d89c717f4f97ae32b0d36e21bfc9f42668e410e7b07ddc13f0912f6674",
+      "binary": "6c8f4a180fd4c447d88f5d2da23cbbcbd49aa2a0f60c935541e3e2d174717308",
+      "labels": 9
+    },
+    {
+      "name": "options~option_wii_flash",
+      "prior_offset": 240214677,
+      "index_offset": 4165185,
+      "offset": 241950274,
+      "size": 149051,
+      "prior_binary": "0bd2dde4b55c9e56ad031ba9ccbf1e38a9f3479d939cd2cabdeb5c82ecdae9b1",
+      "binary": "9cb1ba432f102d08961b0aa892ebb82f1c6c3be222405e6715878a104bf046ac",
+      "labels": 18
+    },
+    {
+      "name": "pause~pausemenu_wii_flash",
+      "prior_offset": 240363728,
+      "index_offset": 4165831,
+      "offset": 242099325,
+      "size": 102138,
+      "prior_binary": "ed25855ed3c93db5ad54a67243be592a704c1241669349ca1e12976cf722b336",
+      "binary": "314feb99bd0357bc05d5c22478c1f9c2955544590dcc7792f70a883c5594d8a0",
+      "labels": 9
+    },
+    {
+      "name": "popup~popup_wii_flash",
+      "prior_offset": 240465859,
+      "index_offset": 4181189,
+      "offset": 242201463,
+      "size": 36407,
+      "prior_binary": "11d03d6df49380c41feb6ecc69bb4b99f247ebf98630d389d1e0f0c092bd841e",
+      "binary": "e41f81d569c0040de124b357cf218fadfb39268ff85dea966694f47909223096",
+      "labels": 3
+    },
+    {
+      "name": "respawn~respawn_wii_flash",
+      "prior_offset": 240502263,
+      "index_offset": 4226317,
+      "offset": 242237870,
+      "size": 89754,
+      "prior_binary": "1df0cb0ac00b4331ab47c6029ec2dbff5203beb8d0a665d0d970e027e0d434d0",
+      "binary": "72a0a1ff9cf168e5d130592cd60a4f877280de512e3ea666b310ee161b70c7ac",
+      "labels": 6
+    },
+    {
+      "name": "resultpanel~resultpane_wiil_flash",
+      "prior_offset": 240591988,
+      "index_offset": 4226863,
+      "offset": 242327624,
+      "size": 70293,
+      "prior_binary": "a325b18cdbdad94bd6ba9cd97e8889f185812dfc549fe39cc1f318b23d516c5c",
+      "binary": "ab85c5bcf7a605350ee6e9b85e55ac204c90f8359a7b9a626d2df2757165a7f1",
+      "labels": 3
+    },
+    {
+      "name": "six~sixchallenge_wii_flash",
+      "prior_offset": 240662282,
+      "index_offset": 4237823,
+      "offset": 242397917,
+      "size": 116463,
+      "prior_binary": "3180765c2ec4261cb2c4955bfa5ac2bbe99c336322182bf278715827d09f8c75",
+      "binary": "4460bfa6fb2c96387e5f66d87771e8f6965c5efb4c33c83c3bfef9e1ee5a2f42",
+      "labels": 9
+    },
+    {
+      "name": "trc~trc_wii_flash",
+      "prior_offset": 240858296,
+      "index_offset": 4246907,
+      "offset": 242514380,
+      "size": 38939,
+      "prior_binary": "cacef9dec7755b993d86d2d058496cfdc0896caee713d926be0347f8e0f23f97",
+      "binary": "1556f027af03c866bf10af9883170fd0705fc860c49412221c2b3c56c6ff7b30",
+      "labels": 3
+    },
+    {
+      "name": "ui_menu_credits~credits_wii_flash",
+      "prior_offset": 241097342,
+      "index_offset": 4252980,
+      "offset": 242553319,
+      "size": 70930,
+      "prior_binary": "cf8382c21148edebc9f0bb91b65fb53444919a6584ec2525fc7300d61bcb119a",
+      "binary": "14632a805c94127a1ef89b96d7d3ce87964d8dd39ae21fa8041e0f6fd94eda92",
+      "labels": 2
+    },
+    {
+      "name": "ui_menu_mainmenu~mainmenuwii_flash",
+      "prior_offset": 241189919,
+      "index_offset": 4253737,
+      "offset": 242624249,
+      "size": 73987,
+      "prior_binary": "f255ca48383be44c6c2b1cd1c57e0d9acf78f0402d3c01882dbf1738a6834439",
+      "binary": "2e6ed024838b5f6e2b2cab20a15d68dcbe3abca27c4aba3c48a76a2b6b4b00ae",
+      "labels": 3
+    },
+    {
+      "name": "ui_menu_mainoptions~option_wii_flash",
+      "prior_offset": 241263897,
+      "index_offset": 4254566,
+      "offset": 242698236,
+      "size": 154179,
+      "prior_binary": "6f17d52022dab702efd289c516f56d2de325e69066e1fd0e6ade481b9a7b1556",
+      "binary": "685f4beeaf2411690916c06b17a66f68d7a3e98451ed90b09790674452815399",
+      "labels": 18
+    },
+    {
+      "name": "ui_menu_pause_hub~pausemenu_wii_hub_flash",
+      "prior_offset": 241418084,
+      "index_offset": 4255377,
+      "offset": 242852415,
+      "size": 100739,
+      "prior_binary": "d73ade7a89795c90377fd577ffa4404deaf109c6843a69be20a1f51f2f977e47",
+      "binary": "d7eae885cb7ef7cd6445532d1e5ec53e60d2d9ec61169d4b469ba580cfc92bf5",
+      "labels": 9
+    },
+    {
+      "name": "ui_menu_pause2~pause_menu_wii2_flash",
+      "prior_offset": 241518829,
+      "index_offset": 4255460,
+      "offset": 242953154,
+      "size": 102040,
+      "prior_binary": "c3c882c7d47b3796d7a650420d5256d912eadbb3ec5410c21a3d4a30aa76a3bb",
+      "binary": "1b0d8cede39dfbe620cef5db4cd9cf89bb56d8fee13717dc2a88ed1c0c21cecd",
+      "labels": 9
+    },
+    {
+      "name": "ui_menu_worldmap_warning~worldmap_warning_wii_flash",
+      "prior_offset": 241620864,
+      "index_offset": 4257188,
+      "offset": 243055194,
+      "size": 23856,
+      "prior_binary": "2d4660adb0222a92b08d634f0d1ae7540e5e1cd965e7a1b2e81d341128ff4771",
+      "binary": "1ac07f6c0c689fae7ffbb49940b98bec339106dc351edfd4986ce130c87e0ae2",
+      "labels": 1
+    },
+    {
+      "name": "upgrademenu~upgrade_menu_wii_flash",
+      "prior_offset": 241644723,
+      "index_offset": 4268711,
+      "offset": 243079050,
+      "size": 65318,
+      "prior_binary": "9acffc931b620b9f5c95975b23f66a382c533f5bfabc4fa44b92c3e4ed197f2d",
+      "binary": "e55200c3c036de4ecf27a9791cb04bb48c8253d97dacec0d38d78f466a5ce052",
+      "labels": 5
+    }
+  ],
+  "static": {
+    "name": "upgrademenu~upgrade_menu_wii_flash",
+    "prior_offset": 243079050,
+    "index_offset": 4268711,
+    "offset": 243144368,
+    "size": 65314,
+    "prior_binary": "e55200c3c036de4ecf27a9791cb04bb48c8253d97dacec0d38d78f466a5ce052",
+    "binary": "fcbcc79c4f1f42959d7e1b2aed5be18e599e45fe436f16025455eac073ae9e4f",
+    "index_sha": "80543374270be001bfd42427aa60d2210339da2deb677ceb05bfbe8331672d9d",
+    "tail_sha": "0b450ee63a350894f782926501b8253417389939139fe8a319395931048b3f88",
+    "prior_tail_size": 3336048
+  }
+}

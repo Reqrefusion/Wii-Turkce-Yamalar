@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RS9P" developer="8P" />
+  <options>
+    <section name="Sonic Riders Zero Gravity">
+      <option id="tr" name="Türkçe metin" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/Image1.cvm" external="RS9P8P/files/cvm_index.bin" offset="0x0" length="0x1d800" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/cvm_0888.bin" offset="0xbe31800" length="0x3766" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/cvm_0889.bin" offset="0xbe35000" length="0x2715" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/cvm_0893.bin" offset="0xbe46000" length="0x3756" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/strap_000.bin" offset="0x10d0c800" length="0x6000" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/strap_001.bin" offset="0x10d20800" length="0x800" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/strap_002.bin" offset="0x10d21800" length="0x800" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/strap_003.bin" offset="0x10d22800" length="0x800" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/strap_004.bin" offset="0x10d23800" length="0x4000" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/strap_005.bin" offset="0x10d8c800" length="0x6000" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/strap_006.bin" offset="0x10da0800" length="0x7000" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/cvm_0892.bin" offset="0xbe43000" length="0x2dfa" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/cvm_0918.bin" offset="0xbed0000" length="0x356a" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/cvm_0919.bin" offset="0xbed3800" length="0x3574" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/cvm_0931.bin" offset="0xbf03000" length="0x144e1" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/home_messages.bin" offset="0xf188800" length="0xaa0" resize="false" />
+    <file disc="/Image1.cvm" external="RS9P8P/files/cvm_append.bin" offset="0x20129800" length="0x538000" resize="true" />
+  </patch>
+</wiidisc>

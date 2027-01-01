@@ -1,0 +1,543 @@
+﻿,
+# メッセージデータ,
+#システム部分,
+0,Evet
+1,Hayır
+2,Geri
+3,Tuş
+4,{{X}}C{{X}}2010 Nintendo/ARTOON
+5,Geçtin{{P0}}!{{P}}
+#ダイアログ(ダイアログ番号×10),
+16,
+,Wii MotionPlus eğitim
+,videosu oynatılsın mı{{P0}}?{{P}}
+,
+,
+20,1. dosya silinecek{{P0}}.{{P}}
+,Silinen veriler
+,"{{C184,37,37}}geri alınamaz{{C}}{{P0}}.{{P}}"
+,
+,Onaylıyor musun{{P0}}?{{P}}
+21,2. dosya silinecek{{P0}}.{{P}}
+,Silinen veriler
+,"{{C184,37,37}}geri alınamaz{{C}}{{P0}}.{{P}}"
+,
+,Onaylıyor musun{{P0}}?{{P}}
+22,3. dosya silinecek{{P0}}.{{P}}
+,Silinen veriler
+,"{{C184,37,37}}geri alınamaz{{C}}{{P0}}.{{P}}"
+,
+,Onaylıyor musun{{P0}}?{{P}}
+30,
+,Gerçekten emin misin{{P0}}?{{P}}
+40,
+,1. dosya silindi{{P0}}.{{P}}
+41,
+,2. dosya silindi{{P0}}.{{P}}
+42,
+,3. dosya silindi{{P0}}.{{P}}
+50,
+,"Hedefteki veriler {{C184,37,37}}silinecek{{C}}"
+,ve yerine bunlar yazılacak{{P0}}.{{P}}
+,
+,Onaylıyor musun{{P0}}?{{P}}
+70,
+,Dosya kopyalandı{{P0}}.{{P}}
+100,Wii sistem belleğinde
+,yeterli yer yok{{P0}}.{{P}}
+,Veri Yönetimi ekranından
+,verileri SD karta taşıyarak
+,veya silerek 1 blok
+,boş yer açın{{P0}}.{{P}}
+,
+,Veri Yönetimi ekranına git
+110,Wii sistem belleğinde
+,yeterli yer yok{{P0}}.{{P}}
+,Verileri SD karta taşıyın
+,veya Veri Yönetimi
+,ekranından silin{{P0}}.{{P}}
+,
+,Veri Yönetimi ekranına git
+120,
+,
+,
+,
+,
+,
+130,
+,Veriler bozuk olduğundan
+,FlingSmash dosyası kullanılamaz{{P0}}.{{P}}
+,Veriler silinecek ve
+,yeni kayıt oluşturulacak{{P0}}.{{P}}
+,
+131,
+,"Sistem verileri bozuk,"
+,yeniden oluşturulacak{{P0}}.{{P}}
+,
+132,
+,"1. dosya bozuk,"
+,yeniden oluşturulacak{{P0}}.{{P}}
+,
+133,
+,"2. dosya bozuk,"
+,yeniden oluşturulacak{{P0}}.{{P}}
+,
+134,
+,"3. dosya bozuk,"
+,yeniden oluşturulacak{{P0}}.{{P}}
+,
+140,
+,Kayıt yeniden oluşturuluyor{{P0}}.{{P}}
+,Lütfen POWER veya RESET
+,düğmesine dokunmayın{{P0}}.{{P}}
+,
+,
+150,
+,Wii sistem belleğine
+,erişilemedi{{P0}}.{{P}} Ayrıntılar için
+,Wii kılavuzuna bakın{{P0}}.{{P}}
+,
+,
+160,Wii sistem belleğinde
+,okuma veya yazma sırasında
+,hata oluştu{{P0}}.{{P}} Ayrıntılar için
+,Wii kullanım kılavuzuna
+,bakın{{P0}}.{{P}}
+,
+200,Bu bölümü baştan
+,denemek ister misin{{P0}}?{{P}}
+,
+210,Bölümden çıkıp
+,bölüm seçimine
+,dönmek ister misin{{P0}}?{{P}}
+220,
+,
+,Wii Remote
+,ile bağlantı
+,kesildi{{P0}}.{{P}}
+221,
+,Wii MotionPlus
+,bağlantısı kesildi{{P0}}.{{P}}
+,Lütfen aksesuarı Wii
+,Remote'a yeniden bağlayın{{P0}}.{{P}}
+222,
+,Devam etmek için Wii Remote'u
+,tuşları aşağı bakacak şekilde
+,düz bir yüzeye koyarak
+,yeniden kalibre edin{{P0}}.{{P}}
+223,
+,
+,Kalibrasyon tamamlandı{{P0}}.{{P}}
+,
+,
+224,Kalibrasyon
+,yapılamadı{{P0}}.{{P}} Kumanda
+,düzgün çalışmayabilir{{P0}}.{{P}} Devam
+,etmek istiyor musun{{P0}}?{{P}}
+,
+225,
+,Bu oyun için Wii Remote Plus
+,veya Wii MotionPlus aksesuarı
+,takılı bir Wii Remote
+,gerekir{{P0}}.{{P}}
+226,
+,Bu modda her oyuncu için
+,Wii Remote Plus veya
+,Wii MotionPlus takılı bir
+,Wii Remote gerekir{{P0}}.{{P}}
+260,Mini oyunu baştan
+,denemek ister misin{{P0}}?{{P}}
+,
+270,Mini oyundan çıkıp
+,mini oyun seçimine
+,dönmek ister misin{{P0}}?{{P}}
+# 990番縲鰀 インフォメーションメッセージ,
+990,"{{C184,37,37}}Üç kutsal"
+,inci{{C}} topladın{{P0}}!{{P}} Artık
+,patron bölümüne geçebilirsin{{P0}}.{{P}}
+991,Patron bölümü için
+,"{{C184,37,37}}kutsal inci{{C}} sayın"
+,yetersiz{{P0}}.{{P}}
+992,"Bu dünyanın her bölümünde {{C184,37,37}}A veya üstü{{C}}"
+,derece aldın{{P0}}!{{P}}
+,Yeni bir mini oyun açıldı{{P0}}.{{P}}
+993,"Bu dünyanın her bölümünde {{C184,37,37}}A veya üstü{{C}}"
+,derece aldın{{P0}}!{{P}}
+,Yeni bir mini oyun açıldı{{P0}}.{{P}}
+994,
+,"Tüm bölümlerde {{C184,37,37}}S derecesi{{C}}"
+,aldın{{P0}}!{{P}}
+,Yeni bir ek bölüm açıldı{{P0}}.{{P}}
+,
+995,
+,"Tüm bölümlerde {{C184,37,37}}S derecesi{{C}}"
+,aldın{{P0}}!{{P}}
+,Yeni bir ek bölüm açıldı{{P0}}.{{P}}
+,
+# 1000番縲鰀 警告メッセージ,
+1000,Wii Remote'u bu kadar
+,sallamana gerek yok{{P0}}!{{P}}
+1001,"1. oyuncu, kumandayı bu kadar"
+,sallamana gerek yok{{P0}}!{{P}}
+1002,"2. oyuncu, kumandayı bu kadar"
+,sallamana gerek yok{{P0}}!{{P}}
+# 2000番縲鰀 ミニゲームルール（2P用は2010番縲怐j,
+2000,"Bilgisayara karşı tenis oyna,"
+,5 puana ilk ulaşan kazanır{{P0}}.{{P}} Başla{{P0}}!{{P}}
+,
+,
+2001,"Sualtında bilgisayara karşı tenis oyna,"
+,5 puana ilk ulaşan kazanır{{P0}}.{{P}} Başla{{P0}}!{{P}}
+,
+,
+2002,Toptan topa fırla{{P0}}.{{P}}
+,Atışlarını iyi zamanla ve
+,5. seviyeyi hedefle{{P0}}!{{P}}
+,
+2003,Kendini toptan tam
+,zamanında fırlat{{P0}}!{{P}}
+,
+,
+2004,Bölümdeki tüm blokları
+,60 saniyede kır{{P0}}.{{P}} En kısa
+,süreyi hedefle{{P0}}!{{P}}
+,
+2005,Bölümdeki tüm blokları
+,60 saniyede kır{{P0}}.{{P}} Güçlerle
+,daha hızlı bitir{{P0}}!{{P}}
+,
+2006,"Süre bitmeden bol bol {{C255,255,255}}{{X}}a{{X}}{{C}}"
+,toplamaya çalış{{P0}}.{{P}}
+,5. seviyeye çıkabilir misin{{P0}}?{{P}}
+,
+2007,"Süre bitmeden bol bol {{C255,255,255}}{{X}}b{{X}}{{C}}"
+,toplamaya çalış{{P0}}.{{P}}
+,5. seviyeye çıkabilir misin{{P0}}?{{P}}
+,
+2010,İki kişilik tenis oyna{{P0}}.{{P}}
+,8 puana ilk ulaşan kazanır{{P0}}.{{P}}
+,Eşyaları akıllıca kullan{{P0}}!{{P}}
+,
+2011,İki kişilik sualtı tenisi oyna{{P0}}.{{P}}
+,8 puana ilk ulaşan kazanır{{P0}}.{{P}}
+,Eşyaları akıllıca kullan{{P0}}!{{P}}
+,
+2012,Sırayla bir toptan diğerine
+,fırlayın{{P0}}.{{P}} Birlikte çalışıp
+,5. seviyeye çıkın{{P0}}!{{P}}
+,
+2013,Kendini toptan tam
+,zamanında fırlat{{P0}}!{{P}}
+,Kim daha çok yaklaşacak{{P0}}?{{P}}
+,
+2014,Birlikte çalışıp bölümdeki
+,"tüm blokları kırın, süreniz"
+,60 saniyede kır{{P0}}.{{P}} En kısa
+,süreyi hedefle{{P0}}!{{P}}
+2015,Birlikte çalışıp bölümdeki
+,"tüm blokları kırın, süreniz"
+,60 saniye{{P0}}.{{P}} Güçleri kullanın
+,daha hızlı bitir{{P0}}!{{P}}
+2016,Bakalım hanginiz
+,"en çok {{C255,255,255}}{{X}}a{{X}}{{C}} toplayacak,"
+,5. seviye bitmeden{{P0}}!{{P}}
+,
+2017,Bakalım hanginiz
+,"en çok {{C255,255,255}}{{X}}b{{X}}{{C}} toplayacak,"
+,5. seviye bitmeden{{P0}}!{{P}}
+,
+# 3000番縲鰀 Tips,
+3001,"Büyük Palmiye'nin durumu, dünyayı"
+,koruyan gücün ne kadarının
+,Suthon{{P-2}} Adası{{P}}'nda kaldığını gösterir{{P0}}.{{P}}
+3002,Kutsal inciler adanın gücüyle
+,doludur{{P0}}.{{P}} Bir araya geldiklerinde
+,büyük bir enerji açığa çıkar{{P0}}.{{P}}
+3003,Bu Zip{{P0}}.{{P}} Masum ve tasasız
+,görünebilir ama neşeli yüzünün
+,ardında büyük bir güç saklıdır{{P0}}.{{P}}
+3004,Bu Pip{{P0}}.{{P}} Dünyayı koruyan bir
+,diğer güce ev sahipliği yapan
+,Eesturn Adası'ndan geliyor{{P0}}.{{P}}
+3005,"Pip, Eesturn Adası'nın koruyucusu{{P0}}.{{P}}"
+,"Neşeli ve soğukkanlı Pip, Zip ile"
+,kötülüğe karşı savaşıyor{{P0}}.{{P}}
+3006,"Kralın görevi adayı korumak,"
+,prenseslerin görevi ise nesiller boyu
+,Büyük Palmiye'ye hizmet etmek{{P0}}.{{P}}
+3007,Bu üç kız kardeş sarayın
+,nedimeleridir{{P0}}.{{P}} Adları
+,"May, April ve June{{P0}}.{{P}}"
+3008,Suthon Adası'nda sıradan insanların
+,göremediği pek çok ruh yaşar{{P0}}.{{P}}
+,
+3009,Adaların gücünü çalıp dünyayı
+,ele geçirmek isteyen Malevolio klanı
+,daha önce de bu adaya saldırdı{{P0}}.{{P}}
+3010,Malevolio klanına hizmet eden
+,"Hydracoil, klanın planlarını bozmaya"
+,çalışan herkesin peşine düşer{{P0}}.{{P}}
+3011,Zip ve Pip çok iyi dosttur{{P0}}.{{P}}
+,Adalarının koruyucuları olarak
+,aralarında özel bir bağ var{{P0}}.{{P}}
+3012,Zip yıllarca bir sandıkta
+,kilitli kaldı{{P0}}.{{P}} Ama neden{{P0}}?{{P}}
+,
+3110,Her zaman
+,"{{C184,37,37}}Wii Remote kılıfı{{C}}"
+,"ve {{C184,37,37}}bileklik{{C}} takın{{P0}}.{{P}}"
+3111,Oynamadan
+,önce çevrenizi
+,kontrol edin{{P0}}.{{P}}
+3201,Zip'i doğru yönlendirmek için
+,"her hamleden sonra {{C184,37,37}}kısaca dur{{C}}"
+,ve sonra tekrar salla{{P0}}.{{P}}
+3202,"{{C184,37,37}}Mini oyunları{{C}} açmak için her bölümde"
+,en az A derecesi kazan{{P0}}.{{P}}
+,
+3203,Etrafa saçılan yıldızlar sadece
+,süs değil{{P0}}!{{P}} 100 tane topla ve
+,"{{C184,37,37}}ek can{{C}} kazan{{P0}}!{{P}}"
+3204,Wii Remote'u sallarken
+,"ekranın altındaki {{C184,37,37}}göstergeyi{{C}}"
+,takip et{{P0}}.{{P}}
+3205,Zip veya Pip
+,"{{C184,37,37}}parladığında{{C}} kumandayı salla"
+,"ve {{C184,37,37}}Süper Atış{{C}} yap{{P0}}.{{P}}"
+3301,"{{C66,66,206}}Big Bad Blockfish{{C}}"
+,Blok tüküren dev bir balık{{P0}}.{{P}}
+,Sert bir maskeyle korunur{{P0}}.{{P}}
+3302,"{{C66,66,206}}Biggy Shoveston{{C}}"
+,Koca kollarına dikkat et
+,ve onu kızdırma{{P0}}!{{P}}
+3303,"{{C66,66,206}}Folderoll{{C}}"
+,Seni platformdan itmeye
+,çalışan zıp zıp bir top{{P0}}.{{P}}
+3304,"{{C66,66,206}}Master Caster{{C}}"
+,Blokları oynatmak için
+,büyü yapar{{P0}}.{{P}}
+3305,"{{C66,66,206}}Sir Pincealot{{C}}"
+,Kıskaçlarına geçirdiği
+,her şeyi yiyen robot yengeç{{P0}}!{{P}}
+3306,"{{C66,66,206}}Cumulonimboss{{C}}"
+,Rüzgar estirebilir ve
+,parçalara ayrılabilir{{P0}}.{{P}}
+3307,"{{C66,66,206}}Kettlefish{{C}}"
+,Efsanevi kahramanı yemenin uğur
+,getireceğine inanan eski deniz canlısı{{P0}}.{{P}}
+3308,"{{C66,66,206}}Omminus{{C}}"
+,Dünyayı ele geçirmek isteyen karanlık
+,klanın lideri{{P0}}.{{P}} Gizemli güçleri var{{P0}}.{{P}}
+3401,"Güçler etkinken {{C184,37,37}}iki kat puan{{C}}"
+,"alırsın, bu fırsatı iyi kullan"
+,ve puanını yükselt{{P0}}!{{P}}
+3402,"Kırmızı blokları {{C184,37,37}}dönerken art"
+,arda{{C}} kır{{P0}}.{{P}} En yüksek puan için
+,üst üste altı tane kır{{P0}}!{{P}}
+3403,"Hedefin önündeki blokların {{C184,37,37}}kırmızı{{C}}"
+,kısımlarını kırıp ek puan al{{P0}}!{{P}}
+,
+3404,Topların hareketini izle ve
+,bloklardan nasıl sekeceğini
+,planlayıp yüksek puana ulaş{{P0}}!{{P}}
+3405,"{{C184,37,37}}Mücevher düğmesini{{C}} fazla blok"
+,kırmadan önce kullanırsan
+,daha çok taş ve puan alırsın{{P0}}!{{P}}
+3406,"{{C184,37,37}}Karanlıkta{{C}} madalyayı çabuk alıp"
+,büyük bonus kazan{{P0}}.{{P}} İyi nişan al
+,ama fazla oyalanma{{P0}}!{{P}}
+3407,Her yol farklı miktarda puan
+,verir{{P0}}.{{P}} Bölümleri tekrar oyna ve
+,en iyi yolu bul{{P0}}!{{P}}
+3408,Bölümü bitirince sonuçlarına
+,iyi bak{{P0}}.{{P}} Daha çok puanı nereden
+,alabileceğini göreceksin{{P0}}.{{P}}
+3409,Bu dünyada en iyi yolu
+,"bulabilmek için {{C184,37,37}}mıknatısları{{C}}"
+,ustaca kullanmalısın{{P0}}!{{P}}
+3410,Bazı düşmanlar madalya çalar{{P0}}.{{P}}
+,Birini görürsen hedefindeki
+,"madalyayı {{C184,37,37}}hemen al{{C}}{{P0}}!{{P}}"
+3411,"{{C184,37,37}}Havai Fişek{{C}} gücüyle normalde"
+,ulaşamadığın yerlerdeki blokları
+,kırabilir ve eşyaları alabilirsin{{P0}}.{{P}}
+3412,Paniklersen yönünü şaşırabilir
+,"veya takılabilirsin{{P0}}.{{P}} {{C184,37,37}}Rahat ol{{C}}"
+,ve Wii Remote'u salla{{P0}}!{{P}}
+3413,"Zaman durunca güçlerin {{C184,37,37}}süresi{{C}}"
+,de durur{{P0}}.{{P}} Bu ek sürede
+,daha çok puan topla{{P0}}!{{P}}
+3414,Önden güçlü görünen düşmanlar
+,"{{C184,37,37}}arkadan{{C}} zayıf olabilir{{P0}}...{{P}}"
+,
+3415,Denizin yüzeyinden kayıp
+,sırayla yıldızları ve sudaki
+,eşyaları topla{{P0}}!{{P}}
+3416,Bazı yollar fazladan puan
+,"verir{{P0}}.{{P}} {{C184,37,37}}Rüzgarın yönüne{{C}} bakıp"
+,bu yolları bul{{P0}}!{{P}}
+3417,"İyice {{C184,37,37}}güçlendikten{{C}} sonra"
+,madalya ve taşları toplarsan
+,yüksek derece alırsın{{P0}}!{{P}}
+3418,"{{C184,37,37}}Bölünme{{C}} gücüyle aynı anda"
+,birçok yoldan giderek daha çok
+,eşya ve yıldız toplayabilirsin{{P0}}!{{P}}
+3419,"Suda Süper Atış {{C184,37,37}}yavaşlar{{C}}{{P0}}.{{P}}"
+,Dikkat et de Hydracoil
+,seni yemesin{{P0}}!{{P}}
+3420,"Deniz altında {{C184,37,37}}gizli yollar ve yerler{{C}}"
+,var{{P0}}.{{P}} Hepsini bulup puan almak
+,için bölümleri tekrar oyna{{P0}}!{{P}}
+3421,Hydracoil'in seni içine çekme
+,hamlesini görüp kaçmak için
+,"{{C184,37,37}}dikkatle bak{{C}}{{P0}}.{{P}}"
+3422,"Eşyalar genelde {{C184,37,37}}hareketli"
+,blokların{{C}} arkasında{{P0}}.{{P}} Kaçırma{{P0}}!{{P}}
+,
+3423,Puanları gözden kaçırmak
+,kolaydır{{P0}}.{{P}} En yüksek puan için
+,tekrar tekrar oyna{{P0}}!{{P}}
+3424,"Bu dünyada {{C184,37,37}}öğrendiğin tüm"
+,teknikler{{C}} sınanacak{{P0}}.{{P}} Hepsini hatırla
+,ve en yüksek puanı hedefle{{P0}}!{{P}}
+#--------------,
+# 3500番追加Tips,
+3500,"Pip, Suthon Adası'ndaki belayı"
+,duyunca Zip'e yardım etmek için
+,Eesturn Adası'ndan geldi{{P0}}.{{P}}
+3501,"Bölüm sonunda {{C184,37,37}}üç madalya{{C}}"
+,kazanıp kutsal inciyi
+,alabilirsin{{P0}}.{{P}} Tekrar dene{{P0}}!{{P}}
+3502,
+,Pil gücü
+,azaldı{{P0}}.{{P}} Lütfen Wii Remote
+,pillerini değiştirin{{P0}}.{{P}}
+,
+3510,Dummy
+,Dummy
+,Dummy
+3600,"{{C255,96,128}}Oyun bilgisi{{C}}"
+3601,"{{C255,96,128}}İpucu{{C}}"
+# 5000番台 リザルト用,
+5001,Madalyalar
+5002,Süre bonusu
+5003,Süre bonusu 1
+5004,Süre bonusu 2
+5006,Güç puanı
+5007,Kırmızı blok puanı
+5008,Taşlar
+5009,Yıldızlar
+#--------------,
+# 10000番縲鰀 その他のメッセージ,
+10000,Dosya seç{{P0}}.{{P}}
+10001,Bir dosya seç ve
+,sil{{P0}}.{{P}}
+10002,Bir dosya seç ve
+,kopyala{{P0}}.{{P}}
+10003,Hedef dosyayı
+,seç{{P0}}.{{P}}
+10004,Biginnah Plajı
+10005,Çiçek Bahçesi
+10006,Makine Dairesi
+10007,Sahil Evinin Çatısı
+10008,Okyanus İskelesi
+10009,Esintili Ağaçlar
+10010,Sualtı Mağarası
+10011,Fırtına Kalesi
+10020,Tenis
+10021,Top Mücadelesi
+10022,Güç Mücadelesi 1
+10023,Topta Geri Sayım
+10024,Blok Kırma 1
+10025,Güç Mücadelesi 2
+10026,Sualtı Tenisi
+10027,Blok Kırma 2
+10030,"Bol bol {{C184,37,37}}A{{C}} al ve{{P0}}...{{P}}"
+10031,"Bol bol {{C184,37,37}}S{{C}} al ve{{P0}}...{{P}}"
+10040,Ek Bölüm 1
+10041,Ek Bölüm 2
+10042,Ek Bölüm 3
+10043,Ek Bölüm 4
+10044,Ek Bölüm 5
+10045,Ek Bölüm 6
+10046,Ek Bölüm 7
+10047,Ek Bölüm 8
+10048,Wii Remote'u tuttuğun
+,eli seç{{P0}}.{{P}}
+10049,Oyuncu sayısını
+,seç{{P0}}.{{P}}
+10050,Karakter seç{{P0}}.{{P}}
+10051,Mini oyun seç{{P0}}.{{P}}
+10052,Bölüm seç{{P0}}.{{P}}
+10053,Wii Remote ve ses
+,ayarlarını değiştir{{P0}}.{{P}}
+10054,Karakter seç{{P0}}.{{P}}
+10060,
+,"{{S0.95,1}}Biraz ara versen{{P0}}?{{P}}{{S}}"
+,
+10070,ATLA {{X}}A{{X}}
+10071,ATLA {{X}}_{{X}}
+10073,"{{C240,240,128}}1 - 1 Rekorları{{C}}"
+10074,"{{C240,240,128}}1 - 2 Rekorları{{C}}"
+10075,"{{C240,240,128}}1 - 3 Rekorları{{C}}"
+10076,"{{C240,240,128}}2 - 1 Rekorları{{C}}"
+10077,"{{C240,240,128}}2 - 2 Rekorları{{C}}"
+10078,"{{C240,240,128}}2 - 3 Rekorları{{C}}"
+10079,"{{C240,240,128}}3 - 1 Rekorları{{C}}"
+10080,"{{C240,240,128}}3 - 2 Rekorları{{C}}"
+10081,"{{C240,240,128}}3 - 3 Rekorları{{C}}"
+10082,"{{C240,240,128}}4 - 1 Rekorları{{C}}"
+10083,"{{C240,240,128}}4 - 2 Rekorları{{C}}"
+10084,"{{C240,240,128}}4 - 3 Rekorları{{C}}"
+10085,"{{C240,240,128}}5 - 1 Rekorları{{C}}"
+10086,"{{C240,240,128}}5 - 2 Rekorları{{C}}"
+10087,"{{C240,240,128}}5 - 3 Rekorları{{C}}"
+10088,"{{C240,240,128}}6 - 1 Rekorları{{C}}"
+10089,"{{C240,240,128}}6 - 2 Rekorları{{C}}"
+10090,"{{C240,240,128}}6 - 3 Rekorları{{C}}"
+10091,"{{C240,240,128}}7 - 1 Rekorları{{C}}"
+10092,"{{C240,240,128}}7 - 2 Rekorları{{C}}"
+10093,"{{C240,240,128}}7 - 3 Rekorları{{C}}"
+10094,"{{C240,240,128}}8 - 1 Rekorları{{C}}"
+10095,"{{C240,240,128}}8 - 2 Rekorları{{C}}"
+10096,"{{C240,240,128}}8 - 3 Rekorları{{C}}"
+10097,"{{C240,240,128}}Patron Rekoru{{C}}"
+10098,"{{C240,240,128}}Ek 1 Rekorları{{C}}"
+10099,"{{C240,240,128}}Ek 2 Rekorları{{C}}"
+10100,"{{C240,240,128}}Ek 3 Rekorları{{C}}"
+10101,"{{C240,240,128}}Ek 4 Rekorları{{C}}"
+10102,"{{C240,240,128}}Ek 5 Rekorları{{C}}"
+10103,"{{C240,240,128}}Ek 6 Rekorları{{C}}"
+10104,"{{C240,240,128}}Ek 7 Rekorları{{C}}"
+10105,"{{C240,240,128}}Ek 8 Rekorları{{C}}"
+10106,"{{C240,240,128}}Top Mücadelesi Rekorları{{C}}"
+10107,"{{C240,240,128}}Güç Mücadelesi 1 Rekorları{{C}}"
+10108,"{{C240,240,128}}Topta Geri Sayım Rekorları{{C}}"
+10109,"{{C240,240,128}}Blok Kırma 1 Rekorları{{C}}"
+10110,"{{C240,240,128}}Güç Mücadelesi 2 Rekorları{{C}}"
+10111,"{{C240,240,128}}Blok Kırma 2 Rekorları{{C}}"
+10200,ATLA {{X}}1{{X}}
+10201,ATLA {{X}}~{{X}}
+10202,ATLA {{X}}A{{X}}
+10203,ATLA {{X}}_{{X}}
+10204,Kontrol zorlaşırsa Wii Remote'u
+,sensör çubuğuna doğrultun{{P0}}.{{P}}
+# Save Data,
+20000,FlingSmash
+20001,
+# Save Icon,
+20010,
+20011,Tamam{{P0}}!{{P}}
+20020,D1 Patronu
+20021,D2 Patronu
+20022,D3 Patronu
+20023,D4 Patronu
+20024,D5 Patronu
+20025,D6 Patronu
+20026,D7 Patronu
+20027,D8 Patronu
+# Save Warning,
+20030,Oyun otomatik kaydedilir{{P0}}.{{P}}
+,Lütfen POWER veya RESET
+,tuşlarına kayıt simgesi
+,görünürken dokunmayın{{P0}}.{{P}}

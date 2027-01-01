@@ -1,0 +1,226 @@
+{
+  "masks": {
+    "09ffbb4e0d5116a29997bb3c45ce8ba49a266f0768dd0c6a3f68f0ff8ac79de1": {
+      "file": "mask_00.png",
+      "size": [
+        68,
+        19
+      ],
+      "rgba_sha256": "09ffbb4e0d5116a29997bb3c45ce8ba49a266f0768dd0c6a3f68f0ff8ac79de1"
+    }
+  },
+  "textures": {
+    "2507159139": {
+      "mask": "09ffbb4e0d5116a29997bb3c45ce8ba49a266f0768dd0c6a3f68f0ff8ac79de1",
+      "source_sha256": "b55d13edecc8e72be78c1d238c14f9fffeaa29d6955eec52f9203a423d6cdbf4",
+      "FR_sha": "14771437c70ca50b788c02368da267c88f635d69ca58983e7a901eb596b8e7b9",
+      "IT_sha": "eeba5801410459391f1712f3906084e9fff244b828aa0e241d6b6ce483819dbb",
+      "text": "BASILI TUT!",
+      "native_info": [
+        2507159139,
+        2,
+        100,
+        100,
+        112,
+        104,
+        2480432,
+        1063555657,
+        1064707938,
+        5824
+      ],
+      "color_roi": [
+        16,
+        64,
+        84,
+        80
+      ],
+      "alpha_roi": [
+        16,
+        61,
+        84,
+        80
+      ],
+      "source_color_sha256": "de0f7a0f659022338d581af77b82fa95ae872142d4ba2258456804a651128f29",
+      "source_alpha_sha256": "a5a1f1f5e895a55f70f05081f3f688db1197f168d55ef961245d9e7e624f11ed",
+      "output_sha256": "de9b299d8bcad9b5964110c0b0fc541d26d7e3a70a4f8c90416c1333ff72bc92",
+      "changed_blocks": 68,
+      "changed_alpha_pixels": 710,
+      "references": [
+        {
+          "path": "Ingame/CommonHud_4_3_EN.stz",
+          "source_stz_sha256": "c2bfb8bde4ba948f2050a5e74c1a236396f4669e6b6cb2861a6fcaa0c72c56ce",
+          "block": 3,
+          "native_info": [
+            2507159139,
+            2,
+            100,
+            100,
+            112,
+            104,
+            2480432,
+            1063555657,
+            1064707938,
+            5824
+          ]
+        },
+        {
+          "path": "Ingame/CommonHud_4_3_US.stz",
+          "source_stz_sha256": "30cd8a1686dd5ea6392987041300844e81a7f29a696f4fe7c88fd9ddaaf39ffa",
+          "block": 3,
+          "native_info": [
+            2507159139,
+            2,
+            100,
+            100,
+            112,
+            104,
+            2290864,
+            1063555657,
+            1064707938,
+            5824
+          ]
+        },
+        {
+          "path": "Ingame/CommonHud_EN.stz",
+          "source_stz_sha256": "118259701012f723640797266eec0faa264176283484541dd5026ab9be6578e8",
+          "block": 3,
+          "native_info": [
+            2507159139,
+            2,
+            100,
+            100,
+            112,
+            104,
+            2484592,
+            1063555657,
+            1064707938,
+            5824
+          ]
+        },
+        {
+          "path": "Ingame/CommonHud_US.stz",
+          "source_stz_sha256": "682ded133239689478a09214002d85b9888967f93c1a0b7e45a753b951125e89",
+          "block": 3,
+          "native_info": [
+            2507159139,
+            2,
+            100,
+            100,
+            112,
+            104,
+            2295024,
+            1063555657,
+            1064707938,
+            5824
+          ]
+        }
+      ]
+    },
+    "549751095": {
+      "mask": "09ffbb4e0d5116a29997bb3c45ce8ba49a266f0768dd0c6a3f68f0ff8ac79de1",
+      "source_sha256": "8545b0b6e5feb8df95a8a7a729e0ba3f15925abd22dd6c6c71b2bf90688c3f41",
+      "FR_sha": "e857cd69aa6318deda84cdebc633210e795207fc1a50c109a1032a80aa6b3577",
+      "IT_sha": "d9750d05cbf9530aad06d4a2ce9f795a692a3e7711dc582b12863871bca30046",
+      "text": "BASILI TUT!",
+      "native_info": [
+        549751095,
+        2,
+        100,
+        100,
+        112,
+        104,
+        2433840,
+        1063555657,
+        1064707938,
+        5824
+      ],
+      "color_roi": [
+        16,
+        64,
+        84,
+        80
+      ],
+      "alpha_roi": [
+        16,
+        61,
+        84,
+        80
+      ],
+      "source_color_sha256": "77e309a1fcd14e5a917cb1846536f4c98b570cdb5a31085c450695cd34aac53d",
+      "source_alpha_sha256": "685e0e1faf9ca39ab2a973a01ebdb4e0aff3e190e0458234eb892474bbe5922d",
+      "output_sha256": "b26241a8564a167994de5334387168e40d1989ac24f8ce73e7bb423de32cc5b8",
+      "changed_blocks": 68,
+      "changed_alpha_pixels": 716,
+      "references": [
+        {
+          "path": "Ingame/CommonHud_4_3_EN.stz",
+          "source_stz_sha256": "c2bfb8bde4ba948f2050a5e74c1a236396f4669e6b6cb2861a6fcaa0c72c56ce",
+          "block": 3,
+          "native_info": [
+            549751095,
+            2,
+            100,
+            100,
+            112,
+            104,
+            2433840,
+            1063555657,
+            1064707938,
+            5824
+          ]
+        },
+        {
+          "path": "Ingame/CommonHud_4_3_US.stz",
+          "source_stz_sha256": "30cd8a1686dd5ea6392987041300844e81a7f29a696f4fe7c88fd9ddaaf39ffa",
+          "block": 3,
+          "native_info": [
+            549751095,
+            2,
+            100,
+            100,
+            112,
+            104,
+            2244272,
+            1063555657,
+            1064707938,
+            5824
+          ]
+        },
+        {
+          "path": "Ingame/CommonHud_EN.stz",
+          "source_stz_sha256": "118259701012f723640797266eec0faa264176283484541dd5026ab9be6578e8",
+          "block": 3,
+          "native_info": [
+            549751095,
+            2,
+            100,
+            100,
+            112,
+            104,
+            2438000,
+            1063555657,
+            1064707938,
+            5824
+          ]
+        },
+        {
+          "path": "Ingame/CommonHud_US.stz",
+          "source_stz_sha256": "682ded133239689478a09214002d85b9888967f93c1a0b7e45a753b951125e89",
+          "block": 3,
+          "native_info": [
+            549751095,
+            2,
+            100,
+            100,
+            112,
+            104,
+            2248432,
+            1063555657,
+            1064707938,
+            5824
+          ]
+        }
+      ]
+    }
+  }
+}

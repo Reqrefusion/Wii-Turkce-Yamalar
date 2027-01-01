@@ -1,0 +1,1 @@
+Native I4 metin maskeleri ve dört RFNT glifi. CSV değiştiğinde HOME_WORK_MODE=generated ile üretim, ardından home_work.py --capture; varsayılan kaydedilmiş PNG girdileri ve native doğrulama. Orijinal font ve dış piksel alanı korunur.

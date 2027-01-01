@@ -1,0 +1,50 @@
+{
+  "baseline": {
+    "/E10LE.;1": "3712d3a4c2fa1681dfd6aa047090ef3af14285e9132eff4b1be65d06636877d8",
+    "/E11LE.;1": "af6e87f48f2fc0f094f32e6b881e55fed30093785b37627d773537a67737f1df",
+    "/E12LE.;1": "e102690f914ba06640a402a78d62fa52e0e3254d91242e261bf001480225b745",
+    "/E13LE.;1": "d8cb2de57cadce6479d8bf9482f773a9b7b3b859b44988822693908cd4717d59",
+    "/E14LE.;1": "4e3e5041a957d99604c4865aabdf1e8ae16b44d4d5ab8b8199862a5722d6f6a8",
+    "/E1LE.;1": "7f3b4fb3769b1e010c7a19e0997e669a2939b48dd4f588da748f654a37e76a02",
+    "/E2LE.;1": "522cffc11402703503aa5382a3056d482a92397f05c72d7fc7345ab6907376e6",
+    "/E3LE.;1": "af76ee86b13db1220cd0aa0f779c1ac947c66f4b2cac3a93d96890f015a178b9",
+    "/E4LE.;1": "ebb2273a5e3418c5cf420e55f3ef24643ab026c867d352bbcf7af76cf1905494",
+    "/E5LE.;1": "32c92d075cd21c90f9ccf650f0d4ef9089a85a2395993dab2b142cdb028d6166",
+    "/E6LE.;1": "9c97bd99d324f4b1ff2266fba78c88b8f7d29798147dd2daee009355032456c1",
+    "/E7LE.;1": "55c606d3e2b96dae81647b698be55a675d8f4583f941168d481dc16fb9dc7289",
+    "/E8LE.;1": "8e9eba095efc2ebb4d82d1711936cf8224f7beab52d78616dde515c8a41c01cb",
+    "/E9LE.;1": "d9d82c28ce2498473f500b5a5bf6771ccf735fd14ff366f606c308aa9415f3b4",
+    "/FNTE0.P;1": "5caa9ee36ac6408776ccf99ee45d3b4639cdfb08728c3b38f4bc80ea4692d729",
+    "/FNTE2.P;1": "6b0b4d3de8eb67ad0090bae641b2d7c95ff6f57454b2db3a0679116bbd4af5cd",
+    "/FNTE3.P;1": "be472f674b735b2b14e58df3a76de58c73ac749a8b4ec4e78984cbbe84516864",
+    "/FNTE4.P;1": "5e832330d0627ebbf890a01130e205f21e2bf0430ae91d7ef3d4a500d7590489",
+    "/FNTEMN.P;1": "0731282e60fb4f964a39c01858aacb8aaee08c91dd2474da6a93bd68f397b951",
+    "/FNTEUK2.P;1": "4a4752e2639566b44955fe990d98823a54d089220c79f4503d85163c2a1708aa"
+  },
+  "new_source": {
+    "/FNTENM.P;1": {
+      "offset": 199503872,
+      "size": 11145,
+      "entry": 87078,
+      "sha256": "af4a1bcaa0066e36f6c5598014222ebae170a17f292423ed4e1b3ecf8c234ab8"
+    },
+    "/FNTPECE.P;1": {
+      "offset": 200081408,
+      "size": 12694,
+      "entry": 88192,
+      "sha256": "ad3dbf03c81f3ae5542afd12c630a1efbd4781faf1fe4f7c4c8c44b4bb15b7b5"
+    },
+    "/FNTPECEUK.P;1": {
+      "offset": 200095744,
+      "size": 12686,
+      "entry": 88236,
+      "sha256": "ede32a98a0ec83b5f8897f18d32158e94cbb9f9dff091878665fbb23a21dee69"
+    },
+    "/FNT_ME.P;1": {
+      "offset": 200290304,
+      "size": 88853,
+      "entry": 88756,
+      "sha256": "563e5cba19880d7f1734fa55c7620a28941580b291de3043671df554a2c93170"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="R7PP" />
+  <options>
+    <section name="Punch-Out!! Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- NLOC çevirisi + .res font Türkçe glifler -->
+    <file disc="/art/fe/english.loc" external="R7PP01/files/art/fe/english.loc" />
+    <file disc="/art/fe/fonts/northamerican_genevacndn36.res" external="R7PP01/files/art/fe/fonts/northamerican_genevacndn36.res" />
+    <file disc="/art/fe/fonts/northamerican_geo36.res" external="R7PP01/files/art/fe/fonts/northamerican_geo36.res" />
+    <file disc="/art/fe/ukenglish.loc" external="R7PP01/files/art/fe/ukenglish.loc" />
+    <file disc="/HomeButton2/homeBtn_ENG.arc" external="R7PP01/files/HomeButton2/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

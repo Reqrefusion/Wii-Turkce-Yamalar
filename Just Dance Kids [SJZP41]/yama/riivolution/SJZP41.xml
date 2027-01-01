@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SJZP" />
+  <options>
+    <section name="Just Dance Kids Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- Türkçe ileti dosyaları (message/*.bin) + SwfFont.arc Türkçe glifleri (ğ, Ğ, İ, ş, Ş) -->
+    <file disc="/message/message_eu_dut.bin" external="SJZP41/files/message/message_eu_dut.bin" />
+    <file disc="/message/message_eu_eng.bin" external="SJZP41/files/message/message_eu_eng.bin" />
+    <file disc="/message/message_eu_fre.bin" external="SJZP41/files/message/message_eu_fre.bin" />
+    <file disc="/message/message_eu_ger.bin" external="SJZP41/files/message/message_eu_ger.bin" />
+    <file disc="/message/message_eu_ita.bin" external="SJZP41/files/message/message_eu_ita.bin" />
+    <file disc="/message/message_eu_spa.bin" external="SJZP41/files/message/message_eu_spa.bin" />
+    <file disc="/message/message_eu_wii.bin" external="SJZP41/files/message/message_eu_wii.bin" />
+    <file disc="/message/message_us_wii.bin" external="SJZP41/files/message/message_us_wii.bin" />
+    <file disc="/system/SwfFont.arc" external="SJZP41/files/system/SwfFont.arc" />
+    <file disc="/system/strap_eu_eng.tpl" external="SJZP41/files/system/strap_eu_eng.tpl" />
+    <file disc="/homebutton/homeBtn_ENG.arc" external="SJZP41/files/homebutton/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

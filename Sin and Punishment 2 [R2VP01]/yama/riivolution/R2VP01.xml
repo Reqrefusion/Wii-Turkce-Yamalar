@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="R2VP" developer="01" />
+  <options>
+    <section name="Sin and Punishment 2">
+      <option name="Turkish text and subtitles" id="tr_yama" default="1">
+        <choice name="Enabled">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="main.dol" external="R2VP01/sys/main.dol" />
+    <file disc="/MsgFont_eu.brfnt" external="R2VP01/files/MsgFont_eu.brfnt" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/opening_tx0_0_01_en.bin" offset="0x123d5e0" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/opening_tx0_0_02_en.bin" offset="0x127d6e0" length="0x20000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/opening_tx0_0_03_en.bin" offset="0x129d7e0" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx1_1_01_en.bin" offset="0x1c7bde0" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx1_1_02_en.bin" offset="0x1cbbee0" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx1_1_03_en.bin" offset="0x1cfbfe0" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx1_1_04_en.bin" offset="0x1d3c0e0" length="0x20000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx1_2_01_en.bin" offset="0x1d5c1e0" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx1_2_02_en.bin" offset="0x1d9c2e0" length="0x20000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx1_2_03_en.bin" offset="0x1dbc3e0" length="0x10000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx2_1_01_en.bin" offset="0x2a92560" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx2_1_02_en.bin" offset="0x2ad2660" length="0x20000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx2_3_01_en.bin" offset="0x2af2760" length="0x80000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx2_3_02_en.bin" offset="0x2b72860" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx2_3_03_en.bin" offset="0x2bb2960" length="0x10000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx2_4_01_en.bin" offset="0x2bc2a60" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx2_4_02_en.bin" offset="0x2c02b60" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx3_1_01_en.bin" offset="0x37b2260" length="0x80000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx3_6_01_en.bin" offset="0x3832360" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx4_1_01_en.bin" offset="0x4329ae0" length="0x20000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx4_1_02_en.bin" offset="0x4349be0" length="0x8000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx4_1sub_en.bin" offset="0x4351ce0" length="0x10000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx4_3_01_en.bin" offset="0x4361de0" length="0x80000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx4_3_02_en.bin" offset="0x43e1ee0" length="0x80000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx4_3_03_en.bin" offset="0x4461fe0" length="0x10000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx4_3sub_en.bin" offset="0x44720e0" length="0x10000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx5_1_01_en.bin" offset="0x56b1160" length="0x10000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx5_3_01_en.bin" offset="0x56c1260" length="0x80000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx5_3_02_en.bin" offset="0x5741360" length="0x80000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx5_3_03_en.bin" offset="0x57c1460" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx5_3sb_een.bin" offset="0x5801560" length="0x80000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx6_1_01_en.bin" offset="0x67dee60" length="0x20000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx6_3_01_en.bin" offset="0x67fef60" length="0x80000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx6_3_02_en.bin" offset="0x687f060" length="0x20000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx6_4_01_en.bin" offset="0x689f160" length="0x80000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx6_4_02_en.bin" offset="0x691f260" length="0x20000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx6_5_01_en.bin" offset="0x693f360" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx6_5_02_en.bin" offset="0x697f460" length="0x20000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx6_5_03_en.bin" offset="0x699f560" length="0x10000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx7_0_01een.bin" offset="0x7db1560" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx7_1_01_en.bin" offset="0x7df1660" length="0x20000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx7_6_01_en.bin" offset="0x7e11760" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx7_6_02_en.bin" offset="0x7e51860" length="0x20000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx7_6_03_en.bin" offset="0x7e71960" length="0x8000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx7_7_01_en.bin" offset="0x7e79a60" length="0x40000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/stage_tx7_7_02_en.bin" offset="0x7eb9b60" length="0x20000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/ui_font03een.bin" offset="0x9749860" length="0x8000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/ui_font06een.bin" offset="0x9751960" length="0x10000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/ui_strapaeen.bin" offset="0x183de0" length="0x80000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/ui_strapbeen.bin" offset="0x203ee0" length="0x80000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/label_m_font02eu.bin" offset="0x9966d60" length="0x28000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/label_menu02een.bin" offset="0x9e71660" length="0x20000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/label_msicon04een.bin" offset="0xa141d60" length="0x80000" resize="false" />
+    <file disc="/texture_eu.arc" external="R2VP01/files/label_m_icon03een.bin" offset="0x9b8f060" length="0x100000" resize="false" />
+    <file disc="/hbm/homeBtn_ENG.arc" external="R2VP01/files/hbm/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

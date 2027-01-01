@@ -1,0 +1,491 @@
+{
+  "ArialUnicodeMS_Latinfilter.brfnt": {
+    "source_sha256": "e7f543a2986342b26cc4052815c1f420c78459011e92d72defbea740b465b73b",
+    "target_sha256": "ccd52cfa43e045016c5f363319c2824073efcb3645d7fa223fe3209b9611f2f3",
+    "size": [
+      30,
+      36
+    ],
+    "format": 0,
+    "removed_codes": {
+      "13217": 558,
+      "13252": 559,
+      "20189": 561,
+      "13261": 560,
+      "13213": 556,
+      "13214": 557
+    },
+    "glyphs": [
+      {
+        "text": "Ğ",
+        "png": "f0_011e.png",
+        "gid": 495,
+        "donor_gid": 39,
+        "cell": [
+          18,
+          1,
+          334
+        ],
+        "donor_cell": [
+          1,
+          1,
+          445
+        ],
+        "metrics": [
+          1,
+          19,
+          23
+        ],
+        "donor_sha256": "2a7f326f605c2ef4684a41617855610f98eb84f3c57cf711b3473d8aba855bee",
+        "source_slot_sha256": "93149e9dc3980ddb902691b1c2fc8515f91d25a4aa1f4d5b7650a1f66807f8ec",
+        "target_pixel_sha256": "3f384e51462f55defbe57f89860bdf24a283c2aa9708303ba2922ab780ffea21"
+      },
+      {
+        "text": "ğ",
+        "png": "f0_011f.png",
+        "gid": 494,
+        "donor_gid": 71,
+        "cell": [
+          18,
+          1,
+          297
+        ],
+        "donor_cell": [
+          2,
+          1,
+          630
+        ],
+        "metrics": [
+          1,
+          15,
+          19
+        ],
+        "donor_sha256": "0b4c6257f7f6022aa738b507d7aa6c64632513466ef509b066947f029d2590b9",
+        "source_slot_sha256": "d20d5d685a1fdb28a974551a0c8c0eed3f75410cf9055957b7a3a9790fc2e06a",
+        "target_pixel_sha256": "8d921cb1ac3cfff770450e60f27842203f40f2c275685be9698fadb0475c25e7"
+      },
+      {
+        "text": "İ",
+        "png": "f0_0130.png",
+        "gid": 497,
+        "donor_gid": 41,
+        "cell": [
+          18,
+          1,
+          408
+        ],
+        "donor_cell": [
+          1,
+          1,
+          519
+        ],
+        "metrics": [
+          3,
+          4,
+          9
+        ],
+        "donor_sha256": "5aa4d45e7f8235284ff8c18193bd466bda779ef151619d62f560ba0dd2efbfae",
+        "source_slot_sha256": "2f1806164761ce661063e654793ba83df4b6913dca3daa1368f5c9cd65e58c9f",
+        "target_pixel_sha256": "7c96b0357a36274283f2c8654bc225a8635d1f7878a4a569797eef0f24c0c556"
+      },
+      {
+        "text": "ı",
+        "png": "f0_0131.png",
+        "gid": 496,
+        "donor_gid": 73,
+        "cell": [
+          18,
+          1,
+          371
+        ],
+        "donor_cell": [
+          2,
+          1,
+          704
+        ],
+        "metrics": [
+          2,
+          4,
+          8
+        ],
+        "donor_sha256": "147464f7439b3ac0b02da500e9a011fc2c8960657d6761a6d9bfeac82ac33362",
+        "source_slot_sha256": "be6d841ff903b237c9d6e79c273283bfcf70470cf6f00192bc67dd8a89ad1a14",
+        "target_pixel_sha256": "33995803670819e86c95b984d6c7b36df7028e64ea966e677505ed3e7523e9a6"
+      },
+      {
+        "text": "Ş",
+        "png": "f0_015e.png",
+        "gid": 499,
+        "donor_gid": 51,
+        "cell": [
+          18,
+          1,
+          482
+        ],
+        "donor_cell": [
+          1,
+          1,
+          889
+        ],
+        "metrics": [
+          1,
+          17,
+          20
+        ],
+        "donor_sha256": "16faac4a41c7b7f0c9e2f3ef34d14063f9ba9b109a35209fcbd9e13b6c699fee",
+        "source_slot_sha256": "ffa9eb4141f29c22d135d8574adc0afd0f9b2725e064e9a2bed41b90ca6a0b26",
+        "target_pixel_sha256": "d91096b4847e8f823b08ff7dd544c0adf33af00b45a5cd69f649267e6f64ca5d"
+      },
+      {
+        "text": "ş",
+        "png": "f0_015f.png",
+        "gid": 498,
+        "donor_gid": 83,
+        "cell": [
+          18,
+          1,
+          445
+        ],
+        "donor_cell": [
+          3,
+          1,
+          75
+        ],
+        "metrics": [
+          1,
+          14,
+          16
+        ],
+        "donor_sha256": "76b95c5e55bda4d3b7ae831435db9aa5eecc85a748166578805187325486236d",
+        "source_slot_sha256": "2abf3655d09b1ac2b6e8ebbaf881ee498476b6e16cd5ca61308dee0279340e94",
+        "target_pixel_sha256": "1bda58240f925e4dd9769ccda32df8e63bc24449465cab0545b196376733aef6"
+      }
+    ]
+  },
+  "ArialUnicodeMS_JapFilter.brfnt": {
+    "source_sha256": "9a33bea5cca7c4a9b87c3376ca66b1c8e231eeb6cf94b7bea36dbea8138bdf5c",
+    "target_sha256": "bdbb13a1a57ae73a332760eadd33168e3770ddecfd73fbf3de40fc56512aa16b",
+    "size": [
+      30,
+      36
+    ],
+    "format": 0,
+    "removed_codes": {
+      "13217": 731,
+      "13252": 732,
+      "20189": 734,
+      "13261": 733,
+      "13213": 729,
+      "13214": 730
+    },
+    "glyphs": [
+      {
+        "text": "Ğ",
+        "png": "f1_011e.png",
+        "gid": 499,
+        "donor_gid": 39,
+        "cell": [
+          18,
+          1,
+          482
+        ],
+        "donor_cell": [
+          1,
+          1,
+          445
+        ],
+        "metrics": [
+          1,
+          19,
+          23
+        ],
+        "donor_sha256": "2a7f326f605c2ef4684a41617855610f98eb84f3c57cf711b3473d8aba855bee",
+        "source_slot_sha256": "93149e9dc3980ddb902691b1c2fc8515f91d25a4aa1f4d5b7650a1f66807f8ec",
+        "target_pixel_sha256": "3f384e51462f55defbe57f89860bdf24a283c2aa9708303ba2922ab780ffea21"
+      },
+      {
+        "text": "ğ",
+        "png": "f1_011f.png",
+        "gid": 498,
+        "donor_gid": 71,
+        "cell": [
+          18,
+          1,
+          445
+        ],
+        "donor_cell": [
+          2,
+          1,
+          630
+        ],
+        "metrics": [
+          1,
+          15,
+          19
+        ],
+        "donor_sha256": "0b4c6257f7f6022aa738b507d7aa6c64632513466ef509b066947f029d2590b9",
+        "source_slot_sha256": "d20d5d685a1fdb28a974551a0c8c0eed3f75410cf9055957b7a3a9790fc2e06a",
+        "target_pixel_sha256": "8d921cb1ac3cfff770450e60f27842203f40f2c275685be9698fadb0475c25e7"
+      },
+      {
+        "text": "İ",
+        "png": "f1_0130.png",
+        "gid": 501,
+        "donor_gid": 41,
+        "cell": [
+          18,
+          1,
+          556
+        ],
+        "donor_cell": [
+          1,
+          1,
+          519
+        ],
+        "metrics": [
+          3,
+          4,
+          9
+        ],
+        "donor_sha256": "5aa4d45e7f8235284ff8c18193bd466bda779ef151619d62f560ba0dd2efbfae",
+        "source_slot_sha256": "2f1806164761ce661063e654793ba83df4b6913dca3daa1368f5c9cd65e58c9f",
+        "target_pixel_sha256": "7c96b0357a36274283f2c8654bc225a8635d1f7878a4a569797eef0f24c0c556"
+      },
+      {
+        "text": "ı",
+        "png": "f1_0131.png",
+        "gid": 500,
+        "donor_gid": 73,
+        "cell": [
+          18,
+          1,
+          519
+        ],
+        "donor_cell": [
+          2,
+          1,
+          704
+        ],
+        "metrics": [
+          2,
+          4,
+          8
+        ],
+        "donor_sha256": "147464f7439b3ac0b02da500e9a011fc2c8960657d6761a6d9bfeac82ac33362",
+        "source_slot_sha256": "be6d841ff903b237c9d6e79c273283bfcf70470cf6f00192bc67dd8a89ad1a14",
+        "target_pixel_sha256": "33995803670819e86c95b984d6c7b36df7028e64ea966e677505ed3e7523e9a6"
+      },
+      {
+        "text": "Ş",
+        "png": "f1_015e.png",
+        "gid": 503,
+        "donor_gid": 51,
+        "cell": [
+          18,
+          1,
+          630
+        ],
+        "donor_cell": [
+          1,
+          1,
+          889
+        ],
+        "metrics": [
+          1,
+          17,
+          20
+        ],
+        "donor_sha256": "16faac4a41c7b7f0c9e2f3ef34d14063f9ba9b109a35209fcbd9e13b6c699fee",
+        "source_slot_sha256": "ffa9eb4141f29c22d135d8574adc0afd0f9b2725e064e9a2bed41b90ca6a0b26",
+        "target_pixel_sha256": "d91096b4847e8f823b08ff7dd544c0adf33af00b45a5cd69f649267e6f64ca5d"
+      },
+      {
+        "text": "ş",
+        "png": "f1_015f.png",
+        "gid": 502,
+        "donor_gid": 83,
+        "cell": [
+          18,
+          1,
+          593
+        ],
+        "donor_cell": [
+          3,
+          1,
+          75
+        ],
+        "metrics": [
+          1,
+          14,
+          16
+        ],
+        "donor_sha256": "76b95c5e55bda4d3b7ae831435db9aa5eecc85a748166578805187325486236d",
+        "source_slot_sha256": "2abf3655d09b1ac2b6e8ebbaf881ee498476b6e16cd5ca61308dee0279340e94",
+        "target_pixel_sha256": "1bda58240f925e4dd9769ccda32df8e63bc24449465cab0545b196376733aef6"
+      }
+    ]
+  },
+  "WiiBitmapFontType1.brfnt": {
+    "source_sha256": "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97",
+    "target_sha256": "983d5d691a12809eb596a7201e2bf81c1c615e86679dcc68cebc13d8ec0d5dab",
+    "size": [
+      30,
+      36
+    ],
+    "format": 0,
+    "removed_codes": {
+      "40864": 7089,
+      "40845": 7085,
+      "40853": 7086,
+      "40823": 7084,
+      "40860": 7087,
+      "40861": 7088
+    },
+    "glyphs": [
+      {
+        "text": "Ğ",
+        "png": "f2_011e.png",
+        "gid": 499,
+        "donor_gid": 39,
+        "cell": [
+          4,
+          94,
+          593
+        ],
+        "donor_cell": [
+          0,
+          94,
+          334
+        ],
+        "metrics": [
+          1,
+          19,
+          23
+        ],
+        "donor_sha256": "2a7f326f605c2ef4684a41617855610f98eb84f3c57cf711b3473d8aba855bee",
+        "source_slot_sha256": "93149e9dc3980ddb902691b1c2fc8515f91d25a4aa1f4d5b7650a1f66807f8ec",
+        "target_pixel_sha256": "3f384e51462f55defbe57f89860bdf24a283c2aa9708303ba2922ab780ffea21"
+      },
+      {
+        "text": "ğ",
+        "png": "f2_011f.png",
+        "gid": 498,
+        "donor_gid": 71,
+        "cell": [
+          4,
+          63,
+          593
+        ],
+        "donor_cell": [
+          0,
+          94,
+          630
+        ],
+        "metrics": [
+          1,
+          15,
+          19
+        ],
+        "donor_sha256": "0b4c6257f7f6022aa738b507d7aa6c64632513466ef509b066947f029d2590b9",
+        "source_slot_sha256": "d20d5d685a1fdb28a974551a0c8c0eed3f75410cf9055957b7a3a9790fc2e06a",
+        "target_pixel_sha256": "8d921cb1ac3cfff770450e60f27842203f40f2c275685be9698fadb0475c25e7"
+      },
+      {
+        "text": "İ",
+        "png": "f2_0130.png",
+        "gid": 501,
+        "donor_gid": 41,
+        "cell": [
+          4,
+          32,
+          630
+        ],
+        "donor_cell": [
+          0,
+          32,
+          371
+        ],
+        "metrics": [
+          3,
+          4,
+          9
+        ],
+        "donor_sha256": "5aa4d45e7f8235284ff8c18193bd466bda779ef151619d62f560ba0dd2efbfae",
+        "source_slot_sha256": "2f1806164761ce661063e654793ba83df4b6913dca3daa1368f5c9cd65e58c9f",
+        "target_pixel_sha256": "7c96b0357a36274283f2c8654bc225a8635d1f7878a4a569797eef0f24c0c556"
+      },
+      {
+        "text": "ı",
+        "png": "f2_0131.png",
+        "gid": 500,
+        "donor_gid": 73,
+        "cell": [
+          4,
+          1,
+          630
+        ],
+        "donor_cell": [
+          0,
+          32,
+          667
+        ],
+        "metrics": [
+          2,
+          4,
+          8
+        ],
+        "donor_sha256": "147464f7439b3ac0b02da500e9a011fc2c8960657d6761a6d9bfeac82ac33362",
+        "source_slot_sha256": "be6d841ff903b237c9d6e79c273283bfcf70470cf6f00192bc67dd8a89ad1a14",
+        "target_pixel_sha256": "33995803670819e86c95b984d6c7b36df7028e64ea966e677505ed3e7523e9a6"
+      },
+      {
+        "text": "Ş",
+        "png": "f2_015e.png",
+        "gid": 503,
+        "donor_gid": 51,
+        "cell": [
+          4,
+          94,
+          630
+        ],
+        "donor_cell": [
+          0,
+          94,
+          445
+        ],
+        "metrics": [
+          1,
+          17,
+          20
+        ],
+        "donor_sha256": "16faac4a41c7b7f0c9e2f3ef34d14063f9ba9b109a35209fcbd9e13b6c699fee",
+        "source_slot_sha256": "ffa9eb4141f29c22d135d8574adc0afd0f9b2725e064e9a2bed41b90ca6a0b26",
+        "target_pixel_sha256": "d91096b4847e8f823b08ff7dd544c0adf33af00b45a5cd69f649267e6f64ca5d"
+      },
+      {
+        "text": "ş",
+        "png": "f2_015f.png",
+        "gid": 502,
+        "donor_gid": 83,
+        "cell": [
+          4,
+          63,
+          630
+        ],
+        "donor_cell": [
+          0,
+          94,
+          741
+        ],
+        "metrics": [
+          1,
+          14,
+          16
+        ],
+        "donor_sha256": "76b95c5e55bda4d3b7ae831435db9aa5eecc85a748166578805187325486236d",
+        "source_slot_sha256": "2abf3655d09b1ac2b6e8ebbaf881ee498476b6e16cd5ca61308dee0279340e94",
+        "target_pixel_sha256": "1bda58240f925e4dd9769ccda32df8e63bc24449465cab0545b196376733aef6"
+      }
+    ]
+  }
+}

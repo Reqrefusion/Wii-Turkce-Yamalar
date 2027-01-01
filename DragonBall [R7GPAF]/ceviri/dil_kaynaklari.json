@@ -1,0 +1,60 @@
+{
+  "game": "R7GPAF",
+  "wbfs": "E:\\wbfs\\DragonBall [R7GPAF]\\R7GPAF.wbfs",
+  "entries": {
+    "EN:Resident.bin": {
+      "disc": "/B_ENG/EVNT/Resident.bin",
+      "size": 33648,
+      "sha256": "5fa8049d26cb1b6c7b317911aee8452f24eeb1ec168b7c1e41b0e710cb74da39"
+    },
+    "EN:SubResident.bin": {
+      "disc": "/B_ENG/EVNT/SubResident.bin",
+      "size": 9918,
+      "sha256": "dc832ecde4a25937e66005af36a4c0e768a11fdd05d41a6437ea4c0d5cd68149"
+    },
+    "FR:Resident.bin": {
+      "disc": "/B_FRE/EVNT/Resident.bin",
+      "size": 38210,
+      "sha256": "7c9c0936f98512564800072cb471a94cf84884e9e81e45748c83193911cd7941"
+    },
+    "FR:SubResident.bin": {
+      "disc": "/B_FRE/EVNT/SubResident.bin",
+      "size": 11154,
+      "sha256": "2de50ed7e400c9787451ee8e4fbbe9337294d84f1bf2086d28231c7f20a8069b"
+    },
+    "DE:Resident.bin": {
+      "disc": "/B_GER/EVNT/Resident.bin",
+      "size": 35482,
+      "sha256": "cb19db22c61eef094c96c4b8353074a7d007fdcc805130759307fbf583aad3f8"
+    },
+    "DE:SubResident.bin": {
+      "disc": "/B_GER/EVNT/SubResident.bin",
+      "size": 10738,
+      "sha256": "8d1f122d8e110cb08c778d32b72d9db82afdc31b07e773995e406627b980d1f0"
+    },
+    "IT:Resident.bin": {
+      "disc": "/B_ITA/EVNT/Resident.bin",
+      "size": 36128,
+      "sha256": "09372ca54c17d8655aebe008a7d7b1da1ec22a955e4a6eb2f585b15b27c6d3b4"
+    },
+    "IT:SubResident.bin": {
+      "disc": "/B_ITA/EVNT/SubResident.bin",
+      "size": 11052,
+      "sha256": "96a1be5b67afe5ea76f2c8e52263e4a5801d1ec1739cb658b8549dbb29be2468"
+    },
+    "ES:Resident.bin": {
+      "disc": "/B_SPA/EVNT/Resident.bin",
+      "size": 34866,
+      "sha256": "65ff86563a0fec78695cac7fe526b9dd300a69ca260605f2951bb9bb52190221"
+    },
+    "ES:SubResident.bin": {
+      "disc": "/B_SPA/EVNT/SubResident.bin",
+      "size": 10150,
+      "sha256": "da3ff75941b45f0aba783cd82880f6e7a6164cd020e3ea3b36b66b4086bbe0d8"
+    }
+  },
+  "missing_locales": [
+    "NL",
+    "JP"
+  ]
+}

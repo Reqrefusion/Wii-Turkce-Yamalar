@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SERP" />
+  <options>
+    <section name="Disney Epic Mickey 2 Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- araclar/yama_uret.py tarafından üretildi -->
+    <file disc="/Localize/ENGLISH_NTSC_RVL.dct" external="SERP4Q/files/Localize/ENGLISH_NTSC_RVL.dct" />
+    <file disc="/Localize/ENGLISH_PAL_RVL.dct" external="SERP4Q/files/Localize/ENGLISH_PAL_RVL.dct" />
+    <file disc="/packfiles/UIfont_en.pak" external="SERP4Q/files/packfiles/UIfont_en.pak" />
+    <file disc="/packfiles/UIfont_tu.pak" external="SERP4Q/files/packfiles/UIfont_tu.pak" />
+    <file disc="/Nintendo/HomeButton2/homeBtn_ENG.arc" external="SERP4Q/files/Nintendo/HomeButton2/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

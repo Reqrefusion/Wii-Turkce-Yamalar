@@ -1,0 +1,554 @@
+{
+  "reviewed_ids": [
+    2,
+    4,
+    7,
+    424,
+    426,
+    427,
+    428,
+    429,
+    432,
+    433,
+    435,
+    440,
+    441,
+    443,
+    1230,
+    1237,
+    1239,
+    1240,
+    1241,
+    1245,
+    1248,
+    1255,
+    1257,
+    1259,
+    1262,
+    1263,
+    1265,
+    1268,
+    1269,
+    1792,
+    1793,
+    1795,
+    1804,
+    1806,
+    1807,
+    1813,
+    1822,
+    1833,
+    1840,
+    2362,
+    2363,
+    2364,
+    2365,
+    2459,
+    2461,
+    2465,
+    2467,
+    2476,
+    2482,
+    2505,
+    2511,
+    2513,
+    2561,
+    2673,
+    2683,
+    2694,
+    2732,
+    2742,
+    2745,
+    2748,
+    2749,
+    2753,
+    2759,
+    2760,
+    2762,
+    2764,
+    2765,
+    2769,
+    2773,
+    2781,
+    2783,
+    2784,
+    2785,
+    2791,
+    2795
+  ],
+  "corrected_ids": [
+    4,
+    427,
+    429,
+    432,
+    435,
+    441,
+    443,
+    1230,
+    1237,
+    1239,
+    1240,
+    1241,
+    1245,
+    1248,
+    1255,
+    1257,
+    1259,
+    1265,
+    1268,
+    1269,
+    1793,
+    1795,
+    1804,
+    1806,
+    1807,
+    1813,
+    1822,
+    1833,
+    1840,
+    2362,
+    2363,
+    2364,
+    2365,
+    2459,
+    2461,
+    2465,
+    2467,
+    2476,
+    2482,
+    2511,
+    2513,
+    2561,
+    2673,
+    2683,
+    2694,
+    2732,
+    2742,
+    2745,
+    2753,
+    2759,
+    2760,
+    2762,
+    2764,
+    2765,
+    2769,
+    2773,
+    2781,
+    2783,
+    2784,
+    2785,
+    2791,
+    2795
+  ],
+  "physical_occurrences": 206,
+  "locale_evidence": {
+    "4": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "427": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "429": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "432": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "435": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "441": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "443": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1230": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1237": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1239": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1240": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1241": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1245": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1248": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1255": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1257": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1259": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1265": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1268": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1269": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1793": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1795": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1804": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1806": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1807": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1813": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1822": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1833": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "1840": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2362": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2363": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2364": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2365": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2459": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2461": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2465": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2467": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2476": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2482": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2511": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2513": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2561": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2673": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2683": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2694": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2732": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2742": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2745": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2753": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2759": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2760": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2762": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2764": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2765": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2769": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2773": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2781": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2783": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2784": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2785": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2791": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ],
+    "2795": [
+      "GE",
+      "FR",
+      "IT",
+      "SP"
+    ]
+  },
+  "japanese_checker_metadata_id": 424,
+  "degree_sign_corrected_ids": [
+    2362,
+    2363,
+    2364,
+    2365
+  ],
+  "source_table_before_sha256": "659a20e20eecc7df2450436bb7693d77bc86b75d7703b4c1ada6bc31cc7ecd7e",
+  "source_table_after_sha256": "ab5384447328197071bb7767c25b77fe39ceb7abd76876610a6cbee7c6003936",
+  "changed_patch_paths": [
+    "manifest.json",
+    "riivolution/ROLP8P/files/message/16_9/BobsleighEN.one",
+    "riivolution/ROLP8P/files/message/16_9/CurlingEN.one",
+    "riivolution/ROLP8P/files/message/16_9/FestivalEN.one",
+    "riivolution/ROLP8P/files/message/16_9/FigureSkateEN.one",
+    "riivolution/ROLP8P/files/message/16_9/IceHockeyEN.one",
+    "riivolution/ROLP8P/files/message/16_9/MenuEN.one",
+    "riivolution/ROLP8P/files/message/16_9/ResidentEN.one",
+    "riivolution/ROLP8P/files/message/16_9/SkiEN.one",
+    "riivolution/ROLP8P/files/message/16_9/SkijumpEN.one",
+    "riivolution/ROLP8P/files/message/16_9/SnowboardEN.one",
+    "riivolution/ROLP8P/files/message/16_9/SpeedskateEN.one",
+    "riivolution/ROLP8P/files/message/4_3/BobsleighEN.one",
+    "riivolution/ROLP8P/files/message/4_3/CurlingEN.one",
+    "riivolution/ROLP8P/files/message/4_3/FestivalEN.one",
+    "riivolution/ROLP8P/files/message/4_3/FigureSkateEN.one",
+    "riivolution/ROLP8P/files/message/4_3/IceHockeyEN.one",
+    "riivolution/ROLP8P/files/message/4_3/MenuEN.one",
+    "riivolution/ROLP8P/files/message/4_3/ResidentEN.one",
+    "riivolution/ROLP8P/files/message/4_3/SkiEN.one",
+    "riivolution/ROLP8P/files/message/4_3/SkijumpEN.one",
+    "riivolution/ROLP8P/files/message/4_3/SnowboardEN.one",
+    "riivolution/ROLP8P/files/message/4_3/SpeedskateEN.one"
+  ],
+  "untouched_patch_paths": 136,
+  "native_validation": "HATA 0; independently validated stage; graphics, font, XML unchanged; no device test"
+}

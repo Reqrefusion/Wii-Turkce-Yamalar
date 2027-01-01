@@ -1,0 +1,300 @@
+{
+ "labels": {
+  "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437": {
+   "name": "tx_btn_00.tpl",
+   "source_sha": "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437",
+   "target_sha": "c9e03af25097823995a8a3e2e73550e51785212786fd8f456f9a2ac3cda27f7a",
+   "dimensions": [
+    136,
+    40
+   ],
+   "png": "label_00.png",
+   "native_sha": "3ae206df186b5b055c6165aa4188b5bad845206839b51079131bb001de3127f2",
+   "translation": "Kapat"
+  },
+  "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70": {
+   "name": "tx_btn_L_00.tpl",
+   "source_sha": "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70",
+   "target_sha": "95e001f8506b4e4785aaa58d86bfdd8a16daedf75b87467ccf7012fa953aa053",
+   "dimensions": [
+    240,
+    64
+   ],
+   "png": "label_01.png",
+   "native_sha": "26fcd25f89bd48c23fd243cb8842a91156223ea8d15254da631864de75064ace",
+   "translation": "Wii Menüsü"
+  },
+  "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c": {
+   "name": "tx_btn_L_11.tpl",
+   "source_sha": "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c",
+   "target_sha": "7a27285b46702f491eb2afbccab5cd544cb69a61a31336008be8c803dd6600ef",
+   "dimensions": [
+    240,
+    64
+   ],
+   "png": "label_02.png",
+   "native_sha": "e402a50150da796980d1daa6a0d8e268d79d5b99ea575d2d6b92e9f61dc50aae",
+   "translation": "Sıfırla"
+  },
+  "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86": {
+   "name": "tx_cntrl_00.tpl",
+   "source_sha": "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86",
+   "target_sha": "36bc25ece9c38d720bf21852a901c839763a27a16267126c5f7cc88fa950bc13",
+   "dimensions": [
+    424,
+    32
+   ],
+   "png": "label_03.png",
+   "native_sha": "3064da64fc052c0f2ed21096b89af7458f6b011d904a5a6e9fae4609a23a2fa1",
+   "translation": "Wii Kumandası Ayarları"
+  },
+  "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced": {
+   "name": "tx_cntrl_01.tpl",
+   "source_sha": "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced",
+   "target_sha": "c52bf8d2dc11610a0f5412068ed550d46889825fec9fc8520eb0a9d7114486f2",
+   "dimensions": [
+    424,
+    32
+   ],
+   "png": "label_04.png",
+   "native_sha": "828cdd99089aef186b0255aa8920a6a820c3e928dbef88674ef7b1d8859954b4",
+   "translation": "Wii Kumandası Ayarlarını Kapat"
+  },
+  "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d": {
+   "name": "tx_msgBtn_00.tpl",
+   "source_sha": "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d",
+   "target_sha": "e95848e319b617df5b906904ea245d3442daa1991fbf14b262b939fdff0b73bb",
+   "dimensions": [
+    200,
+    32
+   ],
+   "png": "label_05.png",
+   "native_sha": "84ffbfc02cfdb8d9d3a9bd185674b3d91e3b201b3ee4e7fd610141068a2506f7",
+   "translation": "Evet"
+  },
+  "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff": {
+   "name": "tx_msgBtn_01.tpl",
+   "source_sha": "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff",
+   "target_sha": "f91a31a86f3c97d25528339f2df71d6b7bfe9dfcfb41cd4d0fd73c7b0a2ef578",
+   "dimensions": [
+    200,
+    32
+   ],
+   "png": "label_06.png",
+   "native_sha": "c98029281d495122e622ec04361b22985a44bd613d44464d33796e8e5a7fd8cc",
+   "translation": "Hayır"
+  },
+  "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42": {
+   "name": "tx_optnBtn_10.tpl",
+   "source_sha": "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42",
+   "target_sha": "e8b28d9507c1a54044c9a25bfbe9796b8de2f522bdc3c290ece956a3d3cda460",
+   "dimensions": [
+    128,
+    64
+   ],
+   "png": "label_07.png",
+   "native_sha": "a2673270b861492b288d75e1a385a4daac7228bd01063cd32d554d0c820c7e44",
+   "translation": "Açık"
+  },
+  "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11": {
+   "name": "tx_optnBtn_11.tpl",
+   "source_sha": "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11",
+   "target_sha": "3f74c8045e5d33adad8cb9e0c3e17fb5cf4a207576efea01796afe365dffa5e2",
+   "dimensions": [
+    128,
+    64
+   ],
+   "png": "label_08.png",
+   "native_sha": "5a6a0044d894cb6b2e6a991abe2acc3d75d6bc0b048239b66b34c84284bd6e94",
+   "translation": "Kapalı"
+  },
+  "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e": {
+   "name": "tx_optnBtn_20.tpl",
+   "source_sha": "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e",
+   "target_sha": "4279d7c1c7f7fab6aea03952dbfaa67ab2e4fd1f60a4f8ac1b5c060e77a73c19",
+   "dimensions": [
+    320,
+    64
+   ],
+   "png": "label_09.png",
+   "native_sha": "6c311b9da612bb9e08902d0286e0d5b797300cce1b349378e7787f29ece63ed9",
+   "translation": "Yeniden Bağlan"
+  },
+  "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504": {
+   "name": "tx_optn_00.tpl",
+   "source_sha": "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504",
+   "target_sha": "6c365ae6ab8881ee43fb1710b62cb3ab9f5b94e2f476386931ff2f4788aab87b",
+   "dimensions": [
+    112,
+    64
+   ],
+   "png": "label_10.png",
+   "native_sha": "b6ba5b63b4e2ea401e437332c0b68767214691287fcca8e1d4571f5ecd44ffe6",
+   "translation": "Ses"
+  },
+  "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362": {
+   "name": "tx_optn_10.tpl",
+   "source_sha": "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362",
+   "target_sha": "fbbdc7739d98f44225b5e551190a4605928f2bed4067ec483d0870df09455633",
+   "dimensions": [
+    112,
+    64
+   ],
+   "png": "label_11.png",
+   "native_sha": "a9c0167f659e4915f7c4c9c1e584afc2614118fdaecd9df5be8353f5c859a956",
+   "translation": "Titreşim"
+  },
+  "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f": {
+   "name": "tx_optn_20.tpl",
+   "source_sha": "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f",
+   "target_sha": "b3d30b528a82bc08a890a8b36dc05bbbe73010a66955fdd6b47403c39ccc0d7d",
+   "dimensions": [
+    112,
+    64
+   ],
+   "png": "label_12.png",
+   "native_sha": "e1e84d59febebf0bf78b30c3804702ec6866edef1540064bccf97323745aa46d",
+   "translation": "Bağlantı"
+  },
+  "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3": {
+   "name": "tx_ttl_wrd_a.tpl",
+   "source_sha": "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3",
+   "target_sha": "e6354a91133e17db23b5ad4896b3f32d2a1740942dd2f34831874d4956dc6c27",
+   "dimensions": [
+    368,
+    40
+   ],
+   "png": "label_13.png",
+   "native_sha": "cd2c05cb32220014b3c7eb31996d8f0514cb47d3c63e53475622fe4f2c591309",
+   "translation": "HOME Menüsü"
+  }
+ },
+ "glyphs": {
+  "246": {
+   "source_sha": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+   "target_sha": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+   "gid": 108,
+   "donor": 111,
+   "donor_gid": 37,
+   "metric": [
+    1,
+    13,
+    16
+   ],
+   "donor_metric": [
+    1,
+    13,
+    16
+   ],
+   "blank_sha": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89",
+   "dimensions": [
+    29,
+    31
+   ],
+   "png": "glyph_00f6.png",
+   "native_sha": "f8ca6056925d60b647eb6787843e60667dfe1288c7cb742388200d9def734326"
+  },
+  "287": {
+   "source_sha": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+   "target_sha": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+   "gid": 109,
+   "donor": 103,
+   "donor_gid": 29,
+   "metric": [
+    1,
+    13,
+    15
+   ],
+   "donor_metric": [
+    1,
+    13,
+    15
+   ],
+   "blank_sha": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89",
+   "dimensions": [
+    29,
+    31
+   ],
+   "png": "glyph_011f.png",
+   "native_sha": "515f8f96c491b9aea9ae83ddce8e13c3a04d032c6a18efdb1fe47af36573a695"
+  },
+  "305": {
+   "source_sha": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+   "target_sha": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+   "gid": 110,
+   "donor": 105,
+   "donor_gid": 31,
+   "metric": [
+    1,
+    7,
+    9
+   ],
+   "donor_metric": [
+    1,
+    7,
+    9
+   ],
+   "blank_sha": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89",
+   "dimensions": [
+    29,
+    31
+   ],
+   "png": "glyph_0131.png",
+   "native_sha": "75935eba168eb9899cadacc8bc767853fbb7412e8ed89f0e6c017ece0fc01710"
+  },
+  "351": {
+   "source_sha": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+   "target_sha": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+   "gid": 111,
+   "donor": 115,
+   "donor_gid": 41,
+   "metric": [
+    2,
+    10,
+    13
+   ],
+   "donor_metric": [
+    2,
+    10,
+    13
+   ],
+   "blank_sha": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89",
+   "dimensions": [
+    29,
+    31
+   ],
+   "png": "glyph_015f.png",
+   "native_sha": "bf0124d5a86c0322ab1ff7b97b5482c3005d6ad83896c2403dd5cf12635b86f1"
+  }
+ },
+ "strap": {
+  "blue": {
+   "source_sha": "51c2fd7b15fa48a0459453740ab2b21aedafd102afc1f664c31380b9bd802895",
+   "target_sha": "72d6d79f904cef3e0e12250383fcf36d8a4e85239e104c6939064fb9c266aaa8",
+   "roi": [
+    112,
+    84,
+    656,
+    144
+   ],
+   "old_crop_sha": "8dd963066c17e086a4486861d1492204d8d32ed69b3c6dac41733962bc50bb04",
+   "native_sha": "16ce9fa5df7f648e482050a998ce5045432738a5f084fb45b1fb4bd43cd2a569",
+   "png": "blue.png",
+   "translation": "Hatırlatma:\nBilek kayışını gösterildiği gibi sıkıca takın."
+  },
+  "grey_red": {
+   "source_sha": "51c2fd7b15fa48a0459453740ab2b21aedafd102afc1f664c31380b9bd802895",
+   "target_sha": "72d6d79f904cef3e0e12250383fcf36d8a4e85239e104c6939064fb9c266aaa8",
+   "roi": [
+    384,
+    368,
+    696,
+    472
+   ],
+   "old_crop_sha": "5d92a9dec017f9b33260fb1baeaa03cf7a9e04a3a03cb7a257fb3a7afca3e6b5",
+   "native_sha": "103eb867e2db7b04ec5f0988354df46293f7f30dc910817b9875b3ef6e347920",
+   "png": "grey_red.png",
+   "translation": "Wii kumandasına bağlı bir\nkontrol cihazı kullanırken\nbilek kayışını\nbağlantı kancasından geçirin."
+  }
+ }
+}

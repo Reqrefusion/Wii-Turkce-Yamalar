@@ -1,0 +1,13 @@
+﻿member,offset,key,EN,TR
+INTERFACE\TEXT\TEXTTABLE_EN.INC,53,leaderboards,Scoreboards,Puan Tabloları
+INTERFACE\TEXT\TEXTTABLE_EN.INC,94,txt_leaderboards_name,Name,Ad
+INTERFACE\TEXT\TEXTTABLE_EN.INC,125,leaderboards,Leaderboards,Liderlik Tabloları
+INTERFACE\TEXT\TEXTTABLE_EN.INC,167,txt_leaderboards_name,Gamertag,Oyuncu Adı
+INTERFACE\TEXT\TEXTTABLE_EN.INC,212,txt_ps3_update_scores,Updating online scoreboards...,Çevrim içi puan tabloları güncelleniyor...
+INTERFACE\TEXT\TEXTTABLE_EN.INC,275,txt_ps3_loadscores_failed,You have been disconnected from PlayStation®Network and will be returned to the previous menu.,PlayStation®Network bağlantın kesildi. Önceki menüye dönülecek.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,403,txt_ps3_loadscores_timeout,Failed to load Scoreboards.,Puan tabloları yüklenemedi.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,465,txt_xbox360_update_scores,Updating leaderboards...,Liderlik tabloları güncelleniyor...
+INTERFACE\TEXT\TEXTTABLE_EN.INC,525,txt_xbox360_loadscores_failed,You have been disconnected from Xbox LIVE and will be returned to the previous menu.,Xbox LIVE bağlantın kesildi. Önceki menüye dönülecek.
+INTERFACE\TEXT\TEXTTABLE_EN.INC,646,txt_xbox360_loadscores_timeout,Failed to load Leaderboards.,Liderlik tabloları yüklenemedi.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,222,ctrlpane_connect,Connect a Wii Remote and\n\npress {s:c1} to join.,Wii kumandasını bağla ve\n\nkatılmak için {s:c1} tuşuna bas.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,295,ctrlpane_format,Player %d\nconnected to Wii Remote (%dP).\n\n%s,Oyuncu %d\nWii kumandasına (%dP) bağlandı.\n\n%s

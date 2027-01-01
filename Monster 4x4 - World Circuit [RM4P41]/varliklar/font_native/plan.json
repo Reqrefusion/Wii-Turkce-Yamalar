@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "source_path": "font2.raw",
+  "source_sha256": "97dd84dadea01dc2ba74053156500ceb90c89fb985db3228ef623f3343efd5b4",
+  "baseline_sha256": "5fa307983130d19a5fa260d419a1e86d037d000cf2c0f5f51ca8516b30a4a483",
+  "source_width": 256,
+  "source_height": 256,
+  "pixel_format": "L8 grayscale, linear rows; white background/black glyph",
+  "png": "font2_tr.png",
+  "cells": [
+    {
+      "character": "ğ",
+      "unicode": 287,
+      "alias": "ƒ",
+      "native_code": 131,
+      "atlas_rect": [
+        48,
+        192,
+        16,
+        32
+      ],
+      "strip_x": 0,
+      "source_roi_sha256": "b95362d444877a43148bc5ba44b20b6da7f3d3fbd6418aee9f8eaf61171fbbbf",
+      "baseline_roi_sha256": "6f29cb3baf4767bdfeced4470d0a1af1c1dfe1c18222607096aec0aa47731e3d",
+      "native_offset": 49200,
+      "native_row_stride": 256,
+      "fixed_cell_metrics": [
+        16,
+        32
+      ]
+    },
+    {
+      "character": "Ğ",
+      "unicode": 286,
+      "alias": "ˆ",
+      "native_code": 136,
+      "atlas_rect": [
+        128,
+        192,
+        16,
+        32
+      ],
+      "strip_x": 16,
+      "source_roi_sha256": "5854276818c7067c70df657a417a7d8c9c1a27dd8966c1f4947f6daa83537fed",
+      "baseline_roi_sha256": "be5df777890882ff8850bcb5ff93f295d5e0f47edefaa15a1fce4ddb053a8d2a",
+      "native_offset": 49280,
+      "native_row_stride": 256,
+      "fixed_cell_metrics": [
+        16,
+        32
+      ]
+    },
+    {
+      "character": "ı",
+      "unicode": 305,
+      "alias": "Š",
+      "native_code": 138,
+      "atlas_rect": [
+        160,
+        192,
+        16,
+        32
+      ],
+      "strip_x": 32,
+      "source_roi_sha256": "ff33fab8c39ff1349e1828ffdbf2bb7854320096437c5246994495fd9f0eb7cb",
+      "baseline_roi_sha256": "3ea28f2b23696a69f405a7ef95c377733e834fd617d16616d77aa515408dfeab",
+      "native_offset": 49312,
+      "native_row_stride": 256,
+      "fixed_cell_metrics": [
+        16,
+        32
+      ]
+    },
+    {
+      "character": "İ",
+      "unicode": 304,
+      "alias": "‹",
+      "native_code": 139,
+      "atlas_rect": [
+        176,
+        192,
+        16,
+        32
+      ],
+      "strip_x": 48,
+      "source_roi_sha256": "6bee83d804ed55a11b1dc2f5b87d4e5a9cdcbcaaa5fb7eea02d5c37883c65afb",
+      "baseline_roi_sha256": "ee97f3c75b4f0190fb28e0394f570b7d87fe0c08955b3d95e55d694dea88e48a",
+      "native_offset": 49328,
+      "native_row_stride": 256,
+      "fixed_cell_metrics": [
+        16,
+        32
+      ]
+    },
+    {
+      "character": "ş",
+      "unicode": 351,
+      "alias": "Œ",
+      "native_code": 140,
+      "atlas_rect": [
+        192,
+        192,
+        16,
+        32
+      ],
+      "strip_x": 64,
+      "source_roi_sha256": "428beb7aec6c88216ea665d18331c1c51ef79c8f5c9c649c4713086e0f2f6fa5",
+      "baseline_roi_sha256": "d96a73546d9d1cc7a10becbfdce5ab4b4f3370d539e29dad9eda7397adaa84a0",
+      "native_offset": 49344,
+      "native_row_stride": 256,
+      "fixed_cell_metrics": [
+        16,
+        32
+      ]
+    },
+    {
+      "character": "Ş",
+      "unicode": 350,
+      "alias": "Ž",
+      "native_code": 142,
+      "atlas_rect": [
+        224,
+        192,
+        16,
+        32
+      ],
+      "strip_x": 80,
+      "source_roi_sha256": "79301dfbb1746c10e1b2571a6d70542d27474703bbced32437ca1ae946611ec0",
+      "baseline_roi_sha256": "bc7d2efd501422be398177817d5679efc43051eff40a972f2903b4543adb55db",
+      "native_offset": 49376,
+      "native_row_stride": 256,
+      "fixed_cell_metrics": [
+        16,
+        32
+      ]
+    }
+  ]
+}

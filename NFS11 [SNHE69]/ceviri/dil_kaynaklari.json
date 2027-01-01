@@ -1,0 +1,221 @@
+{
+  "fst_sha": "dcaa0c743842948d4234da4ef18b1afe131d0f616248890c5531aabd62523ad3",
+  "files": {
+    "Localisation/nfs_n2wii_hal.XLC": {
+      "sha256": "74b7b44bf3ba20bbe2c8a0c8e9ef2ff4ce17343ab408fa795d6232d7c6d2d657",
+      "size": 704602,
+      "header_hex": "5847534c000000000000000008000000f90400005ac00a003e9e0000060000001c67010000000000348f010002000000588d01000300000078960100010000006c99010004000000367301000700000002fb000005000000",
+      "columns": [
+        {
+          "column_index": 0,
+          "column_id": 6,
+          "byte_offset": 88,
+          "size": 40510,
+          "sha256": "c78af0909ec6d8dec8b268121a17f838dd8b62c941de1ae8ec8536f8dc75a63b",
+          "records": 1273
+        },
+        {
+          "column_index": 1,
+          "column_id": 0,
+          "byte_offset": 40598,
+          "size": 91932,
+          "sha256": "6b7c474f30cb4983aeebd074fa8567e9e0165b8edb11f546b5d7dac5272aa73c",
+          "records": 1273
+        },
+        {
+          "column_index": 2,
+          "column_id": 2,
+          "byte_offset": 132530,
+          "size": 102196,
+          "sha256": "58e6713d36158d0bf968e8adaf960a131a418ea8157e2045afe7b861b95f8f87",
+          "records": 1273
+        },
+        {
+          "column_index": 3,
+          "column_id": 3,
+          "byte_offset": 234726,
+          "size": 101720,
+          "sha256": "3e752c0e6ba802d643b90ef412c5761fc382fd4163eff496b833495303a63b48",
+          "records": 1273
+        },
+        {
+          "column_index": 4,
+          "column_id": 1,
+          "byte_offset": 336446,
+          "size": 104056,
+          "sha256": "37355593d4183d6913c481ebc35cbc4530c22c89396e40e1375af9296526e4ef",
+          "records": 1273
+        },
+        {
+          "column_index": 5,
+          "column_id": 4,
+          "byte_offset": 440502,
+          "size": 104812,
+          "sha256": "ea8d8c0fe64ea76c8002f86d7cf0823dc1ce9a3cbf826a0a2c8f45c22cea3829",
+          "records": 1273
+        },
+        {
+          "column_index": 6,
+          "column_id": 7,
+          "byte_offset": 545314,
+          "size": 95030,
+          "sha256": "666b37bee6ef3397b09b8f6bd21922a6b03ca974c8c30b585ca5bd79e3bea3a5",
+          "records": 1273
+        },
+        {
+          "column_index": 7,
+          "column_id": 5,
+          "byte_offset": 640344,
+          "size": 64258,
+          "sha256": "2f02b14629b679e6122e4705a87cc665323aec7ace134e63b9411ffa13447fc1",
+          "records": 1273
+        }
+      ],
+      "rows": 1273,
+      "disc": "/Data/Localisation/nfs_n2wii_hal.XLC",
+      "patched_sha": "dd7185b916084b567051216ac9dc941d0e87bfb19131f062eba4af2e04bb111a"
+    },
+    "Localisation/nfs_n2wii.XLC": {
+      "sha256": "5e1fd001c28b824431184441dcb6b5c67b18475f801123329a7d76502f97192b",
+      "size": 88,
+      "header_hex": "5847534c000000000000000008000000000000005800000000000000060000000000000000000000000000000100000000000000040000000000000005000000000000000300000000000000020000000000000007000000",
+      "columns": [
+        {
+          "column_index": 0,
+          "column_id": 6,
+          "byte_offset": 88,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "records": 0
+        },
+        {
+          "column_index": 1,
+          "column_id": 0,
+          "byte_offset": 88,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "records": 0
+        },
+        {
+          "column_index": 2,
+          "column_id": 1,
+          "byte_offset": 88,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "records": 0
+        },
+        {
+          "column_index": 3,
+          "column_id": 4,
+          "byte_offset": 88,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "records": 0
+        },
+        {
+          "column_index": 4,
+          "column_id": 5,
+          "byte_offset": 88,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "records": 0
+        },
+        {
+          "column_index": 5,
+          "column_id": 3,
+          "byte_offset": 88,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "records": 0
+        },
+        {
+          "column_index": 6,
+          "column_id": 2,
+          "byte_offset": 88,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "records": 0
+        },
+        {
+          "column_index": 7,
+          "column_id": 7,
+          "byte_offset": 88,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "records": 0
+        }
+      ],
+      "rows": 0,
+      "disc": "/Data/Localisation/nfs_n2wii.XLC",
+      "role": "empty_auxiliary_native_table"
+    }
+  },
+  "column_ids": {
+    "KEY": 6,
+    "EN": 0,
+    "DE": 2,
+    "IT": 3,
+    "FR": 1,
+    "ES": 4,
+    "NL": 7,
+    "JP": 5
+  },
+  "language_witnesses": {
+    "CANCEL": {
+      "EN": "CANCEL",
+      "DE": "ABBRECHEN",
+      "IT": "ANNULLA",
+      "FR": "ANNULER",
+      "ES": "CANCELAR",
+      "NL": "ANNULEREN",
+      "JP": "キャンセル"
+    },
+    "CONTINUE": {
+      "EN": "CONTINUE",
+      "DE": "FORTFAHREN",
+      "IT": "CONTINUA",
+      "FR": "CONTINUER",
+      "ES": "CONTINUAR",
+      "NL": "DOORGAAN",
+      "JP": "続ける"
+    },
+    "YES": {
+      "EN": "YES",
+      "DE": "JA",
+      "IT": "SÌ",
+      "FR": "OUI",
+      "ES": "SÍ",
+      "NL": "JA",
+      "JP": "はい"
+    },
+    "NO": {
+      "EN": "NO",
+      "DE": "NEIN",
+      "IT": "NO",
+      "FR": "NON",
+      "ES": "NO",
+      "NL": "NEE",
+      "JP": "いいえ"
+    },
+    "OPTIONS": {
+      "EN": "OPTIONS",
+      "DE": "OPTIONEN",
+      "IT": "OPZIONI",
+      "FR": "OPTIONS",
+      "ES": "OPCIONES",
+      "NL": "INSTELLINGEN",
+      "JP": "オプション"
+    }
+  },
+  "stats": {
+    "native_keys": 1273,
+    "locale_columns": 7,
+    "physical_locale_cells": 8911,
+    "physical_key_cells": 1273,
+    "empty_auxiliary_rows": 0,
+    "source_only_nonempty_vs_EN": 0,
+    "protected_source_rows": 446,
+    "source_blank_cells": 0,
+    "marker_occurrences": 1045
+  }
+}

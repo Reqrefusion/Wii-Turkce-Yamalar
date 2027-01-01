@@ -1,0 +1,37 @@
+{
+  "game": "RMLEH4",
+  "wbfs": "E:\\wbfs\\METAL SLUG Anthology [RMLEH4]\\RMLEH4.wbfs",
+  "extraction_dir": "%LOCALAPPDATA%/Temp/opencode/wii/RMLEH4/home/DATA",
+  "entries": {
+    "HomeButton2/home.csv": {
+      "disc": "/HomeButton2/home.csv",
+      "size": 3590,
+      "sha256": "fd5e96ac340b36e184f727cd663709879db573ea1243ca9ce38247a0ccf0185b"
+    },
+    "HomeButton2/home_nosave.csv": {
+      "disc": "/HomeButton2/home_nosave.csv",
+      "size": 2520,
+      "sha256": "fdeabcea81016b91b6f8230968bf1f1d41c387869699f81f5e2cdbd4e44f15c7"
+    },
+    "HomeButton2/homeBtn_ENG.arc": {
+      "disc": "/HomeButton2/homeBtn_ENG.arc",
+      "size": 432160,
+      "sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "HomeButton3/home.csv": {
+      "disc": "/HomeButton3/home.csv",
+      "size": 3590,
+      "sha256": "fd5e96ac340b36e184f727cd663709879db573ea1243ca9ce38247a0ccf0185b"
+    },
+    "HomeButton3/home_nosave.csv": {
+      "disc": "/HomeButton3/home_nosave.csv",
+      "size": 2520,
+      "sha256": "fdeabcea81016b91b6f8230968bf1f1d41c387869699f81f5e2cdbd4e44f15c7"
+    },
+    "HomeButton3/homeBtn_ENG.arc": {
+      "disc": "/HomeButton3/homeBtn_ENG.arc",
+      "size": 444160,
+      "sha256": "de352e1e04b4b864fb6614c520f79ea134914590a842e52203c887eee31ab511"
+    }
+  }
+}

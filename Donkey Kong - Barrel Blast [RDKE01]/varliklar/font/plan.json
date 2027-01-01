@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "source_sha256": "d9cf5ed5ed9a3b7f49ed745e72dfe8c18373b44804c897539cd4755a614ddecd",
+  "initial_output_sha256": "f7b1c7cc85f43bf81d537b64724cb6c5d2595e79eebe22a4d6824ae54bec0bbc",
+  "native_format": "GX I4: row-major 8x8 tiles, 24 rows, mt[k+1]",
+  "source_bytes": 110752,
+  "initial_output_bytes": 110560,
+  "glyphs": [
+    {
+      "index": 176,
+      "source_codepoint": 913,
+      "codepoint": 287,
+      "donor_codepoint": 103,
+      "source_metric": [
+        8,
+        16
+      ],
+      "metrics": [
+        8,
+        14
+      ],
+      "source_stream_offset": 36448,
+      "output_stream_offset": 36448,
+      "source_tile_bytes": 192,
+      "output_tile_bytes": 192,
+      "width": 16,
+      "height": 24,
+      "mask": "U+011F.pgm",
+      "initial_mask_sha256": "8290f339a171b1cde049e1454490cdb18959016f3d6caa7016930ec60d15b1b6"
+    },
+    {
+      "index": 177,
+      "source_codepoint": 914,
+      "codepoint": 286,
+      "donor_codepoint": 71,
+      "source_metric": [
+        8,
+        14
+      ],
+      "metrics": [
+        8,
+        15
+      ],
+      "source_stream_offset": 36640,
+      "output_stream_offset": 36640,
+      "source_tile_bytes": 192,
+      "output_tile_bytes": 192,
+      "width": 16,
+      "height": 24,
+      "mask": "U+011E.pgm",
+      "initial_mask_sha256": "3dd807fab681ff363ccbbb87afbcf4bf0ccaa5cf356139812c2ded055753d345"
+    },
+    {
+      "index": 178,
+      "source_codepoint": 915,
+      "codepoint": 305,
+      "donor_codepoint": 105,
+      "source_metric": [
+        8,
+        13
+      ],
+      "metrics": [
+        4,
+        7
+      ],
+      "source_stream_offset": 36832,
+      "output_stream_offset": 36832,
+      "source_tile_bytes": 192,
+      "output_tile_bytes": 96,
+      "width": 8,
+      "height": 24,
+      "mask": "U+0131.pgm",
+      "initial_mask_sha256": "3e6e4f97433139b7050be8aabc169e62f3ec3458d4f4d8ead329554b2674e9a6"
+    },
+    {
+      "index": 179,
+      "source_codepoint": 916,
+      "codepoint": 304,
+      "donor_codepoint": 73,
+      "source_metric": [
+        8,
+        16
+      ],
+      "metrics": [
+        4,
+        7
+      ],
+      "source_stream_offset": 37024,
+      "output_stream_offset": 36928,
+      "source_tile_bytes": 192,
+      "output_tile_bytes": 96,
+      "width": 8,
+      "height": 24,
+      "mask": "U+0130.pgm",
+      "initial_mask_sha256": "01b5f8865eec8495ac5fe3f795163f686047d5336727c0d1c47b3371e07f1aae"
+    },
+    {
+      "index": 180,
+      "source_codepoint": 917,
+      "codepoint": 351,
+      "donor_codepoint": 115,
+      "source_metric": [
+        8,
+        13
+      ],
+      "metrics": [
+        8,
+        12
+      ],
+      "source_stream_offset": 37216,
+      "output_stream_offset": 37024,
+      "source_tile_bytes": 192,
+      "output_tile_bytes": 192,
+      "width": 16,
+      "height": 24,
+      "mask": "U+015F.pgm",
+      "initial_mask_sha256": "4465e200ea5d86061d9281751c7ff66d421972fc80dce587983625e223179a6d"
+    },
+    {
+      "index": 181,
+      "source_codepoint": 918,
+      "codepoint": 350,
+      "donor_codepoint": 83,
+      "source_metric": [
+        8,
+        14
+      ],
+      "metrics": [
+        8,
+        13
+      ],
+      "source_stream_offset": 37408,
+      "output_stream_offset": 37216,
+      "source_tile_bytes": 192,
+      "output_tile_bytes": 192,
+      "width": 16,
+      "height": 24,
+      "mask": "U+015E.pgm",
+      "initial_mask_sha256": "76256f54e951298c9a68b1d2923606f686572b3ff71efe4a90520a9906d5e2aa"
+    }
+  ]
+}

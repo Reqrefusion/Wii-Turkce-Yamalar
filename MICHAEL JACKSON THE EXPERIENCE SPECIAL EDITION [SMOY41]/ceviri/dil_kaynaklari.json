@@ -1,0 +1,2224 @@
+{
+  "source_status": "original MJ.bf unavailable locally; non-English selected members are current patch members covered by prior original-unchanged audit; independent original raw bytes unverified",
+  "English_source_status": "canonical metinler.csv EN source text; current patched English raw retained separately, no original raw/offset claim",
+  "scope": "ordinary UI objects only; other objects skipped using native header/size; no lyrics/song/credit/tutorial/audio/video export",
+  "historical_audit_reference": "README prior 687 unchanged BF records byte-equal original; no prior per-entry SHA available",
+  "current_BF_size": 801110316,
+  "selected_members": {
+    "28017c5f.bin": {
+      "member": "28017c5f.bin",
+      "family": "28017c60",
+      "locale": "FR",
+      "current_slot": 6012,
+      "current_offset": 372072556,
+      "current_decoded_sha": "e78f1aed11314915b1854c193325659dfbbecce630202902cb7f7be642a684a9",
+      "current_decoded_size": 5916,
+      "current_native_header_hex": "d90600001c1700000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 62,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "C480031A",
+          "decoded_offset": 0,
+          "length": 5916,
+          "record_count": 62,
+          "pool_units": 2074,
+          "header_hex": "18170000efbeafde1a0380c40c170000f8180000040000003e000000",
+          "pool_offset": 1768,
+          "native_object_sha": "e78f1aed11314915b1854c193325659dfbbecce630202902cb7f7be642a684a9"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c60.bin": {
+      "member": "28017c60.bin",
+      "family": "28017c60",
+      "locale": "EN",
+      "current_slot": 5204,
+      "current_offset": 372078568,
+      "current_decoded_sha": "4fc7b6386a9d80ad0c0e0660c2d14e818e6b7936f41949e7d10492ed39477612",
+      "current_decoded_size": 5108,
+      "current_native_header_hex": "f4130000f41300000000000002000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 62,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "C480031B",
+          "decoded_offset": 0,
+          "length": 5108,
+          "record_count": 62,
+          "pool_units": 1670,
+          "header_hex": "f0130000efbeafde1b0380c4201500000c170000040000003e000000",
+          "pool_offset": 1768,
+          "native_object_sha": "4fc7b6386a9d80ad0c0e0660c2d14e818e6b7936f41949e7d10492ed39477612"
+        }
+      ],
+      "source_provenance": "canonical_EN_text_only_current_patch_fields"
+    },
+    "28017c61.bin": {
+      "member": "28017c61.bin",
+      "family": "28017c60",
+      "locale": "DE",
+      "current_slot": 6148,
+      "current_offset": 372083772,
+      "current_decoded_sha": "9b3f5b1b42d729f53f1f7b7d0c0613f983e6e68e234c071d8a51d90994b65ed8",
+      "current_decoded_size": 6052,
+      "current_native_header_hex": "0f070000a41700000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 62,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "C480031C",
+          "decoded_offset": 0,
+          "length": 6052,
+          "record_count": 62,
+          "pool_units": 2142,
+          "header_hex": "a0170000efbeafde1c0380c49417000080190000040000003e000000",
+          "pool_offset": 1768,
+          "native_object_sha": "9b3f5b1b42d729f53f1f7b7d0c0613f983e6e68e234c071d8a51d90994b65ed8"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c62.bin": {
+      "member": "28017c62.bin",
+      "family": "28017c60",
+      "locale": "IT",
+      "current_slot": 6128,
+      "current_offset": 372089920,
+      "current_decoded_sha": "a3d261c49310ef36f490c6b31eb04f14dbfd8f3fa37b006dbcef10652f157941",
+      "current_decoded_size": 6032,
+      "current_native_header_hex": "ff060000901700000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 62,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "C4800322",
+          "decoded_offset": 0,
+          "length": 6032,
+          "record_count": 62,
+          "pool_units": 2132,
+          "header_hex": "8c170000efbeafde220380c4801700006c190000040000003e000000",
+          "pool_offset": 1768,
+          "native_object_sha": "a3d261c49310ef36f490c6b31eb04f14dbfd8f3fa37b006dbcef10652f157941"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c63.bin": {
+      "member": "28017c63.bin",
+      "family": "28017c60",
+      "locale": "ES",
+      "current_slot": 5936,
+      "current_offset": 372096048,
+      "current_decoded_sha": "1a9ee0fdc17144e6abb775e062bb846ba66a1cce7705d0d7f7cf55c4399b4edb",
+      "current_decoded_size": 5838,
+      "current_native_header_hex": "84060000ce1600000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 62,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "C4800321",
+          "decoded_offset": 0,
+          "length": 5838,
+          "record_count": 62,
+          "pool_units": 2035,
+          "header_hex": "ca160000efbeafde210380c4be160000aa180000040000003e000000",
+          "pool_offset": 1768,
+          "native_object_sha": "1a9ee0fdc17144e6abb775e062bb846ba66a1cce7705d0d7f7cf55c4399b4edb"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c64.bin": {
+      "member": "28017c64.bin",
+      "family": "28017c65",
+      "locale": "FR",
+      "current_slot": 5288,
+      "current_offset": 372101984,
+      "current_decoded_sha": "8804dece3441b72b6c06747b934ea7978847652990fea5e0f594525708eea4eb",
+      "current_decoded_size": 5192,
+      "current_native_header_hex": "48090000481400000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 2,
+      "selected_rows": 28,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "05E007CB",
+          "decoded_offset": 0,
+          "length": 590,
+          "record_count": 8,
+          "pool_units": 167
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "1100435D",
+          "decoded_offset": 590,
+          "length": 2064,
+          "record_count": 34,
+          "pool_units": 542
+        },
+        {
+          "object_index": 2,
+          "kind": "obj",
+          "native_object_key": "0931C581",
+          "decoded_offset": 2654,
+          "length": 2538,
+          "record_count": 28,
+          "pool_units": 863,
+          "header_hex": "efbeafde81c53109de090000ba0a0000040000001c000000",
+          "pool_offset": 3466,
+          "native_object_sha": "d7cb8d55b1d459c629e2d5b1a7e1502b12af5f50154200fe9e60b4236af170af"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c65.bin": {
+      "member": "28017c65.bin",
+      "family": "28017c65",
+      "locale": "EN",
+      "current_slot": 5236,
+      "current_offset": 372107272,
+      "current_decoded_sha": "526f105f13d8fa308d003f5ad7ccd950072b30e4f6eeb73f0af13bc6c9d06b5e",
+      "current_decoded_size": 5140,
+      "current_native_header_hex": "14140000141400000000000002000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 2,
+      "selected_rows": 28,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "05E007CC",
+          "decoded_offset": 0,
+          "length": 580,
+          "record_count": 8,
+          "pool_units": 162
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "1100435D",
+          "decoded_offset": 580,
+          "length": 2064,
+          "record_count": 34,
+          "pool_units": 542
+        },
+        {
+          "object_index": 2,
+          "kind": "obj",
+          "native_object_key": "0931C582",
+          "decoded_offset": 2644,
+          "length": 2496,
+          "record_count": 28,
+          "pool_units": 842,
+          "header_hex": "efbeafde82c53109b40900000a0a0000040000001c000000",
+          "pool_offset": 3456,
+          "native_object_sha": "f3b8c4a61363726288b5c2e3d90a9fceca2c8ddd3e6d0f8c7c227b34facbeaa1"
+        }
+      ],
+      "source_provenance": "canonical_EN_text_only_current_patch_fields"
+    },
+    "28017c66.bin": {
+      "member": "28017c66.bin",
+      "family": "28017c65",
+      "locale": "DE",
+      "current_slot": 5172,
+      "current_offset": 372112508,
+      "current_decoded_sha": "caeae8539e1c92ed3f0245d9e03206874fbfb53986af37a6900faa54b87512db",
+      "current_decoded_size": 5074,
+      "current_native_header_hex": "34090000d21300000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 2,
+      "selected_rows": 28,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "05E007CD",
+          "decoded_offset": 0,
+          "length": 590,
+          "record_count": 8,
+          "pool_units": 167
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "1100435D",
+          "decoded_offset": 590,
+          "length": 2064,
+          "record_count": 34,
+          "pool_units": 542
+        },
+        {
+          "object_index": 2,
+          "kind": "obj",
+          "native_object_key": "0931C583",
+          "decoded_offset": 2654,
+          "length": 2420,
+          "record_count": 28,
+          "pool_units": 804,
+          "header_hex": "efbeafde83c5310968090000440a0000040000001c000000",
+          "pool_offset": 3466,
+          "native_object_sha": "b795f56148631053a3f286208781b7a80c6555e08b67465e4c8c238d7a31871d"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c67.bin": {
+      "member": "28017c67.bin",
+      "family": "28017c65",
+      "locale": "IT",
+      "current_slot": 5248,
+      "current_offset": 372117680,
+      "current_decoded_sha": "52e2d83469ec8cd97fa19dd093c4dc7aaa77722091cff12cd0d428b44d43290e",
+      "current_decoded_size": 5152,
+      "current_native_header_hex": "36090000201400000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 2,
+      "selected_rows": 28,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "05E007CC",
+          "decoded_offset": 0,
+          "length": 590,
+          "record_count": 8,
+          "pool_units": 167
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "1100435D",
+          "decoded_offset": 590,
+          "length": 2064,
+          "record_count": 34,
+          "pool_units": 542
+        },
+        {
+          "object_index": 2,
+          "kind": "obj",
+          "native_object_key": "498000F4",
+          "decoded_offset": 2654,
+          "length": 2498,
+          "record_count": 28,
+          "pool_units": 843,
+          "header_hex": "efbeafdef4008049b6090000920a0000040000001c000000",
+          "pool_offset": 3466,
+          "native_object_sha": "b2d7ab0743797183bfc2d16751b9931cc4f4c5622cf125f62ea73e9f4dd192b3"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c68.bin": {
+      "member": "28017c68.bin",
+      "family": "28017c65",
+      "locale": "ES",
+      "current_slot": 5196,
+      "current_offset": 372122928,
+      "current_decoded_sha": "82abc0f561bd0209a8d807f41408d693a2c568b343b8482d52a0c7f3321b8a1f",
+      "current_decoded_size": 5100,
+      "current_native_header_hex": "2a090000ec1300000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 2,
+      "selected_rows": 28,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "05E007CC",
+          "decoded_offset": 0,
+          "length": 590,
+          "record_count": 8,
+          "pool_units": 167
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "1100435D",
+          "decoded_offset": 590,
+          "length": 2064,
+          "record_count": 34,
+          "pool_units": 542
+        },
+        {
+          "object_index": 2,
+          "kind": "obj",
+          "native_object_key": "498000F5",
+          "decoded_offset": 2654,
+          "length": 2446,
+          "record_count": 28,
+          "pool_units": 817,
+          "header_hex": "efbeafdef5008049820900005e0a0000040000001c000000",
+          "pool_offset": 3466,
+          "native_object_sha": "9f251529a203d3cb1c689e526f64b597ab07919ef87ca195e8fcdbdd64aaac73"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c69.bin": {
+      "member": "28017c69.bin",
+      "family": "28017c6a",
+      "locale": "FR",
+      "current_slot": 4620,
+      "current_offset": 374363196,
+      "current_decoded_sha": "a387c6c5894a9e74398d481f7f50cd200f41f7e2a91b6ece9c731785db3f3694",
+      "current_decoded_size": 4524,
+      "current_native_header_hex": "8b070000ac1100000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "09319B99",
+          "decoded_offset": 0,
+          "length": 4524,
+          "record_count": 73,
+          "pool_units": 1224,
+          "header_hex": "a8110000efbeafde999b31099c110000e01300000400000049000000",
+          "pool_offset": 2076,
+          "native_object_sha": "a387c6c5894a9e74398d481f7f50cd200f41f7e2a91b6ece9c731785db3f3694"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c6a.bin": {
+      "member": "28017c6a.bin",
+      "family": "28017c6a",
+      "locale": "EN",
+      "current_slot": 4400,
+      "current_offset": 374367816,
+      "current_decoded_sha": "18a8dca9ecd96d5d65cc536298b036c77efe22a43dc15c4a691fde1ef2ad2d1a",
+      "current_decoded_size": 4304,
+      "current_native_header_hex": "d0100000d01000000000000002000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "09319B9A",
+          "decoded_offset": 0,
+          "length": 4304,
+          "record_count": 73,
+          "pool_units": 1114,
+          "header_hex": "cc100000efbeafde9a9b310934100000781200000400000049000000",
+          "pool_offset": 2076,
+          "native_object_sha": "18a8dca9ecd96d5d65cc536298b036c77efe22a43dc15c4a691fde1ef2ad2d1a"
+        }
+      ],
+      "source_provenance": "canonical_EN_text_only_current_patch_fields"
+    },
+    "28017c6b.bin": {
+      "member": "28017c6b.bin",
+      "family": "28017c6a",
+      "locale": "DE",
+      "current_slot": 4668,
+      "current_offset": 374372216,
+      "current_decoded_sha": "0aeca03f44dc1160d9c740d2c5475f7de1194d129552d345914b721fede67a47",
+      "current_decoded_size": 4572,
+      "current_native_header_hex": "9f070000dc1100000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "09319B9B",
+          "decoded_offset": 0,
+          "length": 4572,
+          "record_count": 73,
+          "pool_units": 1248,
+          "header_hex": "d8110000efbeafde9b9b3109cc110000101400000400000049000000",
+          "pool_offset": 2076,
+          "native_object_sha": "0aeca03f44dc1160d9c740d2c5475f7de1194d129552d345914b721fede67a47"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c6c.bin": {
+      "member": "28017c6c.bin",
+      "family": "28017c6a",
+      "locale": "IT",
+      "current_slot": 4592,
+      "current_offset": 374376884,
+      "current_decoded_sha": "bfa6db4d69d4493bfcb843d6f196457c95d97d43872bd2bc77e9e1fe30949ab9",
+      "current_decoded_size": 4494,
+      "current_native_header_hex": "6e0700008e1100000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "FB800010",
+          "decoded_offset": 0,
+          "length": 4494,
+          "record_count": 73,
+          "pool_units": 1209,
+          "header_hex": "8a110000efbeafde100080fb7e110000c21300000400000049000000",
+          "pool_offset": 2076,
+          "native_object_sha": "bfa6db4d69d4493bfcb843d6f196457c95d97d43872bd2bc77e9e1fe30949ab9"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c6d.bin": {
+      "member": "28017c6d.bin",
+      "family": "28017c6a",
+      "locale": "ES",
+      "current_slot": 4560,
+      "current_offset": 374381476,
+      "current_decoded_sha": "5e7da20f57f72d27a67fe3ecfb0e030b950d9d3bbb7b91c1ccfbf7be501669d3",
+      "current_decoded_size": 4462,
+      "current_native_header_hex": "890700006e1100000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "FB800011",
+          "decoded_offset": 0,
+          "length": 4462,
+          "record_count": 73,
+          "pool_units": 1193,
+          "header_hex": "6a110000efbeafde110080fb5e110000a21300000400000049000000",
+          "pool_offset": 2076,
+          "native_object_sha": "5e7da20f57f72d27a67fe3ecfb0e030b950d9d3bbb7b91c1ccfbf7be501669d3"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c6e.bin": {
+      "member": "28017c6e.bin",
+      "family": "28017c6f",
+      "locale": "FR",
+      "current_slot": 6260,
+      "current_offset": 587228188,
+      "current_decoded_sha": "54ab4183c8286c778499873008f1c75ce35ad2c9d4957f4a1bfcda4ea8eb1965",
+      "current_decoded_size": 6162,
+      "current_native_header_hex": "530a0000121800000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 1,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "1FD00D12",
+          "decoded_offset": 0,
+          "length": 1642,
+          "record_count": 25,
+          "pool_units": 455
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "09319B99",
+          "decoded_offset": 1642,
+          "length": 4520,
+          "record_count": 73,
+          "pool_units": 1224,
+          "header_hex": "efbeafde999b31099c110000e01300000400000049000000",
+          "pool_offset": 3714,
+          "native_object_sha": "6e7843bf6a7953adb91461e6b02920d7a8cea965462e476f0cb8e5e84a06b47e"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c6f.bin": {
+      "member": "28017c6f.bin",
+      "family": "28017c6f",
+      "locale": "EN",
+      "current_slot": 5950,
+      "current_offset": 587234448,
+      "current_decoded_sha": "ba0292731b5e5e2d13903ee1b06be9cb6be3325441b86a931e5fbc3f0df92d58",
+      "current_decoded_size": 5854,
+      "current_native_header_hex": "de160000de1600000000000002000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 1,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "1FD00D13",
+          "decoded_offset": 0,
+          "length": 1554,
+          "record_count": 25,
+          "pool_units": 411
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "09319B9A",
+          "decoded_offset": 1554,
+          "length": 4300,
+          "record_count": 73,
+          "pool_units": 1114,
+          "header_hex": "efbeafde9a9b3109c0100000781200000400000049000000",
+          "pool_offset": 3626,
+          "native_object_sha": "92967f992eb76157720170821cd9d2f06b7b5e6cdadc55950fea33c61325a8b0"
+        }
+      ],
+      "source_provenance": "canonical_EN_text_only_current_patch_fields"
+    },
+    "28017c70.bin": {
+      "member": "28017c70.bin",
+      "family": "28017c6f",
+      "locale": "DE",
+      "current_slot": 6260,
+      "current_offset": 587240398,
+      "current_decoded_sha": "c9eabbca7787c09ce94e6edbce853c6b3a4d9acbbd5fe18eafbb700da1b91d72",
+      "current_decoded_size": 6164,
+      "current_native_header_hex": "440a0000141800000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 1,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "1FD00D14",
+          "decoded_offset": 0,
+          "length": 1596,
+          "record_count": 25,
+          "pool_units": 432
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "09319B9B",
+          "decoded_offset": 1596,
+          "length": 4568,
+          "record_count": 73,
+          "pool_units": 1248,
+          "header_hex": "efbeafde9b9b3109cc110000101400000400000049000000",
+          "pool_offset": 3668,
+          "native_object_sha": "da229e4a0d7dbb4da2e4f3352c9f615fb2994df8885f5048843fd0d1e870fa4a"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c71.bin": {
+      "member": "28017c71.bin",
+      "family": "28017c6f",
+      "locale": "IT",
+      "current_slot": 6232,
+      "current_offset": 587246658,
+      "current_decoded_sha": "b0e06b160ee71500f451c9fcbb10f9b04af26a2f146f3214bba036c3b20550f9",
+      "current_decoded_size": 6134,
+      "current_native_header_hex": "360a0000f61700000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 1,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "41D0013A",
+          "decoded_offset": 0,
+          "length": 1644,
+          "record_count": 25,
+          "pool_units": 456
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "FB800010",
+          "decoded_offset": 1644,
+          "length": 4490,
+          "record_count": 73,
+          "pool_units": 1209,
+          "header_hex": "efbeafde100080fb7e110000c21300000400000049000000",
+          "pool_offset": 3716,
+          "native_object_sha": "2585b0d79b1fbe73ed1ce65a4be73e8b338a889a77a86359f076b3bcabd16166"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c72.bin": {
+      "member": "28017c72.bin",
+      "family": "28017c6f",
+      "locale": "ES",
+      "current_slot": 6184,
+      "current_offset": 587252890,
+      "current_decoded_sha": "dc6c4d3284688ca7bc593356d2de2f8a742aba70133721743d1f0d8b6a7f119e",
+      "current_decoded_size": 6088,
+      "current_native_header_hex": "4d0a0000c81700000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 1,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "41D0013B",
+          "decoded_offset": 0,
+          "length": 1630,
+          "record_count": 25,
+          "pool_units": 449
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "FB800011",
+          "decoded_offset": 1630,
+          "length": 4458,
+          "record_count": 73,
+          "pool_units": 1193,
+          "header_hex": "efbeafde110080fb5e110000a21300000400000049000000",
+          "pool_offset": 3702,
+          "native_object_sha": "820fe69259690dc3bb366a621e41df6645aa718d3d8b590fe5b522012621f6b0"
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c78.bin": {
+      "member": "28017c78.bin",
+      "family": "28017c79",
+      "locale": "FR",
+      "current_slot": 87360,
+      "current_offset": 594267140,
+      "current_decoded_sha": "3d657a776dbeafb29fca824595cba96e94213346a9a8e3844980fba4a75e8f1b",
+      "current_decoded_size": 87262,
+      "current_native_header_hex": "705b0000de5401000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "09319B99",
+          "decoded_offset": 0,
+          "length": 4524,
+          "record_count": 73,
+          "pool_units": 1224,
+          "header_hex": "da540100efbeafde999b31099c110000e01300000400000049000000",
+          "pool_offset": 2076,
+          "native_object_sha": "7e64f74ec64d7c2aefd0c2b749a32000f049b9fdb4265e7c2e2cc7d0b7216433"
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "0B905A0C",
+          "decoded_offset": 4524,
+          "length": 82726,
+          "record_count": 1472,
+          "pool_units": 20741
+        },
+        {
+          "object_index": 2,
+          "kind": "stub",
+          "native_object_key": "0B905A0C",
+          "decoded_offset": 87250,
+          "length": 12
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c79.bin": {
+      "member": "28017c79.bin",
+      "family": "28017c79",
+      "locale": "EN",
+      "current_slot": 87958,
+      "current_offset": 594354500,
+      "current_decoded_sha": "542e5f34f45996c5b9d476e298a438cc3cfd393dbde4ebdd2fde6008a99447d1",
+      "current_decoded_size": 87862,
+      "current_native_header_hex": "36570100365701000000000002000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "09319B9A",
+          "decoded_offset": 0,
+          "length": 4304,
+          "record_count": 73,
+          "pool_units": 1114,
+          "header_hex": "32570100efbeafde9a9b310934100000781200000400000049000000",
+          "pool_offset": 2076,
+          "native_object_sha": "1d09ed52dfd139f578df4546a49d3b7859ac72b95db3f0a309750534b1aecc08"
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "11004347",
+          "decoded_offset": 4304,
+          "length": 83546,
+          "record_count": 1472,
+          "pool_units": 21151
+        },
+        {
+          "object_index": 2,
+          "kind": "stub",
+          "native_object_key": "11004347",
+          "decoded_offset": 87850,
+          "length": 12
+        }
+      ],
+      "source_provenance": "canonical_EN_text_only_current_patch_fields"
+    },
+    "28017c7a.bin": {
+      "member": "28017c7a.bin",
+      "family": "28017c79",
+      "locale": "DE",
+      "current_slot": 87408,
+      "current_offset": 594442458,
+      "current_decoded_sha": "8de881a9558a7cc31ae7237893fdb62c34317ba20eb8904d62ca3c1875128204",
+      "current_decoded_size": 87310,
+      "current_native_header_hex": "7f5b00000e5501000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "09319B9B",
+          "decoded_offset": 0,
+          "length": 4572,
+          "record_count": 73,
+          "pool_units": 1248,
+          "header_hex": "0a550100efbeafde9b9b3109cc110000101400000400000049000000",
+          "pool_offset": 2076,
+          "native_object_sha": "e8dd33ca4c7752da8dd03ddcebd3b09b5ddc364101c5d8c44454729bb9762227"
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "0B905A0A",
+          "decoded_offset": 4572,
+          "length": 82726,
+          "record_count": 1472,
+          "pool_units": 20741
+        },
+        {
+          "object_index": 2,
+          "kind": "stub",
+          "native_object_key": "0B905A0A",
+          "decoded_offset": 87298,
+          "length": 12
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c7b.bin": {
+      "member": "28017c7b.bin",
+      "family": "28017c79",
+      "locale": "IT",
+      "current_slot": 87328,
+      "current_offset": 594529866,
+      "current_decoded_sha": "72d902d1756c1c5649167ae8526a95237b828a7c40c88381c91b87d84c87a8ad",
+      "current_decoded_size": 87232,
+      "current_native_header_hex": "8e5b0000c05401000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "FB800010",
+          "decoded_offset": 0,
+          "length": 4494,
+          "record_count": 73,
+          "pool_units": 1209,
+          "header_hex": "bc540100efbeafde100080fb7e110000c21300000400000049000000",
+          "pool_offset": 2076,
+          "native_object_sha": "5e16d6f6de19a5e2e741abafcbb25819ad7221338ed112c426b22b2644e2d05e"
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "0B905A09",
+          "decoded_offset": 4494,
+          "length": 82726,
+          "record_count": 1472,
+          "pool_units": 20741
+        },
+        {
+          "object_index": 2,
+          "kind": "stub",
+          "native_object_key": "0B905A09",
+          "decoded_offset": 87220,
+          "length": 12
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c7c.bin": {
+      "member": "28017c7c.bin",
+      "family": "28017c79",
+      "locale": "ES",
+      "current_slot": 87296,
+      "current_offset": 594617194,
+      "current_decoded_sha": "519947e2e65d1cfbaa509bb6599806f157ed133c165eac745a9ab252640b7053",
+      "current_decoded_size": 87200,
+      "current_native_header_hex": "8c5b0000a05401000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 0,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "FB800011",
+          "decoded_offset": 0,
+          "length": 4462,
+          "record_count": 73,
+          "pool_units": 1193,
+          "header_hex": "9c540100efbeafde110080fb5e110000a21300000400000049000000",
+          "pool_offset": 2076,
+          "native_object_sha": "160368251fd2158a770f98b45293e7a766b0c10b78ae1b1372f23348a195c207"
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "0B905A08",
+          "decoded_offset": 4462,
+          "length": 82726,
+          "record_count": 1472,
+          "pool_units": 20741
+        },
+        {
+          "object_index": 2,
+          "kind": "stub",
+          "native_object_key": "0B905A08",
+          "decoded_offset": 87188,
+          "length": 12
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c7d.bin": {
+      "member": "28017c7d.bin",
+      "family": "28017c7e",
+      "locale": "FR",
+      "current_slot": 119528,
+      "current_offset": 759788450,
+      "current_decoded_sha": "07f7973dfa437fa887e55692f29c62b855ce24dbe191bb7f5bf97a6f7e5e801f",
+      "current_decoded_size": 119430,
+      "current_native_header_hex": "4f9d000086d201000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 1,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "64D09ED7",
+          "decoded_offset": 0,
+          "length": 46058,
+          "record_count": 25,
+          "pool_units": 22663
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "09319B99",
+          "decoded_offset": 46058,
+          "length": 4520,
+          "record_count": 73,
+          "pool_units": 1224,
+          "header_hex": "efbeafde999b31099c110000e01300000400000049000000",
+          "pool_offset": 48130,
+          "native_object_sha": "6e7843bf6a7953adb91461e6b02920d7a8cea965462e476f0cb8e5e84a06b47e"
+        },
+        {
+          "object_index": 2,
+          "kind": "obj",
+          "native_object_key": "1FD00D12",
+          "decoded_offset": 50578,
+          "length": 1638,
+          "record_count": 25,
+          "pool_units": 455
+        },
+        {
+          "object_index": 3,
+          "kind": "obj",
+          "native_object_key": "41D00C00",
+          "decoded_offset": 52216,
+          "length": 26024,
+          "record_count": 25,
+          "pool_units": 12648
+        },
+        {
+          "object_index": 4,
+          "kind": "obj",
+          "native_object_key": "41D008CF",
+          "decoded_offset": 78240,
+          "length": 1528,
+          "record_count": 16,
+          "pool_units": 526
+        },
+        {
+          "object_index": 5,
+          "kind": "obj",
+          "native_object_key": "41D008B7",
+          "decoded_offset": 79768,
+          "length": 1940,
+          "record_count": 26,
+          "pool_units": 592
+        },
+        {
+          "object_index": 6,
+          "kind": "obj",
+          "native_object_key": "41D008BF",
+          "decoded_offset": 81708,
+          "length": 826,
+          "record_count": 12,
+          "pool_units": 231
+        },
+        {
+          "object_index": 7,
+          "kind": "obj",
+          "native_object_key": "41D008C7",
+          "decoded_offset": 82534,
+          "length": 4868,
+          "record_count": 59,
+          "pool_units": 1594
+        },
+        {
+          "object_index": 8,
+          "kind": "obj",
+          "native_object_key": "41D008D7",
+          "decoded_offset": 87402,
+          "length": 1800,
+          "record_count": 26,
+          "pool_units": 522
+        },
+        {
+          "object_index": 9,
+          "kind": "obj",
+          "native_object_key": "41D008DF",
+          "decoded_offset": 89202,
+          "length": 2704,
+          "record_count": 45,
+          "pool_units": 708
+        },
+        {
+          "object_index": 10,
+          "kind": "obj",
+          "native_object_key": "41D008E7",
+          "decoded_offset": 91906,
+          "length": 1928,
+          "record_count": 34,
+          "pool_units": 474
+        },
+        {
+          "object_index": 11,
+          "kind": "obj",
+          "native_object_key": "41D008EF",
+          "decoded_offset": 93834,
+          "length": 28,
+          "record_count": 0,
+          "pool_units": 0
+        },
+        {
+          "object_index": 12,
+          "kind": "obj",
+          "native_object_key": "41D008F7",
+          "decoded_offset": 93862,
+          "length": 658,
+          "record_count": 7,
+          "pool_units": 217
+        },
+        {
+          "object_index": 13,
+          "kind": "obj",
+          "native_object_key": "41D008FF",
+          "decoded_offset": 94520,
+          "length": 1344,
+          "record_count": 28,
+          "pool_units": 266
+        },
+        {
+          "object_index": 14,
+          "kind": "obj",
+          "native_object_key": "41D00907",
+          "decoded_offset": 95864,
+          "length": 770,
+          "record_count": 16,
+          "pool_units": 147
+        },
+        {
+          "object_index": 15,
+          "kind": "obj",
+          "native_object_key": "41D0090F",
+          "decoded_offset": 96634,
+          "length": 80,
+          "record_count": 1,
+          "pool_units": 12
+        },
+        {
+          "object_index": 16,
+          "kind": "obj",
+          "native_object_key": "41D00917",
+          "decoded_offset": 96714,
+          "length": 2470,
+          "record_count": 32,
+          "pool_units": 773
+        },
+        {
+          "object_index": 17,
+          "kind": "obj",
+          "native_object_key": "41D0091F",
+          "decoded_offset": 99184,
+          "length": 1180,
+          "record_count": 15,
+          "pool_units": 366
+        },
+        {
+          "object_index": 18,
+          "kind": "obj",
+          "native_object_key": "41D00927",
+          "decoded_offset": 100364,
+          "length": 2054,
+          "record_count": 33,
+          "pool_units": 551
+        },
+        {
+          "object_index": 19,
+          "kind": "obj",
+          "native_object_key": "41D0092F",
+          "decoded_offset": 102418,
+          "length": 28,
+          "record_count": 0,
+          "pool_units": 0
+        },
+        {
+          "object_index": 20,
+          "kind": "obj",
+          "native_object_key": "41D00937",
+          "decoded_offset": 102446,
+          "length": 1474,
+          "record_count": 18,
+          "pool_units": 471
+        },
+        {
+          "object_index": 21,
+          "kind": "obj",
+          "native_object_key": "41D00947",
+          "decoded_offset": 103920,
+          "length": 836,
+          "record_count": 11,
+          "pool_units": 250
+        },
+        {
+          "object_index": 22,
+          "kind": "obj",
+          "native_object_key": "41D0094F",
+          "decoded_offset": 104756,
+          "length": 1734,
+          "record_count": 17,
+          "pool_units": 615
+        },
+        {
+          "object_index": 23,
+          "kind": "obj",
+          "native_object_key": "41D00957",
+          "decoded_offset": 106490,
+          "length": 2412,
+          "record_count": 45,
+          "pool_units": 562
+        },
+        {
+          "object_index": 24,
+          "kind": "obj",
+          "native_object_key": "41D0095F",
+          "decoded_offset": 108902,
+          "length": 3538,
+          "record_count": 53,
+          "pool_units": 1013
+        },
+        {
+          "object_index": 25,
+          "kind": "obj",
+          "native_object_key": "41D00967",
+          "decoded_offset": 112440,
+          "length": 3504,
+          "record_count": 59,
+          "pool_units": 912
+        },
+        {
+          "object_index": 26,
+          "kind": "obj",
+          "native_object_key": "41D0096F",
+          "decoded_offset": 115944,
+          "length": 3486,
+          "record_count": 44,
+          "pool_units": 1113
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c7e.bin": {
+      "member": "28017c7e.bin",
+      "family": "28017c7e",
+      "locale": "EN",
+      "current_slot": 110918,
+      "current_offset": 759907978,
+      "current_decoded_sha": "3505a55d727c72dbf471dde6711daf47eb8519b25b7c39dec2474bb535a62ba0",
+      "current_decoded_size": 110822,
+      "current_native_header_hex": "e6b00100e6b001000000000002000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 1,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "64D09ED8",
+          "decoded_offset": 0,
+          "length": 42098,
+          "record_count": 25,
+          "pool_units": 20683
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "09319B9A",
+          "decoded_offset": 42098,
+          "length": 4300,
+          "record_count": 73,
+          "pool_units": 1114,
+          "header_hex": "efbeafde9a9b3109c0100000781200000400000049000000",
+          "pool_offset": 44170,
+          "native_object_sha": "92967f992eb76157720170821cd9d2f06b7b5e6cdadc55950fea33c61325a8b0"
+        },
+        {
+          "object_index": 2,
+          "kind": "obj",
+          "native_object_key": "1FD00D13",
+          "decoded_offset": 46398,
+          "length": 1550,
+          "record_count": 25,
+          "pool_units": 411
+        },
+        {
+          "object_index": 3,
+          "kind": "obj",
+          "native_object_key": "41D00C00",
+          "decoded_offset": 47948,
+          "length": 26024,
+          "record_count": 25,
+          "pool_units": 12648
+        },
+        {
+          "object_index": 4,
+          "kind": "obj",
+          "native_object_key": "41D008D0",
+          "decoded_offset": 73972,
+          "length": 1150,
+          "record_count": 16,
+          "pool_units": 337
+        },
+        {
+          "object_index": 5,
+          "kind": "obj",
+          "native_object_key": "41D008B8",
+          "decoded_offset": 75122,
+          "length": 1716,
+          "record_count": 26,
+          "pool_units": 480
+        },
+        {
+          "object_index": 6,
+          "kind": "obj",
+          "native_object_key": "41D008C0",
+          "decoded_offset": 76838,
+          "length": 702,
+          "record_count": 12,
+          "pool_units": 169
+        },
+        {
+          "object_index": 7,
+          "kind": "obj",
+          "native_object_key": "41D008C8",
+          "decoded_offset": 77540,
+          "length": 4158,
+          "record_count": 59,
+          "pool_units": 1239
+        },
+        {
+          "object_index": 8,
+          "kind": "obj",
+          "native_object_key": "41D008D8",
+          "decoded_offset": 81698,
+          "length": 1564,
+          "record_count": 26,
+          "pool_units": 404
+        },
+        {
+          "object_index": 9,
+          "kind": "obj",
+          "native_object_key": "41D008E0",
+          "decoded_offset": 83262,
+          "length": 2552,
+          "record_count": 45,
+          "pool_units": 632
+        },
+        {
+          "object_index": 10,
+          "kind": "obj",
+          "native_object_key": "41D008E8",
+          "decoded_offset": 85814,
+          "length": 1838,
+          "record_count": 34,
+          "pool_units": 429
+        },
+        {
+          "object_index": 11,
+          "kind": "obj",
+          "native_object_key": "41D008F0",
+          "decoded_offset": 87652,
+          "length": 28,
+          "record_count": 0,
+          "pool_units": 0
+        },
+        {
+          "object_index": 12,
+          "kind": "obj",
+          "native_object_key": "41D008F8",
+          "decoded_offset": 87680,
+          "length": 610,
+          "record_count": 7,
+          "pool_units": 193
+        },
+        {
+          "object_index": 13,
+          "kind": "obj",
+          "native_object_key": "41D00900",
+          "decoded_offset": 88290,
+          "length": 1324,
+          "record_count": 28,
+          "pool_units": 256
+        },
+        {
+          "object_index": 14,
+          "kind": "obj",
+          "native_object_key": "41D00908",
+          "decoded_offset": 89614,
+          "length": 742,
+          "record_count": 16,
+          "pool_units": 133
+        },
+        {
+          "object_index": 15,
+          "kind": "obj",
+          "native_object_key": "41D00910",
+          "decoded_offset": 90356,
+          "length": 86,
+          "record_count": 1,
+          "pool_units": 15
+        },
+        {
+          "object_index": 16,
+          "kind": "obj",
+          "native_object_key": "41D00918",
+          "decoded_offset": 90442,
+          "length": 2178,
+          "record_count": 32,
+          "pool_units": 627
+        },
+        {
+          "object_index": 17,
+          "kind": "obj",
+          "native_object_key": "41D00920",
+          "decoded_offset": 92620,
+          "length": 1114,
+          "record_count": 15,
+          "pool_units": 333
+        },
+        {
+          "object_index": 18,
+          "kind": "obj",
+          "native_object_key": "41D00928",
+          "decoded_offset": 93734,
+          "length": 1788,
+          "record_count": 33,
+          "pool_units": 418
+        },
+        {
+          "object_index": 19,
+          "kind": "obj",
+          "native_object_key": "41D00930",
+          "decoded_offset": 95522,
+          "length": 28,
+          "record_count": 0,
+          "pool_units": 0
+        },
+        {
+          "object_index": 20,
+          "kind": "obj",
+          "native_object_key": "41D00938",
+          "decoded_offset": 95550,
+          "length": 1268,
+          "record_count": 18,
+          "pool_units": 368
+        },
+        {
+          "object_index": 21,
+          "kind": "obj",
+          "native_object_key": "41D00948",
+          "decoded_offset": 96818,
+          "length": 784,
+          "record_count": 11,
+          "pool_units": 224
+        },
+        {
+          "object_index": 22,
+          "kind": "obj",
+          "native_object_key": "41D00950",
+          "decoded_offset": 97602,
+          "length": 1486,
+          "record_count": 17,
+          "pool_units": 491
+        },
+        {
+          "object_index": 23,
+          "kind": "obj",
+          "native_object_key": "41D00958",
+          "decoded_offset": 99088,
+          "length": 2318,
+          "record_count": 45,
+          "pool_units": 515
+        },
+        {
+          "object_index": 24,
+          "kind": "obj",
+          "native_object_key": "41D00960",
+          "decoded_offset": 101406,
+          "length": 3076,
+          "record_count": 53,
+          "pool_units": 782
+        },
+        {
+          "object_index": 25,
+          "kind": "obj",
+          "native_object_key": "41D00968",
+          "decoded_offset": 104482,
+          "length": 3220,
+          "record_count": 59,
+          "pool_units": 770
+        },
+        {
+          "object_index": 26,
+          "kind": "obj",
+          "native_object_key": "41D00970",
+          "decoded_offset": 107702,
+          "length": 3120,
+          "record_count": 44,
+          "pool_units": 930
+        }
+      ],
+      "source_provenance": "canonical_EN_text_only_current_patch_fields"
+    },
+    "28017c7f.bin": {
+      "member": "28017c7f.bin",
+      "family": "28017c7e",
+      "locale": "DE",
+      "current_slot": 117224,
+      "current_offset": 760018896,
+      "current_decoded_sha": "3bd9ca6eeec2710b8bce9e30abdfa2c6227af29283655e018110305a767d20c4",
+      "current_decoded_size": 117128,
+      "current_native_header_hex": "029a000088c901000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 1,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "41D00145",
+          "decoded_offset": 0,
+          "length": 45664,
+          "record_count": 25,
+          "pool_units": 22466
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "09319B9B",
+          "decoded_offset": 45664,
+          "length": 4568,
+          "record_count": 73,
+          "pool_units": 1248,
+          "header_hex": "efbeafde9b9b3109cc110000101400000400000049000000",
+          "pool_offset": 47736,
+          "native_object_sha": "da229e4a0d7dbb4da2e4f3352c9f615fb2994df8885f5048843fd0d1e870fa4a"
+        },
+        {
+          "object_index": 2,
+          "kind": "obj",
+          "native_object_key": "1FD00D14",
+          "decoded_offset": 50232,
+          "length": 1592,
+          "record_count": 25,
+          "pool_units": 432
+        },
+        {
+          "object_index": 3,
+          "kind": "obj",
+          "native_object_key": "41D00C00",
+          "decoded_offset": 51824,
+          "length": 26024,
+          "record_count": 25,
+          "pool_units": 12648
+        },
+        {
+          "object_index": 4,
+          "kind": "obj",
+          "native_object_key": "41D008D1",
+          "decoded_offset": 77848,
+          "length": 1292,
+          "record_count": 16,
+          "pool_units": 408
+        },
+        {
+          "object_index": 5,
+          "kind": "obj",
+          "native_object_key": "41D008B9",
+          "decoded_offset": 79140,
+          "length": 1866,
+          "record_count": 26,
+          "pool_units": 555
+        },
+        {
+          "object_index": 6,
+          "kind": "obj",
+          "native_object_key": "41D008C1",
+          "decoded_offset": 81006,
+          "length": 830,
+          "record_count": 12,
+          "pool_units": 233
+        },
+        {
+          "object_index": 7,
+          "kind": "obj",
+          "native_object_key": "41D008C9",
+          "decoded_offset": 81836,
+          "length": 4494,
+          "record_count": 59,
+          "pool_units": 1407
+        },
+        {
+          "object_index": 8,
+          "kind": "obj",
+          "native_object_key": "41D008D9",
+          "decoded_offset": 86330,
+          "length": 1674,
+          "record_count": 26,
+          "pool_units": 459
+        },
+        {
+          "object_index": 9,
+          "kind": "obj",
+          "native_object_key": "41D008E1",
+          "decoded_offset": 88004,
+          "length": 2680,
+          "record_count": 45,
+          "pool_units": 696
+        },
+        {
+          "object_index": 10,
+          "kind": "obj",
+          "native_object_key": "41D008E9",
+          "decoded_offset": 90684,
+          "length": 1964,
+          "record_count": 34,
+          "pool_units": 492
+        },
+        {
+          "object_index": 11,
+          "kind": "obj",
+          "native_object_key": "41D008F1",
+          "decoded_offset": 92648,
+          "length": 28,
+          "record_count": 0,
+          "pool_units": 0
+        },
+        {
+          "object_index": 12,
+          "kind": "obj",
+          "native_object_key": "41D008F9",
+          "decoded_offset": 92676,
+          "length": 620,
+          "record_count": 7,
+          "pool_units": 198
+        },
+        {
+          "object_index": 13,
+          "kind": "obj",
+          "native_object_key": "41D00901",
+          "decoded_offset": 93296,
+          "length": 1380,
+          "record_count": 28,
+          "pool_units": 284
+        },
+        {
+          "object_index": 14,
+          "kind": "obj",
+          "native_object_key": "41D00909",
+          "decoded_offset": 94676,
+          "length": 794,
+          "record_count": 16,
+          "pool_units": 159
+        },
+        {
+          "object_index": 15,
+          "kind": "obj",
+          "native_object_key": "41D00911",
+          "decoded_offset": 95470,
+          "length": 84,
+          "record_count": 1,
+          "pool_units": 14
+        },
+        {
+          "object_index": 16,
+          "kind": "obj",
+          "native_object_key": "41D00919",
+          "decoded_offset": 95554,
+          "length": 2392,
+          "record_count": 32,
+          "pool_units": 734
+        },
+        {
+          "object_index": 17,
+          "kind": "obj",
+          "native_object_key": "41D00921",
+          "decoded_offset": 97946,
+          "length": 1156,
+          "record_count": 15,
+          "pool_units": 354
+        },
+        {
+          "object_index": 18,
+          "kind": "obj",
+          "native_object_key": "41D00929",
+          "decoded_offset": 99102,
+          "length": 1828,
+          "record_count": 33,
+          "pool_units": 438
+        },
+        {
+          "object_index": 19,
+          "kind": "obj",
+          "native_object_key": "41D00931",
+          "decoded_offset": 100930,
+          "length": 28,
+          "record_count": 0,
+          "pool_units": 0
+        },
+        {
+          "object_index": 20,
+          "kind": "obj",
+          "native_object_key": "41D00939",
+          "decoded_offset": 100958,
+          "length": 1370,
+          "record_count": 18,
+          "pool_units": 419
+        },
+        {
+          "object_index": 21,
+          "kind": "obj",
+          "native_object_key": "41D00949",
+          "decoded_offset": 102328,
+          "length": 816,
+          "record_count": 11,
+          "pool_units": 240
+        },
+        {
+          "object_index": 22,
+          "kind": "obj",
+          "native_object_key": "41D00951",
+          "decoded_offset": 103144,
+          "length": 1598,
+          "record_count": 17,
+          "pool_units": 547
+        },
+        {
+          "object_index": 23,
+          "kind": "obj",
+          "native_object_key": "41D00959",
+          "decoded_offset": 104742,
+          "length": 2360,
+          "record_count": 45,
+          "pool_units": 536
+        },
+        {
+          "object_index": 24,
+          "kind": "obj",
+          "native_object_key": "41D00961",
+          "decoded_offset": 107102,
+          "length": 3344,
+          "record_count": 53,
+          "pool_units": 916
+        },
+        {
+          "object_index": 25,
+          "kind": "obj",
+          "native_object_key": "41D00969",
+          "decoded_offset": 110446,
+          "length": 3420,
+          "record_count": 59,
+          "pool_units": 870
+        },
+        {
+          "object_index": 26,
+          "kind": "obj",
+          "native_object_key": "41D00971",
+          "decoded_offset": 113866,
+          "length": 3262,
+          "record_count": 44,
+          "pool_units": 1001
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c80.bin": {
+      "member": "28017c80.bin",
+      "family": "28017c7e",
+      "locale": "IT",
+      "current_slot": 115016,
+      "current_offset": 760136120,
+      "current_decoded_sha": "908a71f43e63fb29e581397c54b1efd0ff06d6629685a136820166e6b0ed6dcf",
+      "current_decoded_size": 114918,
+      "current_native_header_hex": "40980000e6c001000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 1,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "41D00141",
+          "decoded_offset": 0,
+          "length": 45502,
+          "record_count": 25,
+          "pool_units": 22385
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "FB800010",
+          "decoded_offset": 45502,
+          "length": 4490,
+          "record_count": 73,
+          "pool_units": 1209,
+          "header_hex": "efbeafde100080fb7e110000c21300000400000049000000",
+          "pool_offset": 47574,
+          "native_object_sha": "2585b0d79b1fbe73ed1ce65a4be73e8b338a889a77a86359f076b3bcabd16166"
+        },
+        {
+          "object_index": 2,
+          "kind": "obj",
+          "native_object_key": "41D0013A",
+          "decoded_offset": 49992,
+          "length": 1640,
+          "record_count": 25,
+          "pool_units": 456
+        },
+        {
+          "object_index": 3,
+          "kind": "obj",
+          "native_object_key": "41D00C00",
+          "decoded_offset": 51632,
+          "length": 26024,
+          "record_count": 25,
+          "pool_units": 12648
+        },
+        {
+          "object_index": 4,
+          "kind": "obj",
+          "native_object_key": "41D008D2",
+          "decoded_offset": 77656,
+          "length": 1158,
+          "record_count": 16,
+          "pool_units": 341
+        },
+        {
+          "object_index": 5,
+          "kind": "obj",
+          "native_object_key": "41D008BA",
+          "decoded_offset": 78814,
+          "length": 1744,
+          "record_count": 26,
+          "pool_units": 494
+        },
+        {
+          "object_index": 6,
+          "kind": "obj",
+          "native_object_key": "41D008C2",
+          "decoded_offset": 80558,
+          "length": 756,
+          "record_count": 12,
+          "pool_units": 196
+        },
+        {
+          "object_index": 7,
+          "kind": "obj",
+          "native_object_key": "41D008CA",
+          "decoded_offset": 81314,
+          "length": 4412,
+          "record_count": 59,
+          "pool_units": 1366
+        },
+        {
+          "object_index": 8,
+          "kind": "obj",
+          "native_object_key": "41D008DA",
+          "decoded_offset": 85726,
+          "length": 1514,
+          "record_count": 26,
+          "pool_units": 379
+        },
+        {
+          "object_index": 9,
+          "kind": "obj",
+          "native_object_key": "41D008E2",
+          "decoded_offset": 87240,
+          "length": 2398,
+          "record_count": 45,
+          "pool_units": 555
+        },
+        {
+          "object_index": 10,
+          "kind": "obj",
+          "native_object_key": "41D008EA",
+          "decoded_offset": 89638,
+          "length": 1710,
+          "record_count": 34,
+          "pool_units": 365
+        },
+        {
+          "object_index": 11,
+          "kind": "obj",
+          "native_object_key": "41D008F2",
+          "decoded_offset": 91348,
+          "length": 28,
+          "record_count": 0,
+          "pool_units": 0
+        },
+        {
+          "object_index": 12,
+          "kind": "obj",
+          "native_object_key": "41D008FA",
+          "decoded_offset": 91376,
+          "length": 574,
+          "record_count": 7,
+          "pool_units": 175
+        },
+        {
+          "object_index": 13,
+          "kind": "obj",
+          "native_object_key": "41D00902",
+          "decoded_offset": 91950,
+          "length": 1286,
+          "record_count": 28,
+          "pool_units": 237
+        },
+        {
+          "object_index": 14,
+          "kind": "obj",
+          "native_object_key": "41D0090A",
+          "decoded_offset": 93236,
+          "length": 730,
+          "record_count": 16,
+          "pool_units": 127
+        },
+        {
+          "object_index": 15,
+          "kind": "obj",
+          "native_object_key": "41D00912",
+          "decoded_offset": 93966,
+          "length": 82,
+          "record_count": 1,
+          "pool_units": 13
+        },
+        {
+          "object_index": 16,
+          "kind": "obj",
+          "native_object_key": "41D0091A",
+          "decoded_offset": 94048,
+          "length": 2132,
+          "record_count": 32,
+          "pool_units": 604
+        },
+        {
+          "object_index": 17,
+          "kind": "obj",
+          "native_object_key": "41D00922",
+          "decoded_offset": 96180,
+          "length": 1120,
+          "record_count": 15,
+          "pool_units": 336
+        },
+        {
+          "object_index": 18,
+          "kind": "obj",
+          "native_object_key": "41D0092A",
+          "decoded_offset": 97300,
+          "length": 1928,
+          "record_count": 33,
+          "pool_units": 488
+        },
+        {
+          "object_index": 19,
+          "kind": "obj",
+          "native_object_key": "41D00932",
+          "decoded_offset": 99228,
+          "length": 28,
+          "record_count": 0,
+          "pool_units": 0
+        },
+        {
+          "object_index": 20,
+          "kind": "obj",
+          "native_object_key": "41D0093A",
+          "decoded_offset": 99256,
+          "length": 1312,
+          "record_count": 18,
+          "pool_units": 390
+        },
+        {
+          "object_index": 21,
+          "kind": "obj",
+          "native_object_key": "41D0094A",
+          "decoded_offset": 100568,
+          "length": 788,
+          "record_count": 11,
+          "pool_units": 226
+        },
+        {
+          "object_index": 22,
+          "kind": "obj",
+          "native_object_key": "41D00952",
+          "decoded_offset": 101356,
+          "length": 1540,
+          "record_count": 17,
+          "pool_units": 518
+        },
+        {
+          "object_index": 23,
+          "kind": "obj",
+          "native_object_key": "41D0095A",
+          "decoded_offset": 102896,
+          "length": 2332,
+          "record_count": 45,
+          "pool_units": 522
+        },
+        {
+          "object_index": 24,
+          "kind": "obj",
+          "native_object_key": "41D00962",
+          "decoded_offset": 105228,
+          "length": 3308,
+          "record_count": 53,
+          "pool_units": 898
+        },
+        {
+          "object_index": 25,
+          "kind": "obj",
+          "native_object_key": "41D0096A",
+          "decoded_offset": 108536,
+          "length": 3232,
+          "record_count": 59,
+          "pool_units": 776
+        },
+        {
+          "object_index": 26,
+          "kind": "obj",
+          "native_object_key": "41D00972",
+          "decoded_offset": 111768,
+          "length": 3150,
+          "record_count": 44,
+          "pool_units": 945
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    },
+    "28017c81.bin": {
+      "member": "28017c81.bin",
+      "family": "28017c7e",
+      "locale": "ES",
+      "current_slot": 115632,
+      "current_offset": 760251136,
+      "current_decoded_sha": "8a3cae2d033473ea72b86d5d0bc56bb91ff17f54d886b1f8f0bf702377b83a0a",
+      "current_decoded_size": 115536,
+      "current_native_header_hex": "5c98000050c301000000000004000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "selected_object_index": 1,
+      "selected_rows": 73,
+      "objects": [
+        {
+          "object_index": 0,
+          "kind": "root",
+          "native_object_key": "41D00142",
+          "decoded_offset": 0,
+          "length": 45676,
+          "record_count": 25,
+          "pool_units": 22472
+        },
+        {
+          "object_index": 1,
+          "kind": "obj",
+          "native_object_key": "FB800011",
+          "decoded_offset": 45676,
+          "length": 4458,
+          "record_count": 73,
+          "pool_units": 1193,
+          "header_hex": "efbeafde110080fb5e110000a21300000400000049000000",
+          "pool_offset": 47748,
+          "native_object_sha": "820fe69259690dc3bb366a621e41df6645aa718d3d8b590fe5b522012621f6b0"
+        },
+        {
+          "object_index": 2,
+          "kind": "obj",
+          "native_object_key": "41D0013B",
+          "decoded_offset": 50134,
+          "length": 1626,
+          "record_count": 25,
+          "pool_units": 449
+        },
+        {
+          "object_index": 3,
+          "kind": "obj",
+          "native_object_key": "41D00C00",
+          "decoded_offset": 51760,
+          "length": 26024,
+          "record_count": 25,
+          "pool_units": 12648
+        },
+        {
+          "object_index": 4,
+          "kind": "obj",
+          "native_object_key": "41D008D3",
+          "decoded_offset": 77784,
+          "length": 1216,
+          "record_count": 16,
+          "pool_units": 370
+        },
+        {
+          "object_index": 5,
+          "kind": "obj",
+          "native_object_key": "41D008BB",
+          "decoded_offset": 79000,
+          "length": 1762,
+          "record_count": 26,
+          "pool_units": 503
+        },
+        {
+          "object_index": 6,
+          "kind": "obj",
+          "native_object_key": "41D008C3",
+          "decoded_offset": 80762,
+          "length": 758,
+          "record_count": 12,
+          "pool_units": 197
+        },
+        {
+          "object_index": 7,
+          "kind": "obj",
+          "native_object_key": "41D008CB",
+          "decoded_offset": 81520,
+          "length": 4474,
+          "record_count": 59,
+          "pool_units": 1397
+        },
+        {
+          "object_index": 8,
+          "kind": "obj",
+          "native_object_key": "41D008DB",
+          "decoded_offset": 85994,
+          "length": 1550,
+          "record_count": 26,
+          "pool_units": 397
+        },
+        {
+          "object_index": 9,
+          "kind": "obj",
+          "native_object_key": "41D008E3",
+          "decoded_offset": 87544,
+          "length": 2500,
+          "record_count": 45,
+          "pool_units": 606
+        },
+        {
+          "object_index": 10,
+          "kind": "obj",
+          "native_object_key": "41D008EB",
+          "decoded_offset": 90044,
+          "length": 1720,
+          "record_count": 34,
+          "pool_units": 370
+        },
+        {
+          "object_index": 11,
+          "kind": "obj",
+          "native_object_key": "41D008F3",
+          "decoded_offset": 91764,
+          "length": 28,
+          "record_count": 0,
+          "pool_units": 0
+        },
+        {
+          "object_index": 12,
+          "kind": "obj",
+          "native_object_key": "41D008FB",
+          "decoded_offset": 91792,
+          "length": 582,
+          "record_count": 7,
+          "pool_units": 179
+        },
+        {
+          "object_index": 13,
+          "kind": "obj",
+          "native_object_key": "41D00903",
+          "decoded_offset": 92374,
+          "length": 1302,
+          "record_count": 28,
+          "pool_units": 245
+        },
+        {
+          "object_index": 14,
+          "kind": "obj",
+          "native_object_key": "41D0090B",
+          "decoded_offset": 93676,
+          "length": 726,
+          "record_count": 16,
+          "pool_units": 125
+        },
+        {
+          "object_index": 15,
+          "kind": "obj",
+          "native_object_key": "41D00913",
+          "decoded_offset": 94402,
+          "length": 86,
+          "record_count": 1,
+          "pool_units": 15
+        },
+        {
+          "object_index": 16,
+          "kind": "obj",
+          "native_object_key": "41D0091B",
+          "decoded_offset": 94488,
+          "length": 2162,
+          "record_count": 32,
+          "pool_units": 619
+        },
+        {
+          "object_index": 17,
+          "kind": "obj",
+          "native_object_key": "41D00923",
+          "decoded_offset": 96650,
+          "length": 1114,
+          "record_count": 15,
+          "pool_units": 333
+        },
+        {
+          "object_index": 18,
+          "kind": "obj",
+          "native_object_key": "41D0092B",
+          "decoded_offset": 97764,
+          "length": 1986,
+          "record_count": 33,
+          "pool_units": 517
+        },
+        {
+          "object_index": 19,
+          "kind": "obj",
+          "native_object_key": "41D00933",
+          "decoded_offset": 99750,
+          "length": 28,
+          "record_count": 0,
+          "pool_units": 0
+        },
+        {
+          "object_index": 20,
+          "kind": "obj",
+          "native_object_key": "41D0093B",
+          "decoded_offset": 99778,
+          "length": 1276,
+          "record_count": 18,
+          "pool_units": 372
+        },
+        {
+          "object_index": 21,
+          "kind": "obj",
+          "native_object_key": "41D0094B",
+          "decoded_offset": 101054,
+          "length": 766,
+          "record_count": 11,
+          "pool_units": 215
+        },
+        {
+          "object_index": 22,
+          "kind": "obj",
+          "native_object_key": "41D00953",
+          "decoded_offset": 101820,
+          "length": 1532,
+          "record_count": 17,
+          "pool_units": 514
+        },
+        {
+          "object_index": 23,
+          "kind": "obj",
+          "native_object_key": "41D0095B",
+          "decoded_offset": 103352,
+          "length": 2344,
+          "record_count": 45,
+          "pool_units": 528
+        },
+        {
+          "object_index": 24,
+          "kind": "obj",
+          "native_object_key": "41D00963",
+          "decoded_offset": 105696,
+          "length": 3324,
+          "record_count": 53,
+          "pool_units": 906
+        },
+        {
+          "object_index": 25,
+          "kind": "obj",
+          "native_object_key": "41D0096B",
+          "decoded_offset": 109020,
+          "length": 3290,
+          "record_count": 59,
+          "pool_units": 805
+        },
+        {
+          "object_index": 26,
+          "kind": "obj",
+          "native_object_key": "41D00973",
+          "decoded_offset": 112310,
+          "length": 3226,
+          "record_count": 44,
+          "pool_units": 983
+        }
+      ],
+      "source_provenance": "historical_unchanged_audit_current_member_raw"
+    }
+  },
+  "excluded_family": "28017c74 song/album/video metadata not accessed",
+  "current_BF_header_sha": "0610bb4452603f0da0fa420244792fa9b7aa4ebb817c93a398ee4c5b3632d573",
+  "language_witness": {
+    "09319BA3": {
+      "EN_CANONICAL_SOURCE": "Back",
+      "FR": "Retour",
+      "DE": "Zurück",
+      "IT": "Indietro",
+      "ES": "Atrás"
+    }
+  },
+  "stats": {
+    "ordinary_UI_keys_physical_per_language": 382,
+    "selected_members": 30,
+    "ordinary_UI_physical_records": 1910,
+    "historical_source_non_EN_records": 1528,
+    "canonical_EN_records": 382,
+    "current_marker_occurrences": 839,
+    "excluded_canonical_rows": 2278
+  }
+}

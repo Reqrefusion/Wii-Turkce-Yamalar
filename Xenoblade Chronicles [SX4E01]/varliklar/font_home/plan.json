@@ -1,0 +1,2830 @@
+{
+  "rfna": {
+    "09d5bdee44dc3a01819c6945cd38ae114e882c9a596d34ccaef6dba4b573dd53:286": {
+      "file": "rfna_000.png",
+      "source_sha256": "09d5bdee44dc3a01819c6945cd38ae114e882c9a596d34ccaef6dba4b573dd53",
+      "size": [
+        20,
+        24
+      ],
+      "mask_sha256": "de68e999c8772a976e33153e10ad298b522b67d329b7e1c5c8e5bc0c47b3949d",
+      "font": 0,
+      "codepoint": 286,
+      "gid": 177,
+      "cell": [
+        11,
+        1,
+        101
+      ],
+      "geometry": [
+        20,
+        24,
+        2,
+        64,
+        128
+      ],
+      "metric": [
+        1,
+        13,
+        16
+      ],
+      "donor": 71,
+      "donor_gid": 121,
+      "donor_metric": [
+        1,
+        13,
+        16
+      ],
+      "donor_mask_sha256": "87a25efe103afff249505bbe17303b4f0a78bf4fedd703c96a80464acf4ddb0c",
+      "source_sheet_sha256": "12f6789e77591132bca5e3d6ecf3f714680672741f6c80d236e4120a5aa0f449",
+      "huff_tree_sha256": "d66d8bcda4a82add9fe3d4dd80efae1b34c3ce61a1ad8bf770af2e6ca552e3f5",
+      "final_mask_sha256": "de68e999c8772a976e33153e10ad298b522b67d329b7e1c5c8e5bc0c47b3949d",
+      "native_sheet_format": 2,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "09d5bdee44dc3a01819c6945cd38ae114e882c9a596d34ccaef6dba4b573dd53:287": {
+      "file": "rfna_001.png",
+      "source_sha256": "09d5bdee44dc3a01819c6945cd38ae114e882c9a596d34ccaef6dba4b573dd53",
+      "size": [
+        20,
+        24
+      ],
+      "mask_sha256": "b83f3850b7c0b2ad42d853be4b9a1f2fbb0c8ae405a9397e978bdf8231f2fea0",
+      "font": 0,
+      "codepoint": 287,
+      "gid": 178,
+      "cell": [
+        11,
+        22,
+        101
+      ],
+      "geometry": [
+        20,
+        24,
+        2,
+        64,
+        128
+      ],
+      "metric": [
+        1,
+        9,
+        11
+      ],
+      "donor": 103,
+      "donor_gid": 153,
+      "donor_metric": [
+        1,
+        9,
+        11
+      ],
+      "donor_mask_sha256": "0a485f4079b67005e1e0528e5f5bed17a6d74f6f0e71f374ed150bdbdfff5bc7",
+      "source_sheet_sha256": "12f6789e77591132bca5e3d6ecf3f714680672741f6c80d236e4120a5aa0f449",
+      "huff_tree_sha256": "d66d8bcda4a82add9fe3d4dd80efae1b34c3ce61a1ad8bf770af2e6ca552e3f5",
+      "final_mask_sha256": "b83f3850b7c0b2ad42d853be4b9a1f2fbb0c8ae405a9397e978bdf8231f2fea0",
+      "native_sheet_format": 2,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "09d5bdee44dc3a01819c6945cd38ae114e882c9a596d34ccaef6dba4b573dd53:304": {
+      "file": "rfna_002.png",
+      "source_sha256": "09d5bdee44dc3a01819c6945cd38ae114e882c9a596d34ccaef6dba4b573dd53",
+      "size": [
+        20,
+        24
+      ],
+      "mask_sha256": "27d377e81c9123f4e1b3316bdc44a248a8ad2c8ba30242ed95788e6a6080ed27",
+      "font": 0,
+      "codepoint": 304,
+      "gid": 179,
+      "cell": [
+        11,
+        43,
+        101
+      ],
+      "geometry": [
+        20,
+        24,
+        2,
+        64,
+        128
+      ],
+      "metric": [
+        1,
+        2,
+        6
+      ],
+      "donor": 73,
+      "donor_gid": 123,
+      "donor_metric": [
+        1,
+        2,
+        6
+      ],
+      "donor_mask_sha256": "61f39e5c166e9ed9e0a348924de74dbf138948fa8b32895d5a63f08a322efdd2",
+      "source_sheet_sha256": "12f6789e77591132bca5e3d6ecf3f714680672741f6c80d236e4120a5aa0f449",
+      "huff_tree_sha256": "d66d8bcda4a82add9fe3d4dd80efae1b34c3ce61a1ad8bf770af2e6ca552e3f5",
+      "final_mask_sha256": "27d377e81c9123f4e1b3316bdc44a248a8ad2c8ba30242ed95788e6a6080ed27",
+      "native_sheet_format": 2,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "09d5bdee44dc3a01819c6945cd38ae114e882c9a596d34ccaef6dba4b573dd53:305": {
+      "file": "rfna_003.png",
+      "source_sha256": "09d5bdee44dc3a01819c6945cd38ae114e882c9a596d34ccaef6dba4b573dd53",
+      "size": [
+        20,
+        24
+      ],
+      "mask_sha256": "9780de71bd3a93afd9792e4514b40e88aa9871fe94feb22934b02c9787933d29",
+      "font": 0,
+      "codepoint": 305,
+      "gid": 193,
+      "cell": [
+        12,
+        22,
+        101
+      ],
+      "geometry": [
+        20,
+        24,
+        2,
+        64,
+        128
+      ],
+      "metric": [
+        1,
+        2,
+        5
+      ],
+      "donor": 105,
+      "donor_gid": 155,
+      "donor_metric": [
+        1,
+        2,
+        5
+      ],
+      "donor_mask_sha256": "85a81e21960d8ff68b7ce544a0995ce4522c62f84152546f78a5134be1e0d52d",
+      "source_sheet_sha256": "d8feec538f87b9471dbc7f2bacd667ec616dec82b3d58ad176b91b8c0c295afe",
+      "huff_tree_sha256": "ab0f9e8e6ded19137708ad2078137341cdc82d07937d41c1c5067946881cca07",
+      "final_mask_sha256": "9780de71bd3a93afd9792e4514b40e88aa9871fe94feb22934b02c9787933d29",
+      "native_sheet_format": 2,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "09d5bdee44dc3a01819c6945cd38ae114e882c9a596d34ccaef6dba4b573dd53:350": {
+      "file": "rfna_004.png",
+      "source_sha256": "09d5bdee44dc3a01819c6945cd38ae114e882c9a596d34ccaef6dba4b573dd53",
+      "size": [
+        20,
+        24
+      ],
+      "mask_sha256": "a2f49afc12b52c4bbb2de82775428be237359acd738e440d3ca7fb130fea6a04",
+      "font": 0,
+      "codepoint": 350,
+      "gid": 194,
+      "cell": [
+        12,
+        43,
+        101
+      ],
+      "geometry": [
+        20,
+        24,
+        2,
+        64,
+        128
+      ],
+      "metric": [
+        1,
+        12,
+        14
+      ],
+      "donor": 83,
+      "donor_gid": 133,
+      "donor_metric": [
+        1,
+        12,
+        14
+      ],
+      "donor_mask_sha256": "804ab0e81b3280b02455daa73f64a2681c42adfd46584ab1cb0290520f02d031",
+      "source_sheet_sha256": "d8feec538f87b9471dbc7f2bacd667ec616dec82b3d58ad176b91b8c0c295afe",
+      "huff_tree_sha256": "ab0f9e8e6ded19137708ad2078137341cdc82d07937d41c1c5067946881cca07",
+      "final_mask_sha256": "a2f49afc12b52c4bbb2de82775428be237359acd738e440d3ca7fb130fea6a04",
+      "native_sheet_format": 2,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "09d5bdee44dc3a01819c6945cd38ae114e882c9a596d34ccaef6dba4b573dd53:351": {
+      "file": "rfna_005.png",
+      "source_sha256": "09d5bdee44dc3a01819c6945cd38ae114e882c9a596d34ccaef6dba4b573dd53",
+      "size": [
+        20,
+        24
+      ],
+      "mask_sha256": "9afaa0b4ca75c4698edb3255d150531f55471a2fc91812632f182d050a4b4a0f",
+      "font": 0,
+      "codepoint": 351,
+      "gid": 207,
+      "cell": [
+        13,
+        1,
+        101
+      ],
+      "geometry": [
+        20,
+        24,
+        2,
+        64,
+        128
+      ],
+      "metric": [
+        0,
+        9,
+        10
+      ],
+      "donor": 115,
+      "donor_gid": 165,
+      "donor_metric": [
+        0,
+        9,
+        10
+      ],
+      "donor_mask_sha256": "6889c10cfc76a944f3dd5b3fabab30e598d9d981185a25a44b5c8e7c009ab868",
+      "source_sheet_sha256": "6b6b00e52e0a11394a546bd37c22aa1d767577294af8997e267f8432afe35033",
+      "huff_tree_sha256": "46ea64701fc67e77a3cc5895b011e202a2535fe5affc391fea30b0146bf43549",
+      "final_mask_sha256": "9afaa0b4ca75c4698edb3255d150531f55471a2fc91812632f182d050a4b4a0f",
+      "native_sheet_format": 2,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "dd751c5e3600c1ff321ce078333f34584660eaafe404abeeea0ab79e78940bf6:286": {
+      "file": "rfna_006.png",
+      "source_sha256": "dd751c5e3600c1ff321ce078333f34584660eaafe404abeeea0ab79e78940bf6",
+      "size": [
+        18,
+        21
+      ],
+      "mask_sha256": "d7fd6f1175c8e8c2bb24eb5fd4fcdf915c8a648c842ca6f5ecc24323bba31a66",
+      "font": 1,
+      "codepoint": 286,
+      "gid": 125,
+      "cell": [
+        3,
+        39,
+        177
+      ],
+      "geometry": [
+        18,
+        21,
+        2,
+        64,
+        256
+      ],
+      "metric": [
+        1,
+        12,
+        14
+      ],
+      "donor": 71,
+      "donor_gid": 170,
+      "donor_metric": [
+        1,
+        12,
+        14
+      ],
+      "donor_mask_sha256": "7d2ed0c80dd0c58d05733c1f4ed45ccf6b139ade1994a80d9609246c4a0e41e2",
+      "source_sheet_sha256": "9bfbdcd99a026e00d6e78f9031c772ecefee300d98ccf7cb959496c8ba490f57",
+      "huff_tree_sha256": "f0753f87a45a92c73ff91f35063b1686251ed65f78105c99fde8c6e17a9f2c9c",
+      "final_mask_sha256": "d7fd6f1175c8e8c2bb24eb5fd4fcdf915c8a648c842ca6f5ecc24323bba31a66",
+      "native_sheet_format": 2,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "dd751c5e3600c1ff321ce078333f34584660eaafe404abeeea0ab79e78940bf6:287": {
+      "file": "rfna_007.png",
+      "source_sha256": "dd751c5e3600c1ff321ce078333f34584660eaafe404abeeea0ab79e78940bf6",
+      "size": [
+        18,
+        21
+      ],
+      "mask_sha256": "5c7368d50420e7f805a3b1d75eb6580766fc307bcb55f8a020cf5993bb068500",
+      "font": 1,
+      "codepoint": 287,
+      "gid": 126,
+      "cell": [
+        3,
+        1,
+        199
+      ],
+      "geometry": [
+        18,
+        21,
+        2,
+        64,
+        256
+      ],
+      "metric": [
+        1,
+        8,
+        10
+      ],
+      "donor": 103,
+      "donor_gid": 202,
+      "donor_metric": [
+        1,
+        8,
+        10
+      ],
+      "donor_mask_sha256": "c1f79627e04eb24bd7363df348f35d305e9c6bfc6f16b4aeb7607a84c24eff90",
+      "source_sheet_sha256": "9bfbdcd99a026e00d6e78f9031c772ecefee300d98ccf7cb959496c8ba490f57",
+      "huff_tree_sha256": "f0753f87a45a92c73ff91f35063b1686251ed65f78105c99fde8c6e17a9f2c9c",
+      "final_mask_sha256": "5c7368d50420e7f805a3b1d75eb6580766fc307bcb55f8a020cf5993bb068500",
+      "native_sheet_format": 2,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "dd751c5e3600c1ff321ce078333f34584660eaafe404abeeea0ab79e78940bf6:304": {
+      "file": "rfna_008.png",
+      "source_sha256": "dd751c5e3600c1ff321ce078333f34584660eaafe404abeeea0ab79e78940bf6",
+      "size": [
+        18,
+        21
+      ],
+      "mask_sha256": "4ef1cc2c63bf9418ce8523b14cf744c746099c131b98a89cd5b5665bd6493f67",
+      "font": 1,
+      "codepoint": 304,
+      "gid": 127,
+      "cell": [
+        3,
+        20,
+        199
+      ],
+      "geometry": [
+        18,
+        21,
+        2,
+        64,
+        256
+      ],
+      "metric": [
+        1,
+        2,
+        5
+      ],
+      "donor": 73,
+      "donor_gid": 172,
+      "donor_metric": [
+        1,
+        2,
+        5
+      ],
+      "donor_mask_sha256": "1c05aa9e5ad118e60b2accd9fe5fe64aa989290205038c5d5b3a655c395421ac",
+      "source_sheet_sha256": "9bfbdcd99a026e00d6e78f9031c772ecefee300d98ccf7cb959496c8ba490f57",
+      "huff_tree_sha256": "f0753f87a45a92c73ff91f35063b1686251ed65f78105c99fde8c6e17a9f2c9c",
+      "final_mask_sha256": "4ef1cc2c63bf9418ce8523b14cf744c746099c131b98a89cd5b5665bd6493f67",
+      "native_sheet_format": 2,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "dd751c5e3600c1ff321ce078333f34584660eaafe404abeeea0ab79e78940bf6:305": {
+      "file": "rfna_009.png",
+      "source_sha256": "dd751c5e3600c1ff321ce078333f34584660eaafe404abeeea0ab79e78940bf6",
+      "size": [
+        18,
+        21
+      ],
+      "mask_sha256": "c91b54a677347d76b1d0f4e848527867fe4893a0f8e680318a86fcd80729106c",
+      "font": 1,
+      "codepoint": 305,
+      "gid": 128,
+      "cell": [
+        3,
+        39,
+        199
+      ],
+      "geometry": [
+        18,
+        21,
+        2,
+        64,
+        256
+      ],
+      "metric": [
+        1,
+        2,
+        4
+      ],
+      "donor": 105,
+      "donor_gid": 204,
+      "donor_metric": [
+        1,
+        2,
+        4
+      ],
+      "donor_mask_sha256": "6721a907f1f0b6661401dc51fe94c26968fa02f79234ce6bf2dec95d0fcd22c0",
+      "source_sheet_sha256": "9bfbdcd99a026e00d6e78f9031c772ecefee300d98ccf7cb959496c8ba490f57",
+      "huff_tree_sha256": "f0753f87a45a92c73ff91f35063b1686251ed65f78105c99fde8c6e17a9f2c9c",
+      "final_mask_sha256": "c91b54a677347d76b1d0f4e848527867fe4893a0f8e680318a86fcd80729106c",
+      "native_sheet_format": 2,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "dd751c5e3600c1ff321ce078333f34584660eaafe404abeeea0ab79e78940bf6:350": {
+      "file": "rfna_010.png",
+      "source_sha256": "dd751c5e3600c1ff321ce078333f34584660eaafe404abeeea0ab79e78940bf6",
+      "size": [
+        18,
+        21
+      ],
+      "mask_sha256": "4930335ac374dbd4ca3ee027c20795189284fe237c67594517422ba658e2989a",
+      "font": 1,
+      "codepoint": 350,
+      "gid": 129,
+      "cell": [
+        3,
+        1,
+        221
+      ],
+      "geometry": [
+        18,
+        21,
+        2,
+        64,
+        256
+      ],
+      "metric": [
+        1,
+        11,
+        12
+      ],
+      "donor": 83,
+      "donor_gid": 182,
+      "donor_metric": [
+        1,
+        11,
+        12
+      ],
+      "donor_mask_sha256": "e1c2bc2b6d66c0b32d40f90179812509c44d9db931741adf8752beae484c38d1",
+      "source_sheet_sha256": "9bfbdcd99a026e00d6e78f9031c772ecefee300d98ccf7cb959496c8ba490f57",
+      "huff_tree_sha256": "f0753f87a45a92c73ff91f35063b1686251ed65f78105c99fde8c6e17a9f2c9c",
+      "final_mask_sha256": "4930335ac374dbd4ca3ee027c20795189284fe237c67594517422ba658e2989a",
+      "native_sheet_format": 2,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "dd751c5e3600c1ff321ce078333f34584660eaafe404abeeea0ab79e78940bf6:351": {
+      "file": "rfna_011.png",
+      "source_sha256": "dd751c5e3600c1ff321ce078333f34584660eaafe404abeeea0ab79e78940bf6",
+      "size": [
+        18,
+        21
+      ],
+      "mask_sha256": "f47975d7e69440e9ef4a65a8c12965b9994355e0e4f5c648f840238a3d7aeec6",
+      "font": 1,
+      "codepoint": 351,
+      "gid": 130,
+      "cell": [
+        3,
+        20,
+        221
+      ],
+      "geometry": [
+        18,
+        21,
+        2,
+        64,
+        256
+      ],
+      "metric": [
+        0,
+        8,
+        9
+      ],
+      "donor": 115,
+      "donor_gid": 214,
+      "donor_metric": [
+        0,
+        8,
+        9
+      ],
+      "donor_mask_sha256": "640b45f5dde4955b68e49583929448bd03d60f6a24023526092f220dfc844967",
+      "source_sheet_sha256": "9bfbdcd99a026e00d6e78f9031c772ecefee300d98ccf7cb959496c8ba490f57",
+      "huff_tree_sha256": "f0753f87a45a92c73ff91f35063b1686251ed65f78105c99fde8c6e17a9f2c9c",
+      "final_mask_sha256": "f47975d7e69440e9ef4a65a8c12965b9994355e0e4f5c648f840238a3d7aeec6",
+      "native_sheet_format": 2,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638:286": {
+      "file": "rfna_012.png",
+      "source_sha256": "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638",
+      "size": [
+        22,
+        22
+      ],
+      "mask_sha256": "6a4dbc0f36edc1f77df10cc12275e444cc280bcfcefea917e091df4fdf2c1ecc",
+      "font": 2,
+      "codepoint": 286,
+      "gid": 1409,
+      "cell": [
+        11,
+        24,
+        162
+      ],
+      "geometry": [
+        22,
+        22,
+        0,
+        256,
+        256
+      ],
+      "metric": [
+        1,
+        15,
+        17
+      ],
+      "donor": 71,
+      "donor_gid": 1491,
+      "donor_metric": [
+        1,
+        15,
+        17
+      ],
+      "donor_mask_sha256": "60042e0abbe50e78e07c3ac27e57af0c1a06504bcd1af0e5eec3bac8abc2bd0c",
+      "source_sheet_sha256": "5b888795f27ef583f5475dfb2bf1946e0a852bb3cfccaab1cd747dad686bc9af",
+      "huff_tree_sha256": "4c66514cea8a2c16f5e894ca3427181015822069c5d7f0f195a8beb84a81f4d6",
+      "final_mask_sha256": "6a4dbc0f36edc1f77df10cc12275e444cc280bcfcefea917e091df4fdf2c1ecc",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638:287": {
+      "file": "rfna_013.png",
+      "source_sha256": "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638",
+      "size": [
+        22,
+        22
+      ],
+      "mask_sha256": "34721419a4255aba3b90ec206c4d28c58770b5587537055b6a71f1cdb3a0abe7",
+      "font": 2,
+      "codepoint": 287,
+      "gid": 1410,
+      "cell": [
+        11,
+        47,
+        162
+      ],
+      "geometry": [
+        22,
+        22,
+        0,
+        256,
+        256
+      ],
+      "metric": [
+        0,
+        11,
+        11
+      ],
+      "donor": 103,
+      "donor_gid": 1523,
+      "donor_metric": [
+        0,
+        11,
+        11
+      ],
+      "donor_mask_sha256": "a550df04e7406abf9ab86b7d981b7a440f47fbedd6ce5e646edd28f870e659b7",
+      "source_sheet_sha256": "5b888795f27ef583f5475dfb2bf1946e0a852bb3cfccaab1cd747dad686bc9af",
+      "huff_tree_sha256": "4c66514cea8a2c16f5e894ca3427181015822069c5d7f0f195a8beb84a81f4d6",
+      "final_mask_sha256": "34721419a4255aba3b90ec206c4d28c58770b5587537055b6a71f1cdb3a0abe7",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638:304": {
+      "file": "rfna_014.png",
+      "source_sha256": "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638",
+      "size": [
+        22,
+        22
+      ],
+      "mask_sha256": "8a7a7bd51c5f2f9685d4ac3b7988febc02da85acb68aef551a85272cdcfdebba",
+      "font": 2,
+      "codepoint": 304,
+      "gid": 1411,
+      "cell": [
+        11,
+        70,
+        162
+      ],
+      "geometry": [
+        22,
+        22,
+        0,
+        256,
+        256
+      ],
+      "metric": [
+        1,
+        2,
+        4
+      ],
+      "donor": 73,
+      "donor_gid": 1493,
+      "donor_metric": [
+        1,
+        2,
+        4
+      ],
+      "donor_mask_sha256": "2eddba4c09c9f90e0cc41569b34bcc475ddc2281fc4adda68af1768c7bcee0b0",
+      "source_sheet_sha256": "5b888795f27ef583f5475dfb2bf1946e0a852bb3cfccaab1cd747dad686bc9af",
+      "huff_tree_sha256": "4c66514cea8a2c16f5e894ca3427181015822069c5d7f0f195a8beb84a81f4d6",
+      "final_mask_sha256": "8a7a7bd51c5f2f9685d4ac3b7988febc02da85acb68aef551a85272cdcfdebba",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638:305": {
+      "file": "rfna_015.png",
+      "source_sha256": "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638",
+      "size": [
+        22,
+        22
+      ],
+      "mask_sha256": "1f974ac1191272dbcec8a4bc1f2d2cd040e90c158f247b28de0a0852b98bf283",
+      "font": 2,
+      "codepoint": 305,
+      "gid": 1412,
+      "cell": [
+        11,
+        93,
+        162
+      ],
+      "geometry": [
+        22,
+        22,
+        0,
+        256,
+        256
+      ],
+      "metric": [
+        1,
+        3,
+        4
+      ],
+      "donor": 105,
+      "donor_gid": 1525,
+      "donor_metric": [
+        1,
+        3,
+        4
+      ],
+      "donor_mask_sha256": "f32d73bd90d12b394500f07ae159ba3f6ebf419f9a0b2277e5aefaa4844e2185",
+      "source_sheet_sha256": "5b888795f27ef583f5475dfb2bf1946e0a852bb3cfccaab1cd747dad686bc9af",
+      "huff_tree_sha256": "4c66514cea8a2c16f5e894ca3427181015822069c5d7f0f195a8beb84a81f4d6",
+      "final_mask_sha256": "1f974ac1191272dbcec8a4bc1f2d2cd040e90c158f247b28de0a0852b98bf283",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638:350": {
+      "file": "rfna_016.png",
+      "source_sha256": "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638",
+      "size": [
+        22,
+        22
+      ],
+      "mask_sha256": "a2bba323ea398c81435fd7f11f97305dc01955647b94499ef2d148df4968241e",
+      "font": 2,
+      "codepoint": 350,
+      "gid": 1413,
+      "cell": [
+        11,
+        116,
+        162
+      ],
+      "geometry": [
+        22,
+        22,
+        0,
+        256,
+        256
+      ],
+      "metric": [
+        0,
+        13,
+        13
+      ],
+      "donor": 83,
+      "donor_gid": 1503,
+      "donor_metric": [
+        0,
+        13,
+        13
+      ],
+      "donor_mask_sha256": "2fd1088d94397393a60d08aa26c847fce97c7e5a818a8f9ab2618a7ab7310d14",
+      "source_sheet_sha256": "5b888795f27ef583f5475dfb2bf1946e0a852bb3cfccaab1cd747dad686bc9af",
+      "huff_tree_sha256": "4c66514cea8a2c16f5e894ca3427181015822069c5d7f0f195a8beb84a81f4d6",
+      "final_mask_sha256": "a2bba323ea398c81435fd7f11f97305dc01955647b94499ef2d148df4968241e",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638:351": {
+      "file": "rfna_017.png",
+      "source_sha256": "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638",
+      "size": [
+        22,
+        22
+      ],
+      "mask_sha256": "33cf48271567f8c75f9020420d9dbe77f01d555184d8e31c08444e756afacb1e",
+      "font": 2,
+      "codepoint": 351,
+      "gid": 1414,
+      "cell": [
+        11,
+        139,
+        162
+      ],
+      "geometry": [
+        22,
+        22,
+        0,
+        256,
+        256
+      ],
+      "metric": [
+        0,
+        10,
+        10
+      ],
+      "donor": 115,
+      "donor_gid": 1535,
+      "donor_metric": [
+        0,
+        10,
+        10
+      ],
+      "donor_mask_sha256": "8fdfca4806dfd05d351f448ae1bdfdc55fb5370d54ba7803632abaf9b98d3983",
+      "source_sheet_sha256": "5b888795f27ef583f5475dfb2bf1946e0a852bb3cfccaab1cd747dad686bc9af",
+      "huff_tree_sha256": "4c66514cea8a2c16f5e894ca3427181015822069c5d7f0f195a8beb84a81f4d6",
+      "final_mask_sha256": "33cf48271567f8c75f9020420d9dbe77f01d555184d8e31c08444e756afacb1e",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638:199": {
+      "file": "rfna_018.png",
+      "source_sha256": "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638",
+      "size": [
+        22,
+        22
+      ],
+      "mask_sha256": "c56d0c55fd2ed4104dc999c1590eec2ddc252ce0f7790334c0dc9efe5e81225c",
+      "font": 2,
+      "codepoint": 199,
+      "gid": 1415,
+      "cell": [
+        11,
+        162,
+        162
+      ],
+      "geometry": [
+        22,
+        22,
+        0,
+        256,
+        256
+      ],
+      "metric": [
+        1,
+        12,
+        13
+      ],
+      "donor": 67,
+      "donor_gid": 1487,
+      "donor_metric": [
+        1,
+        12,
+        13
+      ],
+      "donor_mask_sha256": "430570eed8e3f6e09f04dedfa9747a325f8a1c65fb92b9c7c794071e6199b23d",
+      "source_sheet_sha256": "5b888795f27ef583f5475dfb2bf1946e0a852bb3cfccaab1cd747dad686bc9af",
+      "huff_tree_sha256": "4c66514cea8a2c16f5e894ca3427181015822069c5d7f0f195a8beb84a81f4d6",
+      "final_mask_sha256": "c56d0c55fd2ed4104dc999c1590eec2ddc252ce0f7790334c0dc9efe5e81225c",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638:231": {
+      "file": "rfna_019.png",
+      "source_sha256": "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638",
+      "size": [
+        22,
+        22
+      ],
+      "mask_sha256": "bb3944dbb0d84bd9331ae2c4bc671394c4b832d556c6e8433607b842223073b6",
+      "font": 2,
+      "codepoint": 231,
+      "gid": 1416,
+      "cell": [
+        11,
+        185,
+        162
+      ],
+      "geometry": [
+        22,
+        22,
+        0,
+        256,
+        256
+      ],
+      "metric": [
+        0,
+        11,
+        11
+      ],
+      "donor": 99,
+      "donor_gid": 1519,
+      "donor_metric": [
+        0,
+        11,
+        11
+      ],
+      "donor_mask_sha256": "0c064f379cb3c3404a8bd98275c6d38a0180001460017027cf3ab4f3dbfdb7e7",
+      "source_sheet_sha256": "5b888795f27ef583f5475dfb2bf1946e0a852bb3cfccaab1cd747dad686bc9af",
+      "huff_tree_sha256": "4c66514cea8a2c16f5e894ca3427181015822069c5d7f0f195a8beb84a81f4d6",
+      "final_mask_sha256": "bb3944dbb0d84bd9331ae2c4bc671394c4b832d556c6e8433607b842223073b6",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638:214": {
+      "file": "rfna_020.png",
+      "source_sha256": "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638",
+      "size": [
+        22,
+        22
+      ],
+      "mask_sha256": "8dd7ad83c3081462885066c4b47722abbefaa3d1dd83576a66ca8fb8b5b0e6f5",
+      "font": 2,
+      "codepoint": 214,
+      "gid": 1417,
+      "cell": [
+        11,
+        208,
+        162
+      ],
+      "geometry": [
+        22,
+        22,
+        0,
+        256,
+        256
+      ],
+      "metric": [
+        1,
+        14,
+        15
+      ],
+      "donor": 79,
+      "donor_gid": 1499,
+      "donor_metric": [
+        1,
+        14,
+        15
+      ],
+      "donor_mask_sha256": "d8c487bc4a7780bfee043d4e8e475a00c5f576791608ab90843fd11986fe4caf",
+      "source_sheet_sha256": "5b888795f27ef583f5475dfb2bf1946e0a852bb3cfccaab1cd747dad686bc9af",
+      "huff_tree_sha256": "4c66514cea8a2c16f5e894ca3427181015822069c5d7f0f195a8beb84a81f4d6",
+      "final_mask_sha256": "8dd7ad83c3081462885066c4b47722abbefaa3d1dd83576a66ca8fb8b5b0e6f5",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638:246": {
+      "file": "rfna_021.png",
+      "source_sha256": "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638",
+      "size": [
+        22,
+        22
+      ],
+      "mask_sha256": "132e7deb34a72a9684a5f786ce75687b18222e91a9811e56d6c42ae84b9338ea",
+      "font": 2,
+      "codepoint": 246,
+      "gid": 1418,
+      "cell": [
+        11,
+        231,
+        162
+      ],
+      "geometry": [
+        22,
+        22,
+        0,
+        256,
+        256
+      ],
+      "metric": [
+        0,
+        11,
+        11
+      ],
+      "donor": 111,
+      "donor_gid": 1531,
+      "donor_metric": [
+        0,
+        11,
+        11
+      ],
+      "donor_mask_sha256": "2f3354fab584073b85139a86b6369a340848d81c65c4b00a0d41151b9c6602b9",
+      "source_sheet_sha256": "5b888795f27ef583f5475dfb2bf1946e0a852bb3cfccaab1cd747dad686bc9af",
+      "huff_tree_sha256": "4c66514cea8a2c16f5e894ca3427181015822069c5d7f0f195a8beb84a81f4d6",
+      "final_mask_sha256": "132e7deb34a72a9684a5f786ce75687b18222e91a9811e56d6c42ae84b9338ea",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638:220": {
+      "file": "rfna_022.png",
+      "source_sha256": "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638",
+      "size": [
+        22,
+        22
+      ],
+      "mask_sha256": "19fa064abff1bd2a8754a21c0a25fd95c4687ce39b67f7990d8226af2d918e0b",
+      "font": 2,
+      "codepoint": 220,
+      "gid": 1419,
+      "cell": [
+        11,
+        1,
+        185
+      ],
+      "geometry": [
+        22,
+        22,
+        0,
+        256,
+        256
+      ],
+      "metric": [
+        1,
+        12,
+        13
+      ],
+      "donor": 85,
+      "donor_gid": 1505,
+      "donor_metric": [
+        1,
+        12,
+        13
+      ],
+      "donor_mask_sha256": "ef3adb71d0fd2023d766220dbd9d61e6a92b320453d5131d287e93aa38f3f907",
+      "source_sheet_sha256": "5b888795f27ef583f5475dfb2bf1946e0a852bb3cfccaab1cd747dad686bc9af",
+      "huff_tree_sha256": "4c66514cea8a2c16f5e894ca3427181015822069c5d7f0f195a8beb84a81f4d6",
+      "final_mask_sha256": "19fa064abff1bd2a8754a21c0a25fd95c4687ce39b67f7990d8226af2d918e0b",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638:252": {
+      "file": "rfna_023.png",
+      "source_sha256": "4db80f2b5d11807019d5a1abd9a3e6036cc5603366b4b84e59f0b4a84edea638",
+      "size": [
+        22,
+        22
+      ],
+      "mask_sha256": "ffbcdf7f06543dd833c30cefb0d7eca3ccfa24ffab709bf18e0ebe074eeb0bab",
+      "font": 2,
+      "codepoint": 252,
+      "gid": 1420,
+      "cell": [
+        11,
+        24,
+        185
+      ],
+      "geometry": [
+        22,
+        22,
+        0,
+        256,
+        256
+      ],
+      "metric": [
+        1,
+        11,
+        12
+      ],
+      "donor": 117,
+      "donor_gid": 1537,
+      "donor_metric": [
+        1,
+        11,
+        12
+      ],
+      "donor_mask_sha256": "54533f2ac7856be08d577e2de6be4bdd3b01509009a002b7f98dad1a581b120e",
+      "source_sheet_sha256": "5b888795f27ef583f5475dfb2bf1946e0a852bb3cfccaab1cd747dad686bc9af",
+      "huff_tree_sha256": "4c66514cea8a2c16f5e894ca3427181015822069c5d7f0f195a8beb84a81f4d6",
+      "final_mask_sha256": "ffbcdf7f06543dd833c30cefb0d7eca3ccfa24ffab709bf18e0ebe074eeb0bab",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "af13abda7655ecdd48927fed7c2e60d8cfd6157c941d84bf6d34f5780f3ca5b7:286": {
+      "file": "rfna_024.png",
+      "source_sha256": "af13abda7655ecdd48927fed7c2e60d8cfd6157c941d84bf6d34f5780f3ca5b7",
+      "size": [
+        20,
+        24
+      ],
+      "mask_sha256": "de68e999c8772a976e33153e10ad298b522b67d329b7e1c5c8e5bc0c47b3949d",
+      "font": 3,
+      "codepoint": 286,
+      "gid": 177,
+      "cell": [
+        11,
+        1,
+        101
+      ],
+      "geometry": [
+        20,
+        24,
+        0,
+        64,
+        128
+      ],
+      "metric": [
+        0,
+        13,
+        13
+      ],
+      "donor": 71,
+      "donor_gid": 121,
+      "donor_metric": [
+        0,
+        13,
+        13
+      ],
+      "donor_mask_sha256": "87a25efe103afff249505bbe17303b4f0a78bf4fedd703c96a80464acf4ddb0c",
+      "source_sheet_sha256": "0529556bbc7fa6ff3d749463f6590a938a78869a85da42d18fe5cdfd8f525352",
+      "huff_tree_sha256": "52feacea8ba2d2bd80de240cf14ea674b01715916d7ae79db3e0f370513573cd",
+      "final_mask_sha256": "2df809d0aa9a568f9be67f71b3513aff6a0379ff70038da099abc5a97c8a2db0",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "af13abda7655ecdd48927fed7c2e60d8cfd6157c941d84bf6d34f5780f3ca5b7:287": {
+      "file": "rfna_025.png",
+      "source_sha256": "af13abda7655ecdd48927fed7c2e60d8cfd6157c941d84bf6d34f5780f3ca5b7",
+      "size": [
+        20,
+        24
+      ],
+      "mask_sha256": "b83f3850b7c0b2ad42d853be4b9a1f2fbb0c8ae405a9397e978bdf8231f2fea0",
+      "font": 3,
+      "codepoint": 287,
+      "gid": 178,
+      "cell": [
+        11,
+        22,
+        101
+      ],
+      "geometry": [
+        20,
+        24,
+        0,
+        64,
+        128
+      ],
+      "metric": [
+        0,
+        9,
+        9
+      ],
+      "donor": 103,
+      "donor_gid": 153,
+      "donor_metric": [
+        0,
+        9,
+        9
+      ],
+      "donor_mask_sha256": "0a485f4079b67005e1e0528e5f5bed17a6d74f6f0e71f374ed150bdbdfff5bc7",
+      "source_sheet_sha256": "0529556bbc7fa6ff3d749463f6590a938a78869a85da42d18fe5cdfd8f525352",
+      "huff_tree_sha256": "52feacea8ba2d2bd80de240cf14ea674b01715916d7ae79db3e0f370513573cd",
+      "final_mask_sha256": "fd5bb7a736140f36d3d4adaa2a27002929414bf6822d36d7f302205b8e8643e5",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "af13abda7655ecdd48927fed7c2e60d8cfd6157c941d84bf6d34f5780f3ca5b7:304": {
+      "file": "rfna_026.png",
+      "source_sha256": "af13abda7655ecdd48927fed7c2e60d8cfd6157c941d84bf6d34f5780f3ca5b7",
+      "size": [
+        20,
+        24
+      ],
+      "mask_sha256": "27d377e81c9123f4e1b3316bdc44a248a8ad2c8ba30242ed95788e6a6080ed27",
+      "font": 3,
+      "codepoint": 304,
+      "gid": 179,
+      "cell": [
+        11,
+        43,
+        101
+      ],
+      "geometry": [
+        20,
+        24,
+        0,
+        64,
+        128
+      ],
+      "metric": [
+        0,
+        2,
+        2
+      ],
+      "donor": 73,
+      "donor_gid": 123,
+      "donor_metric": [
+        0,
+        2,
+        2
+      ],
+      "donor_mask_sha256": "61f39e5c166e9ed9e0a348924de74dbf138948fa8b32895d5a63f08a322efdd2",
+      "source_sheet_sha256": "0529556bbc7fa6ff3d749463f6590a938a78869a85da42d18fe5cdfd8f525352",
+      "huff_tree_sha256": "52feacea8ba2d2bd80de240cf14ea674b01715916d7ae79db3e0f370513573cd",
+      "final_mask_sha256": "27d377e81c9123f4e1b3316bdc44a248a8ad2c8ba30242ed95788e6a6080ed27",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "af13abda7655ecdd48927fed7c2e60d8cfd6157c941d84bf6d34f5780f3ca5b7:305": {
+      "file": "rfna_027.png",
+      "source_sha256": "af13abda7655ecdd48927fed7c2e60d8cfd6157c941d84bf6d34f5780f3ca5b7",
+      "size": [
+        20,
+        24
+      ],
+      "mask_sha256": "9780de71bd3a93afd9792e4514b40e88aa9871fe94feb22934b02c9787933d29",
+      "font": 3,
+      "codepoint": 305,
+      "gid": 193,
+      "cell": [
+        12,
+        22,
+        101
+      ],
+      "geometry": [
+        20,
+        24,
+        0,
+        64,
+        128
+      ],
+      "metric": [
+        0,
+        2,
+        2
+      ],
+      "donor": 105,
+      "donor_gid": 155,
+      "donor_metric": [
+        0,
+        2,
+        2
+      ],
+      "donor_mask_sha256": "85a81e21960d8ff68b7ce544a0995ce4522c62f84152546f78a5134be1e0d52d",
+      "source_sheet_sha256": "a4b22bf860ba9d4a5ba371c65b60174f3a39da57acc8c20183a09e7210bb6f4d",
+      "huff_tree_sha256": "bccf4aa21577e79267d88ced86f7737f0793a8126600a88d8527da5a7e6afef4",
+      "final_mask_sha256": "7f024aab9f88042814294da9253ba7f29ab000e5ae1e2b0b5cb8091dbd97944d",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "af13abda7655ecdd48927fed7c2e60d8cfd6157c941d84bf6d34f5780f3ca5b7:350": {
+      "file": "rfna_028.png",
+      "source_sha256": "af13abda7655ecdd48927fed7c2e60d8cfd6157c941d84bf6d34f5780f3ca5b7",
+      "size": [
+        20,
+        24
+      ],
+      "mask_sha256": "a2f49afc12b52c4bbb2de82775428be237359acd738e440d3ca7fb130fea6a04",
+      "font": 3,
+      "codepoint": 350,
+      "gid": 194,
+      "cell": [
+        12,
+        43,
+        101
+      ],
+      "geometry": [
+        20,
+        24,
+        0,
+        64,
+        128
+      ],
+      "metric": [
+        0,
+        12,
+        12
+      ],
+      "donor": 83,
+      "donor_gid": 133,
+      "donor_metric": [
+        0,
+        12,
+        12
+      ],
+      "donor_mask_sha256": "804ab0e81b3280b02455daa73f64a2681c42adfd46584ab1cb0290520f02d031",
+      "source_sheet_sha256": "a4b22bf860ba9d4a5ba371c65b60174f3a39da57acc8c20183a09e7210bb6f4d",
+      "huff_tree_sha256": "bccf4aa21577e79267d88ced86f7737f0793a8126600a88d8527da5a7e6afef4",
+      "final_mask_sha256": "dfa10ddfa72bd8bcd7fb2d347a3597621cfec6a2aaac9e57b5630f3f54611dcc",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "af13abda7655ecdd48927fed7c2e60d8cfd6157c941d84bf6d34f5780f3ca5b7:351": {
+      "file": "rfna_029.png",
+      "source_sha256": "af13abda7655ecdd48927fed7c2e60d8cfd6157c941d84bf6d34f5780f3ca5b7",
+      "size": [
+        20,
+        24
+      ],
+      "mask_sha256": "9afaa0b4ca75c4698edb3255d150531f55471a2fc91812632f182d050a4b4a0f",
+      "font": 3,
+      "codepoint": 351,
+      "gid": 207,
+      "cell": [
+        13,
+        1,
+        101
+      ],
+      "geometry": [
+        20,
+        24,
+        0,
+        64,
+        128
+      ],
+      "metric": [
+        0,
+        9,
+        9
+      ],
+      "donor": 115,
+      "donor_gid": 165,
+      "donor_metric": [
+        0,
+        9,
+        9
+      ],
+      "donor_mask_sha256": "6889c10cfc76a944f3dd5b3fabab30e598d9d981185a25a44b5c8e7c009ab868",
+      "source_sheet_sha256": "2e57fb3ce2decdb1bdcec0449444c23e1c9b3daccc6190c1ab4a2911abc27ea8",
+      "huff_tree_sha256": "5b19cb5402f294b3ba8c25ab3d9c41dfb1578a77d5f95a24e9549c0d5ba39886",
+      "final_mask_sha256": "78f156f223b7bd7f3e25c3d4df49d53b3067e5b593ce8f72e858ba51d8ccc981",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "wii_name",
+        "ascii",
+        "european",
+        "cp1252",
+        "cp1253",
+        "iso8859_7",
+        "jis_phonogram",
+        "jis_symbol_kana"
+      ]
+    },
+    "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060:286": {
+      "file": "rfna_030.png",
+      "source_sha256": "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060",
+      "size": [
+        18,
+        19
+      ],
+      "mask_sha256": "581f8c64eff4fa96d3ffb67334ef1a42a8f86f7cee6f522abdeb91f79a5132bb",
+      "font": 4,
+      "codepoint": 286,
+      "gid": 415,
+      "cell": [
+        10,
+        229,
+        21
+      ],
+      "geometry": [
+        18,
+        19,
+        0,
+        256,
+        64
+      ],
+      "metric": [
+        0,
+        12,
+        13
+      ],
+      "donor": 71,
+      "donor_gid": 359,
+      "donor_metric": [
+        0,
+        12,
+        13
+      ],
+      "donor_mask_sha256": "5f892009789a96a093b25055e7af43157a324b4d49862ad934d5410986510354",
+      "source_sheet_sha256": "dca236816164869620e33953250756a8376a3bed78394806a21c5ce2e68c73fa",
+      "huff_tree_sha256": "5ba04afd8ff11decd388b078765ea0a158ef75d7a94551615eb71c3bb5203701",
+      "final_mask_sha256": "d1fcaa1c8e3690436b6c58da205ddf7ad531a225a5d9a87db17350aeeba28d94",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "hankana",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060:287": {
+      "file": "rfna_031.png",
+      "source_sha256": "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060",
+      "size": [
+        18,
+        19
+      ],
+      "mask_sha256": "f59498df7614c0b16453518790952702d0c2a31d6464ae1e2d9205b46c734b2e",
+      "font": 4,
+      "codepoint": 287,
+      "gid": 416,
+      "cell": [
+        10,
+        1,
+        41
+      ],
+      "geometry": [
+        18,
+        19,
+        0,
+        256,
+        64
+      ],
+      "metric": [
+        0,
+        9,
+        10
+      ],
+      "donor": 103,
+      "donor_gid": 391,
+      "donor_metric": [
+        0,
+        9,
+        10
+      ],
+      "donor_mask_sha256": "9d1fb9ecc55feb1c0f24694c2958452dcb7c465bb0240626ee02b4b12805e845",
+      "source_sheet_sha256": "dca236816164869620e33953250756a8376a3bed78394806a21c5ce2e68c73fa",
+      "huff_tree_sha256": "5ba04afd8ff11decd388b078765ea0a158ef75d7a94551615eb71c3bb5203701",
+      "final_mask_sha256": "1452ca1ad86bf8629aa07c4f1fca8feddeee4f8430beef11799cfc51b78c1ac1",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "hankana",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060:304": {
+      "file": "rfna_032.png",
+      "source_sha256": "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060",
+      "size": [
+        18,
+        19
+      ],
+      "mask_sha256": "4486c294634283a5f38100d4bb5004022aec61561d30884a01942417a288d1e3",
+      "font": 4,
+      "codepoint": 304,
+      "gid": 417,
+      "cell": [
+        10,
+        20,
+        41
+      ],
+      "geometry": [
+        18,
+        19,
+        0,
+        256,
+        64
+      ],
+      "metric": [
+        1,
+        2,
+        4
+      ],
+      "donor": 73,
+      "donor_gid": 361,
+      "donor_metric": [
+        1,
+        2,
+        4
+      ],
+      "donor_mask_sha256": "012a82ec88c1209819bdcadec04e5d5a0c5b8b998997704f47188d08dbeef200",
+      "source_sheet_sha256": "dca236816164869620e33953250756a8376a3bed78394806a21c5ce2e68c73fa",
+      "huff_tree_sha256": "5ba04afd8ff11decd388b078765ea0a158ef75d7a94551615eb71c3bb5203701",
+      "final_mask_sha256": "4486c294634283a5f38100d4bb5004022aec61561d30884a01942417a288d1e3",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "hankana",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060:305": {
+      "file": "rfna_033.png",
+      "source_sha256": "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060",
+      "size": [
+        18,
+        19
+      ],
+      "mask_sha256": "a6c8e7f079e3667a8aeca7d5c09de331ed910bc461e2099e8b9f3bbaabef7704",
+      "font": 4,
+      "codepoint": 305,
+      "gid": 418,
+      "cell": [
+        10,
+        39,
+        41
+      ],
+      "geometry": [
+        18,
+        19,
+        0,
+        256,
+        64
+      ],
+      "metric": [
+        0,
+        3,
+        3
+      ],
+      "donor": 105,
+      "donor_gid": 393,
+      "donor_metric": [
+        0,
+        3,
+        3
+      ],
+      "donor_mask_sha256": "c8d6e0f5837875874cfe3962cfe82e88ba6e8e281fba393a396638ee8291230e",
+      "source_sheet_sha256": "dca236816164869620e33953250756a8376a3bed78394806a21c5ce2e68c73fa",
+      "huff_tree_sha256": "5ba04afd8ff11decd388b078765ea0a158ef75d7a94551615eb71c3bb5203701",
+      "final_mask_sha256": "a6c8e7f079e3667a8aeca7d5c09de331ed910bc461e2099e8b9f3bbaabef7704",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "hankana",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060:350": {
+      "file": "rfna_034.png",
+      "source_sha256": "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060",
+      "size": [
+        18,
+        19
+      ],
+      "mask_sha256": "084f9557629ec8ac596440f206c09a4aa03a72ba3b358eef6b22837d892b13ba",
+      "font": 4,
+      "codepoint": 350,
+      "gid": 419,
+      "cell": [
+        10,
+        58,
+        41
+      ],
+      "geometry": [
+        18,
+        19,
+        0,
+        256,
+        64
+      ],
+      "metric": [
+        0,
+        10,
+        10
+      ],
+      "donor": 83,
+      "donor_gid": 371,
+      "donor_metric": [
+        0,
+        10,
+        10
+      ],
+      "donor_mask_sha256": "28f91ef8102b9ad65436ef6191638d4bdcce4049f83a8389b17bc92b967f65f1",
+      "source_sheet_sha256": "dca236816164869620e33953250756a8376a3bed78394806a21c5ce2e68c73fa",
+      "huff_tree_sha256": "5ba04afd8ff11decd388b078765ea0a158ef75d7a94551615eb71c3bb5203701",
+      "final_mask_sha256": "00ca709e4f5be4e5474d614044d5c5f5387c4961a37ad1f122cfd9b547202bf4",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "hankana",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060:351": {
+      "file": "rfna_035.png",
+      "source_sha256": "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060",
+      "size": [
+        18,
+        19
+      ],
+      "mask_sha256": "720ed2b0485b025aa2d234a63a95ee7ab9ac5d6af88b3bb5990d631da706444a",
+      "font": 4,
+      "codepoint": 351,
+      "gid": 420,
+      "cell": [
+        10,
+        77,
+        41
+      ],
+      "geometry": [
+        18,
+        19,
+        0,
+        256,
+        64
+      ],
+      "metric": [
+        0,
+        8,
+        8
+      ],
+      "donor": 115,
+      "donor_gid": 403,
+      "donor_metric": [
+        0,
+        8,
+        8
+      ],
+      "donor_mask_sha256": "74e7eab6c2871abf672c8ede26a9ca882631a7d1eed00430eb66d5a1d715c8b3",
+      "source_sheet_sha256": "dca236816164869620e33953250756a8376a3bed78394806a21c5ce2e68c73fa",
+      "huff_tree_sha256": "5ba04afd8ff11decd388b078765ea0a158ef75d7a94551615eb71c3bb5203701",
+      "final_mask_sha256": "720ed2b0485b025aa2d234a63a95ee7ab9ac5d6af88b3bb5990d631da706444a",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "hankana",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060:199": {
+      "file": "rfna_036.png",
+      "source_sha256": "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060",
+      "size": [
+        18,
+        19
+      ],
+      "mask_sha256": "0a7af26ffe68d93389255d1fe2a068f13e30f60361560f50da9e50e5f21e476f",
+      "font": 4,
+      "codepoint": 199,
+      "gid": 421,
+      "cell": [
+        10,
+        96,
+        41
+      ],
+      "geometry": [
+        18,
+        19,
+        0,
+        256,
+        64
+      ],
+      "metric": [
+        0,
+        11,
+        12
+      ],
+      "donor": 67,
+      "donor_gid": 355,
+      "donor_metric": [
+        0,
+        11,
+        12
+      ],
+      "donor_mask_sha256": "fe0831182d43eeaf6d49587966311874bad0c857fb2f9702a91f6d0aba972437",
+      "source_sheet_sha256": "dca236816164869620e33953250756a8376a3bed78394806a21c5ce2e68c73fa",
+      "huff_tree_sha256": "5ba04afd8ff11decd388b078765ea0a158ef75d7a94551615eb71c3bb5203701",
+      "final_mask_sha256": "8825ad4f0dbee4d86bd04ce9f94a4b38b4f9d8f28c0201a773478be2923ced5c",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "hankana",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060:231": {
+      "file": "rfna_037.png",
+      "source_sha256": "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060",
+      "size": [
+        18,
+        19
+      ],
+      "mask_sha256": "f461fccf60c7e5a04c662106545e4d83200a45e0ce7a129859626a3359153241",
+      "font": 4,
+      "codepoint": 231,
+      "gid": 422,
+      "cell": [
+        10,
+        115,
+        41
+      ],
+      "geometry": [
+        18,
+        19,
+        0,
+        256,
+        64
+      ],
+      "metric": [
+        0,
+        9,
+        9
+      ],
+      "donor": 99,
+      "donor_gid": 387,
+      "donor_metric": [
+        0,
+        9,
+        9
+      ],
+      "donor_mask_sha256": "0ebc744df32b3d14f02fa53b2399e0ab0a85d909ddf852a18d3bb4f5a7489508",
+      "source_sheet_sha256": "dca236816164869620e33953250756a8376a3bed78394806a21c5ce2e68c73fa",
+      "huff_tree_sha256": "5ba04afd8ff11decd388b078765ea0a158ef75d7a94551615eb71c3bb5203701",
+      "final_mask_sha256": "a06110ec45ea349c4b16a78e28b7708ae913e761cce5d86d518309f1b69b8701",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "hankana",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060:214": {
+      "file": "rfna_038.png",
+      "source_sha256": "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060",
+      "size": [
+        18,
+        19
+      ],
+      "mask_sha256": "130d28aa7010d4af55168eb1a7b7d5ba40bc6fd54ee538660f0442675ffbafe8",
+      "font": 4,
+      "codepoint": 214,
+      "gid": 423,
+      "cell": [
+        10,
+        134,
+        41
+      ],
+      "geometry": [
+        18,
+        19,
+        0,
+        256,
+        64
+      ],
+      "metric": [
+        0,
+        13,
+        13
+      ],
+      "donor": 79,
+      "donor_gid": 367,
+      "donor_metric": [
+        0,
+        13,
+        13
+      ],
+      "donor_mask_sha256": "3fede43907fc577ebcab6fd3eb5e1d2cc480ef0ecfcac7da1702a00212bb328a",
+      "source_sheet_sha256": "dca236816164869620e33953250756a8376a3bed78394806a21c5ce2e68c73fa",
+      "huff_tree_sha256": "5ba04afd8ff11decd388b078765ea0a158ef75d7a94551615eb71c3bb5203701",
+      "final_mask_sha256": "5239c4941eae75c2e4f70fe61435b5ba3b2f1b2cabf88a2f0d63ba12da863488",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "hankana",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060:246": {
+      "file": "rfna_039.png",
+      "source_sha256": "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060",
+      "size": [
+        18,
+        19
+      ],
+      "mask_sha256": "357b87ca21fb066f5f217e27fd960db0e969accb90b37555f4f7983a49a77c75",
+      "font": 4,
+      "codepoint": 246,
+      "gid": 424,
+      "cell": [
+        10,
+        153,
+        41
+      ],
+      "geometry": [
+        18,
+        19,
+        0,
+        256,
+        64
+      ],
+      "metric": [
+        0,
+        10,
+        10
+      ],
+      "donor": 111,
+      "donor_gid": 399,
+      "donor_metric": [
+        0,
+        10,
+        10
+      ],
+      "donor_mask_sha256": "d52dd154aefa70f90095654a201eb9f77506174f93ac5507925315b53031dfd2",
+      "source_sheet_sha256": "dca236816164869620e33953250756a8376a3bed78394806a21c5ce2e68c73fa",
+      "huff_tree_sha256": "5ba04afd8ff11decd388b078765ea0a158ef75d7a94551615eb71c3bb5203701",
+      "final_mask_sha256": "ac9a99e2f377d456cb4558239d535076e837e72ffec6365a2e22a53a790ac074",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "hankana",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060:220": {
+      "file": "rfna_040.png",
+      "source_sha256": "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060",
+      "size": [
+        18,
+        19
+      ],
+      "mask_sha256": "8591350ea72f1e8d6b6207a36b22eb74818b148c9a102a7b3c9c19bbc4a7a6f5",
+      "font": 4,
+      "codepoint": 220,
+      "gid": 425,
+      "cell": [
+        10,
+        172,
+        41
+      ],
+      "geometry": [
+        18,
+        19,
+        0,
+        256,
+        64
+      ],
+      "metric": [
+        1,
+        10,
+        12
+      ],
+      "donor": 85,
+      "donor_gid": 373,
+      "donor_metric": [
+        1,
+        10,
+        12
+      ],
+      "donor_mask_sha256": "be444c14ae1833433c58683cbbe63e9d581fe09060f1a612b086a15b7cd3c4be",
+      "source_sheet_sha256": "dca236816164869620e33953250756a8376a3bed78394806a21c5ce2e68c73fa",
+      "huff_tree_sha256": "5ba04afd8ff11decd388b078765ea0a158ef75d7a94551615eb71c3bb5203701",
+      "final_mask_sha256": "6a4887f7a9fc521ecd0fe0081885c64b18ccccf6028e7095dc719a3547546b18",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "hankana",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    },
+    "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060:252": {
+      "file": "rfna_041.png",
+      "source_sha256": "7e225b587f72bb6d292ffff14754016034e9f0bc8002cacc0efb74db187e6060",
+      "size": [
+        18,
+        19
+      ],
+      "mask_sha256": "34a275733d6652f1338dc67fc8290aceb9a080e87ef83f9319e6385fd0699ace",
+      "font": 4,
+      "codepoint": 252,
+      "gid": 426,
+      "cell": [
+        10,
+        191,
+        41
+      ],
+      "geometry": [
+        18,
+        19,
+        0,
+        256,
+        64
+      ],
+      "metric": [
+        0,
+        9,
+        9
+      ],
+      "donor": 117,
+      "donor_gid": 405,
+      "donor_metric": [
+        0,
+        9,
+        9
+      ],
+      "donor_mask_sha256": "abaaa44cd2d3994e9972f6db374b916ea16ecc6c39870d452f205787c5349bd4",
+      "source_sheet_sha256": "dca236816164869620e33953250756a8376a3bed78394806a21c5ce2e68c73fa",
+      "huff_tree_sha256": "5ba04afd8ff11decd388b078765ea0a158ef75d7a94551615eb71c3bb5203701",
+      "final_mask_sha256": "34a275733d6652f1338dc67fc8290aceb9a080e87ef83f9319e6385fd0699ace",
+      "native_sheet_format": 0,
+      "groupnames": [
+        "all",
+        "ascii",
+        "hankana",
+        "jis_level_0",
+        "jis_level_0a",
+        "jis_level_0b",
+        "jis_level_1"
+      ]
+    }
+  },
+  "home": {
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:75": {
+      "file": "home_000.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "mask_sha256": "48aaf9069f63cd571f29e4be6ec5ae1e55cdac6506db511cf32f9e2bddd1ab5b",
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 108,
+      "metrics": [
+        0,
+        18,
+        17
+      ],
+      "geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        16,
+        1,
+        8,
+        32,
+        256
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "mode": "historical Arial fallback"
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:89": {
+      "file": "home_001.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "mask_sha256": "8a546df357300642b39fa8d0a963be21e32387aff7752741b4f0617d55450a8c",
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 109,
+      "metrics": [
+        0,
+        18,
+        17
+      ],
+      "geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        16,
+        1,
+        8,
+        32,
+        256
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "mode": "historical Arial fallback"
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:199": {
+      "file": "home_002.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "mask_sha256": "7feb4cfb5e60803500f2771b121615c1f5b03996bff46b89a105b58708c4763d",
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 110,
+      "metrics": [
+        0,
+        19,
+        19
+      ],
+      "geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        16,
+        1,
+        8,
+        32,
+        256
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "mode": "historical Arial fallback"
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:214": {
+      "file": "home_003.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "mask_sha256": "137a68dfd92c2f456f78b58e4a5c85e9b590fbf3c14c2519edeb27e92dadb1ab",
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 111,
+      "metrics": [
+        0,
+        20,
+        20
+      ],
+      "geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        16,
+        1,
+        8,
+        32,
+        256
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "mode": "historical Arial fallback"
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:220": {
+      "file": "home_004.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "mask_sha256": "02d6c4fd93c4cf8b13d52c61e229e3939647dde82ba83742d7fccc2824c027ad",
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 112,
+      "metrics": [
+        0,
+        19,
+        19
+      ],
+      "geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        16,
+        1,
+        8,
+        32,
+        256
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "mode": "historical Arial fallback"
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:231": {
+      "file": "home_005.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "mask_sha256": "79267a8c9bb410d9fa9f481135dd0dd6fd47394ed0e27e9063722b30a4eaeb3f",
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 113,
+      "metrics": [
+        0,
+        13,
+        13
+      ],
+      "geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        16,
+        1,
+        8,
+        32,
+        256
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "mode": "historical Arial fallback"
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:246": {
+      "file": "home_006.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "mask_sha256": "aab03d84ac984dc0396378eeca74678205a8f968a19e1a09f480d12ce244e20c",
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 114,
+      "metrics": [
+        0,
+        14,
+        14
+      ],
+      "geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        16,
+        1,
+        8,
+        32,
+        256
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "mode": "historical Arial fallback"
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:286": {
+      "file": "home_007.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "mask_sha256": "1a09cab1908ab031d0db6b9847d77343f31b256f5e8c2740f54c82de556b0c4d",
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 115,
+      "metrics": [
+        0,
+        20,
+        20
+      ],
+      "geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        16,
+        1,
+        8,
+        32,
+        256
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "mode": "historical Arial fallback"
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:287": {
+      "file": "home_008.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "mask_sha256": "d9eed73281ea9e2565489672612a493601ec2ca7f30d46521c3fcb1db6bed00e",
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 116,
+      "metrics": [
+        0,
+        14,
+        14
+      ],
+      "geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        16,
+        1,
+        8,
+        32,
+        256
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "mode": "historical Arial fallback"
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:304": {
+      "file": "home_009.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "mask_sha256": "4a78def5341e938b7a18a1acd6483e331f2b7cc63fb3b51660d04ad7dd984f21",
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 117,
+      "metrics": [
+        0,
+        7,
+        7
+      ],
+      "geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        16,
+        1,
+        8,
+        32,
+        256
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "mode": "historical Arial fallback"
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:305": {
+      "file": "home_010.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "mask_sha256": "236ae2f2a5e050ac32ef2272de4de689276aa69a76d7fb0e22f1e1d654152996",
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 118,
+      "metrics": [
+        0,
+        7,
+        7
+      ],
+      "geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        16,
+        1,
+        8,
+        32,
+        256
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "mode": "historical Arial fallback"
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:350": {
+      "file": "home_011.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "mask_sha256": "180313d878e403a5928047a185ed1249eb274011af6f39d969e50d4cbf21a10b",
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 119,
+      "metrics": [
+        0,
+        17,
+        17
+      ],
+      "geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        16,
+        1,
+        8,
+        32,
+        256
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "mode": "historical Arial fallback"
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:351": {
+      "file": "home_012.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "mask_sha256": "866c300b6df875d1a5ac841f3804358b5e64513d55a76e96a75685052f9167b9",
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 120,
+      "metrics": [
+        0,
+        13,
+        13
+      ],
+      "geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        16,
+        1,
+        8,
+        32,
+        256
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "mode": "historical Arial fallback"
+    }
+  },
+  "labels": {
+    "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437:Kapat": {
+      "file": "labels_000.png",
+      "source_sha256": "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437",
+      "size": [
+        98,
+        30
+      ],
+      "mask_sha256": "b2f2b76b5de6f9bdbea9f9e5f69b5957f164796a8d28c1bc04979d7f14facf52",
+      "member": "/arc/timg/tx_btn_00.tpl",
+      "box": [
+        20,
+        5,
+        118,
+        35
+      ],
+      "text": "Kapat",
+      "geometry": [
+        136,
+        40
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70:Wii Menüsü": {
+      "file": "labels_001.png",
+      "source_sha256": "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70",
+      "size": [
+        155,
+        22
+      ],
+      "mask_sha256": "007b1c062bc9545d5fea866e564bccaaa8469b1fe1a0d0f9946883054b62b072",
+      "member": "/arc/timg/tx_btn_L_00.tpl",
+      "box": [
+        42,
+        21,
+        197,
+        43
+      ],
+      "text": "Wii Menüsü",
+      "geometry": [
+        240,
+        64
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c:Sıfırla": {
+      "file": "labels_002.png",
+      "source_sha256": "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c",
+      "size": [
+        76,
+        22
+      ],
+      "mask_sha256": "7bbd76ea8d5ede9653fbb364986d5fe102fc47dd3128a4acebb033a2423a6b2e",
+      "member": "/arc/timg/tx_btn_L_11.tpl",
+      "box": [
+        83,
+        21,
+        159,
+        43
+      ],
+      "text": "Sıfırla",
+      "geometry": [
+        240,
+        64
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86:Wii Remote Ayarları": {
+      "file": "labels_003.png",
+      "source_sha256": "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86",
+      "size": [
+        260,
+        27
+      ],
+      "mask_sha256": "3af5fff9a80f537af116618a9c1c94aa27820d686fe9bb538b4f1917c57831d8",
+      "member": "/arc/timg/tx_cntrl_00.tpl",
+      "box": [
+        82,
+        4,
+        342,
+        31
+      ],
+      "text": "Wii Remote Ayarları",
+      "geometry": [
+        424,
+        32
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced:Wii Remote Ayarlarını Kapat": {
+      "file": "labels_004.png",
+      "source_sha256": "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced",
+      "size": [
+        367,
+        27
+      ],
+      "mask_sha256": "2900178834cb632d3bbd9d529a6977c76486ae43e415238d028ffcc5a178bc74",
+      "member": "/arc/timg/tx_cntrl_01.tpl",
+      "box": [
+        28,
+        4,
+        395,
+        31
+      ],
+      "text": "Wii Remote Ayarlarını Kapat",
+      "geometry": [
+        424,
+        32
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d:Evet": {
+      "file": "labels_005.png",
+      "source_sha256": "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d",
+      "size": [
+        58,
+        22
+      ],
+      "mask_sha256": "362c6de7801b18675302fcf45fec0149c4715e9e6a3056adc5fbf94463650ac0",
+      "member": "/arc/timg/tx_msgBtn_00.tpl",
+      "box": [
+        70,
+        5,
+        128,
+        27
+      ],
+      "text": "Evet",
+      "geometry": [
+        200,
+        32
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff:Hayır": {
+      "file": "labels_006.png",
+      "source_sha256": "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff",
+      "size": [
+        55,
+        22
+      ],
+      "mask_sha256": "6c3be9de3f52e04d77e3b368911dae53bd58ca483a603252e9985f2ad9df634f",
+      "member": "/arc/timg/tx_msgBtn_01.tpl",
+      "box": [
+        73,
+        5,
+        128,
+        27
+      ],
+      "text": "Hayır",
+      "geometry": [
+        200,
+        32
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42:Açık": {
+      "file": "labels_007.png",
+      "source_sha256": "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42",
+      "size": [
+        46,
+        22
+      ],
+      "mask_sha256": "0cc728a4e896ecb9850f26c1e9328d8ec01b76e501bd15434bdaaee04bc9932f",
+      "member": "/arc/timg/tx_optnBtn_10.tpl",
+      "box": [
+        41,
+        21,
+        87,
+        43
+      ],
+      "text": "Açık",
+      "geometry": [
+        128,
+        64
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11:Kapalı": {
+      "file": "labels_008.png",
+      "source_sha256": "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11",
+      "size": [
+        64,
+        22
+      ],
+      "mask_sha256": "ed8295826ffcb214914581d8508fba539ae06e090145e9cb1d66b8ffb8d2da1a",
+      "member": "/arc/timg/tx_optnBtn_11.tpl",
+      "box": [
+        33,
+        21,
+        97,
+        43
+      ],
+      "text": "Kapalı",
+      "geometry": [
+        128,
+        64
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e:Yeniden Bağlan": {
+      "file": "labels_009.png",
+      "source_sha256": "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e",
+      "size": [
+        166,
+        22
+      ],
+      "mask_sha256": "9dd8cf2b44f3b4da3bb5c7abde6d9ef0ce04c8a0fe7f03dfdb42915ce1d26a55",
+      "member": "/arc/timg/tx_optnBtn_20.tpl",
+      "box": [
+        78,
+        21,
+        244,
+        43
+      ],
+      "text": "Yeniden Bağlan",
+      "geometry": [
+        320,
+        64
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504:Ses": {
+      "file": "labels_010.png",
+      "source_sha256": "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504",
+      "size": [
+        96,
+        22
+      ],
+      "mask_sha256": "dd408dbec96a4c78bea3e9dfa51be65eaf270f219d4c38bc985f41a1e97fa872",
+      "member": "/arc/timg/tx_optn_00.tpl",
+      "box": [
+        8,
+        21,
+        104,
+        43
+      ],
+      "text": "Ses",
+      "geometry": [
+        112,
+        64
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362:Titreşim": {
+      "file": "labels_011.png",
+      "source_sha256": "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362",
+      "size": [
+        94,
+        22
+      ],
+      "mask_sha256": "fa4330d0b37b06df64c2bde5d2e1bb9020d18190c4b37f7cefea5438aefcfd13",
+      "member": "/arc/timg/tx_optn_10.tpl",
+      "box": [
+        10,
+        21,
+        104,
+        43
+      ],
+      "text": "Titreşim",
+      "geometry": [
+        112,
+        64
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f:Bağlantı": {
+      "file": "labels_012.png",
+      "source_sha256": "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f",
+      "size": [
+        112,
+        22
+      ],
+      "mask_sha256": "e24d44c85539330dd4a49c210ca2918e02fff2ce8e7023fc4711969916e0c8a9",
+      "member": "/arc/timg/tx_optn_20.tpl",
+      "box": [
+        0,
+        21,
+        112,
+        43
+      ],
+      "text": "Bağlantı",
+      "geometry": [
+        112,
+        64
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    },
+    "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3:HOME Menüsü": {
+      "file": "labels_013.png",
+      "source_sha256": "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3",
+      "size": [
+        272,
+        30
+      ],
+      "mask_sha256": "0657fc45af7ba0e2223f771fbbae1fc2c1654656bbdf8dbd29f879cc0d22f513",
+      "member": "/arc/timg/tx_ttl_wrd_a.tpl",
+      "box": [
+        0,
+        5,
+        272,
+        35
+      ],
+      "text": "HOME Menüsü",
+      "geometry": [
+        368,
+        40
+      ],
+      "archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2"
+    }
+  }
+}

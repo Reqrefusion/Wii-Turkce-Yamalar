@@ -1,0 +1,85 @@
+{
+  "game": "RTZP08",
+  "format": "native TRES, UTF8 PAL/US, CP932 Japanese",
+  "identity": "same TRES header/metadata vector and source MessageId.H enum at ordinal +1; all Japanese raw text equals enum comment bytes; MSGID_DUMMY is source prefix outside ordinal table",
+  "missing": [
+    "NL",
+    "KO"
+  ],
+  "files": {
+    "/Message/MessageId.H": {
+      "sha256": "c51b9cc7d4bd5d080ee558272706fd44e61d54a8a4fd7916c9bfa8ea2521fe52",
+      "bytes": 366565,
+      "enum_ID_count": 4618
+    },
+    "/Message/msgENG.dat": {
+      "sha256": "9717589fede36f84b36526467d917651a6f580359f3db287c9ff39de5602bed0",
+      "size": 357584,
+      "codec": "utf-8",
+      "records": 4617,
+      "prefix_hex": "496e2050726f67726573730000000000",
+      "header_hex": "545245530000120a000120a0000120a000000000000000001000000000000000",
+      "nonempty": 4491
+    },
+    "/Message/msgBRI.dat": {
+      "sha256": "7943e652fc74b6977d621ff0ae05cade4e36280a42b986a08628abdbc1e52ca4",
+      "size": 358016,
+      "codec": "utf-8",
+      "records": 4617,
+      "prefix_hex": "496e2050726f67726573730000000000",
+      "header_hex": "545245530000120a000120a0000120a000000000000000001000000000000000",
+      "nonempty": 4491
+    },
+    "/Message/msgFRN.dat": {
+      "sha256": "f22f29727a5b5a790b7e147fe454a53360f54dd445cd13cf67dd8b9e6ca5e16d",
+      "size": 377920,
+      "codec": "utf-8",
+      "records": 4617,
+      "prefix_hex": "4175206d696c696575206465206c612070726f64756374696f6e000000000000",
+      "header_hex": "545245530000120a000120a0000120a000000000000000001000000000000000",
+      "nonempty": 4371
+    },
+    "/Message/msgGER.dat": {
+      "sha256": "dcd811f2880cc56a4906513d04610e2a5b0c70a75a480f34835dbe5466c50270",
+      "size": 381520,
+      "codec": "utf-8",
+      "records": 4617,
+      "prefix_hex": "4b65696e65204d69747465696c756e6720697374206265726569742e00000000",
+      "header_hex": "545245530000120a000120a0000120a000000000000000001000000000000000",
+      "nonempty": 4318
+    },
+    "/Message/msgITA.dat": {
+      "sha256": "df4dfae2c5fc6278ab7ee3bf6a00203ad0cdb7d56fe5a291af0f698bb7b3c0ac",
+      "size": 363568,
+      "codec": "utf-8",
+      "records": 4617,
+      "prefix_hex": "4e657373756e6120636f6d756e6963617a696f6e6520c3a8207072657061726174612e00000000000000000000000000",
+      "header_hex": "545245530000120a000120a0000120a000000000000000001000000000000000",
+      "nonempty": 4318
+    },
+    "/Message/msgSPA.dat": {
+      "sha256": "7e2e571f20db00ede0dcd7fa5e014a9b3ff16e7248d4f10a3995779aa4e1f10c",
+      "size": 371328,
+      "codec": "utf-8",
+      "records": 4617,
+      "prefix_hex": "4e696e67c3ba6e206d656e73616a652068612070726570617261646f2e000000",
+      "header_hex": "545245530000120a000120a0000120a000000000000000001000000000000000",
+      "nonempty": 4318
+    },
+    "/Message/msgJPN.dat": {
+      "sha256": "6de064cb94eb131d53a251f6aff31becf8989dcf34de6ff2a200aa5ffcce6360",
+      "size": 346480,
+      "codec": "cp932",
+      "records": 4617,
+      "prefix_hex": "90bb8dec928600000000000000000000",
+      "header_hex": "545245530000120a000120a0000120a000000000000000001000000000000000",
+      "nonempty": 4545
+    }
+  },
+  "counts": {
+    "native_IDs": 4617,
+    "physical_source_records": 32319,
+    "source_nonempty": 30852,
+    "dummy_source_prefixes": 7
+  }
+}

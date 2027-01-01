@@ -1,0 +1,1312 @@
+file,sprite,texture,x,y,X,Y,style,EN,TR
+GAME_EN.gvx,16,11,1,449,351,499,cream,"Push the Action button
+repeatedly to remove the mine.","Mayını kaldırmak için
+Eylem tuşuna art arda bas."
+GAME_EN.gvx,17,11,1,197,351,263,cream,"Alert indicator:
+Shows how vigilant the enemies are.","Alarm göstergesi:
+Düşmanın teyakkuz düzeyini gösterir."
+GAME_EN.gvx,21,11,353,241,455,263,yellow,Trap Disarm,Tuzak İmha
+GAME_EN.gvx,22,11,457,241,511,263,yellow,Snipe,Nişancı
+GAME_EN.gvx,34,12,273,69,505,119,cream,"The grenades will be
+automatically reloaded.","El bombaları otomatik
+olarak yenilenir."
+GAME_EN.gvx,35,12,1,217,351,267,cream,"Tools will appear when matching
+the sight on the landmine.","Nişangâh mayının üzerine
+gelince araçlar görünür."
+GAME_EN.gvx,36,12,257,141,511,207,cream,"Press the Action button
+to cut wire.","Teli kesmek için
+Eylem tuşuna bas."
+GAME_EN.gvx,37,12,1,141,255,215,cream,"Tools will appear when
+sight is on the wire
+attached to a detonator
+ready to explode.","Nişangâh patlamak üzere
+olan ateşleyicinin
+teline gelince
+araçlar görünür."
+GAME_EN.gvx,38,12,1,469,351,499,alertred,Red: Enemy alert level high and dangerous,"Kırmızı: Düşman teyakkuzda, tehlikeli"
+GAME_EN.gvx,40,12,1,401,255,467,cream,"Hold down the
+Action button
+to turn on flashlight.","Feneri yakmak için
+Eylem tuşunu
+basılı tut."
+GAME_EN.gvx,41,12,1,69,271,139,cream,"Handcuffs will appear
+when your sight is
+on the hostage.","Nişangâh rehinenin
+üzerine gelince
+kelepçe görünür."
+GAME_EN.gvx,42,12,257,401,483,447,cream,"Pull the trigger to
+start action.","Eyleme başlamak için
+tetiği çek."
+GAME_EN.gvx,43,12,273,121,377,139,yellow,Terrorist Raid,Baskın
+GAME_EN.gvx,44,12,381,121,485,139,yellow,Give Cover,Koruma
+GAME_EN.gvx,45,12,441,469,511,499,yellow,"Diversion
+Attack","Dikkat
+Dağıtma"
+GAME_EN.gvx,46,12,257,449,361,467,yellow,Hand to Hand,Yakın Dövüş
+GAME_EN.gvx,47,12,365,449,469,467,yellow,Thermo Vision,Termal Görüş
+GAME_EN.gvx,48,12,409,357,495,387,yellow,"Conference
+Room","Toplantı
+Salonu"
+GAME_EN.gvx,49,12,353,469,439,499,gray,"Conference
+Room","Toplantı
+Salonu"
+GAME_EN.gvx,51,13,421,425,511,457,success,CLEAR,BAŞARILI
+GAME_EN.gvx,53,13,441,101,511,123,white,DANGER,TEHLİKE
+GAME_EN.gvx,54,13,449,73,511,95,white,SAFETY,GÜVENLİ
+GAME_EN.gvx,57,13,353,329,480,362,graybold,EXCELLENT!!!,HARİKA!!!
+GAME_EN.gvx,66,13,289,125,511,167,cream,"Reloading takes time.
+Be careful!","Doldurmak vakit alır.
+Dikkatli ol!"
+GAME_EN.gvx,67,13,1,181,283,231,cream,"Fire the grenade
+by pushing the action button.","El bombası atmak için
+Eylem tuşuna bas."
+GAME_EN.gvx,68,13,113,233,463,263,alertblue,Blue: Enemy alert level low and safe,"Mavi: Teyakkuz düşük, güvenli"
+GAME_EN.gvx,69,13,113,265,463,295,alertredmixed,Red: Enemy alert level high and dangerous,"Kırmızı: Düşman teyakkuzda, tehlikeli"
+GAME_EN.gvx,70,13,113,297,463,327,alertbluemixed,Blue: Enemy alert level low and safe,"Mavi: Teyakkuz düşük, güvenli"
+GAME_EN.gvx,71,13,1,345,351,375,cream,Move at the safe timing!,Güvenli anda harekete geç!
+GAME_EN.gvx,72,13,1,129,287,179,cream,"Hold the Action button
+to release the hostage.","Rehineyi kurtarmak için
+Eylem tuşunu basılı tut."
+GAME_EN.gvx,81,13,273,493,377,511,yellow,Thermo Vision,Termal Görüş
+GAME_EN.gvx,82,13,129,101,229,123,yellow,Knife Grapple,Bıçaklı Dövüş
+GAME_EN.gvx,83,13,233,101,333,123,yellow,Night Vision,Gece Görüşü
+GAME_EN.gvx,84,13,337,101,439,123,yellow,Right Door,Sağ Kapı
+GAME_EN.gvx,85,13,273,469,375,491,gray,Trap Disarm,Tuzak İmha
+GAME_EN.gvx,86,13,377,461,477,483,gray,Knife Grapple,Bıçaklı Dövüş
+GAME_EN.gvx,87,13,381,485,481,507,gray,Night Vision,Gece Görüşü
+GAME_EN.gvx,88,13,185,469,271,499,cyan,"Conference
+Room","Toplantı
+Salonu"
+GAME_EN.gvx,90,14,1,341,75,363,white,CAUTION,DİKKAT
+GAME_EN.gvx,91,14,129,1,256,34,yellowglow,EXCELLENT!!!,HARİKA!!!
+GAME_EN.gvx,92,14,261,1,388,34,redglow,EXCELLENT!!!,HARİKA!!!
+GAME_EN.gvx,98,14,341,281,419,303,ready,READY!,HAZIR!
+GAME_EN.gvx,101,14,213,325,275,343,change,CHANGE,DEĞİŞTİR
+GAME_EN.gvx,102,14,277,325,339,343,cyanbold,BATTERY,PİL
+GAME_EN.gvx,104,14,441,301,507,319,yellow,Stealth,Gizlilik
+GAME_EN.gvx,105,14,73,173,137,203,yellow,"Smoke
+Grenade","Sis
+Bombası"
+GAME_EN.gvx,106,14,345,345,389,363,yellow,Duel,Düello
+GAME_EN.gvx,107,14,1,137,65,169,yellow,"Dynamic
+Entry","Hızlı
+Giriş"
+GAME_EN.gvx,108,14,433,197,505,215,yellow,Assault,Taarruz
+GAME_EN.gvx,109,14,277,157,381,175,yellow,Give Cover,Koruma
+GAME_EN.gvx,110,14,393,1,469,33,yellow,"Saved
+Mr. McCoy","Kurtarıldı
+Bay McCoy"
+GAME_EN.gvx,111,14,433,217,505,235,yellow,Assault,Taarruz
+GAME_EN.gvx,112,14,189,345,237,363,yellow,River,Nehir
+GAME_EN.gvx,113,14,385,157,489,175,yellow,Mine Defuse,Mayın İmha
+GAME_EN.gvx,114,14,393,345,437,363,yellow,Ruin,Harabe
+GAME_EN.gvx,115,14,225,37,297,69,yellow,"Releasing
+Hostages","Rehineleri
+Kurtar"
+GAME_EN.gvx,116,14,241,73,311,105,yellow,"Detain
+Hostages","Rehineleri
+Tut"
+GAME_EN.gvx,117,14,249,285,339,303,yellow,Left Door,Sol Kapı
+GAME_EN.gvx,118,14,277,177,381,195,gray,Terrorist Raid,Baskın
+GAME_EN.gvx,119,14,77,337,143,355,gray,Stealth,Gizlilik
+GAME_EN.gvx,120,14,385,177,489,195,gray,Give Cover,Koruma
+GAME_EN.gvx,121,14,205,137,275,167,gray,"Diversion
+Attack","Dikkat
+Dağıtma"
+GAME_EN.gvx,122,14,453,321,507,343,gray,Snipe,Nişancı
+GAME_EN.gvx,123,14,141,173,205,203,gray,"Smoke
+Grenade","Sis
+Bombası"
+GAME_EN.gvx,124,14,441,345,485,363,gray,Duel,Düello
+GAME_EN.gvx,125,14,69,137,133,169,gray,"Dynamic
+Entry","Hızlı
+Giriş"
+GAME_EN.gvx,126,14,1,205,105,223,gray,Hand to Hand,Yakın Dövüş
+GAME_EN.gvx,127,14,433,237,505,255,gray,Assault,Taarruz
+GAME_EN.gvx,128,14,109,205,213,223,gray,Thermo Vision,Termal Görüş
+GAME_EN.gvx,129,14,217,201,321,219,gray,Thermo Vision,Termal Görüş
+GAME_EN.gvx,130,14,325,197,429,215,gray,Give Cover,Koruma
+GAME_EN.gvx,131,14,65,89,167,111,gray,Right Door,Sağ Kapı
+GAME_EN.gvx,132,14,65,53,141,85,gray,"Saved
+Mr. McCoy","Kurtarıldı
+Bay McCoy"
+GAME_EN.gvx,133,14,213,305,285,323,gray,Assault,Taarruz
+GAME_EN.gvx,134,14,241,345,289,363,gray,River,Nehir
+GAME_EN.gvx,135,14,1,225,105,243,gray,Mine Defuse,Mayın İmha
+GAME_EN.gvx,136,14,77,381,121,399,gray,Ruin,Harabe
+GAME_EN.gvx,137,14,301,37,373,69,gray,"Releasing
+Hostages","Rehineleri
+Kurtar"
+GAME_EN.gvx,138,14,313,73,383,105,gray,"Detain
+Hostages","Rehineleri
+Tut"
+GAME_EN.gvx,139,14,421,281,511,299,gray,Left Door,Sol Kapı
+GAME_EN.gvx,140,14,417,109,509,131,gray,Flashlight,Fener
+GAME_EN.gvx,141,14,453,37,511,67,gray,"Electric
+Control","Elektrik
+Kontrolü"
+GAME_EN.gvx,142,14,341,325,395,343,gray,BOSS,PATRON
+GAME_EN.gvx,143,14,257,261,337,283,gray,Back Up,Destek
+GAME_EN.gvx,144,14,277,133,369,155,yellow,Flashlight,Fener
+GAME_EN.gvx,145,14,1,309,59,339,yellow,"Electric
+Control","Elektrik
+Kontrolü"
+GAME_EN.gvx,146,14,397,325,451,343,yellow,BOSS,PATRON
+GAME_EN.gvx,147,14,49,285,145,303,yellow,B Area On,B Bölgesi Açık
+GAME_EN.gvx,148,14,49,265,149,283,yellow,B Area Off,B Bölgesi Kapalı
+GAME_EN.gvx,149,14,1,113,103,135,cyan,Trap Disarm,Tuzak İmha
+GAME_EN.gvx,150,14,109,225,213,243,cyan,Terrorist Raid,Baskın
+GAME_EN.gvx,151,14,145,325,211,343,cyan,Stealth,Gizlilik
+GAME_EN.gvx,152,14,217,221,321,239,cyan,Give Cover,Koruma
+GAME_EN.gvx,153,14,1,173,71,203,cyan,"Diversion
+Attack","Dikkat
+Dağıtma"
+GAME_EN.gvx,154,14,77,357,131,379,cyan,Snipe,Nişancı
+GAME_EN.gvx,155,14,209,169,273,199,cyan,"Smoke
+Grenade","Sis
+Bombası"
+GAME_EN.gvx,156,14,125,381,169,399,cyan,Duel,Düello
+GAME_EN.gvx,157,14,137,137,201,169,cyan,"Dynamic
+Entry","Hızlı
+Giriş"
+GAME_EN.gvx,158,14,325,217,429,235,cyan,Hand to Hand,Yakın Dövüş
+GAME_EN.gvx,159,14,289,305,361,323,cyan,Assault,Taarruz
+GAME_EN.gvx,160,14,1,245,105,263,cyan,Thermo Vision,Termal Görüş
+GAME_EN.gvx,161,14,109,245,213,263,cyan,Thermo Vision,Termal Görüş
+GAME_EN.gvx,162,14,105,113,205,135,cyan,Knife Grapple,Bıçaklı Dövüş
+GAME_EN.gvx,163,14,209,109,309,131,cyan,Night Vision,Gece Görüşü
+GAME_EN.gvx,164,14,217,241,321,259,cyan,Give Cover,Koruma
+GAME_EN.gvx,165,14,313,109,415,131,cyan,Right Door,Sağ Kapı
+GAME_EN.gvx,166,14,145,37,221,69,cyan,"Saved
+Mr. McCoy","Kurtarıldı
+Bay McCoy"
+GAME_EN.gvx,167,14,365,305,437,323,cyan,Assault,Taarruz
+GAME_EN.gvx,168,14,293,345,341,363,cyan,River,Nehir
+GAME_EN.gvx,169,14,325,237,429,255,cyan,Mine Defuse,Mayın İmha
+GAME_EN.gvx,170,14,173,377,217,395,cyan,Ruin,Harabe
+GAME_EN.gvx,171,14,377,37,449,69,cyan,"Releasing
+Hostages","Rehineleri
+Kurtar"
+GAME_EN.gvx,172,14,385,73,455,105,cyan,"Detain
+Hostages","Rehineleri
+Tut"
+GAME_EN.gvx,173,14,121,305,211,323,cyan,Left Door,Sol Kapı
+GAME_EN.gvx,174,14,373,133,465,155,cyan,Flashlight,Fener
+GAME_EN.gvx,175,14,61,305,119,335,cyan,"Electric
+Control","Elektrik
+Kontrolü"
+GAME_EN.gvx,176,14,133,357,187,375,cyan,BOSS,PATRON
+GAME_EN.gvx,177,14,341,257,421,279,cyan,Back Up,Destek
+GAME_EN.gvx,178,14,425,257,505,279,yellow,Back Up,Destek
+GAME_EN.gvx,179,14,149,285,247,303,yellow,A Area On,A Bölgesi Açık
+GAME_EN.gvx,180,14,153,265,253,283,yellow,A Area Off,A Bölgesi Kapalı
+TRAINING_MODE.gvx,1,1,1,481,511,511,warm,Practice without the aim reticle.,Nişangâhsız alıştırma yap.
+TRAINING_MODE.gvx,2,1,1,429,461,479,red,Practice in a combat setting. 1P Only.,Çatışma eğitimi. Tek oyuncu.
+TRAINING_MODE.gvx,3,1,1,377,471,427,red,Improve speed and accuracy.,Hızını ve isabetini artır.
+TRAINING_MODE.gvx,5,1,377,341,439,374,black,Back,Geri
+TRAINING_MODE.gvx,16,2,1,429,313,493,header,TRAINING MODE,EĞİTİM MODU
+TRAINING_MODE.gvx,23,2,1,377,451,427,red,Point to select with the Wii Remote.,Wii Remote ile işaretleyerek seç.
+TRAINING_MODE.gvx,25,3,333,117,509,205,greentrain,"Combat
+Exercise","Çatışma
+Eğitimi"
+TRAINING_MODE.gvx,26,3,1,301,169,389,greentrain,Quick Hit,Hızlı Atış
+TRAINING_MODE.gvx,27,3,1,209,177,297,greentrain,"Shooting
+Match","Atış
+Yarışması"
+TRAINING_MODE.gvx,30,3,1,157,331,207,red,Return to Mode Select.,Mod seçimine dön.
+TRAINING_MODE.gvx,31,3,181,209,491,259,red,Practice shooting.,Atış alıştırması yap.
+CALIBRATION.gvx,1,1,377,81,439,114,redtext,Back,Geri
+CALIBRATION.gvx,6,1,273,81,373,114,redtext,"Begin
+adjustment.","Ayarlamaya
+başla."
+CALIBRATION.gvx,11,1,1,121,451,171,goldmulti,Aim here and fire.,Buraya nişan al ve ateş et.
+CALIBRATION.gvx,12,1,1,173,271,243,plainmulti,"Adjust the Sensor Bar
+and try to aim again.","Sensör Çubuğunu ayarla
+ve tekrar nişan al."
+CALIBRATION.gvx,13,1,273,1,435,77,goldmulti,OK!,TAMAM!
+CALIBRATION.gvx,14,1,1,441,255,499,greenmulti,CALIBRATION,KALİBRASYON
+CALIBRATION.gvx,18,2,253,53,503,93,creamtext,Waiting for players.,Oyuncular bekleniyor.
+CALIBRATION.gvx,19,2,1,137,251,177,plainmulti,Please wait,Lütfen bekle
+CALIBRATION.gvx,20,2,1,181,271,211,redtext,Aiming out of bounds.,Nişan alan dışında.
+CALIBRATION.gvx,21,2,1,105,351,135,goldmulti,Stay 10 feet from screen.,Ekrandan 3 m uzakta dur.
+SELECT.gvx,42,28,201,453,471,503,redtext,MISSION ACHIEVEMENT RATE,GÖREV BAŞARI ORANI
+SELECT.gvx,53,29,185,377,413,447,creamtext,"Choose your stage level,
+use action button.","Bölüm seviyesini seç,
+eylem tuşuna bas."
+SELECT.gvx,54,29,185,293,383,375,notavailable,"NOT
+AVAILABLE","MEVCUT
+DEĞİL"
+SELECT.gvx,57,29,1,453,501,503,redtext,Point to a mission and select with the trigger.,"Göreve nişan al, tetikle seç."
+SELECT.gvx,65,30,1,449,319,499,greenmulti,MISSION SELECT,GÖREV SEÇİMİ
+SELECT.gvx,67,30,1,345,451,395,redtext,"Choose your stage level, use action button.","Bölüm seviyesini seç, eylem tuşuna bas."
+SELECT.gvx,85,31,113,1,341,71,goldmulti,"Choose your stage level,
+use action button.","Bölüm seviyesini seç,
+eylem tuşuna bas."
+SELECT.gvx,86,31,113,73,319,135,goldmulti,MISSION 3,GÖREV 3
+SELECT.gvx,87,31,113,137,319,199,goldmulti,MISSION 2,GÖREV 2
+SELECT.gvx,88,31,1,221,207,283,goldmulti,MISSION 1,GÖREV 1
+SELECT.gvx,89,31,1,285,207,335,redtext,The Jungle Break,Ormandan Kaçış
+SELECT.gvx,91,31,1,337,207,387,redtext,Operation Airforce One,Airforce One Operasyonu
+SELECT.gvx,93,31,1,389,207,439,redtext,The Grand Villa Rescue,Büyük Villa Kurtarma
+SELECT.gvx,95,31,209,201,463,243,greenmulti,MISSION LEVEL SELECT,GÖREV SEVİYESİ SEÇİMİ
+RESULT.gvx,101,124,313,401,495,493,rank,"Warrant
+Officer",Astsubay
+RESULT.gvx,112,125,405,485,499,511,bar_title,WEAPONS,SİLAHLAR
+RESULT.gvx,113,125,257,129,447,191,rank,"You have been
+promoted to a","Terfi ettin:
+Yeni rütben"
+RESULT.gvx,115,125,213,429,403,511,rank,"Second
+Lieutenant",Asteğmen
+RESULT.gvx,117,125,381,193,511,267,rank,"Warrant
+Officer",Astsubay
+RESULT.gvx,120,125,273,285,507,377,goldmulti,"Congratulations!
+You have completed the game!","Tebrikler!
+Oyunu tamamladın!"
+RESULT.gvx,134,126,49,453,211,489,plainmulti,"I give you permission
+to use the","Kullanma izni
+veriyorum:"
+RESULT.gvx,136,126,213,453,373,489,plainmulti,"I give you permission
+to put on the","Giyme izni
+veriyorum:"
+RESULT.gvx,138,126,365,161,491,215,rank,Major,Binbaşı
+RESULT.gvx,140,126,273,317,455,375,rank,Sergeant,Çavuş
+RESULT.gvx,148,126,97,493,187,511,plainmulti,CARD,KART
+RESULT.gvx,150,126,281,493,371,511,plainmulti,NEW,YENİ
+RESULT.gvx,168,126,1,493,95,511,rank_small,Warrant Officer,Astsubay
+RESULT.gvx,174,127,357,469,499,491,whiteoutline,FUTURE WARRIOR,GELECEK SAVAŞÇISI
+RESULT.gvx,177,127,201,241,379,315,rank,"Lieutenant
+General",Korgeneral
+RESULT.gvx,180,127,105,325,283,399,rank,"Lieutenant
+Colonel",Yarbay
+RESULT.gvx,181,127,285,317,463,387,rank,"First
+Lieutenant",Üsteğmen
+RESULT.gvx,182,127,1,401,179,471,rank,"Second
+Lieutenant",Asteğmen
+RESULT.gvx,183,127,181,401,363,467,rank,"Chief Warrant
+Officer","Kıdemli
+Astsubay"
+RESULT.gvx,184,127,381,229,507,303,rank,"Master
+Sergeant","Kıdemli
+Çavuş"
+RESULT.gvx,185,127,201,161,371,239,rank,"Private
+First Class","Kıdemli
+Er"
+RESULT.gvx,188,127,185,493,275,511,plainmulti,UNTITLED,İSİMSİZ
+RESULT.gvx,192,127,369,493,459,511,rank_small,Major General,Tümgeneral
+RESULT.gvx,197,128,413,361,507,387,bar_title,COSTUMES,KOSTÜMLER
+RESULT.gvx,199,128,309,81,479,143,rank,Sergeant,Çavuş
+RESULT.gvx,202,128,85,393,211,463,rank,"Major
+General",Tümgeneral
+RESULT.gvx,203,128,153,81,307,155,rank,"Brigadier
+General",Tuğgeneral
+RESULT.gvx,208,128,341,393,503,447,rank,Captain,Yüzbaşı
+RESULT.gvx,218,128,421,281,511,303,goldmulti,COSTUME,KOSTÜM
+RESULT.gvx,222,128,213,393,339,463,rank,"Please
+Wait...","Lütfen
+Bekle..."
+RESULT.gvx,231,128,421,197,491,227,goldmulti,TIME,SÜRE
+RESULT.gvx,242,129,333,381,411,403,whiteoutline,COWBOY,KOVBOY
+RESULT.gvx,243,129,289,213,383,235,whiteoutline,TOUGH GUY,SERT ADAM
+RESULT.gvx,244,129,189,225,287,247,whiteoutline,POLICE MAN,POLİS
+RESULT.gvx,245,129,289,433,355,455,whiteoutline,DESERT,ÇÖL
+RESULT.gvx,246,129,429,453,491,475,whiteoutline,JUNGLE,ORMAN
+RESULT.gvx,248,129,157,1,319,51,rank,Marshal,Mareşal
+RESULT.gvx,249,129,321,1,483,51,rank,General,Orgeneral
+RESULT.gvx,250,129,329,105,483,155,rank,Colonel,Albay
+RESULT.gvx,251,129,1,1,155,55,rank,Private,Er
+RESULT.gvx,268,129,385,209,475,231,goldmulti,WEAPON,SİLAH
+RESULT.gvx,289,129,357,433,423,455,rank_small,Marshal,Mareşal
+RESULT.gvx,290,129,425,429,491,451,rank_small,General,Orgeneral
+RESULT.gvx,291,129,209,353,279,379,rank_small,"Lieutenant
+General",Korgeneral
+RESULT.gvx,292,129,169,445,227,471,rank_small,"Brigadier
+General",Tuğgeneral
+RESULT.gvx,293,129,165,489,231,511,rank_small,Colonel,Albay
+RESULT.gvx,294,129,281,353,351,379,rank_small,"Lieutenant
+Colonel",Yarbay
+RESULT.gvx,295,129,233,473,299,495,rank_small,Captain,Yüzbaşı
+RESULT.gvx,296,129,353,341,423,367,rank_small,"First
+Lieutenant",Üsteğmen
+RESULT.gvx,297,129,425,341,495,367,rank_small,"Second
+Lieutenant",Asteğmen
+RESULT.gvx,298,129,201,185,295,211,rank_small,"Chief
+Warrant Officer","Kıdemli
+Astsubay"
+RESULT.gvx,300,129,229,445,287,471,rank_small,"Master
+Sergeant","Kıdemli
+Çavuş"
+RESULT.gvx,302,129,413,369,491,391,rank_small,Sergeant,Çavuş
+RESULT.gvx,303,129,333,405,399,429,rank_small,"Private
+First Class","Kıdemli
+Er"
+RESULT.gvx,323,130,101,257,147,279,whiteoutline,GOLD,ALTIN
+RESULT.gvx,326,130,185,209,243,231,whiteoutline,URBAN,ŞEHİR
+RESULT.gvx,328,130,281,257,319,279,whiteoutline,SKY,GÖKYÜZÜ
+RESULT.gvx,421,130,1,257,51,279,rank_small,Major,Binbaşı
+RESULT.gvx,429,130,1,209,63,231,rank_small,Private,Er
+MODERANK.gvx,47,8,377,1,762,156,goldmulti,"Connection to Nintendo WFC
+has been ended due
+to a disc access error.","Disk erişim hatası nedeniyle
+Nintendo WFC bağlantısı
+kesildi."
+MODERANK.gvx,48,8,377,161,762,316,goldmulti,"Communication error.
+You have been disconnected
+from Nintendo WFC.","İletişim hatası.
+Nintendo WFC bağlantın
+kesildi."
+MODERANK.gvx,49,8,1,377,386,532,goldmulti,"Because your user name may offend
+other users, your Nintendo WFC user
+name has been changed to
+""GHOST SQUAD"".","Kullanıcı adın başkalarını
+rahatsız edebileceğinden Nintendo
+WFC kullanıcı adın
+""GHOST SQUAD"" olarak değiştirildi."
+MODERANK.gvx,53,8,885,949,1013,981,redtext,Send HS,Puan Gönder
+MODERANK.gvx,54,8,881,317,1009,357,plainmulti,Please Wait...,Lütfen Bekle...
+MODERANK.gvx,55,8,377,321,877,371,redtext,Update ranking via Nintendo Wi-Fi Connection.,Nintendo Wi-Fi Bağlantısı ile sıralamayı güncelle.
+MODERANK.gvx,56,8,505,729,1005,779,redtext,Register high score via Nintendo Wi-Fi Connection.,Nintendo Wi-Fi Bağlantısı ile yüksek puanı kaydet.
+MODERANK.gvx,57,8,921,845,1021,883,redtext,NO,HAYIR
+MODERANK.gvx,58,8,921,985,1021,1023,redtext,YES,EVET
+MODERANK.gvx,65,8,653,897,973,947,greenmulti,WORLD RANKING,DÜNYA SIRALAMASI
+MODERANK.gvx,79,8,441,793,916,843,redtext,View rankings for Mission 3.,Görev 3 sıralamasını göster.
+MODERANK.gvx,80,8,441,845,916,895,redtext,View rankings for Mission 2.,Görev 2 sıralamasını göster.
+MODERANK.gvx,81,8,173,897,648,947,redtext,View rankings for Mission 1.,Görev 1 sıralamasını göster.
+MODERANK.gvx,82,8,1,965,476,1015,redtext,View overall rankings.,Genel sıralamayı göster.
+MODERANK.gvx,83,8,481,949,881,999,redtext,View worldwide rankings.,Dünya sıralamasını göster.
+MODERANK.gvx,86,8,901,701,981,726,rank_small,EUROPE,AVRUPA
+MODERANK.gvx,87,8,561,649,1011,699,redtext,Point to select with the Wii Remote.,Wii Remote ile işaretleyerek seç.
+MODERANK.gvx,94,8,985,701,1023,723,rank_small,MAR,MŞL
+MODERANK.gvx,95,8,761,1001,799,1023,rank_small,GEN,ORG
+MODERANK.gvx,96,8,801,1001,839,1023,rank_small,LTG,KORG
+MODERANK.gvx,97,8,841,1001,879,1023,rank_small,MG,TÜMG
+MODERANK.gvx,98,8,881,1001,919,1023,rank_small,BG,TUĞG
+MODERANK.gvx,99,8,505,1001,575,1023,rank_small,CW,KD.ASB
+MODERANK.gvx,100,8,577,1001,647,1023,rank_small,MSG,KD.ÇVŞ
+MODERANK.gvx,101,8,649,1001,703,1023,rank_small,PFC,KD.ER
+MODERANK.gvx,102,8,705,1001,759,1023,rank_small,PVT,ER
+MODERANK.gvx,103,9,649,233,949,265,goldmulti,Connecting...,Bağlanıyor...
+MODERANK.gvx,113,9,813,193,1003,225,plainmulti,No ranking,Sıralama yok
+MODERANK.gvx,114,9,809,1,1009,49,goldmulti,No ranking,Sıralama yok
+MODERANK.gvx,115,9,69,269,369,319,goldmulti,1000th place.,1000. sıra.
+MODERANK.gvx,116,9,753,53,1003,103,goldmulti,No ranking below,Alt sırada kayıt yok
+MODERANK.gvx,127,9,753,509,881,541,redtext,Retrieve,Al
+MODERANK.gvx,128,9,69,413,359,445,goldmulti,Waiting for connection...,Bağlantı bekleniyor...
+MODERANK.gvx,144,9,757,545,877,577,goldmulti,Regional #,Bölgesel #
+MODERANK.gvx,145,9,881,545,1001,577,goldmulti,World #,Dünya #
+MODERANK.gvx,147,9,693,105,1003,155,goldmulti,Registration complete!,Kayıt tamamlandı!
+MODERANK.gvx,148,9,241,233,646,265,goldmulti,Connect to Nintendo Wi-Fi Connection?,Nintendo Wi-Fi Bağlantısına bağlanılsın mı?
+MODERANK.gvx,149,9,665,269,915,319,goldmulti,New High Score!,Yeni Rekor!
+MODERANK.gvx,150,9,317,385,377,409,goldmulti,NAME:,AD:
+MODERANK.gvx,155,9,193,617,273,650,whiteoutline,NEXT,İLERİ
+MODERANK.gvx,156,9,465,509,605,542,whiteoutline,TOP RANK,EN İYİ SIRA
+MODERANK.gvx,157,9,953,229,1015,262,redtext,Back,Geri
+MODERANK.gvx,158,9,609,509,749,542,whiteoutline,MY RANK,SIRAM
+MODERANK.gvx,159,9,369,53,749,103,greenmulti,REGIONAL RANKING,BÖLGE SIRALAMASI
+MODERANK.gvx,160,9,373,269,663,319,greenmulti,LOCAL RANKING,YEREL SIRALAMA
+MODERANK.gvx,161,9,857,321,987,383,goldmulti,TOTAL,TOPLAM
+MODERANK.gvx,162,9,233,321,439,383,goldmulti,MISSION 3,GÖREV 3
+MODERANK.gvx,163,9,441,321,647,383,goldmulti,MISSION 2,GÖREV 2
+MODERANK.gvx,164,9,649,321,855,383,goldmulti,MISSION 1,GÖREV 1
+MODERANK.gvx,165,9,493,157,803,207,redtext,Return to the previous screen.,Önceki ekrana dön.
+MODERANK.gvx,180,9,69,617,189,649,goldmulti,MISSION,GÖREV
+MODERANK.gvx,181,9,805,385,965,430,goldmulti,TOTAL,TOPLAM
+MODERANK.gvx,182,9,537,649,665,713,greenmulti,World,Dünya
+MODERANK.gvx,183,9,669,609,797,673,greenmulti,Regional,Bölgesel
+MODERANK.gvx,184,9,801,581,929,645,greenmulti,Local,Yerel
+MODERANK.gvx,185,9,885,497,1015,529,greenmulti,Rankings,Sıralamalar
+MODERANK.gvx,203,9,369,105,689,155,greenmulti,RANKING SELECT,SIRALAMA SEÇİMİ
+MODERANK.gvx,204,9,1,1,401,51,redtext,View your own high scores.,Kendi yüksek puanlarını göster.
+MODERANK.gvx,205,9,405,1,805,51,redtext,View regional rankings.,Bölgesel sıralamayı göster.
+MODERANK.gvx,233,9,241,165,491,229,goldmulti,Receiving ranking data...,Sıralama verileri alınıyor...
+MODERANK.gvx,234,9,633,409,803,441,goldmulti,has been updated,güncellendi
+MODERANK.gvx,235,9,805,157,1020,189,goldmulti,Ranking data,Sıralama verileri
+MODERANK.gvx,240,9,277,617,339,650,redtext,Back,Geri
+MODERANK.gvx,246,9,493,209,531,231,rank_small,COL,ALB
+MODERANK.gvx,247,9,533,209,571,231,rank_small,LTC,YB
+MODERANK.gvx,248,9,573,209,611,231,rank_small,MAJ,BİN
+MODERANK.gvx,249,9,613,209,651,231,rank_small,CPT,YZB
+MODERANK.gvx,250,9,653,209,691,231,rank_small,1LT,ÜTĞ
+MODERANK.gvx,251,9,693,209,731,231,rank_small,2LT,ATĞ
+MODERANK.gvx,252,9,733,209,771,231,rank_small,WO,ASB
+MODERANK.gvx,253,9,773,209,811,231,rank_small,SGT,ÇVŞ
+RANKING.gvx,2,6,1,1,386,156,goldmulti,"Connection to Nintendo WFC
+has been ended due
+to a disc access error.","Disk erişim hatası nedeniyle
+Nintendo WFC bağlantısı
+kesildi."
+RANKING.gvx,3,6,389,1,774,156,goldmulti,"Communication error.
+You have been disconnected
+from Nintendo WFC.","İletişim hatası.
+Nintendo WFC bağlantın
+kesildi."
+RANKING.gvx,4,6,1,161,386,316,goldmulti,"Because your user name may offend
+other users, your Nintendo WFC user
+name has been changed to
+""GHOST SQUAD"".","Kullanıcı adın başkalarını
+rahatsız edebileceğinden Nintendo
+WFC kullanıcı adın
+""GHOST SQUAD"" olarak değiştirildi."
+RANKING.gvx,5,6,69,389,474,421,goldmulti,Connect to Nintendo Wi-Fi Connection?,Nintendo Wi-Fi Bağlantısına bağlanılsın mı?
+RANKING.gvx,6,6,477,389,882,421,goldmulti,Score Transmit Button.,Puan Gönder tuşuna bas.
+RANKING.gvx,7,6,69,425,474,457,goldmulti,then press the High,ardından Yüksek
+RANKING.gvx,8,6,477,425,882,457,goldmulti,"Please wait a moment,","Lütfen biraz bekle,"
+RANKING.gvx,9,6,389,225,789,275,goldmulti,Waiting for Nintendo WFC.,Nintendo WFC bekleniyor.
+RANKING.gvx,10,6,777,101,967,133,plainmulti,No ranking,Sıralama yok
+RANKING.gvx,18,6,885,373,1005,405,goldmulti,Regional #,Bölgesel #
+RANKING.gvx,19,6,885,409,1005,441,goldmulti,World #,Dünya #
+RANKING.gvx,22,6,957,33,1017,57,goldmulti,NAME:,AD:
+RANKING.gvx,38,6,389,461,689,493,goldmulti,Connecting...,Bağlanıyor...
+RANKING.gvx,39,6,645,321,955,371,goldmulti,Registration complete!,Kayıt tamamlandı!
+RANKING.gvx,40,6,137,461,387,511,goldmulti,New High Score!,Yeni Rekor!
+RANKING.gvx,42,6,889,445,989,483,redtext,NO,HAYIR
+RANKING.gvx,43,6,457,497,557,535,redtext,YES,EVET
+RANKING.gvx,64,6,561,497,681,523,rank_badge,Marshal,Mareşal
+RANKING.gvx,66,6,809,489,929,515,rank_badge,General,Orgeneral
+RANKING.gvx,68,6,437,545,557,571,rank_badge,"Lieutenant
+General",Korgeneral
+RANKING.gvx,70,6,205,581,325,607,rank_badge,Major General,Tümgeneral
+RANKING.gvx,72,6,453,573,573,599,rank_badge,"Brigadier
+General",Tuğgeneral
+RANKING.gvx,74,6,701,569,821,595,rank_badge,Colonel,Albay
+RANKING.gvx,76,6,205,609,325,635,rank_badge,"Lieutenant
+Colonel",Yarbay
+RANKING.gvx,78,6,453,601,573,627,rank_badge,Major,Binbaşı
+RANKING.gvx,80,6,701,597,821,623,rank_badge,Captain,Yüzbaşı
+RANKING.gvx,82,6,205,637,325,663,rank_badge,"First
+Lieutenant",Üsteğmen
+RANKING.gvx,84,6,453,629,573,655,rank_badge,"Second
+Lieutenant",Asteğmen
+RANKING.gvx,86,6,701,625,821,651,rank_badge,"Chief Warrant
+Officer","Kıdemli
+Astsubay"
+RANKING.gvx,88,6,97,665,217,691,rank_badge,Warrant Officer,Astsubay
+RANKING.gvx,90,6,345,657,465,683,rank_badge,"Master
+Sergeant","Kıdemli
+Çavuş"
+RANKING.gvx,92,6,593,653,713,679,rank_badge,Sergeant,Çavuş
+RANKING.gvx,94,6,841,637,961,663,rank_badge,"Private
+First Class","Kıdemli
+Er"
+RANKING.gvx,96,6,221,693,341,719,rank_badge,Private,Er
+TRAINING.gvx,7,2,921,553,976,583,goldmulti,Total,Toplam
+TRAINING.gvx,21,2,665,877,881,907,creamtext,appear now!,görünecek!
+TRAINING.gvx,22,2,213,649,533,709,creamtext,"Only high value and
+penalty targets","Artık yalnız yüksek puanlı
+ve ceza hedefleri"
+TRAINING.gvx,23,2,613,833,925,875,creamtext,and move faster!,ve hızlanır!
+TRAINING.gvx,24,2,1,913,241,973,creamtext,"Careful! Targets
+get smaller","Dikkat! Hedefler
+küçülür"
+TRAINING.gvx,25,2,373,745,741,787,creamtext,will lose points!,puan kaybedersin!
+TRAINING.gvx,26,2,245,913,469,973,creamtext,"Don't shoot these
+targets or you","Bu hedeflere ateş etme,
+yoksa"
+TRAINING.gvx,27,2,613,789,973,831,creamtext,fire at the moving targets!,hareketli hedeflere ateş et!
+TRAINING.gvx,28,2,361,877,661,907,creamtext,Aim carefully and,Dikkatlice nişan al ve
+TRAINING.gvx,34,2,1,761,371,811,redtext,Press the Action Button.,Eylem tuşuna bas.
+TRAINING.gvx,35,2,485,593,945,643,redtext,Select level with the Action Button.,Eylem tuşuyla seviye seç.
+TRAINING.gvx,36,2,473,909,743,959,redtext,View the Score Log.,Puan kaydını göster.
+TRAINING.gvx,37,2,537,645,927,695,redtext,Return to the Training Menu.,Eğitim menüsüne dön.
+TRAINING.gvx,38,2,1,597,481,647,redtext,Point to select with the Wii Remote.,Wii Remote ile işaretleyerek seç.
+TRAINING.gvx,39,2,745,909,1001,959,greenmulti,LEVEL SELECT,SEVİYE SEÇİMİ
+TRAINING.gvx,40,2,745,741,975,781,goldmulti,HIGH SCORE,YÜKSEK PUAN
+TRAINING.gvx,41,2,825,429,1003,525,plainmulti,Score Log,Puan Kaydı
+TRAINING.gvx,53,2,361,813,611,873,goldmulti,Final Stage,Son Bölüm
+TRAINING.gvx,54,2,1,977,231,1019,creamtext,Hit with all shots,Tüm atışları isabet ettir
+TRAINING.gvx,55,2,725,697,975,739,creamtext,until time runs out,süre bitene kadar
+TRAINING.gvx,56,2,233,977,433,1007,creamtext,Shoot targets,Hedeflere ateş et
+TRAINING.gvx,60,2,1,813,179,909,plainmulti,End,Bitir
+TRAINING.gvx,61,2,181,813,359,909,plainmulti,Retry,Tekrar Dene
+TRAINING.gvx,66,2,641,961,743,1003,goldmulti,SCORE,PUAN
+TRAINING.gvx,74,2,825,293,1023,383,greenmulti,START,BAŞLA
+TRAINING.gvx,77,3,129,301,249,361,goldmulti,Stage,Bölüm
+TRAINING.gvx,78,3,1,209,136,299,greenmulti,Finished,Bitti
+TRAINING.gvx,79,3,65,473,127,506,redtext,Back,Geri
+TRAINING.gvx,96,3,1,145,207,207,goldmulti,Combat Exercise,Muharebe Eğitimi
+TRAINING.gvx,98,3,209,145,409,205,creamtext,"Aim for the center
+within time limit","Süre dolmadan
+merkeze nişan al"
+TRAINING.gvx,102,3,1,1,201,71,player4,PLAYER 4,OYUNCU 4
+TRAINING.gvx,103,3,205,1,405,71,player3,PLAYER 3,OYUNCU 3
+TRAINING.gvx,104,3,1,73,201,143,player2,PLAYER 2,OYUNCU 2
+TRAINING.gvx,105,3,205,73,405,143,player1,PLAYER 1,OYUNCU 1
+TRAINING.gvx,106,3,1,473,61,508,goldmulti,hit,isabet
+TRAINING.gvx,121,4,121,145,191,185,goldmulti,Log,Kayıt
+TUTORIAL.gvx,6,6,1,277,451,327,plainmulti,"Aim at enemies with the Pointer,
+and pull the trigger to fire.","İşaretçiyle düşmanlara nişan al
+ve ateş etmek için tetiği çek."
+TUTORIAL.gvx,7,6,1,329,451,379,plainmulti,"This gun has a trigger
+shot selector and action button","Bu oyun silahında tetik, atış seçici
+ve eylem tuşu bulunur."
+TUTORIAL.gvx,12,6,421,93,511,125,goldmulti,CLEAR,BAŞARILI
+TUTORIAL.gvx,24,6,1,433,411,487,plainmulti,"Shooting mode can be changed
+by the Shot Selector.","Atış modu, atış seçiciyle
+değiştirilebilir."
+TUTORIAL.gvx,29,6,253,489,347,507,goldmulti,3SHOT BURST,3'LÜ ATIŞ
+TUTORIAL.gvx,30,6,349,489,419,507,goldmulti,SEMI AUTO,YARI OTO.
+TUTORIAL.gvx,31,7,1,313,201,361,goldmulti,HOW TO SHOOT,ATIŞ YAPMA
+TUTORIAL.gvx,33,7,349,1,476,34,whiteoutline,EXCELLENT!!!,HARİKA!!!
+TUTORIAL.gvx,34,7,369,405,496,438,goldmulti,EXCELLENT!!!,HARİKA!!!
+TUTORIAL.gvx,35,7,1,445,128,478,goldmulti,EXCELLENT!!!,HARİKA!!!
+TUTORIAL.gvx,45,7,201,365,403,403,redtext,Action Button.,Eylem Tuşu.
+TUTORIAL.gvx,46,7,409,193,507,219,plainmulti,Press the,Bas:
+TUTORIAL.gvx,48,7,1,417,367,443,plainmulti,Use Action Button at events.,Olaylarda eylem tuşunu kullan.
+TUTORIAL.gvx,55,7,225,261,441,310,goldmulti,SHOT SELECTOR,ATIŞ SEÇİCİ
+TUTORIAL.gvx,59,7,129,209,199,227,goldmulti,FULL AUTO,TAM OTO.
+TUTORIAL.gvx,61,7,1,261,221,310,goldmulti,ACTION BUTTON,EYLEM TUŞU
+PARTY.gvx,2,65,353,473,425,505,plainmulti,No,Hayır
+PARTY.gvx,3,65,429,473,499,505,plainmulti,Yes,Evet
+PARTY.gvx,5,65,197,205,255,231,goldmulti,NEW,YENİ
+PARTY.gvx,14,65,197,153,462,203,partyblue,ParadiseMode,Cennet Modu
+PARTY.gvx,15,65,181,473,351,505,goldmulti,Begin game?,Oyun başlasın mı?
+PARTY.gvx,16,65,89,237,469,269,goldmulti,the same equipment in Paradise Mode,Cennet Modunda aynı ekipmanla
+PARTY.gvx,17,65,181,401,511,433,goldmulti,the same equipment in Ninja Mode,Ninja Modunda aynı ekipmanla
+PARTY.gvx,18,65,181,437,501,469,goldmulti,All players will start with,Tüm oyuncular şöyle başlayacak:
+PARTY.gvx,21,66,413,241,495,282,plainmulti,"SELECT
+WEAPON","SİLAH
+SEÇ"
+PARTY.gvx,22,66,341,241,411,291,goldmulti,"GAME
+START","OYUNA
+BAŞLA"
+PARTY.gvx,35,66,69,193,244,243,partyred,NinjaMode,Ninja Modu
+PARTY.gvx,37,66,93,245,233,289,player1,Paradise,Cennet
+ADVERTISE.gvx,97,13,305,261,471,311,outline_red,GS METER,GS GÖSTERGESİ
+ADVERTISE.gvx,101,13,305,313,471,363,goldmulti,GS METER,GS GÖSTERGESİ
+ADVERTISE.gvx,103,13,305,365,471,415,outline_red,E-MARKER,E İŞARETÇİSİ
+ADVERTISE.gvx,105,13,1,457,167,507,goldmulti,E-MARKER,E İŞARETÇİSİ
+ADVERTISE.gvx,110,14,305,1,443,51,outline_red,RELOAD,DOLDUR
+ADVERTISE.gvx,112,14,305,53,443,103,goldmulti,RELOAD,DOLDUR
+ADVERTISE.gvx,114,14,245,229,375,279,outline_red,MISFIRE,HATALI ATIŞ
+ADVERTISE.gvx,116,14,377,209,507,259,goldmulti,MISFIRE,HATALI ATIŞ
+GAME_EN_ADV.gvx,3,0,313,749,483,811,goldmulti,"Point your gun
+out of the screen!","Oyun silahını
+ekran dışına doğrult!"
+GAME_EN_ADV.gvx,6,0,613,597,1023,627,plainmulti,Gain control by using a knife!,Bıçak kullanarak kontrolü ele geçir!
+GAME_EN_ADV.gvx,7,0,1,201,411,251,plainmulti,"Kill the enemies before the meter
+turns red!","Gösterge kırmızıya dönmeden
+düşmanları etkisiz hale getir!"
+GAME_EN_ADV.gvx,8,0,413,201,823,251,plainmulti,"The meter will rise quickly when
+you are noticed!","Fark edilirsen gösterge
+hızla yükselecek!"
+GAME_EN_ADV.gvx,9,0,1,253,411,303,plainmulti,"Start your action by pushing
+the Action button.","Eylem tuşuna basarak
+harekete geç."
+GAME_EN_ADV.gvx,10,0,1,97,451,147,plainmulti,"If the meter hits red,
+the enemy will call their backup units.","Gösterge kırmızıya ulaşırsa
+düşman takviye çağıracak."
+GAME_EN_ADV.gvx,11,0,413,253,823,303,plainmulti,"Take down the enemy before he
+launches the missile!","Füzeyi fırlatmadan önce
+düşmanı etkisiz hale getir!"
+GAME_EN_ADV.gvx,12,0,1,305,411,355,plainmulti,"Don't make a noise! Gain control
+by using a knife!","Gürültü yapma! Bıçak kullanarak
+kontrolü ele geçir!"
+GAME_EN_ADV.gvx,13,0,413,305,823,355,plainmulti,"Remove the mine by stopping
+the timer using tools!","Araçlarla sayacı durdurup
+mayını etkisiz hale getir!"
+GAME_EN_ADV.gvx,15,0,593,629,1003,659,plainmulti,Snipe using thermo-vision.,Termal görüşle nişan al.
+GAME_EN_ADV.gvx,16,0,481,1,943,51,plainmulti,"Hand-to-hand combat.
+Watch the timing and take down the enemy.","Yakın dövüş.
+Zamanlamaya dikkat et, düşmanı etkisiz hale getir."
+GAME_EN_ADV.gvx,17,0,161,665,571,695,plainmulti,Aim for the head with a single shot.,Tek atışlık kafa vuruşu yap.
+GAME_EN_ADV.gvx,18,0,1,357,411,407,plainmulti,"When the battery is used up,
+it'll take time to recharge!","Pil tükenirse
+yeniden dolması zaman alır!"
+GAME_EN_ADV.gvx,19,0,413,357,823,407,plainmulti,"Turn the light off
+for a quick battery charge!","Pilin hızla dolması için
+ışığı kapat!"
+GAME_EN_ADV.gvx,20,0,181,597,611,627,plainmulti,"While the light is on, the battery is used!",Işık açıkken pil harcanır!
+GAME_EN_ADV.gvx,21,0,1,409,411,459,plainmulti,"The meter will jump if spotted.
+Neutralize before being spotted.","Fark edilirsen gösterge sıçrar.
+Fark edilmeden düşmanı etkisiz hale getir."
+GAME_EN_ADV.gvx,22,0,453,97,903,147,plainmulti,"If the meter hits max,
+the enemy will call their backup units.","Gösterge dolarsa
+düşman takviye çağıracak."
+GAME_EN_ADV.gvx,23,0,685,513,995,543,plainmulti,Switch the circuit breaker!,Devre şalterini değiştir!
+GAME_EN_ADV.gvx,24,0,1,149,431,199,plainmulti,"You must reload the missile launcher
+after each shot! Be careful!","Her atıştan sonra fırlatıcıyı
+yeniden doldur! Dikkatli ol!"
+GAME_EN_ADV.gvx,26,0,181,565,631,595,plainmulti,Defeat the enemy within the time limit!,Süre dolmadan düşmanı yen!
+GAME_EN_ADV.gvx,28,0,413,409,823,459,plainmulti,"Launch the missile while
+you are locked onto the target.","Hedefe kilitlendiğinde
+füzeyi fırlat."
+GAME_EN_ADV.gvx,29,0,373,513,683,563,plainmulti,"Cover your comrades
+from the enemy's attacks!","Takım arkadaşlarını
+düşman saldırılarından koru!"
+GAME_EN_ADV.gvx,30,0,1,461,411,511,plainmulti,"Cut the wires in the correct order
+or else the bomb will blow.","Kabloları doğru sırayla kes,
+yoksa bomba patlar."
+GAME_EN_ADV.gvx,32,0,633,565,943,595,plainmulti,Shoot down the enemy!,Düşmanı yere ser!
+GAME_EN_ADV.gvx,33,0,573,693,983,723,plainmulti,Reload after each shot! Stay alert!,Her atıştan sonra doldur! Tetikte ol!
+GAME_EN_ADV.gvx,34,0,645,725,795,793,tactical,"Go underground
+and release
+the hostages.","Yeraltına in
+ve rehineleri
+kurtar."
+GAME_EN_ADV.gvx,35,0,149,749,309,813,tactical,"Wipe out
+the enemies
+around the ruins.","Harabelerin
+çevresindeki
+düşmanları temizle."
+GAME_EN_ADV.gvx,36,0,1,897,151,959,tactical,"Escape from the
+surrounding
+enemies.","Çevreni saran
+düşmanlardan
+kaç."
+GAME_EN_ADV.gvx,37,0,905,97,1023,143,tactical,"Remove
+enemy traps.","Düşman tuzaklarını
+temizle."
+GAME_EN_ADV.gvx,38,0,825,253,967,303,tactical,"Move straight
+into the jungle.","Doğruca
+ormana ilerle."
+GAME_EN_ADV.gvx,39,0,753,797,879,879,tactical,"Move into
+the ruins
+and wipe out
+the enemies.","Harabelere
+gir ve
+düşmanları
+temizle."
+GAME_EN_ADV.gvx,40,0,297,817,451,883,tactical,"Snipe the enemies
+and give cover
+for your allies.","Düşmanları
+uzaktan vur,
+müttefiklerini koru."
+GAME_EN_ADV.gvx,41,0,825,353,959,407,circuit_on,"Circuit B -
+Power ON","Devre B -
+Güç AÇIK"
+GAME_EN_ADV.gvx,42,0,145,961,279,1015,circuit_on,"Circuit A -
+Power ON","Devre A -
+Güç AÇIK"
+GAME_EN_ADV.gvx,43,0,1,749,147,827,tactical,"Give cover for
+the body
+guards in the
+passenger seats!","Yolcu
+koltuklarındaki
+korumaları
+koru!"
+GAME_EN_ADV.gvx,44,0,825,305,979,351,tactical,"Search using the
+night-vision","Gece görüşüyle
+ara."
+GAME_EN_ADV.gvx,45,0,865,149,1021,199,tactical,"Search using the
+thermo-vision","Termal görüşle
+ara."
+GAME_EN_ADV.gvx,46,0,605,813,749,877,tactical,"Give priority to
+search for
+the president!","Başkanı
+bulmaya
+öncelik ver!"
+GAME_EN_ADV.gvx,47,0,485,749,641,809,tactical,"Use the
+thermo vision
+and gain control","Termal görüşü
+kullan, kontrolü
+ele geçir."
+GAME_EN_ADV.gvx,48,0,1,829,157,895,tactical,"Use the
+night vision
+and gain control","Gece görüşünü
+kullan, kontrolü
+ele geçir."
+GAME_EN_ADV.gvx,49,0,825,201,975,251,tactical,"Use flashlight
+and gain control","El feneriyle
+kontrolü ele geçir."
+GAME_EN_ADV.gvx,50,0,153,897,303,959,tactical,"Rescue the
+hostages in the
+passenger seats","Yolcu
+koltuklarındaki
+rehineleri kurtar."
+GAME_EN_ADV.gvx,51,0,825,409,979,455,tactical,"Search the
+conference room.","Toplantı
+odasını ara."
+GAME_EN_ADV.gvx,52,0,281,961,415,1015,circuit_off,"Circuit A -
+Power OFF","Devre A -
+Güç KAPALI"
+GAME_EN_ADV.gvx,53,0,793,949,927,1003,circuit_off,"Circuit B -
+Power OFF","Devre B -
+Güç KAPALI"
+GAME_EN_ADV.gvx,54,0,785,461,939,507,tactical,"Power Control Room.
+Destabilize enemy.","Güç kontrol odası.
+Düşmanı dağıt."
+GAME_EN_ADV.gvx,55,0,881,797,1007,879,tactical,"Wipe out the
+enemies
+and rescue
+the hostages!","Düşmanları
+temizle
+ve rehineleri
+kurtar!"
+GAME_EN_ADV.gvx,56,0,305,885,455,947,tactical,"Make diversionary
+attack from
+outside.","Dışarıdan
+dikkat dağıtıcı
+saldırı yap."
+GAME_EN_ADV.gvx,57,0,457,901,611,947,tactical,"Make entry
+and gain control.","İçeri gir,
+kontrolü ele geçir."
+GAME_EN_ADV.gvx,58,0,161,817,295,895,tactical,"Move down to
+the basement.
+Wipe out
+the enemy.","Bodruma
+in.
+Düşmanı
+temizle."
+GAME_EN_ADV.gvx,59,0,613,901,767,947,tactical,"Give back up
+from the outside.","Dışarıdan
+destek ver."
+GAME_EN_ADV.gvx,60,0,769,901,923,947,tactical,"Make entry
+and gain control.","İçeri gir,
+kontrolü ele geçir."
+GAME_EN_ADV.gvx,61,0,417,949,547,1015,tactical,"Rescue the
+hostages held
+captive.","Esir tutulan
+rehineleri
+kurtar."
+GAME_EN_ADV.gvx,62,0,673,949,791,1015,tactical,"Wipe out
+enemy and
+gain control.","Düşmanı temizle,
+kontrolü
+ele geçir."
+GAME_EN_ADV.gvx,63,0,549,949,671,1015,tactical,"Use smoke
+grenade and
+make entry.","Sis bombasıyla
+içeri
+gir."
+GAME_EN_ADV.gvx,64,0,797,725,947,795,tactical,"Control the
+first floor.
+Save the hostages","Birinci katı
+kontrol et.
+Rehineleri kurtar."
+GAME_EN_ADV.gvx,65,0,1,665,157,747,tactical,"Move up to
+2nd floor.
+Give cover for
+the follow on squad","İkinci kata
+çık.
+Arkadan gelen
+ekibi koru."
+GAME_EN_ADV.gvx,66,0,453,813,603,879,tactical,"Control the
+First Floor and
+save the hostages","Birinci katı
+kontrol et
+ve rehineleri kurtar."
+GAME_EN_ADV.gvx,67,0,1,961,143,1023,tactical,"Remove the
+time bomb.
+Clear the route.","Saatli bombayı
+etkisiz hale getir.
+Yolu temizle."
+GAME_EN_ADV.gvx,68,0,481,53,951,95,greenmulti,Shoot the panel to choose your tactic.,Taktiğini seçmek için panele ateş et.
+GAME_EN_ADV.gvx,74,1,133,169,259,199,plainmulti,Head shot!,Kafa vuruşu!
+GAME_EN_ADV.gvx,75,1,1,169,131,211,tactical,"Snipe using
+thermo-vision.","Termal görüşle
+nişan al."
+GAME_EN_ADV.gvx,76,1,269,117,393,163,tactical,"Search the
+right cottage.","Sağdaki
+kulübeyi ara."
+GAME_EN_ADV.gvx,77,1,293,49,427,95,tactical,"Search the
+center cottage.","Ortadaki
+kulübeyi ara."
+GAME_EN_ADV.gvx,78,1,397,97,511,143,tactical,"Search the
+left cottage.","Soldaki
+kulübeyi ara."
+GAME_EN_ADV.gvx,79,1,149,69,291,115,tactical,"Attack the
+enemy hideout.","Düşman sığınağına
+saldır."
+GAME_EN_ADV.gvx,80,1,261,169,391,195,tactical,Confirmed,Onaylandı
+GAME_EN_ADV.gvx,81,1,137,121,267,167,tactical,"Break in from
+the left door!","Sol kapıdan
+içeri gir!"
+GAME_EN_ADV.gvx,82,1,373,1,509,47,tactical,"Break in from
+the right door!","Sağ kapıdan
+içeri gir!"
+GAME_EN_ADV.gvx,83,1,1,121,135,167,tactical,"Carry on with
+your mission!","Görevine
+devam et!"
+GAME_EN_ADV.gvx,84,1,221,1,371,47,tactical,"Search the
+passenger seats.","Yolcu
+koltuklarını ara."
+GAME_EN_ADV.gvx,85,1,1,73,147,119,tactical,"Search the
+passenger seats.","Yolcu
+koltuklarını ara."
+CARD.gvx,287,207,269,377,303,391,rank_small,MAR,MŞL
+CARD.gvx,288,207,341,377,371,391,rank_small,GEN,ORG
+CARD.gvx,289,207,373,377,403,391,rank_small,LTG,KORG
+CARD.gvx,290,207,405,377,435,391,rank_small,COL,ALB
+CARD.gvx,291,207,437,377,467,391,rank_small,LTC,YB
+CARD.gvx,292,207,469,377,499,391,rank_small,MAJ,BİN
+CARD.gvx,293,207,305,377,339,391,rank_small,MSG,K.ÇVŞ
+CARD.gvx,295,208,1,393,301,493,goldmulti,"Play with no
+reticle for
+more points.","Daha çok puan için
+nişangâhsız
+oyna."
+CARD.gvx,296,208,421,353,493,385,plainmulti,No,Hayır
+CARD.gvx,298,208,305,393,503,491,rank,"Accepting
+entry...","Giriş
+alınıyor..."
+CARD.gvx,301,208,421,493,511,511,plainmulti,CARD,KART
+CARD.gvx,304,208,161,497,187,511,rank_small,MG,TÜMG
+CARD.gvx,305,208,245,497,267,511,rank_small,BG,TUĞG
+CARD.gvx,306,208,1,497,31,511,rank_small,CPT,YZB
+CARD.gvx,307,208,189,497,215,511,rank_small,1LT,ÜTĞ
+CARD.gvx,308,208,33,497,63,511,rank_small,2LT,ATĞ
+CARD.gvx,309,208,269,497,291,511,rank_small,CW,K.ASB
+CARD.gvx,310,208,217,497,243,511,rank_small,WO,ASB
+CARD.gvx,311,208,65,497,95,511,rank_small,SGT,ÇVŞ
+CARD.gvx,312,208,97,497,127,511,rank_small,PFC,K.ER
+CARD.gvx,313,208,129,497,159,511,rank_small,PVT,ER
+CARD.gvx,320,209,841,93,921,119,whiteoutline,OFF,KAPALI
+CARD.gvx,321,209,925,93,1005,119,whiteoutline,ON,AÇIK
+CARD.gvx,322,209,465,757,625,790,redtext,Load,Yükle
+CARD.gvx,323,209,629,745,789,778,redtext,Erase,Sil
+CARD.gvx,324,209,281,681,481,753,goldmulti,Are you sure?,Emin misin?
+CARD.gvx,328,209,801,945,863,978,redtext,next,ileri
+CARD.gvx,334,209,693,945,797,977,goldmulti,Create new data,Yeni veri oluştur
+CARD.gvx,335,209,577,233,657,255,greenmulti,PLAYER Lv:,OYUNCU SV:
+CARD.gvx,336,209,661,233,741,255,whiteoutline,NO DATA,VERİ YOK
+CARD.gvx,339,209,949,829,1019,861,plainmulti,Yes,Evet
+CARD.gvx,340,209,281,757,461,789,goldmulti,Now Loading...,Yükleniyor...
+CARD.gvx,341,209,601,793,781,865,goldmulti,Load data?,Veri yüklensin mi?
+CARD.gvx,345,209,865,945,927,978,redtext,Back,Geri
+CARD.gvx,346,209,505,633,700,665,goldmulti,SAVE,KAYDET
+CARD.gvx,358,209,653,101,743,119,plainmulti,NEW,YENİ
+CARD.gvx,359,209,905,233,995,251,plainmulti,UNTITLED,İSİMSİZ
+CARD.gvx,365,209,517,945,599,995,goldmulti,"CHARACTER
+CHANGE","KARAKTER
+DEĞİŞTİR"
+CARD.gvx,367,209,949,777,1019,827,goldmulti,"GAME
+START","OYUNA
+BAŞLA"
+CARD.gvx,368,209,605,357,667,387,plainmulti,NEXT,İLERİ
+CARD.gvx,370,209,745,233,823,255,plainmulti,CUSTOMIZE,ÖZELLEŞTİR
+CARD.gvx,371,209,657,921,719,943,plainmulti,CONFIG,AYARLAR
+CARD.gvx,373,209,461,357,531,387,plainmulti,BACK,GERİ
+CARD.gvx,374,209,601,945,691,987,plainmulti,"CHANGE
+APPEARANCE","GÖRÜNÜMÜ
+DEĞİŞTİR"
+CARD.gvx,376,209,805,981,863,1007,goldmulti,NEW,YENİ
+CARD.gvx,396,209,385,921,451,943,rank_small,Marshal,Mareşal
+CARD.gvx,397,209,977,917,1015,939,rank_small,MAR,MŞL
+CARD.gvx,398,209,453,921,519,943,rank_small,General,Orgeneral
+CARD.gvx,399,209,985,973,1023,995,rank_small,GEN,ORG
+CARD.gvx,400,209,929,945,999,971,rank_small,"Lieutenant
+General",Korgeneral
+CARD.gvx,401,209,533,337,623,355,rank_small,Major General,Tümgeneral
+CARD.gvx,402,209,865,981,923,1007,rank_small,"Brigadier
+General",Tuğgeneral
+CARD.gvx,403,209,521,921,587,943,rank_small,Colonel,Albay
+CARD.gvx,404,209,521,997,591,1023,rank_small,"Lieutenant
+Colonel",Yarbay
+CARD.gvx,405,209,589,921,655,943,rank_small,Captain,Yüzbaşı
+CARD.gvx,406,209,593,997,663,1023,rank_small,"First
+Lieutenant",Üsteğmen
+CARD.gvx,407,209,665,989,735,1015,rank_small,"Second
+Lieutenant",Asteğmen
+CARD.gvx,408,209,745,93,839,119,rank_small,"Chief
+Warrant Officer","Kıdemli
+Astsubay"
+CARD.gvx,409,209,241,921,311,943,rank_small,CW,KD.ASB
+CARD.gvx,410,209,557,101,651,119,rank_small,Warrant Officer,Astsubay
+CARD.gvx,411,209,925,981,983,1007,rank_small,"Master
+Sergeant","Kıdemli
+Çavuş"
+CARD.gvx,412,209,313,921,383,943,rank_small,MSG,KD.ÇVŞ
+CARD.gvx,413,209,825,233,903,255,rank_small,Sergeant,Çavuş
+CARD.gvx,414,209,737,981,803,1005,rank_small,"Private
+First Class","Kıdemli
+Er"
+CARD.gvx,415,209,913,921,975,943,rank_small,Private,Er
+CARD.gvx,420,209,533,357,603,387,goldmulti,TIME,SÜRE
+CARD.gvx,425,210,105,353,187,394,plainmulti,"AIM
+RETICLE","NİŞAN
+GÖSTERGESİ"
+CARD.gvx,435,210,265,325,313,347,greenmulti,NAME:,AD:
+CARD.gvx,449,210,189,349,271,390,plainmulti,"SELECT
+WEAPON","SİLAH
+SEÇ"
+CARD.gvx,450,210,273,349,355,390,plainmulti,"SELECT
+NAME","AD
+SEÇ"
+CARD.gvx,451,210,357,349,439,390,plainmulti,"SELECT
+COSTUME","KOSTÜM
+SEÇ"
+CARD.gvx,459,210,369,325,407,347,rank_small,LTG,KORG
+CARD.gvx,460,210,409,325,447,347,rank_small,MG,TÜMG
+CARD.gvx,461,210,449,325,487,347,rank_small,BG,TUĞG
+CARD.gvx,462,210,241,489,279,511,rank_small,COL,ALB
+CARD.gvx,463,210,281,489,319,511,rank_small,LTC,YB
+CARD.gvx,464,210,317,325,367,347,rank_small,Major,Binbaşı
+CARD.gvx,465,210,321,489,359,511,rank_small,MAJ,BİN
+CARD.gvx,466,210,361,489,399,511,rank_small,CPT,YZB
+CARD.gvx,467,210,401,489,439,511,rank_small,1LT,ÜTĞ
+CARD.gvx,468,210,441,489,479,511,rank_small,2LT,ATĞ
+CARD.gvx,469,210,153,325,207,347,rank_small,PFC,KD.ER
+CARD.gvx,470,210,209,325,263,347,rank_small,PVT,ER
+CARD.gvx,478,211,49,121,175,191,rank,"Please
+Wait...","Lütfen
+Bekle..."
+CARD.gvx,482,211,241,173,303,211,whiteoutline,SP,BOŞ
+CARD.gvx,484,211,113,193,175,243,whiteoutline,END,BİTİR
+CARD.gvx,485,211,177,173,239,223,whiteoutline,BS,SİL
+CARD.gvx,486,211,177,121,247,171,goldmulti,OK,TAMAM
+CARD.gvx,553,211,365,73,403,95,rank_small,WO,ASB
+CARD.gvx,554,211,405,73,443,95,rank_small,SGT,ÇVŞ
+ENDING.gvx,39,42,309,37,821,69,whiteoutline,Original Arcade Version,Orijinal Arcade Sürümü
+ENDING.gvx,44,42,309,73,821,105,credit_role_256,Special Thanks,Özel Teşekkür
+ENDING.gvx,47,42,309,109,821,141,credit_role_256,Localization Support,Yerelleştirme Desteği
+ENDING.gvx,56,42,309,145,821,177,credit_role_256,Package & Manual Production,Ambalaj ve Kılavuz Yapımı
+ENDING.gvx,62,42,309,181,821,213,credit_role_256,Web Design,Web Tasarımı
+ENDING.gvx,64,42,1,233,513,265,credit_role_256,Publicity,Tanıtım
+ENDING.gvx,67,42,1,269,513,301,credit_role_256,Technical Support,Teknik Destek
+ENDING.gvx,68,42,1,305,513,337,credit_role_256,Supervisor,Sorumlu
+ENDING.gvx,70,42,1,341,513,373,credit_role_256,Creative Producer,Yaratıcı Yapımcı
+ENDING.gvx,71,42,517,289,773,321,whiteoutline,Wii EDITION STAFF,Wii SÜRÜMÜ EKİBİ
+ENDING.gvx,75,42,1,377,513,409,credit_role_256,Language Testers,Dil Test Uzmanları
+ENDING.gvx,76,42,1,413,513,445,credit_role_256,Senior Language Team Lead,Kıdemli Dil Ekip Lideri
+ENDING.gvx,78,42,1,449,513,481,credit_role_256,QA Shift Managers,Kalite Güvence Vardiya Müdürleri
+ENDING.gvx,79,42,1,485,513,517,credit_role_256,Localisation Manager,Yerelleştirme Müdürü
+ENDING.gvx,80,42,1,521,513,553,credit_role_256,Head of Development Services,Geliştirme Hizmetleri Başkanı
+ENDING.gvx,81,42,1,557,513,589,credit_role_256,Brand Manager,Marka Müdürü
+ENDING.gvx,82,42,1,593,513,625,credit_role_256,"Producer, Localisation",Yerelleştirme Yapımcısı
+ENDING.gvx,83,42,1,629,513,661,credit_role_256,"Head of Studio, Localisation",Yerelleştirme Stüdyosu Başkanı
+ENDING.gvx,84,42,1,665,513,697,credit_role_256,Director of European Marketing,Avrupa Pazarlama Direktörü
+ENDING.gvx,85,42,1,701,513,733,credit_role_256,Development Director,Geliştirme Direktörü
+ENDING.gvx,90,42,1,737,513,769,credit_role_256,Special Thanks,Özel Teşekkür
+ENDING.gvx,93,42,1,773,513,805,credit_role_256,Mastering Lab Technician,Mastering Laboratuvarı Teknisyeni
+ENDING.gvx,94,42,1,809,513,841,credit_role_256,Mastering Lab Supervisor,Mastering Laboratuvarı Sorumlusu
+ENDING.gvx,96,42,1,845,513,877,credit_role_256,Creative Services Manager,Yaratıcı Hizmetler Müdürü
+ENDING.gvx,97,42,1,881,513,913,credit_role_256,Public Relations Manager,Halkla İlişkiler Müdürü
+ENDING.gvx,98,42,1,917,513,949,credit_role_256,Product Manager,Ürün Müdürü
+ENDING.gvx,99,42,1,953,513,985,credit_role_256,Director of Marketing,Pazarlama Direktörü
+ENDING.gvx,100,42,1,989,513,1021,credit_role_256,Associate Producer,Yardımcı Yapımcı
+ENDING.gvx,110,42,957,1,1021,33,whiteoutline,CAST,SESLENDİRME
+ENDING.gvx,111,43,1,397,511,429,credit_role_256,Standards Specialist,Standartlar Uzmanı
+ENDING.gvx,112,43,513,397,1023,429,credit_role_256,QA Lead,Kalite Güvence Lideri
+ENDING.gvx,113,43,1,433,511,465,credit_role_256,Senior QA Lead,Kıdemli Kalite Güvence Lideri
+ENDING.gvx,114,43,1,637,513,653,credit_role_256,Executive Producer,Yönetici Yapımcı
+ENDING.gvx,115,43,1,657,513,673,credit_role_256,Executive Adviser,Yönetici Danışmanı
+ENDING.gvx,116,43,1,677,513,693,credit_role_256,Lead Producer,Baş Yapımcı
+ENDING.gvx,117,43,1,697,513,713,credit_role_256,Product Test,Ürün Testi
+ENDING.gvx,118,43,1,717,513,733,credit_role_256,Production Control,Üretim Kontrolü
+ENDING.gvx,119,43,1,737,513,753,credit_role_256,Sales,Satış
+ENDING.gvx,120,43,1,757,513,773,credit_role_256,Promotion,Tanıtım
+ENDING.gvx,121,43,1,777,513,793,credit_role_256,Standards Technicians,Standartlar Teknisyenleri
+ENDING.gvx,122,43,1,797,513,813,credit_role_256,Standards Coordinator,Standartlar Koordinatörü
+ENDING.gvx,128,43,1,817,513,833,credit_role_256,Testers,Test Uzmanları
+ENDING.gvx,129,43,1,613,511,633,credit_role_256,Team Lead,Ekip Lideri
+ENDING.gvx,131,43,1,837,513,853,credit_role_256,Localisation Coordinator,Yerelleştirme Koordinatörü
+ENDING.gvx,132,43,1,857,513,873,credit_role_256,President/COO,Başkan/Operasyon Direktörü
+ENDING.gvx,133,43,1,877,513,893,credit_role_256,CEO,Genel Müdür
+ENDING.gvx,134,43,1,897,513,913,credit_role_256,Hardware Technician,Donanım Teknisyeni
+ENDING.gvx,135,43,513,433,1023,465,credit_role_256,Asst. Compliancy Lead Analyst,Yrd. Uyumluluk Baş Analisti
+ENDING.gvx,136,43,1,469,511,501,credit_role_256,Standards Supervisor,Standartlar Sorumlusu
+ENDING.gvx,137,43,513,469,1023,501,credit_role_256,QA Testers,Kalite Güvence Test Uzmanları
+ENDING.gvx,138,43,1,505,511,537,credit_role_256,Asst. QA Lead,Yrd. Kalite Güvence Lideri
+ENDING.gvx,139,43,513,505,1023,537,credit_role_256,Asst. QA Supervisor,Yrd. Kalite Güvence Sorumlusu
+ENDING.gvx,140,43,1,541,511,573,credit_role_256,QA Supervisor,Kalite Güvence Sorumlusu
+ENDING.gvx,141,43,513,541,1023,573,credit_role_256,Development Operations Director,Geliştirme Operasyonları Direktörü
+ENDING.gvx,142,43,1,577,511,609,credit_role_256,VP of Marketing,Pazarlama Başkan Yardımcısı
+ENDING.gvx,143,43,513,577,1023,609,credit_role_256,Producer,Yapımcı
+ENDING.gvx,144,43,1,1,513,33,credit_role_256,Localization Manager,Yerelleştirme Müdürü
+ENDING.gvx,145,43,1,37,513,69,credit_role_256,VP of Product Development,Ürün Geliştirme Başkan Yardımcısı
+ENDING.gvx,146,43,1,73,513,105,credit_role_256,President/COO,Başkan/Operasyon Direktörü
+ENDING.gvx,147,43,1,109,513,141,credit_role_256,CEO,Genel Müdür
+ENDING.gvx,150,43,1,917,513,933,credit_role_256,Sound,Ses
+ENDING.gvx,153,43,1,181,513,213,credit_role_256,2D Designers,2B Tasarımcılar
+ENDING.gvx,161,43,1,217,513,249,credit_role_256,Programmers,Programcılar
+ENDING.gvx,165,43,1,253,513,285,credit_role_256,Technical Expert,Teknik Uzman
+ENDING.gvx,169,43,1,289,513,321,credit_role_256,Stage Designers,Bölüm Tasarımcıları
+ENDING.gvx,172,43,1,325,513,357,credit_role_256,Character Designers,Karakter Tasarımcıları
+ENDING.gvx,173,43,1,937,513,953,credit_role_256,Art Director,Sanat Direktörü
+ENDING.gvx,175,43,517,733,773,749,credit_role_160,Assistant Director,Yönetmen Yardımcısı
+ENDING.gvx,177,43,1,957,513,973,credit_role_256,Planners,Planlamacılar
+ENDING.gvx,178,43,1,977,513,993,credit_role_256,Director,Yönetmen
+ENDING.gvx,179,43,1,361,513,393,credit_role_256,Project Manager,Proje Müdürü
+ENDING.gvx,180,43,517,773,773,789,credit_role_128,Producer,Yapımcı
+ENDING.gvx,181,43,1,997,513,1013,credit_role_256,GUEST APPEARANCE,KONUK OYUNCU
+ENDING.gvx,184,43,517,833,773,849,credit_role_128,PRESIDENT,BAŞKAN
+ENDING.gvx,187,43,517,893,773,909,credit_role_128,COMMANDER,KOMUTAN
+ANIME_GAME.gvx,28,17,277,65,347,105,anim_red,OK!,TAMAM!
+ANIME_GAME.gvx,29,17,349,65,419,105,anim_blue,OK!,TAMAM!
+ANIME_GAME.gvx,30,17,1,437,64,468,anim_red,GOOD!!,İYİ!!
+ANIME_GAME.gvx,31,17,69,437,132,468,anim_blue,GOOD!!,İYİ!!
+ANIME_GAME.gvx,32,17,17,173,101,203,goldmulti,Lv BONUS,SV BONUSU
+ANIME_GAME.gvx,35,17,89,129,179,159,anim_green,2 BODY,2 GÖVDE
+ANIME_GAME.gvx,38,17,257,229,339,259,rank_small,Medal,Madalya
+ANIME_GAME.gvx,39,17,341,229,423,259,rank_small,First aid box,İlk yardım kutusu
+ANIME_GAME.gvx,40,17,425,229,507,259,rank_small,Compensator,Dengeleyici
+ANIME_GAME.gvx,41,17,53,473,111,503,rank_small,Armor I,Zırh I
+ANIME_GAME.gvx,42,17,417,261,499,291,rank_small,Dot Sight,Nokta Nişangâh
+ANIME_GAME.gvx,80,17,433,197,511,227,anim_red,ALERT,ALARM
+ANIME_GAME.gvx,81,17,189,325,267,355,anim_blue,ALERT,ALARM
+ANIME_GAME.gvx,82,17,269,313,347,343,anim_gold,ALERT,ALARM
+ANIME_GAME.gvx,83,17,437,337,507,367,anim_gold,GET!,ALINDI!
+ANIME_GAME.gvx,97,17,421,65,491,107,anim_gold,NO!,HAYIR!
+ANIME_GAME.gvx,98,17,181,129,271,159,anim_red,2 BODY,2 GÖVDE
+ANIME_GAME.gvx,99,17,273,129,363,159,anim_blue,2 BODY,2 GÖVDE
+ANIME_GAME.gvx,110,17,341,421,411,451,anim_gold,NEW,YENİ
+ANIME_GAME.gvx,111,17,281,393,359,419,anim_red,Hostage,Rehine
+ANIME_GAME.gvx,112,17,17,129,87,169,anim_gold,OK!,TAMAM!
+ANIME_GAME.gvx,113,17,433,449,503,471,whiteoutline,DANGER,TEHLİKE
+ANIME_GAME.gvx,114,17,437,369,511,391,whiteoutline,CAUTION,DİKKAT
+ANIME_GAME.gvx,118,17,137,433,200,464,anim_gold,GOOD!!,İYİ!!
+ANIME_GAME.gvx,126,18,257,313,287,335,rank_small,LIFE,CAN
+ANIME_GAME.gvx,169,18,469,281,505,301,goldmulti,"OVER
+HEAT","AŞIRI
+ISINMA"
+ANIME_GAME.gvx,181,18,393,105,443,135,goldmulti,Name,Ad
+ANIME_GAME.gvx,201,18,157,313,207,335,anim_red,Mine,Mayın
+ANIME_GAME.gvx,202,18,433,137,495,159,whiteoutline,SAFETY,GÜVENLİ
+ANIME_GAME.gvx,203,18,209,313,255,335,whiteoutline,PULL!,ÇEK!
+ANIME_GAME.gvx,223,19,365,349,507,433,anim_gold,"MISS
+SHOT!!",ISKA!!
+ANIME_GAME.gvx,241,19,301,161,491,191,goldmulti,Enemy Neutralize Bonus,Düşman İmha Bonusu
+ANIME_GAME.gvx,242,19,1,441,319,507,goldmulti,MISSION CLEAR,GÖREV BAŞARILI
+ANIME_GAME.gvx,244,19,273,197,471,287,greenmulti,START,BAŞLA
+ANIME_GAME.gvx,245,19,1,349,363,439,anim_blue,YOU GAVE UP,VAZGEÇTİN
+ANIME_GAME.gvx,250,20,365,1,507,85,anim_green,"MISS
+SHOT!!",ISKA!!
+ANIME_GAME.gvx,251,20,353,93,495,177,anim_red,"MISS
+SHOT!!",ISKA!!
+ANIME_GAME.gvx,257,20,357,389,507,451,goldmulti,RELOAD,DOLDUR
+ANIME_GAME.gvx,261,20,361,181,503,265,anim_blue,"MISS
+SHOT!!",ISKA!!
+ANIME_GAME.gvx,263,20,101,389,355,479,greenmulti,TIME UP,SÜRE BİTTİ
+ANIME_GAME.gvx,264,20,1,1,363,91,greenmulti,GAME OVER,OYUN BİTTİ
+ANIME_GAME.gvx,265,20,1,93,351,183,greenmulti,CONTINUE?,DEVAM MI?
+ANIME_GAME.gvx,266,20,101,297,371,387,greenmulti,ABORTED,İPTAL EDİLDİ
+ANIME_GAME.gvx,275,21,389,429,499,479,anim_gold,DOWN,YIKILDI
+ANIME_GAME.gvx,276,21,133,361,387,427,anim_green,EXCELLENT!!!,HARİKA!!!
+ANIME_GAME.gvx,277,21,133,429,387,491,greenmulti,GAME OVER,OYUN BİTTİ
+ANIME_GAME.gvx,292,21,261,189,475,264,anim_blue,FAILED,BAŞARISIZ
+ANIME_GAME.gvx,293,21,1,189,259,266,anim_gold,SUCCESS!,BAŞARI!
+ANIME_GAME.gvx,294,21,257,1,511,91,greenmulti,MISSION,GÖREV
+ANIME_GAME.gvx,295,21,1,97,255,187,greenmulti,CLEARED,TAMAMLANDI
+ANIME_GAME.gvx,305,21,449,481,511,499,goldmulti,CHANGE,DEĞİŞTİR
+ANIME_GAME.gvx,308,22,37,1,291,67,anim_red,EXCELLENT!!!,HARİKA!!!
+ANIME_GAME.gvx,309,22,37,69,291,135,anim_blue,EXCELLENT!!!,HARİKA!!!
+ANIME_GAME.gvx,327,22,37,137,291,203,goldmulti,AREA CLEAR,BÖLGE TEMİZ
+ANIME_GAME.gvx,329,22,181,341,435,403,greenmulti,CONTINUE?,DEVAM MI?
+ANIME_GAME.gvx,331,22,421,457,511,499,anim_gold,HELP!,YARDIM!
+ANIME_GAME.gvx,332,22,37,205,291,271,outline_white,EXCELLENT!!!,HARİKA!!!
+ANIME_GAME.gvx,333,22,37,273,291,339,anim_gold,EXCELLENT!!!,HARİKA!!!
+ANIME_GAME.gvx,335,23,313,345,439,407,anim_green,GOOD!!,İYİ!!
+ANIME_GAME.gvx,336,23,1,409,127,471,anim_red,GOOD!!,İYİ!!
+ANIME_GAME.gvx,337,23,129,409,255,471,anim_blue,GOOD!!,İYİ!!
+ANIME_GAME.gvx,342,23,345,273,435,291,goldmulti,OVER HEAT,AŞIRI ISINMA
+ANIME_GAME.gvx,344,23,337,125,499,187,outline_white,RELOAD,DOLDUR
+ANIME_GAME.gvx,351,23,361,293,503,343,anim_gold,ABORTED,İPTAL EDİLDİ
+ANIME_GAME.gvx,355,23,345,221,507,271,anim_gold,EXCELLENT!!!,HARİKA!!!
+ANIME_GAME.gvx,358,23,257,1,419,91,greenmulti,OVER,BİTTİ
+ANIME_GAME.gvx,365,23,437,273,499,291,anim_blue,BATTERY,PİL
+ANIME_GAME.gvx,366,24,1,433,111,483,anim_green,DOWN,YIKILDI
+ANIME_GAME.gvx,367,24,113,425,223,475,anim_red,DOWN,YIKILDI
+ANIME_GAME.gvx,368,24,333,477,459,507,anim_gold,DOUBLE DOWN,ÇİFTE İNDİRME
+ANIME_GAME.gvx,381,24,129,1,267,51,anim_gold,SUCCESS,BAŞARI
+ANIME_GAME.gvx,382,24,269,1,403,51,anim_gold,MISSION,GÖREV
+ANIME_GAME.gvx,383,24,405,1,507,51,anim_blue,FAILED,BAŞARISIZ
+ANIME_GAME.gvx,384,24,345,53,479,103,anim_gold,CLEARED,TAMAMLANDI
+ANIME_GAME.gvx,386,24,345,105,495,135,goldmulti,Event Clear Bonus,Olay Başarı Bonusu
+ANIME_GAME.gvx,387,24,153,477,331,507,goldmulti,Accuracy Rate Bonus,İsabet Oranı Bonusu
+ANIME_GAME.gvx,388,24,225,425,335,475,anim_gold,GOOD!!,İYİ!!
+ANIME_GAME.gvx,389,24,413,281,511,331,anim_blue,FAILED,BAŞARISIZ
+ANIME_GAME.gvx,390,24,337,425,447,475,anim_blue,DOWN,YIKILDI
+ANIME_GAME.gvx,400,24,269,289,411,331,anim_gold,ENTRANCE,GİRİŞ
+ANIME_GAME.gvx,402,24,1,1,127,63,anim_gold,GOOD!!,İYİ!!
+ANIME_GAME.gvx,410,25,349,285,476,318,anim_green,EXCELLENT!!!,HARİKA!!!
+ANIME_GAME.gvx,411,25,349,321,476,354,anim_red,EXCELLENT!!!,HARİKA!!!
+ANIME_GAME.gvx,412,25,1,381,128,414,anim_blue,EXCELLENT!!!,HARİKA!!!
+ANIME_GAME.gvx,413,25,345,221,423,281,anim_green,OK!,TAMAM!
+ANIME_GAME.gvx,414,25,425,221,503,281,anim_red,OK!,TAMAM!
+ANIME_GAME.gvx,415,25,1,317,79,377,anim_blue,OK!,TAMAM!
+ANIME_GAME.gvx,417,25,385,453,511,483,anim_green,DOUBLE DOWN,ÇİFTE İNDİRME
+ANIME_GAME.gvx,433,25,153,165,243,219,anim_red,ALERT,ALARM
+ANIME_GAME.gvx,434,25,245,165,335,219,anim_blue,ALERT,ALARM
+ANIME_GAME.gvx,435,25,337,165,427,219,anim_gold,ALERT,ALARM
+ANIME_GAME.gvx,436,25,161,317,255,367,anim_gold,OVER,BİTTİ
+ANIME_GAME.gvx,437,25,1,453,87,503,anim_blue,MISS,ISKA
+ANIME_GAME.gvx,450,25,89,453,191,495,goldmulti,Score,Puan
+ANIME_GAME.gvx,451,25,193,453,287,495,goldmulti,Clear,Başarı
+ANIME_GAME.gvx,460,25,265,417,391,451,anim_green,Commander,Komutan
+ANIME_GAME.gvx,465,25,289,453,383,495,anim_blue,HELP!,YARDIM!
+ANIME_GAME.gvx,466,25,393,417,503,451,anim_gold,ATTACK!,SALDIR!
+ANIME_GAME.gvx,469,25,133,417,260,450,anim_gold,EXCELLENT!!!,HARİKA!!!
+ANIME_GAME.gvx,470,25,81,317,159,377,anim_gold,OK!,TAMAM!
+ANIME_GAME.gvx,475,25,257,309,347,359,anim_gold,BOSS,PATRON
+ANIME_GAME.gvx,483,26,425,229,495,271,anim_green,NO!,HAYIR!
+ANIME_GAME.gvx,484,26,253,445,323,487,anim_red,NO!,HAYIR!
+ANIME_GAME.gvx,485,26,325,445,395,487,anim_blue,NO!,HAYIR!
+ANIME_GAME.gvx,486,26,397,433,467,473,anim_green,OK!,TAMAM!
+ANIME_GAME.gvx,487,26,129,313,219,345,anim_green,CLEAR,BAŞARILI
+ANIME_GAME.gvx,488,26,221,313,311,345,anim_red,CLEAR,BAŞARILI
+ANIME_GAME.gvx,489,26,313,305,403,337,anim_blue,CLEAR,BAŞARILI
+ANIME_GAME.gvx,490,26,441,477,504,508,anim_green,GOOD!!,İYİ!!
+ANIME_GAME.gvx,492,26,257,157,367,187,anim_gold,QUICK SHOT,HIZLI ATIŞ
+ANIME_GAME.gvx,493,26,201,241,311,271,anim_green,QUICK SHOT,HIZLI ATIŞ
+ANIME_GAME.gvx,494,26,409,85,507,115,anim_gold,HEAD SHOT,KAFA VURUŞU
+ANIME_GAME.gvx,495,26,337,401,435,431,anim_green,HEAD SHOT,KAFA VURUŞU
+ANIME_GAME.gvx,496,26,177,53,295,83,anim_gold,GOOD SHOT,İYİ ATIŞ
+ANIME_GAME.gvx,497,26,297,53,415,83,anim_green,GOOD SHOT,İYİ ATIŞ
+ANIME_GAME.gvx,498,26,417,117,507,147,anim_gold,2 BODY,2 GÖVDE
+ANIME_GAME.gvx,499,26,49,101,167,131,anim_gold,2BODY 1HEAD,2 GÖVDE 1 KAFA
+ANIME_GAME.gvx,500,26,169,101,287,131,anim_green,2BODY 1HEAD,2 GÖVDE 1 KAFA
+ANIME_GAME.gvx,509,26,449,1,511,31,rank_small,Armor II,Zırh II
+ANIME_GAME.gvx,510,26,377,185,459,227,rank_small,"High Cap
+Magazine","Geniş Kapasiteli
+Şarjör"
+ANIME_GAME.gvx,526,26,17,289,127,319,tactical,START,BAŞLA
+ANIME_GAME.gvx,528,26,233,189,303,239,goldmulti,NEW,YENİ
+ANIME_GAME.gvx,531,26,17,245,99,287,goldmulti,TIME,SÜRE
+ANIME_GAME.gvx,532,26,305,189,375,239,anim_green,OK!,TAMAM!
+ANIME_GAME.gvx,537,26,241,273,351,303,anim_red,QUICK SHOT,HIZLI ATIŞ
+ANIME_GAME.gvx,538,26,353,273,463,303,anim_blue,QUICK SHOT,HIZLI ATIŞ
+ANIME_GAME.gvx,539,26,53,465,151,495,anim_red,HEAD SHOT,KAFA VURUŞU
+ANIME_GAME.gvx,540,26,153,465,251,495,anim_blue,HEAD SHOT,KAFA VURUŞU
+ANIME_GAME.gvx,541,26,289,85,407,115,anim_red,GOOD SHOT,İYİ ATIŞ
+ANIME_GAME.gvx,542,26,297,117,415,147,anim_blue,GOOD SHOT,İYİ ATIŞ
+ANIME_GAME.gvx,543,26,321,1,447,31,anim_red,DOUBLE DOWN,ÇİFTE İNDİRME
+ANIME_GAME.gvx,544,26,49,69,175,99,anim_blue,DOUBLE DOWN,ÇİFTE İNDİRME
+ANIME_GAME.gvx,545,26,17,161,135,191,anim_red,2BODY 1HEAD,2 GÖVDE 1 KAFA
+ANIME_GAME.gvx,546,26,137,157,255,187,anim_blue,2BODY 1HEAD,2 GÖVDE 1 KAFA
+ANIME_GAME.gvx,547,26,369,149,467,183,anim_green,President,Başkan
+ANIME_GAME.gvx,552,26,245,409,335,441,anim_gold,CLEAR,BAŞARILI
+ANIME_GAME.gvx,555,26,17,321,127,351,rank_small,START,BAŞLA
+GAME_MISSION1.gvx,9,5,389,281,497,303,anim_gold,LOCK ON,KİLİTLEN
+GAME_MISSION1.gvx,10,5,257,309,365,331,anim_green,LOCK ON,KİLİTLEN
+GAME_MISSION1.gvx,11,5,369,309,477,331,anim_red,LOCK ON,KİLİTLEN
+GAME_MISSION1.gvx,12,5,193,417,301,439,anim_blue,LOCK ON,KİLİTLEN
+GAME_MISSION1.gvx,24,5,129,385,255,415,graybold,HOTEL,OTEL
+GAME_MISSION1.gvx,25,5,257,369,383,399,graybold,OUT OF DOORS,DIŞ MEKÂN
+GAME_MISSION1.gvx,26,5,385,369,511,399,graybold,RESTAURANT,RESTORAN
+GAME_MISSION1.gvx,27,5,1,437,127,467,graybold,ENTRANCE,GİRİŞ
+GAME_MISSION1.gvx,32,5,1,337,235,383,tactical,"Keep your sight on
+target to lock on.","Kilitlenmek için nişangâhı
+hedef üzerinde tut."
+GAME_MISSION2.gvx,11,2,301,165,427,195,graybold,CARGO AREA,KARGO BÖLGESİ
+GAME_MISSION2.gvx,12,2,1,301,127,331,graybold,CABIN AREA,KABİN BÖLGESİ
+GAME_MISSION2.gvx,13,2,129,301,255,331,graybold,COCKPIT AREA,KOKPİT BÖLGESİ
+GAME_MISSION3.gvx,7,3,133,61,243,83,graybold,RIVER AREA,NEHİR BÖLGESİ
+GAME_MISSION3.gvx,8,3,133,85,243,107,graybold,FOREST AREA,ORMAN BÖLGESİ
+GAME_MISSION3.gvx,9,3,65,165,215,187,graybold,HIDE-OUT AREA,SIĞINAK BÖLGESİ
+CARD.gvx,299,208,421,1,467,351,rot_dot,CONFIG,AYARLAR
+CARD.gvx,426,210,153,1,199,323,rot_dot,DATA CHANGE,VERİ DEĞİŞTİR
+CARD.gvx,441,210,105,1,151,351,rot_dot,CANGE APPEARANCE,GÖRÜNÜMÜ DEĞİŞTİR
+CARD.gvx,442,210,201,1,247,323,rot_dot,PLEASE WAIT,LÜTFEN BEKLE
+CARD.gvx,443,210,249,1,295,323,rot_dot,CARD RECOVERY,KART KURTARMA
+CARD.gvx,444,210,297,1,343,323,rot_dot,SELECT WEAPON,SİLAH SEÇ
+CARD.gvx,445,210,345,1,391,323,rot_dot,COSTUME SELECT,KOSTÜM SEÇ
+CARD.gvx,446,210,393,1,439,323,rot_dot,PLAYER DATA,OYUNCU VERİLERİ
+CARD.gvx,447,210,441,1,487,323,rot_dot,ENTER YOUR NAME,ADINI GİR
+CARD.gvx,479,211,1,1,47,323,rot_dot,ENTER YOUR CARD,KARTINI TAK
+CARD.gvx,565,214,1,1,241,241,goldmulti,"Because
+your user name
+is inappropriate
+or may offend others,
+your user name
+has been changed to
+""GHOST SQUAD"".","Kullanıcı adın
+uygunsuz olduğu
+veya başkalarını
+rahatsız edebileceği için
+kullanıcı adın
+""GHOST SQUAD"" olarak
+değiştirildi."
+RESULT.gvx,131,126,1,1,47,491,rot_dot,INTERNET RANKING PASSWORD,İNTERNET SIRALAMA ŞİFRESİ
+RESULT.gvx,170,127,105,1,151,323,rot_dot,PLAYER'S DATA,OYUNCU VERİLERİ
+RESULT.gvx,171,127,153,1,199,323,rot_dot,NOW SAVING,KAYDEDİLİYOR
+PARTY.gvx,12,65,1,1,87,301,rot_rank,"Please
+Wait...","Lütfen
+Bekle..."
+PARTY.gvx,20,65,89,1,194,233,rot_rank,"Awaiting
+Entry","Giriş
+Bekleniyor"
+PARTY.gvx,42,67,1,1,47,323,rot_dot,PLAYER DATA,OYUNCU VERİLERİ
+RANKING.gvx,98,6,997,209,1023,251,ordinal,th,.
+RANKING.gvx,99,6,993,257,1019,299,ordinal,st,.
+RANKING.gvx,100,6,997,301,1023,343,ordinal,rd,.
+RANKING.gvx,101,6,989,553,1023,595,ordinal,nd,.
+MODERANK.gvx,104,9,997,265,1023,307,ordinal,th,.
+MODERANK.gvx,105,9,457,761,483,803,ordinal,st,.
+MODERANK.gvx,153,9,485,761,511,803,ordinal,th,.
+MODERANK.gvx,154,9,513,761,539,803,ordinal,st,.
+MODERANK.gvx,207,9,541,761,567,803,ordinal,rd,.
+MODERANK.gvx,208,9,421,761,455,803,ordinal,nd,.
+SELECT.gvx,29,27,425,1,503,71,goldmulti,Lv.,Sv.
+ANIME_GAME.gvx,438,25,193,1,271,71,goldmulti,Lv.,Sv.
+TRAINING.gvx,19,2,885,877,915,907,plainmulti,Lv.,Sv.
+TRAINING.gvx,31,2,917,877,947,907,goldmulti,Lv.,Sv.
+TRAINING.gvx,76,3,485,189,511,231,ordinal,th,.
+TRAINING.gvx,147,4,1,1,79,71,goldmulti,Lv.,Sv.
+CALIBRATION.gvx,5,1,273,373,483,413,"mixed@0,0,105,40,white;134,0,210,40,white","PRESS THE
+BUTTON","ŞU TUŞA
+BAS"
+GAME_EN_ADV.gvx,4,0,413,461,783,511,"mixed@0,0,370,27,plain;155,27,370,50,plain","Kill the enemy within
+seconds!","Düşmanı vur:
+saniye içinde!"
+GAME_EN_ADV.gvx,5,0,1,513,371,563,"mixed@0,0,370,27,plain;155,27,370,50,plain","Wipe out the enemies within
+seconds!","Tüm düşmanları vur:
+saniye içinde!"
+GAME_EN_ADV.gvx,14,0,181,629,591,659,"mixed@0,0,235,30,plain;266,0,410,30,plain","Remove more than
+landmines!","Mayın temizle:
+adetten fazla!"
+GAME_EN_ADV.gvx,25,0,433,149,863,199,"mixed@0,0,289,25,plain;325,0,430,25,plain;0,25,430,50,plain","Don't let any more than
+enemies
+get through the entrance!","Girişten en fazla
+düşman
+geçebilsin!"
+GAME_EN_ADV.gvx,27,0,573,661,983,691,"mixed@0,0,247,30,plain;295,0,410,30,plain","Pull the trigger after
+seconds.","Tetiği çekmeden
+saniye bekle."
+GAME_EN_ADV.gvx,31,0,161,697,571,727,"mixed@0,0,217,30,plain;249,0,410,30,plain","Detain at least
+hostages.","En az
+rehineyi tut."
+GAME_MISSION1.gvx,23,5,257,197,387,307,"mixed@14,10,118,39,solid_m",CLEARED,TAMAMLANDI
+GAME_MISSION2.gvx,10,2,301,1,431,111,"mixed@14,10,118,39,solid_m",CLEARED,TAMAMLANDI
+GAME_MISSION3.gvx,6,3,1,1,131,111,"mixed@14,10,118,39,solid_m",CLEARED,TAMAMLANDI
+RANKING.gvx,59,6,957,1,1019,31,goldmulti,01st,01.
+RANKING.gvx,60,6,389,277,949,305,"mixed@4,5,61,24,solid_r;272,5,335,24,solid_r;406,5,470,24,solid_r","NAME
+CLASS
+SCORE","AD
+RÜTBE
+PUAN"
+RESULT.gvx,106,124,281,233,441,375,"mixed@0,0,97,22,gold;15,26,100,43,solid_g;15,44,110,61,solid_g;15,77,95,95,solid_g;15,97,140,115,solid_g","THIS GAME
+SCORE
+GS METER
+MEDAL
+PROGRESS LEVEL","BU OYUN
+PUAN
+GS GÖSTERGESİ
+MADALYA
+İLERLEME DÜZEYİ"
+RESULT.gvx,154,126,201,89,361,215,"mixed@0,0,97,25,gold",ITEM,EŞYA
+RESULT.gvx,187,127,1,473,183,499,"mixed@134,2,163,23,white",NEXT LEVEL,YENİ~SEVİYE
+RESULT.gvx,190,127,201,77,361,159,"mixed@0,0,97,24,gold;118,49,148,72,solid_g","EXP
+NEXT LEVEL","DP
+YENİ~SEVİYE"
+RESULT.gvx,220,128,389,449,511,497,blur_gold,"Congratulations!
+You have completed the game!","Tebrikler!
+Oyunu tamamladın!"
+RESULT.gvx,275,129,345,157,471,179,"mixed@2,4,42,19,ordinal;43,4,83,19,ordinal;84,4,124,19,ordinal","1st
+2nd
+3rd","1.
+2.
+3."
+RESULT.gvx,276,129,1,57,161,107,"mixed@0,0,97,19,gold",BEST SCORE,EN İYİ PUAN
+RESULT.gvx,277,129,165,53,325,103,"mixed@0,0,97,19,gold",PLAY,OYUN
+RESULT.gvx,278,129,329,53,489,103,"mixed@0,0,97,19,gold",EXP,DP
+RESULT.gvx,279,129,1,109,161,159,"mixed@0,0,97,19,gold",LEVEL,SEVİYE
+RESULT.gvx,280,129,165,105,325,155,"mixed@0,0,98,19,gold",CLASS,RÜTBE
+CARD.gvx,384,209,785,781,945,863,"mixed@0,0,97,24,gold;118,49,148,72,solid_g","EXP
+NEXT LEVEL","DP
+YENİ~SEVİYE"
+CARD.gvx,385,209,153,261,313,387,"mixed@0,0,97,25,gold",ITEM,EŞYA
+CARD.gvx,386,209,669,337,829,387,"mixed@0,0,97,19,gold",BEST SCORE,EN İYİ PUAN
+CARD.gvx,387,209,833,329,993,379,"mixed@0,0,97,19,gold",PLAY,OYUN
+CARD.gvx,388,209,705,617,865,667,"mixed@0,0,97,19,gold",EXP,DP
+CARD.gvx,389,209,601,869,761,919,"mixed@0,0,97,19,gold",LEVEL,SEVİYE
+CARD.gvx,390,209,765,869,925,919,"mixed@0,0,98,19,gold",CLASS,RÜTBE
+ANIME_GAME.gvx,522,26,17,193,87,243,"mixed@0,24,70,50,badge_y",YELLOW,SARI
+ANIME_GAME.gvx,523,26,89,193,159,243,"mixed@0,24,70,50,badge_r",RED,KIRMIZI
+ANIME_GAME.gvx,524,26,161,189,231,239,"mixed@0,24,70,50,badge_b",BLUE,MAVİ
+TRAINING.gvx,112,4,193,145,248,187,goldmulti,4th,4.
+ENDING.gvx,149,43,1,145,513,177,credit_role_285,Game Developed by,Geliştiren:
+SELECT.gvx,38,27,369,453,467,483,"mixed@58,0,98,30,time_blue",P.M.,ÖS
+SELECT.gvx,51,28,1,477,99,507,"mixed@58,0,98,30,time_blue",P.M.,ÖS
+SELECT.gvx,52,28,101,477,199,507,"mixed@58,0,98,30,time_yellow",A.M.,ÖÖ
+SELECT.gvx,77,30,409,257,507,287,"mixed@58,0,98,30,time_blue",P.M.,ÖS
+SELECT.gvx,78,30,405,449,503,479,"mixed@58,0,98,30,time_yellow",A.M.,ÖÖ
+SELECT.gvx,79,30,409,481,507,511,"mixed@58,0,98,30,time_yellow",A.M.,ÖÖ

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RZDP" />
+  <options>
+    <section name="The Legend of Zelda: Twilight Princess Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- Türkçe mesajlar (Msguk bmgres*.arc) + BFN fontlarında Türkçe glifler (ğ, Ğ, ı, İ, ş, Ş) -->
+    <file disc="/res/Fonteu/fontres.arc" external="RZDP01/files/res/Fonteu/fontres.arc" />
+    <file disc="/res/Fonteu/rubyres.arc" external="RZDP01/files/res/Fonteu/rubyres.arc" />
+    <file disc="/res/Msguk/bmgres.arc" external="RZDP01/files/res/Msguk/bmgres.arc" />
+    <file disc="/res/Msguk/bmgres1.arc" external="RZDP01/files/res/Msguk/bmgres1.arc" />
+    <file disc="/res/Msguk/bmgres2.arc" external="RZDP01/files/res/Msguk/bmgres2.arc" />
+    <file disc="/res/Msguk/bmgres3.arc" external="RZDP01/files/res/Msguk/bmgres3.arc" />
+    <file disc="/res/Msguk/bmgres4.arc" external="RZDP01/files/res/Msguk/bmgres4.arc" />
+    <file disc="/res/Msguk/bmgres5.arc" external="RZDP01/files/res/Msguk/bmgres5.arc" />
+    <file disc="/res/Msguk/bmgres6.arc" external="RZDP01/files/res/Msguk/bmgres6.arc" />
+    <file disc="/res/Msguk/bmgres7.arc" external="RZDP01/files/res/Msguk/bmgres7.arc" />
+    <file disc="/res/Msguk/bmgres8.arc" external="RZDP01/files/res/Msguk/bmgres8.arc" />
+    <file disc="/res/Msguk/bmgres99.arc" external="RZDP01/files/res/Msguk/bmgres99.arc" />
+  </patch>
+</wiidisc>

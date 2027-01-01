@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "format": "GX IA8 alpha PNG L; I plane source unchanged",
+  "source_sha256": "47f6c3899e800b366603cc3109fe21f622cae91b3a4efc5d4080edf931b3fa07",
+  "baseline_native_sha256": "099595e971ea5086e8e09a621c589716f4ff669231cf380eda49584b9a9606bf",
+  "baseline_full_patch_sha256": "139e3b0facf7bd48bd16089ae91d635147619f00517567203c029107487de06d",
+  "delta": 160,
+  "source_atlas_sha256": "ebfbd845e82f0206d5bff454ffccd2109a08b672b8169a3886017c3ea77cbc18",
+  "glyphs": [
+    {
+      "char": "Ğ",
+      "donor": "G",
+      "source_record_offset": 10288,
+      "source_record_hex": "3f5c6e373c0102043f62f1783e499326000d001800000000",
+      "target_record_offset": 13216,
+      "target_record_hex": "3b0040203f4b972e3ce070383f7bf7f0000d001800000000",
+      "source_roi": [
+        440,
+        1,
+        13,
+        24
+      ],
+      "target_roi": [
+        1,
+        101,
+        13,
+        24
+      ],
+      "source_crop_sha256": "64644cb8144a4d4f976d23cc83a3df72de86fdcad5c3dbcc4f4180885f2c01d1",
+      "source_blank_roi_sha256": "cf3e1fbc4ac27c60c526dda2246dbb8241573afe4f4b51a843af1a24531c97cb",
+      "baseline_alpha_sha256": "ce2f127807c336030f2cc9ea192aca04bd645111d16555f03b77dfd6707f44e7",
+      "mask": "011e.png"
+    },
+    {
+      "char": "ğ",
+      "donor": "g",
+      "source_record_offset": 11056,
+      "source_record_hex": "3f29d4ea3e51a3463f2f57ab3ec99326000b001800000000",
+      "target_record_offset": 13240,
+      "target_record_hex": "3cf0783c3f4b972e3d5068343f7bf7f0000b001800000000",
+      "source_roi": [
+        339,
+        26,
+        11,
+        24
+      ],
+      "target_roi": [
+        15,
+        101,
+        11,
+        24
+      ],
+      "source_crop_sha256": "b6ecc7d54298752d842d41e5be5de9313fc9edf66c01662bba101ad18bab2faf",
+      "source_blank_roi_sha256": "c75e22b9eee97f577a1785c4ae281ba8b550b5d7ca0607bd4f65186a3e36bc3a",
+      "baseline_alpha_sha256": "4cb0a9aea6734e049bc10052057440edc7e4d80478a0d1661dbff2f09ec7c140",
+      "mask": "011f.png"
+    },
+    {
+      "char": "İ",
+      "donor": "I",
+      "source_record_offset": 10336,
+      "source_record_hex": "3f69f4fa3c0102043f6bf5fa3e4993260004001800000000",
+      "target_record_offset": 13264,
+      "target_record_hex": "3d586c363f4b972e3d787c3e3f7bf7f00004001800000000",
+      "source_roi": [
+        467,
+        1,
+        4,
+        24
+      ],
+      "target_roi": [
+        27,
+        101,
+        4,
+        24
+      ],
+      "source_crop_sha256": "2424bd1ae0b811767ecd8f5f2418fb912de5708726c06d69bd334d3dd315fe62",
+      "source_blank_roi_sha256": "8a8e577d4240c9d6ce37d8fbc7c6b2d74519d0d33465f8cceb21f080d54877d9",
+      "baseline_alpha_sha256": "71d0dcd613b58d1a1f8532be2095aca642416e7c4db275baa3a5bbb5ec3d6271",
+      "mask": "0130.png"
+    },
+    {
+      "char": "ı",
+      "donor": "i",
+      "source_record_offset": 11104,
+      "source_record_hex": "3f35daed3e51a3463f37dbed3ec993260004001800000000",
+      "target_record_offset": 13288,
+      "target_record_hex": "3d8040203f4b972e3d9048243f7bf7f00004001800000000",
+      "source_roi": [
+        363,
+        26,
+        4,
+        24
+      ],
+      "target_roi": [
+        32,
+        101,
+        4,
+        24
+      ],
+      "source_crop_sha256": "cbac39d1835af3ab3f07a823d2d315587be74639c78caf9fbb97441637d48069",
+      "source_blank_roi_sha256": "8a8e577d4240c9d6ce37d8fbc7c6b2d74519d0d33465f8cceb21f080d54877d9",
+      "baseline_alpha_sha256": "a645c5f716c190a93fad08d70af4159605777070e3aa5f9b0d256c3fd2495ff5",
+      "mask": "0131.png"
+    },
+    {
+      "char": "Ş",
+      "donor": "S",
+      "source_record_offset": 10576,
+      "source_record_hex": "3e30582c3e51a3463e4c66333ec99326000e001800000000",
+      "target_record_offset": 13312,
+      "target_record_hex": "3d944a253f4b972e3dcc66333f7bf7f0000e001800000000",
+      "source_roi": [
+        88,
+        26,
+        14,
+        24
+      ],
+      "target_roi": [
+        37,
+        101,
+        14,
+        24
+      ],
+      "source_crop_sha256": "cf7b99b85e427800dccdfe4a6c4e178bd679a76c0bc9513029803cbf74c8033e",
+      "source_blank_roi_sha256": "24cb7d6fc6edae439935f1315c4a75ec2594fa8aea110bef0f5776fb21e35e49",
+      "baseline_alpha_sha256": "40378e931a25b16b89085142eee0889de0e29786972c243314c1bd9220f62f00",
+      "mask": "015e.png"
+    },
+    {
+      "char": "ş",
+      "donor": "s",
+      "source_record_offset": 11344,
+      "source_record_hex": "3f69f4fa3e51a3463f70783c3ec99326000d001800000000",
+      "target_record_offset": 13336,
+      "target_record_hex": "3dd068343f4b972e3e0241213f7bf7f0000d001800000000",
+      "source_roi": [
+        467,
+        26,
+        13,
+        24
+      ],
+      "target_roi": [
+        52,
+        101,
+        13,
+        24
+      ],
+      "source_crop_sha256": "83e1590c8d926a002a66a09669c9385385aa79406e9f71900a92b343cfb909f6",
+      "source_blank_roi_sha256": "cf3e1fbc4ac27c60c526dda2246dbb8241573afe4f4b51a843af1a24531c97cb",
+      "baseline_alpha_sha256": "33075e6029e6042096f58d7dcada4e0cc4dcc67d682a4a57e04a239f01a6c522",
+      "mask": "015f.png"
+    }
+  ]
+}

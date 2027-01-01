@@ -1,0 +1,1221 @@
+{
+  "game": "RODP01",
+  "format": "native MSG CRLF scripts; UTF8/CP932 lossless fallback; no normalization",
+  "identity": "actual FST basename topic and locale suffix; source script preserved whole, no paragraph or line borrowing",
+  "missing_language": [
+    "nl"
+  ],
+  "fe": "one distinct source variant Cho_fe; tagless whitespace-stripped display equals Cho_us, full bytes differ; no invented locale name",
+  "files": {
+    "/Stage/Msg/Cho_de.msg": {
+      "sha256": "a7e0b89c1a66fdb1afb92cc7ab79bab67b894d13fc60cae44887243a21b4a4cc",
+      "bytes": 648,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 36,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Cho_es.msg": {
+      "sha256": "1075f91f20031ac62b6079c12c7163cf6c6bd8178e962655964b3aebd6c5a603",
+      "bytes": 829,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 44,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Cho_fe.msg": {
+      "sha256": "92fd1170f0166a2a65c592004b02c096564e3184cd8f0f4598f6389701024a73",
+      "bytes": 609,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 36,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Cho_fr.msg": {
+      "sha256": "a78449c3286b04790da7b81fafc95aadccc1ebed0dc5a77fee4469b56126b69e",
+      "bytes": 727,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 39,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Cho_it.msg": {
+      "sha256": "72270cb08fe0c30f2db7299cb8a60e3190d67df03879860351606947628894f0",
+      "bytes": 756,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 40,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Cho_jp.msg": {
+      "sha256": "502f8817996d1fc519127407ace5f00c57876160964e7078557bee7bcbc66036",
+      "bytes": 1205,
+      "codec_roundtrip": "cp932",
+      "CRLF": 62,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Cho_us.msg": {
+      "sha256": "49ebb9f15c26c5fe5f8dd9542958ea4a6ce861849e6740e7b5ab24add7e165f3",
+      "bytes": 609,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 36,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/GedL_de.msg": {
+      "sha256": "ec7628d23ed9c74a406b31b9f455780d1d52735a5b22814afd7bfc4205c0652b",
+      "bytes": 638,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/GedL_es.msg": {
+      "sha256": "d78df3b69bdac9659e6ddcf613dbb9ec582534949e1fd3df2de9d706ecb54e12",
+      "bytes": 717,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/GedL_fr.msg": {
+      "sha256": "f1cf5dea7273606034e17741c265b1f5efa41992dec4994c3e5e2932a0873c78",
+      "bytes": 712,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/GedL_it.msg": {
+      "sha256": "e35892a41a2e1ba2631ad8872f7e93463a32e824b411cf6eff241d3720ccc8b2",
+      "bytes": 691,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/GedL_jp.msg": {
+      "sha256": "3c932b2c0bad560ea2613f7a433308076404af6e10b671a15b9ce7767c4e9516",
+      "bytes": 1030,
+      "codec_roundtrip": "cp932",
+      "CRLF": 57,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/GedL_us.msg": {
+      "sha256": "cbe989a6902718a8d043dd663d5800aa1d1f8ce0440c880c7f69321a8ac4b876",
+      "bytes": 634,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/GedR_de.msg": {
+      "sha256": "d8b0a8c0abc2b46f8066836a09aef1f8443fa35c2a1eaa52221c2dec4edb1f06",
+      "bytes": 695,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/GedR_es.msg": {
+      "sha256": "302c3ece058b1b9f07ec454a3ccdeed9311e949b1e11c3ec7ce9618c6d7de649",
+      "bytes": 717,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/GedR_fr.msg": {
+      "sha256": "d29483ca3c1938179f0fd909f2e75b539973e1ab417ff297e203003de0dcd679",
+      "bytes": 713,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/GedR_it.msg": {
+      "sha256": "8713836a0f43e57fefb67f2647b7fc733d17793f344da6c3248fbf309a276789",
+      "bytes": 688,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/GedR_jp.msg": {
+      "sha256": "02da12b3ab74045fdca79de9517274cb4ab41e94392f999d9e752247b940d1b2",
+      "bytes": 1031,
+      "codec_roundtrip": "cp932",
+      "CRLF": 57,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/GedR_us.msg": {
+      "sha256": "a5600a2617bf395e22514833b8ed9c857ebfdda0bcd1e288d52cb76208596ecf",
+      "bytes": 634,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/KobL_de.msg": {
+      "sha256": "6dccdeb26f5fd896041e39afd95867cecb3cb0070fd550a064af7199819b9ca6",
+      "bytes": 697,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": false,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/KobL_es.msg": {
+      "sha256": "c3fdc6a0f376eabcf3f93d507816bf95acabb408d2c7863fa503958c7eac42b8",
+      "bytes": 857,
+      "codec_roundtrip": "cp932",
+      "CRLF": 47,
+      "final_CRLF": true,
+      "native_malformed_brwait": 1
+    },
+    "/Stage/Msg/KobL_fr.msg": {
+      "sha256": "5b804939f4064c78045d82b1b0a62de682d3699af67dfdfb4cf78a610369f5cb",
+      "bytes": 669,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/KobL_it.msg": {
+      "sha256": "ea9d58a9e46ec3b714a0c683683d014461848bf69b14c4cf787d96411415746f",
+      "bytes": 690,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 36,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/KobL_jp.msg": {
+      "sha256": "ece3f0719e80f706414a2f54bae2c4824601acbdf7d1ebaa03dc82544b7bfd72",
+      "bytes": 1148,
+      "codec_roundtrip": "cp932",
+      "CRLF": 62,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/KobL_us.msg": {
+      "sha256": "4d7d69ee5d7d8eeff2cc5506820d059dd3b8641247e316218edea041c3e299f4",
+      "bytes": 642,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 38,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/KobR_de.msg": {
+      "sha256": "ec389dac969a07c49fbbdc4e60f21f790a647199575d32d9c44d70a1746794ff",
+      "bytes": 692,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": false,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/KobR_es.msg": {
+      "sha256": "0e2617792eb7703f358f388937a5dd760eed497e0535b4edff4b1662b26a86cc",
+      "bytes": 853,
+      "codec_roundtrip": "cp932",
+      "CRLF": 47,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/KobR_fr.msg": {
+      "sha256": "d5ad663469663ac916abc9bc37d574f9bcef41b538462534e1918ad8f11be55e",
+      "bytes": 666,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/KobR_it.msg": {
+      "sha256": "2be8dbff7a7dea0fb84d27a0090d60732bd2991197bfacef22282442ff087942",
+      "bytes": 689,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 36,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/KobR_jp.msg": {
+      "sha256": "af218631497720b09739bff68a56998a28f08950f0c3f4abf33d6dbad7e11594",
+      "bytes": 1153,
+      "codec_roundtrip": "cp932",
+      "CRLF": 62,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/KobR_us.msg": {
+      "sha256": "dc084855a89279f0e9af1a3c6f4115ac8bcea66a793ecb0e7c5a4972467eed59",
+      "bytes": 642,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 38,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Maw_de.msg": {
+      "sha256": "9439636abfd0e5a425b5f400996008d1d126e093cbefcde37fb825cf1f541276",
+      "bytes": 647,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 36,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Maw_es.msg": {
+      "sha256": "512ed921bdeb61bd783574659d68b32a64d642f31a2d5e725a28001baf61f4fd",
+      "bytes": 645,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Maw_fr.msg": {
+      "sha256": "28382509643fcc669edb435d6b39258e0faf2061b32f7df81e6dcab9713ce744",
+      "bytes": 771,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 39,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Maw_it.msg": {
+      "sha256": "15488cd379d398eefd05b5bf5089f5eb8300bd0170e75272c970de492375bbef",
+      "bytes": 626,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Maw_jp.msg": {
+      "sha256": "d2529bc1a7247a9f5c6332a554e39d495b941f3c3a85e75b5496a454f0f9abc5",
+      "bytes": 1051,
+      "codec_roundtrip": "cp932",
+      "CRLF": 63,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Maw_us.msg": {
+      "sha256": "72ed6ea71d938be55606accdf57298d0596f322d45b016c57c5db79b359e546a",
+      "bytes": 658,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 40,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/NitL_de.msg": {
+      "sha256": "61b4350f43a55b4aee27c38c8f12e240563ee7253723c5fbf434cbfbed98a562",
+      "bytes": 545,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 30,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/NitL_es.msg": {
+      "sha256": "501ccdf3491a7fcf74394cf7c393578ab2f597977af621bc5ea26bbc6a1ba3b7",
+      "bytes": 777,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 42,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/NitL_fr.msg": {
+      "sha256": "3a2ed0fd577a5b7f73f2d3e74cb5df25d68e48c9aee6dc0464fce566d6bd4d02",
+      "bytes": 565,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 31,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/NitL_it.msg": {
+      "sha256": "234bc92d0da8985c1dc696948ee9a06de403e07d3f16311073577ba44fae30b4",
+      "bytes": 535,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 29,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/NitL_jp.msg": {
+      "sha256": "5d645a3110819f44ca1333c560a54fe813f184d5b0ee83a6b21677212049f681",
+      "bytes": 1352,
+      "codec_roundtrip": "cp932",
+      "CRLF": 74,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/NitL_us.msg": {
+      "sha256": "b586f917abdd9426341297040b0ac9f8ba54e9427f02096ef38c18344c984f07",
+      "bytes": 579,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/NitR_de.msg": {
+      "sha256": "9cc8f17ea111acc21b5525eeb84a04591019fffea653a1e796b6054b9e9f85b8",
+      "bytes": 544,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 30,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/NitR_es.msg": {
+      "sha256": "815693685edb48fed77713de59e8168bd7e5a8df74978e31f97fde8004fd2ced",
+      "bytes": 777,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 42,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/NitR_fr.msg": {
+      "sha256": "68c6dc383f811f7069e40c32352d713c8628cd48c4afc7dc5d7eaaa321367802",
+      "bytes": 577,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 31,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/NitR_it.msg": {
+      "sha256": "044d85534d12e24a8b5afd6c8f9e1b670758424e16315e76b384f11a5b5449f0",
+      "bytes": 532,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 29,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/NitR_jp.msg": {
+      "sha256": "3ae96d4465abf5334dca85eedaf793aec284916526c9788ee371402462cfdb41",
+      "bytes": 1352,
+      "codec_roundtrip": "cp932",
+      "CRLF": 74,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/NitR_us.msg": {
+      "sha256": "3a0c819a9075c2e975f277f865d08378c2e967204ded5888792f3be2adfd5330",
+      "bytes": 578,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ohi_de.msg": {
+      "sha256": "e862534643b711d52ff7aacce6b1dd2510ccd30054df4249ecacfbb158bea26a",
+      "bytes": 564,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 29,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ohi_es.msg": {
+      "sha256": "1b2dc33a6d9810aae14b43b610298f16274eaac3644ff909cb12dbbd6040086f",
+      "bytes": 823,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 45,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ohi_fr.msg": {
+      "sha256": "677aac48de16c9a27fc796920fd6d4bb36ea5a7be4bb0b8b65cc0b289abdb2d3",
+      "bytes": 599,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 30,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ohi_it.msg": {
+      "sha256": "e788a6b32fffd88197ecbb92da52bbe1f940f70fafbbaac7df3d9f7af6b06b40",
+      "bytes": 708,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 39,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ohi_jp.msg": {
+      "sha256": "e259569d509460b5d7e02b9403cfa2c52054f35e682639389b96770a3ba6fc87",
+      "bytes": 872,
+      "codec_roundtrip": "cp932",
+      "CRLF": 45,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ohi_us.msg": {
+      "sha256": "b68060424624c4eb245009d85497cd40b3c1c0916f06cc143a6c46c8c0ba5e20",
+      "bytes": 629,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/OkaL_de.msg": {
+      "sha256": "928fd54c199ea60e6d5f3f3ac954dd992c2b1f5e81e037511d451bb3e815ca77",
+      "bytes": 509,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 29,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/OkaL_es.msg": {
+      "sha256": "a194e893c6718a2e8faa665de225ef65b12f41cb8bda9cbe3748237aae9f05b1",
+      "bytes": 766,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 41,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/OkaL_fr.msg": {
+      "sha256": "2307b30d44213868ffce6ee5c3457b7d6d770dfe81d0098a462d27db6eac1620",
+      "bytes": 652,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 36,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/OkaL_it.msg": {
+      "sha256": "33961e68534057a7b71e213b171c2138bc68f8235dd7402c30ee7a95b66e9364",
+      "bytes": 636,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 35,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/OkaL_jp.msg": {
+      "sha256": "38852a53bced6f4c2672cefe75f357aa38eb716279103b6e1f8cea3f6d601ba6",
+      "bytes": 1213,
+      "codec_roundtrip": "cp932",
+      "CRLF": 65,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/OkaL_us.msg": {
+      "sha256": "ce69da265413e4cdd6c9520df144cb2b159fae7b0004cd4f9fffe1e5822c02b5",
+      "bytes": 578,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/OkaR_de.msg": {
+      "sha256": "5e486deea71ee9d97b0f38b58299eb7dbc93ddc5cf7eed3543c79f60bf804d1c",
+      "bytes": 492,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 28,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/OkaR_es.msg": {
+      "sha256": "a49f04b932e6561df004790bf640997f1548bfc975f3474876c4fd7027afbeb5",
+      "bytes": 764,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 41,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/OkaR_fr.msg": {
+      "sha256": "132f6fa279cbb687e3650041795d3c3bef5bf2edbcf2f7a4472dad75fec264f7",
+      "bytes": 654,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 36,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/OkaR_it.msg": {
+      "sha256": "6b265d9c1a6f911060efd1331c4a7c2cb160a21deebf882fc7ec79fa146b49bd",
+      "bytes": 635,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 35,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/OkaR_jp.msg": {
+      "sha256": "9701ac1ab6a0ffb7eed320f8a22896ce148adf037dc43b5c854e9ca99aece0a6",
+      "bytes": 1220,
+      "codec_roundtrip": "cp932",
+      "CRLF": 65,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/OkaR_us.msg": {
+      "sha256": "fb48d3caa8d040fa48816d20717514bed6249a070613504df5a8a0217e832757",
+      "bytes": 579,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Oki_de.msg": {
+      "sha256": "8cb948e881a2dbadc05173e5be94627d6d55789cb07ff34a651896d592f86989",
+      "bytes": 669,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 35,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Oki_es.msg": {
+      "sha256": "8040ea5be19ff5fea159b5f02dd296426159d26f5b3cd0c8b8dd8587a7828458",
+      "bytes": 977,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 52,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Oki_fr.msg": {
+      "sha256": "6cbb69bb79c825471045b40647f1fb4c3299b968c9830d37268cc40b50199984",
+      "bytes": 585,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 31,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Oki_it.msg": {
+      "sha256": "8fe3100b79d38fbae1b4295e20c8b9ff5654872e505f3261e0205d72419acc2d",
+      "bytes": 795,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 43,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Oki_jp.msg": {
+      "sha256": "b758d6ba4d620c2ff30c50adb5b207a0fac47332b8cf99c8547a9a4b475e7fb1",
+      "bytes": 1026,
+      "codec_roundtrip": "cp932",
+      "CRLF": 56,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Oki_us.msg": {
+      "sha256": "13e0ebaacf64a0a4c52f48e2c74c529a8cf94cb8d9aae169deb168491ec9f431",
+      "bytes": 641,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ots_de.msg": {
+      "sha256": "8f6b246085293f91ce96143619c183710db9782281b45da69190d4a9dd67a442",
+      "bytes": 632,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 32,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ots_es.msg": {
+      "sha256": "371e10a0cc3636f1a46d299200fcc851781083faf38ea8df86c0b3262e435a59",
+      "bytes": 691,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 35,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ots_fr.msg": {
+      "sha256": "144ba16f3a8fbf8c64f78cb5abc61a8637b87b7e678b3c6beae59a49faee6c57",
+      "bytes": 629,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 31,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ots_it.msg": {
+      "sha256": "87952eb0938c3ad565edc944f5a5bc57d14d7107fd0ec345506c2849ede9dce4",
+      "bytes": 725,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ots_jp.msg": {
+      "sha256": "3d0f33091287db48f217147d4a5a8faf1ff6a3e8bb023187db2b19755e064f07",
+      "bytes": 1121,
+      "codec_roundtrip": "cp932",
+      "CRLF": 62,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ots_us.msg": {
+      "sha256": "7e8c44744b55138d9d69b1f81c94f23e6595d4df66ddeaf52132e9d629f4ec26",
+      "bytes": 537,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 29,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ryo_de.msg": {
+      "sha256": "62570fff37f94c9823a936dbe34d4a82494807bf2445d7106788f2919469408c",
+      "bytes": 672,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 36,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ryo_es.msg": {
+      "sha256": "11d99dc5f1ef696393b98f7e6eac032f704eacecec9173c080685bf81bae3599",
+      "bytes": 714,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 39,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ryo_fr.msg": {
+      "sha256": "981705df36887c4911a75d71521fde2aad8db29a3e4a36dd0de81007b658ccd4",
+      "bytes": 720,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 38,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ryo_it.msg": {
+      "sha256": "13aed0d99d51c4871af250b59d95d589e4750e57b3b6f0ed7d1a65264ceb19e7",
+      "bytes": 817,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 41,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ryo_jp.msg": {
+      "sha256": "85d61627a21648925c10098f182e827b3312cacae073aad2746e40ab15e8146c",
+      "bytes": 952,
+      "codec_roundtrip": "cp932",
+      "CRLF": 54,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Ryo_us.msg": {
+      "sha256": "374730286fa1bca754e84770d288d71ab4d29a48dfd95eda6a6d518e26fa6b6c",
+      "bytes": 626,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 36,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Shm_de.msg": {
+      "sha256": "2100d01a982e02e070b29e8f5ac8ab0d8c9ba77c9f7ed4596ec97628d32d705d",
+      "bytes": 582,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 31,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Shm_es.msg": {
+      "sha256": "644ec16e302fe3c9820f409b822faf6e1acdf928d1fc30dfc7a1aa73a0e54e8c",
+      "bytes": 588,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 30,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Shm_fr.msg": {
+      "sha256": "44148e4d96ce385ce09c378942ae621ac02841952d6c1a8bf3451b025fc62992",
+      "bytes": 634,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Shm_it.msg": {
+      "sha256": "e87c4b71364ee189e002dd6698a1eb5c0a91ea9046d951f33b94de33c3e14153",
+      "bytes": 589,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 31,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Shm_jp.msg": {
+      "sha256": "11cef5b369131ae317817422eb5089768cb69deec7161b857f85c6e2a5c687e8",
+      "bytes": 1198,
+      "codec_roundtrip": "cp932",
+      "CRLF": 64,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Shm_us.msg": {
+      "sha256": "167dd029a19fc3e20a8838a7168f84b0cf82e8730fca342720c05db32e878930",
+      "bytes": 574,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 32,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/ShtL_de.msg": {
+      "sha256": "371931298e135517d0bfb1f8f1c9cca4025700ece5370e9a966ca3a9fa2ffa65",
+      "bytes": 617,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 32,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/ShtL_es.msg": {
+      "sha256": "bf557fc496739c31a6e8f87821165f4b8705ec1cb709427cb2891a9c7875b6c3",
+      "bytes": 787,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 44,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/ShtL_fr.msg": {
+      "sha256": "88c3deacfe3472bbdc0c44086ed326f16d622b6d696052a263ebf5405e9ceaaa",
+      "bytes": 790,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 42,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/ShtL_it.msg": {
+      "sha256": "fe61a7808f69a55c4ad5dc09e290a4a0478b31758550e9f6478139a1880b142c",
+      "bytes": 708,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 38,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/ShtL_jp.msg": {
+      "sha256": "fb74f2eeabfafc3a1002c08588059539b00ba6000ee283d9fb3f020d1bfef50a",
+      "bytes": 1091,
+      "codec_roundtrip": "cp932",
+      "CRLF": 58,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/ShtL_us.msg": {
+      "sha256": "6e446706a8db691280a77eb69c8567cb5672a2fb0bfd88a0e3ca9ddd846a18b1",
+      "bytes": 664,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 40,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/ShtR_de.msg": {
+      "sha256": "66345fd55cdeee17e5b01dd020482f7cc6b0d201325b48691d37a569338f47e9",
+      "bytes": 615,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 32,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/ShtR_es.msg": {
+      "sha256": "64d716d2d30920a9e4e60f30c77a8b8ce8df577b7291bc046c0de7a3163ae0d9",
+      "bytes": 787,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 44,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/ShtR_fr.msg": {
+      "sha256": "467576533caba8c48b21930eded3cd10b99fc80238504931690e4290475d771a",
+      "bytes": 791,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 42,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/ShtR_it.msg": {
+      "sha256": "9b4e28faf0858af41942d114f62419dc37d25534c8ee3010d60d598d2cff5c6a",
+      "bytes": 707,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 38,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/ShtR_jp.msg": {
+      "sha256": "73dbdbfdaf1508c18a100fd29eee301cf24424e67f7a6962fa57d148f0d67c01",
+      "bytes": 1091,
+      "codec_roundtrip": "cp932",
+      "CRLF": 58,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/ShtR_us.msg": {
+      "sha256": "d1c013cbbe7e66f3aadaa3b000d2a004e7c824ea55fd49cac2067e4ae9c3bc9d",
+      "bytes": 662,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 40,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tak_de.msg": {
+      "sha256": "2dd2f32499b19af91b87c60b2565b6eda76563c4be79b9211866998a68b8a70b",
+      "bytes": 580,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 32,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tak_es.msg": {
+      "sha256": "cb9f824323a38113d3300d6f48fcace50d0bb1549a65899f9162d593be5709d0",
+      "bytes": 759,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 39,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tak_fr.msg": {
+      "sha256": "fd753877fa29ecfe0ebfe472d578ab970fbcba1638e32e3e144ddda17e66a124",
+      "bytes": 600,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 33,
+      "final_CRLF": false,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tak_it.msg": {
+      "sha256": "c2f122d435caaf201eb419255ba9060d3e9173c514ec52d2485a48f18a5da8c7",
+      "bytes": 731,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 39,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tak_jp.msg": {
+      "sha256": "cd52ebfe5f276c5beba8a31f9108630e7cb8a763d7a3c0dc3ea9bda5122f5dbe",
+      "bytes": 1142,
+      "codec_roundtrip": "cp932",
+      "CRLF": 60,
+      "final_CRLF": false,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tak_us.msg": {
+      "sha256": "c09c401de185c9d0dee7e49f4797729a676c323b71a48745962ee0c4955ad164",
+      "bytes": 658,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tap_de.msg": {
+      "sha256": "7f32e62461cc4d5f8fce9afb8c0553b007d261e828e3f73d8557deb3f0bbcc2f",
+      "bytes": 618,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 32,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tap_es.msg": {
+      "sha256": "72d942efc26dda75b24396862afbd71b2b302f0a20f5ec4328833f066844a252",
+      "bytes": 739,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 39,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tap_fr.msg": {
+      "sha256": "9ad7b701a5d6617a1f3568e9b5721c5a2de92528a3c727f65074cd704fa6a34b",
+      "bytes": 641,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 35,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tap_it.msg": {
+      "sha256": "54c17e1a3011cf6e336f32ba2afb335241082e101f46b6e02df2f90def75672b",
+      "bytes": 705,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tap_jp.msg": {
+      "sha256": "379408e50d90c6406ef9531b2559af36e36935ff7d030f9f05696d5561438322",
+      "bytes": 1155,
+      "codec_roundtrip": "cp932",
+      "CRLF": 61,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tap_us.msg": {
+      "sha256": "b80e18568c2a01a8e76a37c36c011e58506a1231739173c103b0086ec8773bb4",
+      "bytes": 629,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Teg_de.msg": {
+      "sha256": "a3e42655e4d40ee17ef2406f34f79bf832705c38e30bbc513294010d26adf9f8",
+      "bytes": 596,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 33,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Teg_es.msg": {
+      "sha256": "2aea74198f38e8191ac4381d5713d2175bbb66c74afee61acdfc8fa8486d1819",
+      "bytes": 744,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 40,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Teg_fr.msg": {
+      "sha256": "72a6621a0b0a1b7c22c09a557cc331045db3fdaecc19fa679db289bd02fa52a3",
+      "bytes": 616,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Teg_it.msg": {
+      "sha256": "eba9792ff1991d8754bfc4381eba3b0121e083900ea6b0a0326610551c380c57",
+      "bytes": 809,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 42,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Teg_jp.msg": {
+      "sha256": "cd9eb1fd3f2f113ed9aaa83aea9c1ad955db4350d660c9b9209dfde570485922",
+      "bytes": 1101,
+      "codec_roundtrip": "cp932",
+      "CRLF": 59,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Teg_us.msg": {
+      "sha256": "cb4b3278bc1f215afe117b7bfef8a3372c60266730276c1740fb4a4f5fa3828f",
+      "bytes": 687,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 40,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Teo_de.msg": {
+      "sha256": "bd6cd5c9983686f0a71c400231c6d1eccca33fc391c94949967e7b67ae59c8bd",
+      "bytes": 679,
+      "codec_roundtrip": "cp932",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Teo_es.msg": {
+      "sha256": "d38f52a09828d4ab6dc03dc2efaa949756e408f4f32465490006fa6784765056",
+      "bytes": 697,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 36,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Teo_fr.msg": {
+      "sha256": "c8f80ef84ba70c43eda54bcd2a642e1a5efb3c68f4079d8f393674463d1490f7",
+      "bytes": 780,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 44,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Teo_it.msg": {
+      "sha256": "5e9c35885ca8160d9c85dbfcc41e141c8a261e4469fb4a2b7e7e3e4a8c6eea8a",
+      "bytes": 910,
+      "codec_roundtrip": "cp932",
+      "CRLF": 49,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Teo_jp.msg": {
+      "sha256": "29ccd4108471b92d2cc19fdac1ccedcf58e2db7ff44485cd7f3704e34d22a2ba",
+      "bytes": 1433,
+      "codec_roundtrip": "cp932",
+      "CRLF": 72,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Teo_us.msg": {
+      "sha256": "43ca87abe99afd81074cf0401e5e88fd33e95dd387dda609c399b8b3b83dd25f",
+      "bytes": 697,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 41,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tet_jp.msg": {
+      "sha256": "f333c44d9aedcc0e4786ba795f595602c0c7a51238748aa82c2d1a8f19727c6f",
+      "bytes": 957,
+      "codec_roundtrip": "cp932",
+      "CRLF": 52,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/TetL_de.msg": {
+      "sha256": "3a9ba5742b30c896c99e488a37340516302f37535a1d64f5ec9586d2840fa653",
+      "bytes": 609,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 32,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/TetL_es.msg": {
+      "sha256": "a4336e1f1cfb54657fd29583e22e7dba9979d5dc336155c662a9a0045ac8430b",
+      "bytes": 728,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/TetL_fr.msg": {
+      "sha256": "a8467dcd856e8ec2c4533475fa8c5efc60641986bf122b18e7756d3541da379a",
+      "bytes": 671,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/TetL_it.msg": {
+      "sha256": "f9db065ef66d724f17c5cd84b57d1c7ab5c74b1aecf8bbdc0ed3fa6ba737c533",
+      "bytes": 611,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/TetL_us.msg": {
+      "sha256": "b8fcec5b8e185c8f49d9c057c898176d2a8d9d480df3bcb8ca29667ba7d3f582",
+      "bytes": 534,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 31,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/TetR_de.msg": {
+      "sha256": "e04c1211d8af365397ce639df22375167dd25c2639f9c318975e1a095fa2e738",
+      "bytes": 608,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 32,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/TetR_es.msg": {
+      "sha256": "6d22d92fbbb08f0270ff09c2ebb0b614ce941ac3675a0b23773cca1d64f301f6",
+      "bytes": 721,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/TetR_fr.msg": {
+      "sha256": "c05bdc6201f5bdfad722f7094506bc92db6b35f7cd6b6044a1099251e6bcde95",
+      "bytes": 671,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/TetR_it.msg": {
+      "sha256": "5b81ce6f6cbd892665571d6e4646ffb7d22b9fa84cc45502f7938f26d8ad5a2a",
+      "bytes": 612,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/TetR_us.msg": {
+      "sha256": "81672206b61b855cf59e8c363ca0d5ad0215462e35dd8eab2d799ce6dd9fd373",
+      "bytes": 535,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 31,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tsu_de.msg": {
+      "sha256": "b2d3a8dbc14a2734b854f9fa20193c94c3dc4169ebe3856a655a3509a0d6f7b8",
+      "bytes": 621,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 33,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tsu_es.msg": {
+      "sha256": "9740617ee7354d401106d34a6d80ed080e57e2007ecf90cbcd993ff268ade83b",
+      "bytes": 585,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 32,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tsu_fr.msg": {
+      "sha256": "3a3b854151a92cbfc6b0e0438a0bb10add77d266b6fc067a301b3f96335387b5",
+      "bytes": 652,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tsu_it.msg": {
+      "sha256": "c971ae43ee20fe8ca6ce1fba9a838fc02bfe0827313f5ceaaf53cc3749eb5528",
+      "bytes": 625,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 34,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tsu_jp.msg": {
+      "sha256": "45148f5f4a7c0480c890101b0fcd5935fecb63111343243ca3f79cac1de540ae",
+      "bytes": 874,
+      "codec_roundtrip": "cp932",
+      "CRLF": 47,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Tsu_us.msg": {
+      "sha256": "ad063a55ad1e8f74e045e3ac3f1a824b261ce9d1974705d573e48261b33c123a",
+      "bytes": 610,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 36,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Yub_de.msg": {
+      "sha256": "85ffc9e8d0a701c9dd55d073c8c9c343d1af2cf1a2d487cc2b4e80a84c84166d",
+      "bytes": 618,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 33,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Yub_es.msg": {
+      "sha256": "67e162ae9c1e53c6f36d690cf57ee5997bc5d90675b9cb10a24adb34fc87ce65",
+      "bytes": 780,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 40,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Yub_fr.msg": {
+      "sha256": "b0c09239238bc315a57748c74ad9a192b373769876fe6a5def0b6b42dabe6f3e",
+      "bytes": 852,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 43,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Yub_it.msg": {
+      "sha256": "e8fbfd623f1aafd01daee5b0db1ac73c2b344694398837f7675a7c04b784b622",
+      "bytes": 848,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 44,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Yub_jp.msg": {
+      "sha256": "19d123504fbd714d100f50956aab78c3368bcbf3c73d7c99c44b5a3d2de7aafd",
+      "bytes": 1052,
+      "codec_roundtrip": "cp932",
+      "CRLF": 55,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    },
+    "/Stage/Msg/Yub_us.msg": {
+      "sha256": "8e23140e7daac0f9ec2cbde553ace64a94cf664401941a10e2aa685395e0dee8",
+      "bytes": 640,
+      "codec_roundtrip": "utf-8",
+      "CRLF": 37,
+      "final_CRLF": true,
+      "native_malformed_brwait": 0
+    }
+  },
+  "counts": {
+    "topics": 26,
+    "physical_native_scripts": 150,
+    "tokens": 7627,
+    "codec_roundtrip": {
+      "utf-8": 122,
+      "cp932": 28
+    },
+    "malformed_source_tags": 1
+  }
+}

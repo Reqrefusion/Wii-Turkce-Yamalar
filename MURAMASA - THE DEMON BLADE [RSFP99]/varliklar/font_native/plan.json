@@ -1,0 +1,559 @@
+{
+  "version": 1,
+  "fonts": [
+    {
+      "font": "font.ftx",
+      "source_us_fcmp_sha256": "e55a26278bdeba6ae2349c248dd0e68ef5a3950acdebbcedcc395c1876639aa3",
+      "source_us_ftex_sha256": "759a392d52730e52226cb71ffbefb19e9070f618a81dfd403ff4ddc69acdc4d8",
+      "source_root_fcmp_sha256": "14de7bc101d11d4394c424032b4540fd2c11ade91ede003b36f6f2601ebf7628",
+      "source_root_differs": true,
+      "root_patch_policy": "existing intentional US font mirror; distinct JP/root source is not used for glyph synthesis",
+      "source_chunks": [
+        {
+          "name": "font00.tpl",
+          "size": 524416,
+          "pos": 320,
+          "dof": 64,
+          "tpl_off": 384,
+          "tpl_sha256": "393b73439203c89182700514586b7b6b62227a82dd13e82980e083b4697cdddd"
+        },
+        {
+          "name": "font01.tpl",
+          "size": 524416,
+          "pos": 524800,
+          "dof": 64,
+          "tpl_off": 524864,
+          "tpl_sha256": "ac8069bff08c40f99fef0df1ebe5144646d9299f45a12d5402c3d920acda54bc"
+        },
+        {
+          "name": "font02.tpl",
+          "size": 524416,
+          "pos": 1049280,
+          "dof": 64,
+          "tpl_off": 1049344,
+          "tpl_sha256": "a14622c92b704cca58de728ec7551d98f0be19405503884a3666d122394fbf15"
+        },
+        {
+          "name": "font03.tpl",
+          "size": 524416,
+          "pos": 1573760,
+          "dof": 64,
+          "tpl_off": 1573824,
+          "tpl_sha256": "cba8c5bbc68b97f4491ed96cba2fd3c24051361a0cf46b063c433159bdcb28c4"
+        },
+        {
+          "name": "Font_B.tpl",
+          "size": 256,
+          "pos": 2098240,
+          "dof": 64,
+          "tpl_off": 2098304,
+          "tpl_sha256": "384b4d5ca72150afb46726d24f92645f02c03da30d99abcde024dd9e3e74126c"
+        }
+      ],
+      "source_first_tpl_header_sha256": "12dc4f3111af6b798885c70486e1135cf17bfbb8c1a39921eb6345352e055eb4",
+      "source_palette_hex": "0000100020003000400050006000800080009084a529b5adca52dad6ef7bffff",
+      "palette_format": 2,
+      "width": 1024,
+      "height": 1024,
+      "native_data_offset": 128,
+      "native_tpl_offset": 384,
+      "slot_metric": [
+        32,
+        32
+      ],
+      "encoding": "GX CI4 8x8 tile, low nibble first; byte slot index = CP1252 code minus 0x20",
+      "png": "font.png",
+      "cells": [
+        {
+          "character": "ğ",
+          "unicode": 287,
+          "native_code": 128,
+          "rect": [
+            0,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 0,
+          "donors": [
+            {
+              "code": 103,
+              "source_roi_sha256": "12746ef612520fe59933de0e9046c4db43c248078c81e151e332f0ef735f8a94"
+            }
+          ],
+          "source_roi_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+          "baseline_roi_sha256": "acaced0b2625ecb5d8211b7dc13ec8e715b6395c0ab5d439c804b098f23b32a0"
+        },
+        {
+          "character": "Ğ",
+          "unicode": 286,
+          "native_code": 129,
+          "rect": [
+            32,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 32,
+          "donors": [
+            {
+              "code": 71,
+              "source_roi_sha256": "916d826d994bbee875c9cd2157da40ca5372c31a9538d55bf15a274461764071"
+            }
+          ],
+          "source_roi_sha256": "06981690947bec3efe0afebc72ec28fe37b2ed8642fba293806939c89df5e79d",
+          "baseline_roi_sha256": "0891545d9e942e2150d0f77ac60d4400bb5942d461475ebf7390576e7a62c652"
+        },
+        {
+          "character": "ı",
+          "unicode": 305,
+          "native_code": 130,
+          "rect": [
+            64,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 64,
+          "donors": [
+            {
+              "code": 105,
+              "source_roi_sha256": "320bb8e7d6f9677150e9869c73356e8b236821105f437d97ac75364bb486da42"
+            }
+          ],
+          "source_roi_sha256": "6605b858ec14de53c0e6d71844529ff825dc81239122699f0ae55b7db58b2bf6",
+          "baseline_roi_sha256": "daefb2c7f511965952933a4d73769801fc13640d975bbb96ea7c4bb586e3f86b"
+        },
+        {
+          "character": "İ",
+          "unicode": 304,
+          "native_code": 131,
+          "rect": [
+            96,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 96,
+          "donors": [
+            {
+              "code": 73,
+              "source_roi_sha256": "ff7904f491d656c50ad3b3f886472475985ee64b64e12c34fff0eefa40d1a9e1"
+            },
+            {
+              "code": 105,
+              "source_roi_sha256": "320bb8e7d6f9677150e9869c73356e8b236821105f437d97ac75364bb486da42"
+            }
+          ],
+          "source_roi_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+          "baseline_roi_sha256": "2032a6b27d56b0e3aaab190155a1910a7b884bfd2f2fe72ff4758f13cb95ca18"
+        },
+        {
+          "character": "ş",
+          "unicode": 351,
+          "native_code": 134,
+          "rect": [
+            192,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 128,
+          "donors": [
+            {
+              "code": 115,
+              "source_roi_sha256": "e03711d72aa0a081a9fb5fe90a2f8497b1254f12ec0af6be05df9232c1782baa"
+            }
+          ],
+          "source_roi_sha256": "8cb2dacb720ab7123b21519b1ba3eb846da95d327cfb8c5c5e630881d49f4b5c",
+          "baseline_roi_sha256": "fd6f20da9f70b8532e8a087db3520207b60c0db8d7206c29ca53bedcaff38c42"
+        },
+        {
+          "character": "Ş",
+          "unicode": 350,
+          "native_code": 135,
+          "rect": [
+            224,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 160,
+          "donors": [
+            {
+              "code": 83,
+              "source_roi_sha256": "ee7408e9811bb11979526d35afdac207fb7043c954b6a3245111195aa93982e6"
+            }
+          ],
+          "source_roi_sha256": "d6071f69e4d7998bcf7bc43905bb13813af4b297cb5e4be3d48908c4245a4cd8",
+          "baseline_roi_sha256": "a47358549f4e13d943c024d6be02622bb7f207a5c2b1a281370bed2902a318d1"
+        }
+      ],
+      "baseline_fcmp_sha256": "3fd755b78620cc935c5affcb6115e950e4da2db84b598280c0da4a6d0bcd6cfe"
+    },
+    {
+      "font": "font2a.ftx",
+      "source_us_fcmp_sha256": "0cc8b137ab2b4273f5ff59c454d38183f9efc5f39e819e768b3cb2389c359790",
+      "source_us_ftex_sha256": "7fe95083131de39af1d3f6a6a57af99323041aba58e66d90b7cce18ffceca853",
+      "source_root_fcmp_sha256": "00219ac56585dc520e37d6f729d4a49eb23ca286035338f0b00a3f22484e227e",
+      "source_root_differs": true,
+      "root_patch_policy": "existing intentional US font mirror; distinct JP/root source is not used for glyph synthesis",
+      "source_chunks": [
+        {
+          "name": "font2a00.tpl",
+          "size": 524416,
+          "pos": 256,
+          "dof": 64,
+          "tpl_off": 320,
+          "tpl_sha256": "2f5e71336a82dbb02caeeed8a5b3f25f9801ae526c2dd6ff0b1e8b79585c90c6"
+        },
+        {
+          "name": "font2a01.tpl",
+          "size": 524416,
+          "pos": 524736,
+          "dof": 64,
+          "tpl_off": 524800,
+          "tpl_sha256": "67d05941b747b59363df785284bd934fa3b2db812897438e627508cd2f6319f4"
+        },
+        {
+          "name": "font2a02.tpl",
+          "size": 524416,
+          "pos": 1049216,
+          "dof": 64,
+          "tpl_off": 1049280,
+          "tpl_sha256": "5ff740c37a5d8c4224ca1e4c5e62eec3cef536067c465251141b27fe9518c1b8"
+        },
+        {
+          "name": "font2a03.tpl",
+          "size": 524416,
+          "pos": 1573696,
+          "dof": 64,
+          "tpl_off": 1573760,
+          "tpl_sha256": "f9177512aabc783487cac352b09a02f4329156cfdf8c4ba260047dbe9ba064d2"
+        }
+      ],
+      "source_first_tpl_header_sha256": "4ab85cebd428ed78ca10c84e30ec04f47b4d940afae74c80afd4382f0232b011",
+      "source_palette_hex": "0fff0fff0fff1fff2fff2fff3fff3fff3fff4fff5fff6fff6fff7fffffffffff",
+      "palette_format": 2,
+      "width": 1024,
+      "height": 1024,
+      "native_data_offset": 128,
+      "native_tpl_offset": 320,
+      "slot_metric": [
+        32,
+        32
+      ],
+      "encoding": "GX CI4 8x8 tile, low nibble first; byte slot index = CP1252 code minus 0x20",
+      "png": "font2a.png",
+      "cells": [
+        {
+          "character": "ğ",
+          "unicode": 287,
+          "native_code": 128,
+          "rect": [
+            0,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 0,
+          "donors": [
+            {
+              "code": 103,
+              "source_roi_sha256": "35a6316e2ec2f18ca0be4458768672dce9d33b06cd470c723ccb3ec13b0f545c"
+            }
+          ],
+          "source_roi_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+          "baseline_roi_sha256": "ebbd82ae2357fcb555dea496a74853b249605305f78ab7bbf238785377da9d1d"
+        },
+        {
+          "character": "Ğ",
+          "unicode": 286,
+          "native_code": 129,
+          "rect": [
+            32,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 32,
+          "donors": [
+            {
+              "code": 71,
+              "source_roi_sha256": "1b453085f46910558b98e70621cd1ec6963771dfe5b32806dcedfc9e3c0210d0"
+            }
+          ],
+          "source_roi_sha256": "334b21551d4d59e84feecad48e5e3d67f7636f1f2d6f8a4e1f12ca10a334c228",
+          "baseline_roi_sha256": "19844ca0e7db92856e4f4b5224e2209a8271bd033025a3b2c227db8adb1117f6"
+        },
+        {
+          "character": "ı",
+          "unicode": 305,
+          "native_code": 130,
+          "rect": [
+            64,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 64,
+          "donors": [
+            {
+              "code": 105,
+              "source_roi_sha256": "00a821989c68da2c255f9c848c20b5d28687e63afed54ec3d6c8d5275247ac26"
+            }
+          ],
+          "source_roi_sha256": "33f8cc77a223227fbdf358ce378eb70175ea522f83ac3c313267ea193e7e26fe",
+          "baseline_roi_sha256": "1f9d09fbb35fe890ccef3289baee140d2e506f932a5d78814789edbc1931b03f"
+        },
+        {
+          "character": "İ",
+          "unicode": 304,
+          "native_code": 131,
+          "rect": [
+            96,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 96,
+          "donors": [
+            {
+              "code": 73,
+              "source_roi_sha256": "84f132d3a31dd42c1cc04698fdb376246ccc15b77cfc24858aaad94b4703e61a"
+            },
+            {
+              "code": 105,
+              "source_roi_sha256": "00a821989c68da2c255f9c848c20b5d28687e63afed54ec3d6c8d5275247ac26"
+            }
+          ],
+          "source_roi_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+          "baseline_roi_sha256": "b18d012513eacfa8ed243818a581a1775dbb4061b58b1607a966582f63dbb515"
+        },
+        {
+          "character": "ş",
+          "unicode": 351,
+          "native_code": 134,
+          "rect": [
+            192,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 128,
+          "donors": [
+            {
+              "code": 115,
+              "source_roi_sha256": "4b0292170ec7d34bac0615ce339a84fc983bc437d1122d85f5bd10096416cb78"
+            }
+          ],
+          "source_roi_sha256": "8a44a6d1e8389de03a819b4ed6b2bb99ca07b57374c837e3606b29fc3b34de06",
+          "baseline_roi_sha256": "91d9ef5d85441b6e297cd908ec3a04a8952be007b145fc151af1851e636a2489"
+        },
+        {
+          "character": "Ş",
+          "unicode": 350,
+          "native_code": 135,
+          "rect": [
+            224,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 160,
+          "donors": [
+            {
+              "code": 83,
+              "source_roi_sha256": "4ae0104968f8d16c995ddb4f68d4a944e82282283c59d4e36ad5414de2f293a4"
+            }
+          ],
+          "source_roi_sha256": "17805d5d8fda67035d8169e303d00efa096b96fadb178f21e5d4eaac239f193a",
+          "baseline_roi_sha256": "7a1af7d0480596bd1e9e386b6c0e9591067bd25cbcfa5ae1352570d63f1d304b"
+        }
+      ],
+      "baseline_fcmp_sha256": "1dafd29c45c99437c90c75b0c36406c29d39e59394b7d88996f012d713bad0cc"
+    },
+    {
+      "font": "font2b.ftx",
+      "source_us_fcmp_sha256": "83893e8c2e032bc2a385f0807d707f7e147aa70ff619035450d3eb595155bd8d",
+      "source_us_ftex_sha256": "77554593d241fe0520f6eb8771c7a2a79689aac82cb6eee09b6d5f8296bf11d8",
+      "source_root_fcmp_sha256": "5a99b57c4b010fa4a9521f9b2c3d0c4fcf48f3b49b0f1588155b51c46eb18acf",
+      "source_root_differs": true,
+      "root_patch_policy": "existing intentional US font mirror; distinct JP/root source is not used for glyph synthesis",
+      "source_chunks": [
+        {
+          "name": "font2b00.tpl",
+          "size": 524416,
+          "pos": 256,
+          "dof": 64,
+          "tpl_off": 320,
+          "tpl_sha256": "edff22784e8dc221a064b08d5c527f5ba55cb93b200eb8a7f8aee55b784f7e5d"
+        },
+        {
+          "name": "font2b01.tpl",
+          "size": 524416,
+          "pos": 524736,
+          "dof": 64,
+          "tpl_off": 524800,
+          "tpl_sha256": "0b85236a4e2d47f76ef0c902300d580beee8e67a66140cf7e2da092a452e839d"
+        },
+        {
+          "name": "font2b02.tpl",
+          "size": 524416,
+          "pos": 1049216,
+          "dof": 64,
+          "tpl_off": 1049280,
+          "tpl_sha256": "828d1c2f780cc9b5d1242c7db0eabb8eac946321deec12681dab14dcf91f202a"
+        },
+        {
+          "name": "font2b03.tpl",
+          "size": 524416,
+          "pos": 1573696,
+          "dof": 64,
+          "tpl_off": 1573760,
+          "tpl_sha256": "d6868fd9501d921ee43b637c945212f8a05c0abd71f7624ec39a77535a615d05"
+        }
+      ],
+      "source_first_tpl_header_sha256": "798e643575a674bc82c1ba8d66204145afad4a3afe5aa905e4e4c0eec4892cb3",
+      "source_palette_hex": "0fff0fff0fff1fff1fff2fff2fff3fff4fff4fff5fff5fff6fff7fffffffffff",
+      "palette_format": 2,
+      "width": 1024,
+      "height": 1024,
+      "native_data_offset": 128,
+      "native_tpl_offset": 320,
+      "slot_metric": [
+        32,
+        32
+      ],
+      "encoding": "GX CI4 8x8 tile, low nibble first; byte slot index = CP1252 code minus 0x20",
+      "png": "font2b.png",
+      "cells": [
+        {
+          "character": "ğ",
+          "unicode": 287,
+          "native_code": 128,
+          "rect": [
+            0,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 0,
+          "donors": [
+            {
+              "code": 103,
+              "source_roi_sha256": "8667f6033ef8b37270e7dfaadd65c6f6330885b1849b53c6b921d5895a7ff0e5"
+            }
+          ],
+          "source_roi_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+          "baseline_roi_sha256": "70e290a03b42c925d38b659146751fcacbb8fe98d8c63cc89f49f8601bb11e0c"
+        },
+        {
+          "character": "Ğ",
+          "unicode": 286,
+          "native_code": 129,
+          "rect": [
+            32,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 32,
+          "donors": [
+            {
+              "code": 71,
+              "source_roi_sha256": "0e48b2dfeb240a9b91c306af898b05badc5327f63c407529985f86e8a7ccbb0f"
+            }
+          ],
+          "source_roi_sha256": "ec8a99a7203abd1366d08ef49231505f9ae9db62e66d39be0c115f86e898384d",
+          "baseline_roi_sha256": "7a768eb5ede8f106447f57fb6d2ff7128d5c0fef7bea1912492db372d5dbd6a2"
+        },
+        {
+          "character": "ı",
+          "unicode": 305,
+          "native_code": 130,
+          "rect": [
+            64,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 64,
+          "donors": [
+            {
+              "code": 105,
+              "source_roi_sha256": "b723f73ebfc08744efd2673e98e5c7f14a104c67b8ce5ab1e4c1be698c52e5af"
+            }
+          ],
+          "source_roi_sha256": "6a75a022895a0895e78e0659bfac9fd1cd1660d5bcca42b27f19dd4782ce6294",
+          "baseline_roi_sha256": "3d331a73eba97f1e0bf21fb1721c59692ff2618e3967182c29aa0acaefd66d61"
+        },
+        {
+          "character": "İ",
+          "unicode": 304,
+          "native_code": 131,
+          "rect": [
+            96,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 96,
+          "donors": [
+            {
+              "code": 73,
+              "source_roi_sha256": "ea9bcc30d58e3c823773754a78231565c7e45a33edebdf6da70360c25728465f"
+            },
+            {
+              "code": 105,
+              "source_roi_sha256": "b723f73ebfc08744efd2673e98e5c7f14a104c67b8ce5ab1e4c1be698c52e5af"
+            }
+          ],
+          "source_roi_sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+          "baseline_roi_sha256": "ec84b79280acba5c7dc1d85e7848b4150c48e7c9b01c677b7d0db7edc46a28ef"
+        },
+        {
+          "character": "ş",
+          "unicode": 351,
+          "native_code": 134,
+          "rect": [
+            192,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 128,
+          "donors": [
+            {
+              "code": 115,
+              "source_roi_sha256": "cb9c5037e00d54ebe1a66990275293d59c2b6f566fdcf4471b95459fb8b7680e"
+            }
+          ],
+          "source_roi_sha256": "2729b949539aa38eecb3e6dee9fcc933b173d1ff7c2711783aa61f207db30fc5",
+          "baseline_roi_sha256": "e717f6ee2d97bb7b874e3a9b0eeeb44a54461264fdaa6c510531f480597107cd"
+        },
+        {
+          "character": "Ş",
+          "unicode": 350,
+          "native_code": 135,
+          "rect": [
+            224,
+            96,
+            32,
+            32
+          ],
+          "strip_x": 160,
+          "donors": [
+            {
+              "code": 83,
+              "source_roi_sha256": "d98c8831e475a0670cd0cb7fd577da7588c0744ad8274fe7a6e3b95cba69f063"
+            }
+          ],
+          "source_roi_sha256": "4321fec18d52585efd7e5a8708c847203e36af2b33dd8bfaf17af0838ec5b4d5",
+          "baseline_roi_sha256": "c25a7ef509773d09efef305ef90687ad30cf0dc5d54a6fe31f023b58c9f48d86"
+        }
+      ],
+      "baseline_fcmp_sha256": "297f785b451bbda2e03744b818ed80acce789c60a1967b455ae0860808cafec6"
+    }
+  ]
+}

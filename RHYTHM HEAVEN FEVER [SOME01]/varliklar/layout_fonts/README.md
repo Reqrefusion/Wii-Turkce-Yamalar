@@ -1,0 +1,1 @@
+Gerçek I4/I8/IA4/IA8 native glif hücreleri: L veya LA PNG; renk ve alfa düzlemleri ayrı saklanır. I4/IA4 değerleri 17 katları ve sabit hücre boyutu. SOME01_FONT_MODE=generated eski üretim, font_work.py --capture doğrulanmış maskeleri yeniden çıkarır.

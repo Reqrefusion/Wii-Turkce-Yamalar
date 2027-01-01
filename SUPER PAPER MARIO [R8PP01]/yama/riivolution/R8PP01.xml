@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="R8PP" />
+  <options>
+    <section name="Super Paper Mario Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- UK ve US native mesajlar + EU/US BFN font -->
+    <file disc="/font/papermarioset_EU.bfn" external="R8PP01/files/font/papermarioset_EU.bfn" />
+    <file disc="/font/papermarioset_US.bfn" external="R8PP01/files/font/papermarioset_US.bfn" />
+    <file disc="/msg/UK/global.txt" external="R8PP01/files/msg/UK/global.txt" />
+    <file disc="/msg/UK/machi.txt" external="R8PP01/files/msg/UK/machi.txt" />
+    <file disc="/msg/UK/stg1.txt" external="R8PP01/files/msg/UK/stg1.txt" />
+    <file disc="/msg/UK/stg2.txt" external="R8PP01/files/msg/UK/stg2.txt" />
+    <file disc="/msg/UK/stg3.txt" external="R8PP01/files/msg/UK/stg3.txt" />
+    <file disc="/msg/UK/stg4.txt" external="R8PP01/files/msg/UK/stg4.txt" />
+    <file disc="/msg/UK/stg5.txt" external="R8PP01/files/msg/UK/stg5.txt" />
+    <file disc="/msg/UK/stg6.txt" external="R8PP01/files/msg/UK/stg6.txt" />
+    <file disc="/msg/UK/stg7.txt" external="R8PP01/files/msg/UK/stg7.txt" />
+    <file disc="/msg/UK/stg8.txt" external="R8PP01/files/msg/UK/stg8.txt" />
+    <file disc="/msg/US/global.txt" external="R8PP01/files/msg/US/global.txt" />
+    <file disc="/msg/US/machi.txt" external="R8PP01/files/msg/US/machi.txt" />
+    <file disc="/msg/US/stg1.txt" external="R8PP01/files/msg/US/stg1.txt" />
+    <file disc="/msg/US/stg2.txt" external="R8PP01/files/msg/US/stg2.txt" />
+    <file disc="/msg/US/stg3.txt" external="R8PP01/files/msg/US/stg3.txt" />
+    <file disc="/msg/US/stg4.txt" external="R8PP01/files/msg/US/stg4.txt" />
+    <file disc="/msg/US/stg5.txt" external="R8PP01/files/msg/US/stg5.txt" />
+    <file disc="/msg/US/stg6.txt" external="R8PP01/files/msg/US/stg6.txt" />
+    <file disc="/msg/US/stg7.txt" external="R8PP01/files/msg/US/stg7.txt" />
+    <file disc="/msg/US/stg8.txt" external="R8PP01/files/msg/US/stg8.txt" />
+    <file disc="/hbm/HomeButton2_en.bin" external="R8PP01/files/hbm/HomeButton2_en.bin" />
+    <file disc="/a/EFF_Rankup_us-" external="R8PP01/files/a/EFF_Rankup_us-" />
+    <file disc="/eff/fr/effdata_sub_samurai.tpl" external="R8PP01/files/eff/fr/effdata_sub_samurai.tpl" />
+    <file disc="/eff/fr/effdata_sub_stage_start.tpl" external="R8PP01/files/eff/fr/effdata_sub_stage_start.tpl" />
+    <file disc="/eff/ge/effdata_sub_levelup.tpl" external="R8PP01/files/eff/ge/effdata_sub_levelup.tpl" />
+    <file disc="/eff/it/effdata_sub_samurai.tpl" external="R8PP01/files/eff/it/effdata_sub_samurai.tpl" />
+    <file disc="/eff/jp/effdata_sub_samurai.tpl" external="R8PP01/files/eff/jp/effdata_sub_samurai.tpl" />
+    <file disc="/eff/nl/effdata_sub_levelup.tpl" external="R8PP01/files/eff/nl/effdata_sub_levelup.tpl" />
+    <file disc="/eff/nl/effdata_sub_pure_heart_get.tpl" external="R8PP01/files/eff/nl/effdata_sub_pure_heart_get.tpl" />
+    <file disc="/eff/nl/effdata_sub_samurai.tpl" external="R8PP01/files/eff/nl/effdata_sub_samurai.tpl" />
+    <file disc="/eff/nl/effdata_sub_stage_clear.tpl" external="R8PP01/files/eff/nl/effdata_sub_stage_clear.tpl" />
+    <file disc="/eff/nl/effdata_sub_stage_start.tpl" external="R8PP01/files/eff/nl/effdata_sub_stage_start.tpl" />
+    <file disc="/eff/uk/effdata_sub_levelup.tpl" external="R8PP01/files/eff/uk/effdata_sub_levelup.tpl" />
+    <file disc="/eff/uk/effdata_sub_pure_heart_get.tpl" external="R8PP01/files/eff/uk/effdata_sub_pure_heart_get.tpl" />
+    <file disc="/eff/uk/effdata_sub_samurai.tpl" external="R8PP01/files/eff/uk/effdata_sub_samurai.tpl" />
+    <file disc="/eff/uk/effdata_sub_stage_clear.tpl" external="R8PP01/files/eff/uk/effdata_sub_stage_clear.tpl" />
+    <file disc="/eff/uk/effdata_sub_stage_start.tpl" external="R8PP01/files/eff/uk/effdata_sub_stage_start.tpl" />
+    <file disc="/eff/us/effdata_sub_levelup.tpl" external="R8PP01/files/eff/us/effdata_sub_levelup.tpl" />
+    <file disc="/eff/us/effdata_sub_pure_heart_get.tpl" external="R8PP01/files/eff/us/effdata_sub_pure_heart_get.tpl" />
+    <file disc="/eff/us/effdata_sub_samurai.tpl" external="R8PP01/files/eff/us/effdata_sub_samurai.tpl" />
+    <file disc="/eff/us/effdata_sub_stage_clear.tpl" external="R8PP01/files/eff/us/effdata_sub_stage_clear.tpl" />
+    <file disc="/eff/us/effdata_sub_stage_start.tpl" external="R8PP01/files/eff/us/effdata_sub_stage_start.tpl" />
+    <file disc="/lyt/title.bin.uk" external="R8PP01/files/lyt/title.bin.uk" />
+    <file disc="/lyt/title.bin.us" external="R8PP01/files/lyt/title.bin.us" />
+    <file disc="/win/fr/filesel.tpl" external="R8PP01/files/win/fr/filesel.tpl" />
+    <file disc="/win/ge/filesel.tpl" external="R8PP01/files/win/ge/filesel.tpl" />
+    <file disc="/win/ge/pause.tpl" external="R8PP01/files/win/ge/pause.tpl" />
+    <file disc="/win/it/filesel.tpl" external="R8PP01/files/win/it/filesel.tpl" />
+    <file disc="/win/sp/filesel.tpl" external="R8PP01/files/win/sp/filesel.tpl" />
+    <file disc="/win/uk/filesel.tpl" external="R8PP01/files/win/uk/filesel.tpl" />
+    <file disc="/win/uk/nameent.tpl" external="R8PP01/files/win/uk/nameent.tpl" />
+    <file disc="/win/uk/pause.tpl" external="R8PP01/files/win/uk/pause.tpl" />
+    <file disc="/win/us/filesel.tpl" external="R8PP01/files/win/us/filesel.tpl" />
+    <file disc="/win/us/nameent.tpl" external="R8PP01/files/win/us/nameent.tpl" />
+    <file disc="/win/us/pause.tpl" external="R8PP01/files/win/us/pause.tpl" />
+  </patch>
+</wiidisc>

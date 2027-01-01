@@ -1,0 +1,1129 @@
+{
+  "regions": {
+    "215:0:280:220:536:276": {
+      "png": "text_0.png",
+      "size": [
+        256,
+        56
+      ],
+      "pixel_sha": "d56541801c964e3cfa50ab2262a5ddd03f1fe2ad33f2fca9a8d721f0e041dbf1",
+      "row": {
+        "chunk": "215",
+        "texture": "0",
+        "style": "gray",
+        "x": "280",
+        "y": "220",
+        "X": "536",
+        "Y": "276",
+        "EN": "Allow adequate room around you\nduring game play.",
+        "TR": "Oyun oynarken çevrenizde\nyeterli alan bırakın.",
+        "source_sha256": "1b03501adf1ce981aaf6b67a788ebcc77e176838a2025c8461d4e339dea13c75"
+      },
+      "source_roi_sha": "1b03501adf1ce981aaf6b67a788ebcc77e176838a2025c8461d4e339dea13c75",
+      "target_roi_sha": "4feee072993774e8e0592b1c56d75a111f6a234c0b82dcb390be3ec068646802",
+      "mip_rois": [
+        [
+          280,
+          220,
+          536,
+          276
+        ]
+      ]
+    },
+    "215:0:104:362:544:440": {
+      "png": "text_1.png",
+      "size": [
+        440,
+        78
+      ],
+      "pixel_sha": "f325dfc65fa03d09a8535dcdab5020a44533a8c8a6ee0a204084809514ddfb59",
+      "row": {
+        "chunk": "215",
+        "texture": "0",
+        "style": "blue",
+        "x": "104",
+        "y": "362",
+        "X": "544",
+        "Y": "440",
+        "EN": "Put on and tighten the wrist strap.\nHold the Wii Remote securely and do not let go of it.\nUse the Wii Remote Jacket.",
+        "TR": "Bilek kayışını takıp sıkın.\nWii Remote'u sıkıca tutun, elinizden bırakmayın.\nWii Remote kılıfını kullanın.",
+        "source_sha256": "94b8d9c782173013cf32e404252d359f474f17f0df67789ef186bba43ae71b16"
+      },
+      "source_roi_sha": "94b8d9c782173013cf32e404252d359f474f17f0df67789ef186bba43ae71b16",
+      "target_roi_sha": "d6722fc8f326dc618e2335a4b4e962de85fcca092cb69d26b8cc7f3e8cfc538f",
+      "mip_rois": [
+        [
+          104,
+          362,
+          544,
+          440
+        ]
+      ]
+    },
+    "215:1:296:220:536:324": {
+      "png": "text_2.png",
+      "size": [
+        240,
+        104
+      ],
+      "pixel_sha": "53130100181937779a21b0769f419372194d4ff275969d23db31b44b5cd25dbf",
+      "row": {
+        "chunk": "215",
+        "texture": "1",
+        "style": "gray",
+        "x": "296",
+        "y": "220",
+        "X": "536",
+        "Y": "324",
+        "EN": "When using a controller\nconnected to the Wii Remote,\nput the wrist strap\nthrough the connector hook.",
+        "TR": "Wii Remote'a bağlı bir\nkumanda kullanıyorsanız\nbilek kayışını bağlantı\nkancasından geçirin.",
+        "source_sha256": "967e783b85c58501f21ba227a798f7f71b04f61f1df99718896016356920910d"
+      },
+      "source_roi_sha": "967e783b85c58501f21ba227a798f7f71b04f61f1df99718896016356920910d",
+      "target_roi_sha": "b74263b4528301abf9416d702d744566590f4fa03fcd24f6b655a0f038cbdeb6",
+      "mip_rois": [
+        [
+          296,
+          220,
+          536,
+          324
+        ]
+      ]
+    },
+    "215:1:104:362:544:440": {
+      "png": "text_3.png",
+      "size": [
+        440,
+        78
+      ],
+      "pixel_sha": "f325dfc65fa03d09a8535dcdab5020a44533a8c8a6ee0a204084809514ddfb59",
+      "row": {
+        "chunk": "215",
+        "texture": "1",
+        "style": "blue",
+        "x": "104",
+        "y": "362",
+        "X": "544",
+        "Y": "440",
+        "EN": "Put on and tighten the wrist strap.\nHold the Wii Remote securely and do not let go of it.\nUse the Wii Remote Jacket.",
+        "TR": "Bilek kayışını takıp sıkın.\nWii Remote'u sıkıca tutun, elinizden bırakmayın.\nWii Remote kılıfını kullanın.",
+        "source_sha256": "6d0dba18a795f9b4cd22bb1547cac6b64c5ce926e8c11545112985e914a035ff"
+      },
+      "source_roi_sha": "6d0dba18a795f9b4cd22bb1547cac6b64c5ce926e8c11545112985e914a035ff",
+      "target_roi_sha": "d6722fc8f326dc618e2335a4b4e962de85fcca092cb69d26b8cc7f3e8cfc538f",
+      "mip_rois": [
+        [
+          104,
+          362,
+          544,
+          440
+        ]
+      ]
+    },
+    "331:0:0:46:256:85": {
+      "png": "text_4.png",
+      "size": [
+        256,
+        39
+      ],
+      "pixel_sha": "74ca9d7d6340ba805f522de881b6118ddbe81b0d3201766761f7a525b91e947d",
+      "row": {
+        "chunk": "331",
+        "texture": "0",
+        "style": "name",
+        "x": "0",
+        "y": "46",
+        "X": "256",
+        "Y": "85",
+        "EN": "Blue Beard",
+        "TR": "Mavisakal",
+        "source_sha256": "c5956ab683a1f974ac1639f5f7d72c29a3b5bbff819296441f7a542d758736be"
+      },
+      "source_roi_sha": "c5956ab683a1f974ac1639f5f7d72c29a3b5bbff819296441f7a542d758736be",
+      "target_roi_sha": "74ca9d7d6340ba805f522de881b6118ddbe81b0d3201766761f7a525b91e947d",
+      "mip_rois": [
+        [
+          0,
+          46,
+          256,
+          85
+        ],
+        [
+          0,
+          23,
+          128,
+          43
+        ],
+        [
+          0,
+          12,
+          64,
+          21
+        ]
+      ]
+    },
+    "331:0:256:88:512:130": {
+      "png": "text_5.png",
+      "size": [
+        256,
+        42
+      ],
+      "pixel_sha": "e56064569bddb54964a41be39fdacf7515d66638ca3b1eea1e4a0df8b1d4e843",
+      "row": {
+        "chunk": "331",
+        "texture": "0",
+        "style": "name",
+        "x": "256",
+        "y": "88",
+        "X": "512",
+        "Y": "130",
+        "EN": "Lady Azarni",
+        "TR": "Leydi Azarni",
+        "source_sha256": "b9f76c07468d24af7f74d6c23bbaa5d9118832d5cbd2d42271741a742d8c2dd2"
+      },
+      "source_roi_sha": "b9f76c07468d24af7f74d6c23bbaa5d9118832d5cbd2d42271741a742d8c2dd2",
+      "target_roi_sha": "e56064569bddb54964a41be39fdacf7515d66638ca3b1eea1e4a0df8b1d4e843",
+      "mip_rois": [
+        [
+          256,
+          88,
+          512,
+          130
+        ],
+        [
+          128,
+          44,
+          256,
+          65
+        ],
+        [
+          64,
+          22,
+          128,
+          33
+        ]
+      ]
+    },
+    "331:0:256:170:512:210": {
+      "png": "text_6.png",
+      "size": [
+        256,
+        40
+      ],
+      "pixel_sha": "4dcb28a1d9d36a1ad55e8a52eb605330400958aa2d3e75a9ffe482860fd76001",
+      "row": {
+        "chunk": "331",
+        "texture": "0",
+        "style": "name",
+        "x": "256",
+        "y": "170",
+        "X": "512",
+        "Y": "210",
+        "EN": "Ms. Hillken",
+        "TR": "Bayan Hillken",
+        "source_sha256": "e0d6d22e87a5941d7ac09b33f21e62cfa97c5be0dd6170b2fba373191d673d01"
+      },
+      "source_roi_sha": "e0d6d22e87a5941d7ac09b33f21e62cfa97c5be0dd6170b2fba373191d673d01",
+      "target_roi_sha": "4dcb28a1d9d36a1ad55e8a52eb605330400958aa2d3e75a9ffe482860fd76001",
+      "mip_rois": [
+        [
+          256,
+          170,
+          512,
+          210
+        ],
+        [
+          128,
+          85,
+          256,
+          105
+        ],
+        [
+          64,
+          43,
+          128,
+          53
+        ]
+      ]
+    },
+    "331:0:256:211:512:256": {
+      "png": "text_7.png",
+      "size": [
+        256,
+        45
+      ],
+      "pixel_sha": "a6b665f2cb7f713c488c5a2e89c964ae5998dad73c29d549a39e48e5c83ee9d2",
+      "row": {
+        "chunk": "331",
+        "texture": "0",
+        "style": "name",
+        "x": "256",
+        "y": "211",
+        "X": "512",
+        "Y": "256",
+        "EN": "Coach Hayes",
+        "TR": "Antrenör Hayes",
+        "source_sha256": "04f6d9e27ab2d46c021f536a6af4dc4e74fef1f6eec2652ed7528c998541e956"
+      },
+      "source_roi_sha": "04f6d9e27ab2d46c021f536a6af4dc4e74fef1f6eec2652ed7528c998541e956",
+      "target_roi_sha": "a6b665f2cb7f713c488c5a2e89c964ae5998dad73c29d549a39e48e5c83ee9d2",
+      "mip_rois": [
+        [
+          256,
+          211,
+          512,
+          256
+        ],
+        [
+          128,
+          106,
+          256,
+          128
+        ],
+        [
+          64,
+          53,
+          128,
+          64
+        ]
+      ]
+    },
+    "625:0:0:46:256:85": {
+      "png": "text_4.png",
+      "size": [
+        256,
+        39
+      ],
+      "pixel_sha": "74ca9d7d6340ba805f522de881b6118ddbe81b0d3201766761f7a525b91e947d",
+      "row": {
+        "chunk": "625",
+        "texture": "0",
+        "style": "name",
+        "x": "0",
+        "y": "46",
+        "X": "256",
+        "Y": "85",
+        "EN": "Blue Beard",
+        "TR": "Mavisakal",
+        "source_sha256": "c5956ab683a1f974ac1639f5f7d72c29a3b5bbff819296441f7a542d758736be"
+      },
+      "source_roi_sha": "c5956ab683a1f974ac1639f5f7d72c29a3b5bbff819296441f7a542d758736be",
+      "target_roi_sha": "74ca9d7d6340ba805f522de881b6118ddbe81b0d3201766761f7a525b91e947d",
+      "mip_rois": [
+        [
+          0,
+          46,
+          256,
+          85
+        ],
+        [
+          0,
+          23,
+          128,
+          43
+        ],
+        [
+          0,
+          12,
+          64,
+          21
+        ]
+      ]
+    },
+    "625:0:256:88:512:130": {
+      "png": "text_5.png",
+      "size": [
+        256,
+        42
+      ],
+      "pixel_sha": "e56064569bddb54964a41be39fdacf7515d66638ca3b1eea1e4a0df8b1d4e843",
+      "row": {
+        "chunk": "625",
+        "texture": "0",
+        "style": "name",
+        "x": "256",
+        "y": "88",
+        "X": "512",
+        "Y": "130",
+        "EN": "Lady Azarni",
+        "TR": "Leydi Azarni",
+        "source_sha256": "b9f76c07468d24af7f74d6c23bbaa5d9118832d5cbd2d42271741a742d8c2dd2"
+      },
+      "source_roi_sha": "b9f76c07468d24af7f74d6c23bbaa5d9118832d5cbd2d42271741a742d8c2dd2",
+      "target_roi_sha": "e56064569bddb54964a41be39fdacf7515d66638ca3b1eea1e4a0df8b1d4e843",
+      "mip_rois": [
+        [
+          256,
+          88,
+          512,
+          130
+        ],
+        [
+          128,
+          44,
+          256,
+          65
+        ],
+        [
+          64,
+          22,
+          128,
+          33
+        ]
+      ]
+    },
+    "625:0:256:170:512:210": {
+      "png": "text_6.png",
+      "size": [
+        256,
+        40
+      ],
+      "pixel_sha": "4dcb28a1d9d36a1ad55e8a52eb605330400958aa2d3e75a9ffe482860fd76001",
+      "row": {
+        "chunk": "625",
+        "texture": "0",
+        "style": "name",
+        "x": "256",
+        "y": "170",
+        "X": "512",
+        "Y": "210",
+        "EN": "Ms. Hillken",
+        "TR": "Bayan Hillken",
+        "source_sha256": "e0d6d22e87a5941d7ac09b33f21e62cfa97c5be0dd6170b2fba373191d673d01"
+      },
+      "source_roi_sha": "e0d6d22e87a5941d7ac09b33f21e62cfa97c5be0dd6170b2fba373191d673d01",
+      "target_roi_sha": "4dcb28a1d9d36a1ad55e8a52eb605330400958aa2d3e75a9ffe482860fd76001",
+      "mip_rois": [
+        [
+          256,
+          170,
+          512,
+          210
+        ],
+        [
+          128,
+          85,
+          256,
+          105
+        ],
+        [
+          64,
+          43,
+          128,
+          53
+        ]
+      ]
+    },
+    "625:0:256:211:512:256": {
+      "png": "text_7.png",
+      "size": [
+        256,
+        45
+      ],
+      "pixel_sha": "a6b665f2cb7f713c488c5a2e89c964ae5998dad73c29d549a39e48e5c83ee9d2",
+      "row": {
+        "chunk": "625",
+        "texture": "0",
+        "style": "name",
+        "x": "256",
+        "y": "211",
+        "X": "512",
+        "Y": "256",
+        "EN": "Coach Hayes",
+        "TR": "Antrenör Hayes",
+        "source_sha256": "04f6d9e27ab2d46c021f536a6af4dc4e74fef1f6eec2652ed7528c998541e956"
+      },
+      "source_roi_sha": "04f6d9e27ab2d46c021f536a6af4dc4e74fef1f6eec2652ed7528c998541e956",
+      "target_roi_sha": "a6b665f2cb7f713c488c5a2e89c964ae5998dad73c29d549a39e48e5c83ee9d2",
+      "mip_rois": [
+        [
+          256,
+          211,
+          512,
+          256
+        ],
+        [
+          128,
+          106,
+          256,
+          128
+        ],
+        [
+          64,
+          53,
+          128,
+          64
+        ]
+      ]
+    },
+    "1095:0:0:46:256:85": {
+      "png": "text_4.png",
+      "size": [
+        256,
+        39
+      ],
+      "pixel_sha": "74ca9d7d6340ba805f522de881b6118ddbe81b0d3201766761f7a525b91e947d",
+      "row": {
+        "chunk": "1095",
+        "texture": "0",
+        "style": "name",
+        "x": "0",
+        "y": "46",
+        "X": "256",
+        "Y": "85",
+        "EN": "Blue Beard",
+        "TR": "Mavisakal",
+        "source_sha256": "c5956ab683a1f974ac1639f5f7d72c29a3b5bbff819296441f7a542d758736be"
+      },
+      "source_roi_sha": "c5956ab683a1f974ac1639f5f7d72c29a3b5bbff819296441f7a542d758736be",
+      "target_roi_sha": "74ca9d7d6340ba805f522de881b6118ddbe81b0d3201766761f7a525b91e947d",
+      "mip_rois": [
+        [
+          0,
+          46,
+          256,
+          85
+        ],
+        [
+          0,
+          23,
+          128,
+          43
+        ],
+        [
+          0,
+          12,
+          64,
+          21
+        ]
+      ]
+    },
+    "1095:0:256:88:512:130": {
+      "png": "text_5.png",
+      "size": [
+        256,
+        42
+      ],
+      "pixel_sha": "e56064569bddb54964a41be39fdacf7515d66638ca3b1eea1e4a0df8b1d4e843",
+      "row": {
+        "chunk": "1095",
+        "texture": "0",
+        "style": "name",
+        "x": "256",
+        "y": "88",
+        "X": "512",
+        "Y": "130",
+        "EN": "Lady Azarni",
+        "TR": "Leydi Azarni",
+        "source_sha256": "b9f76c07468d24af7f74d6c23bbaa5d9118832d5cbd2d42271741a742d8c2dd2"
+      },
+      "source_roi_sha": "b9f76c07468d24af7f74d6c23bbaa5d9118832d5cbd2d42271741a742d8c2dd2",
+      "target_roi_sha": "e56064569bddb54964a41be39fdacf7515d66638ca3b1eea1e4a0df8b1d4e843",
+      "mip_rois": [
+        [
+          256,
+          88,
+          512,
+          130
+        ],
+        [
+          128,
+          44,
+          256,
+          65
+        ],
+        [
+          64,
+          22,
+          128,
+          33
+        ]
+      ]
+    },
+    "1095:0:256:170:512:210": {
+      "png": "text_6.png",
+      "size": [
+        256,
+        40
+      ],
+      "pixel_sha": "4dcb28a1d9d36a1ad55e8a52eb605330400958aa2d3e75a9ffe482860fd76001",
+      "row": {
+        "chunk": "1095",
+        "texture": "0",
+        "style": "name",
+        "x": "256",
+        "y": "170",
+        "X": "512",
+        "Y": "210",
+        "EN": "Ms. Hillken",
+        "TR": "Bayan Hillken",
+        "source_sha256": "e0d6d22e87a5941d7ac09b33f21e62cfa97c5be0dd6170b2fba373191d673d01"
+      },
+      "source_roi_sha": "e0d6d22e87a5941d7ac09b33f21e62cfa97c5be0dd6170b2fba373191d673d01",
+      "target_roi_sha": "4dcb28a1d9d36a1ad55e8a52eb605330400958aa2d3e75a9ffe482860fd76001",
+      "mip_rois": [
+        [
+          256,
+          170,
+          512,
+          210
+        ],
+        [
+          128,
+          85,
+          256,
+          105
+        ],
+        [
+          64,
+          43,
+          128,
+          53
+        ]
+      ]
+    },
+    "1095:0:256:211:512:256": {
+      "png": "text_7.png",
+      "size": [
+        256,
+        45
+      ],
+      "pixel_sha": "a6b665f2cb7f713c488c5a2e89c964ae5998dad73c29d549a39e48e5c83ee9d2",
+      "row": {
+        "chunk": "1095",
+        "texture": "0",
+        "style": "name",
+        "x": "256",
+        "y": "211",
+        "X": "512",
+        "Y": "256",
+        "EN": "Coach Hayes",
+        "TR": "Antrenör Hayes",
+        "source_sha256": "04f6d9e27ab2d46c021f536a6af4dc4e74fef1f6eec2652ed7528c998541e956"
+      },
+      "source_roi_sha": "04f6d9e27ab2d46c021f536a6af4dc4e74fef1f6eec2652ed7528c998541e956",
+      "target_roi_sha": "a6b665f2cb7f713c488c5a2e89c964ae5998dad73c29d549a39e48e5c83ee9d2",
+      "mip_rois": [
+        [
+          256,
+          211,
+          512,
+          256
+        ],
+        [
+          128,
+          106,
+          256,
+          128
+        ],
+        [
+          64,
+          53,
+          128,
+          64
+        ]
+      ]
+    },
+    "1332:0:0:46:256:85": {
+      "png": "text_4.png",
+      "size": [
+        256,
+        39
+      ],
+      "pixel_sha": "74ca9d7d6340ba805f522de881b6118ddbe81b0d3201766761f7a525b91e947d",
+      "row": {
+        "chunk": "1332",
+        "texture": "0",
+        "style": "name",
+        "x": "0",
+        "y": "46",
+        "X": "256",
+        "Y": "85",
+        "EN": "Blue Beard",
+        "TR": "Mavisakal",
+        "source_sha256": "c5956ab683a1f974ac1639f5f7d72c29a3b5bbff819296441f7a542d758736be"
+      },
+      "source_roi_sha": "c5956ab683a1f974ac1639f5f7d72c29a3b5bbff819296441f7a542d758736be",
+      "target_roi_sha": "74ca9d7d6340ba805f522de881b6118ddbe81b0d3201766761f7a525b91e947d",
+      "mip_rois": [
+        [
+          0,
+          46,
+          256,
+          85
+        ],
+        [
+          0,
+          23,
+          128,
+          43
+        ],
+        [
+          0,
+          12,
+          64,
+          21
+        ]
+      ]
+    },
+    "1332:0:256:88:512:130": {
+      "png": "text_5.png",
+      "size": [
+        256,
+        42
+      ],
+      "pixel_sha": "e56064569bddb54964a41be39fdacf7515d66638ca3b1eea1e4a0df8b1d4e843",
+      "row": {
+        "chunk": "1332",
+        "texture": "0",
+        "style": "name",
+        "x": "256",
+        "y": "88",
+        "X": "512",
+        "Y": "130",
+        "EN": "Lady Azarni",
+        "TR": "Leydi Azarni",
+        "source_sha256": "b9f76c07468d24af7f74d6c23bbaa5d9118832d5cbd2d42271741a742d8c2dd2"
+      },
+      "source_roi_sha": "b9f76c07468d24af7f74d6c23bbaa5d9118832d5cbd2d42271741a742d8c2dd2",
+      "target_roi_sha": "e56064569bddb54964a41be39fdacf7515d66638ca3b1eea1e4a0df8b1d4e843",
+      "mip_rois": [
+        [
+          256,
+          88,
+          512,
+          130
+        ],
+        [
+          128,
+          44,
+          256,
+          65
+        ],
+        [
+          64,
+          22,
+          128,
+          33
+        ]
+      ]
+    },
+    "1332:0:256:170:512:210": {
+      "png": "text_6.png",
+      "size": [
+        256,
+        40
+      ],
+      "pixel_sha": "4dcb28a1d9d36a1ad55e8a52eb605330400958aa2d3e75a9ffe482860fd76001",
+      "row": {
+        "chunk": "1332",
+        "texture": "0",
+        "style": "name",
+        "x": "256",
+        "y": "170",
+        "X": "512",
+        "Y": "210",
+        "EN": "Ms. Hillken",
+        "TR": "Bayan Hillken",
+        "source_sha256": "e0d6d22e87a5941d7ac09b33f21e62cfa97c5be0dd6170b2fba373191d673d01"
+      },
+      "source_roi_sha": "e0d6d22e87a5941d7ac09b33f21e62cfa97c5be0dd6170b2fba373191d673d01",
+      "target_roi_sha": "4dcb28a1d9d36a1ad55e8a52eb605330400958aa2d3e75a9ffe482860fd76001",
+      "mip_rois": [
+        [
+          256,
+          170,
+          512,
+          210
+        ],
+        [
+          128,
+          85,
+          256,
+          105
+        ],
+        [
+          64,
+          43,
+          128,
+          53
+        ]
+      ]
+    },
+    "1332:0:256:211:512:256": {
+      "png": "text_7.png",
+      "size": [
+        256,
+        45
+      ],
+      "pixel_sha": "a6b665f2cb7f713c488c5a2e89c964ae5998dad73c29d549a39e48e5c83ee9d2",
+      "row": {
+        "chunk": "1332",
+        "texture": "0",
+        "style": "name",
+        "x": "256",
+        "y": "211",
+        "X": "512",
+        "Y": "256",
+        "EN": "Coach Hayes",
+        "TR": "Antrenör Hayes",
+        "source_sha256": "04f6d9e27ab2d46c021f536a6af4dc4e74fef1f6eec2652ed7528c998541e956"
+      },
+      "source_roi_sha": "04f6d9e27ab2d46c021f536a6af4dc4e74fef1f6eec2652ed7528c998541e956",
+      "target_roi_sha": "a6b665f2cb7f713c488c5a2e89c964ae5998dad73c29d549a39e48e5c83ee9d2",
+      "mip_rois": [
+        [
+          256,
+          211,
+          512,
+          256
+        ],
+        [
+          128,
+          106,
+          256,
+          128
+        ],
+        [
+          64,
+          53,
+          128,
+          64
+        ]
+      ]
+    }
+  },
+  "chunks": {
+    "215": {
+      "source_id": [
+        624522225,
+        3741568,
+        39691
+      ],
+      "target_id": [
+        624522225,
+        3741568,
+        32762
+      ],
+      "source_native_sha": "28b77b6c7de17814379bbbb2fca30b108b011d81dd93fc4cecc7a0fb74b6b2a0",
+      "target_native_sha": "c9fb412fa1c0d3bb20e3c261d69e087c323d9456a20a26795ae90b818c742f6f",
+      "source_packed_sha": "d799cb4cb59fbaa60295af92f6e86381087860759fa6b3a82f0cb369f7af62a4",
+      "target_packed_sha": "338fb5b3e5e8f6a4ca70d2c2c9c52aaff953d2d87b1f7fe1899cef7709daa06f",
+      "compressed": true
+    },
+    "331": {
+      "source_id": [
+        963276091,
+        430855616,
+        25507
+      ],
+      "target_id": [
+        963276091,
+        430855616,
+        22733
+      ],
+      "source_native_sha": "af84a5a451dadb3f91f80f8b2cd7d348385f53c7dcfd91505b5e6852bfa8086a",
+      "target_native_sha": "cbf68b38532904b8e3ed249ab84cf2fc05eec2a35b9914d1f2bed4771b2f62b7",
+      "source_packed_sha": "aad03d95598bf339fd3a9471126820bc0226068a46abf7c0d487ef3993bebc2d",
+      "target_packed_sha": "960f420891b9166ccbd7d2ceadf10b29e66d4ba26d92bb312fd3c970f5c5f585",
+      "compressed": true
+    },
+    "625": {
+      "source_id": [
+        1880043253,
+        250240256,
+        25491
+      ],
+      "target_id": [
+        1880043253,
+        250240256,
+        22736
+      ],
+      "source_native_sha": "7f5641d26fcb5e60c0c62f09dc5923ea0ee634d372954eb3559df28f54862119",
+      "target_native_sha": "fd00fe78b0f670c17b5d536fc1ce01c03078bed4c9c73933a971db15c0f34c1f",
+      "source_packed_sha": "4545f6adbe3ed9b85a2a3882458cb46cd64d0f6e8b6c15bf49634636f14f3218",
+      "target_packed_sha": "1c2c9d602feba574af8bb3799dad3d69e89f1d30cfd8e5f95a64039940a82286",
+      "compressed": true
+    },
+    "1095": {
+      "source_id": [
+        3391255614,
+        577164672,
+        25524
+      ],
+      "target_id": [
+        3391255614,
+        577164672,
+        22765
+      ],
+      "source_native_sha": "da54d0855c8fef51ec8d224b8abeea3435a064c3db3f8724b5f7d79d62d2b524",
+      "target_native_sha": "2c90e92c8c4927f4ea57827ebef7f296cea6d4929100dc9a120f2e0e4a7edd70",
+      "source_packed_sha": "9711f09e7843c31ca2f09e6b107cdfdf0d52fe9fd86918d7b965a404e7a92206",
+      "target_packed_sha": "710fa7b96efcf0670449f2d01abf9c502c17a45dc826669d6d8971212fe2eab3",
+      "compressed": true
+    },
+    "1332": {
+      "source_id": [
+        4141722084,
+        584881920,
+        25529
+      ],
+      "target_id": [
+        4141722084,
+        584881920,
+        22763
+      ],
+      "source_native_sha": "39aad56bb98a22d0be8b2a28767492d55faa793d6991e86aadb69b118617d016",
+      "target_native_sha": "ad9088c3de3adc5d7620d2e75c17c94a7b59e13b50a3b6aab5453fe02991cbd3",
+      "source_packed_sha": "085450aa4a87b6f83ebba3c3be183c73e8ba39d1915b2b64b316a4832fd9468c",
+      "target_packed_sha": "11ed5a87cd7fd7f8f0112e6f42b4c5dd1c44b113d172c3ec268abf16c43fb8bb",
+      "compressed": true
+    }
+  },
+  "textures": {
+    "215:0": {
+      "name": "strapA_853x480",
+      "format": 14,
+      "size": [
+        640,
+        480
+      ],
+      "offset": 918,
+      "native_size": 153600,
+      "source_sha": "e857e2f950495df51d76e891b46123895a470736ba938bc5ed01b75122903405",
+      "target_sha": "a109a91b19509d1346d197ce989569a1d2d1fc2e8fd7a0e4c8211a35a8298c5d",
+      "mips": [
+        {
+          "lv": 0,
+          "source_sha": "e857e2f950495df51d76e891b46123895a470736ba938bc5ed01b75122903405",
+          "target_sha": "a109a91b19509d1346d197ce989569a1d2d1fc2e8fd7a0e4c8211a35a8298c5d",
+          "dimensions": [
+            640,
+            480
+          ],
+          "offset": 918,
+          "changed_blocks": 3005
+        }
+      ],
+      "unchanged_small_mips_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "215:1": {
+      "name": "strapB_853x480",
+      "format": 14,
+      "size": [
+        640,
+        480
+      ],
+      "offset": 154518,
+      "native_size": 153600,
+      "source_sha": "6d396d21e62ce423128ecfbf0dfeac66d3acaec4b22e9878276ea5a8626a5ec7",
+      "target_sha": "5c0ce70347ca72b6c6673591f795064508b96ae14a96226b1c979434b3b209be",
+      "mips": [
+        {
+          "lv": 0,
+          "source_sha": "6d396d21e62ce423128ecfbf0dfeac66d3acaec4b22e9878276ea5a8626a5ec7",
+          "target_sha": "5c0ce70347ca72b6c6673591f795064508b96ae14a96226b1c979434b3b209be",
+          "dimensions": [
+            640,
+            480
+          ],
+          "offset": 154518,
+          "changed_blocks": 3669
+        }
+      ],
+      "unchanged_small_mips_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "331:0": {
+      "name": "UINames",
+      "format": 14,
+      "size": [
+        512,
+        256
+      ],
+      "offset": 805,
+      "native_size": 87360,
+      "source_sha": "4723e1ce64bf11d29545a5d494d71690053d3222226f1c62352d38b94a63e6e5",
+      "target_sha": "2789d2e124f10be83b38bd7ac3665d06d49b745f93c1012f3900422c9b254fac",
+      "mips": [
+        {
+          "lv": 0,
+          "source_sha": "b20a452705808b6d79f36096d60215d762867332bd96a04823fb05394cc185eb",
+          "target_sha": "f3100ed6b21df3ca9eab099a46336a7e00e315974f27cea750d73f8a4cb94825",
+          "dimensions": [
+            512,
+            256
+          ],
+          "offset": 805,
+          "changed_blocks": 2813
+        },
+        {
+          "lv": 1,
+          "source_sha": "7d3adc8ed836d400403a08d1c7513ed2efb7dc544339746cabd1e0e0ab25fc24",
+          "target_sha": "ebd6a4f6fd54adf931e2573478fb50005b7e061d5f92044b2e5894e5666b9bd8",
+          "dimensions": [
+            256,
+            128
+          ],
+          "offset": 66341,
+          "changed_blocks": 729
+        },
+        {
+          "lv": 2,
+          "source_sha": "41115a7473348eb7e0f558b70fc0e78104fb1f706f6253dbe776ac7bd66c187e",
+          "target_sha": "a43c2bb57ca34d8ecc49a42a9aee6a1534bf9da9338887eff7cbf4c286bffe6d",
+          "dimensions": [
+            128,
+            64
+          ],
+          "offset": 82725,
+          "changed_blocks": 185
+        }
+      ],
+      "unchanged_small_mips_sha": "822844092b25167be61f741b622de831840ee60e3fdbc5e6ae66754186e99314"
+    },
+    "625:0": {
+      "name": "UINames",
+      "format": 14,
+      "size": [
+        512,
+        256
+      ],
+      "offset": 805,
+      "native_size": 87360,
+      "source_sha": "4723e1ce64bf11d29545a5d494d71690053d3222226f1c62352d38b94a63e6e5",
+      "target_sha": "2789d2e124f10be83b38bd7ac3665d06d49b745f93c1012f3900422c9b254fac",
+      "mips": [
+        {
+          "lv": 0,
+          "source_sha": "b20a452705808b6d79f36096d60215d762867332bd96a04823fb05394cc185eb",
+          "target_sha": "f3100ed6b21df3ca9eab099a46336a7e00e315974f27cea750d73f8a4cb94825",
+          "dimensions": [
+            512,
+            256
+          ],
+          "offset": 805,
+          "changed_blocks": 2813
+        },
+        {
+          "lv": 1,
+          "source_sha": "7d3adc8ed836d400403a08d1c7513ed2efb7dc544339746cabd1e0e0ab25fc24",
+          "target_sha": "ebd6a4f6fd54adf931e2573478fb50005b7e061d5f92044b2e5894e5666b9bd8",
+          "dimensions": [
+            256,
+            128
+          ],
+          "offset": 66341,
+          "changed_blocks": 729
+        },
+        {
+          "lv": 2,
+          "source_sha": "41115a7473348eb7e0f558b70fc0e78104fb1f706f6253dbe776ac7bd66c187e",
+          "target_sha": "a43c2bb57ca34d8ecc49a42a9aee6a1534bf9da9338887eff7cbf4c286bffe6d",
+          "dimensions": [
+            128,
+            64
+          ],
+          "offset": 82725,
+          "changed_blocks": 185
+        }
+      ],
+      "unchanged_small_mips_sha": "822844092b25167be61f741b622de831840ee60e3fdbc5e6ae66754186e99314"
+    },
+    "1095:0": {
+      "name": "UINames",
+      "format": 14,
+      "size": [
+        512,
+        256
+      ],
+      "offset": 805,
+      "native_size": 87360,
+      "source_sha": "4723e1ce64bf11d29545a5d494d71690053d3222226f1c62352d38b94a63e6e5",
+      "target_sha": "2789d2e124f10be83b38bd7ac3665d06d49b745f93c1012f3900422c9b254fac",
+      "mips": [
+        {
+          "lv": 0,
+          "source_sha": "b20a452705808b6d79f36096d60215d762867332bd96a04823fb05394cc185eb",
+          "target_sha": "f3100ed6b21df3ca9eab099a46336a7e00e315974f27cea750d73f8a4cb94825",
+          "dimensions": [
+            512,
+            256
+          ],
+          "offset": 805,
+          "changed_blocks": 2813
+        },
+        {
+          "lv": 1,
+          "source_sha": "7d3adc8ed836d400403a08d1c7513ed2efb7dc544339746cabd1e0e0ab25fc24",
+          "target_sha": "ebd6a4f6fd54adf931e2573478fb50005b7e061d5f92044b2e5894e5666b9bd8",
+          "dimensions": [
+            256,
+            128
+          ],
+          "offset": 66341,
+          "changed_blocks": 729
+        },
+        {
+          "lv": 2,
+          "source_sha": "41115a7473348eb7e0f558b70fc0e78104fb1f706f6253dbe776ac7bd66c187e",
+          "target_sha": "a43c2bb57ca34d8ecc49a42a9aee6a1534bf9da9338887eff7cbf4c286bffe6d",
+          "dimensions": [
+            128,
+            64
+          ],
+          "offset": 82725,
+          "changed_blocks": 185
+        }
+      ],
+      "unchanged_small_mips_sha": "822844092b25167be61f741b622de831840ee60e3fdbc5e6ae66754186e99314"
+    },
+    "1332:0": {
+      "name": "UINames",
+      "format": 14,
+      "size": [
+        512,
+        256
+      ],
+      "offset": 805,
+      "native_size": 87360,
+      "source_sha": "4723e1ce64bf11d29545a5d494d71690053d3222226f1c62352d38b94a63e6e5",
+      "target_sha": "2789d2e124f10be83b38bd7ac3665d06d49b745f93c1012f3900422c9b254fac",
+      "mips": [
+        {
+          "lv": 0,
+          "source_sha": "b20a452705808b6d79f36096d60215d762867332bd96a04823fb05394cc185eb",
+          "target_sha": "f3100ed6b21df3ca9eab099a46336a7e00e315974f27cea750d73f8a4cb94825",
+          "dimensions": [
+            512,
+            256
+          ],
+          "offset": 805,
+          "changed_blocks": 2813
+        },
+        {
+          "lv": 1,
+          "source_sha": "7d3adc8ed836d400403a08d1c7513ed2efb7dc544339746cabd1e0e0ab25fc24",
+          "target_sha": "ebd6a4f6fd54adf931e2573478fb50005b7e061d5f92044b2e5894e5666b9bd8",
+          "dimensions": [
+            256,
+            128
+          ],
+          "offset": 66341,
+          "changed_blocks": 729
+        },
+        {
+          "lv": 2,
+          "source_sha": "41115a7473348eb7e0f558b70fc0e78104fb1f706f6253dbe776ac7bd66c187e",
+          "target_sha": "a43c2bb57ca34d8ecc49a42a9aee6a1534bf9da9338887eff7cbf4c286bffe6d",
+          "dimensions": [
+            128,
+            64
+          ],
+          "offset": 82725,
+          "changed_blocks": 185
+        }
+      ],
+      "unchanged_small_mips_sha": "822844092b25167be61f741b622de831840ee60e3fdbc5e6ae66754186e99314"
+    }
+  }
+}

@@ -1,0 +1,417 @@
+﻿fpk,member,name,offset,capacity,EN,TR,kind,raw_sha256
+game/0000.fpk,0,game/game00.seq,0x4b6c,19,   VS END MENU  ,MAÇ SONU MENÜSÜ,metin,b280cc3230f1fa40e26209744784ff84fc666eedf76942b7320d9bef7d740dfd
+game/0000.fpk,0,game/game00.seq,0x4c24,15,      RETRY    ,TEKRAR,metin,b280cc3230f1fa40e26209744784ff84fc666eedf76942b7320d9bef7d740dfd
+game/0000.fpk,0,game/game00.seq,0x4cc4,19,CHARACTER SELECT,KARAKTER SEÇ,metin,b280cc3230f1fa40e26209744784ff84fc666eedf76942b7320d9bef7d740dfd
+game/0000.fpk,0,game/game00.seq,0x4d68,19,    MAIN MENU   ,ANA MENÜ,metin,b280cc3230f1fa40e26209744784ff84fc666eedf76942b7320d9bef7d740dfd
+game/0000.fpk,8,game/pause/0000.seq,0x948,11,1P PAUSE,1P MOLA,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x988,11,2P PAUSE,2P MOLA,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0xc0c,11,CONTINUE,DEVAM,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0xcac,19,CONTROLLER SETTINGS,KUMANDA AYARLARI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0xd54,15,COMMAND LIST,KOMUTLAR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0xdf8,11,MAIN MENU,ANA MENÜ,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x1254,11,1P PAUSE,1P MOLA,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x1294,11,2P PAUSE,2P MOLA,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x1520,11,CONTINUE,DEVAM,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x15c0,7,RESTART,TEKRAR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x165c,15,DUMMY SETTINGS,HEDEF AYARLARI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x1700,15,PLAYER SETTINGS,OYUNCU AYARLARI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x17a4,11,GAME OPTION,OYUN AYARI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x1844,19,CONTROLLER SETTINGS,KUMANDA AYARLARI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x18ec,15,COMMAND LIST,KOMUTLAR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x1990,19,CHARACTER SELECT,KARAKTER SEÇ,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x1a38,11,MAIN MENU,ANA MENÜ,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x1f84,15,DUMMY SETTINGS,HEDEF AYARLARI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x21c4,15,H.C. GAUGE  ,H.C. BARI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x226c,11,    NORMAL,NORMAL,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x2284,11,   RECOVER,DOLDUR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x229c,11,  INFINITY,SINIRSIZ,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x2304,19,ACTION             ,HAREKET,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x23e0,11,     STAND,AYAKTA,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x23f8,11,    CROUCH,ÇÖMEL,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x2410,11,      JUMP,ZIPLA,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x2428,11,    S.JUMP,SÜPER ZIPLA,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x2440,11,     (CPU),(CPU),metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x2458,11,  (PLAYER),(OYUNCU),metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x24c0,19,GUARD              ,SAVUNMA,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x256c,11,  NO GUARD,SAVUNMASIZ,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x2584,11,AUTO GUARD,OTO SAVUNMA,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x259c,11, ALL GUARD,TAM SAVUNMA,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x2604,23,ADVANCING GUARD     ,ileri savunma,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x26a4,11,       OFF,KAPALI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x26bc,11,        ON,DEVREDE,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x2724,19,BREAK AWAY         ,SIYRILMA,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x27d0,11,       OFF,KAPALI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x27e8,11,        ON,DEVREDE,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x2800,11,    RANDOM,RASTGELE,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x28a8,19,DEFAULT SETTINGS,VARSAYILAN AYARLAR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x2968,7,EXIT,KAPAT,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x2d64,15,PLAYER SETTINGS,OYUNCU AYARLARI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x2fa4,15,H.C. GAUGE  ,H.C. BARI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x304c,11,    NORMAL,NORMAL,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3064,11,   RECOVER,DOLDUR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x307c,11,  INFINITY,SINIRSIZ,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x30e4,15,LIFE GAUGE  ,CAN BARI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x317c,11,    NORMAL,NORMAL,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3194,11,  INFINITY,SINIRSIZ,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x31fc,15,FREE BAROQUE,SERBEST BAROK,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3294,11,       OFF,KAPALI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x32ac,11,        ON,DEVREDE,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3314,15,LIFE GAUGE(RED),CAN (KIRMIZI),metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x343c,11,        0%,        0%,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3454,11,       10%,       10%,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x346c,11,       20%,       20%,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3484,11,       30%,       30%,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x349c,11,       40%,       40%,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x34b4,11,       50%,       50%,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x34cc,11,       60%,       60%,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x34e4,11,       70%,       70%,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x34fc,11,       80%,       80%,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3514,11,       90%,       90%,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x352c,11,       MAX,MAKS.,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x35d4,19,DEFAULT  SETTINGS,VARSAYILAN AYARLAR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3694,7,EXIT,KAPAT,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3a80,11,GAME OPTION,OYUN AYARI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3cbc,15,ATTACK DATA  ,Atak verisi,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3d54,11,        OFF,KAPALI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3d6c,11,         ON,DEVREDE,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3dd4,15,KEY DISPLAY  ,Girdi takibi,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3e6c,11,        OFF,KAPALI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3e84,11,         ON,DEVREDE,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3eec,11,DIFFICULTY,ZORLUK,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x3f78,11,   pppppppp,   pppppppp,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4020,11,   p       ,   p       ,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4038,11,   pp      ,   pp      ,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4050,11,   ppp     ,   ppp     ,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4068,11,   pppp    ,   pppp    ,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4080,11,   ppppp   ,   ppppp   ,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4098,11,   pppppp  ,   pppppp  ,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x40b0,11,   ppppppp ,   ppppppp ,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x40c8,11,   pppppppp,   pppppppp,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4130,15,DAMAGE        ,HASAR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x41c0,11,       pppp,       pppp,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4268,11,       p,       p,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4280,11,       pp,       pp,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4298,11,       ppp,       ppp,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x42b0,11,       pppp,       pppp,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4358,19,DEFAULT SETTINGS,VARSAYILAN AYARLAR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4418,7,EXIT,KAPAT,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4d74,19,    PLAYER 1    ,OYUNCU 1,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x4e40,19,    PLAYER 2    ,OYUNCU 2,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x51f4,15,BUTTON CONFIG.,BUTON AYARLARI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x52c4,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x52d8,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x53bc,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x53d0,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x54b4,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x54c8,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x55ac,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x55c0,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x5694,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x5760,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x583c,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x5850,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x5924,19,DEFAULT SETTINGS,VARSAYILAN AYARLAR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x59e8,19,      EXIT      ,KAPAT,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x5c9c,15,EASY OPERATION,KOLAY KONTROL,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x5d6c,11,NO SETTING,AYAR YOK,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x5e58,3,OFF,YOK,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x5ee0,3,ON,VAR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x5f9c,19,      EXIT      ,KAPAT,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x626c,15,BUTTON CONFIG.,BUTON AYARLARI,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x633c,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x6350,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x6434,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x6448,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x652c,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x6540,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x6624,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x6638,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x670c,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x67d8,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x68b4,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x68c8,7,    :,    :,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x699c,19,DEFAULT SETTINGS,VARSAYILAN AYARLAR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x6a60,19,      EXIT      ,KAPAT,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x6d14,15,EASY OPERATION,KOLAY KONTROL,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x6de4,11,NO SETTING,AYAR YOK,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x6ed0,3,OFF,YOK,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x6f58,3,ON,VAR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x7014,19,      EXIT      ,KAPAT,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x7f18,7,----,----,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x7f98,3,L,L,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x8014,3,M,M,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x8090,3,H,H,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x810c,3,P,P,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x8188,3,L+M,L+M,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x8204,3,M+H,M+H,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x8280,3,L+H,L+H,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x82fc,7,L+M+H,L+M+H,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x837c,7,L+M+H+P,L+M+H+P,kontrol,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x83fc,7,TAUNT,ALAY ET,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x9b94,27,BACK TO CHARACTER SELECT?,KARAKTER SEÇMEYE DÖN?,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x9c50,11,QUIT GAME?,ÇIKILSIN?,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x9cfc,11,RESTART?,TEKRAR?,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x9da4,7, YES ,EVET,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0x9e40,7, NO ,HAYIR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0xa314,15,COMMAND LIST,KOMUTLAR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0xa3c0,3,ON,VAR,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+game/0000.fpk,8,game/pause/0000.seq,0xa458,3,OFF,YOK,metin,47166da14645bb2c6d068991c85a0759e46db085dc4d753fd62baf6d35bbc1a0
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25238,11,PLAYER 1,OYUNCU 1,metin,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x252f0,11,WIN     ,Galibiyet,metin,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25398,11,LOSE    ,Yenilgi,metin,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25440,11,DRAW    ,BERABERE,metin,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x254e8,11,HANDICAP,Handikap,metin,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25578,7,ppppp,ppppp,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x255e8,7,p    ,p    ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x255fc,7,pp   ,pp   ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25610,7,ppp  ,ppp  ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25624,7,pppp ,pppp ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25638,7,ppppp,ppppp,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x256f4,11,PLAYER 2,OYUNCU 2,metin,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x257ac,11,WIN     ,Galibiyet,metin,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25854,11,LOSE    ,Yenilgi,metin,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x258fc,11,DRAW    ,BERABERE,metin,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x259a4,11,HANDICAP,Handikap,metin,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25a34,7,ppppp,ppppp,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25aa4,7,p    ,p    ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25ab8,7,pp   ,pp   ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25acc,7,ppp  ,ppp  ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25ae0,7,pppp ,pppp ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x25af4,7,ppppp,ppppp,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x26624,11,      0 ,      0 ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x2664c,11,      1 ,      1 ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x26674,11,      2 ,      2 ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x2669c,11,      3 ,      3 ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x266c4,11,      4 ,      4 ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x266ec,11,      5 ,      5 ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x26714,11,      6 ,      6 ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x2673c,11,      7 ,      7 ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x26764,11,      8 ,      8 ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x2678c,11,      9 ,      9 ,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x267b4,11,       0,       0,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x267dc,11,       1,       1,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x26804,11,       2,       2,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x2682c,11,       3,       3,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x26854,11,       4,       4,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x2687c,11,       5,       5,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x268a4,11,       6,       6,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x268cc,11,       7,       7,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x268f4,11,       8,       8,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x2691c,11,       9,       9,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/001/0000.fpk,0,menu/main/chrsel.seq,0x26938,11,     100,     100,kontrol,af905f343bb8529cbdca47d527a2538f24cea8cd6c33e751e46027de4ca7c720
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xd238,19,    PLAYER 1    ,OYUNCU 1,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xd304,19,    PLAYER 2    ,OYUNCU 2,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xd6b8,15,BUTTON CONFIG.,BUTON AYARLARI,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xd788,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xd79c,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xd880,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xd894,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xd978,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xd98c,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xda70,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xda84,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xdb58,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xdc24,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xdd00,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xdd14,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xdde8,19,DEFAULT SETTINGS,VARSAYILAN AYARLAR,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xdec0,19,      EXIT      ,KAPAT,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xe174,15,EASY OPERATION,KOLAY KONTROL,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xe244,11,NO SETTING,AYAR YOK,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xe330,3,OFF,YOK,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xe3b8,3,ON,VAR,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xe488,19,      EXIT      ,KAPAT,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xe758,15,BUTTON CONFIG.,BUTON AYARLARI,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xe828,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xe83c,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xe920,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xe934,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xea18,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xea2c,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xeb10,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xeb24,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xebf8,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xecc4,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xeda0,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xedb4,7,    :,    :,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xee88,19,DEFAULT SETTINGS,VARSAYILAN AYARLAR,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xef60,19,      EXIT      ,KAPAT,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xf214,15,EASY OPERATION,KOLAY KONTROL,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xf2e4,11,NO SETTING,AYAR YOK,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xf3d0,3,OFF,YOK,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xf458,3,ON,VAR,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0xf528,19,      EXIT      ,KAPAT,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1084c,7,----,----,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x108cc,3,L,L,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x10948,3,M,M,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x109c4,3,H,H,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x10a40,3,P,P,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x10abc,3,L+M,L+M,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x10b38,3,M+H,M+H,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x10bb4,3,L+H,L+H,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x10c30,7,L+M+H,L+M+H,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x10cb0,7,L+M+H+P,L+M+H+P,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x10d30,7,TAUNT,ALAY ET,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x114b8,15,GAME OPTIONS,OYUN AYARLARI,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1155c,15,SOUND OPTIONS,SES AYARLARI,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x11600,19,CONTROLLER SETTINGS,KUMANDA AYARLARI,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x116a8,7,DISPLAY,EKRAN,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x11744,11,SAVE/LOAD,KAYITLAR,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x117e4,7,EXIT,KAPAT,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1225c,15,GAME OPTIONS,OYUN AYARLARI,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x124c8,11,DIFFICULTY:,ZORLUK:,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12578,11,   pppppppp,   pppppppp,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12628,11,   p       ,   p       ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12640,11,   pp      ,   pp      ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12658,11,   ppp     ,   ppp     ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12670,11,   pppp    ,   pppp    ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12688,11,   ppppp   ,   ppppp   ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x126a0,11,   pppppp  ,   pppppp  ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x126b8,11,   ppppppp ,   ppppppp ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x126d0,11,   pppppppp,   pppppppp,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12778,11,      TIME:,SÜRE:,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12848,11,         30,         30,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12860,11,         60,         60,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12878,11,         99,         99,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12890,11,   NO LIMIT,SINIRSIZ,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12960,11,    DAMAGE:,HASAR:,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12a10,11,       pppp,       pppp,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12a80,11,       p,       p,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12a98,11,       pp,       pp,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12ab0,11,       ppp,       ppp,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12ac8,11,       pppp,       pppp,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12b98,11,H.C. GAUGE:,H.C. BARI:,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12cc8,11,          0,          0,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12ce0,11,          1,          1,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12cf8,11,          2,          2,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12d10,11,          3,          3,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12d28,11,          4,          4,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12d40,11,        MAX,MAKS.,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12de8,19,DEFAULT SETTINGS,VARSAYILAN AYARLAR,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x12e90,7,EXIT,KAPAT,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x130a0,15,SOUND OPTIONS,SES AYARLARI,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1330c,15, BGM VOLUME:,Fon sesi:,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x133c0,11,   pppppppp,   pppppppp,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x13488,11,           ,           ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x134a0,11,   p       ,   p       ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x134b8,11,   pp      ,   pp      ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x134d0,11,   ppp     ,   ppp     ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x134e8,11,   pppp    ,   pppp    ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x13500,11,   ppppp   ,   ppppp   ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x13518,11,   pppppp  ,   pppppp  ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x13530,11,   ppppppp ,   ppppppp ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x13548,11,   pppppppp,   pppppppp,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x135f0,15,S.E. VOLUME:,Efekt sesi:,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x136a4,11,   pppppppp,   pppppppp,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x13764,11,           ,           ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1377c,11,   p       ,   p       ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x13794,11,   pp      ,   pp      ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x137ac,11,   ppp     ,   ppp     ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x137c4,11,   pppp    ,   pppp    ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x137dc,11,   ppppp   ,   ppppp   ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x137f4,11,   pppppp  ,   pppppp  ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1380c,11,   ppppppp ,   ppppppp ,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x13824,11,   pppppppp,   pppppppp,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x138cc,15,      SOUND:,SES:,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1398c,11,     STEREO,STEREO,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x139a4,11,   MONAURAL,MONO,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x13a4c,19,DEFAULT SETTINGS,VARSAYILAN AYARLAR,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x13af4,7,EXIT,KAPAT,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x13d04,7,DISPLAY,EKRAN,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x13f90,15,DISPLAY ADJUST,EKRAN AYARI,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1401c,3,X:,X:,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14044,3,  -,  -,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14144,7,     1,     1,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14158,7,     2,     2,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1416c,7,     3,     3,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14180,7,     4,     4,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14194,7,     5,     5,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x141a8,7,     6,     6,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x141bc,7,     7,     7,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x141d0,7,     8,     8,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x141e4,7,     9,     9,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x142dc,7,      0,      0,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x142f0,7,      1,      1,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14304,7,      2,      2,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14318,7,      3,      3,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1432c,7,      4,      4,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14340,7,      5,      5,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14354,7,      6,      6,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14368,7,      7,      7,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1437c,7,      8,      8,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14390,7,      9,      9,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x143dc,3,Y:,Y:,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14404,3,  -,  -,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14504,7,     1,     1,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14518,7,     2,     2,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1452c,7,     3,     3,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14540,7,     4,     4,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14554,7,     5,     5,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14568,7,     6,     6,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1457c,7,     7,     7,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14590,7,     8,     8,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x145a4,7,     9,     9,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1469c,7,      0,      0,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x146b0,7,      1,      1,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x146c4,7,      2,      2,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x146d8,7,      3,      3,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x146ec,7,      4,      4,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14700,7,      5,      5,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14714,7,      6,      6,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14728,7,      7,      7,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1473c,7,      8,      8,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14750,7,      9,      9,kontrol,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x147f4,19,DEFAULT SETTINGS,VARSAYILAN AYARLAR,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x1489c,7,EXIT,KAPAT,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14b74,11,SAVE/LOAD,KAYITLAR,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14ddc,7,SAVE,KAYDET,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14e78,7,LOAD,YÜKLE,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14ed4,11,AUTO SAVE:,OTO KAYIT:,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14f0c,15,            OFF,KAPALI,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14f28,15,             ON,DEVREDE,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/021/0000.fpk,0,menu/main/mainmenu.seq,0x14fd4,7,EXIT,KAPAT,metin,a1d085928c5f37a5e8b62e8f7ade0cbc475753daa05bca33226cae1e70a431dc
+menu/027/0000.fpk,0,menu/main/shop.seq,0x3244,3,YES,EVT,metin,6f57e21b3b054d43e2a2afec4f50352bdd75e46458ded9fb7304eea48a52138c
+menu/027/0000.fpk,0,menu/main/shop.seq,0x32c4,3,NO,HYR,metin,6f57e21b3b054d43e2a2afec4f50352bdd75e46458ded9fb7304eea48a52138c
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x4b94,11,WORLD WIDE,KÜRESEL,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x4c28,11,DOMESTIC,YEREL,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x4cd4,7,  ICON,SEMBOL,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x4d74,7,EXIT,KAPAT,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x1fc58,7,ASIA,ASYA,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x1fce8,15,NORTH AMERICA,KUZEY AM.,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x1fd80,15,SOUTH AMERICA,GÜNEY AM.,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x1fe18,7,OCEANIA,OCEANIA,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x1fea8,7,AFRICA,Afrika,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x1ff38,7,EUROPE,AVRUPA,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x1ffc8,7,EARTH,DÜNYA,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x20058,11,UNIVERSE,EVREN,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x200ec,7,LIGHT,AÇIK,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x2017c,7,DARK,KOYU,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x20254,3,END,SON,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x20430,11,        1/3,        1/3,kontrol,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x20458,11,        2/3,        2/3,kontrol,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x20480,11,        3/3,        3/3,kontrol,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+menu/032/0000.fpk,0,menu/wifi/0000.seq,0x20524,7,NEXT,DEVAM,metin,6af26ac70816de39dd48727542f959b1a0a220f9a615ff04f48c301a94f00599
+mini/020/0000.fpk,0,mini/020/0000.seq,0x42c,15, PRESS A BUTTON,Bir butona bas,metin,7b6222db0cc93a522ceb647d0c15f7972613af7c6fa1e21f4efec3f48c5af284
+mini/020/0000.fpk,0,mini/020/0000.seq,0x448,15, PRESS a BUTTON,Bir butona bas,metin,7b6222db0cc93a522ceb647d0c15f7972613af7c6fa1e21f4efec3f48c5af284
+mini/020/0000.fpk,0,mini/020/0000.seq,0x464,15, PRESS A BUTTON,Bir butona bas,metin,7b6222db0cc93a522ceb647d0c15f7972613af7c6fa1e21f4efec3f48c5af284
+mini/020/0000.fpk,0,mini/020/0000.seq,0x480,15, PRESS A BUTTON,Bir butona bas,metin,7b6222db0cc93a522ceb647d0c15f7972613af7c6fa1e21f4efec3f48c5af284
+mini/022/0000.fpk,0,mini/022/0000.seq,0x6158,11,1P PAUSE,1P MOLA,metin,5391faba8ba4d2c5cc0ef566454c03148811a8484241e7176294430d53d90cde
+mini/022/0000.fpk,0,mini/022/0000.seq,0x6198,11,2P PAUSE,2P MOLA,metin,5391faba8ba4d2c5cc0ef566454c03148811a8484241e7176294430d53d90cde
+mini/022/0000.fpk,0,mini/022/0000.seq,0x61d8,11,3P PAUSE,3P MOLA,metin,5391faba8ba4d2c5cc0ef566454c03148811a8484241e7176294430d53d90cde
+mini/022/0000.fpk,0,mini/022/0000.seq,0x6218,11,4P PAUSE,4P MOLA,metin,5391faba8ba4d2c5cc0ef566454c03148811a8484241e7176294430d53d90cde
+mini/022/0000.fpk,0,mini/022/0000.seq,0x6308,11,CONTINUE,DEVAM,metin,5391faba8ba4d2c5cc0ef566454c03148811a8484241e7176294430d53d90cde
+mini/022/0000.fpk,0,mini/022/0000.seq,0x63dc,11,TUTORIAL,REHBER,metin,5391faba8ba4d2c5cc0ef566454c03148811a8484241e7176294430d53d90cde
+mini/022/0000.fpk,0,mini/022/0000.seq,0x64b0,11,GAME TITLE,ANA EKRAN,metin,5391faba8ba4d2c5cc0ef566454c03148811a8484241e7176294430d53d90cde
+mini/022/0000.fpk,0,mini/022/0000.seq,0x6c08,11,QUIT GAME?,ÇIKILSIN?,metin,5391faba8ba4d2c5cc0ef566454c03148811a8484241e7176294430d53d90cde
+mini/022/0000.fpk,0,mini/022/0000.seq,0x6cdc,3,YES,EVT,metin,5391faba8ba4d2c5cc0ef566454c03148811a8484241e7176294430d53d90cde
+mini/022/0000.fpk,0,mini/022/0000.seq,0x6da8,3,NO,HYR,metin,5391faba8ba4d2c5cc0ef566454c03148811a8484241e7176294430d53d90cde
+mini/022/0000.fpk,59,mini/result/result_00.seq,0x6158,11,1P PAUSE,1P MOLA,metin,02a917219557f54caf29178b650725d999aa0f1eb61e89c3459844ae20c5472b
+mini/022/0000.fpk,59,mini/result/result_00.seq,0x6198,11,2P PAUSE,2P MOLA,metin,02a917219557f54caf29178b650725d999aa0f1eb61e89c3459844ae20c5472b
+mini/022/0000.fpk,59,mini/result/result_00.seq,0x61d8,11,3P PAUSE,3P MOLA,metin,02a917219557f54caf29178b650725d999aa0f1eb61e89c3459844ae20c5472b
+mini/022/0000.fpk,59,mini/result/result_00.seq,0x6218,11,4P PAUSE,4P MOLA,metin,02a917219557f54caf29178b650725d999aa0f1eb61e89c3459844ae20c5472b
+mini/022/0000.fpk,59,mini/result/result_00.seq,0x6308,11,CONTINUE,DEVAM,metin,02a917219557f54caf29178b650725d999aa0f1eb61e89c3459844ae20c5472b
+mini/022/0000.fpk,59,mini/result/result_00.seq,0x63dc,11,TUTORIAL,REHBER,metin,02a917219557f54caf29178b650725d999aa0f1eb61e89c3459844ae20c5472b
+mini/022/0000.fpk,59,mini/result/result_00.seq,0x64b0,11,GAME TITLE,ANA EKRAN,metin,02a917219557f54caf29178b650725d999aa0f1eb61e89c3459844ae20c5472b
+mini/022/0000.fpk,59,mini/result/result_00.seq,0x6c08,11,QUIT GAME?,ÇIKILSIN?,metin,02a917219557f54caf29178b650725d999aa0f1eb61e89c3459844ae20c5472b
+mini/022/0000.fpk,59,mini/result/result_00.seq,0x6cdc,3,YES,EVT,metin,02a917219557f54caf29178b650725d999aa0f1eb61e89c3459844ae20c5472b
+mini/022/0000.fpk,59,mini/result/result_00.seq,0x6da8,3,NO,HYR,metin,02a917219557f54caf29178b650725d999aa0f1eb61e89c3459844ae20c5472b

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SNHE" />
+  <options>
+    <section name="Need for Speed: Hot Pursuit Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- XLC metin cevirisi + TWI/XGSF fontlara Turkce glifler -->
+    <file disc="/Data/FE/Fonts/KarnivoreBlack.FNT" external="SNHE69/files/Data/FE/Fonts/KarnivoreBlack.FNT" />
+    <file disc="/Data/FE/Fonts/KarnivoreBlack_05.twi" external="SNHE69/files/Data/FE/Fonts/KarnivoreBlack_05.twi" />
+    <file disc="/Data/FE/Fonts/ProLamina.FNT" external="SNHE69/files/Data/FE/Fonts/ProLamina.FNT" />
+    <file disc="/Data/FE/Fonts/ProLamina_02.twi" external="SNHE69/files/Data/FE/Fonts/ProLamina_02.twi" />
+    <file disc="/Data/FE/Fonts/YanoneKaffeesatz-Small.FNT" external="SNHE69/files/Data/FE/Fonts/YanoneKaffeesatz-Small.FNT" />
+    <file disc="/Data/FE/Fonts/YanoneKaffeesatz-Small_01.twi" external="SNHE69/files/Data/FE/Fonts/YanoneKaffeesatz-Small_01.twi" />
+    <file disc="/Data/Localisation/nfs_n2wii_hal.XLC" external="SNHE69/files/Data/Localisation/nfs_n2wii_hal.XLC" />
+    <file disc="/Data/HomeButton2/homeBtn_ENG.arc" external="SNHE69/files/Data/HomeButton2/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

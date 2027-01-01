@@ -1,0 +1,88 @@
+{
+  "game": "RHAP01",
+  "missing_locales": [
+    "NL"
+  ],
+  "sources": [
+    {
+      "locale": "EN",
+      "disc": "/files/EN/Message/message.carc",
+      "archive_sha256": "57ea5a2d34a8e7bebc84602cd3f207ee8eca7b5ba37532a19af8eb5a1875133e",
+      "member": "/common_message.bmg",
+      "member_sha256": "1292afa5d8073ffff0689a9e6d8fa127e9c925ae04c8e0c32962b2a2a25e4d6e",
+      "records": 133
+    },
+    {
+      "locale": "EN",
+      "disc": "/files/EN/Message/message.carc",
+      "archive_sha256": "57ea5a2d34a8e7bebc84602cd3f207ee8eca7b5ba37532a19af8eb5a1875133e",
+      "member": "/party_message.bmg",
+      "member_sha256": "5e5c913448290ec3150a61e019f969423718fc325624369f8335dff95da1fb4a",
+      "records": 581
+    },
+    {
+      "locale": "FR",
+      "disc": "/files/FR/Message/message.carc",
+      "archive_sha256": "a823ea081fc44a7a5b3a22be3514eb4c0f4ea0a2561a661ff98d3874a1def1af",
+      "member": "/common_message.bmg",
+      "member_sha256": "ef3bb1b667ecc2f3a5989bc590a508129b0de170ae717d9c1ae412c48286143a",
+      "records": 133
+    },
+    {
+      "locale": "FR",
+      "disc": "/files/FR/Message/message.carc",
+      "archive_sha256": "a823ea081fc44a7a5b3a22be3514eb4c0f4ea0a2561a661ff98d3874a1def1af",
+      "member": "/party_message.bmg",
+      "member_sha256": "b3cc17266232b4b806e4a0754b17e3e7472257135ce2d4b714dfc66c7e688fff",
+      "records": 581
+    },
+    {
+      "locale": "DE",
+      "disc": "/files/GE/Message/message.carc",
+      "archive_sha256": "58189dfed9c1d593e4a524a1f9a2332b47b2b89f4e9be4eb65e458c600a065e5",
+      "member": "/common_message.bmg",
+      "member_sha256": "3e3b083427d273e2693b60b4f3da120a3c6549df7b91c1e47b9cb823400fc380",
+      "records": 133
+    },
+    {
+      "locale": "DE",
+      "disc": "/files/GE/Message/message.carc",
+      "archive_sha256": "58189dfed9c1d593e4a524a1f9a2332b47b2b89f4e9be4eb65e458c600a065e5",
+      "member": "/party_message.bmg",
+      "member_sha256": "0286c7b71dffb2f9326a869699fd6da789a4432bb481868db754b6b42d934242",
+      "records": 581
+    },
+    {
+      "locale": "IT",
+      "disc": "/files/IT/Message/message.carc",
+      "archive_sha256": "f91a9f8a6c2451de7c5aa5e0dc54d00f57b0705374b7c01dfc6f17bd15c72caa",
+      "member": "/common_message.bmg",
+      "member_sha256": "f5b0d9ddd95c620735199fd46f8b180cd9fa597dfe304d5ee3bc334ccf489dd5",
+      "records": 133
+    },
+    {
+      "locale": "IT",
+      "disc": "/files/IT/Message/message.carc",
+      "archive_sha256": "f91a9f8a6c2451de7c5aa5e0dc54d00f57b0705374b7c01dfc6f17bd15c72caa",
+      "member": "/party_message.bmg",
+      "member_sha256": "819c86ce3189b7ce4382ed1284f42ec1d336a611c411500685a091833281df70",
+      "records": 581
+    },
+    {
+      "locale": "ES",
+      "disc": "/files/SP/Message/message.carc",
+      "archive_sha256": "fed217ed23cb7355b39160fc100ff6a98b03dc3b21532c7f58af5e56559ca3d2",
+      "member": "/common_message.bmg",
+      "member_sha256": "3293d992280eccd7396d7cec44807683d3ede9a0798f115e09f6011cf46a5b9a",
+      "records": 133
+    },
+    {
+      "locale": "ES",
+      "disc": "/files/SP/Message/message.carc",
+      "archive_sha256": "fed217ed23cb7355b39160fc100ff6a98b03dc3b21532c7f58af5e56559ca3d2",
+      "member": "/party_message.bmg",
+      "member_sha256": "f955f11353c6d2aabee050e702a473d42780577e43ecb6a5ae341327f6466ca3",
+      "records": 581
+    }
+  ]
+}

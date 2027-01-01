@@ -1,0 +1,6 @@
+# Verified local production environment; install only when preparing a new environment.
+Pillow==13.0.0
+numpy==2.5.4
+fonttools==4.68.0
+scipy==1.18.1
+python-lzo==1.17

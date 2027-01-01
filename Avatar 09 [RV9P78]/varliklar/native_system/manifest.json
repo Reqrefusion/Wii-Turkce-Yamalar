@@ -1,0 +1,596 @@
+{
+  "home_font": {
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb": {
+      "target_sha": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+      "cells": {
+        "246": {
+          "png": "home_font_246.png",
+          "size": [
+            29,
+            31
+          ],
+          "pixel_sha": "f8ca6056925d60b647eb6787843e60667dfe1288c7cb742388200d9def734326",
+          "gid": 37,
+          "new_gid": 108,
+          "metric": [
+            1,
+            13,
+            16
+          ],
+          "base_pixel_sha": "28bd8df42eeafdee9cf48d9c0df0fc3914a9ae4fa6a836116dc72a0ddf23edbb"
+        },
+        "287": {
+          "png": "home_font_287.png",
+          "size": [
+            29,
+            31
+          ],
+          "pixel_sha": "515f8f96c491b9aea9ae83ddce8e13c3a04d032c6a18efdb1fe47af36573a695",
+          "gid": 29,
+          "new_gid": 109,
+          "metric": [
+            1,
+            13,
+            15
+          ],
+          "base_pixel_sha": "9c42551cf211bfb54a074e6e5b69a6dfae2c092f0c94e97926eecbb28707a8e6"
+        },
+        "305": {
+          "png": "home_font_305.png",
+          "size": [
+            29,
+            31
+          ],
+          "pixel_sha": "75935eba168eb9899cadacc8bc767853fbb7412e8ed89f0e6c017ece0fc01710",
+          "gid": 31,
+          "new_gid": 110,
+          "metric": [
+            1,
+            7,
+            9
+          ],
+          "base_pixel_sha": "ec869ab7f28e346de0874cd19980d854cabc2a17cf8e85162c8d233d65909c3e"
+        },
+        "351": {
+          "png": "home_font_351.png",
+          "size": [
+            29,
+            31
+          ],
+          "pixel_sha": "bf0124d5a86c0322ab1ff7b97b5482c3005d6ad83896c2403dd5cf12635b86f1",
+          "gid": 41,
+          "new_gid": 111,
+          "metric": [
+            2,
+            10,
+            13
+          ],
+          "base_pixel_sha": "9d96c0fa4c1a240c4d9caf8ea0e3a1470d070de6df04cdd72d4794f12e6045c3"
+        }
+      }
+    }
+  },
+  "home_labels": {
+    "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437:Kapat": {
+      "png": "home_label_1.png",
+      "size": [
+        136,
+        40
+      ],
+      "pixel_sha": "3ae206df186b5b055c6165aa4188b5bad845206839b51079131bb001de3127f2",
+      "target_sha": "c9e03af25097823995a8a3e2e73550e51785212786fd8f456f9a2ac3cda27f7a",
+      "member": "tx_btn_00.tpl",
+      "source_bbox": [
+        20,
+        5,
+        118,
+        35
+      ]
+    },
+    "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70:Wii Menüsü": {
+      "png": "home_label_2.png",
+      "size": [
+        240,
+        64
+      ],
+      "pixel_sha": "26fcd25f89bd48c23fd243cb8842a91156223ea8d15254da631864de75064ace",
+      "target_sha": "95e001f8506b4e4785aaa58d86bfdd8a16daedf75b87467ccf7012fa953aa053",
+      "member": "tx_btn_L_00.tpl",
+      "source_bbox": [
+        61,
+        21,
+        178,
+        43
+      ]
+    },
+    "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c:Sıfırla": {
+      "png": "home_label_3.png",
+      "size": [
+        240,
+        64
+      ],
+      "pixel_sha": "e402a50150da796980d1daa6a0d8e268d79d5b99ea575d2d6b92e9f61dc50aae",
+      "target_sha": "7a27285b46702f491eb2afbccab5cd544cb69a61a31336008be8c803dd6600ef",
+      "member": "tx_btn_L_11.tpl",
+      "source_bbox": [
+        85,
+        21,
+        157,
+        43
+      ]
+    },
+    "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86:Wii Kumandası Ayarları": {
+      "png": "home_label_4.png",
+      "size": [
+        424,
+        32
+      ],
+      "pixel_sha": "3064da64fc052c0f2ed21096b89af7458f6b011d904a5a6e9fae4609a23a2fa1",
+      "target_sha": "36bc25ece9c38d720bf21852a901c839763a27a16267126c5f7cc88fa950bc13",
+      "member": "tx_cntrl_00.tpl",
+      "source_bbox": [
+        82,
+        4,
+        342,
+        31
+      ]
+    },
+    "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced:Wii Kumandası Ayarlarını Kapat": {
+      "png": "home_label_5.png",
+      "size": [
+        424,
+        32
+      ],
+      "pixel_sha": "828cdd99089aef186b0255aa8920a6a820c3e928dbef88674ef7b1d8859954b4",
+      "target_sha": "c52bf8d2dc11610a0f5412068ed550d46889825fec9fc8520eb0a9d7114486f2",
+      "member": "tx_cntrl_01.tpl",
+      "source_bbox": [
+        42,
+        4,
+        382,
+        31
+      ]
+    },
+    "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d:Evet": {
+      "png": "home_label_6.png",
+      "size": [
+        200,
+        32
+      ],
+      "pixel_sha": "84ffbfc02cfdb8d9d3a9bd185674b3d91e3b201b3ee4e7fd610141068a2506f7",
+      "target_sha": "e95848e319b617df5b906904ea245d3442daa1991fbf14b262b939fdff0b73bb",
+      "member": "tx_msgBtn_00.tpl",
+      "source_bbox": [
+        77,
+        5,
+        122,
+        27
+      ]
+    },
+    "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff:Hayır": {
+      "png": "home_label_7.png",
+      "size": [
+        200,
+        32
+      ],
+      "pixel_sha": "c98029281d495122e622ec04361b22985a44bd613d44464d33796e8e5a7fd8cc",
+      "target_sha": "f91a31a86f3c97d25528339f2df71d6b7bfe9dfcfb41cd4d0fd73c7b0a2ef578",
+      "member": "tx_msgBtn_01.tpl",
+      "source_bbox": [
+        84,
+        5,
+        118,
+        27
+      ]
+    },
+    "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42:Açık": {
+      "png": "home_label_8.png",
+      "size": [
+        128,
+        64
+      ],
+      "pixel_sha": "a2673270b861492b288d75e1a385a4daac7228bd01063cd32d554d0c820c7e44",
+      "target_sha": "e8b28d9507c1a54044c9a25bfbe9796b8de2f522bdc3c290ece956a3d3cda460",
+      "member": "tx_optnBtn_10.tpl",
+      "source_bbox": [
+        47,
+        21,
+        81,
+        43
+      ]
+    },
+    "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11:Kapalı": {
+      "png": "home_label_9.png",
+      "size": [
+        128,
+        64
+      ],
+      "pixel_sha": "5a6a0044d894cb6b2e6a991abe2acc3d75d6bc0b048239b66b34c84284bd6e94",
+      "target_sha": "3f74c8045e5d33adad8cb9e0c3e17fb5cf4a207576efea01796afe365dffa5e2",
+      "member": "tx_optnBtn_11.tpl",
+      "source_bbox": [
+        48,
+        21,
+        82,
+        43
+      ]
+    },
+    "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e:Yeniden Bağlan": {
+      "png": "home_label_10.png",
+      "size": [
+        320,
+        64
+      ],
+      "pixel_sha": "6c311b9da612bb9e08902d0286e0d5b797300cce1b349378e7787f29ece63ed9",
+      "target_sha": "4279d7c1c7f7fab6aea03952dbfaa67ab2e4fd1f60a4f8ac1b5c060e77a73c19",
+      "member": "tx_optnBtn_20.tpl",
+      "source_bbox": [
+        93,
+        21,
+        229,
+        43
+      ]
+    },
+    "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504:Ses": {
+      "png": "home_label_11.png",
+      "size": [
+        112,
+        64
+      ],
+      "pixel_sha": "b6ba5b63b4e2ea401e437332c0b68767214691287fcca8e1d4571f5ecd44ffe6",
+      "target_sha": "6c365ae6ab8881ee43fb1710b62cb3ab9f5b94e2f476386931ff2f4788aab87b",
+      "member": "tx_optn_00.tpl",
+      "source_bbox": [
+        8,
+        21,
+        104,
+        43
+      ]
+    },
+    "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362:Titreşim": {
+      "png": "home_label_12.png",
+      "size": [
+        112,
+        64
+      ],
+      "pixel_sha": "a9c0167f659e4915f7c4c9c1e584afc2614118fdaecd9df5be8353f5c859a956",
+      "target_sha": "fbbdc7739d98f44225b5e551190a4605928f2bed4067ec483d0870df09455633",
+      "member": "tx_optn_10.tpl",
+      "source_bbox": [
+        10,
+        21,
+        104,
+        43
+      ]
+    },
+    "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f:Bağlantı": {
+      "png": "home_label_13.png",
+      "size": [
+        112,
+        64
+      ],
+      "pixel_sha": "e1e84d59febebf0bf78b30c3804702ec6866edef1540064bccf97323745aa46d",
+      "target_sha": "b3d30b528a82bc08a890a8b36dc05bbbe73010a66955fdd6b47403c39ccc0d7d",
+      "member": "tx_optn_20.tpl",
+      "source_bbox": [
+        0,
+        21,
+        112,
+        43
+      ]
+    },
+    "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3:HOME Menüsü": {
+      "png": "home_label_14.png",
+      "size": [
+        368,
+        40
+      ],
+      "pixel_sha": "cd2c05cb32220014b3c7eb31996d8f0514cb47d3c63e53475622fe4f2c591309",
+      "target_sha": "e6354a91133e17db23b5ad4896b3f32d2a1740942dd2f34831874d4956dc6c27",
+      "member": "tx_ttl_wrd_a.tpl",
+      "source_bbox": [
+        1,
+        5,
+        222,
+        35
+      ]
+    }
+  },
+  "strap": {
+    "data/tex_strapwarninga_normal_en.rcb:432:232": {
+      "png": "strap_1.png",
+      "size": [
+        496,
+        64
+      ],
+      "pixel_sha": "1693a90a4d31f997e4ff06664c96c6bed5512fbe6ccc16b0f6defe5798b501bd",
+      "source_member": "0b1ce2268a6730df84aac5cbda3db034dbef35750e9bbb47d67c5dab375bfbc0",
+      "target_member": "93020b9b66609f9f8875b6e4b5c7fd2ba0ee9e195a823f7f6428b243202b082b",
+      "roi": [
+        432,
+        232,
+        928,
+        296
+      ],
+      "text": "Oyun sırasında çevrenizde\nyeterli boş alan bırakın.",
+      "style": "gray"
+    },
+    "data/tex_strapwarninga_normal_en.rcb:64:384": {
+      "png": "strap_2.png",
+      "size": [
+        896,
+        88
+      ],
+      "pixel_sha": "a0e85b4f83a61422164595e21ebf5387aa506085e27a717673771596b88d21bc",
+      "source_member": "0b1ce2268a6730df84aac5cbda3db034dbef35750e9bbb47d67c5dab375bfbc0",
+      "target_member": "93020b9b66609f9f8875b6e4b5c7fd2ba0ee9e195a823f7f6428b243202b082b",
+      "roi": [
+        64,
+        384,
+        960,
+        472
+      ],
+      "text": "Bilek kayışını takıp sıkın.\nWii Remote’u sıkıca tutun ve bırakmayın.\nWii Remote kılıfını kullanın.",
+      "style": "blue"
+    },
+    "data/tex_strapwarninga_wide_en.rcb:448:232": {
+      "png": "strap_3.png",
+      "size": [
+        376,
+        64
+      ],
+      "pixel_sha": "97aba1bb0945b0fbf74e8ba81b498cc60f5f766b9a3aacdeee4b1442d7a60f3e",
+      "source_member": "a137f471fce7494ce6b79a0be16a8c6a3a0a0cb6791f4820a2276ae451761132",
+      "target_member": "bf8f4ca6c2a3b9bbed6ed761cbf6c843d8f6c702bc631c3b2004397109fda026",
+      "roi": [
+        448,
+        232,
+        824,
+        296
+      ],
+      "text": "Oyun sırasında çevrenizde\nyeterli boş alan bırakın.",
+      "style": "gray"
+    },
+    "data/tex_strapwarninga_wide_en.rcb:176:384": {
+      "png": "strap_4.png",
+      "size": [
+        680,
+        88
+      ],
+      "pixel_sha": "0fc35c3c6647355e0de4b706b33f5385f8960d7d610a67350d7e4e2ffc612122",
+      "source_member": "a137f471fce7494ce6b79a0be16a8c6a3a0a0cb6791f4820a2276ae451761132",
+      "target_member": "bf8f4ca6c2a3b9bbed6ed761cbf6c843d8f6c702bc631c3b2004397109fda026",
+      "roi": [
+        176,
+        384,
+        856,
+        472
+      ],
+      "text": "Bilek kayışını takıp sıkın.\nWii Remote’u sıkıca tutun ve bırakmayın.\nWii Remote kılıfını kullanın.",
+      "style": "blue"
+    },
+    "data/tex_strapwarningb_normal_en.rcb:472:232": {
+      "png": "strap_5.png",
+      "size": [
+        448,
+        120
+      ],
+      "pixel_sha": "13e02664781e1fd16374c5f01f145fe38da53b1406598e49d8f1d5a6e9483108",
+      "source_member": "d87e22b28a4df5f068ea0acae2bf4ab7dff44e92dbca2d67d5e0b425dc825b82",
+      "target_member": "51ffb225890723e5a75186781bf6456588d3596975895665d1c8a56ca39c67cb",
+      "roi": [
+        472,
+        232,
+        920,
+        352
+      ],
+      "text": "Wii Remote’a bağlı bir\nkumanda kullanırken,\nbilek kayışını bağlantı\nkancasından geçirin.",
+      "style": "gray"
+    },
+    "data/tex_strapwarningb_normal_en.rcb:64:384": {
+      "png": "strap_6.png",
+      "size": [
+        896,
+        88
+      ],
+      "pixel_sha": "a0e85b4f83a61422164595e21ebf5387aa506085e27a717673771596b88d21bc",
+      "source_member": "d87e22b28a4df5f068ea0acae2bf4ab7dff44e92dbca2d67d5e0b425dc825b82",
+      "target_member": "51ffb225890723e5a75186781bf6456588d3596975895665d1c8a56ca39c67cb",
+      "roi": [
+        64,
+        384,
+        960,
+        472
+      ],
+      "text": "Bilek kayışını takıp sıkın.\nWii Remote’u sıkıca tutun ve bırakmayın.\nWii Remote kılıfını kullanın.",
+      "style": "blue"
+    },
+    "data/tex_strapwarningb_wide_en.rcb:480:232": {
+      "png": "strap_7.png",
+      "size": [
+        344,
+        120
+      ],
+      "pixel_sha": "1b7651f061a544e7f9ed5ad5f61881104f3800ba93ced8883794091e7706dfdf",
+      "source_member": "48e33d3d65a793b3262c19801fed5676554491711418aa7b8ccddc85a95518ef",
+      "target_member": "a28ee735d02772f03b3491ef3ceaeda3be27d2f3235f4131e801efca795d8c7c",
+      "roi": [
+        480,
+        232,
+        824,
+        352
+      ],
+      "text": "Wii Remote’a bağlı bir\nkumanda kullanırken,\nbilek kayışını bağlantı\nkancasından geçirin.",
+      "style": "gray"
+    },
+    "data/tex_strapwarningb_wide_en.rcb:176:384": {
+      "png": "strap_8.png",
+      "size": [
+        680,
+        88
+      ],
+      "pixel_sha": "0fc35c3c6647355e0de4b706b33f5385f8960d7d610a67350d7e4e2ffc612122",
+      "source_member": "48e33d3d65a793b3262c19801fed5676554491711418aa7b8ccddc85a95518ef",
+      "target_member": "a28ee735d02772f03b3491ef3ceaeda3be27d2f3235f4131e801efca795d8c7c",
+      "roi": [
+        176,
+        384,
+        856,
+        472
+      ],
+      "text": "Bilek kayışını takıp sıkın.\nWii Remote’u sıkıca tutun ve bırakmayın.\nWii Remote kılıfını kullanın.",
+      "style": "blue"
+    }
+  },
+  "sources": {
+    "Homebutton2/home.csv": [
+      "670d37a7857c66f677580793bf561a6c42e1fe52c7577847a24d49e648d9a664",
+      "13378e07c5f7f0534156bb018db665c4aa73dbece5b46c0c91e29a6dddcd98ae"
+    ],
+    "Homebutton2/home_nosave.csv": [
+      "c1add6f75385a4464b272dda1314cc5e3ba8fa7c2a2ecb6f83eac975bd270bf5",
+      "429379b390634659a5a571d406e263a6e0b93493d7e5a8dee16a350632d896d4"
+    ],
+    "Homebutton2/homeBtn_ENG.arc": [
+      "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "49b5b13c9d2b515124466720175bc7272162ec9fadc202b5c79856aeb132f0c7"
+    ],
+    "Data/boot.pak": [
+      "e1fce21933c46e1dbb77d69f2ede8d7643ba46a85177cfb836ae6f5b3840416c",
+      "9e70ef5674133426d6b16421c69b75dab5e0d6c09c5c83e2d98b3d19102fa64d",
+      "527f5c01ce05cf9d5211f8a708a2da709345aa28b2a96c7a60c8e4b8a3044b82"
+    ],
+    "Data/boot_en_normal.pak": [
+      "9db5981112de30bdd46e0876f778b1c2f667dfcdb3aa0c07c0b1e3ffef3e4c93",
+      "62ab3bc7bd0e2e40cf82443f900ca11f9811301d202acf2cc60e6a732f890633",
+      "b3d5640936063260ffe68a1c66d0a2b463fe19d15d51b5b5cf0e8505ec6babf1"
+    ],
+    "Data/boot_en_wide.pak": [
+      "c1b12e06a337ce021049bc13ba2ba0dce761edb6b34b0c6cb23d132477c72606",
+      "56c9f5eb9a43a4ec9ca8baea4b3390b0e8e33171d0ed20b0446ce6490029ec45",
+      "7d5049ca59b9421f767158d6453c716f6b8fd0fef6bdb3bf1fc8d8a9fcaa8229"
+    ]
+  },
+  "strap_aliases": {
+    "boot:data/tex_strapwarninga_normal_en.rcb": {
+      "source_pak_sha": "e1fce21933c46e1dbb77d69f2ede8d7643ba46a85177cfb836ae6f5b3840416c",
+      "source_member_sha": "0b1ce2268a6730df84aac5cbda3db034dbef35750e9bbb47d67c5dab375bfbc0",
+      "target_member_sha": "93020b9b66609f9f8875b6e4b5c7fd2ba0ee9e195a823f7f6428b243202b082b",
+      "source_at": 2384,
+      "source_ofs": 137216,
+      "target_ofs": 2527232,
+      "source_packed_sha": "95246a357716440e032aabdd1998c11b9fdf5737546e56d8bef2365bab0a83e5",
+      "target_packed_sha": "c3ea96f46da77a5376d8d64ec4d53a38ccb80ad04c69e23f2ac6dc8dffa2c920"
+    },
+    "boot:data/tex_strapwarninga_wide_en.rcb": {
+      "source_pak_sha": "e1fce21933c46e1dbb77d69f2ede8d7643ba46a85177cfb836ae6f5b3840416c",
+      "source_member_sha": "a137f471fce7494ce6b79a0be16a8c6a3a0a0cb6791f4820a2276ae451761132",
+      "target_member_sha": "bf8f4ca6c2a3b9bbed6ed761cbf6c843d8f6c702bc631c3b2004397109fda026",
+      "source_at": 2552,
+      "source_ofs": 385024,
+      "target_ofs": 2557952,
+      "source_packed_sha": "bb0d6c42b01a74f5a2e0304af3c6f4e4e987818b5790de8e815831ff93bc34b1",
+      "target_packed_sha": "7ed403fa38248db637e9d54abf31a74fd3474ce1d936a0e0cae65bcbd4a3bd7d"
+    },
+    "boot:data/tex_strapwarningb_normal_en.rcb": {
+      "source_pak_sha": "e1fce21933c46e1dbb77d69f2ede8d7643ba46a85177cfb836ae6f5b3840416c",
+      "source_member_sha": "d87e22b28a4df5f068ea0acae2bf4ab7dff44e92dbca2d67d5e0b425dc825b82",
+      "target_member_sha": "51ffb225890723e5a75186781bf6456588d3596975895665d1c8a56ca39c67cb",
+      "source_at": 2720,
+      "source_ofs": 606208,
+      "target_ofs": 2582528,
+      "source_packed_sha": "9f12e25aa5866c1f60f514796c3cb3dc460e1780a916f10f3ad88d2f5098ac40",
+      "target_packed_sha": "69b55ecc2a0f9f1bf67b64164885000467bbcb723b7a9c41ac341d43ca9acc8a"
+    },
+    "boot:data/tex_strapwarningb_wide_en.rcb": {
+      "source_pak_sha": "e1fce21933c46e1dbb77d69f2ede8d7643ba46a85177cfb836ae6f5b3840416c",
+      "source_member_sha": "48e33d3d65a793b3262c19801fed5676554491711418aa7b8ccddc85a95518ef",
+      "target_member_sha": "a28ee735d02772f03b3491ef3ceaeda3be27d2f3235f4131e801efca795d8c7c",
+      "source_at": 2888,
+      "source_ofs": 890880,
+      "target_ofs": 2617344,
+      "source_packed_sha": "f0e999851703b39a8a5fc34e4e5d2d675a8517acbb714b5dd3dbe2d7399417cb",
+      "target_packed_sha": "ed9e6a4cacb947770bda9f70d7f5b53114d3da0b0750021a9f4254b5ca70d365"
+    },
+    "boot_en_normal:data/tex_strapwarninga_normal_en.rcb": {
+      "source_pak_sha": "9db5981112de30bdd46e0876f778b1c2f667dfcdb3aa0c07c0b1e3ffef3e4c93",
+      "source_member_sha": "0b1ce2268a6730df84aac5cbda3db034dbef35750e9bbb47d67c5dab375bfbc0",
+      "target_member_sha": "93020b9b66609f9f8875b6e4b5c7fd2ba0ee9e195a823f7f6428b243202b082b",
+      "source_at": 2072,
+      "source_ofs": 45056,
+      "target_ofs": 1435648,
+      "source_packed_sha": "95246a357716440e032aabdd1998c11b9fdf5737546e56d8bef2365bab0a83e5",
+      "target_packed_sha": "c3ea96f46da77a5376d8d64ec4d53a38ccb80ad04c69e23f2ac6dc8dffa2c920"
+    },
+    "boot_en_normal:data/tex_strapwarninga_wide_en.rcb": {
+      "source_pak_sha": "9db5981112de30bdd46e0876f778b1c2f667dfcdb3aa0c07c0b1e3ffef3e4c93",
+      "source_member_sha": "a137f471fce7494ce6b79a0be16a8c6a3a0a0cb6791f4820a2276ae451761132",
+      "target_member_sha": "bf8f4ca6c2a3b9bbed6ed761cbf6c843d8f6c702bc631c3b2004397109fda026",
+      "source_at": 2240,
+      "source_ofs": 292864,
+      "target_ofs": 1466368,
+      "source_packed_sha": "bb0d6c42b01a74f5a2e0304af3c6f4e4e987818b5790de8e815831ff93bc34b1",
+      "target_packed_sha": "7ed403fa38248db637e9d54abf31a74fd3474ce1d936a0e0cae65bcbd4a3bd7d"
+    },
+    "boot_en_normal:data/tex_strapwarningb_normal_en.rcb": {
+      "source_pak_sha": "9db5981112de30bdd46e0876f778b1c2f667dfcdb3aa0c07c0b1e3ffef3e4c93",
+      "source_member_sha": "d87e22b28a4df5f068ea0acae2bf4ab7dff44e92dbca2d67d5e0b425dc825b82",
+      "target_member_sha": "51ffb225890723e5a75186781bf6456588d3596975895665d1c8a56ca39c67cb",
+      "source_at": 2408,
+      "source_ofs": 514048,
+      "target_ofs": 1490944,
+      "source_packed_sha": "9f12e25aa5866c1f60f514796c3cb3dc460e1780a916f10f3ad88d2f5098ac40",
+      "target_packed_sha": "69b55ecc2a0f9f1bf67b64164885000467bbcb723b7a9c41ac341d43ca9acc8a"
+    },
+    "boot_en_normal:data/tex_strapwarningb_wide_en.rcb": {
+      "source_pak_sha": "9db5981112de30bdd46e0876f778b1c2f667dfcdb3aa0c07c0b1e3ffef3e4c93",
+      "source_member_sha": "48e33d3d65a793b3262c19801fed5676554491711418aa7b8ccddc85a95518ef",
+      "target_member_sha": "a28ee735d02772f03b3491ef3ceaeda3be27d2f3235f4131e801efca795d8c7c",
+      "source_at": 2576,
+      "source_ofs": 798720,
+      "target_ofs": 1525760,
+      "source_packed_sha": "f0e999851703b39a8a5fc34e4e5d2d675a8517acbb714b5dd3dbe2d7399417cb",
+      "target_packed_sha": "ed9e6a4cacb947770bda9f70d7f5b53114d3da0b0750021a9f4254b5ca70d365"
+    },
+    "boot_en_wide:data/tex_strapwarninga_normal_en.rcb": {
+      "source_pak_sha": "c1b12e06a337ce021049bc13ba2ba0dce761edb6b34b0c6cb23d132477c72606",
+      "source_member_sha": "0b1ce2268a6730df84aac5cbda3db034dbef35750e9bbb47d67c5dab375bfbc0",
+      "target_member_sha": "93020b9b66609f9f8875b6e4b5c7fd2ba0ee9e195a823f7f6428b243202b082b",
+      "source_at": 2072,
+      "source_ofs": 45056,
+      "target_ofs": 1423360,
+      "source_packed_sha": "95246a357716440e032aabdd1998c11b9fdf5737546e56d8bef2365bab0a83e5",
+      "target_packed_sha": "c3ea96f46da77a5376d8d64ec4d53a38ccb80ad04c69e23f2ac6dc8dffa2c920"
+    },
+    "boot_en_wide:data/tex_strapwarninga_wide_en.rcb": {
+      "source_pak_sha": "c1b12e06a337ce021049bc13ba2ba0dce761edb6b34b0c6cb23d132477c72606",
+      "source_member_sha": "a137f471fce7494ce6b79a0be16a8c6a3a0a0cb6791f4820a2276ae451761132",
+      "target_member_sha": "bf8f4ca6c2a3b9bbed6ed761cbf6c843d8f6c702bc631c3b2004397109fda026",
+      "source_at": 2240,
+      "source_ofs": 292864,
+      "target_ofs": 1454080,
+      "source_packed_sha": "bb0d6c42b01a74f5a2e0304af3c6f4e4e987818b5790de8e815831ff93bc34b1",
+      "target_packed_sha": "7ed403fa38248db637e9d54abf31a74fd3474ce1d936a0e0cae65bcbd4a3bd7d"
+    },
+    "boot_en_wide:data/tex_strapwarningb_normal_en.rcb": {
+      "source_pak_sha": "c1b12e06a337ce021049bc13ba2ba0dce761edb6b34b0c6cb23d132477c72606",
+      "source_member_sha": "d87e22b28a4df5f068ea0acae2bf4ab7dff44e92dbca2d67d5e0b425dc825b82",
+      "target_member_sha": "51ffb225890723e5a75186781bf6456588d3596975895665d1c8a56ca39c67cb",
+      "source_at": 2408,
+      "source_ofs": 514048,
+      "target_ofs": 1478656,
+      "source_packed_sha": "9f12e25aa5866c1f60f514796c3cb3dc460e1780a916f10f3ad88d2f5098ac40",
+      "target_packed_sha": "69b55ecc2a0f9f1bf67b64164885000467bbcb723b7a9c41ac341d43ca9acc8a"
+    },
+    "boot_en_wide:data/tex_strapwarningb_wide_en.rcb": {
+      "source_pak_sha": "c1b12e06a337ce021049bc13ba2ba0dce761edb6b34b0c6cb23d132477c72606",
+      "source_member_sha": "48e33d3d65a793b3262c19801fed5676554491711418aa7b8ccddc85a95518ef",
+      "target_member_sha": "a28ee735d02772f03b3491ef3ceaeda3be27d2f3235f4131e801efca795d8c7c",
+      "source_at": 2576,
+      "source_ofs": 798720,
+      "target_ofs": 1513472,
+      "source_packed_sha": "f0e999851703b39a8a5fc34e4e5d2d675a8517acbb714b5dd3dbe2d7399417cb",
+      "target_packed_sha": "ed9e6a4cacb947770bda9f70d7f5b53114d3da0b0750021a9f4254b5ca70d365"
+    }
+  }
+}

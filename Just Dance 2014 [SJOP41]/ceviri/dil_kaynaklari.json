@@ -1,0 +1,101 @@
+{
+  "game": "SJOP41",
+  "source_disc": "/files/BundleLogic_WII.ipk",
+  "member": "enginedata/localisation/localisation.loc8",
+  "member_absolute_offset": 231726,
+  "member_sha256": "3171725726be5ea98184a7fd1fcf9d6f8a3146759c174bec3595e1501210b75e",
+  "header_hex": "0000000b0000000000000ed3",
+  "tail_offset": 1638715,
+  "tail_hex": "00000000000000000000000e0000000e000000000000000e0000000e0000000e0000000000000000000000040000000000000000000000000000000e0000000e0000000e0000000e0000000e00000000",
+  "sections": [
+    {
+      "native_locale_id": 0,
+      "source_name": "English",
+      "record_count": 3795,
+      "section_offset": 12,
+      "section_end": 144005,
+      "sha256": "70aaea6818afb8b2cee8584920de435d1aba3499e3825bc9d93462e0bfa1a8ef"
+    },
+    {
+      "native_locale_id": 1,
+      "source_name": null,
+      "record_count": 3795,
+      "section_offset": 144005,
+      "section_end": 300486,
+      "sha256": "f2847ea991d571161b8fcee7cf9dd8105049b348f85d9993056fcb4c7d634651"
+    },
+    {
+      "native_locale_id": 3,
+      "source_name": null,
+      "record_count": 3795,
+      "section_offset": 300486,
+      "section_end": 454798,
+      "sha256": "bd8656079502097e2efc7b9f5b9980deed788a2bfae4bf10cacd690417c9a0ce"
+    },
+    {
+      "native_locale_id": 4,
+      "source_name": null,
+      "record_count": 3795,
+      "section_offset": 454798,
+      "section_end": 607335,
+      "sha256": "5a78057d5896af56b01bb08151afc920aa7de1edf282b29f6ac138a64a22cec2"
+    },
+    {
+      "native_locale_id": 5,
+      "source_name": null,
+      "record_count": 3795,
+      "section_offset": 607335,
+      "section_end": 755775,
+      "sha256": "f89a7b17e283ea6f8ef36647e9818f1cb3f37e9901b24017d0c5137e70e09825"
+    },
+    {
+      "native_locale_id": 8,
+      "source_name": null,
+      "record_count": 3795,
+      "section_offset": 755775,
+      "section_end": 907358,
+      "sha256": "7b019a43385efa75b11c989245b435b14235084b20399d96bfbd9f29765bbc3f"
+    },
+    {
+      "native_locale_id": 12,
+      "source_name": null,
+      "record_count": 3795,
+      "section_offset": 907358,
+      "section_end": 1056648,
+      "sha256": "5c0839b031c3cf9a9aa94a7a53166956152d9b1a7e52dbb84196c1fe681584f7"
+    },
+    {
+      "native_locale_id": 13,
+      "source_name": null,
+      "record_count": 3795,
+      "section_offset": 1056648,
+      "section_end": 1202330,
+      "sha256": "2c63e8094580a410156c0ead3becd9b7131a96f25fd4a9460cfae4253e28d88b"
+    },
+    {
+      "native_locale_id": 14,
+      "source_name": null,
+      "record_count": 3795,
+      "section_offset": 1202330,
+      "section_end": 1346781,
+      "sha256": "047e2231750b1d0e0575159a54aa5564bbf6b6e25e010e2bebdcd326fd926ac2"
+    },
+    {
+      "native_locale_id": 15,
+      "source_name": null,
+      "record_count": 3795,
+      "section_offset": 1346781,
+      "section_end": 1492651,
+      "sha256": "edeaada275c8c208a39dcb3613093bcf6a812d4f8087ee554f650c7d5d5f360c"
+    },
+    {
+      "native_locale_id": 16,
+      "source_name": null,
+      "record_count": 3795,
+      "section_offset": 1492651,
+      "section_end": 1638715,
+      "sha256": "d8bc38184a04488514023b67fe69ed9472372c5d4673a16202f73894077f77de"
+    }
+  ],
+  "note": "Only EN is explicitly named by canonical source. Other numeric native language identities are preserved without guessing the enum."
+}

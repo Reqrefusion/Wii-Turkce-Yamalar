@@ -1,0 +1,1775 @@
+{
+  "game": "R8JPWR",
+  "format": "STR/v0x5a177/UTF16LE",
+  "missing": [
+    "NTSC_DE",
+    "NTSC_IT",
+    "NTSC_NL",
+    "NTSC_JP",
+    "PAL_PT",
+    "PAL_JP"
+  ],
+  "identity": "same bank + ordinal + exact 11 nonpointer u32 across 11 source locales; separate NTSC and PAL English/TR",
+  "files": {
+    "/Data/StringsNTSC/BlackGates_English.str": {
+      "sha256": "326a0a75fc0a6a81e6be26c4522dd17897775245f906e5a206a8f1fee21b12fc",
+      "size": 122268,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/BlackGates_French.str": {
+      "sha256": "e6830ea47e6dd5f25c87c7a1175d8e47bec5ccdfeb51d47f60ad506ba058f7db",
+      "size": 124052,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/BlackGates_Portuguese.str": {
+      "sha256": "c0c949cb61707542adcc5dbcb0fe811dc70cba3b3a91d9bfa36ad7acca5e1525",
+      "size": 124604,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/BlackGates_Spanish.str": {
+      "sha256": "7a3cfea14bd16b2ddca804e8adfbfbff47627d29c68c9a6264124df7de92f917",
+      "size": 125628,
+      "records": 1301
+    },
+    "/Data/StringsPAL/BlackGates_English.str": {
+      "sha256": "e9c8583f79b3db3e41d094fe5f771e2638879d392da28d463ce52ac145af3662",
+      "size": 122272,
+      "records": 1301
+    },
+    "/Data/StringsPAL/BlackGates_UKEnglish.str": {
+      "sha256": "e9c8583f79b3db3e41d094fe5f771e2638879d392da28d463ce52ac145af3662",
+      "size": 122272,
+      "records": 1301
+    },
+    "/Data/StringsPAL/BlackGates_French.str": {
+      "sha256": "e6830ea47e6dd5f25c87c7a1175d8e47bec5ccdfeb51d47f60ad506ba058f7db",
+      "size": 124052,
+      "records": 1301
+    },
+    "/Data/StringsPAL/BlackGates_German.str": {
+      "sha256": "ef70c50e95b418ac43ccba4e99a3df3bac75a87db912618c62f443af6801a2e2",
+      "size": 125368,
+      "records": 1301
+    },
+    "/Data/StringsPAL/BlackGates_Italian.str": {
+      "sha256": "44caf3c24314b25157c64d7bed9ca2246d301ba6a9a89b8ef6f764178e787ab0",
+      "size": 126264,
+      "records": 1301
+    },
+    "/Data/StringsPAL/BlackGates_Spanish.str": {
+      "sha256": "7a3cfea14bd16b2ddca804e8adfbfbff47627d29c68c9a6264124df7de92f917",
+      "size": 125628,
+      "records": 1301
+    },
+    "/Data/StringsPAL/BlackGates_Dutch.str": {
+      "sha256": "911f37493e85ffabe9df4e9e44af653f034fe80cba73cccf49d614765d2c6b29",
+      "size": 123672,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/BlackGatesPrologue_English.str": {
+      "sha256": "a7d862766dda2183725e50c1c59e6ab957c62acc5b0e831ad7f0338abcd65f52",
+      "size": 39556,
+      "records": 501
+    },
+    "/Data/StringsNTSC/BlackGatesPrologue_French.str": {
+      "sha256": "14cf0e614e31f14960160586276205e9564f9f6dd0c3ccc09c45188f8766e770",
+      "size": 39792,
+      "records": 501
+    },
+    "/Data/StringsNTSC/BlackGatesPrologue_Portuguese.str": {
+      "sha256": "efd51865630f484498d34b856b7b3dff4972db9846e841fbc14775f8f29b65a6",
+      "size": 39700,
+      "records": 501
+    },
+    "/Data/StringsNTSC/BlackGatesPrologue_Spanish.str": {
+      "sha256": "57932be68f628572a2b023aa962775664159bb00f94e05ff4dfca58eced76971",
+      "size": 39716,
+      "records": 501
+    },
+    "/Data/StringsPAL/BlackGatesPrologue_English.str": {
+      "sha256": "26795f9db5c144cdd6e5654509ca166861b52d703c25a8359a78da057b919a0b",
+      "size": 39556,
+      "records": 501
+    },
+    "/Data/StringsPAL/BlackGatesPrologue_UKEnglish.str": {
+      "sha256": "26795f9db5c144cdd6e5654509ca166861b52d703c25a8359a78da057b919a0b",
+      "size": 39556,
+      "records": 501
+    },
+    "/Data/StringsPAL/BlackGatesPrologue_French.str": {
+      "sha256": "e9274a159e51f41486aed399a233e49de669350acdee5d9ae1f47fa6d4b7ebe1",
+      "size": 39796,
+      "records": 501
+    },
+    "/Data/StringsPAL/BlackGatesPrologue_German.str": {
+      "sha256": "03cf3adaa3c91442d5714d1b729e0a7dd589313882efbaa5c02c7a5726e4af36",
+      "size": 39896,
+      "records": 501
+    },
+    "/Data/StringsPAL/BlackGatesPrologue_Italian.str": {
+      "sha256": "4fb9500d95ac1888bcbcc8955c4fb835dbc27a657b0eef8c2bec2d700c00bd25",
+      "size": 39772,
+      "records": 501
+    },
+    "/Data/StringsPAL/BlackGatesPrologue_Spanish.str": {
+      "sha256": "bb4b8003bea6b6127948f43b8b10684b96cd9240f280a012ad8c922265c610db",
+      "size": 39728,
+      "records": 501
+    },
+    "/Data/StringsPAL/BlackGatesPrologue_Dutch.str": {
+      "sha256": "e7ba90f41a74b080de0b9cc721dc8f420da3dfe7b9b5bcf97f0019f56d19a920",
+      "size": 39720,
+      "records": 501
+    },
+    "/Data/StringsNTSC/Bree_English.str": {
+      "sha256": "bc6ff6391fba73c8434b9da881ad8e9cf374da173073f5541249d03d53741c2f",
+      "size": 135580,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Bree_French.str": {
+      "sha256": "2b1a925af78f1ecf74477d8cbcaf673cceaf44b09c63ba6218bac9efa7b2ab47",
+      "size": 137512,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Bree_Portuguese.str": {
+      "sha256": "dea5f223a4cb707af54eb20df9105fdcee0fb65529dac89cb162d5195a686099",
+      "size": 137452,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Bree_Spanish.str": {
+      "sha256": "cdf7384a717901df4d01f323361cbb6798cf006123a23a25e2423f375407d06e",
+      "size": 138576,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Bree_English.str": {
+      "sha256": "697bcb2eaf8f1c87348fad4d0c6df3db1c062f7fb2061d74eb0bfff145f380cb",
+      "size": 135588,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Bree_UKEnglish.str": {
+      "sha256": "697bcb2eaf8f1c87348fad4d0c6df3db1c062f7fb2061d74eb0bfff145f380cb",
+      "size": 135588,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Bree_French.str": {
+      "sha256": "aa03c805ba22d1df438293c40d662d654ca6769a19d058849c89c0483ec2da48",
+      "size": 137500,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Bree_German.str": {
+      "sha256": "9632d8563a763a4d56e949320c5224e4621648d8e7dd68c1f81e17416d343d71",
+      "size": 138804,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Bree_Italian.str": {
+      "sha256": "83e07fe828397f06c7a498aa349d1db1d505ec2f30d325100dae5793acaa7327",
+      "size": 139916,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Bree_Spanish.str": {
+      "sha256": "04df20cc368f56a755fb8add1d9d30882908bab9ff9dd056f4b3ccba87ae6eae",
+      "size": 138552,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Bree_Dutch.str": {
+      "sha256": "3871f136ecf1b999554fdef07f0abede96b9faf3f2796287ebd67fb277c127f6",
+      "size": 135624,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/FrontendMain_English.str": {
+      "sha256": "5d3ab222e26a03843e4ec2405b4dd69345d24d53efa24c8c8b93ce322dadce76",
+      "size": 99676,
+      "records": 1001
+    },
+    "/Data/StringsNTSC/FrontendMain_French.str": {
+      "sha256": "6cb47e9700534a1ab74c04477a67b54009b4750aa01871f15e1b775d1dbd58a6",
+      "size": 100780,
+      "records": 1001
+    },
+    "/Data/StringsNTSC/FrontendMain_Portuguese.str": {
+      "sha256": "b69cbcdebaaef2e79d36a39eb2070a237a0470f1917c40467d0892921e091a45",
+      "size": 99356,
+      "records": 1001
+    },
+    "/Data/StringsNTSC/FrontendMain_Spanish.str": {
+      "sha256": "f05354ddc13fec713da4a1ac2c31c50763f95dc33e36b2092603700c533fd497",
+      "size": 100920,
+      "records": 1001
+    },
+    "/Data/StringsPAL/FrontendMain_English.str": {
+      "sha256": "6e9c07db2859b65113601e333ae43b2ce416e05081e8d979d3ccb45acc9ce8b4",
+      "size": 99644,
+      "records": 1001
+    },
+    "/Data/StringsPAL/FrontendMain_UKEnglish.str": {
+      "sha256": "6e9c07db2859b65113601e333ae43b2ce416e05081e8d979d3ccb45acc9ce8b4",
+      "size": 99644,
+      "records": 1001
+    },
+    "/Data/StringsPAL/FrontendMain_French.str": {
+      "sha256": "db41d8bf00d345437b2c6623543602c96da232aad24e041f8e095583b585622e",
+      "size": 100700,
+      "records": 1001
+    },
+    "/Data/StringsPAL/FrontendMain_German.str": {
+      "sha256": "f655099d70d5a89cd2e2e7c1a97582687de1ce458b9a806a62840434ad3a6ce1",
+      "size": 100500,
+      "records": 1001
+    },
+    "/Data/StringsPAL/FrontendMain_Italian.str": {
+      "sha256": "4760bb6fa7aeba714dbf6d3d5a05cb5f247a20cf0854b4003737dbbb3beb3380",
+      "size": 101204,
+      "records": 1001
+    },
+    "/Data/StringsPAL/FrontendMain_Spanish.str": {
+      "sha256": "443abdb742895eb1ed200526e32579b9facf98f10bf91785c2358dc05e526e98",
+      "size": 100900,
+      "records": 1001
+    },
+    "/Data/StringsPAL/FrontendMain_Dutch.str": {
+      "sha256": "80d458e56d769333b255bab3ef23f6ced831406a6eba96501ba3b1632d066b66",
+      "size": 99324,
+      "records": 1001
+    },
+    "/Data/StringsNTSC/Global_English.str": {
+      "sha256": "0d62b95ca02632b5238cd131846a6f8cb3ab26df59d44b0cf204c6ca6c199bf3",
+      "size": 148448,
+      "records": 1021
+    },
+    "/Data/StringsNTSC/Global_French.str": {
+      "sha256": "ccfa15fdf26fc1cd1ef54227a2d1a1873b9c98f0cd88c8362a57ea25500bba13",
+      "size": 151576,
+      "records": 1021
+    },
+    "/Data/StringsNTSC/Global_Portuguese.str": {
+      "sha256": "29ec77be6018959e25d1d29e669e95e1eaa98c2b561a7b958b564ff0a5a4df7f",
+      "size": 150384,
+      "records": 1021
+    },
+    "/Data/StringsNTSC/Global_Spanish.str": {
+      "sha256": "577e75da35c59f9edbadd4d6d5ed05876acffb01bf402b9c32dd46bce15af868",
+      "size": 155260,
+      "records": 1021
+    },
+    "/Data/StringsPAL/Global_English.str": {
+      "sha256": "51d9b0d6f153ddb2b481aa1d55edb7a96cf2d1c1775dd33ab75898c1158a9b2e",
+      "size": 148504,
+      "records": 1021
+    },
+    "/Data/StringsPAL/Global_UKEnglish.str": {
+      "sha256": "51d9b0d6f153ddb2b481aa1d55edb7a96cf2d1c1775dd33ab75898c1158a9b2e",
+      "size": 148504,
+      "records": 1021
+    },
+    "/Data/StringsPAL/Global_French.str": {
+      "sha256": "06bf5483ac5dcef5031f77164a72d2238498c35f87f9296132701bcc8defcec3",
+      "size": 151652,
+      "records": 1021
+    },
+    "/Data/StringsPAL/Global_German.str": {
+      "sha256": "75956941e776976994a40485f719915217549d92cbf3be10c7f821b8aceefdd7",
+      "size": 156164,
+      "records": 1021
+    },
+    "/Data/StringsPAL/Global_Italian.str": {
+      "sha256": "2198b7fecfc38d56d03ff2e9b73d353a8572a2e5d32330f8c787dc9f58ec8a61",
+      "size": 157936,
+      "records": 1021
+    },
+    "/Data/StringsPAL/Global_Spanish.str": {
+      "sha256": "a24d95f9765daacaa54093b8aa8ec8581c130cda02c903d298a7b98727fa2bbb",
+      "size": 155292,
+      "records": 1021
+    },
+    "/Data/StringsPAL/Global_Dutch.str": {
+      "sha256": "17a2f0d9e1162f90b0310ff9879643339a66738614e9f78275a39ec7bd94f1c2",
+      "size": 152348,
+      "records": 1021
+    },
+    "/Data/StringsNTSC/Helms_Deep_English.str": {
+      "sha256": "78c5dc96be9ed2dd147e04ac78dc0949349e05b8be9546fbb126409910c4bbfb",
+      "size": 123576,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Helms_Deep_French.str": {
+      "sha256": "4491c05babe50548c70b57ac249675b38c5795f6dc945697b9468638412e4e4a",
+      "size": 123572,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Helms_Deep_Portuguese.str": {
+      "sha256": "e376d50f2037e4c0b0a2089863585c3512ae720b3bdb14394488843e1ef013c1",
+      "size": 123504,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Helms_Deep_Spanish.str": {
+      "sha256": "2633c98a210ac24155bc62db0f0ce494274df01a84bbac2622e9f78478cf5866",
+      "size": 124172,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Helms_Deep_English.str": {
+      "sha256": "a5e1b821383689b0b0e3524361864183512587c6410de17a75ea10b8a614b3ef",
+      "size": 123580,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Helms_Deep_UKEnglish.str": {
+      "sha256": "a5e1b821383689b0b0e3524361864183512587c6410de17a75ea10b8a614b3ef",
+      "size": 123580,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Helms_Deep_French.str": {
+      "sha256": "3e3d548601fb7a9b664287054793dbd48c07cc495873d06832a2869924ce5eed",
+      "size": 123564,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Helms_Deep_German.str": {
+      "sha256": "70bb73e59d9818079f85c3212ee2d73fab1ed0c24f7dda7ca0747cc37f4b0921",
+      "size": 125040,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Helms_Deep_Italian.str": {
+      "sha256": "da65a2aea6ffd0344b0f9df4ffff9c8978cdbb7aad6f4f682282a6b00cc50d25",
+      "size": 126064,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Helms_Deep_Spanish.str": {
+      "sha256": "080e6cef4f2c4d207c8abdc936e1167509a34e0f4e4fce3d2bdf0690dafb633d",
+      "size": 124180,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Helms_Deep_Dutch.str": {
+      "sha256": "1d5bc7b6375163044b98bd6d30f6970fa080288b13803271af4d1fc439a49284",
+      "size": 123716,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Moria_English.str": {
+      "sha256": "c24bb075b0043827d2ad7dac625c461a4ed5cf940463ecd627208182404ed541",
+      "size": 139280,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Moria_French.str": {
+      "sha256": "77a3a08fdf60e3e56ac509ca3b9cb56743e39e5a9c9255b705253fed3a150e4b",
+      "size": 142072,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Moria_Portuguese.str": {
+      "sha256": "7f756f89b75dddfc5737512afd9f4fac7d9680ab0d022bb696c3f69078ec3a5f",
+      "size": 140904,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Moria_Spanish.str": {
+      "sha256": "ddb59e3325b54b2914c96dd010566d324af42182c6ca4c47f095f6d174f4f4e2",
+      "size": 142732,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Moria_English.str": {
+      "sha256": "c4ad9865ed1d090c57bf0ffb31c905f73a239c255eb12b17fe55adf22a94b15d",
+      "size": 139288,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Moria_UKEnglish.str": {
+      "sha256": "c4ad9865ed1d090c57bf0ffb31c905f73a239c255eb12b17fe55adf22a94b15d",
+      "size": 139288,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Moria_French.str": {
+      "sha256": "95243032a6a79fdaa75a4aeb9d14e916193cebfe31ddd9f435b7aa130188d77e",
+      "size": 142068,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Moria_German.str": {
+      "sha256": "7146cb200ac3bc6e6b49bacf288c63c55a14beadf47ad8f8665df84100f1c360",
+      "size": 144688,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Moria_Italian.str": {
+      "sha256": "7ec842cb39f423e3be9bcccb5c1c0b2fb53014c421864ab0a8b9840ada622ec0",
+      "size": 144016,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Moria_Spanish.str": {
+      "sha256": "68aeadb3a22ecb7000028ef204e9dfe016e4607c977ae49181fb060a0cbfba8f",
+      "size": 142736,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Moria_Dutch.str": {
+      "sha256": "1840a289214cc6114e21bdd4aae99cdc4d1a95c5bb21047250c0448b592f6ff7",
+      "size": 141548,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/PelennorFields_English.str": {
+      "sha256": "13fdef69663327493ed602893cc7768ff153f96f05e94a3ca3a326c46e5731ff",
+      "size": 128408,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/PelennorFields_French.str": {
+      "sha256": "fe6a78bfc02e22c20dd347aa558b2851df0877e7a7aedec310eb6c766d650351",
+      "size": 129268,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/PelennorFields_Portuguese.str": {
+      "sha256": "ecb93e9449044f550113276c67e45b0968342ff6b1d016ef4ab36bac3013d45d",
+      "size": 128872,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/PelennorFields_Spanish.str": {
+      "sha256": "51c7b32d7a4ff6d5f574ac8e6240cb53a15c9f2c9f41f6b233c67ee341dd93ca",
+      "size": 130156,
+      "records": 1301
+    },
+    "/Data/StringsPAL/PelennorFields_English.str": {
+      "sha256": "a8216b8ec76e24b7c2d4f4a8c979da6d5474385eb9b4e1bf673c1b10f199a9ca",
+      "size": 128408,
+      "records": 1301
+    },
+    "/Data/StringsPAL/PelennorFields_UKEnglish.str": {
+      "sha256": "a8216b8ec76e24b7c2d4f4a8c979da6d5474385eb9b4e1bf673c1b10f199a9ca",
+      "size": 128408,
+      "records": 1301
+    },
+    "/Data/StringsPAL/PelennorFields_French.str": {
+      "sha256": "fe6a78bfc02e22c20dd347aa558b2851df0877e7a7aedec310eb6c766d650351",
+      "size": 129268,
+      "records": 1301
+    },
+    "/Data/StringsPAL/PelennorFields_German.str": {
+      "sha256": "8f6f4a910a0080348c8f9c8d444f78297817ea264ad954e8b4cc0a11f539c72a",
+      "size": 131012,
+      "records": 1301
+    },
+    "/Data/StringsPAL/PelennorFields_Italian.str": {
+      "sha256": "38a895c0618f50334ff266b21ae8dd0b9cf14fa7fc9143e253135917b8134589",
+      "size": 131388,
+      "records": 1301
+    },
+    "/Data/StringsPAL/PelennorFields_Spanish.str": {
+      "sha256": "51c7b32d7a4ff6d5f574ac8e6240cb53a15c9f2c9f41f6b233c67ee341dd93ca",
+      "size": 130156,
+      "records": 1301
+    },
+    "/Data/StringsPAL/PelennorFields_Dutch.str": {
+      "sha256": "a40ece90465894f86564ca0beadc0a76ade388b835eca47cc3b7208726929d0d",
+      "size": 128628,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/ROHAN_AT_English.str": {
+      "sha256": "63ab658c6872b11e356317b8a74bc02a80dc840190ad8132079fca92877ca610",
+      "size": 167744,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/ROHAN_AT_French.str": {
+      "sha256": "b53a67a2e7faa9c6902c61b8b40c8549c2224af9c8953f3b728e958501ecd7f7",
+      "size": 174112,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/ROHAN_AT_Portuguese.str": {
+      "sha256": "662ddf7fc62cd33555a55e889dcbd39879414024596b974b84456b5361536f8f",
+      "size": 174132,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/ROHAN_AT_Spanish.str": {
+      "sha256": "0e14e4edf21803022e21e1ca9b610653403385c4c2d092b56eb645fc32b5029f",
+      "size": 176712,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_AT_English.str": {
+      "sha256": "347d069fa7e1c3eee6e096f70f7a23b1281f0b9433dec123dda0db65a544c8b0",
+      "size": 167736,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_AT_UKEnglish.str": {
+      "sha256": "347d069fa7e1c3eee6e096f70f7a23b1281f0b9433dec123dda0db65a544c8b0",
+      "size": 167736,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_AT_French.str": {
+      "sha256": "b53a67a2e7faa9c6902c61b8b40c8549c2224af9c8953f3b728e958501ecd7f7",
+      "size": 174112,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_AT_German.str": {
+      "sha256": "a08ec7e4987711ff5b57f9ef58a4a0358fa762a19e33327f55197617bc30f139",
+      "size": 179380,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_AT_Italian.str": {
+      "sha256": "1114a552807e441652fbc55e485f4e174f11bca08a9b8f46b16ad2de4a153d04",
+      "size": 180096,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_AT_Spanish.str": {
+      "sha256": "0e14e4edf21803022e21e1ca9b610653403385c4c2d092b56eb645fc32b5029f",
+      "size": 176712,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_AT_Dutch.str": {
+      "sha256": "57d5517384d40d3732441d8f17dc740f08d589a3d1e2381c8c196e60395206b3",
+      "size": 174400,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/ROHAN_FANGORN_English.str": {
+      "sha256": "817f40c8ed25d1b9e6a45f61c1b915f9ca658e397ef068200b49d80508ec3c10",
+      "size": 137988,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/ROHAN_FANGORN_French.str": {
+      "sha256": "bd43459201de8b6f0ec6df2d0f173d9f9b44e825e3a7ae65cf6ccf9975e5f6b0",
+      "size": 141196,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/ROHAN_FANGORN_Portuguese.str": {
+      "sha256": "ca3040cccc4b21cd47f8a0e988974f83eb14cf089aaa144cbd9affe3479f4aa9",
+      "size": 141396,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/ROHAN_FANGORN_Spanish.str": {
+      "sha256": "ab93005cdb2a294a7ef05ef0e75cb46a32fb63ca005792d497e6570776e468e4",
+      "size": 142080,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_FANGORN_English.str": {
+      "sha256": "9b5b2df31d98a3a569d70795d0e600a39663e1729ed922c3af08232724e1cf16",
+      "size": 137992,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_FANGORN_UKEnglish.str": {
+      "sha256": "9b5b2df31d98a3a569d70795d0e600a39663e1729ed922c3af08232724e1cf16",
+      "size": 137992,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_FANGORN_French.str": {
+      "sha256": "66426896dfb7be41d501275a9b6073e98d7e411e60e75670b46ef1f887962077",
+      "size": 141192,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_FANGORN_German.str": {
+      "sha256": "d83e340ea346e51fafd1e156b8dac0e8d5ff8c4bae8f4b40dec1e5d24d2f5ecb",
+      "size": 142928,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_FANGORN_Italian.str": {
+      "sha256": "125ecea752a44e89cf0abf48f75cc3a34bf924dbef36c9b77971dfe1e6e6aab5",
+      "size": 145012,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_FANGORN_Spanish.str": {
+      "sha256": "22d341ca8eba5ef32fb14e270a6d08774cd415a8bba74f1d037fc3a20d948e08",
+      "size": 142084,
+      "records": 1301
+    },
+    "/Data/StringsPAL/ROHAN_FANGORN_Dutch.str": {
+      "sha256": "232fe22cfe3fbbf03b72ca5935772358bfbb43f0675e0931d967763ab71ed0bf",
+      "size": 140828,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Rivendell_English.str": {
+      "sha256": "b57c3d7d14dff3139271cb75c455b00a3d12c22111e654acce16e55f9bc93cae",
+      "size": 178308,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Rivendell_French.str": {
+      "sha256": "960d9501bc1daf9c23f64bef2e3d1ec28385a011952a2ad5b96f7928c2a7ebec",
+      "size": 178768,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Rivendell_Portuguese.str": {
+      "sha256": "c6064b830af4d49a8fbf0a7aae489fdda4ae14219ae2eb93aa6ad6ac47d63d4f",
+      "size": 179300,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Rivendell_Spanish.str": {
+      "sha256": "6e99b1f7039d58489147e72763dc23d7e5c9ed1575e17ca51f5c852fa97cf247",
+      "size": 180884,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Rivendell_English.str": {
+      "sha256": "d451c7b4c326c3f68ff859e6682ae7855017431d47c909d9db062e7f21fee15a",
+      "size": 178332,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Rivendell_UKEnglish.str": {
+      "sha256": "d451c7b4c326c3f68ff859e6682ae7855017431d47c909d9db062e7f21fee15a",
+      "size": 178332,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Rivendell_French.str": {
+      "sha256": "81538ecdf57cf029fc5c948fbff40f8a75c237c21cfe55cab7e165e50899058c",
+      "size": 178752,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Rivendell_German.str": {
+      "sha256": "e127d3e3a47e2ee5761c8c7f40b38df548b3439736a60ee812477174b7204886",
+      "size": 184248,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Rivendell_Italian.str": {
+      "sha256": "09ee8083c697c83f9af7f1d737d906d8490a9e0303fb8466d57b21ed9bc85a42",
+      "size": 184720,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Rivendell_Spanish.str": {
+      "sha256": "68f7437006ddf5948b7b6570475111cd3873b33112d370dd87e30ef29dcaa3a5",
+      "size": 180900,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Rivendell_Dutch.str": {
+      "sha256": "da815f04d2e353c0c1ec0eea44ef6fa2f8ab8f63ad9b1f0af44f0d23486fd9c1",
+      "size": 179844,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Shire_A_English.str": {
+      "sha256": "d2d48b9b033cc2069707333e99758f1e83ed54d4a1a33b1f68984dd4dd289995",
+      "size": 218412,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Shire_A_French.str": {
+      "sha256": "0915ddc1623180ad90de5d74c0cc45a546f3dab0d1852ac84ddec7244f1134a6",
+      "size": 220088,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Shire_A_Portuguese.str": {
+      "sha256": "6d69a83102c6621b0cf429bbb1f67484d099511cdc5f6e51ae577bb1e21e62bc",
+      "size": 223388,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Shire_A_Spanish.str": {
+      "sha256": "76a59a4cbc488eea9741d3b1842a8fcacef83f1e46cc74911f27112a8f0035ab",
+      "size": 223920,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_A_English.str": {
+      "sha256": "e2c8b5fd8ec83c7388b8f88ff8d37243295124e63ee19200a141ec4e0e29e4ea",
+      "size": 218424,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_A_UKEnglish.str": {
+      "sha256": "e2c8b5fd8ec83c7388b8f88ff8d37243295124e63ee19200a141ec4e0e29e4ea",
+      "size": 218424,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_A_French.str": {
+      "sha256": "debf0d6bc630e097fa7ade0e2784db07cac0da172288dfd9ddd85b15e04a6cbe",
+      "size": 219964,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_A_German.str": {
+      "sha256": "ddd57904423441eda559b930e86994d8cab9efa8c8920d10f637a09762e86681",
+      "size": 231180,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_A_Italian.str": {
+      "sha256": "8ca7bad6a3c722fd05d5444d2243b7247bd94ee2953f4c01aa60ebc7e0ee028a",
+      "size": 229720,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_A_Spanish.str": {
+      "sha256": "aaddbb3a030316f5b91c458625bfd2f154719591a4dbbeba3d59aecc0361976f",
+      "size": 223984,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_A_Dutch.str": {
+      "sha256": "737834d518e038eb7275cb074efa2bc44454bdb1c8762acd933c60d6f6344acc",
+      "size": 220856,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Shire_B_English.str": {
+      "sha256": "f71a4e5709df4964fe3304f3e64dfbc84d9609d5d0ec55ecc753c289d149335d",
+      "size": 214552,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Shire_B_French.str": {
+      "sha256": "c3a794946b12628c3eb6886afad66026fa8f73fcbda7df239c5fbcd74e83f133",
+      "size": 217376,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Shire_B_Portuguese.str": {
+      "sha256": "0a49a063d0b3a7b73c8bc2389c74c94726ea7a5edcfa719a584dc251083416d1",
+      "size": 221140,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Shire_B_Spanish.str": {
+      "sha256": "b9f57801186553ce7e67358d97c6a295e95ac957b18c8ec482e6efa69fd9a350",
+      "size": 221632,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_B_English.str": {
+      "sha256": "ce336a6c8fcd52f58f25ed6675b6bfb64e94ce1cf136c9ea5d60d8e8e2233427",
+      "size": 214552,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_B_UKEnglish.str": {
+      "sha256": "ce336a6c8fcd52f58f25ed6675b6bfb64e94ce1cf136c9ea5d60d8e8e2233427",
+      "size": 214552,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_B_French.str": {
+      "sha256": "05f37242f7cea7623cabe8c11b0d170134333801726bebef03f8c2d5ed95e9bb",
+      "size": 217284,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_B_German.str": {
+      "sha256": "d302e6fcebf9635875286feef422de6eb64908c1438c2703cc6d9f27ac817a29",
+      "size": 227620,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_B_Italian.str": {
+      "sha256": "1fac2f9562682c21065a16c03bf22e453dd262cc0e48e685213eaf7b1cb30313",
+      "size": 226492,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_B_Spanish.str": {
+      "sha256": "2f7e3d3e6f4c0232aace9018608db17d5a4ae41eedb2ae87cf455c562abb9a1b",
+      "size": 221684,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_B_Dutch.str": {
+      "sha256": "cb25462c45eb3579cc0e337c7d9faccfcbe78a44303a1c5e62e6fa3650f3c684",
+      "size": 217460,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Shire_C_English.str": {
+      "sha256": "20d65d6b4ca82601df7542fdec24af9a4e77233d637b7cedf08592c0cc386f0d",
+      "size": 225716,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Shire_C_French.str": {
+      "sha256": "9ac19e7197311ea21bd00f9d595a2b64b61cb00a88e5aa8f54d3aa60e9ecec13",
+      "size": 228444,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Shire_C_Portuguese.str": {
+      "sha256": "9a63a06be3dcbe66a400742bb4efd86a7d6f48aa925cd66eb4d391879ae2c940",
+      "size": 232556,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Shire_C_Spanish.str": {
+      "sha256": "c74e347edc37acbf46cb2994ecf4129d2865af4c10ea155b7382a5137c2cbf29",
+      "size": 233688,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_C_English.str": {
+      "sha256": "e0e240bb4047a856d04e72faf08a8e8d3908e6013f6e913641a12d32df152dec",
+      "size": 225716,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_C_UKEnglish.str": {
+      "sha256": "e0e240bb4047a856d04e72faf08a8e8d3908e6013f6e913641a12d32df152dec",
+      "size": 225716,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_C_French.str": {
+      "sha256": "d5e2009e4c620d50529fd59a2e40510fdbdfd25d41fd08e9721d8a907a45eb5f",
+      "size": 228360,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_C_German.str": {
+      "sha256": "ceb896104c74c15e83fa535381e1bda562273e2c3db2aad2e00e35dd57e1d6c1",
+      "size": 240276,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_C_Italian.str": {
+      "sha256": "9dcef1de621150f9b8dcbb1c75a0ded4f1a51a9a80edfaae4029e3c90bb14af3",
+      "size": 238052,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_C_Spanish.str": {
+      "sha256": "d4230a250cd3c5e3ed944abaed823df27080d6f8dfbef1ba7c14a3db5c63fe57",
+      "size": 233728,
+      "records": 1301
+    },
+    "/Data/StringsPAL/Shire_C_Dutch.str": {
+      "sha256": "25899d9944e07e47ee487c3f725a0d334fa94c0da6e6cc71a1d59de8763bbc67",
+      "size": 228788,
+      "records": 1301
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGatePrologue_Leadin_subtitles_English.str": {
+      "sha256": "902addbe68ed6913f278bd47837fbae5e14c0f8f19a0f6378d5981ef224b6d0f",
+      "size": 4332,
+      "records": 30
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGatePrologue_Leadin_subtitles_French.str": {
+      "sha256": "8b740a7c2e90c37b5f6f98909060679b645e98c78e614a4a5725cc6ef6ac9d7c",
+      "size": 4616,
+      "records": 30
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGatePrologue_Leadin_subtitles_Portuguese.str": {
+      "sha256": "98152d7c38860bbef5c20731a96efc4872cc08282b378e18c4b02d1cdb547f08",
+      "size": 4508,
+      "records": 30
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGatePrologue_Leadin_subtitles_Spanish.str": {
+      "sha256": "6830d76898b931d687183e4a27526e9763172a9aa5a850384939c78f6068f086",
+      "size": 4580,
+      "records": 30
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadin_subtitles_English.str": {
+      "sha256": "902addbe68ed6913f278bd47837fbae5e14c0f8f19a0f6378d5981ef224b6d0f",
+      "size": 4332,
+      "records": 30
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadin_subtitles_UKEnglish.str": {
+      "sha256": "902addbe68ed6913f278bd47837fbae5e14c0f8f19a0f6378d5981ef224b6d0f",
+      "size": 4332,
+      "records": 30
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadin_subtitles_French.str": {
+      "sha256": "8b740a7c2e90c37b5f6f98909060679b645e98c78e614a4a5725cc6ef6ac9d7c",
+      "size": 4616,
+      "records": 30
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadin_subtitles_German.str": {
+      "sha256": "746ad3328510aeaac2b1e6430486a2ae5ec26e8e73fa691f91402a094a55d263",
+      "size": 4512,
+      "records": 30
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadin_subtitles_Italian.str": {
+      "sha256": "784f025663ef3238519162f264bfd2329f67511acba3bcb70f85d8b231559880",
+      "size": 4688,
+      "records": 30
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadin_subtitles_Spanish.str": {
+      "sha256": "6830d76898b931d687183e4a27526e9763172a9aa5a850384939c78f6068f086",
+      "size": 4580,
+      "records": 30
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadin_subtitles_Dutch.str": {
+      "sha256": "97adc5e0ca0504d609ae1f6c9669f690fd7c93c421b8a5696a3489e082ce5e1f",
+      "size": 4412,
+      "records": 30
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGatePrologue_Leadout_subtitles_English.str": {
+      "sha256": "2f03a04f03d4f2b77dfb6fb8e1667c8cc56588caece0e28600305f70b0e5681b",
+      "size": 1792,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGatePrologue_Leadout_subtitles_French.str": {
+      "sha256": "bf3e8047f21ac23cc195ede496b7f5e5d2cd8edf1a7133f69c228656b967bce2",
+      "size": 1812,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGatePrologue_Leadout_subtitles_Portuguese.str": {
+      "sha256": "3f0b46e2e9f642c1779ef3ca425db957ff9ba737c2eed3f142755f420c5c098d",
+      "size": 1772,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGatePrologue_Leadout_subtitles_Spanish.str": {
+      "sha256": "cd468d09f9a9a9ae4207fc29a4319dc0d299e51e6ee644275a4ecfb64441302a",
+      "size": 1768,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadout_subtitles_English.str": {
+      "sha256": "2f03a04f03d4f2b77dfb6fb8e1667c8cc56588caece0e28600305f70b0e5681b",
+      "size": 1792,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadout_subtitles_UKEnglish.str": {
+      "sha256": "2f03a04f03d4f2b77dfb6fb8e1667c8cc56588caece0e28600305f70b0e5681b",
+      "size": 1792,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadout_subtitles_French.str": {
+      "sha256": "bf3e8047f21ac23cc195ede496b7f5e5d2cd8edf1a7133f69c228656b967bce2",
+      "size": 1812,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadout_subtitles_German.str": {
+      "sha256": "270a6f7ec8f690350c7d0cdeb8d76ea1d97c3dbce734e0ec45eaf234e97c9658",
+      "size": 1872,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadout_subtitles_Italian.str": {
+      "sha256": "458a180b5d765ff0efadd0e446d1a8e779d02cca6039d35b647bb6431c4a77b6",
+      "size": 1844,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadout_subtitles_Spanish.str": {
+      "sha256": "cd468d09f9a9a9ae4207fc29a4319dc0d299e51e6ee644275a4ecfb64441302a",
+      "size": 1768,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGatePrologue_Leadout_subtitles_Dutch.str": {
+      "sha256": "594f6c894ab3f1343f8e05e9800e255e1745d5f3c66471094af124dbf509292b",
+      "size": 1792,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGate_Conclusion_subtitles_English.str": {
+      "sha256": "91967ec50b5fd88a3f606bb42a5d9d92c286b64b7ade13bcc3595d9241935749",
+      "size": 2424,
+      "records": 20
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGate_Conclusion_subtitles_French.str": {
+      "sha256": "30f2a46f3645f4fee2f4ecbd8a81266c58bd95572fcc11ade4855052ab337235",
+      "size": 2408,
+      "records": 20
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGate_Conclusion_subtitles_Portuguese.str": {
+      "sha256": "0c632b2c635ca45a2bb92626b04e6d72fc5abf49466d5c42734a4a440ecb4a5e",
+      "size": 2372,
+      "records": 20
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGate_Conclusion_subtitles_Spanish.str": {
+      "sha256": "f7928257218f56c9da165f485b60fbed32ae8a3bbfe0d43586fdc6fb2b0cc836",
+      "size": 2444,
+      "records": 20
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Conclusion_subtitles_English.str": {
+      "sha256": "91967ec50b5fd88a3f606bb42a5d9d92c286b64b7ade13bcc3595d9241935749",
+      "size": 2424,
+      "records": 20
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Conclusion_subtitles_UKEnglish.str": {
+      "sha256": "91967ec50b5fd88a3f606bb42a5d9d92c286b64b7ade13bcc3595d9241935749",
+      "size": 2424,
+      "records": 20
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Conclusion_subtitles_French.str": {
+      "sha256": "30f2a46f3645f4fee2f4ecbd8a81266c58bd95572fcc11ade4855052ab337235",
+      "size": 2408,
+      "records": 20
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Conclusion_subtitles_German.str": {
+      "sha256": "8fae831057cf1fc7cfd71e2fa0db20323cbf9b1a7efafeada11ba3352fc78fa8",
+      "size": 2576,
+      "records": 20
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Conclusion_subtitles_Italian.str": {
+      "sha256": "a1babcdb9e9676424dfb0317a471e4686e4feca9c23bde1f371485b7287fb549",
+      "size": 2444,
+      "records": 20
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Conclusion_subtitles_Spanish.str": {
+      "sha256": "f7928257218f56c9da165f485b60fbed32ae8a3bbfe0d43586fdc6fb2b0cc836",
+      "size": 2444,
+      "records": 20
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Conclusion_subtitles_Dutch.str": {
+      "sha256": "c3a4ed9c94e384cd014d733cf0142aa1de91530e1f0e55077195fe423919ed68",
+      "size": 2448,
+      "records": 20
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGate_Leadin_subtitles_English.str": {
+      "sha256": "6dcad453ce34062740d147447ab680fcd80e7bbe53f88de2eecd66fd13024b6e",
+      "size": 3364,
+      "records": 25
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGate_Leadin_subtitles_French.str": {
+      "sha256": "389c8ab074dbcdbeb39019b63ea957195d009877b66062d267403565b0df005b",
+      "size": 3348,
+      "records": 25
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGate_Leadin_subtitles_Portuguese.str": {
+      "sha256": "b634fecf8ba28b8e3fd49af0343909f26e53d01ee2a4c166803f1ab5fe6eba89",
+      "size": 3412,
+      "records": 25
+    },
+    "/Data/StringsNTSC/Shire_FMV_BlackGate_Leadin_subtitles_Spanish.str": {
+      "sha256": "7c46dcddf7f953487e70548df71c73d0304d3615ba4bb412e911699fbaba1481",
+      "size": 3400,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Leadin_subtitles_English.str": {
+      "sha256": "6dcad453ce34062740d147447ab680fcd80e7bbe53f88de2eecd66fd13024b6e",
+      "size": 3364,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Leadin_subtitles_UKEnglish.str": {
+      "sha256": "6dcad453ce34062740d147447ab680fcd80e7bbe53f88de2eecd66fd13024b6e",
+      "size": 3364,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Leadin_subtitles_French.str": {
+      "sha256": "389c8ab074dbcdbeb39019b63ea957195d009877b66062d267403565b0df005b",
+      "size": 3348,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Leadin_subtitles_German.str": {
+      "sha256": "bb25c2e200df02f03869a0ab65d8f7f68b8a2c3c5b1c747a7943831e55259b28",
+      "size": 3528,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Leadin_subtitles_Italian.str": {
+      "sha256": "f6dbb92b2d7b923c27f24343379d8450f8b99f5d0209468997842ca260272e92",
+      "size": 3456,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Leadin_subtitles_Spanish.str": {
+      "sha256": "7c46dcddf7f953487e70548df71c73d0304d3615ba4bb412e911699fbaba1481",
+      "size": 3400,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_BlackGate_Leadin_subtitles_Dutch.str": {
+      "sha256": "e0e37672924e205b1da8009147856c28e3ee9a4116e23c9664a9717374468fc8",
+      "size": 3364,
+      "records": 25
+    },
+    "/Data/StringsNTSC/Shire_FMV_Fangorn_Conclusion_subtitles_English.str": {
+      "sha256": "7a8ff7649c83ba7aac8529c7dda8bf3722ed51bca2f33294428593d895aba3bd",
+      "size": 1372,
+      "records": 11
+    },
+    "/Data/StringsNTSC/Shire_FMV_Fangorn_Conclusion_subtitles_French.str": {
+      "sha256": "c7f8256c84ccd92ec36d71cd4d3dcb6c15307e876b520b835ef86b34b65c7dcd",
+      "size": 1264,
+      "records": 11
+    },
+    "/Data/StringsNTSC/Shire_FMV_Fangorn_Conclusion_subtitles_Portuguese.str": {
+      "sha256": "7a33a41be3d2b61b7595945cd82f3eaba8dc682bf5abceac412612fc009a139c",
+      "size": 1364,
+      "records": 11
+    },
+    "/Data/StringsNTSC/Shire_FMV_Fangorn_Conclusion_subtitles_Spanish.str": {
+      "sha256": "215a7fda84f071fab1734a104026fb2e3fec4bf718f6f15e7de1d4bea4b9c41b",
+      "size": 1384,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Conclusion_subtitles_English.str": {
+      "sha256": "7a8ff7649c83ba7aac8529c7dda8bf3722ed51bca2f33294428593d895aba3bd",
+      "size": 1372,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Conclusion_subtitles_UKEnglish.str": {
+      "sha256": "7a8ff7649c83ba7aac8529c7dda8bf3722ed51bca2f33294428593d895aba3bd",
+      "size": 1372,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Conclusion_subtitles_French.str": {
+      "sha256": "c7f8256c84ccd92ec36d71cd4d3dcb6c15307e876b520b835ef86b34b65c7dcd",
+      "size": 1264,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Conclusion_subtitles_German.str": {
+      "sha256": "03e2bde423aa489d04d316afd68bd5e639d77d44100fee0cbd4d3a18c5662821",
+      "size": 1460,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Conclusion_subtitles_Italian.str": {
+      "sha256": "b3297d6cdab11fd70813f1458bb38f951f609cd2a5be0c8ed919f4cd762933bf",
+      "size": 1412,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Conclusion_subtitles_Spanish.str": {
+      "sha256": "215a7fda84f071fab1734a104026fb2e3fec4bf718f6f15e7de1d4bea4b9c41b",
+      "size": 1384,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Conclusion_subtitles_Dutch.str": {
+      "sha256": "a33cf4ae789b917c902eec0e1eec5db9724a4038d229b087bbe2ff4c76a99892",
+      "size": 1324,
+      "records": 11
+    },
+    "/Data/StringsNTSC/Shire_FMV_Fangorn_Leadin_subtitles_English.str": {
+      "sha256": "8b78044be1d01f2e3f262779a7e10a6c173ae2853b5ff7735db965938992c146",
+      "size": 3232,
+      "records": 25
+    },
+    "/Data/StringsNTSC/Shire_FMV_Fangorn_Leadin_subtitles_French.str": {
+      "sha256": "e15dffe7a83945c991a12a780f16039fb9b55559b02ed593c3ec3d02913ea204",
+      "size": 3288,
+      "records": 25
+    },
+    "/Data/StringsNTSC/Shire_FMV_Fangorn_Leadin_subtitles_Portuguese.str": {
+      "sha256": "5fca458e9854f82857b6c0e091db04ebad7c5658934dfced93bd34e731e0b8b0",
+      "size": 3224,
+      "records": 25
+    },
+    "/Data/StringsNTSC/Shire_FMV_Fangorn_Leadin_subtitles_Spanish.str": {
+      "sha256": "cc650b2a384c0ad0074548afc51f8f073d8e68ec379a6c9844fd3cdbd943c7d4",
+      "size": 3320,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Leadin_subtitles_English.str": {
+      "sha256": "8b78044be1d01f2e3f262779a7e10a6c173ae2853b5ff7735db965938992c146",
+      "size": 3232,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Leadin_subtitles_UKEnglish.str": {
+      "sha256": "8b78044be1d01f2e3f262779a7e10a6c173ae2853b5ff7735db965938992c146",
+      "size": 3232,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Leadin_subtitles_French.str": {
+      "sha256": "e15dffe7a83945c991a12a780f16039fb9b55559b02ed593c3ec3d02913ea204",
+      "size": 3288,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Leadin_subtitles_German.str": {
+      "sha256": "258693c5ac282fb31fdbdb9f22f2d55b961f763a2fa9258932964010cc521772",
+      "size": 3500,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Leadin_subtitles_Italian.str": {
+      "sha256": "45f380dc145207f02d9cb19aa779af66dd985350cf802a582e5e5b4e75328cc1",
+      "size": 3332,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Leadin_subtitles_Spanish.str": {
+      "sha256": "cc650b2a384c0ad0074548afc51f8f073d8e68ec379a6c9844fd3cdbd943c7d4",
+      "size": 3320,
+      "records": 25
+    },
+    "/Data/StringsPAL/Shire_FMV_Fangorn_Leadin_subtitles_Dutch.str": {
+      "sha256": "4bf591eb4b91a6e869f04840ec18b6a9e0979d3f55017d345678dbe16b9a1761",
+      "size": 3204,
+      "records": 25
+    },
+    "/Data/StringsNTSC/Shire_FMV_HelmsDeep_Conclusion_subtitles_English.str": {
+      "sha256": "2e833249f5813a63b78479bb2ada7ab043707ce93e1f60d6e8b4d9e2274d794a",
+      "size": 2636,
+      "records": 21
+    },
+    "/Data/StringsNTSC/Shire_FMV_HelmsDeep_Conclusion_subtitles_French.str": {
+      "sha256": "f49e43efcd1ebeb37fd5cf9c9854307760f57725188da020535443b104112402",
+      "size": 2668,
+      "records": 21
+    },
+    "/Data/StringsNTSC/Shire_FMV_HelmsDeep_Conclusion_subtitles_Portuguese.str": {
+      "sha256": "8a4da9afb78a9c6581387fc3f90fe737c047e14faf9ac7523e02fc6fa7270a5a",
+      "size": 2768,
+      "records": 21
+    },
+    "/Data/StringsNTSC/Shire_FMV_HelmsDeep_Conclusion_subtitles_Spanish.str": {
+      "sha256": "04565e69a90ff1cc2f2f874b7d1907213861ddd09b0daa5503bf87e0edffd141",
+      "size": 2808,
+      "records": 21
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Conclusion_subtitles_English.str": {
+      "sha256": "2e833249f5813a63b78479bb2ada7ab043707ce93e1f60d6e8b4d9e2274d794a",
+      "size": 2636,
+      "records": 21
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Conclusion_subtitles_UKEnglish.str": {
+      "sha256": "2e833249f5813a63b78479bb2ada7ab043707ce93e1f60d6e8b4d9e2274d794a",
+      "size": 2636,
+      "records": 21
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Conclusion_subtitles_French.str": {
+      "sha256": "f49e43efcd1ebeb37fd5cf9c9854307760f57725188da020535443b104112402",
+      "size": 2668,
+      "records": 21
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Conclusion_subtitles_German.str": {
+      "sha256": "8d2b6bc9511350cba404fd607a1152a0f0d430a8e592f0db467a522eb6965cb4",
+      "size": 2896,
+      "records": 21
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Conclusion_subtitles_Italian.str": {
+      "sha256": "b206a1a76aad693226a6e1dc01f686d3a88b3838c5b4f8d5993247cd184726b8",
+      "size": 2732,
+      "records": 21
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Conclusion_subtitles_Spanish.str": {
+      "sha256": "04565e69a90ff1cc2f2f874b7d1907213861ddd09b0daa5503bf87e0edffd141",
+      "size": 2808,
+      "records": 21
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Conclusion_subtitles_Dutch.str": {
+      "sha256": "c1ab58227201272f192715c7863defde6c83dab0a5dda1f108388ceb52b6e8d9",
+      "size": 2672,
+      "records": 21
+    },
+    "/Data/StringsNTSC/Shire_FMV_HelmsDeep_Leadin_subtitles_English.str": {
+      "sha256": "3d1709e7e30a5449c462d62c96df9bf5dc65f123f3b10cc22f74728b742ac740",
+      "size": 1336,
+      "records": 11
+    },
+    "/Data/StringsNTSC/Shire_FMV_HelmsDeep_Leadin_subtitles_French.str": {
+      "sha256": "899e19d60c73fc8fcf070f66a5b6bd4a2b6793607af6e47176c931f39149888b",
+      "size": 1336,
+      "records": 11
+    },
+    "/Data/StringsNTSC/Shire_FMV_HelmsDeep_Leadin_subtitles_Portuguese.str": {
+      "sha256": "364c24ad5fa85052a7d827f003da61d847ca2ee85ddf9b6dfd4c998ade351e43",
+      "size": 1340,
+      "records": 11
+    },
+    "/Data/StringsNTSC/Shire_FMV_HelmsDeep_Leadin_subtitles_Spanish.str": {
+      "sha256": "187968011e04fbaccb85bac551acbe20b4efb14c8b2aed900bece17eaf506bab",
+      "size": 1356,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Leadin_subtitles_English.str": {
+      "sha256": "3d1709e7e30a5449c462d62c96df9bf5dc65f123f3b10cc22f74728b742ac740",
+      "size": 1336,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Leadin_subtitles_UKEnglish.str": {
+      "sha256": "3d1709e7e30a5449c462d62c96df9bf5dc65f123f3b10cc22f74728b742ac740",
+      "size": 1336,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Leadin_subtitles_French.str": {
+      "sha256": "899e19d60c73fc8fcf070f66a5b6bd4a2b6793607af6e47176c931f39149888b",
+      "size": 1336,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Leadin_subtitles_German.str": {
+      "sha256": "c26a7ce2529a415eb7ddd6371c60a1214e10c71994ceb56c880784dbcac82de3",
+      "size": 1364,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Leadin_subtitles_Italian.str": {
+      "sha256": "9a17f71150227ac00863e530182b6b925f937de503674c672805c2eb8c5d503b",
+      "size": 1388,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Leadin_subtitles_Spanish.str": {
+      "sha256": "187968011e04fbaccb85bac551acbe20b4efb14c8b2aed900bece17eaf506bab",
+      "size": 1356,
+      "records": 11
+    },
+    "/Data/StringsPAL/Shire_FMV_HelmsDeep_Leadin_subtitles_Dutch.str": {
+      "sha256": "132e977f437a8755a87a030c9d80d01b2ec8510906958a93deaffb37eb64a439",
+      "size": 1380,
+      "records": 11
+    },
+    "/Data/StringsNTSC/Shire_FMV_Moria_Conclusion_subtitles_English.str": {
+      "sha256": "d32420db0ff577b6589294855f241fe0d670fa35cd45063e754a73ad2464f8a5",
+      "size": 1664,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_Moria_Conclusion_subtitles_French.str": {
+      "sha256": "1b3399c6294d84d31910805b8608d2827eb6a61f0ed5e3e22b895403108f25f8",
+      "size": 1704,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_Moria_Conclusion_subtitles_Portuguese.str": {
+      "sha256": "6d45ab77eabb6e1ef9b0927d5a378d5e45dc085f80f6389272aac2a1ab8a6509",
+      "size": 1676,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_Moria_Conclusion_subtitles_Spanish.str": {
+      "sha256": "56b5bb5481f7936317338e4826a6acaddf3d7a6bd139d227e3c066b3dd748571",
+      "size": 1684,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Conclusion_subtitles_English.str": {
+      "sha256": "d32420db0ff577b6589294855f241fe0d670fa35cd45063e754a73ad2464f8a5",
+      "size": 1664,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Conclusion_subtitles_UKEnglish.str": {
+      "sha256": "d32420db0ff577b6589294855f241fe0d670fa35cd45063e754a73ad2464f8a5",
+      "size": 1664,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Conclusion_subtitles_French.str": {
+      "sha256": "1b3399c6294d84d31910805b8608d2827eb6a61f0ed5e3e22b895403108f25f8",
+      "size": 1704,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Conclusion_subtitles_German.str": {
+      "sha256": "ed8978275175a767e4e60d5daf7128d0b38ed0a536c8693755d1ea85e3bd04f1",
+      "size": 1712,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Conclusion_subtitles_Italian.str": {
+      "sha256": "68256988b9f9d9db94ed708515f3167a071a44380164cebc2e43bb84be75da19",
+      "size": 1660,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Conclusion_subtitles_Spanish.str": {
+      "sha256": "56b5bb5481f7936317338e4826a6acaddf3d7a6bd139d227e3c066b3dd748571",
+      "size": 1684,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Conclusion_subtitles_Dutch.str": {
+      "sha256": "2189e9a66fb0ac880bf7b1b915102e32691ff71f01a855d267a325e5996962c6",
+      "size": 1612,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_Moria_Leadin_subtitles_English.str": {
+      "sha256": "b71aedd8398330b0a4c5697e75f73d9171cf8cfd41a00fc14dd5c984920b393b",
+      "size": 1820,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_Moria_Leadin_subtitles_French.str": {
+      "sha256": "f183cba4c964fd2508b302c35bc88899683001a20d4895b6f1ce049d2fcf2672",
+      "size": 1848,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_Moria_Leadin_subtitles_Portuguese.str": {
+      "sha256": "13bb0b6a8ed397832792ad2d87c4f1d300048cff246f5510b35705a266e501ec",
+      "size": 1872,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_Moria_Leadin_subtitles_Spanish.str": {
+      "sha256": "4bc30f4daa70dd244c06da4eaefbb1476f64f396e66fed39bf7cbcba7889b307",
+      "size": 1868,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Leadin_subtitles_English.str": {
+      "sha256": "b71aedd8398330b0a4c5697e75f73d9171cf8cfd41a00fc14dd5c984920b393b",
+      "size": 1820,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Leadin_subtitles_UKEnglish.str": {
+      "sha256": "b71aedd8398330b0a4c5697e75f73d9171cf8cfd41a00fc14dd5c984920b393b",
+      "size": 1820,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Leadin_subtitles_French.str": {
+      "sha256": "f183cba4c964fd2508b302c35bc88899683001a20d4895b6f1ce049d2fcf2672",
+      "size": 1848,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Leadin_subtitles_German.str": {
+      "sha256": "394e392ae769e7b4eb5b13ffa7570d75c993aa7ea4b1f5222bd2cc1ab1f48f14",
+      "size": 1980,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Leadin_subtitles_Italian.str": {
+      "sha256": "c89d24e679cdd2eddd093a9e7bec4fa96fb4f36f36530ed53d57100dd6768b8f",
+      "size": 1896,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Leadin_subtitles_Spanish.str": {
+      "sha256": "4bc30f4daa70dd244c06da4eaefbb1476f64f396e66fed39bf7cbcba7889b307",
+      "size": 1868,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Moria_Leadin_subtitles_Dutch.str": {
+      "sha256": "0510231c2ad59f11355525d918deb9fc058b4bb3af06f0b6d93cce09517b468d",
+      "size": 1832,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_PelennorFields_Leadin_subtitles_English.str": {
+      "sha256": "5a2f339ad3177ef00ce15d588422d227775378047a705ab8140ffc1e83327def",
+      "size": 2584,
+      "records": 18
+    },
+    "/Data/StringsNTSC/Shire_FMV_PelennorFields_Leadin_subtitles_French.str": {
+      "sha256": "3c78542f1b8e60996d21c852ba57dc3f148573d5f63a8ea12a3a769dca6bf4e7",
+      "size": 2624,
+      "records": 18
+    },
+    "/Data/StringsNTSC/Shire_FMV_PelennorFields_Leadin_subtitles_Portuguese.str": {
+      "sha256": "dbde76f7419313b7c243db960e7da3fd12365ae0dac90ba0f7deb856e0eecb1e",
+      "size": 2708,
+      "records": 18
+    },
+    "/Data/StringsNTSC/Shire_FMV_PelennorFields_Leadin_subtitles_Spanish.str": {
+      "sha256": "362227f1d4b5d405f923f0fbfdec82a01b9c3662f9dcce074029dfdf410fb948",
+      "size": 2752,
+      "records": 18
+    },
+    "/Data/StringsPAL/Shire_FMV_PelennorFields_Leadin_subtitles_English.str": {
+      "sha256": "254d9149349cd353fbeb22b87caa396c8df870906407c578b62295b60a214ae9",
+      "size": 2584,
+      "records": 18
+    },
+    "/Data/StringsPAL/Shire_FMV_PelennorFields_Leadin_subtitles_UKEnglish.str": {
+      "sha256": "254d9149349cd353fbeb22b87caa396c8df870906407c578b62295b60a214ae9",
+      "size": 2584,
+      "records": 18
+    },
+    "/Data/StringsPAL/Shire_FMV_PelennorFields_Leadin_subtitles_French.str": {
+      "sha256": "3c78542f1b8e60996d21c852ba57dc3f148573d5f63a8ea12a3a769dca6bf4e7",
+      "size": 2624,
+      "records": 18
+    },
+    "/Data/StringsPAL/Shire_FMV_PelennorFields_Leadin_subtitles_German.str": {
+      "sha256": "78cfebfe62cf25735ac689d08d9be94e10c71b719dd9a0579348a26c7d87d282",
+      "size": 2776,
+      "records": 18
+    },
+    "/Data/StringsPAL/Shire_FMV_PelennorFields_Leadin_subtitles_Italian.str": {
+      "sha256": "c3351f72307c31fd80a172908be5acb9d831103dc97136b65965e1c13f1d2475",
+      "size": 2680,
+      "records": 18
+    },
+    "/Data/StringsPAL/Shire_FMV_PelennorFields_Leadin_subtitles_Spanish.str": {
+      "sha256": "362227f1d4b5d405f923f0fbfdec82a01b9c3662f9dcce074029dfdf410fb948",
+      "size": 2752,
+      "records": 18
+    },
+    "/Data/StringsPAL/Shire_FMV_PelennorFields_Leadin_subtitles_Dutch.str": {
+      "sha256": "c491939aee84636701eb71bfc50ce87ebde860837ba7f79e5df0285b95adf9e5",
+      "size": 2668,
+      "records": 18
+    },
+    "/Data/StringsNTSC/Shire_FMV_Rivendell_Conclusion_subtitles_English.str": {
+      "sha256": "777e7d8fba8551344af73bce26508c7b33c9ff7536bbeb102fc79a96dd43e5b2",
+      "size": 1900,
+      "records": 15
+    },
+    "/Data/StringsNTSC/Shire_FMV_Rivendell_Conclusion_subtitles_French.str": {
+      "sha256": "9ec0e048c1d59d327ed12949eec12720ef1cb29b18d73c14be623fb4d8008001",
+      "size": 1952,
+      "records": 15
+    },
+    "/Data/StringsNTSC/Shire_FMV_Rivendell_Conclusion_subtitles_Portuguese.str": {
+      "sha256": "714c2a7901dcd9b138344b07a5ccc878b962a02f04eb64cefe87972594914763",
+      "size": 1952,
+      "records": 15
+    },
+    "/Data/StringsNTSC/Shire_FMV_Rivendell_Conclusion_subtitles_Spanish.str": {
+      "sha256": "b013410bc01e29a86e39aa4603317926a495ad455a1ff28900428076f8e3ad9a",
+      "size": 2056,
+      "records": 15
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Conclusion_subtitles_English.str": {
+      "sha256": "777e7d8fba8551344af73bce26508c7b33c9ff7536bbeb102fc79a96dd43e5b2",
+      "size": 1900,
+      "records": 15
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Conclusion_subtitles_UKEnglish.str": {
+      "sha256": "777e7d8fba8551344af73bce26508c7b33c9ff7536bbeb102fc79a96dd43e5b2",
+      "size": 1900,
+      "records": 15
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Conclusion_subtitles_French.str": {
+      "sha256": "9ec0e048c1d59d327ed12949eec12720ef1cb29b18d73c14be623fb4d8008001",
+      "size": 1952,
+      "records": 15
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Conclusion_subtitles_German.str": {
+      "sha256": "f4a52b11dca4e9e0e53353c50c73490fb2beb3a8a392adc0637982dd3fb2dd60",
+      "size": 2028,
+      "records": 15
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Conclusion_subtitles_Italian.str": {
+      "sha256": "f913e179cba6c4359c9c2ef19eec5307cab88de107e89dd06054f67ad28850af",
+      "size": 2116,
+      "records": 15
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Conclusion_subtitles_Spanish.str": {
+      "sha256": "b013410bc01e29a86e39aa4603317926a495ad455a1ff28900428076f8e3ad9a",
+      "size": 2056,
+      "records": 15
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Conclusion_subtitles_Dutch.str": {
+      "sha256": "dc29f13bd460582c9f6e9f0d9b24e3e1bac81ae54baf10b8f38a5c19d7436fc1",
+      "size": 1920,
+      "records": 15
+    },
+    "/Data/StringsNTSC/Shire_FMV_Rivendell_Leadin_subtitles_English.str": {
+      "sha256": "fbd9e00e15005475710447cd5e56667242d1fcfd0503e6e243bb793c0012c5eb",
+      "size": 2156,
+      "records": 17
+    },
+    "/Data/StringsNTSC/Shire_FMV_Rivendell_Leadin_subtitles_French.str": {
+      "sha256": "8e63e548dd14fcb688a1d70f8f7338d8f7c64d2e40c78d4fda76b627a8d6eafc",
+      "size": 2120,
+      "records": 17
+    },
+    "/Data/StringsNTSC/Shire_FMV_Rivendell_Leadin_subtitles_Portuguese.str": {
+      "sha256": "3f34d648f965c71721e016bb4ebbc73d9dcff1d55ea00443fa807512b43d695e",
+      "size": 2136,
+      "records": 17
+    },
+    "/Data/StringsNTSC/Shire_FMV_Rivendell_Leadin_subtitles_Spanish.str": {
+      "sha256": "a083c5922f4f3ca9389f7fe8448ce64415a73e659ba0399134dc5398db705ed7",
+      "size": 2188,
+      "records": 17
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Leadin_subtitles_English.str": {
+      "sha256": "fbd9e00e15005475710447cd5e56667242d1fcfd0503e6e243bb793c0012c5eb",
+      "size": 2156,
+      "records": 17
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Leadin_subtitles_UKEnglish.str": {
+      "sha256": "fbd9e00e15005475710447cd5e56667242d1fcfd0503e6e243bb793c0012c5eb",
+      "size": 2156,
+      "records": 17
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Leadin_subtitles_French.str": {
+      "sha256": "8e63e548dd14fcb688a1d70f8f7338d8f7c64d2e40c78d4fda76b627a8d6eafc",
+      "size": 2120,
+      "records": 17
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Leadin_subtitles_German.str": {
+      "sha256": "502c69d7e91ad2e4139ae916d30e6dcda2c70a7a3846523b287c95af11d6ce9b",
+      "size": 2320,
+      "records": 17
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Leadin_subtitles_Italian.str": {
+      "sha256": "c7d3fe2acaa7e7cda5a68dd3130ea3754bac99dd1656061ae6378fb26589edfc",
+      "size": 2240,
+      "records": 17
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Leadin_subtitles_Spanish.str": {
+      "sha256": "a083c5922f4f3ca9389f7fe8448ce64415a73e659ba0399134dc5398db705ed7",
+      "size": 2188,
+      "records": 17
+    },
+    "/Data/StringsPAL/Shire_FMV_Rivendell_Leadin_subtitles_Dutch.str": {
+      "sha256": "82b059f554da2ed3aadcc4fd2ddd45ddac61925f46d0fb96ae0f47b73c00dde3",
+      "size": 2116,
+      "records": 17
+    },
+    "/Data/StringsNTSC/Shire_FMV_Rohan_Leadin_subtitles_English.str": {
+      "sha256": "bf41dc769dfa636ab66a2068e16f89a94430fae570bef987b3a46a2825708d0a",
+      "size": 1656,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_Rohan_Leadin_subtitles_French.str": {
+      "sha256": "013b9e5535b748378c9010f4948bdb68a16a234d3dccca2c0ee49b28ebc543a1",
+      "size": 1640,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_Rohan_Leadin_subtitles_Portuguese.str": {
+      "sha256": "5b1002a28f48438277b27b92a94add1abbdb6abd7099862d18aef2446ead9386",
+      "size": 1692,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_Rohan_Leadin_subtitles_Spanish.str": {
+      "sha256": "13ce221986f12f485042af7f0f2e80e6f8f54a062d6942b82a3a4f94ade66f3e",
+      "size": 1668,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Rohan_Leadin_subtitles_English.str": {
+      "sha256": "bf41dc769dfa636ab66a2068e16f89a94430fae570bef987b3a46a2825708d0a",
+      "size": 1656,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Rohan_Leadin_subtitles_UKEnglish.str": {
+      "sha256": "bf41dc769dfa636ab66a2068e16f89a94430fae570bef987b3a46a2825708d0a",
+      "size": 1656,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Rohan_Leadin_subtitles_French.str": {
+      "sha256": "013b9e5535b748378c9010f4948bdb68a16a234d3dccca2c0ee49b28ebc543a1",
+      "size": 1640,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Rohan_Leadin_subtitles_German.str": {
+      "sha256": "321bbec5466b66e2a831731ec1b865ed8341b0c3688b3c42d54ff8c4dd941b96",
+      "size": 1700,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Rohan_Leadin_subtitles_Italian.str": {
+      "sha256": "34ce2260c37a0e2e3b20246b58435d3eab68f01ae7579a89f2f839dfdcd75fc1",
+      "size": 1676,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Rohan_Leadin_subtitles_Spanish.str": {
+      "sha256": "13ce221986f12f485042af7f0f2e80e6f8f54a062d6942b82a3a4f94ade66f3e",
+      "size": 1668,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_Rohan_Leadin_subtitles_Dutch.str": {
+      "sha256": "4cace01bbfc9bc3e259cd91180cbf680a444d5c836008c5bf36c896a97d8c5e3",
+      "size": 1652,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_Shire_Conclusion_subtitles_English.str": {
+      "sha256": "8fcf34dd14dbe2a72dbc8ac508df003431d8e3b95f91696f6e80bb050bae5f0c",
+      "size": 4528,
+      "records": 36
+    },
+    "/Data/StringsNTSC/Shire_FMV_Shire_Conclusion_subtitles_French.str": {
+      "sha256": "b039996710ef0a6467154d06ae55342fd1e0ea8ef2925f34a9a0fbbc41375ee4",
+      "size": 4468,
+      "records": 36
+    },
+    "/Data/StringsNTSC/Shire_FMV_Shire_Conclusion_subtitles_Portuguese.str": {
+      "sha256": "480bda497e7753fe750381a23c3d0794547a85cdd5993c0c27c5f57138bb30c1",
+      "size": 4640,
+      "records": 36
+    },
+    "/Data/StringsNTSC/Shire_FMV_Shire_Conclusion_subtitles_Spanish.str": {
+      "sha256": "6478dcc434a7529b50f58780cff64f9ed7465057bb29081c48e1d17a015e5f34",
+      "size": 4608,
+      "records": 36
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Conclusion_subtitles_English.str": {
+      "sha256": "8fcf34dd14dbe2a72dbc8ac508df003431d8e3b95f91696f6e80bb050bae5f0c",
+      "size": 4528,
+      "records": 36
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Conclusion_subtitles_UKEnglish.str": {
+      "sha256": "8fcf34dd14dbe2a72dbc8ac508df003431d8e3b95f91696f6e80bb050bae5f0c",
+      "size": 4528,
+      "records": 36
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Conclusion_subtitles_French.str": {
+      "sha256": "b039996710ef0a6467154d06ae55342fd1e0ea8ef2925f34a9a0fbbc41375ee4",
+      "size": 4468,
+      "records": 36
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Conclusion_subtitles_German.str": {
+      "sha256": "d9a74cd07cca034e485a640e7397e9be229885980c2cf9dfb317d07070305429",
+      "size": 4880,
+      "records": 36
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Conclusion_subtitles_Italian.str": {
+      "sha256": "f30d49919f637986ddcda71a7f65fd0d2180ad2cc34d367e7c5fcf995403e4e4",
+      "size": 4536,
+      "records": 36
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Conclusion_subtitles_Spanish.str": {
+      "sha256": "6478dcc434a7529b50f58780cff64f9ed7465057bb29081c48e1d17a015e5f34",
+      "size": 4608,
+      "records": 36
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Conclusion_subtitles_Dutch.str": {
+      "sha256": "4950164a28c0d92a6bbcb35cb77dd9899ade0ebd5b5611c2e348aa95e4344e4b",
+      "size": 4536,
+      "records": 36
+    },
+    "/Data/StringsNTSC/Shire_FMV_Shire_Epilogue_subtitles_English.str": {
+      "sha256": "ab2975146f0c733c22077ba4d4c9c90d6e128c6fbb4fc4c08332d1d058c3152d",
+      "size": 4300,
+      "records": 38
+    },
+    "/Data/StringsNTSC/Shire_FMV_Shire_Epilogue_subtitles_French.str": {
+      "sha256": "8915f763b062dca9093e611a9eecb7eea5a5a167e079d0f5b01bbfc49c97b3d1",
+      "size": 4284,
+      "records": 38
+    },
+    "/Data/StringsNTSC/Shire_FMV_Shire_Epilogue_subtitles_Portuguese.str": {
+      "sha256": "194dc7c8434f7a0db957c2be3aea7ed0784a7d28b5083416d59479db385f8313",
+      "size": 4348,
+      "records": 38
+    },
+    "/Data/StringsNTSC/Shire_FMV_Shire_Epilogue_subtitles_Spanish.str": {
+      "sha256": "a0efd2bb24df50d06b9b32f3efd56029f01d562fff08cf686ecafc68d267b113",
+      "size": 4376,
+      "records": 38
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Epilogue_subtitles_English.str": {
+      "sha256": "ab2975146f0c733c22077ba4d4c9c90d6e128c6fbb4fc4c08332d1d058c3152d",
+      "size": 4300,
+      "records": 38
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Epilogue_subtitles_UKEnglish.str": {
+      "sha256": "ab2975146f0c733c22077ba4d4c9c90d6e128c6fbb4fc4c08332d1d058c3152d",
+      "size": 4300,
+      "records": 38
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Epilogue_subtitles_French.str": {
+      "sha256": "8915f763b062dca9093e611a9eecb7eea5a5a167e079d0f5b01bbfc49c97b3d1",
+      "size": 4284,
+      "records": 38
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Epilogue_subtitles_German.str": {
+      "sha256": "5b686116b99261604bb5fe60bb1dc60d8d617b90e1868cf3ba71f5fe4194826d",
+      "size": 4544,
+      "records": 38
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Epilogue_subtitles_Italian.str": {
+      "sha256": "9961ae3e43b1dda41ced8765b8fb4320fb709c9e0c896a0385b3f259644fa54d",
+      "size": 4352,
+      "records": 38
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Epilogue_subtitles_Spanish.str": {
+      "sha256": "a0efd2bb24df50d06b9b32f3efd56029f01d562fff08cf686ecafc68d267b113",
+      "size": 4376,
+      "records": 38
+    },
+    "/Data/StringsPAL/Shire_FMV_Shire_Epilogue_subtitles_Dutch.str": {
+      "sha256": "06a4932587dd34ef25a5f2acab11655365f79d2a1262ef4bc00d0a4b09f8a8b5",
+      "size": 4304,
+      "records": 38
+    },
+    "/Data/StringsNTSC/Shire_FMV_WeatherTop_Conclusion_subtitles_English.str": {
+      "sha256": "c43d773a16d9bf084f562dc3d1fff36b752d9e91fbc55b5b7fdfadea40ca1697",
+      "size": 1776,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_WeatherTop_Conclusion_subtitles_French.str": {
+      "sha256": "809ffe0ff2764b37480f2f66d7f5c6b232993a2882f4a717f8f54b95ca84a753",
+      "size": 1788,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_WeatherTop_Conclusion_subtitles_Portuguese.str": {
+      "sha256": "930bf2af4536495ea7063cc1f60615f8bc55d70c5808eda623d4e533d61b32f1",
+      "size": 1788,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_WeatherTop_Conclusion_subtitles_Spanish.str": {
+      "sha256": "2c0891b3ec25db2c8ce5b6ad4540fc99816f3ad6aeb935d8b0ef3d8dc748d6df",
+      "size": 1724,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_Conclusion_subtitles_English.str": {
+      "sha256": "c43d773a16d9bf084f562dc3d1fff36b752d9e91fbc55b5b7fdfadea40ca1697",
+      "size": 1776,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_Conclusion_subtitles_UKEnglish.str": {
+      "sha256": "c43d773a16d9bf084f562dc3d1fff36b752d9e91fbc55b5b7fdfadea40ca1697",
+      "size": 1776,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_Conclusion_subtitles_French.str": {
+      "sha256": "809ffe0ff2764b37480f2f66d7f5c6b232993a2882f4a717f8f54b95ca84a753",
+      "size": 1788,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_Conclusion_subtitles_German.str": {
+      "sha256": "7514820e020713a9e8f2e4ca6a342845d523138d6380fadb79ef55afb3a49e70",
+      "size": 1956,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_Conclusion_subtitles_Italian.str": {
+      "sha256": "53e2dcd07c4f42b71ebf0667f03730884a48efceda64b81e2b23487758b5daa1",
+      "size": 1864,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_Conclusion_subtitles_Spanish.str": {
+      "sha256": "2c0891b3ec25db2c8ce5b6ad4540fc99816f3ad6aeb935d8b0ef3d8dc748d6df",
+      "size": 1724,
+      "records": 16
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_Conclusion_subtitles_Dutch.str": {
+      "sha256": "691645c0bbef72e863a7ba824e72b6125f6cc7c581eae3affe100a4a1a480579",
+      "size": 1796,
+      "records": 16
+    },
+    "/Data/StringsNTSC/Shire_FMV_WeatherTop_LeadIn_subtitles_English.str": {
+      "sha256": "4215700f89bc2958eedfd75317f3a5a20e16c5bb32439357d8de0b175a4b9c93",
+      "size": 1860,
+      "records": 14
+    },
+    "/Data/StringsNTSC/Shire_FMV_WeatherTop_LeadIn_subtitles_French.str": {
+      "sha256": "e52685596eff3187328321d2533909b02f080f33a988088ac0355857292d133a",
+      "size": 1828,
+      "records": 14
+    },
+    "/Data/StringsNTSC/Shire_FMV_WeatherTop_LeadIn_subtitles_Portuguese.str": {
+      "sha256": "fdab67bd50a728b4efcce5de20680c982307dd9c549d12743ac38dec96801af9",
+      "size": 1860,
+      "records": 14
+    },
+    "/Data/StringsNTSC/Shire_FMV_WeatherTop_LeadIn_subtitles_Spanish.str": {
+      "sha256": "2ae257f5a72e747f47e2f63175f3dcb1c6db64b0a9f7bd783833aba53a0d3774",
+      "size": 1868,
+      "records": 14
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_LeadIn_subtitles_English.str": {
+      "sha256": "515ec5975392cc777d7203ac1083e7be01b073c08020f31bc077688bdac48720",
+      "size": 1864,
+      "records": 14
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_LeadIn_subtitles_UKEnglish.str": {
+      "sha256": "515ec5975392cc777d7203ac1083e7be01b073c08020f31bc077688bdac48720",
+      "size": 1864,
+      "records": 14
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_LeadIn_subtitles_French.str": {
+      "sha256": "e52685596eff3187328321d2533909b02f080f33a988088ac0355857292d133a",
+      "size": 1828,
+      "records": 14
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_LeadIn_subtitles_German.str": {
+      "sha256": "f71782e93b13fc4150e15b6186fefe27a9e8904761ee9eddd1478568d8cc0396",
+      "size": 1976,
+      "records": 14
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_LeadIn_subtitles_Italian.str": {
+      "sha256": "49ba995a1305f6de1a7de83aa289fe811162fe6238b093ea1c7a38e5af78618a",
+      "size": 1856,
+      "records": 14
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_LeadIn_subtitles_Spanish.str": {
+      "sha256": "2ae257f5a72e747f47e2f63175f3dcb1c6db64b0a9f7bd783833aba53a0d3774",
+      "size": 1868,
+      "records": 14
+    },
+    "/Data/StringsPAL/Shire_FMV_WeatherTop_LeadIn_subtitles_Dutch.str": {
+      "sha256": "f7bb78507f44eb2e4a33026caa8a1dfa2209532f76f5c45761ca6033ecf0d0d2",
+      "size": 1840,
+      "records": 14
+    }
+  }
+}

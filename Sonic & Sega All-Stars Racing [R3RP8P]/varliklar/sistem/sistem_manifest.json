@@ -1,0 +1,628 @@
+{
+  "HOME_RFNT": {
+    "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+    "baseline_sha256": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+    "old_mapped_glyphs": 108,
+    "png": "HOME_RFNT_calisma.png",
+    "size": [
+      119,
+      31
+    ],
+    "glyphs": [
+      {
+        "codepoint": 246,
+        "gid": 108,
+        "base_codepoint": 111,
+        "base_gid": 37,
+        "base_metric": [
+          1,
+          13,
+          16
+        ],
+        "base_mask_sha": "7fe48a55bdfb2eb760e68297a45819d0d855acadec21f00a2b46f648329d661e",
+        "target_metric": [
+          1,
+          13,
+          16
+        ],
+        "native_cell": [
+          13,
+          1,
+          129
+        ],
+        "sheet_xywh": [
+          0,
+          0,
+          29,
+          31
+        ],
+        "working_mask_sha": "f8ca6056925d60b647eb6787843e60667dfe1288c7cb742388200d9def734326"
+      },
+      {
+        "codepoint": 287,
+        "gid": 109,
+        "base_codepoint": 103,
+        "base_gid": 29,
+        "base_metric": [
+          1,
+          13,
+          15
+        ],
+        "base_mask_sha": "c90b90e46089af22e633ae0697c2718b3e3c74417552a4aeede5f272cd32a6de",
+        "target_metric": [
+          1,
+          13,
+          15
+        ],
+        "native_cell": [
+          13,
+          1,
+          161
+        ],
+        "sheet_xywh": [
+          30,
+          0,
+          29,
+          31
+        ],
+        "working_mask_sha": "515f8f96c491b9aea9ae83ddce8e13c3a04d032c6a18efdb1fe47af36573a695"
+      },
+      {
+        "codepoint": 305,
+        "gid": 110,
+        "base_codepoint": 105,
+        "base_gid": 31,
+        "base_metric": [
+          1,
+          7,
+          9
+        ],
+        "base_mask_sha": "3891f31c481c4c5d21f78025bf3abe0326910f27b68c927f94ba4bbbaa1ddf71",
+        "target_metric": [
+          1,
+          7,
+          9
+        ],
+        "native_cell": [
+          13,
+          1,
+          193
+        ],
+        "sheet_xywh": [
+          60,
+          0,
+          29,
+          31
+        ],
+        "working_mask_sha": "75935eba168eb9899cadacc8bc767853fbb7412e8ed89f0e6c017ece0fc01710"
+      },
+      {
+        "codepoint": 351,
+        "gid": 111,
+        "base_codepoint": 115,
+        "base_gid": 41,
+        "base_metric": [
+          2,
+          10,
+          13
+        ],
+        "base_mask_sha": "42dd9ee34cdd863a2ebf752ff1466f20f74bf936358abfdab7a9ec33fb0e1d0f",
+        "target_metric": [
+          2,
+          10,
+          13
+        ],
+        "native_cell": [
+          13,
+          1,
+          225
+        ],
+        "sheet_xywh": [
+          90,
+          0,
+          29,
+          31
+        ],
+        "working_mask_sha": "bf0124d5a86c0322ab1ff7b97b5482c3005d6ad83896c2403dd5cf12635b86f1"
+      }
+    ]
+  },
+  "HOME_LABELS": [
+    {
+      "member": "tx_btn_00.tpl",
+      "EN": "Close",
+      "TR": "Kapat",
+      "source_sha256": "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437",
+      "baseline_sha256": "c9e03af25097823995a8a3e2e73550e51785212786fd8f456f9a2ac3cda27f7a",
+      "native_header_sha256": "8e6cde3009fe38e530df3e1beea59414ce0087a2225d2a1beec90bbdb22a183a",
+      "native_data_offset": 64,
+      "png": "HOME_tx_btn_00.png",
+      "size": [
+        136,
+        40
+      ],
+      "source_bbox": [
+        20,
+        5,
+        118,
+        35
+      ],
+      "target_bbox": [
+        28,
+        4,
+        110,
+        36
+      ],
+      "working_mask_sha": "3ae206df186b5b055c6165aa4188b5bad845206839b51079131bb001de3127f2"
+    },
+    {
+      "member": "tx_btn_L_00.tpl",
+      "EN": "Wii Menu",
+      "TR": "Wii Menüsü",
+      "source_sha256": "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70",
+      "baseline_sha256": "95e001f8506b4e4785aaa58d86bfdd8a16daedf75b87467ccf7012fa953aa053",
+      "native_header_sha256": "a36b6aa915068b82cb742ceabe1b9fa8ecb277ba1a2fcda53b942f9d2605c0a1",
+      "native_data_offset": 64,
+      "png": "HOME_tx_btn_L_00.png",
+      "size": [
+        240,
+        64
+      ],
+      "source_bbox": [
+        61,
+        21,
+        178,
+        43
+      ],
+      "target_bbox": [
+        33,
+        20,
+        204,
+        44
+      ],
+      "working_mask_sha": "26fcd25f89bd48c23fd243cb8842a91156223ea8d15254da631864de75064ace"
+    },
+    {
+      "member": "tx_btn_L_11.tpl",
+      "EN": "Reset",
+      "TR": "Sıfırla",
+      "source_sha256": "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c",
+      "baseline_sha256": "7a27285b46702f491eb2afbccab5cd544cb69a61a31336008be8c803dd6600ef",
+      "native_header_sha256": "a36b6aa915068b82cb742ceabe1b9fa8ecb277ba1a2fcda53b942f9d2605c0a1",
+      "native_data_offset": 64,
+      "png": "HOME_tx_btn_L_11.png",
+      "size": [
+        240,
+        64
+      ],
+      "source_bbox": [
+        85,
+        21,
+        157,
+        43
+      ],
+      "target_bbox": [
+        82,
+        20,
+        158,
+        44
+      ],
+      "working_mask_sha": "e402a50150da796980d1daa6a0d8e268d79d5b99ea575d2d6b92e9f61dc50aae"
+    },
+    {
+      "member": "tx_cntrl_00.tpl",
+      "EN": "Wii Remote Settings",
+      "TR": "Wii Kumandası Ayarları",
+      "source_sha256": "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86",
+      "baseline_sha256": "36bc25ece9c38d720bf21852a901c839763a27a16267126c5f7cc88fa950bc13",
+      "native_header_sha256": "64399f4b5f2697bbf753cfa9ecf3d7ca80d12f7aaa1227578ca0702259a9609e",
+      "native_data_offset": 64,
+      "png": "HOME_tx_cntrl_00.png",
+      "size": [
+        424,
+        32
+      ],
+      "source_bbox": [
+        82,
+        4,
+        342,
+        31
+      ],
+      "target_bbox": [
+        65,
+        3,
+        357,
+        32
+      ],
+      "working_mask_sha": "3064da64fc052c0f2ed21096b89af7458f6b011d904a5a6e9fae4609a23a2fa1"
+    },
+    {
+      "member": "tx_cntrl_01.tpl",
+      "EN": "Close Wii Remote Settings",
+      "TR": "Wii Kumandası Ayarlarını Kapat",
+      "source_sha256": "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced",
+      "baseline_sha256": "c52bf8d2dc11610a0f5412068ed550d46889825fec9fc8520eb0a9d7114486f2",
+      "native_header_sha256": "64399f4b5f2697bbf753cfa9ecf3d7ca80d12f7aaa1227578ca0702259a9609e",
+      "native_data_offset": 64,
+      "png": "HOME_tx_cntrl_01.png",
+      "size": [
+        424,
+        32
+      ],
+      "source_bbox": [
+        42,
+        4,
+        382,
+        31
+      ],
+      "target_bbox": [
+        12,
+        3,
+        411,
+        32
+      ],
+      "working_mask_sha": "828cdd99089aef186b0255aa8920a6a820c3e928dbef88674ef7b1d8859954b4"
+    },
+    {
+      "member": "tx_msgBtn_00.tpl",
+      "EN": "Yes",
+      "TR": "Evet",
+      "source_sha256": "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d",
+      "baseline_sha256": "e95848e319b617df5b906904ea245d3442daa1991fbf14b262b939fdff0b73bb",
+      "native_header_sha256": "37817298ba83bad7ce67ddab4e106fb05b672217f3f88b3eb1fcb95fc9167ef5",
+      "native_data_offset": 64,
+      "png": "HOME_tx_msgBtn_00.png",
+      "size": [
+        200,
+        32
+      ],
+      "source_bbox": [
+        77,
+        5,
+        122,
+        27
+      ],
+      "target_bbox": [
+        71,
+        4,
+        130,
+        28
+      ],
+      "working_mask_sha": "84ffbfc02cfdb8d9d3a9bd185674b3d91e3b201b3ee4e7fd610141068a2506f7"
+    },
+    {
+      "member": "tx_msgBtn_01.tpl",
+      "EN": "No",
+      "TR": "Hayır",
+      "source_sha256": "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff",
+      "baseline_sha256": "f91a31a86f3c97d25528339f2df71d6b7bfe9dfcfb41cd4d0fd73c7b0a2ef578",
+      "native_header_sha256": "37817298ba83bad7ce67ddab4e106fb05b672217f3f88b3eb1fcb95fc9167ef5",
+      "native_data_offset": 64,
+      "png": "HOME_tx_msgBtn_01.png",
+      "size": [
+        200,
+        32
+      ],
+      "source_bbox": [
+        84,
+        5,
+        118,
+        27
+      ],
+      "target_bbox": [
+        72,
+        4,
+        129,
+        28
+      ],
+      "working_mask_sha": "c98029281d495122e622ec04361b22985a44bd613d44464d33796e8e5a7fd8cc"
+    },
+    {
+      "member": "tx_optnBtn_10.tpl",
+      "EN": "On",
+      "TR": "Açık",
+      "source_sha256": "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42",
+      "baseline_sha256": "e8b28d9507c1a54044c9a25bfbe9796b8de2f522bdc3c290ece956a3d3cda460",
+      "native_header_sha256": "813f67e7d37ca1b398edc4aa3f4cd4cb9b3bee26dd2a510b944a5470bac2356c",
+      "native_data_offset": 64,
+      "png": "HOME_tx_optnBtn_10.png",
+      "size": [
+        128,
+        64
+      ],
+      "source_bbox": [
+        47,
+        21,
+        81,
+        43
+      ],
+      "target_bbox": [
+        40,
+        20,
+        88,
+        44
+      ],
+      "working_mask_sha": "a2673270b861492b288d75e1a385a4daac7228bd01063cd32d554d0c820c7e44"
+    },
+    {
+      "member": "tx_optnBtn_11.tpl",
+      "EN": "Off",
+      "TR": "Kapalı",
+      "source_sha256": "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11",
+      "baseline_sha256": "3f74c8045e5d33adad8cb9e0c3e17fb5cf4a207576efea01796afe365dffa5e2",
+      "native_header_sha256": "813f67e7d37ca1b398edc4aa3f4cd4cb9b3bee26dd2a510b944a5470bac2356c",
+      "native_data_offset": 64,
+      "png": "HOME_tx_optnBtn_11.png",
+      "size": [
+        128,
+        64
+      ],
+      "source_bbox": [
+        48,
+        21,
+        82,
+        43
+      ],
+      "target_bbox": [
+        34,
+        20,
+        94,
+        44
+      ],
+      "working_mask_sha": "5a6a0044d894cb6b2e6a991abe2acc3d75d6bc0b048239b66b34c84284bd6e94"
+    },
+    {
+      "member": "tx_optnBtn_20.tpl",
+      "EN": "Reconnect",
+      "TR": "Yeniden Bağlan",
+      "source_sha256": "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e",
+      "baseline_sha256": "4279d7c1c7f7fab6aea03952dbfaa67ab2e4fd1f60a4f8ac1b5c060e77a73c19",
+      "native_header_sha256": "f99b3d7616c713d7826638329b8411acbe7dca25c30af6414591e5898a4da78b",
+      "native_data_offset": 64,
+      "png": "HOME_tx_optnBtn_20.png",
+      "size": [
+        320,
+        64
+      ],
+      "source_bbox": [
+        93,
+        21,
+        229,
+        43
+      ],
+      "target_bbox": [
+        77,
+        20,
+        241,
+        44
+      ],
+      "working_mask_sha": "6c311b9da612bb9e08902d0286e0d5b797300cce1b349378e7787f29ece63ed9"
+    },
+    {
+      "member": "tx_optn_00.tpl",
+      "EN": "Volume",
+      "TR": "Ses",
+      "source_sha256": "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504",
+      "baseline_sha256": "6c365ae6ab8881ee43fb1710b62cb3ab9f5b94e2f476386931ff2f4788aab87b",
+      "native_header_sha256": "f527e86f26def3acf689537263ff9d0f37650f0ca6ad4e497b9cbcad084e0d21",
+      "native_data_offset": 64,
+      "png": "HOME_tx_optn_00.png",
+      "size": [
+        112,
+        64
+      ],
+      "source_bbox": [
+        8,
+        21,
+        104,
+        43
+      ],
+      "target_bbox": [
+        33,
+        20,
+        80,
+        44
+      ],
+      "working_mask_sha": "b6ba5b63b4e2ea401e437332c0b68767214691287fcca8e1d4571f5ecd44ffe6"
+    },
+    {
+      "member": "tx_optn_10.tpl",
+      "EN": "Rumble",
+      "TR": "Titreşim",
+      "source_sha256": "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362",
+      "baseline_sha256": "fbbdc7739d98f44225b5e551190a4605928f2bed4067ec483d0870df09455633",
+      "native_header_sha256": "f527e86f26def3acf689537263ff9d0f37650f0ca6ad4e497b9cbcad084e0d21",
+      "native_data_offset": 64,
+      "png": "HOME_tx_optn_10.png",
+      "size": [
+        112,
+        64
+      ],
+      "source_bbox": [
+        10,
+        21,
+        104,
+        43
+      ],
+      "target_bbox": [
+        10,
+        20,
+        100,
+        44
+      ],
+      "working_mask_sha": "a9c0167f659e4915f7c4c9c1e584afc2614118fdaecd9df5be8353f5c859a956"
+    },
+    {
+      "member": "tx_optn_20.tpl",
+      "EN": "Connection",
+      "TR": "Bağlantı",
+      "source_sha256": "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f",
+      "baseline_sha256": "b3d30b528a82bc08a890a8b36dc05bbbe73010a66955fdd6b47403c39ccc0d7d",
+      "native_header_sha256": "f527e86f26def3acf689537263ff9d0f37650f0ca6ad4e497b9cbcad084e0d21",
+      "native_data_offset": 64,
+      "png": "HOME_tx_optn_20.png",
+      "size": [
+        112,
+        64
+      ],
+      "source_bbox": [
+        0,
+        21,
+        112,
+        43
+      ],
+      "target_bbox": [
+        2,
+        20,
+        84,
+        44
+      ],
+      "working_mask_sha": "e1e84d59febebf0bf78b30c3804702ec6866edef1540064bccf97323745aa46d"
+    },
+    {
+      "member": "tx_ttl_wrd_a.tpl",
+      "EN": "HOME Menu",
+      "TR": "HOME Menüsü",
+      "source_sha256": "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3",
+      "baseline_sha256": "e6354a91133e17db23b5ad4896b3f32d2a1740942dd2f34831874d4956dc6c27",
+      "native_header_sha256": "5218ad055b0b3c3c4a3c36439ec1b3e5edc61ddf9578cab9e2ac3428d4659727",
+      "native_data_offset": 64,
+      "png": "HOME_tx_ttl_wrd_a.png",
+      "size": [
+        368,
+        40
+      ],
+      "source_bbox": [
+        1,
+        5,
+        222,
+        35
+      ],
+      "target_bbox": [
+        4,
+        5,
+        281,
+        35
+      ],
+      "working_mask_sha": "cd2c05cb32220014b3c7eb31996d8f0514cb47d3c63e53475622fe4f2c591309"
+    }
+  ],
+  "STRAP": [
+    {
+      "row": {
+        "texture": "0",
+        "kind": "grey",
+        "x0": "264",
+        "y0": "220",
+        "x1": "584",
+        "y1": "280",
+        "EN": "Allow adequate room around you\nduring game play.",
+        "TR": "Oyun sırasında çevrenizde\nyeterli boşluk bırakın."
+      },
+      "png": "strap_0_grey.png",
+      "size": [
+        320,
+        60
+      ],
+      "source_sha256": "c1fb97d2c0f551899232b4d0ccba28b566d03539aa7b440fbd4d07d0c6d47da8",
+      "baseline_sha256": "f138835ddc1865ee075c4a0bbb880d7c10b3f2ddabe7be4f3263bd24c8fbad43",
+      "palette_sha256": "ddae0418035faf7f20152c9615ad630621d3c10aded85b8b30df20e3c7a09dfe",
+      "source_native_roi_sha256": "3d53e92f112aba724b9bd7e84cda2b78a2576f7f5346429d118c5518531edf03",
+      "working_native_roi_sha256": "344d7435dd41d740a1a4a6f4d3a6da50e0c2d53acb05b5d02dc0a030be4cac53",
+      "native_texture_offset": 1184,
+      "roi": [
+        264,
+        220,
+        584,
+        280
+      ]
+    },
+    {
+      "row": {
+        "texture": "1",
+        "kind": "grey",
+        "x0": "288",
+        "y0": "220",
+        "x1": "576",
+        "y1": "328",
+        "EN": "When using a controller\nconnected to the Wii Remote,\nput the wrist strap\nthrough the connector hook.",
+        "TR": "Wii kumandasına bağlı bir\nkontrol cihazı kullanırken\nbilek kayışını bağlantı\nkancasından geçirin."
+      },
+      "png": "strap_1_grey.png",
+      "size": [
+        288,
+        108
+      ],
+      "source_sha256": "c1fb97d2c0f551899232b4d0ccba28b566d03539aa7b440fbd4d07d0c6d47da8",
+      "baseline_sha256": "f138835ddc1865ee075c4a0bbb880d7c10b3f2ddabe7be4f3263bd24c8fbad43",
+      "palette_sha256": "cd406e7920c1c911f6f34b84f18fe697b4e8dabe8def86004772a3510484f238",
+      "source_native_roi_sha256": "476000e8e4df8af82e1d163d1a3199f94ed441a91a0377f038d3e72cb65147d2",
+      "working_native_roi_sha256": "653947dfa023733614b966cc412a95aeb292705bfbabfe1978a1f0ebe3aebcc7",
+      "native_texture_offset": 308384,
+      "roi": [
+        288,
+        220,
+        576,
+        328
+      ]
+    },
+    {
+      "row": {
+        "texture": "0",
+        "kind": "blue",
+        "x0": "32",
+        "y0": "363",
+        "x1": "608",
+        "y1": "440",
+        "EN": "Put on and tighten the wrist strap.\nHold the Wii Remote securely and do not let go of it.\nUse the Wii Remote Jacket.",
+        "TR": "Bilek kayışını takıp sıkın.\nWii kumandasını sıkıca tutun, elinizden bırakmayın.\nWii kumandası kılıfını kullanın."
+      },
+      "png": "strap_0_blue.png",
+      "size": [
+        576,
+        77
+      ],
+      "source_sha256": "c1fb97d2c0f551899232b4d0ccba28b566d03539aa7b440fbd4d07d0c6d47da8",
+      "baseline_sha256": "f138835ddc1865ee075c4a0bbb880d7c10b3f2ddabe7be4f3263bd24c8fbad43",
+      "palette_sha256": "ddae0418035faf7f20152c9615ad630621d3c10aded85b8b30df20e3c7a09dfe",
+      "source_native_roi_sha256": "6886ee042da4f27a3a0157ee130f65e60f75d0ec1d22d8448071d9be1d0347ed",
+      "working_native_roi_sha256": "1ed45f6e812e113e4a2c0eae4cb59d3784a22cc4eeae99d251fb835ca712a6c9",
+      "native_texture_offset": 1184,
+      "roi": [
+        32,
+        363,
+        608,
+        440
+      ]
+    },
+    {
+      "row": {
+        "texture": "1",
+        "kind": "blue",
+        "x0": "32",
+        "y0": "363",
+        "x1": "608",
+        "y1": "440",
+        "EN": "Put on and tighten the wrist strap.\nHold the Wii Remote securely and do not let go of it.\nUse the Wii Remote Jacket.",
+        "TR": "Bilek kayışını takıp sıkın.\nWii kumandasını sıkıca tutun, elinizden bırakmayın.\nWii kumandası kılıfını kullanın."
+      },
+      "png": "strap_1_blue.png",
+      "size": [
+        576,
+        77
+      ],
+      "source_sha256": "c1fb97d2c0f551899232b4d0ccba28b566d03539aa7b440fbd4d07d0c6d47da8",
+      "baseline_sha256": "f138835ddc1865ee075c4a0bbb880d7c10b3f2ddabe7be4f3263bd24c8fbad43",
+      "palette_sha256": "cd406e7920c1c911f6f34b84f18fe697b4e8dabe8def86004772a3510484f238",
+      "source_native_roi_sha256": "758ddda5d0e9bc3669182a7457d8e59e5db6886396e487a4d445c0689b8438f5",
+      "working_native_roi_sha256": "7223c9b262e40d27ade22771a821cf62fa08583ddb995a6f4715a767274affc6",
+      "native_texture_offset": 308384,
+      "roi": [
+        32,
+        363,
+        608,
+        440
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1932 @@
+{
+  "lyn": {
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:893370:3313516286:286": {
+      "file": "lyn_000.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        31,
+        37
+      ],
+      "pixels_sha256": "5aaab36bd7435c1f514c0b8edce10a3088f03411acf647ed45ec6a50591a5e83",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "3bef65c74b1e04418a61db1c80f8feb20899e94e03408d2cf4ead73d8945e063",
+      "font_id": 3313516293,
+      "offset": 893370,
+      "texture_id": 3313516286,
+      "codepoint": 286,
+      "donor": 71,
+      "donor_row": [
+        40,
+        0.259765625,
+        0.376953125,
+        0.3740234375,
+        0.4326171875,
+        0.0,
+        0.0234375,
+        0.0,
+        -0.001953125
+      ],
+      "new_row": [
+        200,
+        0.5166015625,
+        0.5751953125,
+        0.0166015625,
+        0.0869140625,
+        0.0,
+        0.01171875,
+        0.0,
+        -0.001953125
+      ],
+      "extra": 6,
+      "box": [
+        8,
+        8,
+        39,
+        45
+      ],
+      "atlas": [
+        256,
+        512
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:893370:3313516286:287": {
+      "file": "lyn_001.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        25,
+        37
+      ],
+      "pixels_sha256": "f1f33d3493bbd1c06edaf9b90a880b2109373dddfc1ac9330896003f4ca82ce7",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "3bef65c74b1e04418a61db1c80f8feb20899e94e03408d2cf4ead73d8945e063",
+      "font_id": 3313516293,
+      "offset": 893370,
+      "texture_id": 3313516286,
+      "codepoint": 287,
+      "donor": 103,
+      "donor_row": [
+        72,
+        0.470703125,
+        0.564453125,
+        0.0263671875,
+        0.0849609375,
+        0.0,
+        0.037109375,
+        0.001953125,
+        -0.015625
+      ],
+      "new_row": [
+        201,
+        0.6728515625,
+        0.7197265625,
+        0.0166015625,
+        0.0869140625,
+        0.0,
+        0.025390625,
+        0.0009765625,
+        -0.015625
+      ],
+      "extra": 6,
+      "box": [
+        88,
+        8,
+        113,
+        45
+      ],
+      "atlas": [
+        256,
+        512
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:893370:3313516286:304": {
+      "file": "lyn_002.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        8,
+        36
+      ],
+      "pixels_sha256": "7734aed9d32988e96cb927b68b36545248f5aebba920b469f2aea4241fbaeca1",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "3bef65c74b1e04418a61db1c80f8feb20899e94e03408d2cf4ead73d8945e063",
+      "font_id": 3313516293,
+      "offset": 893370,
+      "texture_id": 3313516286,
+      "codepoint": 304,
+      "donor": 73,
+      "donor_row": [
+        42,
+        0.951171875,
+        0.978515625,
+        0.6865234375,
+        0.7431640625,
+        0.00390625,
+        0.025390625,
+        0.001953125,
+        -0.001953125
+      ],
+      "new_row": [
+        202,
+        0.8291015625,
+        0.8427734375,
+        0.0166015625,
+        0.0849609375,
+        0.001953125,
+        0.013671875,
+        0.0009765625,
+        -0.001953125
+      ],
+      "extra": 6,
+      "box": [
+        168,
+        8,
+        176,
+        44
+      ],
+      "atlas": [
+        256,
+        512
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:893370:3313516286:305": {
+      "file": "lyn_003.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        8,
+        30
+      ],
+      "pixels_sha256": "5a72506c5f29a01472b3388763fb6c0bfa148938a338b25a5ac0218a169be306",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "3bef65c74b1e04418a61db1c80f8feb20899e94e03408d2cf4ead73d8945e063",
+      "font_id": 3313516293,
+      "offset": 893370,
+      "texture_id": 3313516286,
+      "codepoint": 305,
+      "donor": 105,
+      "donor_row": [
+        74,
+        0.951171875,
+        0.978515625,
+        0.6298828125,
+        0.6865234375,
+        0.00390625,
+        0.025390625,
+        0.001953125,
+        -0.001953125
+      ],
+      "new_row": [
+        203,
+        0.5166015625,
+        0.5302734375,
+        0.1728515625,
+        0.2294921875,
+        0.001953125,
+        0.025390625,
+        0.0009765625,
+        -0.001953125
+      ],
+      "extra": 0,
+      "box": [
+        8,
+        88,
+        16,
+        118
+      ],
+      "atlas": [
+        256,
+        512
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:893370:3313516286:350": {
+      "file": "lyn_004.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        21,
+        35
+      ],
+      "pixels_sha256": "66414c99e3bf27a7823ebfd57784de7b1af8f5b3f3b9afb199dc370bba9ae608",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "3bef65c74b1e04418a61db1c80f8feb20899e94e03408d2cf4ead73d8945e063",
+      "font_id": 3313516293,
+      "offset": 893370,
+      "texture_id": 3313516286,
+      "codepoint": 350,
+      "donor": 83,
+      "donor_row": [
+        52,
+        0.740234375,
+        0.818359375,
+        0.3740234375,
+        0.4326171875,
+        0.001953125,
+        0.0234375,
+        0.001953125,
+        -0.001953125
+      ],
+      "new_row": [
+        204,
+        0.6728515625,
+        0.7119140625,
+        0.1728515625,
+        0.2392578125,
+        0.0009765625,
+        0.0234375,
+        0.0009765625,
+        -0.009765625
+      ],
+      "extra": 4,
+      "box": [
+        88,
+        88,
+        109,
+        123
+      ],
+      "atlas": [
+        256,
+        512
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:893370:3313516286:351": {
+      "file": "lyn_005.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        18,
+        28
+      ],
+      "pixels_sha256": "4e7140f46a83988e2d2f95c72c0f8285e3388b2630d8e92f3709c37fdebdd1b8",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "3bef65c74b1e04418a61db1c80f8feb20899e94e03408d2cf4ead73d8945e063",
+      "font_id": 3313516293,
+      "offset": 893370,
+      "texture_id": 3313516286,
+      "codepoint": 351,
+      "donor": 115,
+      "donor_row": [
+        84,
+        0.822265625,
+        0.888671875,
+        0.4443359375,
+        0.4892578125,
+        0.0,
+        0.037109375,
+        0.001953125,
+        -0.001953125
+      ],
+      "new_row": [
+        205,
+        0.8291015625,
+        0.8623046875,
+        0.1728515625,
+        0.2255859375,
+        0.0,
+        0.037109375,
+        0.0009765625,
+        -0.009765625
+      ],
+      "extra": 4,
+      "box": [
+        168,
+        88,
+        186,
+        116
+      ],
+      "atlas": [
+        256,
+        512
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:901862:3313516305:286": {
+      "file": "lyn_006.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        22,
+        24
+      ],
+      "pixels_sha256": "f471a3821ed0c2c9baed974564e2ac2b43280675d0c8e56e29ebe41caf3963ad",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "3f4d1eb7023325bdb70b43e91cb95a4e2df3484ddfb473ed1d7653b207a502b8",
+      "font_id": 3313516309,
+      "offset": 901862,
+      "texture_id": 3313516305,
+      "codepoint": 286,
+      "donor": 71,
+      "donor_row": [
+        40,
+        0.103515625,
+        0.185546875,
+        0.923828125,
+        0.998046875,
+        -0.01171875,
+        0.01171875,
+        -0.01171875,
+        -0.01171875
+      ],
+      "new_row": [
+        200,
+        0.5166015625,
+        0.5576171875,
+        0.033203125,
+        0.123046875,
+        -0.005859375,
+        -0.00390625,
+        -0.005859375,
+        -0.01171875
+      ],
+      "extra": 4,
+      "box": [
+        8,
+        8,
+        30,
+        32
+      ],
+      "atlas": [
+        256,
+        256
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:901862:3313516307:286": {
+      "file": "lyn_007.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        22,
+        24
+      ],
+      "pixels_sha256": "4ba3e0839487866e03a443e89382942c8e50dc7df994120d10c9765deb760ccc",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "230243d53a6559f1db3ebb03610e693552c2ab96ff27387e948a9ee4e1eb855f",
+      "font_id": 3313516309,
+      "offset": 901862,
+      "texture_id": 3313516307,
+      "codepoint": 286,
+      "donor": 71,
+      "donor_row": [
+        40,
+        0.103515625,
+        0.185546875,
+        0.923828125,
+        0.998046875,
+        -0.01171875,
+        0.01171875,
+        -0.01171875,
+        -0.01171875
+      ],
+      "new_row": [
+        200,
+        0.5166015625,
+        0.5576171875,
+        0.033203125,
+        0.123046875,
+        -0.005859375,
+        -0.00390625,
+        -0.005859375,
+        -0.01171875
+      ],
+      "extra": 4,
+      "box": [
+        8,
+        8,
+        30,
+        32
+      ],
+      "atlas": [
+        256,
+        256
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:901862:3313516305:287": {
+      "file": "lyn_008.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        19,
+        23
+      ],
+      "pixels_sha256": "c81fd2c7f4dcd5e7a62b22b06e0bb1c8fdf15c3e4ee6d5966197b5d644ac8af0",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "3f4d1eb7023325bdb70b43e91cb95a4e2df3484ddfb473ed1d7653b207a502b8",
+      "font_id": 3313516309,
+      "offset": 901862,
+      "texture_id": 3313516305,
+      "codepoint": 287,
+      "donor": 103,
+      "donor_row": [
+        72,
+        0.396484375,
+        0.466796875,
+        0.404296875,
+        0.478515625,
+        -0.01171875,
+        0.0234375,
+        -0.01171875,
+        -0.0234375
+      ],
+      "new_row": [
+        201,
+        0.6728515625,
+        0.7080078125,
+        0.033203125,
+        0.119140625,
+        -0.005859375,
+        0.01171875,
+        -0.005859375,
+        -0.0234375
+      ],
+      "extra": 3,
+      "box": [
+        88,
+        8,
+        107,
+        31
+      ],
+      "atlas": [
+        256,
+        256
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:901862:3313516307:287": {
+      "file": "lyn_009.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        19,
+        23
+      ],
+      "pixels_sha256": "3a6f268cec53db93b2b4cccdd9c01ccf10d2c54720cab98398d70de96b6a8093",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "230243d53a6559f1db3ebb03610e693552c2ab96ff27387e948a9ee4e1eb855f",
+      "font_id": 3313516309,
+      "offset": 901862,
+      "texture_id": 3313516307,
+      "codepoint": 287,
+      "donor": 103,
+      "donor_row": [
+        72,
+        0.396484375,
+        0.466796875,
+        0.404296875,
+        0.478515625,
+        -0.01171875,
+        0.0234375,
+        -0.01171875,
+        -0.0234375
+      ],
+      "new_row": [
+        201,
+        0.6728515625,
+        0.7080078125,
+        0.033203125,
+        0.119140625,
+        -0.005859375,
+        0.01171875,
+        -0.005859375,
+        -0.0234375
+      ],
+      "extra": 3,
+      "box": [
+        88,
+        8,
+        107,
+        31
+      ],
+      "atlas": [
+        256,
+        256
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:901862:3313516305:304": {
+      "file": "lyn_010.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        11,
+        24
+      ],
+      "pixels_sha256": "891de3d3a4ec7b270aed7a517235a2f3075656c38e4709592d1ec2834974ee9f",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "3f4d1eb7023325bdb70b43e91cb95a4e2df3484ddfb473ed1d7653b207a502b8",
+      "font_id": 3313516309,
+      "offset": 901862,
+      "texture_id": 3313516305,
+      "codepoint": 304,
+      "donor": 73,
+      "donor_row": [
+        42,
+        0.927734375,
+        0.966796875,
+        0.455078125,
+        0.529296875,
+        -0.0078125,
+        0.01171875,
+        -0.0078125,
+        -0.01171875
+      ],
+      "new_row": [
+        202,
+        0.8291015625,
+        0.8486328125,
+        0.033203125,
+        0.123046875,
+        -0.00390625,
+        -0.00390625,
+        -0.00390625,
+        -0.01171875
+      ],
+      "extra": 4,
+      "box": [
+        168,
+        8,
+        179,
+        32
+      ],
+      "atlas": [
+        256,
+        256
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:901862:3313516307:304": {
+      "file": "lyn_011.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        11,
+        24
+      ],
+      "pixels_sha256": "c3a96b93a695fb34058c5c624f0a5a3c0e84c3dd085d40d885c543af9d922631",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "230243d53a6559f1db3ebb03610e693552c2ab96ff27387e948a9ee4e1eb855f",
+      "font_id": 3313516309,
+      "offset": 901862,
+      "texture_id": 3313516307,
+      "codepoint": 304,
+      "donor": 73,
+      "donor_row": [
+        42,
+        0.927734375,
+        0.966796875,
+        0.455078125,
+        0.529296875,
+        -0.0078125,
+        0.01171875,
+        -0.0078125,
+        -0.01171875
+      ],
+      "new_row": [
+        202,
+        0.8291015625,
+        0.8486328125,
+        0.033203125,
+        0.123046875,
+        -0.00390625,
+        -0.00390625,
+        -0.00390625,
+        -0.01171875
+      ],
+      "extra": 4,
+      "box": [
+        168,
+        8,
+        179,
+        32
+      ],
+      "atlas": [
+        256,
+        256
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:901862:3313516305:305": {
+      "file": "lyn_012.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        11,
+        20
+      ],
+      "pixels_sha256": "bf87ce210cc1aa4d8f64cd3e19ea0bc43e1c3bf6d65b5a8ed5ff7b4190925ffe",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "3f4d1eb7023325bdb70b43e91cb95a4e2df3484ddfb473ed1d7653b207a502b8",
+      "font_id": 3313516309,
+      "offset": 901862,
+      "texture_id": 3313516305,
+      "codepoint": 305,
+      "donor": 105,
+      "donor_row": [
+        74,
+        0.927734375,
+        0.966796875,
+        0.380859375,
+        0.455078125,
+        -0.01171875,
+        0.01171875,
+        -0.01171875,
+        -0.01171875
+      ],
+      "new_row": [
+        203,
+        0.5166015625,
+        0.5361328125,
+        0.345703125,
+        0.419921875,
+        -0.005859375,
+        0.01171875,
+        -0.005859375,
+        -0.01171875
+      ],
+      "extra": 0,
+      "box": [
+        8,
+        88,
+        19,
+        108
+      ],
+      "atlas": [
+        256,
+        256
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:901862:3313516307:305": {
+      "file": "lyn_013.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        11,
+        20
+      ],
+      "pixels_sha256": "79e7d3423955ac9ff81d9f1ee6ad1e464e7a17337c4f7cb40cf9e7cafabc415c",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "230243d53a6559f1db3ebb03610e693552c2ab96ff27387e948a9ee4e1eb855f",
+      "font_id": 3313516309,
+      "offset": 901862,
+      "texture_id": 3313516307,
+      "codepoint": 305,
+      "donor": 105,
+      "donor_row": [
+        74,
+        0.927734375,
+        0.966796875,
+        0.380859375,
+        0.455078125,
+        -0.01171875,
+        0.01171875,
+        -0.01171875,
+        -0.01171875
+      ],
+      "new_row": [
+        203,
+        0.5166015625,
+        0.5361328125,
+        0.345703125,
+        0.419921875,
+        -0.005859375,
+        0.01171875,
+        -0.005859375,
+        -0.01171875
+      ],
+      "extra": 0,
+      "box": [
+        8,
+        88,
+        19,
+        108
+      ],
+      "atlas": [
+        256,
+        256
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:901862:3313516305:350": {
+      "file": "lyn_014.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        17,
+        22
+      ],
+      "pixels_sha256": "6758732efdfb645477cebfe58e5ead2fa8818b465cf8bb8cb65aac6338d05760",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "3f4d1eb7023325bdb70b43e91cb95a4e2df3484ddfb473ed1d7653b207a502b8",
+      "font_id": 3313516309,
+      "offset": 901862,
+      "texture_id": 3313516305,
+      "codepoint": 350,
+      "donor": 83,
+      "donor_row": [
+        52,
+        0.599609375,
+        0.662109375,
+        0.041015625,
+        0.115234375,
+        -0.01171875,
+        0.01171875,
+        -0.01171875,
+        -0.01171875
+      ],
+      "new_row": [
+        204,
+        0.6728515625,
+        0.7041015625,
+        0.345703125,
+        0.427734375,
+        -0.005859375,
+        0.01171875,
+        -0.005859375,
+        -0.01953125
+      ],
+      "extra": 2,
+      "box": [
+        88,
+        88,
+        105,
+        110
+      ],
+      "atlas": [
+        256,
+        256
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:901862:3313516307:350": {
+      "file": "lyn_015.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        17,
+        22
+      ],
+      "pixels_sha256": "234eb2f5d30f69990befc7425958ff846fd0366e9b2df0b71b546165dda5b18e",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "230243d53a6559f1db3ebb03610e693552c2ab96ff27387e948a9ee4e1eb855f",
+      "font_id": 3313516309,
+      "offset": 901862,
+      "texture_id": 3313516307,
+      "codepoint": 350,
+      "donor": 83,
+      "donor_row": [
+        52,
+        0.599609375,
+        0.662109375,
+        0.041015625,
+        0.115234375,
+        -0.01171875,
+        0.01171875,
+        -0.01171875,
+        -0.01171875
+      ],
+      "new_row": [
+        204,
+        0.6728515625,
+        0.7041015625,
+        0.345703125,
+        0.427734375,
+        -0.005859375,
+        0.01171875,
+        -0.005859375,
+        -0.01953125
+      ],
+      "extra": 2,
+      "box": [
+        88,
+        88,
+        105,
+        110
+      ],
+      "atlas": [
+        256,
+        256
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:901862:3313516305:351": {
+      "file": "lyn_016.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        16,
+        19
+      ],
+      "pixels_sha256": "45a860c439249f47d554269fbc48ec76dac2ce8c7e09868beedb43f2f087fc21",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "3f4d1eb7023325bdb70b43e91cb95a4e2df3484ddfb473ed1d7653b207a502b8",
+      "font_id": 3313516309,
+      "offset": 901862,
+      "texture_id": 3313516305,
+      "codepoint": 351,
+      "donor": 115,
+      "donor_row": [
+        84,
+        0.603515625,
+        0.662109375,
+        0.638671875,
+        0.701171875,
+        -0.01171875,
+        0.0234375,
+        -0.01171875,
+        -0.01171875
+      ],
+      "new_row": [
+        205,
+        0.8291015625,
+        0.8583984375,
+        0.345703125,
+        0.416015625,
+        -0.005859375,
+        0.0234375,
+        -0.005859375,
+        -0.01953125
+      ],
+      "extra": 2,
+      "box": [
+        168,
+        88,
+        184,
+        107
+      ],
+      "atlas": [
+        256,
+        256
+      ],
+      "orientation": "upright before native vertical flip"
+    },
+    "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59:901862:3313516307:351": {
+      "file": "lyn_017.png",
+      "source_sha256": "e9b0c17b1b78e78ceeaf885750f245963edc029f9ef5ba8db40c6fd10da2ad59",
+      "size": [
+        16,
+        19
+      ],
+      "pixels_sha256": "4fc610cc01a7aee390c3a92fa54281b59822b211d6a931e956e930c2441dbce3",
+      "source_fff": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f",
+      "source_fef": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a",
+      "source_atlas_sha256": "230243d53a6559f1db3ebb03610e693552c2ab96ff27387e948a9ee4e1eb855f",
+      "font_id": 3313516309,
+      "offset": 901862,
+      "texture_id": 3313516307,
+      "codepoint": 351,
+      "donor": 115,
+      "donor_row": [
+        84,
+        0.603515625,
+        0.662109375,
+        0.638671875,
+        0.701171875,
+        -0.01171875,
+        0.0234375,
+        -0.01171875,
+        -0.01171875
+      ],
+      "new_row": [
+        205,
+        0.8291015625,
+        0.8583984375,
+        0.345703125,
+        0.416015625,
+        -0.005859375,
+        0.0234375,
+        -0.005859375,
+        -0.01953125
+      ],
+      "extra": 2,
+      "box": [
+        168,
+        88,
+        184,
+        107
+      ],
+      "atlas": [
+        256,
+        256
+      ],
+      "orientation": "upright before native vertical flip"
+    }
+  },
+  "rfnt": {
+    "d3b73c2e8eec6b37da7fbac0716692708761624f5af122476b09d6826b37fc8a:286": {
+      "file": "rfnt_000.png",
+      "source_sha256": "d3b73c2e8eec6b37da7fbac0716692708761624f5af122476b09d6826b37fc8a",
+      "size": [
+        26,
+        36
+      ],
+      "pixels_sha256": "44251e648806a07b2c35f9a55fbb534ba5cfc1d4a40d2605e3012c0a0b859ec9",
+      "member": "WiiFontEU.brfnt",
+      "gid": 190,
+      "cell": [
+        7,
+        1,
+        38
+      ],
+      "metric": [
+        1,
+        19,
+        23
+      ],
+      "donor": 71,
+      "donor_gid": 39,
+      "donor_metric": [
+        1,
+        19,
+        23
+      ],
+      "donor_mask_sha256": "19b78531c45f57bf6b0f7e19ec3deea5bf3bd7caaae9481df99104aa9da3944f",
+      "geometry": [
+        26,
+        36,
+        30,
+        32,
+        1024,
+        8
+      ],
+      "max": 15
+    },
+    "d3b73c2e8eec6b37da7fbac0716692708761624f5af122476b09d6826b37fc8a:287": {
+      "file": "rfnt_001.png",
+      "source_sha256": "d3b73c2e8eec6b37da7fbac0716692708761624f5af122476b09d6826b37fc8a",
+      "size": [
+        26,
+        36
+      ],
+      "pixels_sha256": "140e3ec6b8be2da040a34b6b9f8224397f5d7dca9a9044577bf923fc1f039cb3",
+      "member": "WiiFontEU.brfnt",
+      "gid": 189,
+      "cell": [
+        7,
+        1,
+        1
+      ],
+      "metric": [
+        1,
+        15,
+        19
+      ],
+      "donor": 103,
+      "donor_gid": 70,
+      "donor_metric": [
+        1,
+        15,
+        19
+      ],
+      "donor_mask_sha256": "2f5ddac42132b8838b9582914da1df6007339c24ff54a63ac8fb9a1a44540ddc",
+      "geometry": [
+        26,
+        36,
+        30,
+        32,
+        1024,
+        8
+      ],
+      "max": 15
+    },
+    "d3b73c2e8eec6b37da7fbac0716692708761624f5af122476b09d6826b37fc8a:304": {
+      "file": "rfnt_002.png",
+      "source_sha256": "d3b73c2e8eec6b37da7fbac0716692708761624f5af122476b09d6826b37fc8a",
+      "size": [
+        26,
+        36
+      ],
+      "pixels_sha256": "a7af1a6285b8b48f89c9ed64c15f6cd1d6e62b0aaa081908b3d00cb417425aea",
+      "member": "WiiFontEU.brfnt",
+      "gid": 192,
+      "cell": [
+        7,
+        1,
+        112
+      ],
+      "metric": [
+        3,
+        4,
+        9
+      ],
+      "donor": 73,
+      "donor_gid": 41,
+      "donor_metric": [
+        3,
+        4,
+        9
+      ],
+      "donor_mask_sha256": "fd26c2cd0b2aa21dfb46709961a5660e45560f112b6b45eb0db1e23f9ba018fd",
+      "geometry": [
+        26,
+        36,
+        30,
+        32,
+        1024,
+        8
+      ],
+      "max": 15
+    },
+    "d3b73c2e8eec6b37da7fbac0716692708761624f5af122476b09d6826b37fc8a:305": {
+      "file": "rfnt_003.png",
+      "source_sha256": "d3b73c2e8eec6b37da7fbac0716692708761624f5af122476b09d6826b37fc8a",
+      "size": [
+        26,
+        36
+      ],
+      "pixels_sha256": "39a9f9bd316a890f895df4383838cfba56c44e5107ab38e94491a0f654ccd0d9",
+      "member": "WiiFontEU.brfnt",
+      "gid": 191,
+      "cell": [
+        7,
+        1,
+        75
+      ],
+      "metric": [
+        2,
+        4,
+        8
+      ],
+      "donor": 105,
+      "donor_gid": 72,
+      "donor_metric": [
+        2,
+        4,
+        8
+      ],
+      "donor_mask_sha256": "33614e184a134a1cd1042405e2f6d999eac5557b9a7315d107f6dca9acca48e1",
+      "geometry": [
+        26,
+        36,
+        30,
+        32,
+        1024,
+        8
+      ],
+      "max": 15
+    },
+    "d3b73c2e8eec6b37da7fbac0716692708761624f5af122476b09d6826b37fc8a:350": {
+      "file": "rfnt_004.png",
+      "source_sha256": "d3b73c2e8eec6b37da7fbac0716692708761624f5af122476b09d6826b37fc8a",
+      "size": [
+        26,
+        36
+      ],
+      "pixels_sha256": "a2d424da04226082b9544d479ab60bcad8b7ecd899f577de4ef7acedf2e7889a",
+      "member": "WiiFontEU.brfnt",
+      "gid": 194,
+      "cell": [
+        7,
+        1,
+        186
+      ],
+      "metric": [
+        1,
+        17,
+        20
+      ],
+      "donor": 83,
+      "donor_gid": 51,
+      "donor_metric": [
+        1,
+        17,
+        20
+      ],
+      "donor_mask_sha256": "21c85a7fb0f1f61e0e8954e07a5c7fbd503bb0dcaad03a1739e04a35ebb1da56",
+      "geometry": [
+        26,
+        36,
+        30,
+        32,
+        1024,
+        8
+      ],
+      "max": 15
+    },
+    "d3b73c2e8eec6b37da7fbac0716692708761624f5af122476b09d6826b37fc8a:351": {
+      "file": "rfnt_005.png",
+      "source_sha256": "d3b73c2e8eec6b37da7fbac0716692708761624f5af122476b09d6826b37fc8a",
+      "size": [
+        26,
+        36
+      ],
+      "pixels_sha256": "fbf7c3c4e14f8311d9f6b8727bcf43f7935de753314fc03ca6b6fd39d10e90ef",
+      "member": "WiiFontEU.brfnt",
+      "gid": 193,
+      "cell": [
+        7,
+        1,
+        149
+      ],
+      "metric": [
+        1,
+        14,
+        16
+      ],
+      "donor": 115,
+      "donor_gid": 82,
+      "donor_metric": [
+        1,
+        14,
+        16
+      ],
+      "donor_mask_sha256": "ee12d7043ddb29918d2a56321be0abd98c7342413e07007afaa133682a0d0ed0",
+      "geometry": [
+        26,
+        36,
+        30,
+        32,
+        1024,
+        8
+      ],
+      "max": 15
+    },
+    "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97:286": {
+      "file": "rfnt_006.png",
+      "source_sha256": "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97",
+      "size": [
+        30,
+        36
+      ],
+      "pixels_sha256": "63b95ef022a795ad80ac988bd63522d66372b0c4b6410347fd95613e7bf202e3",
+      "member": "WiiBitmapFontType1.brfnt",
+      "gid": 7362,
+      "cell": [
+        68,
+        63,
+        149
+      ],
+      "metric": [
+        1,
+        19,
+        23
+      ],
+      "donor": 71,
+      "donor_gid": 39,
+      "donor_metric": [
+        1,
+        19,
+        23
+      ],
+      "donor_mask_sha256": "1b1880b8ea2bbd5e2a6d369c0540887ac22062a7c3ffd4433b17f2410bf547ef",
+      "geometry": [
+        30,
+        36,
+        30,
+        128,
+        1024,
+        69
+      ],
+      "max": 15
+    },
+    "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97:287": {
+      "file": "rfnt_007.png",
+      "source_sha256": "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97",
+      "size": [
+        30,
+        36
+      ],
+      "pixels_sha256": "b0351401765c2870a542bec089be8498a1b6a065bfdec4bb8308163aa5126ac7",
+      "member": "WiiBitmapFontType1.brfnt",
+      "gid": 7361,
+      "cell": [
+        68,
+        32,
+        149
+      ],
+      "metric": [
+        1,
+        15,
+        19
+      ],
+      "donor": 103,
+      "donor_gid": 71,
+      "donor_metric": [
+        1,
+        15,
+        19
+      ],
+      "donor_mask_sha256": "1717e367ff343968a445ce536adcadabdefcc5a4a49e5ff06939f8b03431d05f",
+      "geometry": [
+        30,
+        36,
+        30,
+        128,
+        1024,
+        69
+      ],
+      "max": 15
+    },
+    "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97:304": {
+      "file": "rfnt_008.png",
+      "source_sha256": "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97",
+      "size": [
+        30,
+        36
+      ],
+      "pixels_sha256": "74d778a0ffabfd7cfdafeaa44db134c1e9bc5cee122e98088be97251ce94cf74",
+      "member": "WiiBitmapFontType1.brfnt",
+      "gid": 7364,
+      "cell": [
+        68,
+        1,
+        186
+      ],
+      "metric": [
+        3,
+        4,
+        9
+      ],
+      "donor": 73,
+      "donor_gid": 41,
+      "donor_metric": [
+        3,
+        4,
+        9
+      ],
+      "donor_mask_sha256": "9058b4e7271da22bb69d44c4e79274c68017eed1e2d5ba2e01029f2dd4c8ab53",
+      "geometry": [
+        30,
+        36,
+        30,
+        128,
+        1024,
+        69
+      ],
+      "max": 15
+    },
+    "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97:305": {
+      "file": "rfnt_009.png",
+      "source_sha256": "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97",
+      "size": [
+        30,
+        36
+      ],
+      "pixels_sha256": "85569983198a3e4a1f30ae56fc0d2d18ea681dad1461c94d908a5d0342f80d98",
+      "member": "WiiBitmapFontType1.brfnt",
+      "gid": 7363,
+      "cell": [
+        68,
+        94,
+        149
+      ],
+      "metric": [
+        2,
+        4,
+        8
+      ],
+      "donor": 105,
+      "donor_gid": 73,
+      "donor_metric": [
+        2,
+        4,
+        8
+      ],
+      "donor_mask_sha256": "545720439ea3f9bf426f80f277fc49d656dfd0ce94ce516b21f2dac989b64212",
+      "geometry": [
+        30,
+        36,
+        30,
+        128,
+        1024,
+        69
+      ],
+      "max": 15
+    },
+    "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97:350": {
+      "file": "rfnt_010.png",
+      "source_sha256": "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97",
+      "size": [
+        30,
+        36
+      ],
+      "pixels_sha256": "072b119f2f1797b173461b4bcc5166b94f04f65df01c88f789791d04644d4c61",
+      "member": "WiiBitmapFontType1.brfnt",
+      "gid": 7366,
+      "cell": [
+        68,
+        63,
+        186
+      ],
+      "metric": [
+        1,
+        17,
+        20
+      ],
+      "donor": 83,
+      "donor_gid": 51,
+      "donor_metric": [
+        1,
+        17,
+        20
+      ],
+      "donor_mask_sha256": "ffde4bad4528c3a959607d5c8f19bb86b16f7eb9690a0fc832546c4003082bd3",
+      "geometry": [
+        30,
+        36,
+        30,
+        128,
+        1024,
+        69
+      ],
+      "max": 15
+    },
+    "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97:351": {
+      "file": "rfnt_011.png",
+      "source_sha256": "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97",
+      "size": [
+        30,
+        36
+      ],
+      "pixels_sha256": "401acab9c61ee3d3e7dce69ea75cda1305374a1a9cd82a103fff15a940b73f48",
+      "member": "WiiBitmapFontType1.brfnt",
+      "gid": 7365,
+      "cell": [
+        68,
+        32,
+        186
+      ],
+      "metric": [
+        1,
+        14,
+        16
+      ],
+      "donor": 115,
+      "donor_gid": 83,
+      "donor_metric": [
+        1,
+        14,
+        16
+      ],
+      "donor_mask_sha256": "aa9d1d937c6f7e29cb0d477c165cb8efcead72af8f8112b8125e419c7a8fa174",
+      "geometry": [
+        30,
+        36,
+        30,
+        128,
+        1024,
+        69
+      ],
+      "max": 15
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:246": {
+      "file": "rfnt_012.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "pixels_sha256": "3f5cbef3d24c7a340f3664c15002a8c4c05cf412780aae4c2f5cfb6e0e94e992",
+      "member": "HomeButton2/homeBtn_ENG.arc:/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 108,
+      "cell": [
+        13,
+        1,
+        129
+      ],
+      "metric": [
+        1,
+        13,
+        16
+      ],
+      "donor": 111,
+      "donor_gid": 37,
+      "donor_metric": [
+        1,
+        13,
+        16
+      ],
+      "donor_mask_sha256": "28bd8df42eeafdee9cf48d9c0df0fc3914a9ae4fa6a836116dc72a0ddf23edbb",
+      "geometry": [
+        29,
+        31,
+        25,
+        32,
+        256,
+        14
+      ],
+      "max": 15
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:287": {
+      "file": "rfnt_013.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "pixels_sha256": "e715eebf5d871f345023c8985c1a3e9ac92c41e4cfa644e328aa224792d2281e",
+      "member": "HomeButton2/homeBtn_ENG.arc:/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 109,
+      "cell": [
+        13,
+        1,
+        161
+      ],
+      "metric": [
+        1,
+        13,
+        15
+      ],
+      "donor": 103,
+      "donor_gid": 29,
+      "donor_metric": [
+        1,
+        13,
+        15
+      ],
+      "donor_mask_sha256": "9c42551cf211bfb54a074e6e5b69a6dfae2c092f0c94e97926eecbb28707a8e6",
+      "geometry": [
+        29,
+        31,
+        25,
+        32,
+        256,
+        14
+      ],
+      "max": 15
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:305": {
+      "file": "rfnt_014.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "pixels_sha256": "f9cbed81fc306f62748cc47e3d5b006503de084ecd2be6f77bfffcd8e4a88586",
+      "member": "HomeButton2/homeBtn_ENG.arc:/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 110,
+      "cell": [
+        13,
+        1,
+        193
+      ],
+      "metric": [
+        1,
+        7,
+        9
+      ],
+      "donor": 105,
+      "donor_gid": 31,
+      "donor_metric": [
+        1,
+        7,
+        9
+      ],
+      "donor_mask_sha256": "ec869ab7f28e346de0874cd19980d854cabc2a17cf8e85162c8d233d65909c3e",
+      "geometry": [
+        29,
+        31,
+        25,
+        32,
+        256,
+        14
+      ],
+      "max": 15
+    },
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb:351": {
+      "file": "rfnt_015.png",
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "size": [
+        29,
+        31
+      ],
+      "pixels_sha256": "de8bafddc457b8db83758f6d1a211790bb6c4b124755848a3942baed424f3eef",
+      "member": "HomeButton2/homeBtn_ENG.arc:/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "gid": 111,
+      "cell": [
+        13,
+        1,
+        225
+      ],
+      "metric": [
+        2,
+        10,
+        13
+      ],
+      "donor": 115,
+      "donor_gid": 41,
+      "donor_metric": [
+        2,
+        10,
+        13
+      ],
+      "donor_mask_sha256": "9d96c0fa4c1a240c4d9caf8ea0e3a1470d070de6df04cdd72d4794f12e6045c3",
+      "geometry": [
+        29,
+        31,
+        25,
+        32,
+        256,
+        14
+      ],
+      "max": 15
+    }
+  },
+  "label": {
+    "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437:Kapat": {
+      "file": "label_000.png",
+      "source_sha256": "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437",
+      "size": [
+        98,
+        32
+      ],
+      "pixels_sha256": "b10c737b69f26ea1dd952b478d0858ead52648a53ce9b78bb4a8a42f74a7c420",
+      "member": "/arc/timg/tx_btn_00.tpl",
+      "box": [
+        20,
+        4,
+        118,
+        36
+      ],
+      "text": "Kapat",
+      "max": 15
+    },
+    "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70:Wii Menüsü": {
+      "file": "label_001.png",
+      "source_sha256": "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70",
+      "size": [
+        171,
+        24
+      ],
+      "pixels_sha256": "a30ec18d3ad5dcc49565a67a78ffb29bd46ce76df981911ced79f989bb4cde03",
+      "member": "/arc/timg/tx_btn_L_00.tpl",
+      "box": [
+        33,
+        20,
+        204,
+        44
+      ],
+      "text": "Wii Menüsü",
+      "max": 15
+    },
+    "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c:Sıfırla": {
+      "file": "label_002.png",
+      "source_sha256": "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c",
+      "size": [
+        76,
+        24
+      ],
+      "pixels_sha256": "c555db5b83931b5c2adea3fdd98359a14d126db483b9e40793d98ffaafe6835d",
+      "member": "/arc/timg/tx_btn_L_11.tpl",
+      "box": [
+        82,
+        20,
+        158,
+        44
+      ],
+      "text": "Sıfırla",
+      "max": 15
+    },
+    "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86:Wii Kumandası Ayarları": {
+      "file": "label_003.png",
+      "source_sha256": "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86",
+      "size": [
+        292,
+        29
+      ],
+      "pixels_sha256": "b4c7871d937f5e674069c25cc6f4c88a8439846d0fad7cb5e4780a35b45d939f",
+      "member": "/arc/timg/tx_cntrl_00.tpl",
+      "box": [
+        65,
+        3,
+        357,
+        32
+      ],
+      "text": "Wii Kumandası Ayarları",
+      "max": 15
+    },
+    "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced:Wii Kumandası Ayarlarını Kapat": {
+      "file": "label_004.png",
+      "source_sha256": "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced",
+      "size": [
+        399,
+        29
+      ],
+      "pixels_sha256": "65c8aea64f2e8110d066bd8211d3b62ef707bfd06c0d5ae49f0c17706da03c3b",
+      "member": "/arc/timg/tx_cntrl_01.tpl",
+      "box": [
+        12,
+        3,
+        411,
+        32
+      ],
+      "text": "Wii Kumandası Ayarlarını Kapat",
+      "max": 15
+    },
+    "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d:Evet": {
+      "file": "label_005.png",
+      "source_sha256": "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d",
+      "size": [
+        59,
+        24
+      ],
+      "pixels_sha256": "48791664bb26841e5f8cd253aac0027927f1eb57cbe0718078134f4b49da7a21",
+      "member": "/arc/timg/tx_msgBtn_00.tpl",
+      "box": [
+        71,
+        4,
+        130,
+        28
+      ],
+      "text": "Evet",
+      "max": 15
+    },
+    "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff:Hayır": {
+      "file": "label_006.png",
+      "source_sha256": "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff",
+      "size": [
+        57,
+        24
+      ],
+      "pixels_sha256": "03bcac56c30561e6fa7538d867afa356c5d6c3679c6eface7c8ba8f62a7eed20",
+      "member": "/arc/timg/tx_msgBtn_01.tpl",
+      "box": [
+        72,
+        4,
+        129,
+        28
+      ],
+      "text": "Hayır",
+      "max": 15
+    },
+    "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42:Açık": {
+      "file": "label_007.png",
+      "source_sha256": "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42",
+      "size": [
+        48,
+        24
+      ],
+      "pixels_sha256": "242c0a0dc3e224b04734b5e407a68799c13163647286283dae43adc7696a1334",
+      "member": "/arc/timg/tx_optnBtn_10.tpl",
+      "box": [
+        40,
+        20,
+        88,
+        44
+      ],
+      "text": "Açık",
+      "max": 15
+    },
+    "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11:Kapalı": {
+      "file": "label_008.png",
+      "source_sha256": "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11",
+      "size": [
+        60,
+        24
+      ],
+      "pixels_sha256": "96128c2a2f4185e45ec31698265e72bc3fb227cef805ea22a4d52a8f69270c1e",
+      "member": "/arc/timg/tx_optnBtn_11.tpl",
+      "box": [
+        34,
+        20,
+        94,
+        44
+      ],
+      "text": "Kapalı",
+      "max": 15
+    },
+    "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e:Yeniden Bağlan": {
+      "file": "label_009.png",
+      "source_sha256": "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e",
+      "size": [
+        164,
+        24
+      ],
+      "pixels_sha256": "263d3fad9d3a2c19c3ddaae096964d9a36202301673afe62655badd6fd27b8b1",
+      "member": "/arc/timg/tx_optnBtn_20.tpl",
+      "box": [
+        77,
+        20,
+        241,
+        44
+      ],
+      "text": "Yeniden Bağlan",
+      "max": 15
+    },
+    "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504:Ses": {
+      "file": "label_010.png",
+      "source_sha256": "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504",
+      "size": [
+        96,
+        24
+      ],
+      "pixels_sha256": "3d8dfa22999a936c782b633d21ea4f63621e46c6d9b2b5710c95ef24cb75f889",
+      "member": "/arc/timg/tx_optn_00.tpl",
+      "box": [
+        8,
+        20,
+        104,
+        44
+      ],
+      "text": "Ses",
+      "max": 15
+    },
+    "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362:Titreşim": {
+      "file": "label_011.png",
+      "source_sha256": "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362",
+      "size": [
+        94,
+        24
+      ],
+      "pixels_sha256": "ee4391819e770e8adec929774140ce03aea4ae14998a75b207545481f2284bbd",
+      "member": "/arc/timg/tx_optn_10.tpl",
+      "box": [
+        10,
+        20,
+        104,
+        44
+      ],
+      "text": "Titreşim",
+      "max": 15
+    },
+    "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f:Bağlantı": {
+      "file": "label_012.png",
+      "source_sha256": "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f",
+      "size": [
+        112,
+        24
+      ],
+      "pixels_sha256": "4aa8df47f8043d57be6d924cc10daa75fdcfc0fe9720d96bf7cd00e807444a3b",
+      "member": "/arc/timg/tx_optn_20.tpl",
+      "box": [
+        0,
+        20,
+        112,
+        44
+      ],
+      "text": "Bağlantı",
+      "max": 15
+    },
+    "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3:HOME Menüsü": {
+      "file": "label_013.png",
+      "source_sha256": "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3",
+      "size": [
+        280,
+        30
+      ],
+      "pixels_sha256": "53eae07b98a4ef8d9268a6447f58670a35643f4663f729f12026de10ccfde659",
+      "member": "/arc/timg/tx_ttl_wrd_a.tpl",
+      "box": [
+        1,
+        5,
+        281,
+        35
+      ],
+      "text": "HOME Menüsü",
+      "max": 15
+    }
+  },
+  "strap": {
+    "c03c9623f397b49b6eaadaec45f378cda1986e2535685adaef6f2fe1e66973e8:grey": {
+      "file": "strap_000.png",
+      "source_sha256": "c03c9623f397b49b6eaadaec45f378cda1986e2535685adaef6f2fe1e66973e8",
+      "size": [
+        320,
+        60
+      ],
+      "pixels_sha256": "9d0dbf6c83aad903f77351fa28b2bdbccea5372a60c44d06c71c83688a51cef5",
+      "member": "strap_en_169_0.tpl",
+      "box": [
+        371,
+        220,
+        691,
+        280
+      ],
+      "native_opaque": true,
+      "max": 31
+    },
+    "c03c9623f397b49b6eaadaec45f378cda1986e2535685adaef6f2fe1e66973e8:blue": {
+      "file": "strap_001.png",
+      "source_sha256": "c03c9623f397b49b6eaadaec45f378cda1986e2535685adaef6f2fe1e66973e8",
+      "size": [
+        576,
+        77
+      ],
+      "pixels_sha256": "d76c3e9135e2e564a9f8d71692b91e37e0a2203c0948b255110ee49511804d29",
+      "member": "strap_en_169_0.tpl",
+      "box": [
+        139,
+        363,
+        715,
+        440
+      ],
+      "native_opaque": true,
+      "max": 31
+    },
+    "1f289ff431da5aa6e1169c8fd3981b86b790b3c81675dbce466b67bf20c4576e:grey": {
+      "file": "strap_002.png",
+      "source_sha256": "1f289ff431da5aa6e1169c8fd3981b86b790b3c81675dbce466b67bf20c4576e",
+      "size": [
+        320,
+        60
+      ],
+      "pixels_sha256": "9d0dbf6c83aad903f77351fa28b2bdbccea5372a60c44d06c71c83688a51cef5",
+      "member": "strap_en_43_0.tpl",
+      "box": [
+        264,
+        220,
+        584,
+        280
+      ],
+      "native_opaque": true,
+      "max": 31
+    },
+    "1f289ff431da5aa6e1169c8fd3981b86b790b3c81675dbce466b67bf20c4576e:blue": {
+      "file": "strap_003.png",
+      "source_sha256": "1f289ff431da5aa6e1169c8fd3981b86b790b3c81675dbce466b67bf20c4576e",
+      "size": [
+        576,
+        77
+      ],
+      "pixels_sha256": "d76c3e9135e2e564a9f8d71692b91e37e0a2203c0948b255110ee49511804d29",
+      "member": "strap_en_43_0.tpl",
+      "box": [
+        32,
+        363,
+        608,
+        440
+      ],
+      "native_opaque": true,
+      "max": 31
+    },
+    "4d80360cad63f463e5ffd3e5d694f4933916d66d813e483fd8fc25fb18157845:grey": {
+      "file": "strap_004.png",
+      "source_sha256": "4d80360cad63f463e5ffd3e5d694f4933916d66d813e483fd8fc25fb18157845",
+      "size": [
+        320,
+        60
+      ],
+      "pixels_sha256": "9d0dbf6c83aad903f77351fa28b2bdbccea5372a60c44d06c71c83688a51cef5",
+      "member": "strap_en_MP_169_0.tpl",
+      "box": [
+        371,
+        220,
+        691,
+        280
+      ],
+      "native_opaque": true,
+      "max": 31
+    },
+    "4d80360cad63f463e5ffd3e5d694f4933916d66d813e483fd8fc25fb18157845:blue": {
+      "file": "strap_005.png",
+      "source_sha256": "4d80360cad63f463e5ffd3e5d694f4933916d66d813e483fd8fc25fb18157845",
+      "size": [
+        576,
+        82
+      ],
+      "pixels_sha256": "2c12c18cd7e8b6b36b20b1f483101a92905fc776fb7980c89a1a49c1577c72ef",
+      "member": "strap_en_MP_169_0.tpl",
+      "box": [
+        139,
+        358,
+        715,
+        440
+      ],
+      "native_opaque": true,
+      "max": 31
+    },
+    "0c6ecf11e35b034973fde97194425eed22e908451047a9c45cfd403b212733dd:grey": {
+      "file": "strap_006.png",
+      "source_sha256": "0c6ecf11e35b034973fde97194425eed22e908451047a9c45cfd403b212733dd",
+      "size": [
+        320,
+        60
+      ],
+      "pixels_sha256": "9d0dbf6c83aad903f77351fa28b2bdbccea5372a60c44d06c71c83688a51cef5",
+      "member": "strap_en_MP_43_0.tpl",
+      "box": [
+        264,
+        220,
+        584,
+        280
+      ],
+      "native_opaque": true,
+      "max": 31
+    },
+    "0c6ecf11e35b034973fde97194425eed22e908451047a9c45cfd403b212733dd:blue": {
+      "file": "strap_007.png",
+      "source_sha256": "0c6ecf11e35b034973fde97194425eed22e908451047a9c45cfd403b212733dd",
+      "size": [
+        576,
+        82
+      ],
+      "pixels_sha256": "2c12c18cd7e8b6b36b20b1f483101a92905fc776fb7980c89a1a49c1577c72ef",
+      "member": "strap_en_MP_43_0.tpl",
+      "box": [
+        32,
+        358,
+        608,
+        440
+      ],
+      "native_opaque": true,
+      "max": 31
+    }
+  }
+}

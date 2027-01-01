@@ -1,0 +1,175 @@
+{
+  "title_id": "RSWE08",
+  "region": "USA",
+  "source_fst_sha256": "17bfa1fcd8afef911d716151faa0546e47fe539bc9a8c250bd9c1951fa885fbf",
+  "native_key_count": 1696,
+  "canonical_unique_texts": 1429,
+  "aligned_rows": 9036,
+  "source_only_rows": 4532,
+  "source_statuses": {
+    "aligned": 8952,
+    "aligned_missing_text": 84,
+    "source_only_empty_key": 1136,
+    "source_only_nonempty_key": 4,
+    "source_only_empty_bank": 3392
+  },
+  "home_source_only_fields": 80,
+  "locales": {
+    "american": {
+      "disc_path": "/american.lcl",
+      "source_sha256": "61d4ff2b223d78fff7974793e9255251910e408155014f1209125271dd0f5168",
+      "source_size": 75663,
+      "key_count": 1696,
+      "same_order": true,
+      "unique_primary_offsets": 1417,
+      "role": "actual_nonempty_source_locale",
+      "counts": {
+        "aligned": 1506,
+        "physical_nonempty": 1506,
+        "binary_escape_count": 84,
+        "source_only_empty_key": 190
+      }
+    },
+    "english": {
+      "disc_path": "/english.lcl",
+      "source_sha256": "6360481c13d17cf81fdb898ae629fcc89bea905304e13fb89f1fc09d44c7a09b",
+      "source_size": 75634,
+      "key_count": 1696,
+      "same_order": true,
+      "unique_primary_offsets": 1417,
+      "role": "actual_nonempty_source_locale",
+      "counts": {
+        "aligned": 1506,
+        "physical_nonempty": 1506,
+        "binary_escape_count": 84,
+        "source_only_empty_key": 190
+      }
+    },
+    "french": {
+      "disc_path": "/french.lcl",
+      "source_sha256": "28b1c3945fec49af1f3b79a07826ef2014684f3e10abfa536d5bb7ae449dd712",
+      "source_size": 80164,
+      "key_count": 1696,
+      "same_order": true,
+      "unique_primary_offsets": 1381,
+      "role": "actual_nonempty_source_locale",
+      "counts": {
+        "aligned": 1485,
+        "physical_nonempty": 1486,
+        "binary_escape_count": 79,
+        "source_only_empty_key": 189,
+        "aligned_missing_text": 21,
+        "source_only_nonempty_key": 1
+      }
+    },
+    "french_eu": {
+      "disc_path": "/french_eu.lcl",
+      "source_sha256": "d59695c6ac603b0247f0834a653478dea3abfc11fc91fe1c8d36a8c414dd380f",
+      "source_size": 32060,
+      "key_count": 1696,
+      "same_order": true,
+      "unique_primary_offsets": 1,
+      "role": "native_empty_placeholder_bank",
+      "counts": {
+        "source_only_empty_bank": 1696,
+        "physical_nonempty": 0,
+        "binary_escape_count": 0
+      }
+    },
+    "german": {
+      "disc_path": "/german.lcl",
+      "source_sha256": "2d8724d6b702a86832e5b150c15a971025db78fe141d1076f0c7d445b77ccdd7",
+      "source_size": 78341,
+      "key_count": 1696,
+      "same_order": true,
+      "unique_primary_offsets": 1371,
+      "role": "actual_nonempty_source_locale",
+      "counts": {
+        "aligned": 1485,
+        "physical_nonempty": 1486,
+        "binary_escape_count": 81,
+        "source_only_empty_key": 189,
+        "aligned_missing_text": 21,
+        "source_only_nonempty_key": 1
+      }
+    },
+    "italian": {
+      "disc_path": "/italian.lcl",
+      "source_sha256": "b33e987d5ebbe4d9373fe2f538f3f30cd80344aac44488690fed443875f9296d",
+      "source_size": 79986,
+      "key_count": 1696,
+      "same_order": true,
+      "unique_primary_offsets": 1383,
+      "role": "actual_nonempty_source_locale",
+      "counts": {
+        "aligned": 1485,
+        "physical_nonempty": 1486,
+        "binary_escape_count": 79,
+        "source_only_empty_key": 189,
+        "aligned_missing_text": 21,
+        "source_only_nonempty_key": 1
+      }
+    },
+    "spanish": {
+      "disc_path": "/spanish.lcl",
+      "source_sha256": "867c1b21bc531991f514de1bdddb01b50609715c34cef4eecb931abdbe830653",
+      "source_size": 78939,
+      "key_count": 1696,
+      "same_order": true,
+      "unique_primary_offsets": 1380,
+      "role": "actual_nonempty_source_locale",
+      "counts": {
+        "aligned": 1485,
+        "physical_nonempty": 1486,
+        "binary_escape_count": 80,
+        "source_only_empty_key": 189,
+        "aligned_missing_text": 21,
+        "source_only_nonempty_key": 1
+      }
+    },
+    "spanish_eu": {
+      "disc_path": "/spanish_eu.lcl",
+      "source_sha256": "d59695c6ac603b0247f0834a653478dea3abfc11fc91fe1c8d36a8c414dd380f",
+      "source_size": 32060,
+      "key_count": 1696,
+      "same_order": true,
+      "unique_primary_offsets": 1,
+      "role": "native_empty_placeholder_bank",
+      "counts": {
+        "source_only_empty_bank": 1696,
+        "physical_nonempty": 0,
+        "binary_escape_count": 0
+      }
+    }
+  },
+  "verified_source_wad_copies": {
+    "american": {
+      "disc_path": "/Global/american.wad",
+      "archive_sha256": "4872ea595b982c475f632ba9e00e9b6049ddd1787a4405170d8b3d5a1a419d71",
+      "lcl_member": 0,
+      "lcl_hash": "2c5a956f",
+      "lcl_sha256": "61d4ff2b223d78fff7974793e9255251910e408155014f1209125271dd0f5168",
+      "home_member": 4,
+      "home_hash": "590e9d45",
+      "home_member_name": "HOMEMESSAGE@hbm/HomeButton2/home.csv",
+      "home_sha256": "670d37a7857c66f677580793bf561a6c42e1fe52c7577847a24d49e648d9a664"
+    },
+    "english": {
+      "disc_path": "/Global/english.wad",
+      "archive_sha256": "ed6724a21345461cf384e9cfc9a16dfd00b1a198737f8cc2864b74b4c8151c2d",
+      "lcl_member": 0,
+      "lcl_hash": "2c5a956f",
+      "lcl_sha256": "6360481c13d17cf81fdb898ae629fcc89bea905304e13fb89f1fc09d44c7a09b",
+      "home_member": 4,
+      "home_hash": "590e9d45",
+      "home_member_name": "HOMEMESSAGE@hbm/HomeButton2/home.csv",
+      "home_sha256": "670d37a7857c66f677580793bf561a6c42e1fe52c7577847a24d49e648d9a664"
+    }
+  },
+  "files_sha256": {
+    "native_aligned.csv": "049dc2a06d74441a137b1f9acf41f3720834b09654c1c15495909a4647663fc0",
+    "native_unaligned.csv": "5d0866d21a21420c9734a0a505f3fa7cc9d09ff106ddba8c4d6abde807f3eccc",
+    "home_source_only.csv": "6f78a48f42828a54c8ec2784835276d6d5115c0015d7b75685455070a44da18b",
+    "alias_groups.csv": "8d264042b3063cb561dfd3c79e2ee4e13fe82940c0787f223f76d38014948e6f"
+  }
+}

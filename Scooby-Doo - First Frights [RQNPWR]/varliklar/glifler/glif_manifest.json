@@ -1,0 +1,1922 @@
+{
+  "source_pack_sha256": "0c9f6ca2a8cd69e2d348868be6beb3f86300b0c1d4a4983841355f9baf7431c9",
+  "ci8_unique_cells": 12,
+  "ci8_physical_cells": 336,
+  "groups": [
+    {
+      "font_type": "ui",
+      "source_font_signature": "fad95736d03719e22a5ca4997cfe2d53b6e24a778d1053ab1b09f676d43ee440",
+      "baseline_font_signature": "5871e21876cae11db28c03a64c2d6932875ad930bccdcd9e691da0e740f78bcd",
+      "source_descriptor_sha": "d5ad256fc2d6cb1a38aa6b13f56352e565ef1f26f7e9ec71c51454d9c1f0479f",
+      "source_sprite_sha": "3e16d217a7a68e3339fd10299ec2c273ed64f8f319c7a86c4c46286e075d12ac",
+      "source_atlas_sha": "60355e68d10834cdb67d15588c04882a7c4b6b1f297071a4ea41b5211091717e",
+      "source_palette_sha": "b9b43726b1c610c50f0665968afeff91d920f4fecfc630056b7997b6749bd419",
+      "palette_RGB5A3_hex": "00003000400050006000600070007000700076667777788879997aaa7bbb7ccc7ccc70007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000700070007000",
+      "allowed_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "sheet_size": [
+        94,
+        25
+      ],
+      "glyphs": [
+        {
+          "target": "Ğ",
+          "source_base": {
+            "character": "G",
+            "native_slot": 71,
+            "frame": 39,
+            "atlas_xyxy": [
+              171,
+              199,
+              188,
+              221
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              17
+            ],
+            "descriptor_record": "004701010020ffff",
+            "mapping": "00270000",
+            "frame_record": "b0b50b7000000001c00b000000000000000000013f2b00003f4700003f3c00003f5d000000110016000000000000001100020000f429000000000000",
+            "mask_sha256": "44b2e60a0301f351a52d85b690abf1486eacf1ba37357336b8081c66544fb21d"
+          },
+          "source_donor": {
+            "character": "Â",
+            "native_slot": 194,
+            "frame": 92,
+            "atlas_xyxy": [
+              152,
+              75,
+              170,
+              100
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              22
+            ],
+            "descriptor_record": "00c20101001effff",
+            "mapping": "005c0000",
+            "frame_record": "4336e2c4000000012c18000000000000000000013f1800003e9600003f2a00003ec80000001200190000000000000016000200003c2d000000000000",
+            "mask_sha256": "c70882fa4530058dcb3643d4089c6dbeb8481abfa0721b30be4aab35d34b19cb"
+          },
+          "target_native": {
+            "character": "Ğ",
+            "native_slot": 30,
+            "frame": 92,
+            "atlas_xyxy": [
+              152,
+              75,
+              170,
+              100
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              20
+            ],
+            "descriptor_record": "011e01010020ffff",
+            "mapping": "005c0000",
+            "frame_record": "4336e2c4000000012c18000000000000000000013f1800003e9600003f2a00003ec80000001200190000000000000014000200003c2d000000000000",
+            "mask_sha256": "dda55acefdadc2df0593c283a46a22908939abe5e43425b9aacc0101e959bb2e"
+          },
+          "native_mask_sha256": "dda55acefdadc2df0593c283a46a22908939abe5e43425b9aacc0101e959bb2e",
+          "sheet_xywh": [
+            0,
+            0,
+            18,
+            25
+          ]
+        },
+        {
+          "target": "ğ",
+          "source_base": {
+            "character": "g",
+            "native_slot": 103,
+            "frame": 67,
+            "atlas_xyxy": [
+              34,
+              116,
+              46,
+              135
+            ],
+            "rotation": 0,
+            "metrics": [
+              -1,
+              11
+            ],
+            "descriptor_record": "00670101001affff",
+            "mapping": "00430000",
+            "frame_record": "40ba6b4e000000015012000000000000000000013e0800003ee800003e3800003f070000000c001300000000ffff000b00020000ac2b000000000000",
+            "mask_sha256": "7cbc6eafed4103b0dc14936989da3e73f3ea192e7ba60a73ece325025e6522d6"
+          },
+          "source_donor": {
+            "character": "å",
+            "native_slot": 229,
+            "frame": 126,
+            "atlas_xyxy": [
+              113,
+              180,
+              126,
+              203
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              19
+            ],
+            "descriptor_record": "00e501010016ffff",
+            "mapping": "007e0000",
+            "frame_record": "ae3c0863000000012420000000000000000000013ee200003f3400003efc00003f4b0000000d00170000000000000013000200005c2f000000000000",
+            "mask_sha256": "b06bf8ed05362f816da4fcc2ffcaedc6a052d06cab5aff1403eaa40ab47a007d"
+          },
+          "target_native": {
+            "character": "ğ",
+            "native_slot": 31,
+            "frame": 126,
+            "atlas_xyxy": [
+              113,
+              180,
+              126,
+              203
+            ],
+            "rotation": 0,
+            "metrics": [
+              -1,
+              14
+            ],
+            "descriptor_record": "011f0101001affff",
+            "mapping": "007e0000",
+            "frame_record": "ae3c0863000000012420000000000000000000013ee200003f3400003efc00003f4b0000000d001700000000ffff000e000200005c2f000000000000",
+            "mask_sha256": "1efa5a2c5ebf33ef8dc036515fced21a2cb3c66c55e960d2bc0bb305f45198b4"
+          },
+          "native_mask_sha256": "1efa5a2c5ebf33ef8dc036515fced21a2cb3c66c55e960d2bc0bb305f45198b4",
+          "sheet_xywh": [
+            19,
+            0,
+            13,
+            23
+          ]
+        },
+        {
+          "target": "İ",
+          "source_base": {
+            "character": "I",
+            "native_slot": 73,
+            "frame": 41,
+            "atlas_xyxy": [
+              66,
+              194,
+              72,
+              213
+            ],
+            "rotation": 0,
+            "metrics": [
+              -1,
+              16
+            ],
+            "descriptor_record": "00490101000affff",
+            "mapping": "00290000",
+            "frame_record": "beb5217a00000001380c000000000000000000013e8400003f4200003e9000003f5500000006001300000000ffff001000020000142a000000000000",
+            "mask_sha256": "40668e646ce21e6a249edfb48d3bbfe3da163605209e32976b49bd0866edfe5b"
+          },
+          "source_donor": {
+            "character": "Ï",
+            "native_slot": 207,
+            "frame": 105,
+            "atlas_xyxy": [
+              165,
+              1,
+              177,
+              24
+            ],
+            "rotation": 0,
+            "metrics": [
+              -1,
+              20
+            ],
+            "descriptor_record": "00cf01010016ffff",
+            "mapping": "00690000",
+            "frame_record": "6f37280800000001381b000000000000000000013f2500003b8000003f3100003dc00000000c001700000000ffff0014000200000c2e000000000000",
+            "mask_sha256": "f7b31cfa89080c371413c1c87f20754fbc0047f4db12355429f74f6107c1a9ce"
+          },
+          "target_native": {
+            "character": "İ",
+            "native_slot": 256,
+            "frame": 105,
+            "atlas_xyxy": [
+              165,
+              1,
+              177,
+              24
+            ],
+            "rotation": 0,
+            "metrics": [
+              -4,
+              20
+            ],
+            "descriptor_record": "01300101000affff",
+            "mapping": "00690000",
+            "frame_record": "6f37280800000001381b000000000000000000013f2500003b8000003f3100003dc00000000c001700000000fffc0014000200000c2e000000000000",
+            "mask_sha256": "89a0460b2f45bf8dfbb2c98836bb3896304aed34c88fdc0b55102cec2cbd1f0c"
+          },
+          "native_mask_sha256": "89a0460b2f45bf8dfbb2c98836bb3896304aed34c88fdc0b55102cec2cbd1f0c",
+          "sheet_xywh": [
+            33,
+            0,
+            12,
+            23
+          ]
+        },
+        {
+          "target": "ı",
+          "source_base": {
+            "character": "i",
+            "native_slot": 105,
+            "frame": 69,
+            "atlas_xyxy": [
+              87,
+              63,
+              93,
+              83
+            ],
+            "rotation": 0,
+            "metrics": [
+              -1,
+              17
+            ],
+            "descriptor_record": "00690101000cffff",
+            "mapping": "00450000",
+            "frame_record": "3aba61dc00000001c812000000000000000000013eae00003e7c00003eba00003ea600000006001400000000ffff001100020000cc2b000000000000",
+            "mask_sha256": "68ac535adeb8c1f17032109b0eb3fbf98db245c704c2309875e1e79ad17da7c8"
+          },
+          "source_donor": {
+            "character": "ð",
+            "native_slot": 240,
+            "frame": 137,
+            "atlas_xyxy": [
+              54,
+              152,
+              66,
+              172
+            ],
+            "rotation": 0,
+            "metrics": [
+              1,
+              17
+            ],
+            "descriptor_record": "00f001010014ffff",
+            "mapping": "00890000",
+            "frame_record": "c342e53700000001b822000000000000000000013e5800003f1800003e8400003f2c0000000c00140000000000010011000200000c30000000000000",
+            "mask_sha256": "d4afedfd45b8dcf1e8bbc49b668abfe53e10a6b032902ea4872eb31071dff718"
+          },
+          "target_native": {
+            "character": "ı",
+            "native_slot": 257,
+            "frame": 137,
+            "atlas_xyxy": [
+              54,
+              152,
+              66,
+              172
+            ],
+            "rotation": 0,
+            "metrics": [
+              -4,
+              17
+            ],
+            "descriptor_record": "01310101000cffff",
+            "mapping": "00890000",
+            "frame_record": "c342e53700000001b822000000000000000000013e5800003f1800003e8400003f2c0000000c001400000000fffc0011000200000c30000000000000",
+            "mask_sha256": "4baf791e8c4975926059a88eb3e97bffdf7fd412d787d71e082fc84e675c0f00"
+          },
+          "native_mask_sha256": "4baf791e8c4975926059a88eb3e97bffdf7fd412d787d71e082fc84e675c0f00",
+          "sheet_xywh": [
+            46,
+            0,
+            12,
+            20
+          ]
+        },
+        {
+          "target": "Ş",
+          "source_base": {
+            "character": "S",
+            "native_slot": 83,
+            "frame": 51,
+            "atlas_xyxy": [
+              153,
+              50,
+              169,
+              70
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              16
+            ],
+            "descriptor_record": "00530101001effff",
+            "mapping": "00330000",
+            "frame_record": "b4b2d32500000001900e000000000000000000013f1900003e4800003f2900003e8c000000100014000000000000001000020000b42a000000000000",
+            "mask_sha256": "a6dedc17fde7b7dc1081bd4031967660f1194cc3c3d2da0f428de8c9f55f2d6a"
+          },
+          "source_donor": {
+            "character": "Õ",
+            "native_slot": 213,
+            "frame": 111,
+            "atlas_xyxy": [
+              133,
+              50,
+              152,
+              74
+            ],
+            "rotation": 0,
+            "metrics": [
+              -1,
+              21
+            ],
+            "descriptor_record": "00d501010022ffff",
+            "mapping": "006f0000",
+            "frame_record": "b23e4d4600000001a01c000000000000000000013f0500003e4800003f1800003e9400000013001800000000ffff0015000200006c2e000000000000",
+            "mask_sha256": "27641c69a524ca5105b6bc12f5b13cc4cdf9bb71857e1b94294421a6d180f88b"
+          },
+          "target_native": {
+            "character": "Ş",
+            "native_slot": 94,
+            "frame": 111,
+            "atlas_xyxy": [
+              133,
+              50,
+              152,
+              74
+            ],
+            "rotation": 0,
+            "metrics": [
+              -1,
+              16
+            ],
+            "descriptor_record": "015e0101001effff",
+            "mapping": "006f0000",
+            "frame_record": "b23e4d4600000001a01c000000000000000000013f0500003e4800003f1800003e9400000013001800000000ffff0010000200006c2e000000000000",
+            "mask_sha256": "78629035f44d561edcbeb6d5ff723b2f9fe5c29d312f6c3e3a729953f58e90fb"
+          },
+          "native_mask_sha256": "78629035f44d561edcbeb6d5ff723b2f9fe5c29d312f6c3e3a729953f58e90fb",
+          "sheet_xywh": [
+            59,
+            0,
+            19,
+            24
+          ]
+        },
+        {
+          "target": "ş",
+          "source_base": {
+            "character": "s",
+            "native_slot": 115,
+            "frame": 79,
+            "atlas_xyxy": [
+              1,
+              99,
+              14,
+              115
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              12
+            ],
+            "descriptor_record": "007301010018ffff",
+            "mapping": "004f0000",
+            "frame_record": "bcb75ceb000000012015000000000000000000013b8000003ec600003d6000003ee60000000d0010000000000000000c000200006c2c000000000000",
+            "mask_sha256": "a2dd2b6e92662cd48df8ea9067fb5bfd900b1d14038959e08d43ec337b34eb30"
+          },
+          "source_donor": {
+            "character": "ý",
+            "native_slot": 253,
+            "frame": 149,
+            "atlas_xyxy": [
+              171,
+              147,
+              186,
+              172
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              18
+            ],
+            "descriptor_record": "00fd01010016ffff",
+            "mapping": "00950000",
+            "frame_record": "af42c5bb000000018825000000000000000000013f2b00003f1300003f3a00003f2c0000000f0019000000000000001200020000cc30000000000000",
+            "mask_sha256": "1ce2ede86655ef3987b4d4165ff15a327b143586c16c35106391155406579669"
+          },
+          "target_native": {
+            "character": "ş",
+            "native_slot": 258,
+            "frame": 149,
+            "atlas_xyxy": [
+              171,
+              147,
+              186,
+              172
+            ],
+            "rotation": 0,
+            "metrics": [
+              -1,
+              12
+            ],
+            "descriptor_record": "015f01010018ffff",
+            "mapping": "00950000",
+            "frame_record": "af42c5bb000000018825000000000000000000013f2b00003f1300003f3a00003f2c0000000f001900000000ffff000c00020000cc30000000000000",
+            "mask_sha256": "cd03ffa84f974e136bbb59d795e7b813778c99dc0efd80eb80c0f79bcd6f3ec3"
+          },
+          "native_mask_sha256": "cd03ffa84f974e136bbb59d795e7b813778c99dc0efd80eb80c0f79bcd6f3ec3",
+          "sheet_xywh": [
+            79,
+            0,
+            15,
+            25
+          ]
+        }
+      ],
+      "png": "ui_CI8_calisma.png",
+      "identities": [
+        {
+          "chunk": 20,
+          "source_key": 65153173,
+          "source_offset": 302801536,
+          "source_length": 3066644,
+          "target_offset": 302801536,
+          "target_length": 3045089
+        },
+        {
+          "chunk": 21,
+          "source_key": 65916498,
+          "source_offset": 105369536,
+          "source_length": 8897059,
+          "target_offset": 105369536,
+          "target_length": 8856130
+        },
+        {
+          "chunk": 29,
+          "source_key": 96139774,
+          "source_offset": 352529792,
+          "source_length": 4462544,
+          "target_offset": 352529792,
+          "target_length": 4442216
+        },
+        {
+          "chunk": 99,
+          "source_key": 288765610,
+          "source_offset": 119663232,
+          "source_length": 3286119,
+          "target_offset": 119663232,
+          "target_length": 3265884
+        },
+        {
+          "chunk": 176,
+          "source_key": 493897112,
+          "source_offset": 620218880,
+          "source_length": 6469100,
+          "target_offset": 620218880,
+          "target_length": 6448514
+        },
+        {
+          "chunk": 195,
+          "source_key": 559247605,
+          "source_offset": 430974592,
+          "source_length": 4224737,
+          "target_offset": 430974592,
+          "target_length": 4204380
+        },
+        {
+          "chunk": 198,
+          "source_key": 570439565,
+          "source_offset": 496430016,
+          "source_length": 4289369,
+          "target_offset": 496430016,
+          "target_length": 4269505
+        },
+        {
+          "chunk": 205,
+          "source_key": 605518656,
+          "source_offset": 577676928,
+          "source_length": 3258765,
+          "target_offset": 577676928,
+          "target_length": 3240155
+        },
+        {
+          "chunk": 214,
+          "source_key": 623059642,
+          "source_offset": 526985856,
+          "source_length": 3672679,
+          "target_offset": 526985856,
+          "target_length": 3660080
+        },
+        {
+          "chunk": 342,
+          "source_key": 989014839,
+          "source_offset": 634159680,
+          "source_length": 6468971,
+          "target_offset": 634159680,
+          "target_length": 6448395
+        },
+        {
+          "chunk": 345,
+          "source_key": 1006252643,
+          "source_offset": 123902272,
+          "source_length": 4163964,
+          "target_offset": 123902272,
+          "target_length": 4132633
+        },
+        {
+          "chunk": 382,
+          "source_key": 1113798257,
+          "source_offset": 152630592,
+          "source_length": 3271757,
+          "target_offset": 152630592,
+          "target_length": 3255422
+        },
+        {
+          "chunk": 443,
+          "source_key": 1325162017,
+          "source_offset": 298490432,
+          "source_length": 4023868,
+          "target_offset": 298490432,
+          "target_length": 4006769
+        },
+        {
+          "chunk": 474,
+          "source_key": 1417025846,
+          "source_offset": 239728512,
+          "source_length": 2920067,
+          "target_offset": 239728512,
+          "target_length": 2904502
+        },
+        {
+          "chunk": 483,
+          "source_key": 1440311952,
+          "source_offset": 641677056,
+          "source_length": 6468982,
+          "target_offset": 641677056,
+          "target_length": 6448396
+        },
+        {
+          "chunk": 576,
+          "source_key": 1742406699,
+          "source_offset": 566225600,
+          "source_length": 3271597,
+          "target_offset": 566225600,
+          "target_length": 3259423
+        },
+        {
+          "chunk": 642,
+          "source_key": 1955981364,
+          "source_offset": 255174400,
+          "source_length": 3911789,
+          "target_offset": 255174400,
+          "target_length": 3885734
+        },
+        {
+          "chunk": 644,
+          "source_key": 1958737242,
+          "source_offset": 229337088,
+          "source_length": 3708582,
+          "target_offset": 229337088,
+          "target_length": 3695981
+        },
+        {
+          "chunk": 657,
+          "source_key": 2031777219,
+          "source_offset": 250795712,
+          "source_length": 4331255,
+          "target_offset": 250795712,
+          "target_length": 4302637
+        },
+        {
+          "chunk": 674,
+          "source_key": 2070426823,
+          "source_offset": 626688192,
+          "source_length": 6495485,
+          "target_offset": 626688192,
+          "target_length": 6473554
+        },
+        {
+          "chunk": 699,
+          "source_key": 2164580091,
+          "source_offset": 334925248,
+          "source_length": 3940515,
+          "target_offset": 334925248,
+          "target_length": 3924653
+        },
+        {
+          "chunk": 751,
+          "source_key": 2318632228,
+          "source_offset": 412750592,
+          "source_length": 3336523,
+          "target_offset": 412750592,
+          "target_length": 3323978
+        },
+        {
+          "chunk": 775,
+          "source_key": 2416301895,
+          "source_offset": 468335360,
+          "source_length": 3403911,
+          "target_offset": 468335360,
+          "target_length": 3391847
+        },
+        {
+          "chunk": 912,
+          "source_key": 2831396227,
+          "source_offset": 442568832,
+          "source_length": 3159025,
+          "target_offset": 442568832,
+          "target_length": 3146583
+        },
+        {
+          "chunk": 979,
+          "source_key": 3039490081,
+          "source_offset": 378178880,
+          "source_length": 3735796,
+          "target_offset": 378178880,
+          "target_length": 3725765
+        },
+        {
+          "chunk": 1076,
+          "source_key": 3328734494,
+          "source_offset": 654924544,
+          "source_length": 2368895,
+          "target_offset": 654924544,
+          "target_length": 2359155
+        },
+        {
+          "chunk": 1091,
+          "source_key": 3380185786,
+          "source_offset": 615441856,
+          "source_length": 3675669,
+          "target_offset": 615441856,
+          "target_length": 3660737
+        },
+        {
+          "chunk": 1131,
+          "source_key": 3484422740,
+          "source_offset": 386751040,
+          "source_length": 2928351,
+          "target_offset": 386751040,
+          "target_length": 2916573
+        },
+        {
+          "chunk": 1140,
+          "source_key": 3502541771,
+          "source_offset": 204930176,
+          "source_length": 3783590,
+          "target_offset": 204930176,
+          "target_length": 3767984
+        },
+        {
+          "chunk": 1147,
+          "source_key": 3524462330,
+          "source_offset": 588072832,
+          "source_length": 4541769,
+          "target_offset": 588072832,
+          "target_length": 4507998
+        },
+        {
+          "chunk": 1217,
+          "source_key": 3730740072,
+          "source_offset": 181519552,
+          "source_length": 3530207,
+          "target_offset": 181519552,
+          "target_length": 3514771
+        },
+        {
+          "chunk": 1272,
+          "source_key": 3948248084,
+          "source_offset": 289429760,
+          "source_length": 3937660,
+          "target_offset": 289429760,
+          "target_length": 3922358
+        }
+      ]
+    },
+    {
+      "font_type": "subtitle",
+      "source_font_signature": "67e87dce6c1c5bd9e8ff79209e859448922f5f8ff0dc3c4ddd04b3cb518b1da2",
+      "baseline_font_signature": "af38ca8885724ee6c58f1438d83dbf9d6a6b9b66e613ead54f0153714323ebd6",
+      "source_descriptor_sha": "b0fb930f661193e2fcf844a54950182f80ebd1c8dfaca22c7520db9dc2b4c7b6",
+      "source_sprite_sha": "09c47ff29f9295399c2fa18baabd2a274d3eff7b791dc4c9ce07a0a4d2bd5952",
+      "source_atlas_sha": "e1197c4a1e0bb93816a7ba9d8a7e289b53854cd01e794ba27555d352fd162a3f",
+      "source_palette_sha": "773eaaaa9d60aa0e6637f8fa5acd814ca685aad4fcc35900b2a4be3537bbe94e",
+      "palette_RGB5A3_hex": "000000000000000010001000100010001000200020002000200030003000300030004000400040004000500050005000600060006000700070007000700050005000600070007000700070007111711161107210611171117210721172207211722172227320722273207321742172227330740a733173337421750b7430751a733375187431750b74307432750c751a75317333760d75287444762774427641761d754074447635761d7642754276367555772d7552755276427736764675557742772d76507555755275557752772e75557662776177466555785275557662773e78527666783e76667666785577637862783e7763766678637871784e7963784e77777773796379717777797377777971787477777974788477777a74798178887a747a83788879847a8278887a8479947a817b84788879957b917b8379997b857b9179997a9579997c927b917aa57b9579997aa57c957ca27aaa7ba57ca17aaa7ca17aaa7ba57aaa7da17bb67aaa7db17aaa7bb60aaa7bbb7bbb7cb67cb67bbb7bbb7cc77bbb7bbb7cc77ccc7cc77dc77ccc7ccc7dc87ccc7dd87ccc7dd87ddd7dd97ddd7ed97ddd7ddd7eda7ddd0ddd7eee7eee7eee7eee7eee7eee0eee0eee1eee7fff7fff7fff7fff7fff7fff0fff0fff0fff0fff0fff1fff1fff1fff1fff1fff2fff2fff2fff2fff3fff3fff3fff4fff4fff5fff5fff6fff6fff7fff",
+      "allowed_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255
+      ],
+      "sheet_size": [
+        80,
+        20
+      ],
+      "glyphs": [
+        {
+          "target": "Ğ",
+          "source_base": {
+            "character": "G",
+            "native_slot": 71,
+            "frame": 40,
+            "atlas_xyxy": [
+              172,
+              51,
+              185,
+              67
+            ],
+            "rotation": 0,
+            "metrics": [
+              -1,
+              15
+            ],
+            "descriptor_record": "00470104001affff",
+            "mapping": "00280000",
+            "frame_record": "b0b50b70000000015c0c000000000000000000013f2c00003e4c00003f3900003e860000000d001000000000ffff000f00020000e831000000000000",
+            "mask_sha256": "ce43a856d2da322a5dbd55aca6d2d857e74750bfa29a0a934ff12a412e00c891"
+          },
+          "source_donor": {
+            "character": "Â",
+            "native_slot": 194,
+            "frame": 109,
+            "atlas_xyxy": [
+              84,
+              220,
+              97,
+              239
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              19
+            ],
+            "descriptor_record": "00c201040018004e",
+            "mapping": "006d0000",
+            "frame_record": "4336e2c400000001881c000000000000000000013ea800003f5c00003ec200003f6f0000000d00130000000000000013000200009836000000000000",
+            "mask_sha256": "40880ca1f5157e7a7b29efae7e50fc83347b13a2c80b828fe23b2a5608f65825"
+          },
+          "target_native": {
+            "character": "Ğ",
+            "native_slot": 30,
+            "frame": 109,
+            "atlas_xyxy": [
+              84,
+              220,
+              97,
+              239
+            ],
+            "rotation": 0,
+            "metrics": [
+              -1,
+              18
+            ],
+            "descriptor_record": "011e0104001affff",
+            "mapping": "006d0000",
+            "frame_record": "4336e2c400000001881c000000000000000000013ea800003f5c00003ec200003f6f0000000d001300000000ffff0012000200009836000000000000",
+            "mask_sha256": "e3ff77253e15f9f693afe7121043fe01f7da9e15b8400699a538ab8f538bbcd4"
+          },
+          "native_mask_sha256": "e3ff77253e15f9f693afe7121043fe01f7da9e15b8400699a538ab8f538bbcd4",
+          "sheet_xywh": [
+            0,
+            0,
+            13,
+            19
+          ]
+        },
+        {
+          "target": "ğ",
+          "source_base": {
+            "character": "g",
+            "native_slot": 103,
+            "frame": 72,
+            "atlas_xyxy": [
+              211,
+              35,
+              224,
+              51
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              12
+            ],
+            "descriptor_record": "0067010400180005",
+            "mapping": "00480000",
+            "frame_record": "40ba6b4e00000001dc13000000000000000000013f5300003e0c00003f6000003e4c0000000d0010000000000000000c000200000834000000000000",
+            "mask_sha256": "397893798f06e834dbc06c954810ad394145b562336dc0408aff30d4fe986aca"
+          },
+          "source_donor": {
+            "character": "å",
+            "native_slot": 229,
+            "frame": 143,
+            "atlas_xyxy": [
+              37,
+              176,
+              50,
+              194
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              18
+            ],
+            "descriptor_record": "00e50104001a0152",
+            "mapping": "008f0000",
+            "frame_record": "ae3c0863000000018024000000000000000000013e1400003f3000003e4800003f420000000d0012000000000000001200020000b838000000000000",
+            "mask_sha256": "61daab4263589f402107ee86f854268677f70338dcde23378df7dbbc9cda7058"
+          },
+          "target_native": {
+            "character": "ğ",
+            "native_slot": 31,
+            "frame": 143,
+            "atlas_xyxy": [
+              37,
+              176,
+              50,
+              194
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              14
+            ],
+            "descriptor_record": "011f01040018ffff",
+            "mapping": "008f0000",
+            "frame_record": "ae3c0863000000018024000000000000000000013e1400003f3000003e4800003f420000000d0012000000000000000e00020000b838000000000000",
+            "mask_sha256": "fb74e3230430eea4518d67fe0af238135b320af51a04faedf5b781d67a9b2d51"
+          },
+          "native_mask_sha256": "fb74e3230430eea4518d67fe0af238135b320af51a04faedf5b781d67a9b2d51",
+          "sheet_xywh": [
+            14,
+            0,
+            13,
+            18
+          ]
+        },
+        {
+          "target": "İ",
+          "source_base": {
+            "character": "I",
+            "native_slot": 73,
+            "frame": 42,
+            "atlas_xyxy": [
+              134,
+              250,
+              150,
+              255
+            ],
+            "rotation": 4,
+            "metrics": [
+              -1,
+              15
+            ],
+            "descriptor_record": "00490104000cffff",
+            "mapping": "002a0000",
+            "frame_record": "beb5217a00000001d40c000000000000000000013f0600003f7a00003f1600003f7f00000005001000000004ffff000f000200000832000000000000",
+            "mask_sha256": "1fad3c5833d390dec456ceb7f719025537ea3fefc123d212ab95005927d69b1d"
+          },
+          "source_donor": {
+            "character": "Î",
+            "native_slot": 206,
+            "frame": 121,
+            "atlas_xyxy": [
+              151,
+              1,
+              161,
+              21
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              19
+            ],
+            "descriptor_record": "00ce01040014ffff",
+            "mapping": "00790000",
+            "frame_record": "72372cc100000001581f000000000000000000013f1700003b8000003f2100003da80000000a00140000000000000013000200005837000000000000",
+            "mask_sha256": "5c8a00adc4a61737e9ecaa4f71b88f82aa74c3abd009af52fbb414160b65b606"
+          },
+          "target_native": {
+            "character": "İ",
+            "native_slot": 256,
+            "frame": 121,
+            "atlas_xyxy": [
+              151,
+              1,
+              161,
+              21
+            ],
+            "rotation": 0,
+            "metrics": [
+              -3,
+              19
+            ],
+            "descriptor_record": "01300104000cffff",
+            "mapping": "00790000",
+            "frame_record": "72372cc100000001581f000000000000000000013f1700003b8000003f2100003da80000000a001400000000fffd0013000200005837000000000000",
+            "mask_sha256": "285e09ffded375c68d3bf6ce9c0e50a65ecf09025b63722c595f15c6cb39a585"
+          },
+          "native_mask_sha256": "285e09ffded375c68d3bf6ce9c0e50a65ecf09025b63722c595f15c6cb39a585",
+          "sheet_xywh": [
+            28,
+            0,
+            10,
+            20
+          ]
+        },
+        {
+          "target": "ı",
+          "source_base": {
+            "character": "i",
+            "native_slot": 105,
+            "frame": 74,
+            "atlas_xyxy": [
+              25,
+              102,
+              31,
+              117
+            ],
+            "rotation": 0,
+            "metrics": [
+              -1,
+              15
+            ],
+            "descriptor_record": "0069010400100147",
+            "mapping": "004a0000",
+            "frame_record": "3aba61dc000000015414000000000000000000013dc800003ecc00003df800003eea00000006000f00000000ffff000f000200002834000000000000",
+            "mask_sha256": "a20077f65eec2b23a835ce793cf6981d6f0fc6220898fb342ea83189459d18bf"
+          },
+          "source_donor": {
+            "character": "ð",
+            "native_slot": 240,
+            "frame": 154,
+            "atlas_xyxy": [
+              86,
+              1,
+              98,
+              18
+            ],
+            "rotation": 0,
+            "metrics": [
+              -1,
+              16
+            ],
+            "descriptor_record": "00f00104001affff",
+            "mapping": "009a0000",
+            "frame_record": "c342e537000000011427000000000000000000013eac00003b8000003ec400003d900000000c001100000000ffff0010000200006839000000000000",
+            "mask_sha256": "547d1456d6e751dd413bd4115387da34e3eda633278bffc9e236a5a78becf3db"
+          },
+          "target_native": {
+            "character": "ı",
+            "native_slot": 257,
+            "frame": 154,
+            "atlas_xyxy": [
+              86,
+              1,
+              98,
+              18
+            ],
+            "rotation": 0,
+            "metrics": [
+              -4,
+              15
+            ],
+            "descriptor_record": "013101040010ffff",
+            "mapping": "009a0000",
+            "frame_record": "c342e537000000011427000000000000000000013eac00003b8000003ec400003d900000000c001100000000fffc000f000200006839000000000000",
+            "mask_sha256": "4eb386cf3930e733d999f5065e5d1e54738dd566d66749e271cbf6dee977c53e"
+          },
+          "native_mask_sha256": "4eb386cf3930e733d999f5065e5d1e54738dd566d66749e271cbf6dee977c53e",
+          "sheet_xywh": [
+            39,
+            0,
+            12,
+            17
+          ]
+        },
+        {
+          "target": "Ş",
+          "source_base": {
+            "character": "S",
+            "native_slot": 83,
+            "frame": 52,
+            "atlas_xyxy": [
+              203,
+              1,
+              215,
+              17
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              15
+            ],
+            "descriptor_record": "0053010000180214",
+            "mapping": "00340000",
+            "frame_record": "b4b2d325000000012c0f000000000000000000013f4b00003b8000003f5700003d880000000c0010000000000000000f00020000a832000000000000",
+            "mask_sha256": "11c6bf0e893646e6b4acd8657aa412fff6cee8a138e3774f46918ddace2c649d"
+          },
+          "source_donor": {
+            "character": "Ý",
+            "native_slot": 221,
+            "frame": 135,
+            "atlas_xyxy": [
+              173,
+              96,
+              187,
+              115
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              19
+            ],
+            "descriptor_record": "00dd0104001affff",
+            "mapping": "00870000",
+            "frame_record": "633dd0e900000001a022000000000000000000013f2d00003ec000003f3b00003ee60000000e00130000000000000013000200003838000000000000",
+            "mask_sha256": "6e93ab159e52c48892e3b2ee5712f6d7c55f3b27d0886a6c22291138da79aa43"
+          },
+          "target_native": {
+            "character": "Ş",
+            "native_slot": 259,
+            "frame": 135,
+            "atlas_xyxy": [
+              173,
+              96,
+              187,
+              115
+            ],
+            "rotation": 0,
+            "metrics": [
+              -1,
+              15
+            ],
+            "descriptor_record": "015e01000018ffff",
+            "mapping": "00870000",
+            "frame_record": "633dd0e900000001a022000000000000000000013f2d00003ec000003f3b00003ee60000000e001300000000ffff000f000200003838000000000000",
+            "mask_sha256": "329d31e573ddcd25a82960bb41db7037ee84eb83e2c5e01d3963b5c55d492102"
+          },
+          "native_mask_sha256": "329d31e573ddcd25a82960bb41db7037ee84eb83e2c5e01d3963b5c55d492102",
+          "sheet_xywh": [
+            52,
+            0,
+            14,
+            19
+          ]
+        },
+        {
+          "target": "ş",
+          "source_base": {
+            "character": "s",
+            "native_slot": 115,
+            "frame": 84,
+            "atlas_xyxy": [
+              1,
+              193,
+              13,
+              207
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              13
+            ],
+            "descriptor_record": "0073010400160007",
+            "mapping": "00540000",
+            "frame_record": "bcb75ceb00000001ac16000000000000000000013b8000003f4100003d5000003f4f0000000c000e000000000000000d00020000c834000000000000",
+            "mask_sha256": "c3a9cace6b9cd547190314930ca84c24f069e205676ace20b53a32ad19359da8"
+          },
+          "source_donor": {
+            "character": "ý",
+            "native_slot": 253,
+            "frame": 166,
+            "atlas_xyxy": [
+              232,
+              96,
+              245,
+              116
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              16
+            ],
+            "descriptor_record": "00fd01040016ffff",
+            "mapping": "00a60000",
+            "frame_record": "af42c5bb00000001e429000000000000000000013f6800003ec000003f7500003ee80000000d0014000000000000001000020000283a000000000000",
+            "mask_sha256": "84406add4dae40716a5506aef007231c6c4e7f6bc61cbc5bb5255182af8ac5da"
+          },
+          "target_native": {
+            "character": "ş",
+            "native_slot": 260,
+            "frame": 166,
+            "atlas_xyxy": [
+              232,
+              96,
+              245,
+              116
+            ],
+            "rotation": 0,
+            "metrics": [
+              0,
+              13
+            ],
+            "descriptor_record": "015f01040016ffff",
+            "mapping": "00a60000",
+            "frame_record": "af42c5bb00000001e429000000000000000000013f6800003ec000003f7500003ee80000000d0014000000000000000d00020000283a000000000000",
+            "mask_sha256": "2c099a0c6482e8800d1531b7e01df1746a61d3070dfa07d9c2862840044504a6"
+          },
+          "native_mask_sha256": "2c099a0c6482e8800d1531b7e01df1746a61d3070dfa07d9c2862840044504a6",
+          "sheet_xywh": [
+            67,
+            0,
+            13,
+            20
+          ]
+        }
+      ],
+      "png": "subtitle_CI8_calisma.png",
+      "identities": [
+        {
+          "chunk": 107,
+          "source_key": 310425056,
+          "source_offset": 569545984,
+          "source_length": 463004,
+          "target_offset": 569545984,
+          "target_length": 460383
+        },
+        {
+          "chunk": 211,
+          "source_key": 620877252,
+          "source_offset": 633725888,
+          "source_length": 433658,
+          "target_offset": 633725888,
+          "target_length": 431664
+        },
+        {
+          "chunk": 235,
+          "source_key": 683026530,
+          "source_offset": 500768256,
+          "source_length": 337815,
+          "target_offset": 500768256,
+          "target_length": 336387
+        },
+        {
+          "chunk": 239,
+          "source_key": 692043437,
+          "source_offset": 619189696,
+          "source_length": 445226,
+          "target_offset": 619189696,
+          "target_length": 443565
+        },
+        {
+          "chunk": 261,
+          "source_key": 759072206,
+          "source_offset": 381968384,
+          "source_length": 328862,
+          "target_offset": 381968384,
+          "target_length": 327482
+        },
+        {
+          "chunk": 277,
+          "source_key": 822941764,
+          "source_offset": 471811328,
+          "source_length": 460145,
+          "target_offset": 471811328,
+          "target_length": 458084
+        },
+        {
+          "chunk": 336,
+          "source_key": 974648543,
+          "source_offset": 416140864,
+          "source_length": 369048,
+          "target_offset": 416140864,
+          "target_length": 367328
+        },
+        {
+          "chunk": 344,
+          "source_key": 997635627,
+          "source_offset": 185583744,
+          "source_length": 332989,
+          "target_offset": 185583744,
+          "target_length": 331380
+        },
+        {
+          "chunk": 346,
+          "source_key": 1006440239,
+          "source_offset": 389733056,
+          "source_length": 238217,
+          "target_offset": 389733056,
+          "target_length": 236884
+        },
+        {
+          "chunk": 364,
+          "source_key": 1060513185,
+          "source_offset": 242696000,
+          "source_length": 238217,
+          "target_offset": 242696000,
+          "target_length": 236884
+        },
+        {
+          "chunk": 393,
+          "source_key": 1144165786,
+          "source_offset": 435252992,
+          "source_length": 386890,
+          "target_offset": 435252992,
+          "target_length": 383961
+        },
+        {
+          "chunk": 557,
+          "source_key": 1684117303,
+          "source_offset": 103728384,
+          "source_length": 318900,
+          "target_offset": 103728384,
+          "target_length": 315480
+        },
+        {
+          "chunk": 561,
+          "source_key": 1692527219,
+          "source_offset": 577307136,
+          "source_length": 369550,
+          "target_offset": 577307136,
+          "target_length": 366629
+        },
+        {
+          "chunk": 740,
+          "source_key": 2280869056,
+          "source_offset": 208761152,
+          "source_length": 426424,
+          "target_offset": 208761152,
+          "target_length": 424307
+        },
+        {
+          "chunk": 744,
+          "source_key": 2291534376,
+          "source_offset": 445800000,
+          "source_length": 238217,
+          "target_offset": 445800000,
+          "target_length": 236884
+        },
+        {
+          "chunk": 815,
+          "source_key": 2524927661,
+          "source_offset": 530707392,
+          "source_length": 433645,
+          "target_offset": 530707392,
+          "target_length": 431658
+        },
+        {
+          "chunk": 875,
+          "source_key": 2705684880,
+          "source_offset": 338919424,
+          "source_length": 358313,
+          "target_offset": 338919424,
+          "target_length": 356843
+        },
+        {
+          "chunk": 890,
+          "source_key": 2765535471,
+          "source_offset": 293416192,
+          "source_length": 329613,
+          "target_offset": 293416192,
+          "target_length": 328343
+        },
+        {
+          "chunk": 940,
+          "source_key": 2940695502,
+          "source_offset": 302563072,
+          "source_length": 238217,
+          "target_offset": 302563072,
+          "target_length": 236884
+        },
+        {
+          "chunk": 993,
+          "source_key": 3073832830,
+          "source_offset": 155949760,
+          "source_length": 439072,
+          "target_offset": 155949760,
+          "target_length": 436389
+        },
+        {
+          "chunk": 1105,
+          "source_key": 3422758125,
+          "source_offset": 592663424,
+          "source_length": 474552,
+          "target_offset": 592663424,
+          "target_length": 471800
+        },
+        {
+          "chunk": 1176,
+          "source_key": 3624058728,
+          "source_offset": 250359232,
+          "source_length": 436223,
+          "target_offset": 250359232,
+          "target_length": 433260
+        },
+        {
+          "chunk": 1331,
+          "source_key": 4140036365,
+          "source_offset": 233092992,
+          "source_length": 521937,
+          "target_offset": 233092992,
+          "target_length": 518223
+        },
+        {
+          "chunk": 1360,
+          "source_key": 4228629145,
+          "source_offset": 357046080,
+          "source_length": 551255,
+          "target_offset": 357046080,
+          "target_length": 548114
+        }
+      ]
+    }
+  ],
+  "home": {
+    "source_font_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+    "baseline_font_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+    "source_cmap_sha": "1c6c518977bf6987dd890ecb3ce27fa6082d47b3e00e6aa77e94df5127172f04",
+    "old_metrics_count": 108,
+    "target_metrics_count": 121,
+    "source_geometry": [
+      29,
+      31,
+      25,
+      30,
+      4096,
+      14,
+      1,
+      8,
+      32,
+      256
+    ],
+    "target_geometry": [
+      29,
+      31,
+      25,
+      30,
+      4096,
+      16,
+      1,
+      8,
+      32,
+      256
+    ],
+    "sheet_size": [
+      389,
+      31
+    ],
+    "glyphs": [
+      {
+        "codepoint": 75,
+        "gid": 108,
+        "target_metrics": [
+          0,
+          18,
+          17
+        ],
+        "native_cell": [
+          13,
+          1,
+          129
+        ],
+        "sheet_xywh": [
+          0,
+          0,
+          29,
+          31
+        ],
+        "native_mask_sha256": "48aaf9069f63cd571f29e4be6ec5ae1e55cdac6506db511cf32f9e2bddd1ab5b"
+      },
+      {
+        "codepoint": 89,
+        "gid": 109,
+        "target_metrics": [
+          0,
+          18,
+          17
+        ],
+        "native_cell": [
+          13,
+          1,
+          161
+        ],
+        "sheet_xywh": [
+          30,
+          0,
+          29,
+          31
+        ],
+        "native_mask_sha256": "8a546df357300642b39fa8d0a963be21e32387aff7752741b4f0617d55450a8c"
+      },
+      {
+        "codepoint": 199,
+        "gid": 110,
+        "target_metrics": [
+          0,
+          19,
+          19
+        ],
+        "native_cell": [
+          13,
+          1,
+          193
+        ],
+        "sheet_xywh": [
+          60,
+          0,
+          29,
+          31
+        ],
+        "native_mask_sha256": "7feb4cfb5e60803500f2771b121615c1f5b03996bff46b89a105b58708c4763d"
+      },
+      {
+        "codepoint": 214,
+        "gid": 111,
+        "target_metrics": [
+          0,
+          20,
+          20
+        ],
+        "native_cell": [
+          13,
+          1,
+          225
+        ],
+        "sheet_xywh": [
+          90,
+          0,
+          29,
+          31
+        ],
+        "native_mask_sha256": "137a68dfd92c2f456f78b58e4a5c85e9b590fbf3c14c2519edeb27e92dadb1ab"
+      },
+      {
+        "codepoint": 220,
+        "gid": 112,
+        "target_metrics": [
+          0,
+          19,
+          19
+        ],
+        "native_cell": [
+          14,
+          1,
+          1
+        ],
+        "sheet_xywh": [
+          120,
+          0,
+          29,
+          31
+        ],
+        "native_mask_sha256": "02d6c4fd93c4cf8b13d52c61e229e3939647dde82ba83742d7fccc2824c027ad"
+      },
+      {
+        "codepoint": 231,
+        "gid": 113,
+        "target_metrics": [
+          0,
+          13,
+          13
+        ],
+        "native_cell": [
+          14,
+          1,
+          33
+        ],
+        "sheet_xywh": [
+          150,
+          0,
+          29,
+          31
+        ],
+        "native_mask_sha256": "79267a8c9bb410d9fa9f481135dd0dd6fd47394ed0e27e9063722b30a4eaeb3f"
+      },
+      {
+        "codepoint": 246,
+        "gid": 114,
+        "target_metrics": [
+          0,
+          14,
+          14
+        ],
+        "native_cell": [
+          14,
+          1,
+          65
+        ],
+        "sheet_xywh": [
+          180,
+          0,
+          29,
+          31
+        ],
+        "native_mask_sha256": "aab03d84ac984dc0396378eeca74678205a8f968a19e1a09f480d12ce244e20c"
+      },
+      {
+        "codepoint": 286,
+        "gid": 115,
+        "target_metrics": [
+          0,
+          20,
+          20
+        ],
+        "native_cell": [
+          14,
+          1,
+          97
+        ],
+        "sheet_xywh": [
+          210,
+          0,
+          29,
+          31
+        ],
+        "native_mask_sha256": "1a09cab1908ab031d0db6b9847d77343f31b256f5e8c2740f54c82de556b0c4d"
+      },
+      {
+        "codepoint": 287,
+        "gid": 116,
+        "target_metrics": [
+          0,
+          14,
+          14
+        ],
+        "native_cell": [
+          14,
+          1,
+          129
+        ],
+        "sheet_xywh": [
+          240,
+          0,
+          29,
+          31
+        ],
+        "native_mask_sha256": "d9eed73281ea9e2565489672612a493601ec2ca7f30d46521c3fcb1db6bed00e"
+      },
+      {
+        "codepoint": 304,
+        "gid": 117,
+        "target_metrics": [
+          0,
+          7,
+          7
+        ],
+        "native_cell": [
+          14,
+          1,
+          161
+        ],
+        "sheet_xywh": [
+          270,
+          0,
+          29,
+          31
+        ],
+        "native_mask_sha256": "4a78def5341e938b7a18a1acd6483e331f2b7cc63fb3b51660d04ad7dd984f21"
+      },
+      {
+        "codepoint": 305,
+        "gid": 118,
+        "target_metrics": [
+          0,
+          7,
+          7
+        ],
+        "native_cell": [
+          14,
+          1,
+          193
+        ],
+        "sheet_xywh": [
+          300,
+          0,
+          29,
+          31
+        ],
+        "native_mask_sha256": "236ae2f2a5e050ac32ef2272de4de689276aa69a76d7fb0e22f1e1d654152996"
+      },
+      {
+        "codepoint": 350,
+        "gid": 119,
+        "target_metrics": [
+          0,
+          17,
+          17
+        ],
+        "native_cell": [
+          14,
+          1,
+          225
+        ],
+        "sheet_xywh": [
+          330,
+          0,
+          29,
+          31
+        ],
+        "native_mask_sha256": "180313d878e403a5928047a185ed1249eb274011af6f39d969e50d4cbf21a10b"
+      },
+      {
+        "codepoint": 351,
+        "gid": 120,
+        "target_metrics": [
+          0,
+          13,
+          13
+        ],
+        "native_cell": [
+          15,
+          1,
+          1
+        ],
+        "sheet_xywh": [
+          360,
+          0,
+          29,
+          31
+        ],
+        "native_mask_sha256": "866c300b6df875d1a5ac841f3804358b5e64513d55a76e96a75685052f9167b9"
+      }
+    ],
+    "png": "HOME_RFNT_calisma.png",
+    "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt"
+  }
+}

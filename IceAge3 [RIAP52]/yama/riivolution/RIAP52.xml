@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1">
+  <id game="RIAP" developer="52" />
+  <options>
+    <section name="Ice Age 3">
+      <option name="Türkçe" default="1">
+        <choice name="Açık">
+          <patch id="turkce" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="turkce">
+    <file disc="/Filelist.bin" external="RIAP52/files/Filelist.bin" />
+    <file disc="/Filelist.000" external="RIAP52/files/Filelist.000.font" offset="0x94d1000" length="0xd1000" resize="false" />
+    <file disc="/Filelist.000" external="RIAP52/files/Filelist.000.text" offset="0x1f0aa800" length="0x18e800" resize="true" />
+    <file disc="/Filelist.000" external="RIAP52/files/Filelist.000.strap" offset="0x1e885800" length="0xac000" resize="false" />
+    <file disc="/HomeButton2/home.csv" external="RIAP52/files/HomeButton2/home.csv" />
+    <file disc="/HomeButton2/homeBtn_ENG.arc" external="RIAP52/files/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/HomeButton2/home_nosave.csv" external="RIAP52/files/HomeButton2/home_nosave.csv" />
+  </patch>
+</wiidisc>

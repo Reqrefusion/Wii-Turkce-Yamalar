@@ -1,0 +1,34 @@
+# Statik taramadan çıkan, elle doğrulanmış açıklar
+
+Tek tek `.tsv` raporları ham sonuçtur; içlerinde geliştirici notu ve kullanılmayan dil kopyası da
+vardır. Burada yalnız açılıp bakılmış olanlar yazılır.
+
+| Oyun | Bulgu | Durum |
+|---|---|---|
+| RKMP5D Armageddon | Konquest (hikâye) diyalogları `art/<bölüm>.ssf` içindeki `string_list` tablolarında: en az 12 dosya, 60 tablo, 7.852 benzersiz dize (3.732'si cümle), ~292 bin karakter İngilizce. `screen_engine.ssf` ve yamalı 6 arşiv hariç sayıldı. İç içe arşivler ayrıca bakılmalı. | Çevrildi (Konquest diyalogları, karakter yaratma, kopya tablolar); oyun içinde denenmedi |
+| S5TPAF Ben 10 Omniverse | `.et`, `.rgn`, `.map` içindeki İngilizce, geliştirici açıklaması; oyuncuya gösterilmiyor gibi (oyunda doğrulanmadı). | İş yok |
+| SAVX5G Alvin | Yamasız `.dat` dosyaları başka dillerin ve PC/US sürümünün kopyaları; `_EN` dosyaları yamalı. | İş yok |
+| RDKE01 Donkey Kong Barrel Blast | `data/text/*Arc.dat` (9 arşiv: eğitim, duraklatma, yarış sonu) özgün İngilizce `.bin` kopyalarını taşıyordu. | **Düzeltildi** (`araclar/rdke01_arsiv.py`); oyun içinde o ekranlar görülmedi |
+| RTAE41 H.A.W.X. 2 | `data/movies/**/*.srt` video altyazıları (210 dosyada 8.990 satır, Fransızca/Almanca vb. kopyalar dahil) ve `data/missions/**/*.ccd` içindeki telsiz konuşmaları. Yalnız `english.ccd` yamalı. | Çevrilmedi |
+| R2KP54 Don King Boxing | `GP_Data/.../MasterPundit.xml` (357 `<TEXT>`) ve `videos/**/*.srt` (159 dosya). | Çevrilmedi |
+| R2KP54 Don King Boxing | `Package/gpdata.pak` özgün `MasterCommentary.xml`'in birebir kopyasını içeriyor; oyun paketten okuyorsa spiker çevirisi görünmez. | Doğrulanmadı |
+| R7GPAF Dragon Ball | `B_ENG/EVNT/MessageFunc.cnut` içinde İngilizce konuşma satırları (~335 parça). Oyunda gösterildiği doğrulanmadı. | Çevrilmedi |
+| S7DP52 Angry Birds Star Wars | `Data/localization/eula_wii_en.txt` (kullanıcı sözleşmesi, 66 KB). | Çevrilmedi |
+| R22P01, R6OP78, R49P01, RFEP01 | Bakılan dosyalar yanlış alarm: başka dil kopyası, geliştirici notu, jenerik ya da dolgu verisi. | İş yok sayıldı |
+
+## Zelda denetimi (2027-01-01)
+
+- SOUP01 ve RZDP01'in resim dokuları döküldü; THP videolarının her birinden 4 kare bakıldı, yazı görülmedi.
+- HOME uyarıları, MotionPlus videoları ve TP'nin 60 Hz / "bir tuşa basın" görselleri `*_sistem.xml` katmanında Türkçe.
+- Ana XML ile sistem XML'i aynı dosyaları yamalıyordu (SOUP01 2, RZDP01 3 dosya); ana XML'deki kopyalar kaldırıldı. Denetim: `python -X utf8 araclar/xml_cakisma.py`.
+- `dolphin_test.py` artık `<ID6>_*.xml` yamalarını da yüklüyor. İki oyun 60 sn açıldı (kayış ekranı Türkçe).
+- İngilizce kalan: Skyward Sword "Game Over" (`GameOver.arc/tr_gameOver_08`) ve "The End" (`endFinish_03.arc/th_fin_06-07`). Oyunun yazı tipi ve bakılan dafont sonuçları yeterince benzemediği için değiştirilmedi.
+
+## Dolphin'de görülen font hatası (giderildi, 02.01.2027)
+
+- ABBA dil seçiminde `İ`, Michael Jackson açılışında `ş` yerine `!` çiziliyordu. Bu yazılar `.bf` içindeki Jade fontundan geliyor; `araclar/jade_font_tr.py` eksik harfleri ekliyor. İki oyun Dolphin'de doğrulandı, release paketleri yenilendi.
+- Kalan küçük kusurlar: Michael Jackson açılışında sözcük sırası ("Basın A başlamak için"), ABBA dil seçiminde "SVENSKKA" yazım hatası.
+
+## Açık: main.dol içine gömülü kaynaklar (02.01.2027)
+
+- **S7DP52 (Angry Birds Star Wars):** açılıştaki kayıt uyarısında ğ ı ş yerine ? çiziliyor, "Create Save Data" penceresi ve bilek kayışı resimleri İngilizce. Bunlar diskteki .fnt/.xlc dosyalarından değil, main.dol içindeki gömülü XPK arşivinden (font_embedded, Text_EU_Wii_Embedded.xlc, strap*.xgt) geliyor. Denendi: diskteki fontta Š harfini değiştirmek bu ekranı etkilemedi. Arşiv sıkıştırması henüz çözülmedi.

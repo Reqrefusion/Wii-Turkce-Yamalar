@@ -1,0 +1,510 @@
+{
+  "sources": {
+    "61181ad8c54e097dab64dd7b1fcbc1520d3e97dc9a537d1c41980e3d096ecff8": {
+      "source_rfna_sha": "61181ad8c54e097dab64dd7b1fcbc1520d3e97dc9a537d1c41980e3d096ecff8",
+      "decompressed_rfnt_sha": "9c659091c5b1e818bc097d0ce86af633d61a293d38062ca847cc2ec2ae228579",
+      "source_texture_sha": "0067a7d9f4430c67f089bdab04d3d906cc18d04b45e17747b2e67c8e00fb328f",
+      "geometry": [
+        39,
+        46,
+        0,
+        17,
+        3,
+        5,
+        128,
+        256,
+        16384
+      ],
+      "retired_lookup": {
+        "57346": 211,
+        "57347": 212,
+        "57348": 213,
+        "57349": 214,
+        "57350": 215,
+        "57351": 216
+      },
+      "glyphs": {
+        "Ğ": {
+          "gid": 102,
+          "source_unmapped": true,
+          "source_cell_sha": "df817cf989bf498a36c7fa5bc5dc51dff7c7bc1978f1d23b8b8f8293b52e17c8",
+          "source_metric": [
+            0,
+            0,
+            0
+          ],
+          "base": "G",
+          "base_gid": 144,
+          "base_pixel_sha": "794d666c9c4cf83f0458509921f9a0ca3d5e25977af34b1eb415cbe49a7cd815",
+          "metric": [
+            0,
+            22,
+            23
+          ],
+          "native_cell": [
+            6,
+            1,
+            189
+          ],
+          "roi": [
+            0,
+            0,
+            39,
+            46
+          ]
+        },
+        "ğ": {
+          "gid": 101,
+          "source_unmapped": true,
+          "source_cell_sha": "df817cf989bf498a36c7fa5bc5dc51dff7c7bc1978f1d23b8b8f8293b52e17c8",
+          "source_metric": [
+            0,
+            0,
+            0
+          ],
+          "base": "g",
+          "base_gid": 176,
+          "base_pixel_sha": "64185fcad806d8186f8582cd6b6cd8f10b6934f127fe824f825539725e85deef",
+          "metric": [
+            0,
+            18,
+            18
+          ],
+          "native_cell": [
+            6,
+            81,
+            142
+          ],
+          "roi": [
+            39,
+            0,
+            78,
+            46
+          ]
+        },
+        "İ": {
+          "gid": 104,
+          "source_unmapped": true,
+          "source_cell_sha": "df817cf989bf498a36c7fa5bc5dc51dff7c7bc1978f1d23b8b8f8293b52e17c8",
+          "source_metric": [
+            0,
+            0,
+            0
+          ],
+          "base": "I",
+          "base_gid": 146,
+          "base_pixel_sha": "cb9c9fd1b48b2087591c2c28b33730902a120335e4611abb781e6602ac27200f",
+          "metric": [
+            0,
+            12,
+            13
+          ],
+          "native_cell": [
+            6,
+            81,
+            189
+          ],
+          "roi": [
+            78,
+            0,
+            117,
+            46
+          ]
+        },
+        "ı": {
+          "gid": 103,
+          "source_unmapped": true,
+          "source_cell_sha": "df817cf989bf498a36c7fa5bc5dc51dff7c7bc1978f1d23b8b8f8293b52e17c8",
+          "source_metric": [
+            0,
+            0,
+            0
+          ],
+          "base": "i",
+          "base_gid": 178,
+          "base_pixel_sha": "5fd43a0c693c28260241ca36e333c45909e2a588acdfcadd65ae1d96c6ffd018",
+          "metric": [
+            0,
+            10,
+            11
+          ],
+          "native_cell": [
+            6,
+            41,
+            189
+          ],
+          "roi": [
+            117,
+            0,
+            156,
+            46
+          ]
+        },
+        "Ş": {
+          "gid": 207,
+          "source_unmapped": true,
+          "source_cell_sha": "df817cf989bf498a36c7fa5bc5dc51dff7c7bc1978f1d23b8b8f8293b52e17c8",
+          "source_metric": [
+            0,
+            0,
+            0
+          ],
+          "base": "S",
+          "base_gid": 156,
+          "base_pixel_sha": "6afab4aa73185776ad3b0ae3030f9a63aa2d4151c94defb42e662ac3d0be94a5",
+          "metric": [
+            0,
+            22,
+            23
+          ],
+          "native_cell": [
+            13,
+            1,
+            189
+          ],
+          "roi": [
+            156,
+            0,
+            195,
+            46
+          ]
+        },
+        "ş": {
+          "gid": 206,
+          "source_unmapped": true,
+          "source_cell_sha": "df817cf989bf498a36c7fa5bc5dc51dff7c7bc1978f1d23b8b8f8293b52e17c8",
+          "source_metric": [
+            0,
+            0,
+            0
+          ],
+          "base": "s",
+          "base_gid": 188,
+          "base_pixel_sha": "102ac3f9cda787f5dce6f993e25b610edbc5e0f54e3a26a185e709f36cd72358",
+          "metric": [
+            0,
+            14,
+            15
+          ],
+          "native_cell": [
+            13,
+            81,
+            142
+          ],
+          "roi": [
+            195,
+            0,
+            234,
+            46
+          ]
+        }
+      },
+      "png": "poko_0714_tr.png",
+      "size": [
+        234,
+        46
+      ],
+      "baseline_rfnt_sha": "8fd94575b7687b0afc6c81feea5381dffff0e41b24da846402c68c8df4f4fe25",
+      "baseline_render_sha": "e34c47a4e2b06e4042b1e84a5ba3a4bff883c9ff2a6344c9a2ba050bd1408496"
+    },
+    "3f2b8b2bde942ae9fb4e1555cd56bc93329e22195942ff8576dc87e490673f7f": {
+      "source_rfna_sha": "3f2b8b2bde942ae9fb4e1555cd56bc93329e22195942ff8576dc87e490673f7f",
+      "decompressed_rfnt_sha": "2cfd13bc56dc35675f61fec17e8ceb68d46debef2b9f2c4084d9327f63882945",
+      "source_texture_sha": "e50a6fdb17025fe3df7be974e745496b1f0d3445c1a79f96ac91d767aa5cb94f",
+      "geometry": [
+        39,
+        48,
+        0,
+        16,
+        3,
+        5,
+        128,
+        256,
+        16384
+      ],
+      "retired_lookup": {
+        "57346": 180,
+        "57347": 181,
+        "57348": 182,
+        "57349": 183,
+        "57350": 184,
+        "57351": 185
+      },
+      "glyphs": {
+        "Ğ": {
+          "gid": 193,
+          "source_unmapped": true,
+          "source_cell_sha": "e3dd750851eba7858adfb137b83d9e071e938c668ba3fe36d54f8fd68fff10d4",
+          "source_metric": [
+            0,
+            0,
+            0
+          ],
+          "base": "G",
+          "base_gid": 124,
+          "base_pixel_sha": "6cdb7a7490cd550029e28bd80cb96acb4cc4efd2c39f799a4ba9e48e24bdc3b4",
+          "metric": [
+            -2,
+            26,
+            23
+          ],
+          "native_cell": [
+            12,
+            41,
+            197
+          ],
+          "roi": [
+            0,
+            0,
+            39,
+            48
+          ]
+        },
+        "ğ": {
+          "gid": 192,
+          "source_unmapped": true,
+          "source_cell_sha": "e3dd750851eba7858adfb137b83d9e071e938c668ba3fe36d54f8fd68fff10d4",
+          "source_metric": [
+            0,
+            0,
+            0
+          ],
+          "base": "g",
+          "base_gid": 156,
+          "base_pixel_sha": "8a2ed7e2d797942ecff19f80a24364218838e3e81d62ac66282adcd506575e27",
+          "metric": [
+            -2,
+            22,
+            18
+          ],
+          "native_cell": [
+            12,
+            1,
+            197
+          ],
+          "roi": [
+            39,
+            0,
+            78,
+            48
+          ]
+        },
+        "İ": {
+          "gid": 202,
+          "source_unmapped": true,
+          "source_cell_sha": "e3dd750851eba7858adfb137b83d9e071e938c668ba3fe36d54f8fd68fff10d4",
+          "source_metric": [
+            0,
+            0,
+            0
+          ],
+          "base": "I",
+          "base_gid": 126,
+          "base_pixel_sha": "881ba51a6bafbcb30ea3d24cd65d1b9e1b0d786cb2f86670dadae6d7320b3945",
+          "metric": [
+            -2,
+            16,
+            13
+          ],
+          "native_cell": [
+            13,
+            41,
+            99
+          ],
+          "roi": [
+            78,
+            0,
+            117,
+            48
+          ]
+        },
+        "ı": {
+          "gid": 194,
+          "source_unmapped": true,
+          "source_cell_sha": "e3dd750851eba7858adfb137b83d9e071e938c668ba3fe36d54f8fd68fff10d4",
+          "source_metric": [
+            0,
+            0,
+            0
+          ],
+          "base": "i",
+          "base_gid": 158,
+          "base_pixel_sha": "033d5ee5bbe8574b3e933e5966bea0ea4ee6f8c31bf3b970d4115c1d087d05b7",
+          "metric": [
+            -2,
+            14,
+            11
+          ],
+          "native_cell": [
+            12,
+            81,
+            197
+          ],
+          "roi": [
+            117,
+            0,
+            156,
+            48
+          ]
+        },
+        "Ş": {
+          "gid": 204,
+          "source_unmapped": true,
+          "source_cell_sha": "e3dd750851eba7858adfb137b83d9e071e938c668ba3fe36d54f8fd68fff10d4",
+          "source_metric": [
+            0,
+            0,
+            0
+          ],
+          "base": "S",
+          "base_gid": 136,
+          "base_pixel_sha": "f69c5ecc3754235e2f44e30e05f758cf1233d804b256fa989c10260a746b01d4",
+          "metric": [
+            -2,
+            26,
+            23
+          ],
+          "native_cell": [
+            13,
+            1,
+            148
+          ],
+          "roi": [
+            156,
+            0,
+            195,
+            48
+          ]
+        },
+        "ş": {
+          "gid": 203,
+          "source_unmapped": true,
+          "source_cell_sha": "e3dd750851eba7858adfb137b83d9e071e938c668ba3fe36d54f8fd68fff10d4",
+          "source_metric": [
+            0,
+            0,
+            0
+          ],
+          "base": "s",
+          "base_gid": 168,
+          "base_pixel_sha": "fe8708b8795a2304a74a903ee2938397c5dac3a64e3fae8296abf948e61851a3",
+          "metric": [
+            -2,
+            18,
+            15
+          ],
+          "native_cell": [
+            13,
+            81,
+            99
+          ],
+          "roi": [
+            195,
+            0,
+            234,
+            48
+          ]
+        }
+      },
+      "png": "poko_1003_tr.png",
+      "size": [
+        234,
+        48
+      ],
+      "baseline_rfnt_sha": "4b3c317365fecd1031848cd5f0409bfc4e5c46c3ade5eec94fe76a7c5f2088dc",
+      "baseline_render_sha": "8dfc60738dc947ea8c951e0d4deb0e9fc85894e3bcc06541b0ad6c8de16a424a"
+    }
+  },
+  "bindings": [
+    {
+      "source": "font_ed/en/poko_0714.brfna",
+      "source_sha": "61181ad8c54e097dab64dd7b1fcbc1520d3e97dc9a537d1c41980e3d096ecff8",
+      "copies": [
+        "en",
+        "fr",
+        "ge",
+        "it",
+        "jp",
+        "sp",
+        "ue",
+        "uf",
+        "us"
+      ]
+    },
+    {
+      "source": "font_ed/en/poko_1003.brfna",
+      "source_sha": "3f2b8b2bde942ae9fb4e1555cd56bc93329e22195942ff8576dc87e490673f7f",
+      "copies": [
+        "en",
+        "fr",
+        "ge",
+        "it",
+        "jp",
+        "sp",
+        "ue",
+        "uf",
+        "us"
+      ]
+    },
+    {
+      "source": "font_ep/en/poko_0714.brfna",
+      "source_sha": "61181ad8c54e097dab64dd7b1fcbc1520d3e97dc9a537d1c41980e3d096ecff8",
+      "copies": [
+        "en",
+        "fr",
+        "ge",
+        "it",
+        "jp",
+        "sp",
+        "ue",
+        "uf",
+        "us"
+      ]
+    },
+    {
+      "source": "font_ep/en/poko_1003.brfna",
+      "source_sha": "3f2b8b2bde942ae9fb4e1555cd56bc93329e22195942ff8576dc87e490673f7f",
+      "copies": [
+        "en",
+        "fr",
+        "ge",
+        "it",
+        "jp",
+        "sp",
+        "ue",
+        "uf",
+        "us"
+      ]
+    },
+    {
+      "source": "font_op/en/poko_0714.brfna",
+      "source_sha": "61181ad8c54e097dab64dd7b1fcbc1520d3e97dc9a537d1c41980e3d096ecff8",
+      "copies": [
+        "en",
+        "fr",
+        "ge",
+        "it",
+        "jp",
+        "sp",
+        "ue",
+        "uf",
+        "us"
+      ]
+    },
+    {
+      "source": "font_op/en/poko_1003.brfna",
+      "source_sha": "3f2b8b2bde942ae9fb4e1555cd56bc93329e22195942ff8576dc87e490673f7f",
+      "copies": [
+        "en",
+        "fr",
+        "ge",
+        "it",
+        "jp",
+        "sp",
+        "ue",
+        "uf",
+        "us"
+      ]
+    }
+  ]
+}

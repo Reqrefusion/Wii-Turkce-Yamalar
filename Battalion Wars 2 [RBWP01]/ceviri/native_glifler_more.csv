@@ -1,0 +1,25 @@
+font,TR,base,mode,donor,rect,overlay_y,trim,x,y
+Chisel_CN_L,Ğ,G,overlay,breve,,0,0,4,4
+Chisel_CN_L,ğ,g,overlay,breve,,5,0,40,4
+Chisel_CN_L,İ,I,overlay,i,0 5 9 9,0,0,76,4
+Chisel_CN_L,ı,i,erase,,,0,10,112,4
+Chisel_CN_L,Ş,S,overlay,Ç,7 27 17 32,27,0,148,4
+Chisel_CN_L,ş,s,overlay,ç,4 27 14 32,27,0,184,4
+Debugging,Ğ,G,above,breve,,0,0,4,4
+Debugging,ğ,g,above,breve,,0,0,22,4
+Debugging,İ,I,above,.,0 0 4 4,0,0,40,4
+Debugging,ı,i,trim,,,0,4,58,4
+Debugging,Ş,S,below,Ç,4 10 10 15,0,0,76,4
+Debugging,ş,s,below,ç,3 8 9 13,0,0,94,4
+ModelView/fonta,Ğ,G,above,breve,,0,0,4,4
+ModelView/fonta,ğ,g,above,breve,,0,0,22,4
+ModelView/fonta,İ,I,above,.,alpha:0,0,0,40,4
+ModelView/fonta,ı,i,trim,,,0,3,58,4
+ModelView/fonta,Ş,S,below,Ç,alpha:13,0,0,76,4
+ModelView/fonta,ş,s,below,ç,alpha:11,0,0,94,4
+ModelView/tcktape,Ğ,G,above,breve,,0,0,4,4
+ModelView/tcktape,ğ,g,above,breve,,0,0,22,4
+ModelView/tcktape,İ,I,above,.,alpha:0,0,0,40,4
+ModelView/tcktape,ı,i,trim,,,0,4,58,4
+ModelView/tcktape,Ş,S,below,Ç,alpha:19,0,0,76,4
+ModelView/tcktape,ş,s,below,ç,alpha:16,0,0,94,4

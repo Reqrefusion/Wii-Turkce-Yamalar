@@ -1,0 +1,2 @@
+# Native Wii MSG resources require exact CRLF bytes.
+yama/riivolution/RODP01/files/**/*.msg -text -diff

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="S5TP" />
+  <options>
+    <section name="Ben 10: Omniverse Türkçe yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/Games/0000000100000001.gam" external="S5TPAF/files/Games/0000000100000001.gam" />
+    <file disc="/Games/eng/0000000100000001.loc" external="S5TPAF/files/Games/eng/0000000100000001.loc" />
+    <file disc="/HomeButton/home.csv" external="S5TPAF/files/HomeButton/home.csv" />
+    <file disc="/HomeButton/homeBtn_ENG.arc" external="S5TPAF/files/HomeButton/homeBtn_ENG.arc" />
+    <file disc="/LoadingScreens/0000000100000001.ls" external="S5TPAF/files/LoadingScreens/0000000100000001.ls" />
+    <file disc="/LoadingScreens/eng/0000000100000001.loc" external="S5TPAF/files/LoadingScreens/eng/0000000100000001.loc" />
+    <file disc="/Maps/eng/1638B40B06F80BF7.loc" external="S5TPAF/files/Maps/eng/1638B40B06F80BF7.loc" />
+    <file disc="/Maps/eng/198154489522D0E9.loc" external="S5TPAF/files/Maps/eng/198154489522D0E9.loc" />
+    <file disc="/Maps/eng/1E336DDA3E5143F8.loc" external="S5TPAF/files/Maps/eng/1E336DDA3E5143F8.loc" />
+    <file disc="/Maps/eng/1EB421CDE2C12794.loc" external="S5TPAF/files/Maps/eng/1EB421CDE2C12794.loc" />
+    <file disc="/Maps/eng/3C7C19D30E4594B9.loc" external="S5TPAF/files/Maps/eng/3C7C19D30E4594B9.loc" />
+    <file disc="/Maps/eng/5FC3ECEBACFB3F7F.loc" external="S5TPAF/files/Maps/eng/5FC3ECEBACFB3F7F.loc" />
+    <file disc="/Maps/eng/7484550B7D6F731D.loc" external="S5TPAF/files/Maps/eng/7484550B7D6F731D.loc" />
+    <file disc="/Maps/eng/931E3D2099C0769E.loc" external="S5TPAF/files/Maps/eng/931E3D2099C0769E.loc" />
+    <file disc="/Maps/eng/AD5E48BA6819B809.loc" external="S5TPAF/files/Maps/eng/AD5E48BA6819B809.loc" />
+    <file disc="/Maps/eng/BC2203A033E565CB.loc" external="S5TPAF/files/Maps/eng/BC2203A033E565CB.loc" />
+    <file disc="/Maps/eng/DA160941A43ED7C0.loc" external="S5TPAF/files/Maps/eng/DA160941A43ED7C0.loc" />
+    <file disc="/Maps/eng/DE3CE3290EE35CF4.loc" external="S5TPAF/files/Maps/eng/DE3CE3290EE35CF4.loc" />
+    <file disc="/Regions/eng/03DA6C22AFDE6493.loc" external="S5TPAF/files/Regions/eng/03DA6C22AFDE6493.loc" />
+    <file disc="/Regions/eng/0607590B69786486.loc" external="S5TPAF/files/Regions/eng/0607590B69786486.loc" />
+    <file disc="/Regions/eng/124529B200BD0DC9.loc" external="S5TPAF/files/Regions/eng/124529B200BD0DC9.loc" />
+    <file disc="/Regions/eng/13192AD2E7427D90.loc" external="S5TPAF/files/Regions/eng/13192AD2E7427D90.loc" />
+    <file disc="/Regions/eng/14E7FBC1CEFD607A.loc" external="S5TPAF/files/Regions/eng/14E7FBC1CEFD607A.loc" />
+    <file disc="/Regions/eng/15723EB0C745FD2D.loc" external="S5TPAF/files/Regions/eng/15723EB0C745FD2D.loc" />
+    <file disc="/Regions/eng/164A36886C46CA7F.loc" external="S5TPAF/files/Regions/eng/164A36886C46CA7F.loc" />
+    <file disc="/Regions/eng/181E1052F07724ED.loc" external="S5TPAF/files/Regions/eng/181E1052F07724ED.loc" />
+    <file disc="/Regions/eng/195ADB84BA786705.loc" external="S5TPAF/files/Regions/eng/195ADB84BA786705.loc" />
+    <file disc="/Regions/eng/1AF616D44ABC72EE.loc" external="S5TPAF/files/Regions/eng/1AF616D44ABC72EE.loc" />
+    <file disc="/Regions/eng/225853CC3CE55935.loc" external="S5TPAF/files/Regions/eng/225853CC3CE55935.loc" />
+    <file disc="/Regions/eng/25A1B6B0B5F0C346.loc" external="S5TPAF/files/Regions/eng/25A1B6B0B5F0C346.loc" />
+    <file disc="/Regions/eng/27EE294765D70947.loc" external="S5TPAF/files/Regions/eng/27EE294765D70947.loc" />
+    <file disc="/Regions/eng/328ED9E33D586431.loc" external="S5TPAF/files/Regions/eng/328ED9E33D586431.loc" />
+    <file disc="/Regions/eng/3C2AE579A7025B29.loc" external="S5TPAF/files/Regions/eng/3C2AE579A7025B29.loc" />
+    <file disc="/Regions/eng/48C74EA98D6AAE51.loc" external="S5TPAF/files/Regions/eng/48C74EA98D6AAE51.loc" />
+    <file disc="/Regions/eng/5313A52E70719393.loc" external="S5TPAF/files/Regions/eng/5313A52E70719393.loc" />
+    <file disc="/Regions/eng/55A5EC23E7B0D7B5.loc" external="S5TPAF/files/Regions/eng/55A5EC23E7B0D7B5.loc" />
+    <file disc="/Regions/eng/5ECDDBB3DB8C4186.loc" external="S5TPAF/files/Regions/eng/5ECDDBB3DB8C4186.loc" />
+    <file disc="/Regions/eng/6408C227503B05DF.loc" external="S5TPAF/files/Regions/eng/6408C227503B05DF.loc" />
+    <file disc="/Regions/eng/6A8F22AD28F6EDF9.loc" external="S5TPAF/files/Regions/eng/6A8F22AD28F6EDF9.loc" />
+    <file disc="/Regions/eng/6B96DD54E8D44A62.loc" external="S5TPAF/files/Regions/eng/6B96DD54E8D44A62.loc" />
+    <file disc="/Regions/eng/708888642C0EE0BF.loc" external="S5TPAF/files/Regions/eng/708888642C0EE0BF.loc" />
+    <file disc="/Regions/eng/70E4824FF4C9DA3D.loc" external="S5TPAF/files/Regions/eng/70E4824FF4C9DA3D.loc" />
+    <file disc="/Regions/eng/8186C7A089FBC3A2.loc" external="S5TPAF/files/Regions/eng/8186C7A089FBC3A2.loc" />
+    <file disc="/Regions/eng/848DD0CEB319F6CB.loc" external="S5TPAF/files/Regions/eng/848DD0CEB319F6CB.loc" />
+    <file disc="/Regions/eng/8A5C5552F49A9475.loc" external="S5TPAF/files/Regions/eng/8A5C5552F49A9475.loc" />
+    <file disc="/Regions/eng/8D5B2664503845DD.loc" external="S5TPAF/files/Regions/eng/8D5B2664503845DD.loc" />
+    <file disc="/Regions/eng/9849D8F6C70599D4.loc" external="S5TPAF/files/Regions/eng/9849D8F6C70599D4.loc" />
+    <file disc="/Regions/eng/9ADB9676066ECBD0.loc" external="S5TPAF/files/Regions/eng/9ADB9676066ECBD0.loc" />
+    <file disc="/Regions/eng/9B8F39D9CBE4A7DE.loc" external="S5TPAF/files/Regions/eng/9B8F39D9CBE4A7DE.loc" />
+    <file disc="/Regions/eng/9E88AFA0F7A7FEC8.loc" external="S5TPAF/files/Regions/eng/9E88AFA0F7A7FEC8.loc" />
+    <file disc="/Regions/eng/A082BE0698131B82.loc" external="S5TPAF/files/Regions/eng/A082BE0698131B82.loc" />
+    <file disc="/Regions/eng/A0C1D582E853538C.loc" external="S5TPAF/files/Regions/eng/A0C1D582E853538C.loc" />
+    <file disc="/Regions/eng/A21F37D47D04522F.loc" external="S5TPAF/files/Regions/eng/A21F37D47D04522F.loc" />
+    <file disc="/Regions/eng/AD667E44B574CA20.loc" external="S5TPAF/files/Regions/eng/AD667E44B574CA20.loc" />
+    <file disc="/Regions/eng/AE2787035634F4A4.loc" external="S5TPAF/files/Regions/eng/AE2787035634F4A4.loc" />
+    <file disc="/Regions/eng/B4B21292266A6757.loc" external="S5TPAF/files/Regions/eng/B4B21292266A6757.loc" />
+    <file disc="/Regions/eng/BA6C940D98325CF8.loc" external="S5TPAF/files/Regions/eng/BA6C940D98325CF8.loc" />
+    <file disc="/Regions/eng/BA745AB6F768935B.loc" external="S5TPAF/files/Regions/eng/BA745AB6F768935B.loc" />
+    <file disc="/Regions/eng/BC1AFFBDF26D970A.loc" external="S5TPAF/files/Regions/eng/BC1AFFBDF26D970A.loc" />
+    <file disc="/Regions/eng/C1F4E6073B644C35.loc" external="S5TPAF/files/Regions/eng/C1F4E6073B644C35.loc" />
+    <file disc="/Regions/eng/C2E415E7E49C9995.loc" external="S5TPAF/files/Regions/eng/C2E415E7E49C9995.loc" />
+    <file disc="/Regions/eng/C975A8635D6B7A1E.loc" external="S5TPAF/files/Regions/eng/C975A8635D6B7A1E.loc" />
+    <file disc="/Regions/eng/CC1FFA79715BEA5F.loc" external="S5TPAF/files/Regions/eng/CC1FFA79715BEA5F.loc" />
+    <file disc="/Regions/eng/D0C0F826AA020BF8.loc" external="S5TPAF/files/Regions/eng/D0C0F826AA020BF8.loc" />
+    <file disc="/Regions/eng/D9451B0953CCE4A7.loc" external="S5TPAF/files/Regions/eng/D9451B0953CCE4A7.loc" />
+    <file disc="/Regions/eng/DAF075F0398E7BB8.loc" external="S5TPAF/files/Regions/eng/DAF075F0398E7BB8.loc" />
+    <file disc="/Regions/eng/E16F50F926B2DBE8.loc" external="S5TPAF/files/Regions/eng/E16F50F926B2DBE8.loc" />
+    <file disc="/Regions/eng/E7C00B926DEAB28C.loc" external="S5TPAF/files/Regions/eng/E7C00B926DEAB28C.loc" />
+    <file disc="/Regions/eng/F198DB2067AEBD48.loc" external="S5TPAF/files/Regions/eng/F198DB2067AEBD48.loc" />
+    <file disc="/Regions/eng/F4CE9AFB92FF623E.loc" external="S5TPAF/files/Regions/eng/F4CE9AFB92FF623E.loc" />
+    <file disc="/Regions/eng/F94214747096CED3.loc" external="S5TPAF/files/Regions/eng/F94214747096CED3.loc" />
+    <file disc="/Regions/eng/FB4E4E783564B0D7.loc" external="S5TPAF/files/Regions/eng/FB4E4E783564B0D7.loc" />
+    <file disc="/Warning/warning_eng.tpl" external="S5TPAF/files/Warning/warning_eng.tpl" />
+    <file disc="/Warning/warning_engEU.tpl" external="S5TPAF/files/Warning/warning_engEU.tpl" />
+    <file disc="/Warning/warningExt_eng.tpl" external="S5TPAF/files/Warning/warningExt_eng.tpl" />
+    <file disc="/Warning/warningExt_engEU.tpl" external="S5TPAF/files/Warning/warningExt_engEU.tpl" />
+  </patch>
+</wiidisc>

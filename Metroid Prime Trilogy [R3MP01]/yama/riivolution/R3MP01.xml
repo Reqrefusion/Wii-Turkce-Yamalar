@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1">
+  <id game="R3M">
+    <region type="P" />
+  </id>
+  <options>
+    <section name="Türkçe">
+      <option name="Metroid Prime Trilogy Türkçe" id="r3mp01-tr" default="1">
+        <choice name="Etkin">
+          <patch id="r3mp01-tr" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="r3mp01-tr">
+    <file disc="/MP1/GGuiSys.pak" external="R3MP01/files/MP1/GGuiSys.pak" />
+    <file disc="/MP1/MiscData.pak" external="R3MP01/files/MP1/MiscData.pak" />
+    <file disc="/MP1/NoARAM.pak" external="R3MP01/files/MP1/NoARAM.pak" />
+    <file disc="/MP1/Strings.pak" external="R3MP01/files/MP1/Strings.pak" />
+    <file disc="/MP2/FrontEnd.pak" external="R3MP01/files/MP2/FrontEnd.pak" />
+    <file disc="/MP2/GGuiSys.pak" external="R3MP01/files/MP2/GGuiSys.pak" />
+    <file disc="/MP2/LogBook.pak" external="R3MP01/files/MP2/LogBook.pak" />
+    <file disc="/MP2/MiscData.pak" external="R3MP01/files/MP2/MiscData.pak" />
+    <file disc="/MP2/NoARAM.pak" external="R3MP01/files/MP2/NoARAM.pak" />
+    <file disc="/MP2/RS5.PAK" external="R3MP01/files/MP2/RS5.PAK" />
+    <file disc="/MP2/Strings.pak" external="R3MP01/files/MP2/Strings.pak" />
+    <file disc="/MP3/GuiDVD.PAK" external="R3MP01/files/MP3/GuiDVD.PAK" />
+    <file disc="/MP3/GuiNAND.PAK" external="R3MP01/files/MP3/GuiNAND.PAK" />
+    <file disc="/MP3/Logbook.PAK" external="R3MP01/files/MP3/Logbook.PAK" />
+    <file disc="/MP3/MiscData.pak" external="R3MP01/files/MP3/MiscData.pak" />
+    <file disc="/MP3/RS5.PAK" external="R3MP01/files/MP3/RS5.PAK" />
+    <file disc="/MP3/Worlds.pak" external="R3MP01/files/MP3/Worlds.pak" />
+    <file disc="/MP1/rhbm/homeBtn_ENG.arc" external="R3MP01/files/MP1/rhbm/homeBtn_ENG.arc" />
+    <file disc="/MP2/rhbm/homeBtn_ENG.arc" external="R3MP01/files/MP2/rhbm/homeBtn_ENG.arc" />
+    <file disc="/MP3/rhbm/homeBtn_ENG.arc" external="R3MP01/files/MP3/rhbm/homeBtn_ENG.arc" />
+    <file disc="/fe/NoARAM.pak" external="R3MP01/files/fe/NoARAM.pak" />
+    <file disc="/fe/rhbm/homeBtn_ENG.arc" external="R3MP01/files/fe/rhbm/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

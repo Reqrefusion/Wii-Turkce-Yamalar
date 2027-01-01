@@ -1,0 +1,332 @@
+{
+  "game": "RB4P08",
+  "scope": "ordinary save/display/options/disc interface only; Ada narrative, core member17 and other non-UI rows structure-only hashes/counts",
+  "identity": "same native member + row ordinal when locale row counts match; differing counts remain unaligned; no native ID guessed",
+  "locale_slots": {
+    "0": "SLOT0_UNDECODED",
+    "1": "EN",
+    "2": "FR",
+    "3": "DE",
+    "4": "IT",
+    "5": "ES"
+  },
+  "missing": [
+    "NL"
+  ],
+  "sources": {
+    "/Etc/core.das": {
+      "source_sha256": "a1d5a03d5e519b7ba85f71d3e97f93afde623c54981a72c9dcc880b8839ab5f2",
+      "bytes": 2653536,
+      "members": {
+        "6": {
+          "slots": [
+            {
+              "slot": 0,
+              "label": "SLOT0_UNDECODED",
+              "bytes": 6016,
+              "sha256": "c0e1d2943bd971cb6f759c25cd9c147063340cd31b7e6ed206669bc41a605961",
+              "native_rows": 186
+            },
+            {
+              "slot": 1,
+              "label": "EN",
+              "bytes": 8832,
+              "sha256": "0ba0630bbb5c22f310af389e36f4830921b2dd1be6ba7db5792940d633d36236",
+              "native_rows": 186
+            },
+            {
+              "slot": 2,
+              "label": "FR",
+              "bytes": 10144,
+              "sha256": "3a5519f37038e9ebda7a38107d37029470245cab5749903866588e9de40178a7",
+              "native_rows": 186
+            },
+            {
+              "slot": 3,
+              "label": "DE",
+              "bytes": 9632,
+              "sha256": "2cb553075246eeb3fb9b7d5b8566ca725a5f32f57c75c06784e5d8c3c28e2761",
+              "native_rows": 186
+            },
+            {
+              "slot": 4,
+              "label": "IT",
+              "bytes": 9600,
+              "sha256": "7e09959db99300c1fe8cf7f47b28c23fad94b62702c12143251ce492fb04efc0",
+              "native_rows": 186
+            },
+            {
+              "slot": 5,
+              "label": "ES",
+              "bytes": 9796,
+              "sha256": "f67aae6d17e91fa604ec12453dd10d540ff70fc1f714c56306adf7b0e3a85fae",
+              "native_rows": 186
+            }
+          ],
+          "english_absolute_offset": 1530460,
+          "scope": "ordinary_selected"
+        },
+        "17": {
+          "slots": [
+            {
+              "slot": 0,
+              "label": "SLOT0_UNDECODED",
+              "bytes": 7680,
+              "sha256": "d80dc0ced26ae7cfc9f284f07136566e34c461d62f50c8c30a8e30e6e02c5316",
+              "native_rows": 272
+            },
+            {
+              "slot": 1,
+              "label": "EN",
+              "bytes": 11936,
+              "sha256": "fde5f392dd88726cd76fc70f99ad56a380ade1c0f48a1e0ec3c793b864dc9e27",
+              "native_rows": 272
+            },
+            {
+              "slot": 2,
+              "label": "FR",
+              "bytes": 12704,
+              "sha256": "3f58edd66a22f944247e430f10262967dc45c84c0d55c4ce9b15152dfd713aa5",
+              "native_rows": 272
+            },
+            {
+              "slot": 3,
+              "label": "DE",
+              "bytes": 12320,
+              "sha256": "0ed56cd7a5f78e78c899410a9e2fec1181d0c7e8ad270c411aa2df6bdfdb66ab",
+              "native_rows": 272
+            },
+            {
+              "slot": 4,
+              "label": "IT",
+              "bytes": 13376,
+              "sha256": "ed517f9f044bf41c9282cf9f803c2e2ad2f248ee5847ecec1c7bac7d9b73c8fc",
+              "native_rows": 272
+            },
+            {
+              "slot": 5,
+              "label": "ES",
+              "bytes": 13252,
+              "sha256": "1573995fc4161bc394a55acb578f1a9a9a642ffc4c161442eaeb85d9ef8a2bdc",
+              "native_rows": 272
+            }
+          ],
+          "english_absolute_offset": 1675292,
+          "scope": "structural_only"
+        },
+        "23": {
+          "slots": [
+            {
+              "slot": 0,
+              "label": "SLOT0_UNDECODED",
+              "bytes": 1056,
+              "sha256": "0c650ff1bb6f92e9ff867b01eb933949c8586095b4796bb61c68cb61593d5b5c",
+              "native_rows": 10
+            },
+            {
+              "slot": 1,
+              "label": "EN",
+              "bytes": 1824,
+              "sha256": "5563bb56e66b0fe23014ad514a4dc280f7d100f7eb8230af9b5b7d1b25df1ade",
+              "native_rows": 10
+            },
+            {
+              "slot": 2,
+              "label": "FR",
+              "bytes": 2048,
+              "sha256": "7950fd89e4bac2fa4098b28aaf51be69c73d36f4aac9b3314b528023b29d707e",
+              "native_rows": 10
+            },
+            {
+              "slot": 3,
+              "label": "DE",
+              "bytes": 2208,
+              "sha256": "50a3d5a0c76d8d71ba63142794aa87a9297b1776bec5908446dc287c876955d5",
+              "native_rows": 10
+            },
+            {
+              "slot": 4,
+              "label": "IT",
+              "bytes": 2016,
+              "sha256": "34eb0d992710a2e19d25df651498b5b9fb437b8245381ecb57dba3b0b06fba65",
+              "native_rows": 10
+            },
+            {
+              "slot": 5,
+              "label": "ES",
+              "bytes": 1796,
+              "sha256": "78f9332483303cb27eefa32aa8c826e2cb791822a926a494e91970a0993a7a0d",
+              "native_rows": 10
+            }
+          ],
+          "english_absolute_offset": 1758204,
+          "scope": "ordinary_selected"
+        },
+        "24": {
+          "slots": [
+            {
+              "slot": 0,
+              "label": "SLOT0_UNDECODED",
+              "bytes": 768,
+              "sha256": "76ffac3e379833947623ad0540ac4e32ea4dfa84376a13e41579816c2d8a6cac",
+              "native_rows": 13
+            },
+            {
+              "slot": 1,
+              "label": "EN",
+              "bytes": 3424,
+              "sha256": "0f8a1a8b47e312fdc54abac7b34bf428cc35db02577f77d6743743b99253090d",
+              "native_rows": 14
+            },
+            {
+              "slot": 2,
+              "label": "FR",
+              "bytes": 2976,
+              "sha256": "79a653b7ac61abff7bd3e4d4031831ae7b6063c8d648e6cf4ac78ea4b5d928d8",
+              "native_rows": 13
+            },
+            {
+              "slot": 3,
+              "label": "DE",
+              "bytes": 3072,
+              "sha256": "9434927e715b71f1e3c21487845f828a056fb6638026f1d0e88a8875f391eb5e",
+              "native_rows": 13
+            },
+            {
+              "slot": 4,
+              "label": "IT",
+              "bytes": 2880,
+              "sha256": "cda4e779c18c7a34c1001a1aa7f92d3c81e52d6df643a14a3d541849b60397dc",
+              "native_rows": 13
+            },
+            {
+              "slot": 5,
+              "label": "ES",
+              "bytes": 2788,
+              "sha256": "52fcc9cc70f6b36fa59c3432031e4a491adc32555ea5aa1e66ad6223006eb9a9",
+              "native_rows": 13
+            }
+          ],
+          "english_absolute_offset": 1768892,
+          "scope": "ordinary_selected"
+        }
+      }
+    },
+    "/Etc/memcard.das": {
+      "source_sha256": "772407227a674d14d7040809f41b1db09663bf2c711d09a6c9fdc736df63254b",
+      "bytes": 108416,
+      "members": {
+        "1": {
+          "slots": [
+            {
+              "slot": 0,
+              "label": "SLOT0_UNDECODED",
+              "bytes": 8416,
+              "sha256": "60cad802b5e467b1a301e678b3022cf6013030aa84cc0ba0a0101b5d28813530",
+              "native_rows": 61
+            },
+            {
+              "slot": 1,
+              "label": "EN",
+              "bytes": 15200,
+              "sha256": "9bfcafb3b3fecc5fe44b7ef6080f947c5ee430eb05ec10604bec4bba2bb0f9b2",
+              "native_rows": 61
+            },
+            {
+              "slot": 2,
+              "label": "FR",
+              "bytes": 17664,
+              "sha256": "1e839308d9182da51f43226a60e11b9698f259e995beb73b39fbb39495e4f666",
+              "native_rows": 61
+            },
+            {
+              "slot": 3,
+              "label": "DE",
+              "bytes": 16608,
+              "sha256": "c850d06fbe2b3fc6d622c244b9744e6cc76ec8bf4134025385a4da7a7fd514f2",
+              "native_rows": 61
+            },
+            {
+              "slot": 4,
+              "label": "IT",
+              "bytes": 16384,
+              "sha256": "0e1bbefdc91ee161d31bc03ca00013e51600ea2d0d31c4091cee426124f82d7d",
+              "native_rows": 61
+            },
+            {
+              "slot": 5,
+              "label": "ES",
+              "bytes": 16420,
+              "sha256": "6b367adc59cfd89caf8e2cba536b35c440f993e5aa16782e89239f30eb2fe684",
+              "native_rows": 61
+            }
+          ],
+          "english_absolute_offset": 25116,
+          "scope": "ordinary_selected"
+        }
+      }
+    },
+    "/SS/eng/ada_rep.dat": {
+      "source_sha256": "5d5f1742ccab4145fa4c7ed8f1b3a09bb2062863b7976a456599729cf65c3f51",
+      "bytes": 1688928,
+      "members": {
+        "1": {
+          "member_sha256": "84cf239e2faf0d891a7fca716ae08a16c00e2dd915e13f166323c99f0b73404a",
+          "scope": "narrative_structural_only",
+          "slots": [
+            {
+              "slot": 0,
+              "label": "SLOT0_UNDECODED",
+              "bytes": 6656,
+              "sha256": "ac600ccdc80865e28be97b6366bd7cf34904a6427dfcbb62f1db989649ec6b85",
+              "native_rows": 25
+            },
+            {
+              "slot": 1,
+              "label": "EN",
+              "bytes": 13120,
+              "sha256": "410fbe5e09f09ed57a3624b5ba158b70b7ca7c7c46535ff9b58de382d8d2d06a",
+              "native_rows": 25
+            },
+            {
+              "slot": 2,
+              "label": "FR",
+              "bytes": 14496,
+              "sha256": "b47a76ae5b51a9af69f0b77259f89c8603602ee5860e0dafbc241b58e8cd8c35",
+              "native_rows": 25
+            },
+            {
+              "slot": 3,
+              "label": "DE",
+              "bytes": 14784,
+              "sha256": "28db6551d27fe3312075c17c42b3499b2e2247cb1af4c2b767bf0a0d3f16a0ac",
+              "native_rows": 25
+            },
+            {
+              "slot": 4,
+              "label": "IT",
+              "bytes": 12896,
+              "sha256": "236b7ecd01e1164078524214ca5a80ddc9dfd7850181c7f7e0480cdf50bce1c3",
+              "native_rows": 25
+            },
+            {
+              "slot": 5,
+              "label": "ES",
+              "bytes": 13476,
+              "sha256": "a451eff1457cca577fd16d62549f7ed0ff8c661e247f7785cc46409c381bd9fa",
+              "native_rows": 25
+            }
+          ],
+          "EN_canonical_raw_sha_count": 25
+        }
+      }
+    }
+  },
+  "counts": {
+    "selected_ordinary_EN_rows": 101,
+    "physical_ordinary_source_rows": 601,
+    "unaligned_count_physical_rows": 65,
+    "raw_undecoded_slot0": 100,
+    "ada_english_metadata_proven": 25
+  }
+}

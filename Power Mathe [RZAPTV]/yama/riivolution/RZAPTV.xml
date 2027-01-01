@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RZAP" />
+  <options>
+    <section name="Lernerfolg Grundschule: Power Math Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- araclar/yama_uret.py tarafından üretildi -->
+    <file disc="/plm/data_wii/keyboard/WiiBitmapFontType1.brfnt" external="RZAPTV/files/plm/data_wii/keyboard/WiiBitmapFontType1.brfnt" />
+    <file disc="/plm/language/de/XMLData/application.xml" external="RZAPTV/files/plm/language/de/XMLData/application.xml" />
+    <file disc="/plm/language/de/XMLData/freddy.xml" external="RZAPTV/files/plm/language/de/XMLData/freddy.xml" />
+    <file disc="/plm/language/de/XMLData/gui.xml" external="RZAPTV/files/plm/language/de/XMLData/gui.xml" />
+    <file disc="/plm/language/de/XMLData/i18n.xml" external="RZAPTV/files/plm/language/de/XMLData/i18n.xml" />
+    <file disc="/plm/language/de/XMLData/messages.xml" external="RZAPTV/files/plm/language/de/XMLData/messages.xml" />
+    <file disc="/plm/language/de/XMLData/systemerrors.xml" external="RZAPTV/files/plm/language/de/XMLData/systemerrors.xml" />
+    <file disc="/plm/language/en/XMLData/application.xml" external="RZAPTV/files/plm/language/en/XMLData/application.xml" />
+    <file disc="/plm/language/en/XMLData/freddy.xml" external="RZAPTV/files/plm/language/en/XMLData/freddy.xml" />
+    <file disc="/plm/language/en/XMLData/gui.xml" external="RZAPTV/files/plm/language/en/XMLData/gui.xml" />
+    <file disc="/plm/language/en/XMLData/i18n.xml" external="RZAPTV/files/plm/language/en/XMLData/i18n.xml" />
+    <file disc="/plm/language/en/XMLData/messages.xml" external="RZAPTV/files/plm/language/en/XMLData/messages.xml" />
+    <file disc="/plm/language/en/XMLData/systemerrors.xml" external="RZAPTV/files/plm/language/en/XMLData/systemerrors.xml" />
+    <file disc="/plm/language/es/XMLData/application.xml" external="RZAPTV/files/plm/language/es/XMLData/application.xml" />
+    <file disc="/plm/language/es/XMLData/freddy.xml" external="RZAPTV/files/plm/language/es/XMLData/freddy.xml" />
+    <file disc="/plm/language/es/XMLData/gui.xml" external="RZAPTV/files/plm/language/es/XMLData/gui.xml" />
+    <file disc="/plm/language/es/XMLData/i18n.xml" external="RZAPTV/files/plm/language/es/XMLData/i18n.xml" />
+    <file disc="/plm/language/es/XMLData/systemerrors.xml" external="RZAPTV/files/plm/language/es/XMLData/systemerrors.xml" />
+    <file disc="/plm/language/fr/XMLData/application.xml" external="RZAPTV/files/plm/language/fr/XMLData/application.xml" />
+    <file disc="/plm/language/fr/XMLData/freddy.xml" external="RZAPTV/files/plm/language/fr/XMLData/freddy.xml" />
+    <file disc="/plm/language/fr/XMLData/gui.xml" external="RZAPTV/files/plm/language/fr/XMLData/gui.xml" />
+    <file disc="/plm/language/fr/XMLData/i18n.xml" external="RZAPTV/files/plm/language/fr/XMLData/i18n.xml" />
+    <file disc="/plm/language/fr/XMLData/systemerrors.xml" external="RZAPTV/files/plm/language/fr/XMLData/systemerrors.xml" />
+    <file disc="/plm/language/it/XMLData/application.xml" external="RZAPTV/files/plm/language/it/XMLData/application.xml" />
+    <file disc="/plm/language/it/XMLData/freddy.xml" external="RZAPTV/files/plm/language/it/XMLData/freddy.xml" />
+    <file disc="/plm/language/it/XMLData/gui.xml" external="RZAPTV/files/plm/language/it/XMLData/gui.xml" />
+    <file disc="/plm/language/it/XMLData/i18n.xml" external="RZAPTV/files/plm/language/it/XMLData/i18n.xml" />
+    <file disc="/plm/language/it/XMLData/systemerrors.xml" external="RZAPTV/files/plm/language/it/XMLData/systemerrors.xml" />
+    <file disc="/plm/data_wii/hbm/HomeButton2/homeBtn_ENG.arc" external="RZAPTV/files/plm/data_wii/hbm/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/plm/data_wii/hbm/HomeButton3/homeBtn_ENG.arc" external="RZAPTV/files/plm/data_wii/hbm/HomeButton3/homeBtn_ENG.arc" />
+    <file disc="/plm/data_wii/hbm/HomeButton3/homeBtn_nwm_eng.arc" external="RZAPTV/files/plm/data_wii/hbm/HomeButton3/homeBtn_nwm_eng.arc" />
+  </patch>
+</wiidisc>

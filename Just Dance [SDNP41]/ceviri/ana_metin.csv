@@ -1,0 +1,224 @@
+﻿index,ID,EN,TR,english_sha256,nulls
+0,ID_back,BACK,GERİ,2b64e7e5738465cf04481a97eb904be5e99ed747f8aef7acf733421fdf09ae2e,1
+1,ID_resume,Resume,Devam Et,2d815f722bf0e23753b6221d526ceabf15f60f30144426f3267e9dd0df801daf,1
+2,ID_restart,Restart,Yeniden Başlat,721e7c56065e6cc9c4ac0cd8806ff40f0cfb0a1f3dd2b0365abea59cc9f08088,1
+3,ID_quit,Main menu,Ana menü,9a97a64eb2bec47dc0c86d8e60a08e1e88cb35253f8cadc31b4002111e1628fb,1
+4,ID_yes,Yes,Evet,75e7841c9907c5ed8394d1f54d4ddde625d112d78a3ee1ae90f66dea7281edc4,1
+5,ID_no,No,Hayır,eee6d6305c2015264aef2b3e68d374bab01cd2080f612a032233d0477d6e6969,1
+6,ID_splash_01,Press,Bas,4c98094ec85cb481b821499b29894e3631cd0c1770f2ac20c2e6ac7eaf5d661a,1
+7,ID_splash_02,to continue,ve devam et,357f0d9b7a7960c29257dcc3625535e398009151a6fc2c993a65170849410177,1
+8,ID_tuto_invite_01,Hold the Wii Remote in your right hand.,Wii Remote kumandasını sağ elinde tut.,903ad590ea66a3ba70627781210edceee6878af1ede87821809945a48a15458f,1
+9,ID_tuto_invite_02,Be sure to warm up before you start dancing.,Dansa başlamadan önce mutlaka ısın.,8c12bcffde0610b2bff7fa66ff4e7d7ad64a6d6ac4b69de70371a8cb7db5ff6a,1
+10,ID_tuto_invite_03,Relax and go for it to win!,"Rahatla, kazanmak için elinden geleni yap!",9d3bade2a630ea4cebefff7b894cf56a9ad2a01a11b4478d6dc2a8fabb4afd51,1
+11,ID_main_01,MAIN MENU,ANA MENÜ,fcf45d50b8ed529f16ca8f82fa56a20238671d9871620c7d1452644b27df2334,1
+12,ID_main_02,Quick play,Hızlı Oyun,d231f8a1cabc12c2c592901e3aedbaddc2501cc36fa5b314164a3e7f3448844c,1
+13,ID_main_03,Your turn to hit the dancefloor!,Dans pistine çıkma sırası sende!,3e4679b00dbfea1636524379dd1c1732c818c66998cdf135c689387af134936e,1
+14,ID_main_04,Challenge,Mücadele,1cd4cb0f73dec706909acab6d455c888318c0b6312cadc1e1611ee1b7979ce9e,1
+15,ID_main_05,Set the rules and challenge your friends in one or several songs,"Kuralları belirle, bir veya daha fazla şarkıda arkadaşlarınla yarış.",d745f45af298f772ad8086946386e60f123aa7c4263bc08021ee67f054df0377,1
+16,ID_main_06,Options,Ayarlar,68f952c868ef7442bf13f3672239fe9bdd0daf6f726635ae237209c458fecd7e,1
+17,ID_main_07,Lyrics and pictograms display,Şarkı sözlerini ve hareket simgelerini gösterme,afaf811897e951a59a3f0741f6e49be85bcebe51618f81aec11d9ec64754bc9c,1
+18,ID_main_08,Extras,Ekstralar,6e5a4028fa48bec3489cbfe49ede8a967dbe3cb78dd421430247e26e22f68f66,1
+19,ID_main_09,"Tutorial, game statistics...",Eğitim ve oyun istatistikleri...,4cd5188d4460a5885647a5d565f1f1d1b9cd4f0b45c192e187b8907e5fc48c35,1
+20,ID_gamemode_01,GAME MODES,OYUN MODLARI,5c13ea7cc73781770fb0857b2a6152edc6c33137a801e3ed0926e53f643f2089,1
+21,ID_gamemode_02,Regular,Normal,d9ca065a765dfe215f09b66c9d399361aad75c9a818aa802a90daab753bd8e45,1
+22,ID_gamemode_03,Dance and get the best score possible,Dans et ve en yüksek puanı almaya çalış.,94499e4ef14a2b1e6dbd0e8c2df54466cec6230c939b2756559bbb31133a69c9,1
+23,ID_gamemode_05,"Dance in sync, score collectively!","Birlikte uyumla dans edin, ortak puan kazanın!",008c4eba72c13cfa8380a2349687a8a2ea5d21834f58b0da4583facf0ba3aa0a,1
+24,ID_gamemode_06,Strike a pose,Poz Ver,686f1754196c398183823a966721a59d5e2449fcd7e33af94b11a2f80db75c79,1
+25,ID_gamemode_07,"""Red light, Green light"" group dancing","""Kırmızı ışık, yeşil ışık"" tarzında grup dansı",567d20b990de0b3714a389a5dfae5d30ab5e95ddbc511be538e9e7f6cb2b1f9c,1
+26,ID_gamemode_08,Dance Floor<br>Star,Dans Pistinin<br>Yıldızı,2755b56b271585c1b611715a7b2d73bbe0a7c18e54275ac98a1f6ea208514518,1
+27,ID_gamemode_09,Dance without making any mistakes and get the best combo possible,Hata yapmadan dans et ve en yüksek komboyu yakala.,257f69c32fa244615b4345473dc7ac284eefe20194cc7c222d80111b1f0c605c,1
+28,ID_gamemode_12,Last one standing,Son Kalan,ed7cd0ee2532375c5e4da1da34882f003fc5d37bd28475e93956b5ea6919d641,1
+29,ID_gamemode_13,Make the least mistakes to win,Kazanmak için mümkün olduğunca az hata yap.,ecaf780313bb18131848bfd9f0d27afe493c608aaab09f45ea5a2d617da7271a,1
+30,ID_gamemode_15,Cool competing,Eğlenceli Yarışma,ee49a6a564d054aeb38c4de1f999fdbf72230336ba8b22446d4fdb28a3fa7451,1
+31,ID_rounds_01,NUMBER OF ROUNDS,TUR SAYISI,39281eedd600fe75fec6b1fb8fa3343cd745f99d3eed3003c4dfb3e8c6874e3a,1
+32,ID_rounds_02,1,1,60864aae264519399c7a7379382e411d40a3bd0f1641e669fb73183d223f6bd0,1
+33,ID_rounds_03,3,3,40d95a7c7f1655a0070ddf3ce81eb83c0e88ab92766b85e6a0bb98503896e036,1
+34,ID_rounds_04,5,5,8432386e2c3b0e400891a239cc3678c90f26e43195559dda3e8111f692b880e5,1
+35,ID_rounds_05,10,10,cbff72b7063a71e4da516b37162d57fb0d62fc57ea2aa13e75313473450c7292,1
+36,ID_extra_01,EXTRAS,EKSTRALAR,f9904cfffc2ab66ccd07d6c7bb81af98df202b9ceb0aa9a8c1947445480f0b30,1
+37,ID_extra_02,Statistics,İstatistikler,9229678fe48f913f58066cfc816bfefa4e375e3dbd2ed669a915d348b9a7ad4b,1
+38,ID_extra_03,General game statistics,Genel oyun istatistikleri,1cff64863ab1e89d72cb78e13c34973bbeff5eb13a31456ee18225d3a2dfd090,1
+39,ID_extra_04,Progress,İlerleme,acb4e7ffdfafd21bd4683dfa19d071e18e80b4ba013b7ee55e4923eb22f405e2,1
+40,ID_extra_05,Check your progress for each song,Her şarkıdaki ilerlemeni incele.,dbec6eaefffdab8850fc604aaae10650e7984be7f671f9839373cefa0ec5660c,1
+41,ID_extra_06,Warm up,Isınma,b06201675bcb8141e0eb2150ef9ef23dabd2a0c3bcf413f912fd9ce19848ed64,1
+42,ID_extra_07,Get your body ready for the game,Vücudunu oyuna hazırla.,f9979eed4890e9624a8cae33ed1d453d7d5332b39cb80176093890619545062b,1
+43,ID_extra_08,Tutorial,Eğitim,463eef9624762ace55897eb2bef4392a220e46f1e0be33a96cbb70ee74b26298,1
+44,ID_extra_09,Discover how to dance better,Nasıl daha iyi dans edebileceğini keşfet.,e03fefd4d024b849cf2e1ff369a3129f924184b1cf1e617443ba12e41840c2b7,1
+45,ID_extra_10,Credits,Emeği Geçenler,7fe4451286b19b5564021beecc998ae9d4cfaffbbe9cbcd1ba6ba8630f21d1f8,1
+46,ID_extra_11,Game credits,Oyuna emeği geçenler,8ccc688091dedced1f587e7e21122fdec6d0f2e49b34c5ec5cdd2b785690472b,1
+47,ID_selecttype_01,SONG SELECTION,ŞARKI SEÇİMİ,01e22680f690d1b068b2d971f38c51e8b372194f93f39908305c889193757bf1,1
+48,ID_selecttype_02,Automatic,Otomatik,1c293f9fa0795e866bac3c7ffefd528232ee647eb8455628fe65a9b5a5ce660c,1
+49,ID_selecttype_03,Manual,Elle,d87431fd89bffcc67c8a180a8f4679d8e7528852547094d2a28e350b20c314c0,1
+50,ID_selecttype_04,Each song is selected randomly,Her şarkı rastgele seçilir.,324557d6c651d4d941efe4a8dfa7ab18e969b0354d3ae972ac6a70e0358be7b7,1
+51,ID_selecttype_05,You have to select each of the songs,Şarkıların her birini sen seçersin.,914f9d4b5b737819dddc16403d0c8934b8c2f63a509a8bde6875d602af514fb0,1
+52,ID_trackselect_01,Choreography,Koreografi,c18529509a347a6cb1575373fe93333065c8f2acc938b5cabda13c9cc66a7b4f,1
+53,ID_trackselect_02,Difficulty,Zorluk,b964865a24242136475710f832a9a5473e3d84df6851f8676979f1554a1b0091,1
+54,ID_trackselect_03,Effort,Fiziksel çaba,2911f711f1ef2dccc08597d5076f0aa799489f82f9f57b73fa11cfa12e38a8e3,1
+55,ID_trackselect_04,Suggestion,Öneri,d2824e7f40d2157747463c81343778a035746b656b63eac315d35ea1de7a00d0,1
+56,ID_trackselect_05,Never played,Henüz oynanmadı,075ee7024499006105f51e6fa0d3f39ddfd4ff323fd8a3112fc08af53eadf795,1
+57,ID_loading_01,Loading. Please wait,Yükleniyor. Lütfen bekle.,5910d06d53ad88d7d9b70a51095683bb30005aad5877f0fcc22cb24704e2ff1e,1
+58,ID_loading_02,"Press ""A"" to continue","Devam etmek için ""A"" tuşuna bas",0dd5c97771876ae2275874de6917d8968e806c781fb1753d3f7e6335be4f1879,1
+59,ID_options_01,OPTIONS,AYARLAR,6293a6436b72d9fb85a00150b6a75d9f00aa075f99cfc4295ebfbc3fbf6c28ef,1
+60,ID_options_02,Sound Effects,Ses Efektleri,1efdc7840c84b0b269e56ca22c320122d074714ba98b3d3752f03d795bb499f2,1
+61,ID_options_03,Display lyrics,Şarkı sözlerini göster,04ee6feda5fb88685e1bd8b698700f8373aece8fbe54c5df623c30bea671ca9d,1
+62,ID_lobby_01,Dance!,Dans Et!,7994f7b0dfacc826b0d0a10fb9f07e659fc994e2d1bc90b5e7cfefd22a831edd,1
+63,ID_pause_01,Pause,Duraklat,522fcaaf6a473b23f5f312ca8d2307e6d67d3dc01d499ce4ed7d420cba925c04,1
+64,ID_pause_04,Song selection,Şarkı seçimi,a196ab45f73924a47e42b9872771a9e0ac12bc051ce1ad7f767e6a66dc5971f5,1
+65,ID_pause_06,Back to game modes menu,Oyun modları menüsüne dön,5a681eedae2ecbb29384ee8fbef02883a2a089a08bb70d38518c477896b79503,1
+66,ID_pause_restart_warning,Your current progress will be lost.<br>Are you sure you want to restart?,Mevcut ilerlemen kaybolacak.<br>Yeniden başlatmak istediğinden emin misin?,51ca62cdfad8c8820b474d5d3069da5aed919aa42f9b2418f3f6dae7e35ec545,1
+67,ID_pause_quit_warning,Your current progress will be lost.<br>Are you sure you want to return to the Main Menu?,Mevcut ilerlemen kaybolacak.<br>Ana menüye dönmek istediğinden emin misin?,40398bdf9f852d13048f0d648e6b0dca069a4387507953e7c8a05d9fd3c2bf0f,1
+68,ID_pause_jukebox_warning,Your current progress will be lost. <br>Are you sure you want to return to the Song selection?,Mevcut ilerlemen kaybolacak. <br>Şarkı seçimine dönmek istediğinden emin misin?,8a3327582f9810336561e67d430397b3cc9e91153528a2c26bc55ed6acbe2de6,1
+69,ID_score_01,Score,Puan,a1c378d78793a274cd3c1a8ae05fd27a9c6bed40e35c215cefd0f9b3acf2a3d4,1
+70,ID_score_02,1st,1.,2b2afeac425f4fc53e3a540f30d40dd211f16d321c314c73ca2080dfa9ebcae7,1
+71,ID_score_03,2nd,2.,4922cddbea0c45153b8331901124fababd6e5c13af6df7b37cdf85f237e7c16c,1
+72,ID_score_04,3rd,3.,33a044205255e7d0ce724858888bf5ff1a96edfb92458df3a52a4757f3f63c06,1
+73,ID_score_05,4th,4.,8540e411b0dd0e5ecd53b8c7eb9849e14083b6864c3befff0de6b69f9c311754,1
+74,ID_score_06,Score,Puan,a1c378d78793a274cd3c1a8ae05fd27a9c6bed40e35c215cefd0f9b3acf2a3d4,1
+75,ID_score_07,Winner,Kazanan,2aa10a43fba1faa957116ff75130e57b2e9747b85888f7027dcb308479e2d1e9,1
+76,ID_score_08,Performance,Performans,a96a229ed2eab1e528e04ace3e13dd7d1617c81551d22a1ca60ac3acbbf037df,1
+77,ID_score_09,Great,Harika,04815789facee4d67956d44c61aaa7b0a3a04521e568de294fd74d464b1fc0ee,1
+78,ID_score_10,Good,İyi,9bdf301ae03db20984f21ca5e030d800cd7b57bd1b5cfb8e5adfc28ff1d595de,1
+79,ID_score_11,OK,Orta,09c0d8fdd01467a6d0a3d16502c3317e523e78386a48c4ed8dd5a2fab114dc40,1
+80,ID_score_12,Poor,Zayıf,91752f68ce6cb6904a2c1edf1466ff19e4ae778754442ea76d66147052c84978,1
+81,ID_score_13,Bad,Kötü,0851552a8e97375854e6e6b859e532595fbd166f434bd4eb558b5ed1d86cc9f8,1
+82,ID_score_14,Missed,Kaçırıldı,1f74c2fe271bc158b0cb8919da091ee8f4b2594a7b13d00b13439f7f11bbbd81,1
+83,ID_score_15,Max combo,En yüksek kombo,5132bb4d7692c6e8617f78d88c747ad0dc5fa6406a0276bb32e1d23bfc0b4da7,1
+84,ID_score_16,Main menu,Ana menü,9a97a64eb2bec47dc0c86d8e60a08e1e88cb35253f8cadc31b4002111e1628fb,1
+85,ID_score_17,Replay song,Aynı şarkıyla tekrar dans et,96b6fc132b8c60593ae816911f1519d09ebc81f8c78d26c0229f3aed0826c35f,1
+86,ID_score_18,New song,Yeni şarkı,e957d9e5a4b2771e9c163e8f27117be1f2110d98be9f0f0509867b05a592b78b,1
+87,ID_score_19,Next,İleri,518aea0d4c822670fc86fc15ceebfb965b440815ed15be445a4c8f1bff7c3136,1
+88,ID_score_20,Rounds executed,Tamamlanan turlar,3f075a0ae41295097e05b9b8628696cfbff676aa3897f38da81038e79132b836,1
+89,ID_score_21,Next song,Sonraki şarkı,003de2a16138a8a3cba620cedc940161bd40bbdf82b7c18c969fd193502b4cfc,1
+90,ID_score_22,Beat,Ritim,e1e7d8a8caa3d1d4b8f17991b792ecda28281cb5f43eedb23b2b0bf02a4033be,1
+91,ID_score_23,Move,Hareket,9ee485b65a00b7bb38fe40178ed9b50b6eb24da7fefb13b244a942b220727133,1
+92,ID_score_24,Combo,Kombo,29b6afead1203e63d41a263c193b7797805e7050215c5a353ba53ae83c77e10b,1
+93,ID_score_25,Play again,Tekrar oyna,a267cf679cc7ef639e3926c8248e63086b1c43a0945efed6368dd774635b5b93,1
+94,ID_stats_01,STATISTICS,İSTATİSTİKLER,31aae1e3535fc601c7bad06008ccaf3d2e2c2297fc2d1f79c70a53acdb29e8d2,1
+95,ID_stats_02,Game time,Oyun süresi,dec41534b810b99f74afed74c9c9948014101023e975d8711ce9747d576395c4,1
+96,ID_stats_03,:,:,4d70f4a881c72812c075e9727da84e0cb9b771859100d10815cc6f9a502818e2,1
+97,ID_stats_04, , ,8d71b3faab8201459ad37ef499beb336ba88bdcfa0f51ee6f0a46ec3192d750a,1
+98,ID_stats_05,Songs played,Oynanan şarkılar,43c95c86745a9971b51417d8786bb1bb69d953cb77211e4bfd155376ebe3cec1,1
+99,ID_stats_06,Favorite songs,En sevdiğin şarkılar,1492518e7e806d60136832519e47d71994b2f1495e035c3f62a2289cc256b732,1
+100,ID_stats_08,PROGRESS,İLERLEME,6142c78507adcd6383a09574f469595332d831c3daebe4890af9bd5eb431beeb,1
+101,ID_stats_09,Status:,Durum:,ed9786fa6deb0301223015ffc9a4276cbbd9069c129f01c423f760a33192b9a9,1
+102,ID_stats_10,See details,Ayrıntıları Gör,eabb4ad923d4e1e094cbf6221576264b21a28c84fbd43eb133ed705cb313d9f2,1
+103,ID_stats_11,Played,Oynandı,d0b5422a06f675f8b494c176011d966d08c0a0c33aaa663f80b8fac1e12cb5a0,1
+104,ID_stats_12,times,kez,636e10c86bd5d423bb24a321d5e474f4d38caa37568eb967ae2dac6e43aa1a24,1
+105,ID_stats_13,Best score,En yüksek puan,7eb5a0d730b43d49c53c5dd0b33d2aa9934b3022beb26c0a3adb9c99f42dcdd4,1
+106,ID_stats_14,points,puan,5b3fdb2a0d2de2a993937c075d4d3213c9bf5106772c9e4e1b6b489534a9ef4b,1
+107,ID_stats_15,Combo max,En yüksek kombo,44057a8f640ea7158bd7f149be968916b626d2f5de86adf26f2d46193b3ec142,1
+108,ID_stats_16,Moves,Hareketler,f1dc7a1c6fd108c002cff3da9d87b3feef1077a0d1bc962542b3d16438597215,1
+109,ID_stats_17,Approved,Başarılı,abadde6ea94443ae4799fe07b561f528add716273f089bc88e9d606fc34fdce8,1
+110,ID_stats_18,Technique,Teknik,10d8f014368df0e75efe4f087c5a0cecab06c35de730f5a4aa476d15f5980f72,1
+111,ID_stats_19,Physique,Fiziksel Performans,50dd5709725b735e92b361b521916c7ac1a9e7f97d9fa22a8d0362bf5f702d1a,1
+112,ID_detail_01,Details,Ayrıntılar,1fb29e52dabae74b87c8f31e4869988a25c1b24046053e374f55afadead1248f,1
+113,ID_tuto_coach_01,Shake your Wii Remote,Wii Remote kumandasını salla,844bd9848c7886ba941ce6e28293487e9e0dd0e1d6431f25485d3c4fce67c94c,1
+114,ID_tuto_coach_02,Your logo will move according to your movements. Your interface shows in your colors.,"Simgen, hareketlerinle birlikte hareket eder. Arayüzün de sana ait renkte görünür.",4c23b8e5acf7367a8afbce092fd0f378b0de4175704d248e34b2934f4ec7e7cd,1
+115,ID_tuto_coach_03,Beware of the upcoming pictogram.,Sıradaki hareket simgesine dikkat et.,d51480101f05085257a37f4b696becc5ca83a8dca88ca4fb644e504796784c8e,1
+116,ID_tuto_coach_04,It shows the move to be executed.,Yapman gereken hareketi gösterir.,ba9f43fbe75abb0f7daf46a39dad6a304317335dda7a2dc24ed48abaeeb966b5,1
+117,ID_tuto_coach_05,Imitate the dancer on the screen.,Ekrandaki dansçıyı taklit et.,ea797b3c9393fa582670263d02c80acdd701e1431571731117a578190a4bd9bc,1
+118,ID_tuto_coach_06,"1, 2, 3, 4… GO !","1, 2, 3, 4… BAŞLA !",ab2e9423c6018b38486506db6f59425a5483288df3d4aa317a3e69aec854dc55,1
+119,ID_tuto_coach_07,"Beware, we're moving on to another step.","Dikkat, yeni bir harekete geçiyoruz.",a21493d03a97d5c8d68641954e7b8c89b1ee599f0215a1f0df299e3e5af8a8d8,1
+120,ID_tuto_coach_08,"1, 2, 3, 4… GO !","1, 2, 3, 4… BAŞLA !",ab2e9423c6018b38486506db6f59425a5483288df3d4aa317a3e69aec854dc55,1
+121,ID_tuto_coach_09,Keep on dancing and keep up with the dancer on the screen.,Dans etmeye devam et ve ekrandaki dansçıya ayak uydur.,25273d686869c0b173e48ecc89ef94aa5791c73a077958e2ba48169f2976068b,1
+122,ID_tuto_coach_10,You are now going to play in regular playing conditions with your score and performance meter.,Şimdi puanını ve performans göstergeni görerek normal şekilde oynayacaksın.,34f70691d110e0321d0f19b0457463213974a8f9be345081effde94c0313b1f8,1
+123,ID_tuto_coach_11,Licensed groover,Sertifikalı Dansçı,b8a985f2e309b5292d458a18a28f98d0ebfbdff60d8d4b5752af0204b884fbe5,1
+124,ID_feedback_miss,Missed,Kaçırdın,1f74c2fe271bc158b0cb8919da091ee8f4b2594a7b13d00b13439f7f11bbbd81,1
+125,ID_feedback_bad,Bad,Kötü,0851552a8e97375854e6e6b859e532595fbd166f434bd4eb558b5ed1d86cc9f8,1
+126,ID_feedback_ok,OK,Orta,09c0d8fdd01467a6d0a3d16502c3317e523e78386a48c4ed8dd5a2fab114dc40,1
+127,ID_feedback_good,Good,İyi,9bdf301ae03db20984f21ca5e030d800cd7b57bd1b5cfb8e5adfc28ff1d595de,1
+128,ID_feedback_Great,Great,Harika,04815789facee4d67956d44c61aaa7b0a3a04521e568de294fd74d464b1fc0ee,1
+129,ID_feedback_combo,Combo,Kombo,29b6afead1203e63d41a263c193b7797805e7050215c5a353ba53ae83c77e10b,1
+130,ID_feedback_launch,"Shake your Wii Remote to find your icon and color.
+ When you're ready, press the A Button to start dancing!","Wii Remote kumandasını sallayarak simgeni ve rengini bul.
+ Hazır olduğunda dansa başlamak için A tuşuna bas!",870716a02d53d8f7d571942a8433ca5fd693d2577c176c9e2af4efff7ec59c17,1
+131,ID_options_04,Display pictograms,Hareket simgelerini göster,92c5df25ec9a82e3f60bb16276e3c58121e6cd445b9148cf239a71bd6e421007,1
+132,ID_lobby_short,Short version,Kısa sürüm,2dc0149886db7458040e890021a491f4c3a99dc037afc7e950bf3cd60be00596,1
+133,ID_lobby_long,Full version,Tam sürüm,1a34b85c815ed92d037a95919d139583ff5efe49107bb0411ef9be5adf6498d5,1
+134,ID_TRC_save_01,Create a new save file,Yeni kayıt dosyası oluştur,7bcf3f53176a21fbb62b2e411fce168557c554f1ea8622c5957e536fc0b7870b,1
+135,ID_TRC_save_02,Do you want to create a new save file?,Yeni kayıt dosyası oluşturmak ister misin?,65087545278c22e046285b80bb77f37521eb915c74cab08f84bc08c7289dd05b,1
+136,ID_TRC_save_03,Create,Oluştur,5da7525fbfa3e5f6b0b125bf57eb191dec005eb7809d8326d0f5f7de02cd30bd,1
+137,ID_TRC_save_04,Continue without saving,Kaydetmeden devam et,2d71300979781e998f30f787f65bc5dd0d201737e3b063203f4d36692a631aa1,1
+138,ID_NEM_ERROR_NODISC,Please insert the Just Dance Disc.,Lütfen Just Dance diskini tak.,6002f16a831546645fa0491212b81bfda387945567d11d03c916f4c4e7a393d1,1
+139,ID_NEM_ERROR_WRONGDISC,Please insert the Just Dance Disc.,Lütfen Just Dance diskini tak.,6002f16a831546645fa0491212b81bfda387945567d11d03c916f4c4e7a393d1,1
+140,ID_NEM_ERROR_RETRY,The Disc could not be read. Refer to the Wii Operations Manual for details.,Disk okunamadı. Ayrıntılar için Wii Kullanım Kılavuzu'na bak.,e930a82ab4cc32af6fd34e3bed5416e8c7cd87ef1d6b5a1345d787b62a29e299,1
+141,ID_NEM_ERROR_FATAL,"An error has occurred.<br>Press the EJECT Button, remove the Disc, and turn off the power to the console. Please read the Wii Operations Manual for further instructions.","Bir hata oluştu.<br>EJECT tuşuna bas, diski çıkar ve konsolu kapat. Ayrıntılar için Wii Kullanım Kılavuzu'na bak.",24bbde0fb2d40d37fa957cf5b0060adb5fd8e99f38f6f73a9f37b89495db5b50,1
+142,NAND_01,Saving. Please do not touch the POWER Button or RESET.,Kaydediliyor. Lütfen POWER veya RESET tuşuna basma.,c7a3f153c653314834b41ae60438fa88286f22aa790bd58b8605008f4eea4968,1
+143,ID_NEM_ERROR_NAND_02,"There is not enough available space in the Wii System Memory.
+ Create 2 blocks of free space by either moving data to an SD Card or deleting data on the Data Management Screen.","Wii sistem belleğinde yeterli boş alan yok.
+ Verileri SD karta taşıyarak veya Veri Yönetimi ekranından silerek 2 blok yer aç.",c59cadb3a47211193bc195380c757454a8ea8193e2ba7c2878dd8cd0dc4c6abb,1
+144,ID_NEM_ERROR_NAND_03,"There is not enough available space in the Wii System Memory.
+ Either move data to an SD Card or delete data on the Data Management Screen.","Wii sistem belleğinde yeterli boş alan yok.
+ Verileri SD karta taşı veya Veri Yönetimi ekranından sil.",1078789b4c6170a95c9d238b30704fb24462a511736410d4b243976d4cec8082,1
+145,ID_NEM_ERROR_NAND_07,The Just Dance file cannot be used because the data is corrupted.,"Just Dance dosyası, verileri bozulduğu için kullanılamıyor.",29ec474abc4be6ab7ce1762f3b143d61b833468516ce130346c4e25a3a734499,1
+146,ID_NEM_ERROR_NAND_08,The Wii System Memory has been damaged.<br>Please refer to the Wii Operations Manual for details.,Wii Sistem Belleği hasar gördü.<br>Ayrıntılar için Wii Kullanım Kılavuzu'na bak.,eb118ade5b8b626647372918fc281db26b5633f73e70ab1af01dfc8ea890ce85,1
+147,NAND_09,Saving in progress. Please do not touch the POWER Button or RESET.,Kaydediliyor. Lütfen POWER veya RESET tuşuna basma.,35ea85e3ee3a23ca9c556b1d3defcd8caff92639c9e94ef9eea0bcccc79c9327,1
+148,ID_NEM_ERROR_NAND_11,Could not access Wii System Memory.<br>Please refer to the Wii Operations Manual for details.,Wii Sistem Belleği'ne erişilemedi.<br>Ayrıntılar için Wii Kullanım Kılavuzu'na bak.,4476ce5a7e657329c735ee1b8edd9baa38b3ae9881146f701980d9a4ab2f5161,1
+149,NAND_12,An error occurred during the process of reading from or writing to the Wii System Memory. Please refer to the Wii Operations Manual for details.,Wii Sistem Belleği'nden veri okurken veya belleğe yazarken hata oluştu. Ayrıntılar için Wii Kullanım Kılavuzu'na bak.,7136c583f6aa502c520d8e6c9182afe65de930124fea292c0543f9f69162bff0,1
+150,ID_NEM_ERROR_BUTTON_1,Continue without saving,Kaydetmeden devam et,2d71300979781e998f30f787f65bc5dd0d201737e3b063203f4d36692a631aa1,1
+151,ID_NEM_ERROR_BUTTON_2,Go to the Data Management Screen,Veri Yönetimi ekranına git,5ec53d6d9692dad087037ed6c462a855d5078d902b6a3ed6e8f431080e1f4228,1
+152,ID_NEM_ERROR_BUTTON_3,Delete file,Dosyayı sil,36a7e5c7529d4b9028b93bf3217591b1efdf2eab952ff639309e3f0be9c9c051,1
+153,ID_NEM_ERROR_BUTTON_4,Continue without saving/loading,Kaydetmeden/yüklemeden devam et,b2fe88d82144c9487eaa7e8df7cfebd73554f28df1493727163b30a909021e96,1
+154,ID_UEM_ERROR_CREATE_SAVE,The creation of the save file has failed.,Kayıt dosyası oluşturulamadı.,e52cfef12aca6991d449d12a61b74198c2c80e779833aca4e2857a482a18bf1c,1
+155,ID_SAVE_WARNING,WARNING!,UYARI!,d2502a50a2917e07b1f9c8f1ac502c19467c6271e2837ce5430bfd93f6d9a7ee,1
+156,ID_UEM_ERROR_CREATE_SAVE_RETRY,Try again,Tekrar dene,77d456334dfd20e88c685d6bf48c275f94e6f502b9c6645fbb57f476adbcb847,1
+157,ID_UBI_ERROR_QUERIES,seconds,saniye,144d0862b4a55ddc21fe92ba56c86ca33613cb76a13b7d2f0ebbe7142ca0d521,1
+158,ID_PROMPT_NEWSAVE,Do you want to create a new save file?,Yeni kayıt dosyası oluşturmak ister misin?,65087545278c22e046285b80bb77f37521eb915c74cab08f84bc08c7289dd05b,1
+159,ID_BUTTON_CREATE,Create,Oluştur,5da7525fbfa3e5f6b0b125bf57eb191dec005eb7809d8326d0f5f7de02cd30bd,1
+160,ID_BUTTON_CONTINUE_WO_SAVE,Continue without saving,Kaydetmeden devam et,2d71300979781e998f30f787f65bc5dd0d201737e3b063203f4d36692a631aa1,1
+161,ID_warmup_end,Good! Getting warmed up is the secret to success!<br>Feel free to start each new game with a warm-up session.,Güzel! Başarının sırrı ısınmaktır!<br>Her yeni oyuna ısınarak başlayabilirsin.,d25b79314279837ce12d26bd81cbf64701a5903768e5d1798ad18f292de06b9b,1
+162,ID_launch_01,Ready?,Hazır mısın?,1fa617a68f34e0c2dcc29d823861631cccd227de94aac73192bc5ac78a4eec6a,1
+163,ID_launch_02,Press,Bas,4c98094ec85cb481b821499b29894e3631cd0c1770f2ac20c2e6ac7eaf5d661a,1
+164,ID_tips_01,TUTORIAL,EĞİTİM,461e4ea0108743ff2c21ea39ed6798315854c4bcfb223007c183c66cf76ff059,1
+165,ID_gamemode_ALT01,JUST DANCE,JUST DANCE,5faadb0e2f50ae314e04fe3d89d76b40cf88e4f614cfb4cabac46061bad3dbf3,1
+166,ID_gamemode_ALT02,Freeze to the Beat,Ritme Uyup Don,ae488485fcf38333729da4dcdac4f006e87b36c336d204281b3ad80a6820a758,1
+167,ID_gamemode_ALT03,Dancing statues,Dans Eden Heykeller,036e8723728cadc6986b628a1c2945d4440866a6b444c3fbf37f5ebb5c3ee007,1
+168,ID_gamemode_ALT04,Strike a pose,Poz Ver,686f1754196c398183823a966721a59d5e2449fcd7e33af94b11a2f80db75c79,1
+169,ID_gamemode_ALT05,FUNKMASTER,FUNK USTASI,9b286b9a556824ede5f1150851cc50c9f742eca4ee1e3ce22d5419686b6eb3bc,1
+170,ID_gamemode_ALT06,GURU OF DANCE,DANS ÜSTADI,f7e8612fdf5892b8fca52a62b7bed01308516ded4b0306c06a116b024c4f8dc6,1
+171,ID_gamemode_ALT07,LEGEND OF DANCE,DANS EFSANESİ,a91e60c7fa2fcb6b99f4cf7ebe40545b3ad2afe367391a8abe9938ba08760961,1
+172,ID_gamemode_ALT08,STEAL THE SHOW,SEN YILDIZ OL,aaab04705c98347144d5710fa0d21e04f48f08e965997185700fa42d6aa12d35,1
+173,ID_gamemode_ALT09,LAST MAN DANCING,SON DANSÇI,bd4a13f961c0a26e694fb9cf1836a933add2859a2b9505cd6d9d318f0750e67f,1
+174,ID_gamemode_ALT10,MURDER ON THE DANCE FLOOR,DANS PİSTİNDE CİNAYET,1e120afc73dbf566a31aa705973ef78435150ef5c63744d62aba9cfb58f45fe5,1
+175,ID_gamemode_ALT11,SAVE THE LAST DANCER,SON DANSÇIYI KURTAR,3ad38baa8c95545ee1269d111d3da2b5031b56218551aa5dc1abed383bae15a5,1
+176,ID_gamemode_ALT12,FREEZE,DON,6bd5e0916d8a13156a1673d5adaa32d71eb5aa311553cc49a0e8b82bafebed00,1
+177,ID_gamemode_ALT13,DANCE GURU,DANS ÜSTADI,dba5750675255b17ede968cb29bb510190c68266787d91d854bba3edcc2b1798,1
+178,ID_menu_abort_title,WARNING,UYARI,83f252482334214bd766bb435d40c488361c01f5f8fd60d0d234efa13103d176,1
+179,ID_n_round,ROUNDS,TURLAR,2faa1aada41d8fffe1f85ebb6a509b1b37bb30115c63781b5fb45d291cee2449,1
+180,ID_lobby_txt_short,"Shorter, but no Best Score.","Daha kısa, ancak en iyi puan kaydedilmez.",d475f98894aab6e12b5cbd6526608dc8d60e82c150f268a18324029c9c238dcb,1
+181,ID_lobby_02,[A+B] to join,Katılmak için [A+B],7d457a68af17e9ca62bd0b60e3c3dc502966e8136753130ce87afaaa27061dac,1
+182,ID_lobby_03,Joueur 1,Oyuncu 1,cfb1eac17f3e69a190e5927e2da0df42b2a0366fb0f10e211b4f06c14d566ad5,1
+183,ID_lobby_04,Joueur 2,Oyuncu 2,c5a7b830357399166e4498e333d772ed5ed237d16a4eca3f93e964e6e69b169c,1
+184,ID_lobby_05,Joueur 3,Oyuncu 3,eb9326617357b6e2e0f71468859efa2c0bebfd01b0b665ac5de79566cbe420e9,1
+185,ID_lobby_06,Joueur 4,Oyuncu 4,2b76850d3ff9903a22f6f9738e2b6ca6214af61b45eb3b4d4ab4ac86bd0c5957,1
+186,ID_ingame_shake,SHAKE!,SALLA!,a1d7b357e6974469121a2a1d0969899da476299ded8d3ac08492160e2790e757,1
+187,ID_ingame_shake2,Shake!,Salla!,48054234104d5e43341497469853a1144c75e9b4d5749cc86925441dcf69a75c,1
+188,ID_score_26,Rounds,Turlar,d2c16aa8420268a24cdaff45859946fa8f55a1762e019494d4bd3aa4ff5cda57,1
+189,ID_tutor_0,"Always hold the Wii Remote firmly in your right hand, as seen on the picture.<br>Follow the dancer onscreen as if he/she were your reflection in a mirror.<br>Copy the dancer's movements as closely as possible.",Resimdeki gibi Wii Remote kumandasını her zaman sağ elinde sıkıca tut.<br>Ekrandaki dansçıyı aynadaki yansıman gibi izle.<br>Dansçının hareketlerini olabildiğince doğru taklit et.,a89d73e1f2dbfe7219b91f0a6512cbaca8e78c51f0dc69d7fe47fed25a899893,1
+190,ID_tutor_1,"Always hold the Wii Remote firmly in your right hand, as seen on the picture.",Resimdeki gibi Wii Remote kumandasını her zaman sağ elinde sıkıca tut.,0e828f9d9a69fbca6801e4fb5163e0f6587e68f062e1641b6421d8f7dadee6ba,1
+191,ID_tutor_2,Follow the dancer onscreen as if he/she were your reflection in a mirror.,Ekrandaki dansçıyı aynadaki yansıman gibi izle.,43387f86e88d68263c78f5056f0d7fa91d7fe8efb62ca50da5ee81c0c8c67d1b,1
+192,ID_tutor_3,Copy the dancer's movements as closely as possible.,Dansçının hareketlerini olabildiğince doğru taklit et.,25544569df814c3a99bddcd2185181503dbd9295ee75036a4625dba25853f824,1
+193,ID_tutor_4,Press the A Button to continue,Devam etmek için A tuşuna bas,46aa86347154d37903b0204acc605d6f232f3503f5f894663ae213df3a566082,1
+194,ID_tutor_5,"5/8 The flow of your body movements will be sensed by the Wii Remote and compared with those of a professional dancer in order to evaluate your performance precisely.
+ The amount of energy you put in is also detected and taken into account for the best scores.","5/8 Wii Remote kumandası hareketlerinin akıcılığını algılar ve performansını doğru ölçmek için bunları profesyonel dansçının hareketleriyle karşılaştırır.
+ Harcadığın enerji de algılanır ve puan hesaplanırken dikkate alınır.",acab87edad90876aedca6de5dfb5503990cb13b3a24cbb9d4b39f0293861dcef,1
+195,ID_tutor_6,"1/8 For each movement, the system evaluates your performance.","1/8 Sistem, her harekette performansını ölçer.",6c96d7bd9c447eaa0fad1bdc659caab0eda043a390025dfa2a452de5b3a7fe2e,1
+196,ID_tutor_7,2/8 Good moves fill up the gauges near the coach.,2/8 İyi hareketler dansçının yanındaki göstergeleri doldurur.,6fc037b197867a44be2e9674566edc8fdabaf0a532ea9edf5be049e1080614f7,1
+197,ID_tutor_8,3/8 Get several GREATs in a row to set your gauge on fire and win bonus combo points.,"3/8 Art arda birkaç HARİKA al, göstergen alevlensin ve ek kombo puanları kazan!",97a7207927589cea509bdddc8bfaf3c2a391ee9a1e09f11512872acf06892dac,1
+198,ID_tutor_9,4/8 Your total score is indicated above your icon.,4/8 Toplam puanın simgenin üzerinde gösterilir.,c265bdadc168a043269d7af4ce6aab660dc7a37d52d8818e4275f74e1630692e,1
+199,ID_tutor_10,"6/8 To be prepared for the next moves, check the pictograms at the bottom right of the screen.",6/8 Sıradaki hareketlere hazırlanmak için ekranın sağ altındaki hareket simgelerini takip et.,6db5fe44876172fe7ad43e5784349994fbf1cf464f97974163d27649998a2c87,1
+200,ID_tutor_11,"7/8 When SHAKE appears onscreen, shake the Wii Remote to win a maximum amount of points.",7/8 Ekranda SALLA yazısı belirdiğinde mümkün olduğunca çok puan kazanmak için Wii Remote kumandasını salla.,9d9778b7c8a34a3589542d6c258a0ca52da78b263772b6c8b7002f36f1a8fe32,20
+201,ID_tutor_12,"8/8 To get your body ready for the game, start by warming up!",8/8 Vücudunu oyuna hazırlamak için önce ısın!,a97df2fba8ad148b72cf8ca9795679eaff1f7d24b432c45978e49f453101f61d,1
+202,ID_score_combo,Best Combo,En İyi Kombo,323b7ccc3c21a9c40fe28a1f5dd83a6fa60548969df10215afdbd136dd7d5189,1
+203,ID_modehelp_01,Stop moving when your counter freezes.,Sayacın donduğunda hareket etmeyi bırak.,052ea94b232c12101830b03d204e7ffc7e4abd1d7ebb2c8b91d6e347a5b00b53,1
+204,ID_modehelp_02,Start dancing again when the counter unfreezes.,Sayacın tekrar çalıştığında yeniden dans etmeye başla.,996f48d361bdb48428e7e9d87b75652cdb375f9365c93f5cfc2f43b71f69a520,1
+205,ID_modehelp_03,"If you move when your counter is frozen, you'll lose a lot of points.",Sayacın donduğunda hareket edersen çok puan kaybedersin.,f2922afa183d9eb396faa4e813060798bd638ed614806d43ed06ecf7ab3616b0,1
+206,ID_modehelp_04,"At the beginning, you have 7 lives.",Başlangıçta 7 canın var.,88d3a38144d979877f462db5b694b88b569970c96e79ae65a85fb9e5c445c78b,1
+207,ID_modehelp_05,Each incorrect move makes you lose a life.,Her hatalı hareket bir can kaybettirir.,8d585b1ec3fef8fbd131f4b0ee80c0ed3cf3d58bdc407ad6d0bb333ad79fff1a,1
+208,ID_modehelp_06,You can regain a life by successfully completing a combo of 5 GREAT moves.,Art arda 5 HARİKA alırsan bir can geri kazanırsın.,ea3d98035c9b02de57c91a4cef0ab7de8ac1a5ebe2160029c3c7645062589879,1
+209,ID_modehelp_07,"When all your lives are gone, you are eliminated.",Tüm canların bittiğinde elenirsin.,ee7581dccc619b265362fe831539d827da5f36d0a70adf60fd161f2677cf9242,1
+210,ID_modehelp_08,"Make sure your moves are hot, as only those marked Great will count!",En iyi şekilde dans et! Yalnızca Harika olarak değerlendirilen hareketler sayılır!,527e778ea254e475c334e42c56fa2275ca7704722f5ccca7ddc5f7af78ba2468,1
+211,ID_score_07_plur,Winners,Kazananlar,fb9ab719cd972445039eb808496ee0e4cae91c0fd1ac5b3ab167c918526b7f2c,1
+212,ID_lowbattery,Low battery detected!<br>This can affect the detection of your performance.,Pil zayıf!<br>Bu durum hareketlerinin algılanmasını etkileyebilir.,f5950e01849913df93a9fec02cf8249e8687c2582a9ec85a7bb9fbf71fac4f51,1
+213,ID_stats_lostpoints,Lost points,Kaybedilen puanlar,27e6dac4f4c679bd416b46536006a79b33e9952823385f9e0421ece738a0abf5,1
+214,ID_help,Help,Yardım,01e8cc51435af26f959fcc94f305d708c0c7dd8f4bde70662fdb98e9056fbbe3,1

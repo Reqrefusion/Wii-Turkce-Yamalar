@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="R92P" />
+  <options>
+    <section name="Pikmin 2 Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- araclar/yama_uret.py tarafından üretildi -->
+    <file disc="/pikmin12/EngEU/font/pikmin12.brfnt" external="R92P01/files/pikmin12/EngEU/font/pikmin12.brfnt" />
+    <file disc="/pikmin12/EngEU/message/pik12message.bmg" external="R92P01/files/pikmin12/EngEU/message/pik12message.bmg" />
+    <file disc="/pikmin12/FreEU/font/pikmin12.brfnt" external="R92P01/files/pikmin12/FreEU/font/pikmin12.brfnt" />
+    <file disc="/pikmin12/FreEU/message/pik12message.bmg" external="R92P01/files/pikmin12/FreEU/message/pik12message.bmg" />
+    <file disc="/pikmin12/GerEU/font/pikmin12.brfnt" external="R92P01/files/pikmin12/GerEU/font/pikmin12.brfnt" />
+    <file disc="/pikmin12/GerEU/message/pik12message.bmg" external="R92P01/files/pikmin12/GerEU/message/pik12message.bmg" />
+    <file disc="/pikmin12/ItaEU/font/pikmin12.brfnt" external="R92P01/files/pikmin12/ItaEU/font/pikmin12.brfnt" />
+    <file disc="/pikmin12/ItaEU/message/pik12message.bmg" external="R92P01/files/pikmin12/ItaEU/message/pik12message.bmg" />
+    <file disc="/pikmin12/SpaEU/font/pikmin12.brfnt" external="R92P01/files/pikmin12/SpaEU/font/pikmin12.brfnt" />
+    <file disc="/pikmin12/SpaEU/message/pik12message.bmg" external="R92P01/files/pikmin12/SpaEU/message/pik12message.bmg" />
+    <file disc="/pikmin2/message/mesRes_engEU.szs" external="R92P01/files/pikmin2/message/mesRes_engEU.szs" />
+    <file disc="/pikmin2/message/mesRes_fraEU.szs" external="R92P01/files/pikmin2/message/mesRes_fraEU.szs" />
+    <file disc="/pikmin2/message/mesRes_gerEU.szs" external="R92P01/files/pikmin2/message/mesRes_gerEU.szs" />
+    <file disc="/pikmin2/message/mesRes_itaEU.szs" external="R92P01/files/pikmin2/message/mesRes_itaEU.szs" />
+    <file disc="/pikmin2/message/mesRes_spaEU.szs" external="R92P01/files/pikmin2/message/mesRes_spaEU.szs" />
+    <file disc="/Wii_Strap_Reminder/eu/bti/strapA_608x456_eng.bti" external="R92P01/files/Wii_Strap_Reminder/eu/bti/strapA_608x456_eng.bti" />
+    <file disc="/Wii_Strap_Reminder/eu/bti/strapA_16_9_832x456_eng.bti" external="R92P01/files/Wii_Strap_Reminder/eu/bti/strapA_16_9_832x456_eng.bti" />
+    <file disc="/Wii_Strap_Reminder/eu/bti/strapB_608x456_eng.bti" external="R92P01/files/Wii_Strap_Reminder/eu/bti/strapB_608x456_eng.bti" />
+    <file disc="/Wii_Strap_Reminder/eu/bti/strapB_16_9_832x456_eng.bti" external="R92P01/files/Wii_Strap_Reminder/eu/bti/strapB_16_9_832x456_eng.bti" />
+    <file disc="/hbm/HomeButton2/homeBtn_ENG.arc" external="R92P01/files/hbm/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/hbm/HomeButton3/homeBtn_ENG.arc" external="R92P01/files/hbm/HomeButton3/homeBtn_ENG.arc" />
+    <file disc="/hbm/HomeButton3/homeBtn_nwm_eng.arc" external="R92P01/files/hbm/HomeButton3/homeBtn_nwm_eng.arc" />
+    <file disc="/pikmin2/new_screen/engEU/res_challenge_1p.szs" external="R92P01/files/pikmin2/new_screen/engEU/res_challenge_1p.szs" />
+    <file disc="/pikmin2/new_screen/engEU/res_challenge_2p.szs" external="R92P01/files/pikmin2/new_screen/engEU/res_challenge_2p.szs" />
+    <file disc="/pikmin2/new_screen/engEU/res_dayend.szs" external="R92P01/files/pikmin2/new_screen/engEU/res_dayend.szs" />
+    <file disc="/pikmin2/new_screen/engEU/res_ground.szs" external="R92P01/files/pikmin2/new_screen/engEU/res_ground.szs" />
+  </patch>
+</wiidisc>

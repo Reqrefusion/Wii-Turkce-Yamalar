@@ -1,0 +1,19 @@
+font,TR,base,mode,donor,rect,overlay_y,trim,x,y
+Chisel_CN,Ğ,G,overlay,breve,,0,0,2,2
+Chisel_CN,ğ,g,overlay,breve,,3,0,22,2
+Chisel_CN,İ,I,overlay,i,0 4 6 7,0,0,42,2
+Chisel_CN,ı,i,erase,,,0,8,62,2
+Chisel_CN,Ş,S,overlay,Ç,4 17 11 20,17,0,82,2
+Chisel_CN,ş,s,overlay,ç,3 17 9 20,17,0,102,2
+Chisel_CN_O,Ğ,G,above,breve,,0,0,2,2
+Chisel_CN_O,ğ,g,above,breve,,0,0,22,2
+Chisel_CN_O,İ,I,above,Ï,0 0 4 4,0,0,42,2
+Chisel_CN_O,ı,i,identity,,,0,0,62,2
+Chisel_CN_O,Ş,S,below,Ç,4 14 11 18,0,0,82,2
+Chisel_CN_O,ş,s,below,ç,4 14 11 18,0,0,102,2
+Techno_HB,Ğ,G,above,breve,,0,0,2,2
+Techno_HB,ğ,g,above,breve,,0,0,22,2
+Techno_HB,İ,I,above,i,0 0 7 4,0,0,42,2
+Techno_HB,ı,i,trim,,,0,4,62,2
+Techno_HB,Ş,S,below,Ç,2 14 9 20,0,0,82,2
+Techno_HB,ş,s,below,ç,1 11 8 16,0,0,102,2

@@ -1,0 +1,5191 @@
+{
+  "title": "RJ2E52",
+  "subset": {
+    "gfxfontlib.gfx": {
+      "source_gfx_sha256": "12cdbfa335ee6f96d473d619c977895083b06b454a430155922bad9976946bec",
+      "baseline_gfx_sha256": "9f27a79eb02ecdb9b16de8cb5df72de3bedbeb827f091a9116af56f79c64e85c",
+      "font_id": 1,
+      "glyphs": {
+        "192": {
+          "char": "ğ",
+          "unicode": 287,
+          "source_slot": {
+            "gid": 160,
+            "code": 192,
+            "shape_sha256": "c8731205d17d6fb19591ba3e25dddae9873c6bef306c74d930dd9ddb0ef54b8d",
+            "advance": 14000,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 71,
+            "code": 103,
+            "shape_sha256": "0ff9543589a8b2be1c722428fa0b09c2d9e240e867ae58e7d38103151df34b4d",
+            "advance": 10120,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 2,
+            "slot": 10,
+            "page": "gfxfontlib_F2.dds",
+            "rect": [
+              88,
+              33,
+              110,
+              64
+            ],
+            "origin": [
+              91,
+              54
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 1,
+            "slot": 8,
+            "page": "gfxfontlib_F1.dds",
+            "rect": [
+              0,
+              0,
+              27,
+              36
+            ],
+            "origin": [
+              3,
+              33
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 1,
+            "slot": 8,
+            "page": "gfxfontlib_F1.dds",
+            "rect": [
+              0,
+              0,
+              27,
+              36
+            ],
+            "origin": [
+              3,
+              26
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "beca5744b7af5bb63b70d7cbb809cb8c7ec574079de4811b822bb01ab0a21571",
+          "source_alpha_sha256": "2410594ce5d31fa8b39b0cc38059aa8ee41006d60243f4bef7252e3dc17de18f",
+          "baseline_page_sha256": "e2d80fcc71cfc435d8267d33a40d92d75f171d96334db441a6f98861f36057ec",
+          "baseline_alpha_sha256": "b747fb7e9f4eb5f2e8b7d8782592624bb116ce503f45feb77d7e415fe37d0552",
+          "png": "gfxfontlib_c0.png",
+          "target": {
+            "gid": 160,
+            "code": 192,
+            "shape_sha256": "0ff9543589a8b2be1c722428fa0b09c2d9e240e867ae58e7d38103151df34b4d",
+            "advance": 10120,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 243,
+          "shape_hex": "100de9ad815e6a0006cc9703acaaa98be22a0002aa10000acecccaa8431a0002982a000984690e02a6895ee0013329001718b962aa4be620461dd2aae2c54000a24a80029592733d2a406d4e5fa000a590000384283760d4800998c8333529b360384001d7e71bd28a8b74a3800a252000005f28000965c936a1ea5f0c852a930c91000348a800151acc8d22abc82eea74000a3380025cf128973c4ce000a625000000c3280014a3c0e6a0e63c1360029294001457e2a54a7e2294002b7df0000000b9ac101734312ea52002936cac194e8eb8d51000534e80068e4754eb63e80017754000f14b040014ad00005cac05248af70009e98202e7760456a8002e5aefba8aadb2f38a6a000a23e003ba0529b8c14347262a76521c00093a9000d71901eaa55e19a708002a41a00028ae52a58661600106304000",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                9910,
+                700
+              ],
+              1,
+              null
+            ],
+            [
+              "q",
+              0,
+              1740,
+              -1680,
+              940
+            ],
+            [
+              "q",
+              -1370,
+              760,
+              -1880,
+              0
+            ],
+            [
+              "q",
+              -1520,
+              0,
+              -1330,
+              -820
+            ],
+            [
+              "q",
+              -1520,
+              -920,
+              0,
+              -1440
+            ],
+            [
+              "q",
+              0,
+              -1660,
+              1680,
+              -510
+            ],
+            [
+              "q",
+              -750,
+              -530,
+              0,
+              -820
+            ],
+            [
+              "q",
+              0,
+              -570,
+              370,
+              -470
+            ],
+            [
+              "q",
+              380,
+              -480,
+              560,
+              -140
+            ],
+            [
+              "q",
+              -1310,
+              -940,
+              0,
+              -1500
+            ],
+            [
+              "q",
+              0,
+              -1450,
+              1180,
+              -780
+            ],
+            [
+              "q",
+              1030,
+              -690,
+              1530,
+              0
+            ],
+            [
+              "q",
+              800,
+              0,
+              450,
+              160
+            ],
+            [
+              "l",
+              0,
+              -250
+            ],
+            [
+              "q",
+              0,
+              -820,
+              800,
+              -410
+            ],
+            [
+              "q",
+              620,
+              -320,
+              900,
+              0
+            ],
+            [
+              "l",
+              -100,
+              1780
+            ],
+            [
+              "q",
+              -350,
+              -140,
+              -370,
+              0
+            ],
+            [
+              "q",
+              -430,
+              0,
+              0,
+              380
+            ],
+            [
+              "q",
+              0,
+              150,
+              370,
+              310
+            ],
+            [
+              "q",
+              490,
+              380,
+              200,
+              330
+            ],
+            [
+              "q",
+              390,
+              580,
+              0,
+              840
+            ],
+            [
+              "q",
+              0,
+              1350,
+              -1230,
+              840
+            ],
+            [
+              "q",
+              -1080,
+              750,
+              -1420,
+              0
+            ],
+            [
+              "q",
+              -200,
+              0,
+              -420,
+              -60
+            ],
+            [
+              "q",
+              -420,
+              -60,
+              -200,
+              0
+            ],
+            [
+              "q",
+              -950,
+              0,
+              0,
+              780
+            ],
+            [
+              "q",
+              0,
+              330,
+              240,
+              230
+            ],
+            [
+              "q",
+              230,
+              240,
+              310,
+              0
+            ],
+            [
+              "q",
+              330,
+              0,
+              650,
+              -30
+            ],
+            [
+              "q",
+              660,
+              -30,
+              330,
+              0
+            ],
+            [
+              "q",
+              4030,
+              0,
+              0,
+              2970
+            ],
+            [
+              "l",
+              0,
+              0
+            ],
+            [
+              "style",
+              1,
+              [
+                6680,
+                -6700
+              ],
+              null,
+              null
+            ],
+            [
+              "q",
+              0,
+              -730,
+              -310,
+              -500
+            ],
+            [
+              "q",
+              -370,
+              -570,
+              -700,
+              0
+            ],
+            [
+              "q",
+              -710,
+              0,
+              -370,
+              570
+            ],
+            [
+              "q",
+              -330,
+              500,
+              0,
+              750
+            ],
+            [
+              "q",
+              0,
+              1930,
+              1410,
+              0
+            ],
+            [
+              "q",
+              720,
+              0,
+              370,
+              -640
+            ],
+            [
+              "q",
+              290,
+              -530,
+              0,
+              -780
+            ],
+            [
+              "l",
+              0,
+              0
+            ],
+            [
+              "style",
+              1,
+              [
+                7640,
+                1110
+              ],
+              null,
+              null
+            ],
+            [
+              "q",
+              0,
+              -1130,
+              -1090,
+              -350
+            ],
+            [
+              "q",
+              -590,
+              -200,
+              -1430,
+              0
+            ],
+            [
+              "q",
+              -450,
+              0,
+              -70,
+              20
+            ],
+            [
+              "q",
+              -570,
+              80,
+              -370,
+              610
+            ],
+            [
+              "q",
+              -310,
+              540,
+              0,
+              590
+            ],
+            [
+              "q",
+              0,
+              860,
+              800,
+              490
+            ],
+            [
+              "q",
+              700,
+              410,
+              900,
+              0
+            ],
+            [
+              "q",
+              1050,
+              0,
+              650,
+              -430
+            ],
+            [
+              "q",
+              780,
+              -490,
+              0,
+              -1000
+            ],
+            [
+              "l",
+              0,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "193": {
+          "char": "Ğ",
+          "unicode": 286,
+          "source_slot": {
+            "gid": 161,
+            "code": 193,
+            "shape_sha256": "76b02b85fcd20ce64fb5fc6c399573d188b77ecb59f9efe02c44adcd46547bb2",
+            "advance": 14000,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 39,
+            "code": 71,
+            "shape_sha256": "679aabc7bd3492713bda76456783d688f8202ded4c30468bbf64ba0beca34ab1",
+            "advance": 14820,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 4,
+            "slot": 10,
+            "page": "gfxfontlib_F4.dds",
+            "rect": [
+              0,
+              29,
+              26,
+              58
+            ],
+            "origin": [
+              2,
+              54
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 0,
+            "slot": 3,
+            "page": "gfxfontlib_F0.dds",
+            "rect": [
+              57,
+              74,
+              84,
+              110
+            ],
+            "origin": [
+              60,
+              107
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 0,
+            "slot": 3,
+            "page": "gfxfontlib_F0.dds",
+            "rect": [
+              57,
+              74,
+              84,
+              110
+            ],
+            "origin": [
+              59,
+              106
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "725d79e8e459ec401f310fbb7701e5451bb0feb3e3e50465dc87b4306f8f0921",
+          "source_alpha_sha256": "1b759ed2adbc8848510e681aba3b511d369d8665fd56f53e2febc3d2ed6d3bd5",
+          "baseline_page_sha256": "4d16ed2a420c76826b1a08831fcbdc92118e53a3834c00cfafd1609f18ba0d1d",
+          "baseline_alpha_sha256": "46dbd18ee4b38ab90196b9d9a14c4d193801edea385eab7c981d697861bcd23e",
+          "png": "gfxfontlib_c1.png",
+          "target": {
+            "gid": 161,
+            "code": 193,
+            "shape_sha256": "679aabc7bd3492713bda76456783d688f8202ded4c30468bbf64ba0beca34ab1",
+            "advance": 14820,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 244,
+          "shape_hex": "100ded13a8097bf3f90055edbac51416000576c80006b38e615edb8cf80004c4560004f61388c5959568d489b000054bb8000731ad9e36b976241bc5572ab0107fa8b8502aa38140b5a000ae7dc000be1613abbc36098001402ac0013ee41a5f82b41a5f81824000ad66c0004b51bd304000",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                13390,
+                -12270
+              ],
+              1,
+              null
+            ],
+            [
+              "l",
+              -770,
+              2050
+            ],
+            [
+              "q",
+              -1170,
+              -2520,
+              -3050,
+              0
+            ],
+            [
+              "q",
+              -2360,
+              0,
+              -1330,
+              1840
+            ],
+            [
+              "q",
+              -1170,
+              1660,
+              0,
+              2440
+            ],
+            [
+              "q",
+              0,
+              2540,
+              1250,
+              1580
+            ],
+            [
+              "q",
+              1370,
+              1700,
+              2480,
+              0
+            ],
+            [
+              "q",
+              1500,
+              0,
+              920,
+              -660
+            ],
+            [
+              "l",
+              0,
+              -4750
+            ],
+            [
+              "l",
+              2310,
+              0
+            ],
+            [
+              "l",
+              0,
+              5490
+            ],
+            [
+              "q",
+              -1020,
+              510,
+              -1490,
+              320
+            ],
+            [
+              "q",
+              -1480,
+              320,
+              -1190,
+              0
+            ],
+            [
+              "q",
+              -3090,
+              0,
+              -2110,
+              -1970
+            ],
+            [
+              "q",
+              -2170,
+              -2010,
+              0,
+              -3070
+            ],
+            [
+              "q",
+              0,
+              -3090,
+              2100,
+              -2080
+            ],
+            [
+              "q",
+              2100,
+              -2080,
+              3090,
+              0
+            ],
+            [
+              "q",
+              2870,
+              0,
+              2410,
+              1780
+            ],
+            [
+              "l",
+              0,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "194": {
+          "char": "ı",
+          "unicode": 305,
+          "source_slot": {
+            "gid": 162,
+            "code": 194,
+            "shape_sha256": "0664f3ec1a8b769c7827f29a85302a83fd92f4d3810b09f5ed899fd82240b0a4",
+            "advance": 14000,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 73,
+            "code": 105,
+            "shape_sha256": "73467f98ea007811da0bbcd279ed71ef263920f65ddcbd7ef586337a806c2a76",
+            "advance": 5340,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 6,
+            "slot": 14,
+            "page": "gfxfontlib_F6.dds",
+            "rect": [
+              113,
+              0,
+              125,
+              28
+            ],
+            "origin": [
+              115,
+              25
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 0,
+            "slot": 4,
+            "page": "gfxfontlib_F0.dds",
+            "rect": [
+              84,
+              74,
+              111,
+              110
+            ],
+            "origin": [
+              87,
+              107
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 0,
+            "slot": 4,
+            "page": "gfxfontlib_F0.dds",
+            "rect": [
+              84,
+              74,
+              111,
+              110
+            ],
+            "origin": [
+              86,
+              107
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "725d79e8e459ec401f310fbb7701e5451bb0feb3e3e50465dc87b4306f8f0921",
+          "source_alpha_sha256": "0e76a167371aad8e5ada7115a29b20ff2c34ca1265ef1663395bad82af23dc27",
+          "baseline_page_sha256": "4d16ed2a420c76826b1a08831fcbdc92118e53a3834c00cfafd1609f18ba0d1d",
+          "baseline_alpha_sha256": "64d6955af56b13c717d1379ff7d8edfe5ed98957491bd9e7871b676137477b8d",
+          "png": "gfxfontlib_c2.png",
+          "target": {
+            "gid": 162,
+            "code": 194,
+            "shape_sha256": "73467f98ea007811da0bbcd279ed71ef263920f65ddcbd7ef586337a806c2a76",
+            "advance": 5340,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 245,
+          "shape_hex": "100de3d1a79b6900093b381aea7381aeb3c0029b5000342648a73d64800171a90016f0c8652a4c865247400294c4000c81a4a4c81a40009630405aee2000765ad3d6dc2762533d523e00",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                3910,
+                -12490
+              ],
+              1,
+              null
+            ],
+            [
+              "q",
+              0,
+              590,
+              -400,
+              430
+            ],
+            [
+              "q",
+              -400,
+              430,
+              -610,
+              0
+            ],
+            [
+              "q",
+              -600,
+              0,
+              -380,
+              -440
+            ],
+            [
+              "q",
+              -390,
+              -440,
+              0,
+              -570
+            ],
+            [
+              "q",
+              0,
+              -580,
+              400,
+              -430
+            ],
+            [
+              "q",
+              400,
+              -430,
+              570,
+              0
+            ],
+            [
+              "q",
+              610,
+              0,
+              400,
+              420
+            ],
+            [
+              "q",
+              400,
+              420,
+              0,
+              600
+            ],
+            [
+              "l",
+              0,
+              0
+            ],
+            [
+              "style",
+              1,
+              [
+                3810,
+                0
+              ],
+              null,
+              null
+            ],
+            [
+              "l",
+              -2380,
+              0
+            ],
+            [
+              "l",
+              0,
+              -9340
+            ],
+            [
+              "l",
+              2380,
+              0
+            ],
+            [
+              "l",
+              0,
+              9340
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "196": {
+          "char": "İ",
+          "unicode": 304,
+          "source_slot": {
+            "gid": 164,
+            "code": 196,
+            "shape_sha256": "7a954158f02a5c1c33f13f23b00f93684662dfc8ad8d73309ecf94bb1feb4423",
+            "advance": 14000,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 41,
+            "code": 73,
+            "shape_sha256": "bd2921cc7b8d3b1be6adb0d3995a72487950772a58bd3bc18b3926bb4c6683d8",
+            "advance": 6260,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 6,
+            "slot": 9,
+            "page": "gfxfontlib_F6.dds",
+            "rect": [
+              51,
+              56,
+              62,
+              84
+            ],
+            "origin": [
+              52,
+              81
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 1,
+            "slot": 10,
+            "page": "gfxfontlib_F1.dds",
+            "rect": [
+              55,
+              36,
+              82,
+              71
+            ],
+            "origin": [
+              58,
+              68
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 1,
+            "slot": 10,
+            "page": "gfxfontlib_F1.dds",
+            "rect": [
+              55,
+              36,
+              82,
+              71
+            ],
+            "origin": [
+              56,
+              68
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "beca5744b7af5bb63b70d7cbb809cb8c7ec574079de4811b822bb01ab0a21571",
+          "source_alpha_sha256": "9ca06d4e915f56891c064ebcb1c08e36ec08f0f7b42fbdc8df09eb6d649b43e6",
+          "baseline_page_sha256": "e2d80fcc71cfc435d8267d33a40d92d75f171d96334db441a6f98861f36057ec",
+          "baseline_alpha_sha256": "f1e9fc737395a1579bfdf485ce4c073e93e8f0786be1fb608fd61f331e406af9",
+          "png": "gfxfontlib_c4.png",
+          "target": {
+            "gid": 164,
+            "code": 196,
+            "shape_sha256": "bd2921cc7b8d3b1be6adb0d3995a72487950772a58bd3bc18b3926bb4c6683d8",
+            "advance": 6260,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 246,
+          "shape_hex": "100dc8a20001ecaf656000df800a237d5805296c000c7c56000b507f63039d89ecf60051af4000",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                4420,
+                0
+              ],
+              1,
+              null
+            ],
+            [
+              "l",
+              -2580,
+              0
+            ],
+            [
+              "q",
+              0,
+              -1040,
+              40,
+              -3650
+            ],
+            [
+              "q",
+              20,
+              -2890,
+              0,
+              -1800
+            ],
+            [
+              "q",
+              0,
+              -2400,
+              -40,
+              -2020
+            ],
+            [
+              "l",
+              2540,
+              0
+            ],
+            [
+              "l",
+              20,
+              13800
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "200": {
+          "char": "ş",
+          "unicode": 351,
+          "source_slot": {
+            "gid": 168,
+            "code": 200,
+            "shape_sha256": "648263ee18d942a70b2011e7ff142bf1b5e3254d12e12c43c6457115dddf14d6",
+            "advance": 11220,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 83,
+            "code": 115,
+            "shape_sha256": "fb35dcfa2dc856ab5a6f8429772fb560811fbb2d44653ee8e9991c71be62c964",
+            "advance": 8720,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 7,
+            "slot": 11,
+            "page": "gfxfontlib_F7.dds",
+            "rect": [
+              100,
+              23,
+              118,
+              45
+            ],
+            "origin": [
+              102,
+              41
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 1,
+            "slot": 13,
+            "page": "gfxfontlib_F1.dds",
+            "rect": [
+              105,
+              0,
+              126,
+              36
+            ],
+            "origin": [
+              106,
+              33
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 1,
+            "slot": 13,
+            "page": "gfxfontlib_F1.dds",
+            "rect": [
+              105,
+              0,
+              126,
+              36
+            ],
+            "origin": [
+              107,
+              25
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "beca5744b7af5bb63b70d7cbb809cb8c7ec574079de4811b822bb01ab0a21571",
+          "source_alpha_sha256": "ce54d0af29d9343352d60fa65ce46e0a4ccd722d3122ff3ab2fca5291659583c",
+          "baseline_page_sha256": "e2d80fcc71cfc435d8267d33a40d92d75f171d96334db441a6f98861f36057ec",
+          "baseline_alpha_sha256": "2571fa886b2631bdc7a710dcf26d52500957d7246ef11592ded725c3faa6b021",
+          "png": "gfxfontlib_c8.png",
+          "target": {
+            "gid": 168,
+            "code": 200,
+            "shape_sha256": "fb35dcfa2dc856ab5a6f8429772fb560811fbb2d44653ee8e9991c71be62c964",
+            "advance": 8720,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 247,
+          "shape_hex": "100dcf7369bda8001772c78d72abbe2e49e8000aa638002b13333a92c49a548c0b04ac80014ac600075b475278347000a9d50006705ad6fc57786e3e000000155b7693000544540014fc8499c151e56a72df00054c300008c058dd7449a92ac7cae2bfa000aaa9800000138aa0003844a61d6a90e06b91086baa4922bc0005aac100",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                7910,
+                -2850
+              ],
+              1,
+              null
+            ],
+            [
+              "q",
+              0,
+              1500,
+              -1250,
+              860
+            ],
+            [
+              "q",
+              -1090,
+              740,
+              -1560,
+              0
+            ],
+            [
+              "q",
+              -1650,
+              0,
+              -1340,
+              -820
+            ],
+            [
+              "l",
+              600,
+              -1740
+            ],
+            [
+              "q",
+              1120,
+              1410,
+              1380,
+              0
+            ],
+            [
+              "q",
+              710,
+              0,
+              470,
+              -370
+            ],
+            [
+              "q",
+              480,
+              -370,
+              0,
+              -690
+            ],
+            [
+              "q",
+              0,
+              -800,
+              -1190,
+              -520
+            ],
+            [
+              "q",
+              -2170,
+              -900,
+              0,
+              0
+            ],
+            [
+              "q",
+              -1170,
+              -730,
+              0,
+              -1400
+            ],
+            [
+              "q",
+              0,
+              -1410,
+              1060,
+              -800
+            ],
+            [
+              "q",
+              970,
+              -690,
+              1470,
+              0
+            ],
+            [
+              "q",
+              1560,
+              0,
+              1120,
+              710
+            ],
+            [
+              "l",
+              -750,
+              1700
+            ],
+            [
+              "q",
+              -900,
+              -1310,
+              -1030,
+              0
+            ],
+            [
+              "q",
+              -1370,
+              0,
+              0,
+              1250
+            ],
+            [
+              "q",
+              0,
+              900,
+              1190,
+              470
+            ],
+            [
+              "q",
+              1080,
+              430,
+              1090,
+              430
+            ],
+            [
+              "q",
+              1170,
+              700,
+              0,
+              1450
+            ],
+            [
+              "l",
+              0,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "201": {
+          "char": "Ş",
+          "unicode": 350,
+          "source_slot": {
+            "gid": 169,
+            "code": 201,
+            "shape_sha256": "fcfc35a4084f56242de9c3d683d25632d34d7d31b8e608fb32312b5236114c19",
+            "advance": 11220,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 51,
+            "code": 83,
+            "shape_sha256": "7ef6bf73a8e2442a2e5ae7951a8955b2da6ec06e13ea657eada273d88ba34b1a",
+            "advance": 10320,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 4,
+            "slot": 11,
+            "page": "gfxfontlib_F4.dds",
+            "rect": [
+              108,
+              0,
+              128,
+              29
+            ],
+            "origin": [
+              110,
+              25
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 0,
+            "slot": 5,
+            "page": "gfxfontlib_F0.dds",
+            "rect": [
+              105,
+              37,
+              126,
+              73
+            ],
+            "origin": [
+              106,
+              70
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 0,
+            "slot": 5,
+            "page": "gfxfontlib_F0.dds",
+            "rect": [
+              105,
+              37,
+              126,
+              73
+            ],
+            "origin": [
+              107,
+              62
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "725d79e8e459ec401f310fbb7701e5451bb0feb3e3e50465dc87b4306f8f0921",
+          "source_alpha_sha256": "1645b9901aac9a4338bf453adcfd6a8506356154e85c59528e9e9ef6a8947c8b",
+          "baseline_page_sha256": "4d16ed2a420c76826b1a08831fcbdc92118e53a3834c00cfafd1609f18ba0d1d",
+          "baseline_alpha_sha256": "093e8539a10b980a6225210f17e852771d7eea730b7e83617bd3183b51686bdc",
+          "png": "gfxfontlib_c9.png",
+          "target": {
+            "gid": 169,
+            "code": 201,
+            "shape_sha256": "7ef6bf73a8e2442a2e5ae7951a8955b2da6ec06e13ea657eada273d88ba34b1a",
+            "advance": 10320,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 248,
+          "shape_hex": "100de94738716a000708ac4488aab11222340002bb8200031799c0ee30cbcd564ba4b521480014be8000a2aed52a52ed000859500054e4f4616554ad9714ad97154f45a3000422540013a899d7cd524961631b0005683e000156894dd7291d12ac4090c970000a684000c547fa9c54820002eea8001591860eb2a5aa3205a0334a9839270001ecb04000",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                9500,
+                -3870
+              ],
+              1,
+              null
+            ],
+            [
+              "q",
+              0,
+              1800,
+              -1340,
+              1160
+            ],
+            [
+              "q",
+              -1340,
+              1160,
+              -1840,
+              0
+            ],
+            [
+              "q",
+              -2300,
+              0,
+              -1860,
+              -1600
+            ],
+            [
+              "l",
+              780,
+              -2150
+            ],
+            [
+              "q",
+              1210,
+              2410,
+              2130,
+              0
+            ],
+            [
+              "q",
+              1000,
+              0,
+              650,
+              -550
+            ],
+            [
+              "q",
+              660,
+              -550,
+              0,
+              -980
+            ],
+            [
+              "q",
+              0,
+              -1380,
+              -1560,
+              -980
+            ],
+            [
+              "q",
+              -1450,
+              -840,
+              -1450,
+              -840
+            ],
+            [
+              "q",
+              -1560,
+              -1210,
+              0,
+              -1980
+            ],
+            [
+              "q",
+              0,
+              -1580,
+              1230,
+              -1050
+            ],
+            [
+              "q",
+              1170,
+              -980,
+              1590,
+              0
+            ],
+            [
+              "q",
+              2110,
+              0,
+              1370,
+              1190
+            ],
+            [
+              "l",
+              -860,
+              1860
+            ],
+            [
+              "q",
+              -960,
+              -1780,
+              -1680,
+              0
+            ],
+            [
+              "q",
+              -760,
+              0,
+              -470,
+              510
+            ],
+            [
+              "q",
+              -470,
+              520,
+              0,
+              750
+            ],
+            [
+              "q",
+              0,
+              1380,
+              1560,
+              940
+            ],
+            [
+              "q",
+              1450,
+              800,
+              1440,
+              820
+            ],
+            [
+              "q",
+              1550,
+              1180,
+              0,
+              1970
+            ],
+            [
+              "l",
+              0,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        }
+      }
+    },
+    "CmFont1_glyphs.gfx": {
+      "source_gfx_sha256": "f4b5558d75c39c44ef739e2f173b6729817c914ee77ff46fb3d7d09c22d78a2a",
+      "baseline_gfx_sha256": "004510f92de1b72b5e310b5090c4e627b340e2a92addf2e61d2df154361b861e",
+      "font_id": 2,
+      "glyphs": {
+        "192": {
+          "char": "ğ",
+          "unicode": 287,
+          "source_slot": {
+            "gid": 113,
+            "code": 192,
+            "shape_sha256": "c8731205d17d6fb19591ba3e25dddae9873c6bef306c74d930dd9ddb0ef54b8d",
+            "advance": 14000,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 71,
+            "code": 103,
+            "shape_sha256": "0ff9543589a8b2be1c722428fa0b09c2d9e240e867ae58e7d38103151df34b4d",
+            "advance": 10120,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 2,
+            "slot": 9,
+            "page": "CmFont1_glyphs_F2.dds",
+            "rect": [
+              101,
+              33,
+              123,
+              64
+            ],
+            "origin": [
+              104,
+              54
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 1,
+            "slot": 7,
+            "page": "CmFont1_glyphs_F1.dds",
+            "rect": [
+              0,
+              0,
+              27,
+              36
+            ],
+            "origin": [
+              3,
+              33
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 1,
+            "slot": 7,
+            "page": "CmFont1_glyphs_F1.dds",
+            "rect": [
+              0,
+              0,
+              27,
+              36
+            ],
+            "origin": [
+              3,
+              26
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "860388d8923bc60de73f759b056d8d3ee1c889f8108a7808eb319f2a064cdeaa",
+          "source_alpha_sha256": "2410594ce5d31fa8b39b0cc38059aa8ee41006d60243f4bef7252e3dc17de18f",
+          "baseline_page_sha256": "aa35ee5216d8be470b01a46d8e82aa34a16bcb49ab73fa65a4240aff68ba57ad",
+          "baseline_alpha_sha256": "b747fb7e9f4eb5f2e8b7d8782592624bb116ce503f45feb77d7e415fe37d0552",
+          "png": "CmFont1_glyphs_c0.png",
+          "target": {
+            "gid": 113,
+            "code": 192,
+            "shape_sha256": "0ff9543589a8b2be1c722428fa0b09c2d9e240e867ae58e7d38103151df34b4d",
+            "advance": 10120,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 195,
+          "shape_hex": "100de9ad815e6a0006cc9703acaaa98be22a0002aa10000acecccaa8431a0002982a000984690e02a6895ee0013329001718b962aa4be620461dd2aae2c54000a24a80029592733d2a406d4e5fa000a590000384283760d4800998c8333529b360384001d7e71bd28a8b74a3800a252000005f28000965c936a1ea5f0c852a930c91000348a800151acc8d22abc82eea74000a3380025cf128973c4ce000a625000000c3280014a3c0e6a0e63c1360029294001457e2a54a7e2294002b7df0000000b9ac101734312ea52002936cac194e8eb8d51000534e80068e4754eb63e80017754000f14b040014ad00005cac05248af70009e98202e7760456a8002e5aefba8aadb2f38a6a000a23e003ba0529b8c14347262a76521c00093a9000d71901eaa55e19a708002a41a00028ae52a58661600106304000",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                9910,
+                700
+              ],
+              1,
+              null
+            ],
+            [
+              "q",
+              0,
+              1740,
+              -1680,
+              940
+            ],
+            [
+              "q",
+              -1370,
+              760,
+              -1880,
+              0
+            ],
+            [
+              "q",
+              -1520,
+              0,
+              -1330,
+              -820
+            ],
+            [
+              "q",
+              -1520,
+              -920,
+              0,
+              -1440
+            ],
+            [
+              "q",
+              0,
+              -1660,
+              1680,
+              -510
+            ],
+            [
+              "q",
+              -750,
+              -530,
+              0,
+              -820
+            ],
+            [
+              "q",
+              0,
+              -570,
+              370,
+              -470
+            ],
+            [
+              "q",
+              380,
+              -480,
+              560,
+              -140
+            ],
+            [
+              "q",
+              -1310,
+              -940,
+              0,
+              -1500
+            ],
+            [
+              "q",
+              0,
+              -1450,
+              1180,
+              -780
+            ],
+            [
+              "q",
+              1030,
+              -690,
+              1530,
+              0
+            ],
+            [
+              "q",
+              800,
+              0,
+              450,
+              160
+            ],
+            [
+              "l",
+              0,
+              -250
+            ],
+            [
+              "q",
+              0,
+              -820,
+              800,
+              -410
+            ],
+            [
+              "q",
+              620,
+              -320,
+              900,
+              0
+            ],
+            [
+              "l",
+              -100,
+              1780
+            ],
+            [
+              "q",
+              -350,
+              -140,
+              -370,
+              0
+            ],
+            [
+              "q",
+              -430,
+              0,
+              0,
+              380
+            ],
+            [
+              "q",
+              0,
+              150,
+              370,
+              310
+            ],
+            [
+              "q",
+              490,
+              380,
+              200,
+              330
+            ],
+            [
+              "q",
+              390,
+              580,
+              0,
+              840
+            ],
+            [
+              "q",
+              0,
+              1350,
+              -1230,
+              840
+            ],
+            [
+              "q",
+              -1080,
+              750,
+              -1420,
+              0
+            ],
+            [
+              "q",
+              -200,
+              0,
+              -420,
+              -60
+            ],
+            [
+              "q",
+              -420,
+              -60,
+              -200,
+              0
+            ],
+            [
+              "q",
+              -950,
+              0,
+              0,
+              780
+            ],
+            [
+              "q",
+              0,
+              330,
+              240,
+              230
+            ],
+            [
+              "q",
+              230,
+              240,
+              310,
+              0
+            ],
+            [
+              "q",
+              330,
+              0,
+              650,
+              -30
+            ],
+            [
+              "q",
+              660,
+              -30,
+              330,
+              0
+            ],
+            [
+              "q",
+              4030,
+              0,
+              0,
+              2970
+            ],
+            [
+              "l",
+              0,
+              0
+            ],
+            [
+              "style",
+              1,
+              [
+                6680,
+                -6700
+              ],
+              null,
+              null
+            ],
+            [
+              "q",
+              0,
+              -730,
+              -310,
+              -500
+            ],
+            [
+              "q",
+              -370,
+              -570,
+              -700,
+              0
+            ],
+            [
+              "q",
+              -710,
+              0,
+              -370,
+              570
+            ],
+            [
+              "q",
+              -330,
+              500,
+              0,
+              750
+            ],
+            [
+              "q",
+              0,
+              1930,
+              1410,
+              0
+            ],
+            [
+              "q",
+              720,
+              0,
+              370,
+              -640
+            ],
+            [
+              "q",
+              290,
+              -530,
+              0,
+              -780
+            ],
+            [
+              "l",
+              0,
+              0
+            ],
+            [
+              "style",
+              1,
+              [
+                7640,
+                1110
+              ],
+              null,
+              null
+            ],
+            [
+              "q",
+              0,
+              -1130,
+              -1090,
+              -350
+            ],
+            [
+              "q",
+              -590,
+              -200,
+              -1430,
+              0
+            ],
+            [
+              "q",
+              -450,
+              0,
+              -70,
+              20
+            ],
+            [
+              "q",
+              -570,
+              80,
+              -370,
+              610
+            ],
+            [
+              "q",
+              -310,
+              540,
+              0,
+              590
+            ],
+            [
+              "q",
+              0,
+              860,
+              800,
+              490
+            ],
+            [
+              "q",
+              700,
+              410,
+              900,
+              0
+            ],
+            [
+              "q",
+              1050,
+              0,
+              650,
+              -430
+            ],
+            [
+              "q",
+              780,
+              -490,
+              0,
+              -1000
+            ],
+            [
+              "l",
+              0,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "193": {
+          "char": "Ğ",
+          "unicode": 286,
+          "source_slot": {
+            "gid": 114,
+            "code": 193,
+            "shape_sha256": "76b02b85fcd20ce64fb5fc6c399573d188b77ecb59f9efe02c44adcd46547bb2",
+            "advance": 14000,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 39,
+            "code": 71,
+            "shape_sha256": "679aabc7bd3492713bda76456783d688f8202ded4c30468bbf64ba0beca34ab1",
+            "advance": 14820,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 4,
+            "slot": 10,
+            "page": "CmFont1_glyphs_F4.dds",
+            "rect": [
+              26,
+              29,
+              52,
+              58
+            ],
+            "origin": [
+              28,
+              54
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 1,
+            "slot": 8,
+            "page": "CmFont1_glyphs_F1.dds",
+            "rect": [
+              27,
+              0,
+              54,
+              36
+            ],
+            "origin": [
+              30,
+              33
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 1,
+            "slot": 8,
+            "page": "CmFont1_glyphs_F1.dds",
+            "rect": [
+              27,
+              0,
+              54,
+              36
+            ],
+            "origin": [
+              29,
+              32
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "860388d8923bc60de73f759b056d8d3ee1c889f8108a7808eb319f2a064cdeaa",
+          "source_alpha_sha256": "1b759ed2adbc8848510e681aba3b511d369d8665fd56f53e2febc3d2ed6d3bd5",
+          "baseline_page_sha256": "aa35ee5216d8be470b01a46d8e82aa34a16bcb49ab73fa65a4240aff68ba57ad",
+          "baseline_alpha_sha256": "46dbd18ee4b38ab90196b9d9a14c4d193801edea385eab7c981d697861bcd23e",
+          "png": "CmFont1_glyphs_c1.png",
+          "target": {
+            "gid": 114,
+            "code": 193,
+            "shape_sha256": "679aabc7bd3492713bda76456783d688f8202ded4c30468bbf64ba0beca34ab1",
+            "advance": 14820,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 196,
+          "shape_hex": "100ded13a8097bf3f90055edbac51416000576c80006b38e615edb8cf80004c4560004f61388c5959568d489b000054bb8000731ad9e36b976241bc5572ab0107fa8b8502aa38140b5a000ae7dc000be1613abbc36098001402ac0013ee41a5f82b41a5f81824000ad66c0004b51bd304000",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                13390,
+                -12270
+              ],
+              1,
+              null
+            ],
+            [
+              "l",
+              -770,
+              2050
+            ],
+            [
+              "q",
+              -1170,
+              -2520,
+              -3050,
+              0
+            ],
+            [
+              "q",
+              -2360,
+              0,
+              -1330,
+              1840
+            ],
+            [
+              "q",
+              -1170,
+              1660,
+              0,
+              2440
+            ],
+            [
+              "q",
+              0,
+              2540,
+              1250,
+              1580
+            ],
+            [
+              "q",
+              1370,
+              1700,
+              2480,
+              0
+            ],
+            [
+              "q",
+              1500,
+              0,
+              920,
+              -660
+            ],
+            [
+              "l",
+              0,
+              -4750
+            ],
+            [
+              "l",
+              2310,
+              0
+            ],
+            [
+              "l",
+              0,
+              5490
+            ],
+            [
+              "q",
+              -1020,
+              510,
+              -1490,
+              320
+            ],
+            [
+              "q",
+              -1480,
+              320,
+              -1190,
+              0
+            ],
+            [
+              "q",
+              -3090,
+              0,
+              -2110,
+              -1970
+            ],
+            [
+              "q",
+              -2170,
+              -2010,
+              0,
+              -3070
+            ],
+            [
+              "q",
+              0,
+              -3090,
+              2100,
+              -2080
+            ],
+            [
+              "q",
+              2100,
+              -2080,
+              3090,
+              0
+            ],
+            [
+              "q",
+              2870,
+              0,
+              2410,
+              1780
+            ],
+            [
+              "l",
+              0,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "194": {
+          "char": "ı",
+          "unicode": 305,
+          "source_slot": {
+            "gid": 115,
+            "code": 194,
+            "shape_sha256": "0664f3ec1a8b769c7827f29a85302a83fd92f4d3810b09f5ed899fd82240b0a4",
+            "advance": 14000,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 73,
+            "code": 105,
+            "shape_sha256": "73467f98ea007811da0bbcd279ed71ef263920f65ddcbd7ef586337a806c2a76",
+            "advance": 5340,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 6,
+            "slot": 15,
+            "page": "CmFont1_glyphs_F6.dds",
+            "rect": [
+              16,
+              56,
+              28,
+              84
+            ],
+            "origin": [
+              18,
+              81
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 0,
+            "slot": 3,
+            "page": "CmFont1_glyphs_F0.dds",
+            "rect": [
+              30,
+              74,
+              57,
+              110
+            ],
+            "origin": [
+              33,
+              107
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 0,
+            "slot": 3,
+            "page": "CmFont1_glyphs_F0.dds",
+            "rect": [
+              30,
+              74,
+              57,
+              110
+            ],
+            "origin": [
+              32,
+              107
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "3ff3eae73454b07846f6cc1a7c8c04c6c743861da6e958c265c067bc08d28cdb",
+          "source_alpha_sha256": "0e76a167371aad8e5ada7115a29b20ff2c34ca1265ef1663395bad82af23dc27",
+          "baseline_page_sha256": "2df1a9b3f432b55a4961325176421f9385ebfcc9c33cad4db10cbc141178284f",
+          "baseline_alpha_sha256": "64d6955af56b13c717d1379ff7d8edfe5ed98957491bd9e7871b676137477b8d",
+          "png": "CmFont1_glyphs_c2.png",
+          "target": {
+            "gid": 115,
+            "code": 194,
+            "shape_sha256": "73467f98ea007811da0bbcd279ed71ef263920f65ddcbd7ef586337a806c2a76",
+            "advance": 5340,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 197,
+          "shape_hex": "100de3d1a79b6900093b381aea7381aeb3c0029b5000342648a73d64800171a90016f0c8652a4c865247400294c4000c81a4a4c81a40009630405aee2000765ad3d6dc2762533d523e00",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                3910,
+                -12490
+              ],
+              1,
+              null
+            ],
+            [
+              "q",
+              0,
+              590,
+              -400,
+              430
+            ],
+            [
+              "q",
+              -400,
+              430,
+              -610,
+              0
+            ],
+            [
+              "q",
+              -600,
+              0,
+              -380,
+              -440
+            ],
+            [
+              "q",
+              -390,
+              -440,
+              0,
+              -570
+            ],
+            [
+              "q",
+              0,
+              -580,
+              400,
+              -430
+            ],
+            [
+              "q",
+              400,
+              -430,
+              570,
+              0
+            ],
+            [
+              "q",
+              610,
+              0,
+              400,
+              420
+            ],
+            [
+              "q",
+              400,
+              420,
+              0,
+              600
+            ],
+            [
+              "l",
+              0,
+              0
+            ],
+            [
+              "style",
+              1,
+              [
+                3810,
+                0
+              ],
+              null,
+              null
+            ],
+            [
+              "l",
+              -2380,
+              0
+            ],
+            [
+              "l",
+              0,
+              -9340
+            ],
+            [
+              "l",
+              2380,
+              0
+            ],
+            [
+              "l",
+              0,
+              9340
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "196": {
+          "char": "İ",
+          "unicode": 304,
+          "source_slot": {
+            "gid": 117,
+            "code": 196,
+            "shape_sha256": "7a954158f02a5c1c33f13f23b00f93684662dfc8ad8d73309ecf94bb1feb4423",
+            "advance": 14000,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 41,
+            "code": 73,
+            "shape_sha256": "bd2921cc7b8d3b1be6adb0d3995a72487950772a58bd3bc18b3926bb4c6683d8",
+            "advance": 6260,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 6,
+            "slot": 12,
+            "page": "CmFont1_glyphs_F6.dds",
+            "rect": [
+              28,
+              56,
+              39,
+              84
+            ],
+            "origin": [
+              29,
+              81
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 1,
+            "slot": 10,
+            "page": "CmFont1_glyphs_F1.dds",
+            "rect": [
+              55,
+              36,
+              82,
+              71
+            ],
+            "origin": [
+              58,
+              68
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 1,
+            "slot": 10,
+            "page": "CmFont1_glyphs_F1.dds",
+            "rect": [
+              55,
+              36,
+              82,
+              71
+            ],
+            "origin": [
+              56,
+              68
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "860388d8923bc60de73f759b056d8d3ee1c889f8108a7808eb319f2a064cdeaa",
+          "source_alpha_sha256": "9ca06d4e915f56891c064ebcb1c08e36ec08f0f7b42fbdc8df09eb6d649b43e6",
+          "baseline_page_sha256": "aa35ee5216d8be470b01a46d8e82aa34a16bcb49ab73fa65a4240aff68ba57ad",
+          "baseline_alpha_sha256": "f1e9fc737395a1579bfdf485ce4c073e93e8f0786be1fb608fd61f331e406af9",
+          "png": "CmFont1_glyphs_c4.png",
+          "target": {
+            "gid": 117,
+            "code": 196,
+            "shape_sha256": "bd2921cc7b8d3b1be6adb0d3995a72487950772a58bd3bc18b3926bb4c6683d8",
+            "advance": 6260,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 198,
+          "shape_hex": "100dc8a20001ecaf656000df800a237d5805296c000c7c56000b507f63039d89ecf60051af4000",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                4420,
+                0
+              ],
+              1,
+              null
+            ],
+            [
+              "l",
+              -2580,
+              0
+            ],
+            [
+              "q",
+              0,
+              -1040,
+              40,
+              -3650
+            ],
+            [
+              "q",
+              20,
+              -2890,
+              0,
+              -1800
+            ],
+            [
+              "q",
+              0,
+              -2400,
+              -40,
+              -2020
+            ],
+            [
+              "l",
+              2540,
+              0
+            ],
+            [
+              "l",
+              20,
+              13800
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "200": {
+          "char": "ş",
+          "unicode": 351,
+          "source_slot": {
+            "gid": 121,
+            "code": 200,
+            "shape_sha256": "648263ee18d942a70b2011e7ff142bf1b5e3254d12e12c43c6457115dddf14d6",
+            "advance": 11220,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 83,
+            "code": 115,
+            "shape_sha256": "fb35dcfa2dc856ab5a6f8429772fb560811fbb2d44653ee8e9991c71be62c964",
+            "advance": 8720,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 7,
+            "slot": 9,
+            "page": "CmFont1_glyphs_F7.dds",
+            "rect": [
+              0,
+              45,
+              18,
+              67
+            ],
+            "origin": [
+              2,
+              63
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 0,
+            "slot": 5,
+            "page": "CmFont1_glyphs_F0.dds",
+            "rect": [
+              105,
+              37,
+              126,
+              73
+            ],
+            "origin": [
+              106,
+              70
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 0,
+            "slot": 5,
+            "page": "CmFont1_glyphs_F0.dds",
+            "rect": [
+              105,
+              37,
+              126,
+              73
+            ],
+            "origin": [
+              107,
+              62
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "3ff3eae73454b07846f6cc1a7c8c04c6c743861da6e958c265c067bc08d28cdb",
+          "source_alpha_sha256": "ce54d0af29d9343352d60fa65ce46e0a4ccd722d3122ff3ab2fca5291659583c",
+          "baseline_page_sha256": "2df1a9b3f432b55a4961325176421f9385ebfcc9c33cad4db10cbc141178284f",
+          "baseline_alpha_sha256": "2571fa886b2631bdc7a710dcf26d52500957d7246ef11592ded725c3faa6b021",
+          "png": "CmFont1_glyphs_c8.png",
+          "target": {
+            "gid": 121,
+            "code": 200,
+            "shape_sha256": "fb35dcfa2dc856ab5a6f8429772fb560811fbb2d44653ee8e9991c71be62c964",
+            "advance": 8720,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 199,
+          "shape_hex": "100dcf7369bda8001772c78d72abbe2e49e8000aa638002b13333a92c49a548c0b04ac80014ac600075b475278347000a9d50006705ad6fc57786e3e000000155b7693000544540014fc8499c151e56a72df00054c300008c058dd7449a92ac7cae2bfa000aaa9800000138aa0003844a61d6a90e06b91086baa4922bc0005aac100",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                7910,
+                -2850
+              ],
+              1,
+              null
+            ],
+            [
+              "q",
+              0,
+              1500,
+              -1250,
+              860
+            ],
+            [
+              "q",
+              -1090,
+              740,
+              -1560,
+              0
+            ],
+            [
+              "q",
+              -1650,
+              0,
+              -1340,
+              -820
+            ],
+            [
+              "l",
+              600,
+              -1740
+            ],
+            [
+              "q",
+              1120,
+              1410,
+              1380,
+              0
+            ],
+            [
+              "q",
+              710,
+              0,
+              470,
+              -370
+            ],
+            [
+              "q",
+              480,
+              -370,
+              0,
+              -690
+            ],
+            [
+              "q",
+              0,
+              -800,
+              -1190,
+              -520
+            ],
+            [
+              "q",
+              -2170,
+              -900,
+              0,
+              0
+            ],
+            [
+              "q",
+              -1170,
+              -730,
+              0,
+              -1400
+            ],
+            [
+              "q",
+              0,
+              -1410,
+              1060,
+              -800
+            ],
+            [
+              "q",
+              970,
+              -690,
+              1470,
+              0
+            ],
+            [
+              "q",
+              1560,
+              0,
+              1120,
+              710
+            ],
+            [
+              "l",
+              -750,
+              1700
+            ],
+            [
+              "q",
+              -900,
+              -1310,
+              -1030,
+              0
+            ],
+            [
+              "q",
+              -1370,
+              0,
+              0,
+              1250
+            ],
+            [
+              "q",
+              0,
+              900,
+              1190,
+              470
+            ],
+            [
+              "q",
+              1080,
+              430,
+              1090,
+              430
+            ],
+            [
+              "q",
+              1170,
+              700,
+              0,
+              1450
+            ],
+            [
+              "l",
+              0,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "201": {
+          "char": "Ş",
+          "unicode": 350,
+          "source_slot": {
+            "gid": 122,
+            "code": 201,
+            "shape_sha256": "fcfc35a4084f56242de9c3d683d25632d34d7d31b8e608fb32312b5236114c19",
+            "advance": 11220,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 51,
+            "code": 83,
+            "shape_sha256": "7ef6bf73a8e2442a2e5ae7951a8955b2da6ec06e13ea657eada273d88ba34b1a",
+            "advance": 10320,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 5,
+            "slot": 9,
+            "page": "CmFont1_glyphs_F5.dds",
+            "rect": [
+              61,
+              0,
+              81,
+              29
+            ],
+            "origin": [
+              63,
+              25
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 1,
+            "slot": 12,
+            "page": "CmFont1_glyphs_F1.dds",
+            "rect": [
+              0,
+              36,
+              21,
+              72
+            ],
+            "origin": [
+              1,
+              69
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 1,
+            "slot": 12,
+            "page": "CmFont1_glyphs_F1.dds",
+            "rect": [
+              0,
+              36,
+              21,
+              72
+            ],
+            "origin": [
+              2,
+              61
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "860388d8923bc60de73f759b056d8d3ee1c889f8108a7808eb319f2a064cdeaa",
+          "source_alpha_sha256": "1645b9901aac9a4338bf453adcfd6a8506356154e85c59528e9e9ef6a8947c8b",
+          "baseline_page_sha256": "aa35ee5216d8be470b01a46d8e82aa34a16bcb49ab73fa65a4240aff68ba57ad",
+          "baseline_alpha_sha256": "093e8539a10b980a6225210f17e852771d7eea730b7e83617bd3183b51686bdc",
+          "png": "CmFont1_glyphs_c9.png",
+          "target": {
+            "gid": 122,
+            "code": 201,
+            "shape_sha256": "7ef6bf73a8e2442a2e5ae7951a8955b2da6ec06e13ea657eada273d88ba34b1a",
+            "advance": 10320,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 200,
+          "shape_hex": "100de94738716a000708ac4488aab11222340002bb8200031799c0ee30cbcd564ba4b521480014be8000a2aed52a52ed000859500054e4f4616554ad9714ad97154f45a3000422540013a899d7cd524961631b0005683e000156894dd7291d12ac4090c970000a684000c547fa9c54820002eea8001591860eb2a5aa3205a0334a9839270001ecb04000",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                9500,
+                -3870
+              ],
+              1,
+              null
+            ],
+            [
+              "q",
+              0,
+              1800,
+              -1340,
+              1160
+            ],
+            [
+              "q",
+              -1340,
+              1160,
+              -1840,
+              0
+            ],
+            [
+              "q",
+              -2300,
+              0,
+              -1860,
+              -1600
+            ],
+            [
+              "l",
+              780,
+              -2150
+            ],
+            [
+              "q",
+              1210,
+              2410,
+              2130,
+              0
+            ],
+            [
+              "q",
+              1000,
+              0,
+              650,
+              -550
+            ],
+            [
+              "q",
+              660,
+              -550,
+              0,
+              -980
+            ],
+            [
+              "q",
+              0,
+              -1380,
+              -1560,
+              -980
+            ],
+            [
+              "q",
+              -1450,
+              -840,
+              -1450,
+              -840
+            ],
+            [
+              "q",
+              -1560,
+              -1210,
+              0,
+              -1980
+            ],
+            [
+              "q",
+              0,
+              -1580,
+              1230,
+              -1050
+            ],
+            [
+              "q",
+              1170,
+              -980,
+              1590,
+              0
+            ],
+            [
+              "q",
+              2110,
+              0,
+              1370,
+              1190
+            ],
+            [
+              "l",
+              -860,
+              1860
+            ],
+            [
+              "q",
+              -960,
+              -1780,
+              -1680,
+              0
+            ],
+            [
+              "q",
+              -760,
+              0,
+              -470,
+              510
+            ],
+            [
+              "q",
+              -470,
+              520,
+              0,
+              750
+            ],
+            [
+              "q",
+              0,
+              1380,
+              1560,
+              940
+            ],
+            [
+              "q",
+              1450,
+              800,
+              1440,
+              820
+            ],
+            [
+              "q",
+              1550,
+              1180,
+              0,
+              1970
+            ],
+            [
+              "l",
+              0,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        }
+      }
+    },
+    "cm_ig_font1_glyphs.gfx": {
+      "source_gfx_sha256": "a5855b1332f6320a0bf58e41a918217f215924cca9847ce776548fdf8c4e6c4b",
+      "baseline_gfx_sha256": "f8a6041b407f304be2588b344ed0cec4c0809992293ae82eee7176a9951c8804",
+      "font_id": 2,
+      "glyphs": {
+        "192": {
+          "char": "ğ",
+          "unicode": 287,
+          "source_slot": {
+            "gid": 100,
+            "code": 192,
+            "shape_sha256": "5bf5a60365eddea2cf3ed7cf67e2d7f953e5a2f592f8e6f623178b88c73da09d",
+            "advance": 13660,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 71,
+            "code": 103,
+            "shape_sha256": "a8553f84ac07d4c4768b7de214ba7ebfc750c739fb7163a7e39b9cd46db13956",
+            "advance": 11400,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 4,
+            "slot": 11,
+            "page": "cm_ig_font1_glyphs_F4.dds",
+            "rect": [
+              86,
+              61,
+              107,
+              91
+            ],
+            "origin": [
+              88,
+              81
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 1,
+            "slot": 6,
+            "page": "cm_ig_font1_glyphs_F1.dds",
+            "rect": [
+              90,
+              0,
+              119,
+              35
+            ],
+            "origin": [
+              94,
+              32
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 1,
+            "slot": 6,
+            "page": "cm_ig_font1_glyphs_F1.dds",
+            "rect": [
+              90,
+              0,
+              119,
+              35
+            ],
+            "origin": [
+              92,
+              25
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "fed49ce830611784d091cf02ab5e59a5e51eb3ee46ff0b8224c6d0b79c3375c4",
+          "source_alpha_sha256": "8408c85840c999228d28e9a3544536b19b6cbcab96b8e17a72999aedca7267b1",
+          "baseline_page_sha256": "b36d17d7dc7062571fbb341ac0bc9da106774c595d43293fd7d660e40ece468d",
+          "baseline_alpha_sha256": "d4298a4bdc67eab03284db420d4b2072bc7691ae75c42176422078c83e352914",
+          "png": "cm_ig_font1_glyphs_c0.png",
+          "target": {
+            "gid": 100,
+            "code": 192,
+            "shape_sha256": "a8553f84ac07d4c4768b7de214ba7ebfc750c739fb7163a7e39b9cd46db13956",
+            "advance": 11400,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 172,
+          "shape_hex": "100d6ff1b87ab6b082521b9951f42e5514f0fa244000549c4000551c194aa8c183c23e54119bb5fed24155b22b7490000577720006d433a95ed433a8000baf5400142044d601511357b20d6a254821a88b0400153ac0002622f874d807433e7aa3dcac0009b0f061042ae02406bbe258aaed0962700002a894000b6ecaeaadbb2900a25230405c4e755095800105433e1e05467c7809c4001526c0001a46255469188000101150004316526115593584567800155a800065c1ea55970794000f018200",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                1020,
+                880
+              ],
+              1,
+              null
+            ],
+            [
+              "l",
+              1750,
+              260
+            ],
+            [
+              "q",
+              110,
+              810,
+              500,
+              370
+            ],
+            [
+              "q",
+              670,
+              500,
+              1160,
+              0
+            ],
+            [
+              "q",
+              1250,
+              0,
+              680,
+              -500
+            ],
+            [
+              "q",
+              680,
+              -500,
+              240,
+              -900
+            ],
+            [
+              "q",
+              140,
+              -550,
+              -10,
+              -1760
+            ],
+            [
+              "q",
+              -1180,
+              1390,
+              -1760,
+              0
+            ],
+            [
+              "q",
+              -2190,
+              0,
+              -1200,
+              -1580
+            ],
+            [
+              "q",
+              -1200,
+              -1580,
+              0,
+              -2210
+            ],
+            [
+              "q",
+              0,
+              -1520,
+              550,
+              -1280
+            ],
+            [
+              "q",
+              550,
+              -1290,
+              1050,
+              -700
+            ],
+            [
+              "q",
+              1040,
+              -700,
+              1410,
+              0
+            ],
+            [
+              "q",
+              1880,
+              0,
+              1220,
+              1520
+            ],
+            [
+              "l",
+              0,
+              -1280
+            ],
+            [
+              "l",
+              1660,
+              0
+            ],
+            [
+              "l",
+              0,
+              9180
+            ],
+            [
+              "q",
+              0,
+              2480,
+              -500,
+              1040
+            ],
+            [
+              "q",
+              -510,
+              1030,
+              -1090,
+              600
+            ],
+            [
+              "q",
+              -1100,
+              600,
+              -1600,
+              0
+            ],
+            [
+              "q",
+              -1900,
+              0,
+              -1170,
+              -850
+            ],
+            [
+              "q",
+              -1170,
+              -860,
+              40,
+              -1720
+            ],
+            [
+              "l",
+              0,
+              0
+            ],
+            [
+              "style",
+              1,
+              [
+                2510,
+                -5500
+              ],
+              null,
+              null
+            ],
+            [
+              "q",
+              0,
+              2090,
+              830,
+              960
+            ],
+            [
+              "q",
+              830,
+              960,
+              1250,
+              0
+            ],
+            [
+              "q",
+              1240,
+              0,
+              840,
+              -950
+            ],
+            [
+              "q",
+              840,
+              -960,
+              0,
+              -2040
+            ],
+            [
+              "q",
+              0,
+              -1950,
+              -860,
+              -990
+            ],
+            [
+              "q",
+              -870,
+              -990,
+              -1220,
+              0
+            ],
+            [
+              "q",
+              -1200,
+              0,
+              -840,
+              980
+            ],
+            [
+              "q",
+              -840,
+              970,
+              0,
+              1920
+            ],
+            [
+              "l",
+              0,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "193": {
+          "char": "Ğ",
+          "unicode": 286,
+          "source_slot": {
+            "gid": 101,
+            "code": 193,
+            "shape_sha256": "24c2f81a7d949cb5231756e5eb92d620a8469d351bbc16b8bdd66018037c6678",
+            "advance": 13660,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 39,
+            "code": 71,
+            "shape_sha256": "9facbac8702463d23bbf28e18a41823ab3880862af4590d2c50a559ef08681e2",
+            "advance": 15940,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 3,
+            "slot": 2,
+            "page": "cm_ig_font1_glyphs_F3.dds",
+            "rect": [
+              0,
+              0,
+              28,
+              31
+            ],
+            "origin": [
+              2,
+              27
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 1,
+            "slot": 7,
+            "page": "cm_ig_font1_glyphs_F1.dds",
+            "rect": [
+              0,
+              36,
+              29,
+              71
+            ],
+            "origin": [
+              4,
+              68
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 1,
+            "slot": 7,
+            "page": "cm_ig_font1_glyphs_F1.dds",
+            "rect": [
+              0,
+              36,
+              29,
+              71
+            ],
+            "origin": [
+              2,
+              67
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "fed49ce830611784d091cf02ab5e59a5e51eb3ee46ff0b8224c6d0b79c3375c4",
+          "source_alpha_sha256": "20d48d6f9881b33b2db138e89b96e3376a76cacefd71adf96d4f03ba83689769",
+          "baseline_page_sha256": "b36d17d7dc7062571fbb341ac0bc9da106774c595d43293fd7d660e40ece468d",
+          "baseline_alpha_sha256": "b898e0ebc34acbf92225cf4568620ecfb9b00ba8edc5fc89cc4ef6b4852aef5a",
+          "png": "cm_ig_font1_glyphs_c1.png",
+          "target": {
+            "gid": 101,
+            "code": 193,
+            "shape_sha256": "9facbac8702463d23bbf28e18a41823ab3880862af4590d2c50a559ef08681e2",
+            "advance": 15940,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 173,
+          "shape_hex": "100de83e34c57a6523cb085ffb78aa81553523a508122554204753800015de40001920e345522d8bd8f92555f1f3254000bc856000bd20e1318d51bd45e34863e56690e3e2238001531b00028510454a003fc5b4731516d1cc0be2e47592a1e0abadae8385b6029c2d60239684ab1cb9eaea8002aace000c3619aa61b190b64a529b50a535b316ab7415400018daa0007a82a8528a8a794a1428a02a50a2805aa000a93b00012c3882a4b0e1626cddaedaab785e5400",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                8440,
+                -5750
+              ],
+              1,
+              null
+            ],
+            [
+              "l",
+              0,
+              -1720
+            ],
+            [
+              "l",
+              6210,
+              -10
+            ],
+            [
+              "l",
+              0,
+              5440
+            ],
+            [
+              "q",
+              -1430,
+              1140,
+              -1520,
+              580
+            ],
+            [
+              "q",
+              -1520,
+              570,
+              -1600,
+              0
+            ],
+            [
+              "q",
+              -2160,
+              0,
+              -1760,
+              -920
+            ],
+            [
+              "q",
+              -1770,
+              -930,
+              -900,
+              -1750
+            ],
+            [
+              "q",
+              -900,
+              -1750,
+              0,
+              -2160
+            ],
+            [
+              "q",
+              0,
+              -2140,
+              900,
+              -1850
+            ],
+            [
+              "q",
+              890,
+              -1860,
+              1680,
+              -900
+            ],
+            [
+              "q",
+              1680,
+              -900,
+              2190,
+              0
+            ],
+            [
+              "q",
+              1590,
+              0,
+              1290,
+              520
+            ],
+            [
+              "q",
+              1280,
+              510,
+              730,
+              920
+            ],
+            [
+              "q",
+              730,
+              920,
+              380,
+              1480
+            ],
+            [
+              "l",
+              -1750,
+              480
+            ],
+            [
+              "q",
+              -330,
+              -1120,
+              -490,
+              -640
+            ],
+            [
+              "q",
+              -490,
+              -640,
+              -910,
+              -380
+            ],
+            [
+              "q",
+              -910,
+              -390,
+              -1110,
+              0
+            ],
+            [
+              "q",
+              -1330,
+              0,
+              -970,
+              410
+            ],
+            [
+              "q",
+              -970,
+              400,
+              -590,
+              660
+            ],
+            [
+              "q",
+              -600,
+              660,
+              -330,
+              790
+            ],
+            [
+              "q",
+              -560,
+              1360,
+              0,
+              1590
+            ],
+            [
+              "q",
+              0,
+              1960,
+              680,
+              1320
+            ],
+            [
+              "q",
+              670,
+              1320,
+              1290,
+              640
+            ],
+            [
+              "q",
+              1290,
+              640,
+              1450,
+              0
+            ],
+            [
+              "q",
+              1260,
+              0,
+              1200,
+              -480
+            ],
+            [
+              "q",
+              1200,
+              -490,
+              620,
+              -550
+            ],
+            [
+              "l",
+              0,
+              -2730
+            ],
+            [
+              "l",
+              -4310,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "194": {
+          "char": "ı",
+          "unicode": 305,
+          "source_slot": {
+            "gid": 102,
+            "code": 194,
+            "shape_sha256": "342122e2f391b27b59dd3deef5a3bdee1b8b569a496a24e8da00dfd457f3d970",
+            "advance": 13660,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 73,
+            "code": 105,
+            "shape_sha256": "f6a0f56d96c025717fa77df23a6293ae1f6f9c677c66b1cb3cdfeac09b14ae1f",
+            "advance": 4560,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 6,
+            "slot": 17,
+            "page": "cm_ig_font1_glyphs_F6.dds",
+            "rect": [
+              11,
+              58,
+              20,
+              87
+            ],
+            "origin": [
+              12,
+              84
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 1,
+            "slot": 8,
+            "page": "cm_ig_font1_glyphs_F1.dds",
+            "rect": [
+              29,
+              36,
+              58,
+              71
+            ],
+            "origin": [
+              33,
+              68
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 1,
+            "slot": 8,
+            "page": "cm_ig_font1_glyphs_F1.dds",
+            "rect": [
+              29,
+              36,
+              58,
+              71
+            ],
+            "origin": [
+              30,
+              68
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "fed49ce830611784d091cf02ab5e59a5e51eb3ee46ff0b8224c6d0b79c3375c4",
+          "source_alpha_sha256": "caeb657cc4749c2d1965516142ce79f4022125aa4bfa341c527f7d85b8d79afe",
+          "baseline_page_sha256": "b36d17d7dc7062571fbb341ac0bc9da106774c595d43293fd7d660e40ece468d",
+          "baseline_alpha_sha256": "66d49a72b7e9b203e07244e35d98702e71dc7355ed55e52532ad367a12a7a4a4",
+          "png": "cm_ig_font1_glyphs_c2.png",
+          "target": {
+            "gid": 102,
+            "code": 194,
+            "shape_sha256": "f6a0f56d96c025717fa77df23a6293ae1f6f9c677c66b1cb3cdfeac09b14ae1f",
+            "advance": 4560,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 174,
+          "shape_hex": "100de15427697b6fd5d0e11da816e88f8058aa0001eb5a13a1c23d54be7447c000",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                1360,
+                -12590
+              ],
+              1,
+              null
+            ],
+            [
+              "l",
+              0,
+              -2070
+            ],
+            [
+              "l",
+              1800,
+              0
+            ],
+            [
+              "l",
+              0,
+              2070
+            ],
+            [
+              "l",
+              -1800,
+              0
+            ],
+            [
+              "style",
+              1,
+              [
+                1360,
+                0
+              ],
+              null,
+              null
+            ],
+            [
+              "l",
+              0,
+              -10620
+            ],
+            [
+              "l",
+              1800,
+              0
+            ],
+            [
+              "l",
+              0,
+              10620
+            ],
+            [
+              "l",
+              -1800,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "196": {
+          "char": "İ",
+          "unicode": 304,
+          "source_slot": {
+            "gid": 103,
+            "code": 196,
+            "shape_sha256": "de6331c67ded93bf4f1f14cb72989a3b804be64aad5e4698a7c3d792cbb2e8f8",
+            "advance": 13660,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 41,
+            "code": 73,
+            "shape_sha256": "b4f9febe6e7f9d80a7fca34670b26fe271435580cad089d52a4f1154e5edb821",
+            "advance": 5700,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 6,
+            "slot": 10,
+            "page": "cm_ig_font1_glyphs_F6.dds",
+            "rect": [
+              0,
+              58,
+              11,
+              87
+            ],
+            "origin": [
+              1,
+              84
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 2,
+            "slot": 10,
+            "page": "cm_ig_font1_glyphs_F2.dds",
+            "rect": [
+              25,
+              0,
+              54,
+              34
+            ],
+            "origin": [
+              29,
+              31
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 2,
+            "slot": 10,
+            "page": "cm_ig_font1_glyphs_F2.dds",
+            "rect": [
+              25,
+              0,
+              54,
+              34
+            ],
+            "origin": [
+              26,
+              31
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "b8585ca905b3e07484269063fdbe58685781578b5c1441e4dbe16aec4864d226",
+          "source_alpha_sha256": "2cbf090d35cd36d04b83036e193ef36c4bcf8de80eac3eb505a3b097e53c443e",
+          "baseline_page_sha256": "aa3a0beb1e5f45aab201066dc82a3efb6e1e6bc80182977991d1b7a069b8a85b",
+          "baseline_alpha_sha256": "06d4ae0343d0d8f87534201d8f354eddcf8f3e1250a4a367af34da191daad80d",
+          "png": "cm_ig_font1_glyphs_c4.png",
+          "target": {
+            "gid": 103,
+            "code": 196,
+            "shape_sha256": "b4f9febe6e7f9d80a7fca34670b26fe271435580cad089d52a4f1154e5edb821",
+            "advance": 5700,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 175,
+          "shape_hex": "100d8eec001f58d79d0f29eae513a21b00",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                1910,
+                0
+              ],
+              1,
+              null
+            ],
+            [
+              "l",
+              0,
+              -14660
+            ],
+            [
+              "l",
+              1940,
+              0
+            ],
+            [
+              "l",
+              0,
+              14660
+            ],
+            [
+              "l",
+              -1940,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "200": {
+          "char": "ş",
+          "unicode": 351,
+          "source_slot": {
+            "gid": 105,
+            "code": 200,
+            "shape_sha256": "c2317e920fb69d8736dddee8bfb30a07695d6c4216db64902fe3242344997324",
+            "advance": 13660,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 83,
+            "code": 115,
+            "shape_sha256": "cf6c825f0b0727b417841f29fa535c9d283e94ed40d412340c7635ad6373893e",
+            "advance": 10240,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 6,
+            "slot": 21,
+            "page": "cm_ig_font1_glyphs_F6.dds",
+            "rect": [
+              44,
+              87,
+              65,
+              111
+            ],
+            "origin": [
+              47,
+              107
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 1,
+            "slot": 9,
+            "page": "cm_ig_font1_glyphs_F1.dds",
+            "rect": [
+              0,
+              71,
+              24,
+              106
+            ],
+            "origin": [
+              1,
+              103
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 1,
+            "slot": 9,
+            "page": "cm_ig_font1_glyphs_F1.dds",
+            "rect": [
+              0,
+              71,
+              24,
+              106
+            ],
+            "origin": [
+              3,
+              95
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "fed49ce830611784d091cf02ab5e59a5e51eb3ee46ff0b8224c6d0b79c3375c4",
+          "source_alpha_sha256": "b7c6a8b5038f06c77c17e42f19cc864b44113f98af611538af43577428eab487",
+          "baseline_page_sha256": "b36d17d7dc7062571fbb341ac0bc9da106774c595d43293fd7d660e40ece468d",
+          "baseline_alpha_sha256": "667ed3e885b9df623c15095bba6f6a4017f998394e64af79bddfe147a93a6edd",
+          "png": "cm_ig_font1_glyphs_c8.png",
+          "target": {
+            "gid": 105,
+            "code": 200,
+            "shape_sha256": "cf6c825f0b0727b417841f29fa535c9d283e94ed40d412340c7635ad6373893e",
+            "advance": 10240,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 176,
+          "shape_hex": "100da2769cf7ab7a7745412c85c564475515411d267000549b00004b1c194a58c04002ac52002cf5eed45574778852174755089c19a11d314cfed1d9eac0539c2bb0009e94800a7452ad452502cf230ce149a4d94b6b9752b439233e00152710001db0b452eb0b41c24d950e1131055203759200f0a7c44ccb8d8d2adbce34be6000aaca00037b866a9bdc66800226a000578dc462837122758bea84381914a05a2a7761fe2f814aa57714035c9b2935c9b000398a400384bf0c829bdcc5a111b8ab0886bac78002bbf50003791ca4aaefb293b5259b0400",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                630,
+                -3170
+              ],
+              1,
+              null
+            ],
+            [
+              "l",
+              1780,
+              -280
+            ],
+            [
+              "q",
+              150,
+              1070,
+              690,
+              570
+            ],
+            [
+              "q",
+              680,
+              570,
+              1230,
+              0
+            ],
+            [
+              "q",
+              1240,
+              0,
+              600,
+              -500
+            ],
+            [
+              "q",
+              600,
+              -510,
+              0,
+              -680
+            ],
+            [
+              "q",
+              0,
+              -610,
+              -530,
+              -350
+            ],
+            [
+              "q",
+              -370,
+              -240,
+              -1470,
+              -370
+            ],
+            [
+              "q",
+              -1980,
+              -500,
+              -760,
+              -360
+            ],
+            [
+              "q",
+              -770,
+              -370,
+              -390,
+              -640
+            ],
+            [
+              "q",
+              -400,
+              -650,
+              0,
+              -780
+            ],
+            [
+              "q",
+              0,
+              -710,
+              330,
+              -600
+            ],
+            [
+              "q",
+              320,
+              -610,
+              560,
+              -400
+            ],
+            [
+              "q",
+              420,
+              -310,
+              730,
+              -210
+            ],
+            [
+              "q",
+              720,
+              -220,
+              830,
+              0
+            ],
+            [
+              "q",
+              1250,
+              0,
+              950,
+              360
+            ],
+            [
+              "q",
+              940,
+              360,
+              450,
+              620
+            ],
+            [
+              "q",
+              450,
+              610,
+              170,
+              1030
+            ],
+            [
+              "l",
+              -1760,
+              240
+            ],
+            [
+              "q",
+              -120,
+              -820,
+              -570,
+              -460
+            ],
+            [
+              "q",
+              -580,
+              -460,
+              -1050,
+              0
+            ],
+            [
+              "q",
+              -1240,
+              0,
+              -530,
+              410
+            ],
+            [
+              "q",
+              -530,
+              410,
+              0,
+              550
+            ],
+            [
+              "q",
+              0,
+              350,
+              220,
+              280
+            ],
+            [
+              "q",
+              220,
+              290,
+              470,
+              190
+            ],
+            [
+              "q",
+              270,
+              100,
+              1320,
+              360
+            ],
+            [
+              "q",
+              1910,
+              510,
+              760,
+              330
+            ],
+            [
+              "q",
+              750,
+              320,
+              430,
+              620
+            ],
+            [
+              "q",
+              430,
+              620,
+              0,
+              920
+            ],
+            [
+              "q",
+              0,
+              900,
+              -520,
+              800
+            ],
+            [
+              "q",
+              -530,
+              790,
+              -990,
+              440
+            ],
+            [
+              "q",
+              -990,
+              430,
+              -1250,
+              0
+            ],
+            [
+              "q",
+              -2070,
+              0,
+              -1080,
+              -860
+            ],
+            [
+              "q",
+              -1090,
+              -860,
+              -300,
+              -1690
+            ],
+            [
+              "l",
+              0,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        },
+        "201": {
+          "char": "Ş",
+          "unicode": 350,
+          "source_slot": {
+            "gid": 106,
+            "code": 201,
+            "shape_sha256": "99b0050efa50ff0b28d56a5102900cc1de6f9cd3deef8aa6eb919adfd6aae6a6",
+            "advance": 13660,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base": {
+            "gid": 51,
+            "code": 83,
+            "shape_sha256": "abf2c2e19412aa6f365e36527a2fa1dfc4136f38d4210d3da04bab661df6cfee",
+            "advance": 13660,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "source_base_atlas": {
+            "tid": 3,
+            "slot": 3,
+            "page": "cm_ig_font1_glyphs_F3.dds",
+            "rect": [
+              80,
+              0,
+              105,
+              31
+            ],
+            "origin": [
+              82,
+              27
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_cell": {
+            "tid": 1,
+            "slot": 10,
+            "page": "cm_ig_font1_glyphs_F1.dds",
+            "rect": [
+              24,
+              71,
+              48,
+              106
+            ],
+            "origin": [
+              25,
+              103
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "target_cell": {
+            "tid": 1,
+            "slot": 10,
+            "page": "cm_ig_font1_glyphs_F1.dds",
+            "rect": [
+              24,
+              71,
+              48,
+              106
+            ],
+            "origin": [
+              26,
+              95
+            ],
+            "format": 14,
+            "width": 128,
+            "height": 128
+          },
+          "source_page_sha256": "fed49ce830611784d091cf02ab5e59a5e51eb3ee46ff0b8224c6d0b79c3375c4",
+          "source_alpha_sha256": "2cc510b567b2068ed1d0602b8c298fefa81c7b446fbf6b2ea24ea0df401fdc2e",
+          "baseline_page_sha256": "b36d17d7dc7062571fbb341ac0bc9da106774c595d43293fd7d660e40ece468d",
+          "baseline_alpha_sha256": "9312dd39ebabd1851d53c05c55812cef28de5d8ee1adc1cac4111c7e23598145",
+          "png": "cm_ig_font1_glyphs_c9.png",
+          "target": {
+            "gid": 106,
+            "code": 201,
+            "shape_sha256": "abf2c2e19412aa6f365e36527a2fa1dfc4136f38d4210d3da04bab661df6cfee",
+            "advance": 13660,
+            "bounds": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "unicode_gid": 177,
+          "shape_hex": "100dc1cc5b35eae4dec150412260f0163527595e3e837151f40d7271000548ac0006a5d6d4b52d6c692e35266ade000ab14800a9d9c301539c2fc468d4556d978d40e71055039c2d9adca555f36ed70166b537e26600081d50005d513b620544ed86c975c19525d7062e400054cbc0009c4425526c10414f1fe5453c7f8064a15d62f0232af6aa92ca4d3aab26b4ea598002a920000ce028aa66b280000e3a9000c591d1feac4601fe4a10872b49c08486e0190a9400938988e3aa26238400049ca800124b589042ad62406b1e244aac508ea778002a83a000ac4dbcaaaeb6f3422de2acfeb6efd8a42c1000",
+          "commands": [
+            [
+              "style",
+              3,
+              [
+                920,
+                -4710
+              ],
+              1,
+              null
+            ],
+            [
+              "l",
+              1830,
+              -160
+            ],
+            [
+              "q",
+              130,
+              1100,
+              480,
+              710
+            ],
+            [
+              "q",
+              470,
+              700,
+              1000,
+              440
+            ],
+            [
+              "q",
+              1000,
+              430,
+              1250,
+              0
+            ],
+            [
+              "q",
+              1110,
+              0,
+              850,
+              -330
+            ],
+            [
+              "q",
+              850,
+              -330,
+              420,
+              -570
+            ],
+            [
+              "q",
+              410,
+              -580,
+              0,
+              -680
+            ],
+            [
+              "q",
+              0,
+              -690,
+              -400,
+              -510
+            ],
+            [
+              "q",
+              -400,
+              -520,
+              -920,
+              -350
+            ],
+            [
+              "q",
+              -590,
+              -230,
+              -2020,
+              -480
+            ],
+            [
+              "q",
+              -2020,
+              -490,
+              -810,
+              -430
+            ],
+            [
+              "q",
+              -1050,
+              -550,
+              -510,
+              -810
+            ],
+            [
+              "q",
+              -520,
+              -820,
+              0,
+              -1010
+            ],
+            [
+              "q",
+              0,
+              -1110,
+              630,
+              -960
+            ],
+            [
+              "q",
+              630,
+              -970,
+              1210,
+              -500
+            ],
+            [
+              "q",
+              1210,
+              -500,
+              1480,
+              0
+            ],
+            [
+              "q",
+              1630,
+              0,
+              1250,
+              530
+            ],
+            [
+              "q",
+              1240,
+              520,
+              670,
+              1020
+            ],
+            [
+              "q",
+              670,
+              1020,
+              50,
+              1290
+            ],
+            [
+              "l",
+              -1860,
+              140
+            ],
+            [
+              "q",
+              -150,
+              -1390,
+              -860,
+              -710
+            ],
+            [
+              "q",
+              -870,
+              -710,
+              -1690,
+              0
+            ],
+            [
+              "q",
+              -1760,
+              0,
+              -800,
+              650
+            ],
+            [
+              "q",
+              -810,
+              640,
+              0,
+              910
+            ],
+            [
+              "q",
+              0,
+              790,
+              570,
+              510
+            ],
+            [
+              "q",
+              560,
+              510,
+              2370,
+              540
+            ],
+            [
+              "q",
+              2360,
+              530,
+              880,
+              400
+            ],
+            [
+              "q",
+              1280,
+              590,
+              610,
+              910
+            ],
+            [
+              "q",
+              610,
+              900,
+              0,
+              1180
+            ],
+            [
+              "q",
+              0,
+              1170,
+              -670,
+              1040
+            ],
+            [
+              "q",
+              -670,
+              1030,
+              -1250,
+              580
+            ],
+            [
+              "q",
+              -1260,
+              570,
+              -1570,
+              0
+            ],
+            [
+              "q",
+              -1990,
+              0,
+              -1340,
+              -580
+            ],
+            [
+              "q",
+              -1350,
+              -580,
+              -760,
+              -1160
+            ],
+            [
+              "q",
+              -770,
+              -1170,
+              -40,
+              -1470
+            ],
+            [
+              "l",
+              0,
+              0
+            ]
+          ],
+          "vector_note": "exact unaccented source base outline; Turkish visible marks reside in edited atlas alpha, not vector fallback"
+        }
+      }
+    }
+  },
+  "full": {
+    "name": "cm_ig_font1.gfx",
+    "source_gfx_sha256": "2e9731786cc81c0b874c308e611595e808eb780cd31a4bb53633604f13ae6e55",
+    "baseline_gfx_sha256": "1df0963ea9ed1cc6abae670f0b58cd9379be153371d768e381297dd840526162",
+    "swaps": [
+      {
+        "byte": 192,
+        "unicode": 287,
+        "source_byte": {
+          "gid": 160,
+          "code": 192,
+          "shape_sha256": "5bf5a60365eddea2cf3ed7cf67e2d7f953e5a2f592f8e6f623178b88c73da09d",
+          "advance": 13660,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_unicode": {
+          "gid": 255,
+          "code": 287,
+          "shape_sha256": "372a2414544c8f7c02a7c19e5411127771883632c6ae3b0ed65b4918cad3e7f8",
+          "advance": 11400,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_byte_atlas": {
+          "tid": 8,
+          "slot": 4,
+          "page": "cm_ig_font1_F8.dds",
+          "rect": [
+            91,
+            0,
+            120,
+            35
+          ],
+          "origin": [
+            95,
+            32
+          ],
+          "format": 14,
+          "width": 128,
+          "height": 128
+        },
+        "source_unicode_atlas": {
+          "tid": 6,
+          "slot": 1,
+          "page": "cm_ig_font1_F6.dds",
+          "rect": [
+            22,
+            72,
+            43,
+            108
+          ],
+          "origin": [
+            24,
+            98
+          ],
+          "format": 14,
+          "width": 128,
+          "height": 128
+        },
+        "target_byte_gid": 255,
+        "target_unicode_gid": 160
+      },
+      {
+        "byte": 193,
+        "unicode": 286,
+        "source_byte": {
+          "gid": 161,
+          "code": 193,
+          "shape_sha256": "24c2f81a7d949cb5231756e5eb92d620a8469d351bbc16b8bdd66018037c6678",
+          "advance": 13660,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_unicode": {
+          "gid": 254,
+          "code": 286,
+          "shape_sha256": "bcd575d8e5ae9dbfd338307478cb38a0faf5958ab1a8282fe3899d8094aea7e3",
+          "advance": 15940,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_byte_atlas": {
+          "tid": 8,
+          "slot": 5,
+          "page": "cm_ig_font1_F8.dds",
+          "rect": [
+            58,
+            35,
+            87,
+            70
+          ],
+          "origin": [
+            62,
+            67
+          ],
+          "format": 14,
+          "width": 128,
+          "height": 128
+        },
+        "source_unicode_atlas": {
+          "tid": 3,
+          "slot": 11,
+          "page": "cm_ig_font1_F3.dds",
+          "rect": [
+            58,
+            36,
+            86,
+            72
+          ],
+          "origin": [
+            60,
+            68
+          ],
+          "format": 14,
+          "width": 128,
+          "height": 128
+        },
+        "target_byte_gid": 254,
+        "target_unicode_gid": 161
+      },
+      {
+        "byte": 194,
+        "unicode": 305,
+        "source_byte": {
+          "gid": 162,
+          "code": 194,
+          "shape_sha256": "342122e2f391b27b59dd3deef5a3bdee1b8b569a496a24e8da00dfd457f3d970",
+          "advance": 13660,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_unicode": {
+          "gid": 273,
+          "code": 305,
+          "shape_sha256": "8c47958c2a8ced90c4d17ed3921bfefdfaece4c1fd14e46bda8aae4c1a0ce41a",
+          "advance": 5700,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_byte_atlas": {
+          "tid": 7,
+          "slot": 5,
+          "page": "cm_ig_font1_F7.dds",
+          "rect": [
+            99,
+            36,
+            128,
+            71
+          ],
+          "origin": [
+            103,
+            68
+          ],
+          "format": 14,
+          "width": 128,
+          "height": 128
+        },
+        "source_unicode_atlas": {
+          "tid": 10,
+          "slot": 7,
+          "page": "cm_ig_font1_FA.dds",
+          "rect": [
+            11,
+            105,
+            20,
+            128
+          ],
+          "origin": [
+            11,
+            125
+          ],
+          "format": 14,
+          "width": 128,
+          "height": 128
+        },
+        "target_byte_gid": 273,
+        "target_unicode_gid": 162
+      },
+      {
+        "byte": 196,
+        "unicode": 304,
+        "source_byte": {
+          "gid": 164,
+          "code": 196,
+          "shape_sha256": "de6331c67ded93bf4f1f14cb72989a3b804be64aad5e4698a7c3d792cbb2e8f8",
+          "advance": 13660,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_unicode": {
+          "gid": 272,
+          "code": 304,
+          "shape_sha256": "a269e724446a8a9e7206254b71ff97ad9bf446202210574a0a288f71b68b7dd8",
+          "advance": 5700,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_byte_atlas": {
+          "tid": 12,
+          "slot": 1,
+          "page": "cm_ig_font1_FC.dds",
+          "rect": [
+            65,
+            70,
+            94,
+            104
+          ],
+          "origin": [
+            69,
+            101
+          ],
+          "format": 14,
+          "width": 128,
+          "height": 128
+        },
+        "source_unicode_atlas": {
+          "tid": 14,
+          "slot": 3,
+          "page": "cm_ig_font1_FE.dds",
+          "rect": [
+            0,
+            0,
+            11,
+            34
+          ],
+          "origin": [
+            1,
+            31
+          ],
+          "format": 14,
+          "width": 128,
+          "height": 128
+        },
+        "target_byte_gid": 272,
+        "target_unicode_gid": 164
+      },
+      {
+        "byte": 200,
+        "unicode": 351,
+        "source_byte": {
+          "gid": 168,
+          "code": 200,
+          "shape_sha256": "c2317e920fb69d8736dddee8bfb30a07695d6c4216db64902fe3242344997324",
+          "advance": 13660,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_unicode": {
+          "gid": 319,
+          "code": 351,
+          "shape_sha256": "b8c43747be34d30d50a4facc091690992898c7e1706fe36222212c8915a10a02",
+          "advance": 10240,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_byte_atlas": {
+          "tid": 11,
+          "slot": 0,
+          "page": "cm_ig_font1_FB.dds",
+          "rect": [
+            96,
+            35,
+            120,
+            70
+          ],
+          "origin": [
+            97,
+            67
+          ],
+          "format": 14,
+          "width": 128,
+          "height": 128
+        },
+        "source_unicode_atlas": {
+          "tid": 20,
+          "slot": 20,
+          "page": "cm_ig_font1_F14.dds",
+          "rect": [
+            63,
+            30,
+            84,
+            60
+          ],
+          "origin": [
+            66,
+            50
+          ],
+          "format": 14,
+          "width": 128,
+          "height": 128
+        },
+        "target_byte_gid": 319,
+        "target_unicode_gid": 168
+      },
+      {
+        "byte": 201,
+        "unicode": 350,
+        "source_byte": {
+          "gid": 169,
+          "code": 201,
+          "shape_sha256": "99b0050efa50ff0b28d56a5102900cc1de6f9cd3deef8aa6eb919adfd6aae6a6",
+          "advance": 13660,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_unicode": {
+          "gid": 318,
+          "code": 350,
+          "shape_sha256": "7eeab49fc3331b1c7ee5506aeb7800397523d2e36f37b457d8c59d714f105ae9",
+          "advance": 13660,
+          "bounds": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_byte_atlas": {
+          "tid": 11,
+          "slot": 1,
+          "page": "cm_ig_font1_FB.dds",
+          "rect": [
+            72,
+            35,
+            96,
+            70
+          ],
+          "origin": [
+            73,
+            67
+          ],
+          "format": 14,
+          "width": 128,
+          "height": 128
+        },
+        "source_unicode_atlas": {
+          "tid": 1,
+          "slot": 17,
+          "page": "cm_ig_font1_F1.dds",
+          "rect": [
+            27,
+            0,
+            52,
+            37
+          ],
+          "origin": [
+            29,
+            27
+          ],
+          "format": 14,
+          "width": 128,
+          "height": 128
+        },
+        "target_byte_gid": 318,
+        "target_unicode_gid": 169
+      }
+    ]
+  }
+}

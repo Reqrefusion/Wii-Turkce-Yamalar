@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RM4P" />
+  <options>
+    <section name="Monster 4x4: World Circuit Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- araclar/yama_uret.py tarafından üretildi -->
+    <file disc="/data/font2.raw" external="RM4P41/files/data/font2.raw" />
+    <file disc="/data/others/dict/0/fore.txt" external="RM4P41/files/data/others/dict/0/fore.txt" />
+    <file disc="/data/others/dict/0/MCDic0.txt" external="RM4P41/files/data/others/dict/0/MCDic0.txt" />
+    <file disc="/data/others/dict/0/menu.txt" external="RM4P41/files/data/others/dict/0/menu.txt" />
+    <file disc="/data/others/dict/0A/menu.txt" external="RM4P41/files/data/others/dict/0A/menu.txt" />
+    <file disc="/data/others/dict/1/fore.txt" external="RM4P41/files/data/others/dict/1/fore.txt" />
+    <file disc="/data/others/dict/1/MCDic1.txt" external="RM4P41/files/data/others/dict/1/MCDic1.txt" />
+    <file disc="/data/others/dict/1/menu.txt" external="RM4P41/files/data/others/dict/1/menu.txt" />
+    <file disc="/data/others/dict/2/fore.txt" external="RM4P41/files/data/others/dict/2/fore.txt" />
+    <file disc="/data/others/dict/2/MCDic2.txt" external="RM4P41/files/data/others/dict/2/MCDic2.txt" />
+    <file disc="/data/others/dict/2/menu.txt" external="RM4P41/files/data/others/dict/2/menu.txt" />
+    <file disc="/data/others/dict/3/fore.txt" external="RM4P41/files/data/others/dict/3/fore.txt" />
+    <file disc="/data/others/dict/3/MCDic3.txt" external="RM4P41/files/data/others/dict/3/MCDic3.txt" />
+    <file disc="/data/others/dict/3/menu.txt" external="RM4P41/files/data/others/dict/3/menu.txt" />
+    <file disc="/data/others/dict/4/fore.txt" external="RM4P41/files/data/others/dict/4/fore.txt" />
+    <file disc="/data/others/dict/4/MCDic4.txt" external="RM4P41/files/data/others/dict/4/MCDic4.txt" />
+    <file disc="/data/others/dict/4/menu.txt" external="RM4P41/files/data/others/dict/4/menu.txt" />
+    <file disc="/HomeButton2/homeBtn_ENG.arc" external="RM4P41/files/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/HomeButton3/homeBtn_ENG.arc" external="RM4P41/files/HomeButton3/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

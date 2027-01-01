@@ -1,0 +1,116 @@
+{
+  "game": "SJZP41",
+  "format": "DBLE native ASCII key tables, UTF16BE source values",
+  "identity": "separate key banks (legacy380 and Wii1053), native sequential ID and multi interleaved ordinal; actual locale position confirmed with ordinary UI keys",
+  "missing": [
+    "JP"
+  ],
+  "files": {
+    "/message/message_key.bin": {
+      "sha256": "8d764158b08d9016f63cef9c173034d348c17fa88fe8dab1e04042a5591b397c",
+      "bytes": 10759,
+      "physical": 380,
+      "languages": 1,
+      "keys": 380,
+      "codec": "ascii",
+      "prefix_sha256": "ac18ce1ee2e5a1cb4bf7dc7a748d684a1b2d90e71dc8019309a2f9cf2659b948",
+      "pool_base": 3058
+    },
+    "/message/message_key_wii.bin": {
+      "sha256": "2b49d250d831f52fc248249296abf39236323a605b47711d104db0f0334a6484",
+      "bytes": 32185,
+      "physical": 1053,
+      "languages": 1,
+      "keys": 1053,
+      "codec": "ascii",
+      "prefix_sha256": "b65464c4871b9b65f2f8030107e48ec2d1e8dc827c805fa8ee9c9de48ad543c0",
+      "pool_base": 8442
+    },
+    "/message/message_eu_eng.bin": {
+      "sha256": "01c179d4d86732031e105f77293621a8342429342630d4d82470d4d0dad8cf7b",
+      "bytes": 6000,
+      "physical": 380,
+      "languages": 1,
+      "keys": 380,
+      "codec": "utf-16-be",
+      "prefix_sha256": "dcf1c21291a6f3e3ea0e9e05a531fabb699726f989537fd1b8f87eae0d6b87ca",
+      "pool_base": 3058
+    },
+    "/message/message_eu_dut.bin": {
+      "sha256": "26694eb0bbf9a615ed1783cdf32b69f19d50753aefa61c7ce90c15454135dc34",
+      "bytes": 5984,
+      "physical": 380,
+      "languages": 1,
+      "keys": 380,
+      "codec": "utf-16-be",
+      "prefix_sha256": "dcf1c21291a6f3e3ea0e9e05a531fabb699726f989537fd1b8f87eae0d6b87ca",
+      "pool_base": 3058
+    },
+    "/message/message_eu_fre.bin": {
+      "sha256": "9b7089a19a835f839b8c3399116eba39f51055b6051c638d1dd1a1ca26393d9c",
+      "bytes": 6476,
+      "physical": 380,
+      "languages": 1,
+      "keys": 380,
+      "codec": "utf-16-be",
+      "prefix_sha256": "dcf1c21291a6f3e3ea0e9e05a531fabb699726f989537fd1b8f87eae0d6b87ca",
+      "pool_base": 3058
+    },
+    "/message/message_eu_ger.bin": {
+      "sha256": "54b9074dfa3a7ad00f942e22a033a25d82978968297ef89ba255d30a6b48b384",
+      "bytes": 6198,
+      "physical": 380,
+      "languages": 1,
+      "keys": 380,
+      "codec": "utf-16-be",
+      "prefix_sha256": "dcf1c21291a6f3e3ea0e9e05a531fabb699726f989537fd1b8f87eae0d6b87ca",
+      "pool_base": 3058
+    },
+    "/message/message_eu_ita.bin": {
+      "sha256": "f4dec8b3fdaf047b42bdb15bc18aa65ec71316972beb7410ebbfcc261faa0428",
+      "bytes": 6408,
+      "physical": 380,
+      "languages": 1,
+      "keys": 380,
+      "codec": "utf-16-be",
+      "prefix_sha256": "dcf1c21291a6f3e3ea0e9e05a531fabb699726f989537fd1b8f87eae0d6b87ca",
+      "pool_base": 3058
+    },
+    "/message/message_eu_spa.bin": {
+      "sha256": "242abecf9f97bab651c069a55777ab9448d561f34bdce73a3ee46c126b8ff26c",
+      "bytes": 6438,
+      "physical": 380,
+      "languages": 1,
+      "keys": 380,
+      "codec": "utf-16-be",
+      "prefix_sha256": "dcf1c21291a6f3e3ea0e9e05a531fabb699726f989537fd1b8f87eae0d6b87ca",
+      "pool_base": 3058
+    },
+    "/message/message_eu_wii.bin": {
+      "sha256": "6ce2cac332c488f49cc56f62b4ad12560b3bff67473ed9adaa00d3bdb67d58fc",
+      "bytes": 292992,
+      "physical": 5265,
+      "languages": 5,
+      "keys": 1053,
+      "codec": "utf-16-be",
+      "prefix_sha256": "dbbd2b7edc415afda35d297df45531566a1c15aba02b0298f4db79e3267d87ef",
+      "pool_base": 42142
+    },
+    "/message/message_us_wii.bin": {
+      "sha256": "3d7563cc4e8b19ddfc8e9d00b4fc46f0e6c10d7a815094572cbfb4e0d61bb5cc",
+      "bytes": 175528,
+      "physical": 3159,
+      "languages": 3,
+      "keys": 1053,
+      "codec": "utf-16-be",
+      "prefix_sha256": "93c4d4f2826347aa01b9c712a9acba34388e333aad982c0f472f9b81f66cbfa7",
+      "pool_base": 25292
+    }
+  },
+  "counts": {
+    "native_key_rows": 1433,
+    "physical_source_records": 10704,
+    "canonical_unique_EN": 758,
+    "locale_variants": 14
+  }
+}

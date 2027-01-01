@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1">
+  <id game="RENP" />
+  <options>
+    <section name="Sonic and the Black Knight">
+      <option name="Türkçe" id="turkish" default="1">
+        <choice name="Etkin">
+          <patch id="tr" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr">
+    <file disc="/HomeButton2/home.csv" external="RENP8P/files/HomeButton2/home.csv" resize="true" />
+    <file disc="/HomeButton2/homeBtn_ENG.arc" external="RENP8P/files/HomeButton2/homeBtn_ENG.arc" resize="true" />
+    <file disc="/HomeButton2/home_nosave.csv" external="RENP8P/files/HomeButton2/home_nosave.csv" resize="true" />
+    <file disc="/adv_battle_eng.one" external="RENP8P/files/adv_battle_eng.one" resize="true" />
+    <file disc="/adv_custom_eng.one" external="RENP8P/files/adv_custom_eng.one" resize="true" />
+    <file disc="/adv_emblem_eng.one" external="RENP8P/files/adv_emblem_eng.one" resize="true" />
+    <file disc="/adv_fileselect_eng.one" external="RENP8P/files/adv_fileselect_eng.one" resize="true" />
+    <file disc="/adv_friend_eng.one" external="RENP8P/files/adv_friend_eng.one" resize="true" />
+    <file disc="/adv_main_menu_eng.one" external="RENP8P/files/adv_main_menu_eng.one" resize="true" />
+    <file disc="/adv_option_eng.one" external="RENP8P/files/adv_option_eng.one" resize="true" />
+    <file disc="/adv_ranking_eng.one" external="RENP8P/files/adv_ranking_eng.one" resize="true" />
+    <file disc="/adv_resident_eng.one" external="RENP8P/files/adv_resident_eng.one" resize="true" />
+    <file disc="/adv_strap_eng.one" external="RENP8P/files/adv_strap_eng.one" resize="true" />
+    <file disc="/adv_strap_us_eng.one" external="RENP8P/files/adv_strap_us_eng.one" resize="true" />
+    <file disc="/adv_unlock_eng.one" external="RENP8P/files/adv_unlock_eng.one" resize="true" />
+    <file disc="/adv_wifi_eng.one" external="RENP8P/files/adv_wifi_eng.one" resize="true" />
+    <file disc="/event/event_eng.one" external="RENP8P/files/event/event_eng.one" resize="true" />
+    <file disc="/hint_stg_eng.one" external="RENP8P/files/hint_stg_eng.one" resize="true" />
+    <file disc="/inter_ath_resid_eng.one" external="RENP8P/files/inter_ath_resid_eng.one" resize="true" />
+    <file disc="/inter_war_msg_eng.one" external="RENP8P/files/inter_war_msg_eng.one" resize="true" />
+    <file disc="/item_box_eng.one" external="RENP8P/files/item_box_eng.one" resize="true" />
+    <file disc="/soft_keyboard_eng.one" external="RENP8P/files/soft_keyboard_eng.one" resize="true" />
+    <file disc="/treasury_text_eng.one" external="RENP8P/files/treasury_text_eng.one" resize="true" />
+  </patch>
+</wiidisc>

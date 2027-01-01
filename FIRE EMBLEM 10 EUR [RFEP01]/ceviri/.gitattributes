@@ -1,0 +1,2 @@
+# Native translation CSV values contain real LF; preserve exact bytes.
+*.csv -text

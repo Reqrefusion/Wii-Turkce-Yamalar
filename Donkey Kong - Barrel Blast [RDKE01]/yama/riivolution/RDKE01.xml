@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RDKE" />
+  <options>
+    <section name="Donkey Kong: Barrel Blast Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- Türkçe metinler (data/text/*.bin) + defaultfont.fnt Türkçe glifleri (ğ, Ğ, ı, İ, ş, Ş) -->
+    <file disc="/data/text/allfont.bin" external="RDKE01/files/data/text/allfont.bin" />
+    <file disc="/data/text/Candy.bin" external="RDKE01/files/data/text/Candy.bin" />
+    <file disc="/data/text/Candy_Continue.bin" external="RDKE01/files/data/text/Candy_Continue.bin" />
+    <file disc="/data/text/Candy_Subject.bin" external="RDKE01/files/data/text/Candy_Subject.bin" />
+    <file disc="/data/text/CheckMii.bin" external="RDKE01/files/data/text/CheckMii.bin" />
+    <file disc="/data/text/ControllerSetUp.bin" external="RDKE01/files/data/text/ControllerSetUp.bin" />
+    <file disc="/data/text/defaultfont.fnt" external="RDKE01/files/data/text/defaultfont.fnt" />
+    <file disc="/data/text/EndJGP.bin" external="RDKE01/files/data/text/EndJGP.bin" />
+    <file disc="/data/text/EndJGP2.bin" external="RDKE01/files/data/text/EndJGP2.bin" />
+    <file disc="/data/text/EndMenuSelect_JGP.bin" external="RDKE01/files/data/text/EndMenuSelect_JGP.bin" />
+    <file disc="/data/text/EndMenuSelect_JGP2.bin" external="RDKE01/files/data/text/EndMenuSelect_JGP2.bin" />
+    <file disc="/data/text/EndMenuSelect_RQ.bin" external="RDKE01/files/data/text/EndMenuSelect_RQ.bin" />
+    <file disc="/data/text/EndMenuSelect_RQ2.bin" external="RDKE01/files/data/text/EndMenuSelect_RQ2.bin" />
+    <file disc="/data/text/EndMenuSelect_SR.bin" external="RDKE01/files/data/text/EndMenuSelect_SR.bin" />
+    <file disc="/data/text/EndMenuSelect_TT.bin" external="RDKE01/files/data/text/EndMenuSelect_TT.bin" />
+    <file disc="/data/text/EndMenuSelect_TT2.bin" external="RDKE01/files/data/text/EndMenuSelect_TT2.bin" />
+    <file disc="/data/text/EndReturnMenu.bin" external="RDKE01/files/data/text/EndReturnMenu.bin" />
+    <file disc="/data/text/EndRQ.bin" external="RDKE01/files/data/text/EndRQ.bin" />
+    <file disc="/data/text/EndRQ2.bin" external="RDKE01/files/data/text/EndRQ2.bin" />
+    <file disc="/data/text/EndRQ2_.bin" external="RDKE01/files/data/text/EndRQ2_.bin" />
+    <file disc="/data/text/EndSR.bin" external="RDKE01/files/data/text/EndSR.bin" />
+    <file disc="/data/text/EndTT.bin" external="RDKE01/files/data/text/EndTT.bin" />
+    <file disc="/data/text/EndTT2.bin" external="RDKE01/files/data/text/EndTT2.bin" />
+    <file disc="/data/text/etc.bin" external="RDKE01/files/data/text/etc.bin" />
+    <file disc="/data/text/GhostLoad.bin" external="RDKE01/files/data/text/GhostLoad.bin" />
+    <file disc="/data/text/GhostSave.bin" external="RDKE01/files/data/text/GhostSave.bin" />
+    <file disc="/data/text/Hand.bin" external="RDKE01/files/data/text/Hand.bin" />
+    <file disc="/data/text/hirakana.bin" external="RDKE01/files/data/text/hirakana.bin" />
+    <file disc="/data/text/Item.bin" external="RDKE01/files/data/text/Item.bin" />
+    <file disc="/data/text/katakana.bin" external="RDKE01/files/data/text/katakana.bin" />
+    <file disc="/data/text/KeyMap.bin" external="RDKE01/files/data/text/KeyMap.bin" />
+    <file disc="/data/text/Kimagure.bin" external="RDKE01/files/data/text/Kimagure.bin" />
+    <file disc="/data/text/load.bin" external="RDKE01/files/data/text/load.bin" />
+    <file disc="/data/text/MainMenu.bin" external="RDKE01/files/data/text/MainMenu.bin" />
+    <file disc="/data/text/MainMenuRecordLine.bin" external="RDKE01/files/data/text/MainMenuRecordLine.bin" />
+    <file disc="/data/text/MiiError.bin" external="RDKE01/files/data/text/MiiError.bin" />
+    <file disc="/data/text/NunchakaCheck.bin" external="RDKE01/files/data/text/NunchakaCheck.bin" />
+    <file disc="/data/text/Okonomi.bin" external="RDKE01/files/data/text/Okonomi.bin" />
+    <file disc="/data/text/Option.bin" external="RDKE01/files/data/text/Option.bin" />
+    <file disc="/data/text/PauseJGP.bin" external="RDKE01/files/data/text/PauseJGP.bin" />
+    <file disc="/data/text/PauseMenuSelect_JGP.bin" external="RDKE01/files/data/text/PauseMenuSelect_JGP.bin" />
+    <file disc="/data/text/PauseMenuSelect_Req.bin" external="RDKE01/files/data/text/PauseMenuSelect_Req.bin" />
+    <file disc="/data/text/PauseMenuSelect_SR.bin" external="RDKE01/files/data/text/PauseMenuSelect_SR.bin" />
+    <file disc="/data/text/PauseMenuSelect_Tuto.bin" external="RDKE01/files/data/text/PauseMenuSelect_Tuto.bin" />
+    <file disc="/data/text/PauseReq.bin" external="RDKE01/files/data/text/PauseReq.bin" />
+    <file disc="/data/text/PauseSR.bin" external="RDKE01/files/data/text/PauseSR.bin" />
+    <file disc="/data/text/PauseTuto.bin" external="RDKE01/files/data/text/PauseTuto.bin" />
+    <file disc="/data/text/record.bin" external="RDKE01/files/data/text/record.bin" />
+    <file disc="/data/text/Req_explain.bin" external="RDKE01/files/data/text/Req_explain.bin" />
+    <file disc="/data/text/Req_START.bin" external="RDKE01/files/data/text/Req_START.bin" />
+    <file disc="/data/text/save.bin" external="RDKE01/files/data/text/save.bin" />
+    <file disc="/data/text/SelectChara.bin" external="RDKE01/files/data/text/SelectChara.bin" />
+    <file disc="/data/text/SelectClass.bin" external="RDKE01/files/data/text/SelectClass.bin" />
+    <file disc="/data/text/SelectCource.bin" external="RDKE01/files/data/text/SelectCource.bin" />
+    <file disc="/data/text/SelectCup.bin" external="RDKE01/files/data/text/SelectCup.bin" />
+    <file disc="/data/text/SelectMii.bin" external="RDKE01/files/data/text/SelectMii.bin" />
+    <file disc="/data/text/SelectNPC.bin" external="RDKE01/files/data/text/SelectNPC.bin" />
+    <file disc="/data/text/SelectPlayerNumber.bin" external="RDKE01/files/data/text/SelectPlayerNumber.bin" />
+    <file disc="/data/text/testtext_jp.bin" external="RDKE01/files/data/text/testtext_jp.bin" />
+    <file disc="/data/text/Tuto_explain.bin" external="RDKE01/files/data/text/Tuto_explain.bin" />
+    <file disc="/data/text/TutorialLesson01.bin" external="RDKE01/files/data/text/TutorialLesson01.bin" />
+    <file disc="/data/text/TutorialLesson02.bin" external="RDKE01/files/data/text/TutorialLesson02.bin" />
+    <file disc="/data/text/TutorialLesson03.bin" external="RDKE01/files/data/text/TutorialLesson03.bin" />
+    <file disc="/data/text/TutorialLesson04.bin" external="RDKE01/files/data/text/TutorialLesson04.bin" />
+    <file disc="/data/text/TutorialLesson05.bin" external="RDKE01/files/data/text/TutorialLesson05.bin" />
+    <file disc="/data/text/TutorialLesson06.bin" external="RDKE01/files/data/text/TutorialLesson06.bin" />
+    <file disc="/data/text/TutorialLesson07.bin" external="RDKE01/files/data/text/TutorialLesson07.bin" />
+    <file disc="/data/text/TutorialLesson08.bin" external="RDKE01/files/data/text/TutorialLesson08.bin" />
+    <file disc="/data/text/TutorialLine00.bin" external="RDKE01/files/data/text/TutorialLine00.bin" />
+    <file disc="/data/text/TutorialLine01.bin" external="RDKE01/files/data/text/TutorialLine01.bin" />
+    <file disc="/data/text/WiiRemote.bin" external="RDKE01/files/data/text/WiiRemote.bin" />
+    <file disc="/data/homebutton/homeBtn_ENG.arc" external="RDKE01/files/data/homebutton/homeBtn_ENG.arc" />
+    <file disc="/data/text/EntryTutorialArc.dat" external="RDKE01/files/data/text/EntryTutorialArc.dat" />
+    <file disc="/data/text/RaceEndGrandPrixArc.dat" external="RDKE01/files/data/text/RaceEndGrandPrixArc.dat" />
+    <file disc="/data/text/RaceEndRequestArc.dat" external="RDKE01/files/data/text/RaceEndRequestArc.dat" />
+    <file disc="/data/text/RaceEndSingleRaceArc.dat" external="RDKE01/files/data/text/RaceEndSingleRaceArc.dat" />
+    <file disc="/data/text/RaceEndTimeTrialArc.dat" external="RDKE01/files/data/text/RaceEndTimeTrialArc.dat" />
+    <file disc="/data/text/RacePauseGrandPrixArc.dat" external="RDKE01/files/data/text/RacePauseGrandPrixArc.dat" />
+    <file disc="/data/text/RacePauseRequestArc.dat" external="RDKE01/files/data/text/RacePauseRequestArc.dat" />
+    <file disc="/data/text/RacePauseSingleRaceArc.dat" external="RDKE01/files/data/text/RacePauseSingleRaceArc.dat" />
+    <file disc="/data/text/RacePauseTutorialArc.dat" external="RDKE01/files/data/text/RacePauseTutorialArc.dat" />
+  </patch>
+</wiidisc>

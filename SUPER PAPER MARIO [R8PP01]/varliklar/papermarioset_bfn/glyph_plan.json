@@ -1,0 +1,275 @@
+{
+  "pixel_convention": "I4 gray PNG, 0..255 quantized to 0..15; BFN MAP1 uses custom game charcode (not Unicode)",
+  "fonts": {
+    "EU": {
+      "source_sha256": "aee48b5d82260b336c1fbebccb42e817cec40e14da104d710a1399b9b1f03509",
+      "baseline_generated_sha256": "f55893f1fa27a7c55d136ff83ba563ec3669732f285fd724f48c12c4c2437a1c",
+      "source_layout": {
+        "section_offset": 992,
+        "start": 0,
+        "end": 163,
+        "cw": 24,
+        "ch": 24,
+        "size": 65536,
+        "fmt": 0,
+        "cols": 21,
+        "rows": 8,
+        "w": 512,
+        "h": 256
+      },
+      "patched_layout": {
+        "section_offset": 1024,
+        "start": 0,
+        "end": 167,
+        "cw": 24,
+        "ch": 24,
+        "size": 65536,
+        "fmt": 0,
+        "cols": 21,
+        "rows": 8,
+        "w": 512,
+        "h": 256
+      },
+      "glyphs": {
+        "ğ": {
+          "unicode": 287,
+          "native_charcode": 128,
+          "gid": 164,
+          "sheet_xy": [
+            0,
+            408,
+            168
+          ],
+          "metric_hex": "060d",
+          "source_base_charcode": 103,
+          "source_base_gid": 37,
+          "source_base_metric_hex": "060d",
+          "source_base_pixel_sha256": "d50e7945526ad5182b4bc4cbee07a391b9051dd9fef6c37a7ab51488ab996408",
+          "baseline_pixel_sha256": "7d1c418d7a01d1d5d0fb256f41993d4f8096a3a7bf616bcda5a0c1b3c0af26ea",
+          "png": "U011F.png"
+        },
+        "Ğ": {
+          "unicode": 286,
+          "native_charcode": 129,
+          "gid": 165,
+          "sheet_xy": [
+            0,
+            432,
+            168
+          ],
+          "metric_hex": "0411",
+          "source_base_charcode": 71,
+          "source_base_gid": 63,
+          "source_base_metric_hex": "0411",
+          "source_base_pixel_sha256": "2a95d49f54b82182eab7f34aa0d60bdfda135e63697421ac34f629cc761ee0e8",
+          "baseline_pixel_sha256": "111eb662935823a11a9901631af9583223f257c00e1408601f3e5b5f1a7a019a",
+          "png": "U011E.png"
+        },
+        "ı": {
+          "unicode": 305,
+          "native_charcode": 131,
+          "gid": 166,
+          "sheet_xy": [
+            0,
+            456,
+            168
+          ],
+          "metric_hex": "0a05",
+          "source_base_charcode": 105,
+          "source_base_gid": 39,
+          "source_base_metric_hex": "0a05",
+          "source_base_pixel_sha256": "591ec93593a2793e93db02bf1a1592b909b8556eb1feab5d77476da67be2f420",
+          "baseline_pixel_sha256": "59e80db5c28bc24e964db512ac521c80fb7d1fd6042f7a4b03c7562362041dbd",
+          "png": "U0131.png"
+        },
+        "İ": {
+          "unicode": 304,
+          "native_charcode": 133,
+          "gid": 167,
+          "sheet_xy": [
+            0,
+            480,
+            168
+          ],
+          "metric_hex": "0a05",
+          "source_base_charcode": 73,
+          "source_base_gid": 65,
+          "source_base_metric_hex": "0a05",
+          "source_base_pixel_sha256": "101d0a6b514fae3c53d75bec1fb54e53988b9b658c6234411788d5f3ea0a73e7",
+          "baseline_pixel_sha256": "08c2afe8a5e50e3823b19c9daaaf98d538635c405aa4502387ae48a39e108a4f",
+          "png": "U0130.png"
+        },
+        "ş": {
+          "unicode": 351,
+          "native_charcode": 134,
+          "gid": 139,
+          "sheet_xy": [
+            0,
+            312,
+            144
+          ],
+          "metric_hex": "070b",
+          "source_base_charcode": 115,
+          "source_base_gid": 49,
+          "source_base_metric_hex": "070b",
+          "source_base_pixel_sha256": "6d986f1593a1fc75be24edc4c33c52267196e3e39c2a85ad238445c940679b4c",
+          "baseline_pixel_sha256": "a8afae91986816fcf06e0d927f05f692be36cf9879f39568281afc335c740960",
+          "png": "U015F.png"
+        },
+        "Ş": {
+          "unicode": 350,
+          "native_charcode": 135,
+          "gid": 153,
+          "sheet_xy": [
+            0,
+            144,
+            168
+          ],
+          "metric_hex": "050e",
+          "source_base_charcode": 83,
+          "source_base_gid": 75,
+          "source_base_metric_hex": "050e",
+          "source_base_pixel_sha256": "6b476539128224b13e599881106764d42be671684b5808f1c22b91d3788aa55e",
+          "baseline_pixel_sha256": "0eb8cb9f7f4aa1fe4e6594dce916e75f6f1c78fab071651cd7b8ee21b01ee7b7",
+          "png": "U015E.png"
+        }
+      },
+      "baseline_without_editable_pixels_sha256": "544ca96d04dbeedb5f34838f1616261314c1cd4913d30fe3219df6275b372c18"
+    },
+    "US": {
+      "source_sha256": "c75e24dc13c5b539962839bd2f37883824e32663deb8dc2a5ab20b362f6679c7",
+      "baseline_generated_sha256": "e77f1efeca6f1a001614e72f3f60f95511c795894733995a6eb5f42bf7851ea7",
+      "source_layout": {
+        "section_offset": 992,
+        "start": 0,
+        "end": 161,
+        "cw": 24,
+        "ch": 24,
+        "size": 65536,
+        "fmt": 0,
+        "cols": 21,
+        "rows": 8,
+        "w": 512,
+        "h": 256
+      },
+      "patched_layout": {
+        "section_offset": 1024,
+        "start": 0,
+        "end": 167,
+        "cw": 24,
+        "ch": 24,
+        "size": 65536,
+        "fmt": 0,
+        "cols": 21,
+        "rows": 8,
+        "w": 512,
+        "h": 256
+      },
+      "glyphs": {
+        "ğ": {
+          "unicode": 287,
+          "native_charcode": 128,
+          "gid": 162,
+          "sheet_xy": [
+            0,
+            360,
+            168
+          ],
+          "metric_hex": "060d",
+          "source_base_charcode": 103,
+          "source_base_gid": 37,
+          "source_base_metric_hex": "060d",
+          "source_base_pixel_sha256": "d50e7945526ad5182b4bc4cbee07a391b9051dd9fef6c37a7ab51488ab996408",
+          "baseline_pixel_sha256": "7d1c418d7a01d1d5d0fb256f41993d4f8096a3a7bf616bcda5a0c1b3c0af26ea",
+          "png": "U011F.png"
+        },
+        "Ğ": {
+          "unicode": 286,
+          "native_charcode": 129,
+          "gid": 163,
+          "sheet_xy": [
+            0,
+            384,
+            168
+          ],
+          "metric_hex": "0411",
+          "source_base_charcode": 71,
+          "source_base_gid": 63,
+          "source_base_metric_hex": "0411",
+          "source_base_pixel_sha256": "2a95d49f54b82182eab7f34aa0d60bdfda135e63697421ac34f629cc761ee0e8",
+          "baseline_pixel_sha256": "111eb662935823a11a9901631af9583223f257c00e1408601f3e5b5f1a7a019a",
+          "png": "U011E.png"
+        },
+        "ı": {
+          "unicode": 305,
+          "native_charcode": 131,
+          "gid": 164,
+          "sheet_xy": [
+            0,
+            408,
+            168
+          ],
+          "metric_hex": "0a05",
+          "source_base_charcode": 105,
+          "source_base_gid": 39,
+          "source_base_metric_hex": "0a05",
+          "source_base_pixel_sha256": "591ec93593a2793e93db02bf1a1592b909b8556eb1feab5d77476da67be2f420",
+          "baseline_pixel_sha256": "59e80db5c28bc24e964db512ac521c80fb7d1fd6042f7a4b03c7562362041dbd",
+          "png": "U0131.png"
+        },
+        "İ": {
+          "unicode": 304,
+          "native_charcode": 133,
+          "gid": 165,
+          "sheet_xy": [
+            0,
+            432,
+            168
+          ],
+          "metric_hex": "0a05",
+          "source_base_charcode": 73,
+          "source_base_gid": 65,
+          "source_base_metric_hex": "0a05",
+          "source_base_pixel_sha256": "101d0a6b514fae3c53d75bec1fb54e53988b9b658c6234411788d5f3ea0a73e7",
+          "baseline_pixel_sha256": "08c2afe8a5e50e3823b19c9daaaf98d538635c405aa4502387ae48a39e108a4f",
+          "png": "U0130.png"
+        },
+        "ş": {
+          "unicode": 351,
+          "native_charcode": 134,
+          "gid": 166,
+          "sheet_xy": [
+            0,
+            456,
+            168
+          ],
+          "metric_hex": "070b",
+          "source_base_charcode": 115,
+          "source_base_gid": 49,
+          "source_base_metric_hex": "070b",
+          "source_base_pixel_sha256": "6d986f1593a1fc75be24edc4c33c52267196e3e39c2a85ad238445c940679b4c",
+          "baseline_pixel_sha256": "a8afae91986816fcf06e0d927f05f692be36cf9879f39568281afc335c740960",
+          "png": "U015F.png"
+        },
+        "Ş": {
+          "unicode": 350,
+          "native_charcode": 135,
+          "gid": 167,
+          "sheet_xy": [
+            0,
+            480,
+            168
+          ],
+          "metric_hex": "050e",
+          "source_base_charcode": 83,
+          "source_base_gid": 75,
+          "source_base_metric_hex": "050e",
+          "source_base_pixel_sha256": "6b476539128224b13e599881106764d42be671684b5808f1c22b91d3788aa55e",
+          "baseline_pixel_sha256": "0eb8cb9f7f4aa1fe4e6594dce916e75f6f1c78fab071651cd7b8ee21b01ee7b7",
+          "png": "U015E.png"
+        }
+      },
+      "baseline_without_editable_pixels_sha256": "a6865bd3c5747b69c970745b8687807c08dc54cf576d9fa3448e32662135bccd"
+    }
+  }
+}

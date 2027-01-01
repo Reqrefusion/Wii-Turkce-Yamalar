@@ -1,0 +1,40 @@
+{
+  "game": "RZTP01",
+  "wbfs": "E:\\wbfs\\WSP2 EU(P) [RZTP01]\\RZTP01.wbfs",
+  "count": 3398,
+  "entries": {
+    "EN": {
+      "disc": "/EN/Message/message.carc",
+      "archive_sha256": "8952230d8eff42a7fc6458ca926adb1e14a08a7f824dde9cd4394f19ff41c507",
+      "native_bmg_sha256": "3a59ebb3f7b5372264d4a196823447f1b3835a6f79bb086bc83ce51df368fbf1",
+      "archive_size": 67252
+    },
+    "FR": {
+      "disc": "/FR/Message/message.carc",
+      "archive_sha256": "e3363957818dcc39c72ff326c32ce90d5eaaa3dab6d197f21342ae2adca02277",
+      "native_bmg_sha256": "6bf74e6062847ccf6d16b64d0cc984a003c1f8cd81d2ac7f01e24115e0f2e5b4",
+      "archive_size": 71119
+    },
+    "DE": {
+      "disc": "/GE/Message/message.carc",
+      "archive_sha256": "89c5dd52a612b8fcb84b53e5601c7f82e8410ddee95314713d625188e0e40802",
+      "native_bmg_sha256": "4860067096044f658c36f344dc9169a3f1e5995ef1709b151bdf2259b52e3851",
+      "archive_size": 73083
+    },
+    "IT": {
+      "disc": "/IT/Message/message.carc",
+      "archive_sha256": "c999e28ca07a1e9dbdcbb4b5b2503a44f4cc703b5731a2116d410a13ffba5d1c",
+      "native_bmg_sha256": "940d60654bd62845199e0a2ea3ae08ab66446f230d226e234b5c0a0e43381636",
+      "archive_size": 71465
+    },
+    "ES": {
+      "disc": "/SP/Message/message.carc",
+      "archive_sha256": "a360a1375901de2028e6e0faa9bdb91dc17622943c33842a322cd93db0b92454",
+      "native_bmg_sha256": "4a5db5ab3fc3827e0914d25ba4d36988c903100c9a3df2a1f95f7ed336b56f7a",
+      "archive_size": 69793
+    }
+  },
+  "missing_locales": [
+    "NL"
+  ]
+}

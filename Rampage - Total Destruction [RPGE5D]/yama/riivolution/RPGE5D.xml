@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RPGE" developer="5D" />
+  <options>
+    <section name="Türkçe Yama">
+      <option name="Türkçe" id="tr" default="1">
+        <choice name="Etkin">
+          <patch id="tr" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr">
+    <file disc="/Shell/Loading.bdg" external="RPGE5D/files/Shell/Loading.bdg.loc0.bin" offset="0x6c8" length="0x13fc" resize="false" />
+    <file disc="/Shell/Loading_Controller.bdg" external="RPGE5D/files/Shell/Loading_Controller.bdg.loc0.bin" offset="0x8c8" length="0x13fc" resize="false" />
+    <file disc="/Shell/VShell.bdg" external="RPGE5D/files/Shell/VShell.bdg.loc0.bin" offset="0x508" length="0x13fc" resize="false" />
+    <file disc="/Shell/MemoryCard.bdg" external="RPGE5D/files/Shell/MemoryCard.bdg.loc0.bin" offset="0x32d0" length="0x1d58" resize="false" />
+    <file disc="/Shell/Shell.bdg" external="RPGE5D/files/Shell/Shell.bdg" />
+    <file disc="/Game/WorldGui.bdg" external="RPGE5D/files/Game/WorldGui.bdg.loc0.bin" offset="0x2848" length="0x13fc" resize="false" />
+    <file disc="/Game/WorldGui.bdg" external="RPGE5D/files/Game/WorldGui.bdg.loc1.bin" offset="0x597c" length="0x1828" resize="false" />
+    <file disc="/Game/Chicago.bdg" external="RPGE5D/files/Game/Chicago.bdg.loc0.bin" offset="0x1baf0" length="0x700" resize="false" />
+    <file disc="/Game/Dallas.bdg" external="RPGE5D/files/Game/Dallas.bdg.loc0.bin" offset="0x2180c" length="0x6d0" resize="false" />
+    <file disc="/Game/HongKong.bdg" external="RPGE5D/files/Game/HongKong.bdg.loc0.bin" offset="0x1b7f0" length="0x754" resize="false" />
+    <file disc="/Game/LasVegas.bdg" external="RPGE5D/files/Game/LasVegas.bdg.loc0.bin" offset="0x12fa8" length="0x690" resize="false" />
+    <file disc="/Game/London.bdg" external="RPGE5D/files/Game/London.bdg.loc0.bin" offset="0x19ce8" length="0x670" resize="false" />
+    <file disc="/Game/LosAngeles.bdg" external="RPGE5D/files/Game/LosAngeles.bdg.loc0.bin" offset="0x1c7e0" length="0x620" resize="false" />
+    <file disc="/Game/NewYork.bdg" external="RPGE5D/files/Game/NewYork.bdg.loc0.bin" offset="0x1db54" length="0x7a4" resize="false" />
+    <file disc="/Game/SanFrancisco.bdg" external="RPGE5D/files/Game/SanFrancisco.bdg.loc0.bin" offset="0x1b2f0" length="0x750" resize="false" />
+    <file disc="/Shell/CommonGUI.bdg" external="RPGE5D/files/Shell/CommonGUI.bdg" />
+    <file disc="/homebutton/home.csv" external="RPGE5D/files/homebutton/home.csv" />
+    <file disc="/homebutton/home_nosave.csv" external="RPGE5D/files/homebutton/home_nosave.csv" />
+    <file disc="/homebutton/homeBtn_ENG.arc" external="RPGE5D/files/homebutton/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

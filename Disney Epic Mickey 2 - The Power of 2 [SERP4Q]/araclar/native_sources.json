@@ -1,0 +1,22 @@
+{
+  "Localize/ENGLISH_PAL_RVL.dct": {
+    "source": "Localize/TURKISH_RVL.dct",
+    "size": 561115,
+    "sha256": "1cdfa9cde7fbd82b005d3a47cce278f3b0c31d025f47c0b137c6e18f08a1e4da"
+  },
+  "Localize/ENGLISH_NTSC_RVL.dct": {
+    "source": "Localize/TURKISH_RVL.dct",
+    "size": 561115,
+    "sha256": "1cdfa9cde7fbd82b005d3a47cce278f3b0c31d025f47c0b137c6e18f08a1e4da"
+  },
+  "packfiles/UIfont_en.pak": {
+    "source": "packfiles/UIfont_tu.pak",
+    "size": 57728,
+    "sha256": "f68a01cb05c95d9797256f36094221f626578cea1b195a8110bb444f798b47db"
+  },
+  "packfiles/UIfont_tu.pak": {
+    "source": "packfiles/UIfont_tu.pak",
+    "size": 57728,
+    "sha256": "f68a01cb05c95d9797256f36094221f626578cea1b195a8110bb444f798b47db"
+  }
+}

@@ -1,0 +1,1 @@
+84 gerçek 16-bit native hücre, kayıpsız 16-bit PNG. Native kelime içeriği korunur; GPU renk biçimi varsayılmaz. plan.json gerçek donor, hedef 22 bayt metrik ve atlas adreslerini tutar. RVVP78_FONT_MODE=generated eski üretim, font_work.py --capture güncel doğrulanmış çıktıyı kaydeder.

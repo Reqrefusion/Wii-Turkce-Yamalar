@@ -1,0 +1,199 @@
+Dosya,Kaynak,Sira,EN,TR
+ss_cmmn.dat,1,0,Discard all the items outside the case?{03}{07}Yes {07}No {08},Çantanın dışında kalan tüm eşyalar atılsın mı?{03}{07}Evet {07}Hayır {08}
+ss_cmmn.dat,1,1,Are you sure you want to discard the {10}?{03}{07}Yes {07}No {08},{10} eşyasını atmak istediğine emin misin?{03}{07}Evet {07}Hayır {08}
+ss_cmmn.dat,1,10,Not enough cash. {08},Yeterli para yok. {08}
+ss_cmmn.dat,1,11,Sell?{03}{07}Yes {07}No {08},Sat?{03}{07}Evet {07}Hayır {08}
+ss_cmmn.dat,1,12,Buy?{03}{07}Yes {07}No {08},Satın al?{03}{07}Evet {07}Hayır {08}
+ss_cmmn.dat,1,13,Cancel?{03}{07}Yes {07}No {08},Vazgeç?{03}{07}Evet {07}Hayır {08}
+ss_cmmn.dat,1,14,Custom tune?{03}{07}Yes {07}No {08},Özel ayar yap?{03}{07}Evet {07}Hayır {08}
+ss_cmmn.dat,1,15,  Firepower{03}Increases the firepower.{03}(The firepower of the standard handgun is {03}equivalent to 1.0) {08},  Ateş Gücü{03}Ateş gücünü artırır.{03}(Standart tabancanın ateş gücü {03}1.0 değerine eşittir) {08}
+ss_cmmn.dat,1,16,  Firing Speed{03}Increases the speed at which the weapon fires.{03}(Numerical values are in seconds.) {08},  Atış Hızı{03}Silahın ateş etme hızını artırır.{03}(Sayısal değerler saniye cinsindendir.) {08}
+ss_cmmn.dat,1,17,  Reload Speed{03}Increases the reloading speed.{03}(Numerical values are in seconds.) {08},  Şarjör Değiştirme Hızı{03}Şarjör değiştirme hızını artırır.{03}(Sayısal değerler saniye cinsindendir.) {08}
+ss_cmmn.dat,1,18,  Capacity{03}Increases the round capacity of the firearm.{03}(Numerical values are the number of rounds.) {08},  Kapasite{03}Silahın mermi kapasitesini artırır.{03}(Sayısal değerler mermi sayısıdır.) {08}
+ss_cmmn.dat,1,19,Got a selection of good things on sale stranger! {08},"Satılık güzel şeyler var, yabancı! {08}"
+ss_cmmn.dat,1,2,Communication Log {08},İletişim Kaydı {08}
+ss_cmmn.dat,1,20,Got some rare things on sale stranger! {08},"Satılık nadir eşyalar var, yabancı! {08}"
+ss_cmmn.dat,1,21,"Don’t know if you noticed stranger, but did ya {03}see the blue medallions hanging around in {03}the village?{08}{04}Come back after you’ve shot 10 or more of {03}them.  I’ve got a specialized gun I want ya {03}to try out! {08}","Fark ettin mi bilmem yabancı, köyde {03}etrafa asılmış mavi madalyonları gördün mü?{08}{04}Onlardan 10 ya da daha fazlasını vurduktan {03}sonra geri gel. Denemen için özel bir silahım var! {08}"
+ss_cmmn.dat,1,22,"So stranger, any luck with the blue medallions?{08}{04}Remember, shoot 10 or more to get your {03}specialized gun! {08}","Ee yabancı, mavi madalyonlarda şansın yaver gitti mi?{08}{04}Unutma, özel silahını almak için 10 ya da daha fazlasını vur! {08}"
+ss_cmmn.dat,1,23,"Well done stranger.  I see you’ve shot enough {03}number of medallions.{08}{04}Like I promised, go claim your specialized gun {03}in the Buy screen.  Don’t worry about money. {03}This one’s on the house. {08}","Aferin yabancı. Yeterince madalyon vurmuşsun.{08}{04}Söz verdiğim gibi, Satın Al ekranından özel silahını al. {03}Parayı dert etme. Bu benden. {08}"
+ss_cmmn.dat,1,24,Ah...  I’ll buy it at a high price.{03}{07}Sell {07}Quit {08},Ah... Yüksek bir fiyata alırım.{03}{07}Sat {07}Vazgeç {08}
+ss_cmmn.dat,1,25,An awesome choice stranger.{03}It’s got a 3 round rapid-fire capability. {03}Although it uses up ammo rather quickly.{03}{07}Buy {07}Quit {08},Harika bir seçim yabancı.{03}3 mermilik hızlı ateş özelliği var. {03}Ancak mermiyi oldukça çabuk tüketir.{03}{07}Satın Al {07}Vazgeç {08}
+ss_cmmn.dat,1,26,"Stranger. Stranger,{03}Now that’s a weapon.{03}{07}Buy {07}Quit {08}","Yabancı. Yabancı,{03}İşte bu bir silah.{03}{07}Satın Al {07}Vazgeç {08}"
+ss_cmmn.dat,1,27,Not only will you need cash but you’ll need {03}guts to buy that weapon.{03}{07}Buy {07}Quit {08},O silahı almak için sadece paraya değil {03}yüreğe de ihtiyacın olacak.{03}{07}Satın Al {07}Vazgeç {08}
+ss_cmmn.dat,1,28,Stranger.  What you need that for? {03}Going huntin’ an elephant?{03}{07}Buy {07}Quit {08},Yabancı. Onu ne yapacaksın? {03}Fil mi avlayacaksın?{03}{07}Satın Al {07}Vazgeç {08}
+ss_cmmn.dat,1,29,A wise choice mate. {03}Its ammo will penetrate just about anything.{03}{07}Buy {07}Quit {08},Akıllıca bir seçim dostum. {03}Mermileri neredeyse her şeyi deler.{03}{07}Satın Al {07}Vazgeç {08}
+ss_cmmn.dat,1,3,Village Files {08},Köy Dosyaları {08}
+ss_cmmn.dat,1,30,This is the specialized gun I was talkin’ about.{03}{07}Buy {07}Quit {08},Bahsettiğim özel tüfek işte bu.{03}{07}Satın Al {07}Vazgeç {08}
+ss_cmmn.dat,1,31,Ahh... A choice of an avid gun collector. {03}It’s a nice gun stranger.{03}{07}Buy {07}Quit {08},Ahh... Gerçek bir silah koleksiyoncusunun seçimi. {03}Güzel bir silah yabancı.{03}{07}Satın Al {07}Vazgeç {08}
+ss_cmmn.dat,1,32,I see you have an eye for things. {03}Gun’s not just about shootin’.  It’s about {03}reloadin’.  You’ll know what I’m talkin’ about.{03}{07}Buy {07}Quit {08},İyi bir gözün var. {03}Silah sadece ateş etmek değildir. {03}Şarjör değiştirmek de önemlidir. Ne demek istediğimi anlarsın.{03}{07}Satın Al {07}Vazgeç {08}
+ss_cmmn.dat,1,33,Green Herb (<U+0135>2) can only be mixed with another Green Herb. {08},Yeşil Otu (x2) yalnızca başka bir Yeşil Otla karıştırabilirsin. {08}
+ss_cmmn.dat,1,34,Mixed Herbs (G+R) can only be mixed with another Yellow Herb. {08},Karışım Otlar (Y+K) yalnızca başka bir Sarı Otla karıştırılabilir. {08}
+ss_cmmn.dat,1,35,Mixed Herbs (G+Y) can only be mixed with another Red Herb. {08},Karışım Otlar (Y+S) yalnızca başka bir Kırmızı Otla karıştırılabilir. {08}
+ss_cmmn.dat,1,36,Mixed Herbs (R+Y) can only be mixed with another Green Herb. {08},Karışım Otlar (K+S) yalnızca başka bir Yeşil Otla karıştırılabilir. {08}
+ss_cmmn.dat,1,37,Ashley has to be beside you to heal her! {08},Ashley’i iyileştirmek için yanında olması gerekir! {08}
+ss_cmmn.dat,1,38,You have to save Ashley before you can heal her! {08},Ashley’i iyileştirmeden önce onu kurtarmalısın! {08}
+ss_cmmn.dat,1,39,You can’t use your normal weapons when you’re on the boat! {08},Teknedeyken normal silahlarını kullanamazsın! {08}
+ss_cmmn.dat,1,4,Castle Files {08},Kale Dosyaları {08}
+ss_cmmn.dat,1,40,Exclusive {08},Özel {08}
+ss_cmmn.dat,1,41,  Exclusive{03}Increases the chance of critical headshots by 5 times. {08},  Özel{03}Kritik kafa vuruşu şansını 5 kat artırır. {08}
+ss_cmmn.dat,1,42,  Exclusive{03}Increases the firepower beyond the weapon’s threshold. {08},  Özel{03}Ateş gücünü silahın sınırının üzerine çıkarır. {08}
+ss_cmmn.dat,1,43,  Exclusive{03}Increases the ammo capacity beyond the weapon’s {03}limitation. {08},  Özel{03}Mermi kapasitesini silahın {03}sınırının üzerine çıkarır. {08}
+ss_cmmn.dat,1,44,  Exclusive{03}This ammo will penetrate up to 5 bodies. {08},  Özel{03}Bu mermiler 5 gövdeye kadar deler. {08}
+ss_cmmn.dat,1,45,  Exclusive{03}Increases the firepower beyond the weapon’s threshold. {08},  Özel{03}Ateş gücünü silahın sınırının üzerine çıkarır. {08}
+ss_cmmn.dat,1,46,  Exclusive{03}Increases the firepower beyond the weapon’s threshold. {08},  Özel{03}Ateş gücünü silahın sınırının üzerine çıkarır. {08}
+ss_cmmn.dat,1,47,  Exclusive{03}Significantly increases the destructive power of the {03}weapon for long distance targets! {08},  Özel{03}Uzaktaki hedeflere karşı silahın yıkıcı {03}gücünü önemli ölçüde artırır! {08}
+ss_cmmn.dat,1,48,  Exclusive{03}Increases the ammo capacity beyond the weapon’s {03}limitation. {08},  Özel{03}Mermi kapasitesini silahın {03}sınırının üzerine çıkarır. {08}
+ss_cmmn.dat,1,49,  Exclusive{03}Increases the firepower beyond the weapon’s threshold. {08},  Özel{03}Ateş gücünü silahın sınırının üzerine çıkarır. {08}
+ss_cmmn.dat,1,5,Island Files {08},Ada Dosyaları {08}
+ss_cmmn.dat,1,50,  Exclusive{03}Increases the firepower beyond the weapon’s threshold. {08},  Özel{03}Ateş gücünü silahın sınırının üzerine çıkarır. {08}
+ss_cmmn.dat,1,51,  Exclusive{03}Increases the firing speed beyond the weapon’s {03}threshold. {08},  Özel{03}Atış hızını silahın sınırının {03}üzerine çıkarır. {08}
+ss_cmmn.dat,1,52,  Exclusive{03}Increases the firepower beyond the weapon’s threshold. {08},  Özel{03}Ateş gücünü silahın sınırının üzerine çıkarır. {08}
+ss_cmmn.dat,1,53,  Exclusive{03}Adds ”homing” to the Mine-Darts and significantly {03}increases their blast radius. {08},  Özel{03}Maden Oklarına güdümlü özelliği ekler ve {03}patlama yarıçapını önemli ölçüde artırır. {08}
+ss_cmmn.dat,1,54,  Exclusive{03}Increases the firepower beyond the weapon’s threshold. {08},  Özel{03}Ateş gücünü silahın sınırının üzerine çıkarır. {08}
+ss_cmmn.dat,1,55,  Exclusive{03}Fire infinite bullets!  It also increases the firepower {03}beyond the weapon’s threshold. {08},  Özel{03}Sonsuz mermi ateşler! Ayrıca ateş gücünü {03}silahın sınırının üzerine çıkarır. {08}
+ss_cmmn.dat,1,56, Firepower{03}Increases the blast radius of the Mine-Darts.{03}(The default values are in meters.) {08}, Ateş Gücü{03}Maden Oklarının patlama yarıçapını artırır.{03}(Varsayılan değerler metre cinsindendir.) {08}
+ss_cmmn.dat,1,57,You’ve received some items from Ashley. {08},Ashley’den bazı eşyalar aldın. {08}
+ss_cmmn.dat,1,58,You can’t throw away the samples! {08},Numuneleri atamazsın! {08}
+ss_cmmn.dat,1,59,Leon {08},Leon {08}
+ss_cmmn.dat,1,6,Firepower {08},Ateş Gücü {08}
+ss_cmmn.dat,1,60,Hunnigan {08},Hunnigan {08}
+ss_cmmn.dat,1,61,Salazar {08},Salazar {08}
+ss_cmmn.dat,1,62,Saddler {08},Saddler {08}
+ss_cmmn.dat,1,63,Got a selection of good things on sale stranger! {08},"Satılık güzel şeyler var, yabancı! {08}"
+ss_cmmn.dat,1,64,Mission Info {08},Görev Bilgisi {08}
+ss_cmmn.dat,1,65,"I’m not open yet. As you can see,{03}I don’t have my blue torches set up.{08}{04}But I suppose the customer comes first.{08}{04}{06:0a}Sell{06:00} me some {06:0a}treasure{06:00} and buy some weapons! {08}","Henüz açmadım. Gördüğün gibi,{03}mavi meşalelerimi daha kurmadım.{08}{04}Ama sanırım müşteri önce gelir.{08}{04}{06:0a}Sat{06:00} bana biraz {06:0a}hazine{06:00} ve satın al biraz silah! {08}"
+ss_cmmn.dat,1,66,Got a selection of good things on sale stranger! {08},"Satılık güzel şeyler var, yabancı! {08}"
+ss_cmmn.dat,1,7,Firing Speed {08},Atış Hızı {08}
+ss_cmmn.dat,1,8,Reload Speed {08},Şarjör Değiştirme Hızı {08}
+ss_cmmn.dat,1,9,Capacity {08},Kapasite {08}
+ss_file.dat,10,0,{12:00}{06:01}It’s Leon.{09:ffff}{08}{04}Sorry I couldn’t get in touch sooner{03}but I was a bit tied up. ,{12:00}{06:01}Ben Leon.{09:ffff}{08}{04}Daha erken ulaşamadığım için üzgünüm{03}ama biraz meşguldüm. 
+ss_file.dat,10,1,{12:01}{06:02}You’re okay right? ,"{12:01}{06:02}İyisin, değil mi? "
+ss_file.dat,10,2,{12:00}{06:01}I’m fine.{09:ffff}{08}{04}There was male civilian held captive.{09:ffff}{08}{04}According to him Ashley’s{03}in a church somewhere. ,"{12:00}{06:01}İyiyim.{09:ffff}{08}{04}Bir sivil adam esir tutuluyordu.{09:ffff}{08}{04}Ona göre Ashley, buralarda{03}bir kilisede. "
+ss_file.dat,10,3,{12:01}{06:02}What happened to him? ,{12:01}{06:02}Ona ne oldu? 
+ss_file.dat,10,4,{12:00}{06:01}He managed to escape. ,{12:00}{06:01}Kaçmayı başardı. 
+ss_file.dat,10,5,{12:01}{06:02}Do you have a fix on the location{03}of that church? ,{12:01}{06:02}O kilisenin yerini{03}tam olarak biliyor musun? 
+ss_file.dat,10,6,"{12:00}{06:01}No, but apparently there’s a secret{03}passage in the village that leads there. {09:ffff}{08}{04}I’m heading back to the village. ","{12:00}{06:01}Hayır, ama görünüşe göre köyde oraya{03}çıkan gizli bir geçit var. {09:ffff}{08}{04}Köye geri dönüyorum. "
+ss_file.dat,11,0,{12:01}{06:02}Leon. I’ve been able to get some new info {03}that might help you. ,{12:01}{06:02}Leon. Sana yardımcı olabilecek yeni bilgiler{03}edindim. 
+ss_file.dat,11,1,{12:00}{06:01}Fill me in. ,{12:00}{06:01}Anlat bakalım. 
+ss_file.dat,11,2,"{12:01}{06:02}Apparently, there’s a religious{03}cult group involved. {09:ffff}{08}{04}They’re called the Los Illuminados. ",{12:01}{06:02}Görünüşe göre işin içinde dini{03}bir tarikat var. {09:ffff}{08}{04}Adları Los Illuminados. 
+ss_file.dat,11,3,{12:00}{06:01}Los Illuminados?{03}That’s a mouthful.{09:ffff}{08}{04}Anyway I had an unexpected run-in{03}with the big cheese of this village. ,"{12:00}{06:01}Los Illuminados mu?{03}Söylemesi de zor.{09:ffff}{08}{04}Neyse, köyün ileri geleniyle{03}beklenmedik biçimde karşılaştım. "
+ss_file.dat,11,4,{12:01}{06:02}But you’re okay right? ,{12:01}{06:02}Ama iyisin değil mi? 
+ss_file.dat,11,5,{12:00}{06:01}Yeah... But he could have killed me{03}but he let me live...{09:ffff}{08}{04}And he mentioned something about me carrying{03}the same blood as them.{09:ffff}{08}{04}Whatever that means. ,{12:00}{06:01}Evet... Beni öldürebilirdi{03}ama yaşamama izin verdi...{09:ffff}{08}{04}Ve onlarla aynı kanı taşıdığımdan{03}bahsetti.{09:ffff}{08}{04}Artık ne demekse. 
+ss_file.dat,11,6,{12:01}{06:02}”Carry the same blood...”{03}Hmm... Interesting... ,{12:01}{06:02}Aynı kanı taşımak...{03}Hmm... İlginç... 
+ss_file.dat,11,7,"{12:00}{06:01}Anyway, there are more important things{03}than solving riddles right now. ","{12:00}{06:01}Neyse, şu anda bilmeceleri çözmekten{03}daha önemli şeyler var. "
+ss_file.dat,11,8,{12:01}{06:02}You’re right.{03}Hurry and find that church Leon. ,{12:01}{06:02}Haklısın.{03}Acele et ve o kiliseyi bul Leon. 
+ss_file.dat,12,0,{12:01}{06:02}Leon. Have you reached the church yet? ,{12:01}{06:02}Leon. Kiliseye ulaşabildin mi? 
+ss_file.dat,12,1,{12:00}{06:01}Ah... well yeah. Sort of... ,"{12:00}{06:01}Ah... şey, evet. Bir bakıma... "
+ss_file.dat,12,2,"{12:01}{06:02}Leon, did I mention not to take{03}the scenic route?{09:ffff}{08}{04}At any rate, Ashley’s probably inside{03}that structure.{09:ffff}{08}{04}Rescue her. Hurry! ","{12:01}{06:02}Leon, oyalanmadan gitmeni{03}söylememiş miydim?{09:ffff}{08}{04}Neyse, Ashley muhtemelen{03}o binanın içinde.{09:ffff}{08}{04}Onu kurtar. Acele et! "
+ss_file.dat,13,0,{12:00}{06:01}Hunnigan it’s Leon.{03}The door’s locked. I can’t get in. ,"{12:00}{06:01}Hunnigan, ben Leon.{03}Kapı kilitli. İçeri giremiyorum. "
+ss_file.dat,13,1,{12:01}{06:02}Didn’t they teach you how to pick{03}locks at the academy? ,{12:01}{06:02}Akademide sana kilit açmayı{03}öğretmediler mi? 
+ss_file.dat,13,2,{12:00}{06:01}There’s some sort of indentation like {03}something might fit inside. ,"{12:00}{06:01}Bir çeşit girinti var, sanki içine{03}bir şey oturacakmış gibi. "
+ss_file.dat,13,3,{12:01}{06:02}Well there’s no use standing around. {09:ffff}{08}{04}Leon you have to find some way{03}or something to get inside. ,{12:01}{06:02}Öylece dikilmenin faydası yok. {09:ffff}{08}{04}Leon içeri girmenin bir yolunu{03}ya da bir şey bulmalısın. 
+ss_file.dat,14,0,{12:01}{06:02}Leon. It’s been 6 hours since{03}our last transmission.{09:ffff}{08}{04}I was starting get worried. ,{12:01}{06:02}Leon. Son bağlantımızdan beri{03}6 saat geçti.{09:ffff}{08}{04}Endişelenmeye başlamıştım. 
+ss_file.dat,14,1,"{12:00}{06:01}Don’t you mean lonely?{09:ffff}{08}{04}Anyway, I started to feel dizzy.{03}Then I guess I must have lost consciousness. ","{12:00}{06:01}Yoksa beni mi özledin?{09:ffff}{08}{04}Neyse, başım dönmeye başladı.{03}Sanırım sonra bayıldım. "
+ss_file.dat,14,2,{12:01}{06:02}Lost consciousness?{09:ffff}{08}{04}Maybe that has some connection to{03}what the village chief was talking about...? ,{12:01}{06:02}Bayıldın mı?{09:ffff}{08}{04}Belki bunun köy şefinin{03}bahsettiği şeyle bir bağlantısı vardır...? 
+ss_file.dat,14,3,{12:00}{06:01}Can’t say. But I’m all right now.{03}I’m gonna continue my mission. ,{12:00}{06:01}Söyleyemem. Ama şu an iyiyim.{03}Görevime devam edeceğim. 
+ss_file.dat,15,0,{12:00}{06:01}I’ve obtained an object that resembles the {03}cult group’s insignia. ,{12:00}{06:01}Tarikatın simgesine benzeyen{03}bir nesne buldum. 
+ss_file.dat,15,1,"{12:01}{06:02}Wonderful, Leon.{09:ffff}{08}{04}Head back to the church.{03}Ashley’s safety is our immediate priority. ","{12:01}{06:02}Harika, Leon.{09:ffff}{08}{04}Kiliseye geri dön.{03}Ashley’in güvenliği önceliğimiz. "
+ss_file.dat,16,0,{12:00}{06:01}It’s Leon.{03}I’ve succeeded in extricating my subject. ,{12:00}{06:01}Ben Leon.{03}Ashley’i kurtarmayı başardım. 
+ss_file.dat,16,1,{12:01}{06:02}Good work Leon.{03}I’ll send a chopper over right away. ,{12:01}{06:02}Aferin Leon.{03}Hemen bir helikopter gönderiyorum. 
+ss_file.dat,16,2,{12:00}{06:01}Where’s the extraction point? ,{12:00}{06:01}Buluşma noktası nerede? 
+ss_file.dat,16,3,{12:01}{06:02}There’s another trail that you can take{03}to get out of the village.{09:ffff}{08}{04}The chopper will pick you up{03}beyond there. ,{12:01}{06:02}Köyden çıkmak için kullanabileceğin{03}başka bir patika var.{09:ffff}{08}{04}Helikopter seni oradan{03}alacak. 
+ss_file.dat,16,4,{12:00}{06:01}Got it. I’m on my way. ,{12:00}{06:01}Anlaşıldı. Yoldayım. 
+ss_file.dat,17,0,{12:01}{06:02}Leon I have some bad news. ,{12:01}{06:02}Leon kötü haberlerim var. 
+ss_file.dat,17,1,{12:00}{06:01}I’d rather not hear it. ,{12:00}{06:01}Duymak istemiyorum doğrusu. 
+ss_file.dat,17,2,"{12:01}{06:02}Well I’m afraid I have to tell you anyway.{09:ffff}{08}{04}We’ve lost contact with the chopper.{03}Someone must have shot it down,{09:ffff}{08}{04}though we can’t determine who. ","{12:01}{06:02}Maalesef yine de söylemem gerek.{09:ffff}{08}{04}Helikopterle bağlantımızı kaybettik.{03}Birileri onu düşürmüş olmalı,{09:ffff}{08}{04}kimin yaptığını belirleyemiyoruz. "
+ss_file.dat,17,3,{12:00}{06:01}Great... ,{12:00}{06:01}Harika... 
+ss_file.dat,17,4,"{12:01}{06:02}We’re prepping another chopper for you.{09:ffff}{08}{04}Meanwhile, I want you to head towards{03}the extraction point. ",{12:01}{06:02}Sana bir helikopter daha hazırlıyoruz.{09:ffff}{08}{04}Bu arada buluşma noktasına{03}doğru ilerlemeni istiyorum. 
+ss_file.dat,17,5,{12:00}{06:01}Got it. ,{12:00}{06:01}Anlaşıldı. 
+ss_file.dat,18,0,{12:01}{06:02}Leon. How ya holding up? ,{12:01}{06:02}Leon. Nasıl gidiyor? 
+ss_file.dat,18,1,{12:00}{06:01}Bad question Hunnigan. ,"{12:00}{06:01}Hiç sorma, Hunnigan. "
+ss_file.dat,18,2,{12:01}{06:02}Sorry to hear that...{03}I’m sending you a Playing Manual.{09:ffff}{08}{04}Hope you find it useful. ,{12:01}{06:02}Bunu duyduğuma üzüldüm...{03}Sana bir Oynanış Kılavuzu gönderiyorum.{09:ffff}{08}{04}Umarım işine yarar. 
+ss_file.dat,18,3,{12:00}{06:01}I’ll take a look at it. Thanks. ,{12:00}{06:01}Bakacağım. Sağ ol. 
+ss_file.dat,19,0,{12:01}{06:02}Leon. Where’s your current location? ,{12:01}{06:02}Leon. Şu an neredesin? 
+ss_file.dat,19,1,{12:00}{06:01}We decided to lay low in a castle{03}but it looks like it was a bad move. ,{12:00}{06:01}Bir kalede saklanmaya karar verdik{03}ama kötü bir hamle gibi görünüyor. 
+ss_file.dat,19,2,{12:01}{06:02}Meaning? ,{12:01}{06:02}Yani? 
+ss_file.dat,19,3,{12:00}{06:01}Well it appears that this castle’s also connected{03}with the Los Illuminados.{09:ffff}{08}{04}They must not get many visitors here cuz{03}they’re giving me one hell of a welcome. ,"{12:00}{06:01}Görünüşe göre bu kale de Los Illuminados ile{03}bağlantılı.{09:ffff}{08}{04}Belli ki buraya pek ziyaretçi gelmiyor, çünkü{03}bana cehennem gibi bir karşılama yapıyorlar. "
+ss_file.dat,19,4,{12:01}{06:02}Sounds bad.{03}I have an idea Leon. I need you to ,{12:01}{06:02}Kötü görünüyor.{03}Bir fikrim var Leon. Senden şunu yapmanı istiyorum 
+ss_file.dat,19,5,{12:00}{06:01}What? Repeat Hunnigan. ,{12:00}{06:01}Ne? Tekrar et Hunnigan. 
+ss_file.dat,19,6,{12:00}{06:01}Great. Just my luck. ,{12:00}{06:01}Harika. Şansıma bak. 
+ss_file.dat,20,0,{12:00}{06:01}Hunnigan what happened?{03}The transmission got cut off. ,{12:00}{06:01}Hunnigan ne oldu?{03}Bağlantı kesildi. 
+ss_file.dat,20,1,{12:00}{06:01}Salazar! How’d you? ,{12:00}{06:01}Salazar! Sen nasıl? 
+ss_file.dat,20,2,{12:02}{06:03}We’ve jacked the line.{09:ffff}{08}{04}We didn’t want you telling everyone{03}any unnecessary information. ,{12:02}{06:03}Hattı ele geçirdik.{09:ffff}{08}{04}Gereksiz bilgileri başkalarına{03}vermeni istemedik. 
+ss_file.dat,20,3,{12:00}{06:01}Where’s Ashley?! ,{12:00}{06:01}Ashley nerede?! 
+ss_file.dat,20,4,{12:02}{06:03}Aw... So she fell into one of{03}our wonderful traps.{09:ffff}{08}{04}We’ll make sure we find her.{03}Don’t you worry about her.{09:ffff}{08}{04}Oh yes.{09:ffff}{08}{04}I let our miserable insects out{03}for some exercise down in the sewer. ,{12:02}{06:03}Ah... Demek harika tuzaklarımızdan{03}birine düştü.{09:ffff}{08}{04}Onu bulacağımızdan emin olabilirsin.{03}Onun için endişelenme.{09:ffff}{08}{04}Ah evet.{09:ffff}{08}{04}Zavallı böceklerimi kanalizasyonda{03}biraz hareket etsinler diye salıverdim. 
+ss_file.dat,20,5,{12:00}{06:01}Thanks. That should keep me company.{03}Cuz boredom kills me. ,{12:00}{06:01}Sağ ol. Bana arkadaşlık ederler.{03}Çünkü sıkıntıdan ölüyorum. 
+ss_file.dat,20,6,{12:02}{06:03}I look forward to our next encounter...{03}In another life. ,{12:02}{06:03}Bir sonraki karşılaşmamızı sabırsızlıkla{03}bekliyorum... Başka bir hayatta. 
+ss_file.dat,21,0,"{12:02}{06:03}Mr. Kennedy. Still alive I see.{09:ffff}{08}{04}So, do you like my garden? ","{12:02}{06:03}Bay Kennedy. Hala hayattasın, anlaşılan.{09:ffff}{08}{04}Ee, bahçemi beğendin mi? "
+ss_file.dat,21,1,{12:00}{06:01}I see you’ve managed to work in {03}a little of your twisted taste here too. ,{12:00}{06:01}Anlaşılan çarpık zevkinden{03}biraz da buraya katmışsın. 
+ss_file.dat,21,2,"{12:02}{06:03}Sagacious as I am, even I get lost {03}here sometimes.{09:ffff}{08}{04}Even if it takes your whole life,{03}you’ll never get out.{09:ffff}{08}{04}Do you know that no one dies without a cause?{03}You will satisfy the stomachs of my cute pets. ",{12:02}{06:03}Ne kadar bilge olsam da bazen{03}burada kaybolurum.{09:ffff}{08}{04}Bütün ömrünü alsa da{03}buradan asla çıkamazsın.{09:ffff}{08}{04}Kimsenin sebepsiz ölmediğini biliyor musun?{03}Sevimli dostlarımın midelerini doyuracaksın. 
+ss_file.dat,21,3,"{12:02}{06:03}Now if you’ll excuse me, I have to {03}tie up a few loose ends.{09:ffff}{08}{04}Like chasing down a couple of rats. ","{12:02}{06:03}Şimdi izninle, birkaç{03}gevşek ucu bağlamam gerek.{09:ffff}{08}{04}Birkaç fareyi kovalamak gibi. "
+ss_file.dat,21,4,{12:00}{06:01}Two rats...?{09:ffff}{08}{04}If one’s Luis... Who’s the other?{03}There an intruder besides me? ,{12:00}{06:01}İki fare...?{09:ffff}{08}{04}Biri Luis ise... Diğeri kim?{03}Benden başka bir davetsiz misafir mi var? 
+ss_file.dat,22,0,{12:02}{06:03}Aw... what a touching moment{03}we have here. ,{12:02}{06:03}Ah... Ne dokunaklı bir an{03}yaşıyoruz burada. 
+ss_file.dat,22,1,{12:00}{06:01}All spoiled thanks to your interruption.{09:ffff}{08}{04}Why don’t you do us all a favor and {03}leave before the audience gets pissed off? ,{12:00}{06:01}Sizin araya girmeniz sayesinde{03}her şey mahvoldu.{09:ffff}{08}{04}Neden hepimiz için bir iyilik yapıp{03}seyirciler sinirlenmeden çekip gitmiyorsunuz? 
+ss_file.dat,22,2,{12:02}{06:03}You’re nothing but an extra in my script{03}so don’t get too carried away.{09:ffff}{08}{04}Your biggest scene is over. ,"{12:02}{06:03}Sen benim senaryomda sadece bir figüransın,{03}o yüzden fazla kapılma.{09:ffff}{08}{04}En büyük sahnen bitti. "
+ss_file.dat,22,3,{12:00}{06:01}I don’t ever remember being{03}a part of your crappy script. ,{12:00}{06:01}Senin berbat senaryonun bir parçası{03}olduğumu hiç hatırlamıyorum. 
+ss_file.dat,22,4,"{12:02}{06:03}Well then, why don’t you show me{03}what a first-class script is like<U+0125>{09:ffff}{08}{04}through your own actions. ",{12:02}{06:03}Öyleyse birinci sınıf bir senaryonun{03}nasıl olacağını bana bizzat{09:ffff}{08}{04}oynayarak göstersene! 
+ss_file.dat,23,0,{12:02}{06:03}So maybe you have nine lives.{03}But it’s doesn’t matter now Mr. Kennedy! ,{12:02}{06:03}Demek belki dokuz canın var.{03}Ama artık önemi yok Bay Kennedy! 
+ss_file.dat,23,1,{12:02}{06:03}I’ve sent my right hand to dispose of you. ,{12:02}{06:03}Seni ortadan kaldırması için sağ kolumu gönderdim. 
+ss_file.dat,23,2,{12:00}{06:01}You’re right hand comes off? ,{12:00}{06:01}Sağ kolun mu geliyor? 
+ss_file.dat,23,3,{12:02}{06:03}Say whatever you please.{09:ffff}{08}{04}Die you worm!!!! ,{12:02}{06:03}Ne istersen söyle.{09:ffff}{08}{04}Öl seni solucan!!!! 
+ss_file.dat,24,0,"{12:02}{06:03}I wonder if you can see me,{03}Mr. Kennedy? ","{12:02}{06:03}Beni görebiliyor musun acaba,{03}Bay Kennedy? "
+ss_file.dat,24,1,"{12:00}{06:01}If you even scratch her,{03}I’ll break your bones. ","{12:00}{06:01}Ona bir zarar verirsen,{03}kemiklerini kırarım. "
+ss_file.dat,24,2,"{12:02}{06:03}First, we shall see if {03}you can make it this far. ","{12:02}{06:03}Önce, buraya kadar{03}gelebilir misin göreceğiz. "
+ss_file.dat,24,3,{12:02}{06:03}I’ll be waiting. ,{12:02}{06:03}Bekliyor olacağım. 
+ss_file.dat,25,0,{12:00}{06:01}I hate to break it out to you{03}but Salazar’s dead. ,{12:00}{06:01}Sana bunu söylemek istemezdim{03}ama Salazar öldü. 
+ss_file.dat,25,1,"{12:03}{06:04}Yes, it seems that way. ","{12:03}{06:04}Evet, öyle görünüyor. "
+ss_file.dat,25,2,{12:00}{06:01}Saddler why don’t you give up{03}and let Ashley go home? ,{12:00}{06:01}Saddler neden pes edip{03}Ashley’in eve dönmesine izin vermiyorsun? 
+ss_file.dat,25,3,{12:03}{06:04}Perhaps you are disillusioned{03}with overconfidence{09:ffff}{08}{04}just because you killed{03}my small-time subordinate? ,{12:03}{06:04}Kendine fazla güvenip{03}yanılgıya düşmüş olmayasın?{09:ffff}{08}{04}Sırf benim önemsiz{03}yardımcımı öldürdün diye? 
+ss_file.dat,25,4,{12:00}{06:01}Saddler you’re small-time. ,"{12:00}{06:01}Saddler, asıl önemsiz olan sensin. "
+ss_file.dat,25,5,{12:03}{06:04}Writhe in my cage of{03}torment my friend. ,{12:03}{06:04}Azap kafesimde kıvran{03}dostum. 
+ss_file.dat,26,0,{12:03}{06:04}Enjoy the reunion with your old friend? ,{12:03}{06:04}Eski dostunla buluşmak hoşuna gitti mi? 
+ss_file.dat,26,1,"{12:00}{06:01}As a matter of fact, I did. ","{12:00}{06:01}Aslına bakarsan, çıkardım. "
+ss_file.dat,26,2,{12:03}{06:04}Wonderful.{09:ffff}{08}{04}I wouldn’t want my special guests{03}on the island feeling unattended. ,{12:03}{06:04}Harika.{09:ffff}{08}{04}Adadaki özel misafirlerimin{03}ihmal edilmesini istemem. 
+ss_file.dat,26,3,{12:00}{06:01}Guess I’m supposed to thank you right? ,"{12:00}{06:01}Sana teşekkür etmem gerekiyor sanırım, öyle mi? "
+ss_file.dat,26,4,{12:03}{06:04}Ah... I have an idea.{09:ffff}{08}{04}Since you’re here why don’t{03}I introduce you to ”it”.{09:ffff}{08}{04}It should keep you busy. ,{12:03}{06:04}Ah... Bir fikrim var.{09:ffff}{08}{04}Burada olduğuna göre neden{03}seni ”o” şeyle tanıştırmıyorum.{09:ffff}{08}{04}Seni meşgul tutar. 
+ss_file.dat,26,5,{12:00}{06:01}Can’t remember the name?{03}A senior moment perhaps. ,{12:00}{06:01}Adını hatırlayamadın mı?{03}Belki yaşlılıktandır. 
+ss_file.dat,26,6,{12:03}{06:04}Enjoy the fun. ,{12:03}{06:04}İyi eğlenceler. 
+ss_file.dat,27,0,{12:03}{06:04}So it seems you killed Krauser too.{09:ffff}{08}{04}How should I return my appreciation? ,{12:03}{06:04}Demek Krauser’ı da öldürdün.{09:ffff}{08}{04}Minnetimi nasıl göstermeliyim? 
+ss_file.dat,27,1,{12:00}{06:01}Wha? What are you talking about?{09:ffff}{08}{04}I thought he was with you. ,{12:00}{06:01}Ne? Neden bahsediyorsun?{09:ffff}{08}{04}Onun senin tarafında olduğunu sanıyordum. 
+ss_file.dat,27,2,{12:03}{06:04}What are you talking about? ,{12:03}{06:04}Neden bahsediyorsun? 
+ss_file.dat,27,3,"{12:03}{06:04}Did you really think{03}I’d trust an American?{09:ffff}{08}{04}To tell you the truth,{03}I was contemplating how to get rid of him.{09:ffff}{08}{04}But thanks to you,{03}that’s no longer necessary. ",{12:03}{06:04}Bir Amerikalıya güveneceğimi{03}gerçekten mi sandın?{09:ffff}{08}{04}Doğrusu ondan nasıl kurtulacağımı{03}düşünüyordum.{09:ffff}{08}{04}Ama sayende{03}artık gerek kalmadı. 
+ss_file.dat,27,4,{12:00}{06:01}You were just using him right{03}from the start. ,{12:00}{06:01}Başından beri onu sadece{03}kullanıyordun. 
+ss_file.dat,27,5,{12:03}{06:04}I must hand it to you...{09:ffff}{08}{04}You’ve demonstrated quite{03}a bit of promise by killing Krauser. ,{12:03}{06:04}Hakkını vermeliyim...{09:ffff}{08}{04}Krauser’ı öldürerek büyük{03}bir potansiyele sahip olduğunu gösterdin. 
+ss_file.dat,27,6,"{12:03}{06:04}When your assimilation with {03}Las Plagas is complete,{09:ffff}{08}{04}I’ll have you serve as my guard. ","{12:03}{06:04}Las Plagas ile {03}bütünleşmen tamamlandığında,{09:ffff}{08}{04}seni muhafızım olarak görevlendireceğim. "
+ss_file.dat,27,7,{12:00}{06:01}Unfortunately I’m going to have to{03}decline your generous offer.{09:ffff}{08}{04}I have prior engagements. ,{12:00}{06:01}Ne yazık ki cömert teklifini{03}geri çevirmem gerek.{09:ffff}{08}{04}Başka planlarım var. 
+ss_file.dat,27,8,{12:03}{06:04}Enjoy your smart mouthing while you can. ,{12:03}{06:04}Şimdilik hazırcevaplılığının tadını çıkar. 
+ss_file.dat,28,0,{12:03}{06:04}I’m sorry Leon. ,{12:03}{06:04}Üzgünüm Leon. 
+ss_file.dat,28,1,{12:00}{06:01}Saddler you... ,{12:00}{06:01}Saddler sen... 
+ss_file.dat,28,2,{12:03}{06:04}It’s nothing to get all upset about.{09:ffff}{08}{04}Don’t tell me you’ve never swatted{03}a bothersome fly.{09:ffff}{08}{04}In essence it’s the same thing. ,{12:03}{06:04}Buna bu kadar üzülmen için bir şey yok.{09:ffff}{08}{04}Bana hiç baş belası bir sineği{03}ezmediğini söyleme.{09:ffff}{08}{04}Özünde aynı şey. 
+ss_file.dat,28,3,{12:00}{06:01}What did you say?!{09:ffff}{08}{04}Insects’ life doesn’t compare{03}to human lives! ,{12:00}{06:01}Ne dedin?!{09:ffff}{08}{04}Böceklerin hayatı insanlarınkiyle{03}karşılaştırılamaz! 
+ss_file.dat,28,4,"{12:03}{06:04}When you’ve acquired this power,{03}you too will understand. ","{12:03}{06:04}Bu gücü edindiğinde,{03}sen de anlayacaksın. "
+ss_file.dat,28,5,{12:00}{06:01}Guess it’s another good reason to{03}get the parasite out of my body. ,{12:00}{06:01}Sanırım paraziti vücudumdan{03}çıkarmak için iyi bir sebep daha. 
+ss_file.dat,28,6,{12:03}{06:04}I wish you luck. ,{12:03}{06:04}Sana şans diliyorum. 
+ss_file.dat,29,0,{12:00}{06:01}Hunnigan is that you? ,"{12:00}{06:01}Hunnigan, sen misin? "
+ss_file.dat,29,1,{12:01}{06:02}Finally... The line’s jack free. ,{12:01}{06:02}Sonunda... Hat tekrar güvenli. 
+ss_file.dat,29,2,"{12:00}{06:01}Hey Hunnigan, no glasses... ","{12:00}{06:01}Hey Hunnigan, gözlüklerin yok... "
+ss_file.dat,29,3,{12:01}{06:02}Forget the glasses.{03}What’s the status of the mission? ,{12:01}{06:02}Gözlükleri boş ver.{03}Görevin durumu nedir? 
+ss_file.dat,29,4,{12:00}{06:01}I’ve rescued the subject.{03}We’re returning home. ,{12:00}{06:01}Ashley’i kurtardım.{03}Eve dönüyoruz. 
+ss_file.dat,29,5,{12:01}{06:02}You did it Leon! ,{12:01}{06:02}Başardın Leon! 
+ss_file.dat,29,6,{12:00}{06:01}Thanks.{09:ffff}{08}{04}You know you’re kinda cute{03}without those glasses.{09:ffff}{08}{04}Gimme your number when I get back. ,"{12:00}{06:01}Sağ ol.{09:ffff}{08}{04}Biliyor musun, o gözlükler olmadan{03}oldukça tatlısın.{09:ffff}{08}{04}Döndüğümde numaranı ver. "
+ss_file.dat,29,7,{12:01}{06:02}May I remind you{03}that you’re still on duty? ,{12:01}{06:02}Sana hala görevde olduğunu{03}hatırlatabilir miyim? 
+ss_file.dat,29,8,{12:00}{06:01}Story of my life... ,{12:00}{06:01}Her zamanki gibi... 
+ss_file.dat,6,0,{12:01}{06:02}Leon. I hope you can hear me.{09:ffff}{08}{04}I’m Ingrid Hunnigan.{03}I’ll be your support on this mission. ,{12:01}{06:02}Leon. Beni duyabiliyor musun?{09:ffff}{08}{04}Ben Ingrid Hunnigan.{03}Bu görevde destek ekibin olacağım. 
+ss_file.dat,6,1,{12:00}{06:01}Loud and clear.{03}Somehow I thought you’d be a little older.{09:ffff}{08}{04}So the subject’s name’s{03}Ashley Graham right? ,"{12:00}{06:01}Sesin gayet net geliyor.{03}Daha yaşlı olacağını düşünmüştüm.{09:ffff}{08}{04}Kurtaracağım kişi{03}Ashley Graham, değil mi? "
+ss_file.dat,6,2,{12:01}{06:02}That’s right.{09:ffff}{08}{04}She’s the daughter of the President.{03}So try to behave yourself okay? ,"{12:01}{06:02}Aynen öyle.{09:ffff}{08}{04}Başkanın kızı.{03}O yüzden kendine hakim ol, tamam mı? "
+ss_file.dat,6,3,"{12:00}{06:01}Whoever this group is, they sure{03}picked the wrong girl to kidnap. ","{12:00}{06:01}Bu grup kim olursa olsun,{03}kaçırmak için yanlış kızı seçmişler. "
+ss_file.dat,6,4,{12:01}{06:02}I’ll try to find more information{03}on them on my end as well. ,{12:01}{06:02}Ben de kendi tarafımda onlar hakkında{03}daha fazla bilgi bulmaya çalışacağım. 
+ss_file.dat,6,5,{12:00}{06:01}Good. Talk to you later. Leon out.{03}(I should check out that File.) ,"{12:00}{06:01}Güzel. Sonra görüşürüz. Leon, kapatıyorum.{03}(Şu dosyaya bir bakmalıyım.) "
+ss_file.dat,7,0,{12:01}{06:02}Is everything okay? ,{12:01}{06:02}Her şey yolunda mı? 
+ss_file.dat,7,1,{12:00}{06:01}There was a hostile local.{09:ffff}{08}{04}I had no choice but to neutralize him.{09:ffff}{08}{04}There are still others surrounding{03}the area. ,{12:00}{06:01}Düşmanca davranan bir köylü vardı.{09:ffff}{08}{04}Onu etkisiz hale getirmekten başka{03}çarem yoktu.{09:ffff}{08}{04}Bölgenin etrafında hala başkaları var. 
+ss_file.dat,7,2,{12:01}{06:02}Get out of there and head toward{03}the village. {09:ffff}{08}{04}Take whatever measures necessary{03}to save the subject. ,{12:01}{06:02}Oradan çık ve köye doğru ilerle. {09:ffff}{08}{04}Hedefi kurtarmak için{03}ne gerekiyorsa yap. 
+ss_file.dat,7,3,{12:00}{06:01}Understood. ,{12:00}{06:01}Anlaşıldı. 
+ss_file.dat,8,0,"{12:00}{06:01}Hunnigan, I have some bad news.{03}I’ve confirmed the body of an officer.{09:ffff}{08}{04}Something’s happened to{03}the people here. ","{12:00}{06:01}Hunnigan, kötü haberlerim var.{03}Bir memurun cesedini doğruladım.{09:ffff}{08}{04}Buradaki insanlara{03}bir şey olmuş. "
+ss_file.dat,8,1,{12:01}{06:02}Leon you need to get out there.{09:ffff}{08}{04}Look for a tower.{03}Follow the trail near it. ,{12:01}{06:02}Leon oradan çıkmalısın.{09:ffff}{08}{04}Bir kule ara.{03}Yakınındaki patikayı takip et. 
+ss_file.dat,8,2,{12:00}{06:01}Got it. ,{12:00}{06:01}Anlaşıldı. 
+ss_file.dat,9,0,"{12:01}{06:02}Leon, anything new? ","{12:01}{06:02}Leon, yeni bir şey var mı? "
+ss_file.dat,9,1,"{12:00}{06:01}I won’t be able to get any information out of{03}these villagers here. They just won’t cooperate.{09:ffff}{08}{04}Given the situation, I think the local officers{03}that came with me are most likely dead. ","{12:00}{06:01}Buradaki köylülerden hiçbir bilgi alamayacağım.{03}İş birliği yapmıyorlar.{09:ffff}{08}{04}Durumu göz önüne alırsak, benimle gelen yerel{03}memurlar büyük ihtimalle öldü. "
+ss_file.dat,9,2,{12:01}{06:02}I want you to get out the village.{09:ffff}{08}{04}Look for a tower.{03}Follow the trail near it. ,{12:01}{06:02}Köyden çıkmanı istiyorum.{09:ffff}{08}{04}Bir kule ara.{03}Yakınındaki patikayı takip et. 
+ss_file.dat,9,3,{12:00}{06:01}Got it. ,{12:00}{06:01}Anlaşıldı. 

@@ -1,0 +1,211 @@
+{
+  "canonical_file": "english.loc",
+  "canonical_key_count": 899,
+  "row_count": 8990,
+  "csv_sha256": "3a5333442fc5e263a2502e3d7c8ce52fa7605efe0816d46792b34b334e4fe07c",
+  "tables": {
+    "english": {
+      "source_file": "english.loc",
+      "source_sha256": "903ce41c1f0c8aae7acafd66742e18f37e05cad4682644d98d7ea9113c00ea3e",
+      "locale_id": 2056551209,
+      "native_count": 899,
+      "native_order_same": true,
+      "role": "canonical_source",
+      "counts": {
+        "aligned": 899,
+        "markers": 702,
+        "marker_sequence_diff_vs_en": 0
+      },
+      "missing_keys": [],
+      "unaligned_extra_keys": [],
+      "empty_keys": []
+    },
+    "french": {
+      "source_file": "french.loc",
+      "source_sha256": "ad61466ac9d7d22609380f77f4955b64d0814e40e9bec7760557861cc000ae56",
+      "locale_id": 2839289909,
+      "native_count": 899,
+      "native_order_same": true,
+      "role": "localized_source",
+      "counts": {
+        "aligned": 897,
+        "markers": 648,
+        "marker_sequence_diff_vs_en": 275,
+        "aligned_empty": 2
+      },
+      "missing_keys": [],
+      "unaligned_extra_keys": [],
+      "empty_keys": [
+        "a17e904e",
+        "db5f7f24"
+      ]
+    },
+    "german": {
+      "source_file": "german.loc",
+      "source_sha256": "87e165ca2482b0df8a303733b56e1cab365b487aa79f376d3da76e5c28037f8e",
+      "locale_id": 2863474361,
+      "native_count": 899,
+      "native_order_same": true,
+      "role": "localized_source",
+      "counts": {
+        "aligned": 897,
+        "markers": 947,
+        "marker_sequence_diff_vs_en": 249,
+        "aligned_empty": 2
+      },
+      "missing_keys": [],
+      "unaligned_extra_keys": [],
+      "empty_keys": [
+        "a17e904e",
+        "db5f7f24"
+      ]
+    },
+    "id": {
+      "source_file": "id.loc",
+      "source_sha256": "2698b4a1ab6323cac1628d7a0531231a5edc5dd56fd223af4a1a6a37ce233ab1",
+      "locale_id": 2476,
+      "native_count": 899,
+      "native_order_same": true,
+      "role": "native_identifier",
+      "counts": {
+        "aligned": 899,
+        "markers": 0
+      },
+      "missing_keys": [],
+      "unaligned_extra_keys": [],
+      "empty_keys": []
+    },
+    "italian": {
+      "source_file": "italian.loc",
+      "source_sha256": "775ecba0e65ee6eb060decc4b8ef065293d7e52b90a0dab4a6d4b7d822a5ae72",
+      "locale_id": 3155152033,
+      "native_count": 899,
+      "native_order_same": true,
+      "role": "localized_source",
+      "counts": {
+        "aligned": 897,
+        "markers": 882,
+        "marker_sequence_diff_vs_en": 277,
+        "aligned_empty": 2
+      },
+      "missing_keys": [],
+      "unaligned_extra_keys": [],
+      "empty_keys": [
+        "a17e904e",
+        "db5f7f24"
+      ]
+    },
+    "longest": {
+      "source_file": "longest.loc",
+      "source_sha256": "e6344b8bbb77bfe04ff5ab0e16e78ec22b948f820b4632ae3e1a9e7dfecbbfd5",
+      "locale_id": 2554145211,
+      "native_count": 899,
+      "native_order_same": true,
+      "role": "diagnostic_longest",
+      "counts": {
+        "aligned": 899,
+        "markers": 727
+      },
+      "missing_keys": [],
+      "unaligned_extra_keys": [],
+      "empty_keys": []
+    },
+    "nafrench": {
+      "source_file": "nafrench.loc",
+      "source_sha256": "b1872b31df6f3298a9d574361b373517705fecfb3e04e426a2176b356fd47bb3",
+      "locale_id": 819227076,
+      "native_count": 899,
+      "native_order_same": true,
+      "role": "localized_source",
+      "counts": {
+        "aligned": 896,
+        "markers": 276,
+        "marker_sequence_diff_vs_en": 332,
+        "aligned_empty": 3
+      },
+      "missing_keys": [],
+      "unaligned_extra_keys": [],
+      "empty_keys": [
+        "092eb303",
+        "a17e904e",
+        "db5f7f24"
+      ]
+    },
+    "naspanish": {
+      "source_file": "naspanish.loc",
+      "source_sha256": "357f38e9106f9f9f3ba21400443c3e7b0fdbbc8ede811649a60785e2678dca6c",
+      "locale_id": 790896676,
+      "native_count": 899,
+      "native_order_same": true,
+      "role": "localized_source",
+      "counts": {
+        "aligned": 896,
+        "markers": 292,
+        "marker_sequence_diff_vs_en": 341,
+        "aligned_empty": 3
+      },
+      "missing_keys": [],
+      "unaligned_extra_keys": [],
+      "empty_keys": [
+        "092eb303",
+        "a17e904e",
+        "db5f7f24"
+      ]
+    },
+    "spanish": {
+      "source_file": "spanish.loc",
+      "source_sha256": "5ddf099f2b1710bfc94509e391bfae5a0362c1ca3932aed28c6b2b49a448390d",
+      "locale_id": 3028460725,
+      "native_count": 899,
+      "native_order_same": true,
+      "role": "localized_source",
+      "counts": {
+        "aligned": 897,
+        "markers": 518,
+        "marker_sequence_diff_vs_en": 288,
+        "aligned_empty": 2
+      },
+      "missing_keys": [],
+      "unaligned_extra_keys": [],
+      "empty_keys": [
+        "a17e904e",
+        "db5f7f24"
+      ]
+    },
+    "ukenglish": {
+      "source_file": "ukenglish.loc",
+      "source_sha256": "878a53f32726d2bd4597f1d24b590700d077b41dfd2f9a93609b7265f4f83078",
+      "locale_id": 1596939881,
+      "native_count": 899,
+      "native_order_same": true,
+      "role": "localized_source",
+      "counts": {
+        "aligned": 882,
+        "markers": 692,
+        "marker_sequence_diff_vs_en": 119,
+        "aligned_empty": 17
+      },
+      "missing_keys": [],
+      "unaligned_extra_keys": [],
+      "empty_keys": [
+        "090b76d8",
+        "090b76d9",
+        "090b76da",
+        "092eb303",
+        "0fe5056e",
+        "15808617",
+        "3ef2a164",
+        "78f7aaf2",
+        "7ceb8431",
+        "7ceb8432",
+        "8c401f45",
+        "a17e904e",
+        "c40b2189",
+        "cce31662",
+        "db5f7f24",
+        "e547ec1e",
+        "f02cd04f"
+      ]
+    }
+  }
+}

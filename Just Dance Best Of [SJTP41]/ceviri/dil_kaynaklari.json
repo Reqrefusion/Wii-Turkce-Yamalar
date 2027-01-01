@@ -1,0 +1,567 @@
+{
+  "game": "SJTP41",
+  "format": "ABE BF/LZO, LyN 28-byte keyed rows UTF16LE NUL",
+  "identity": "native section + unique 32-bit tag; 7 locale banks have identical key sets; two auxiliary tables kept separate",
+  "missing": [
+    "NL",
+    "JP"
+  ],
+  "archive": {
+    "fst": "/JD3BESTOF.bf",
+    "sha256": "e6af616ffca9122bff5bfeeb1844d808e708b718d3884d6ebb54b5060d2c4606",
+    "bytes": 69853688
+  },
+  "members": {
+    "17300219": {
+      "locale": "FR",
+      "kind": "source_locale",
+      "sha256": "575f0578c7185e63dd5d9a387f20c0e50a82c94818fc8895631bb62ebfb048f9",
+      "bytes": 216618,
+      "archive_offset": 8462568,
+      "archive_size": 69941,
+      "sections": [
+        {
+          "section": 0,
+          "header_hex": "264e030081c53109240b0000680c00000400000029000000",
+          "records": 41,
+          "pool_units": 844,
+          "pool_offset": 1176
+        },
+        {
+          "section": 1,
+          "header_hex": "63993109c82400008c2900000400000099000000",
+          "records": 153,
+          "pool_units": 2558,
+          "pool_offset": 7172
+        },
+        {
+          "section": 2,
+          "header_hex": "e501808c22210000a62500000400000091000000",
+          "records": 145,
+          "pool_units": 2203,
+          "pool_offset": 16372
+        },
+        {
+          "section": 3,
+          "header_hex": "81c5310900000000999b3109f08c0000949900000400000095010000",
+          "records": 405,
+          "pool_units": 12362,
+          "pool_offset": 32150
+        },
+        {
+          "section": 4,
+          "header_hex": "1a0380c46a820000b6860000040000008a000000",
+          "records": 138,
+          "pool_units": 14753,
+          "pool_offset": 60762
+        },
+        {
+          "section": 5,
+          "header_hex": "980980fb344a00003851000004000000e1000000",
+          "records": 225,
+          "pool_units": 6340,
+          "pool_offset": 96592
+        },
+        {
+          "section": 6,
+          "header_hex": "1e0a80fba02200003c2500000400000054000000",
+          "records": 84,
+          "pool_units": 3248,
+          "pool_offset": 111648
+        },
+        {
+          "section": 7,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "records": 36,
+          "pool_units": 72,
+          "pool_offset": 119176
+        },
+        {
+          "section": 8,
+          "header_hex": "fba480fb0a7c010086ba010004000000d0070000",
+          "records": 2000,
+          "pool_units": 20637,
+          "pool_offset": 175344
+        }
+      ]
+    },
+    "1730021a": {
+      "locale": "EN",
+      "kind": "source_locale",
+      "sha256": "167724390a1e17414e801fbdf80d151e983098257100d0a94997435c922694a9",
+      "bytes": 205252,
+      "archive_offset": 8532544,
+      "archive_size": 66956,
+      "sections": [
+        {
+          "section": 0,
+          "header_hex": "c021030082c531091a0a00005e0b00000400000029000000",
+          "records": 41,
+          "pool_units": 711,
+          "pool_offset": 1176
+        },
+        {
+          "section": 1,
+          "header_hex": "63993109c82400008c2900000400000099000000",
+          "records": 153,
+          "pool_units": 2558,
+          "pool_offset": 6906
+        },
+        {
+          "section": 2,
+          "header_hex": "e501808c22210000a62500000400000091000000",
+          "records": 145,
+          "pool_units": 2203,
+          "pool_offset": 16106
+        },
+        {
+          "section": 3,
+          "header_hex": "82c53109000000009a9b3109f47c0000988900000400000095010000",
+          "records": 405,
+          "pool_units": 10316,
+          "pool_offset": 31884
+        },
+        {
+          "section": 4,
+          "header_hex": "1b0380c40870000054740000040000008a000000",
+          "records": 138,
+          "pool_units": 12400,
+          "pool_offset": 56404
+        },
+        {
+          "section": 5,
+          "header_hex": "990980fbce430000d24a000004000000e1000000",
+          "records": 225,
+          "pool_units": 5521,
+          "pool_offset": 87528
+        },
+        {
+          "section": 6,
+          "header_hex": "1f0a80fb08200000a42200000400000054000000",
+          "records": 84,
+          "pool_units": 2916,
+          "pool_offset": 100946
+        },
+        {
+          "section": 7,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "records": 36,
+          "pool_units": 72,
+          "pool_offset": 107810
+        },
+        {
+          "section": 8,
+          "header_hex": "fba480fb0a7c010086ba010004000000d0070000",
+          "records": 2000,
+          "pool_units": 20637,
+          "pool_offset": 163978
+        }
+      ]
+    },
+    "1730021b": {
+      "locale": "EN_VARIANT_1B",
+      "kind": "source_locale",
+      "sha256": "59de1805b8b4b7553b4afce562ffcdc130bd0d4a09a9325f6453d6ff2e636fd1",
+      "bytes": 204234,
+      "archive_offset": 8599532,
+      "archive_size": 66216,
+      "sections": [
+        {
+          "section": 0,
+          "header_hex": "c61d0300f30080491a0a00005e0b00000400000029000000",
+          "records": 41,
+          "pool_units": 711,
+          "pool_offset": 1176
+        },
+        {
+          "section": 1,
+          "header_hex": "63993109c82400008c2900000400000099000000",
+          "records": 153,
+          "pool_units": 2558,
+          "pool_offset": 6906
+        },
+        {
+          "section": 2,
+          "header_hex": "e501808c22210000a62500000400000091000000",
+          "records": 145,
+          "pool_units": 2203,
+          "pool_offset": 16106
+        },
+        {
+          "section": 3,
+          "header_hex": "f3008049000000000f0080fbfa7800009e8500000400000095010000",
+          "records": 405,
+          "pool_units": 9807,
+          "pool_offset": 31884
+        },
+        {
+          "section": 4,
+          "header_hex": "230380c40870000054740000040000008a000000",
+          "records": 138,
+          "pool_units": 12400,
+          "pool_offset": 55386
+        },
+        {
+          "section": 5,
+          "header_hex": "9c0980fbce430000d24a000004000000e1000000",
+          "records": 225,
+          "pool_units": 5521,
+          "pool_offset": 86510
+        },
+        {
+          "section": 6,
+          "header_hex": "220a80fb08200000a42200000400000054000000",
+          "records": 84,
+          "pool_units": 2916,
+          "pool_offset": 99928
+        },
+        {
+          "section": 7,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "records": 36,
+          "pool_units": 72,
+          "pool_offset": 106792
+        },
+        {
+          "section": 8,
+          "header_hex": "fba480fb0a7c010086ba010004000000d0070000",
+          "records": 2000,
+          "pool_units": 20637,
+          "pool_offset": 162960
+        }
+      ]
+    },
+    "1730021c": {
+      "locale": "DE",
+      "kind": "source_locale",
+      "sha256": "8adbdc5d4f9da84bb016355ba3cbab809db58e8ef2d37e2311a7ee02aac7e702",
+      "bytes": 215372,
+      "archive_offset": 8665780,
+      "archive_size": 69582,
+      "sections": [
+        {
+          "section": 0,
+          "header_hex": "4849030083c53109e0080000240a00000400000029000000",
+          "records": 41,
+          "pool_units": 554,
+          "pool_offset": 1176
+        },
+        {
+          "section": 1,
+          "header_hex": "63993109c82400008c2900000400000099000000",
+          "records": 153,
+          "pool_units": 2558,
+          "pool_offset": 6592
+        },
+        {
+          "section": 2,
+          "header_hex": "e501808c22210000a62500000400000091000000",
+          "records": 145,
+          "pool_units": 2203,
+          "pool_offset": 15792
+        },
+        {
+          "section": 3,
+          "header_hex": "83c53109000000009b9b3109bc800000608d00000400000095010000",
+          "records": 405,
+          "pool_units": 10800,
+          "pool_offset": 31570
+        },
+        {
+          "section": 4,
+          "header_hex": "1c0380c48e8a0000da8e0000040000008a000000",
+          "records": 138,
+          "pool_units": 15795,
+          "pool_offset": 57058
+        },
+        {
+          "section": 5,
+          "header_hex": "9a0980fbb84a0000bc51000004000000e1000000",
+          "records": 225,
+          "pool_units": 6406,
+          "pool_offset": 94972
+        },
+        {
+          "section": 6,
+          "header_hex": "200a80fb922300002e2600000400000054000000",
+          "records": 84,
+          "pool_units": 3369,
+          "pool_offset": 110160
+        },
+        {
+          "section": 7,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "records": 36,
+          "pool_units": 72,
+          "pool_offset": 117930
+        },
+        {
+          "section": 8,
+          "header_hex": "fba480fb0a7c010086ba010004000000d0070000",
+          "records": 2000,
+          "pool_units": 20637,
+          "pool_offset": 174098
+        }
+      ]
+    },
+    "1730021d": {
+      "locale": "IT",
+      "kind": "source_locale",
+      "sha256": "1dc1216a789ba3c379a138807dc37eaa5d4d5b93214a5134530bf60775e1e873",
+      "bytes": 212158,
+      "archive_offset": 8735396,
+      "archive_size": 68582,
+      "sections": [
+        {
+          "section": 0,
+          "header_hex": "ba3c0300f400804914090000580a00000400000029000000",
+          "records": 41,
+          "pool_units": 580,
+          "pool_offset": 1176
+        },
+        {
+          "section": 1,
+          "header_hex": "63993109c82400008c2900000400000099000000",
+          "records": 153,
+          "pool_units": 2558,
+          "pool_offset": 6644
+        },
+        {
+          "section": 2,
+          "header_hex": "e501808c22210000a62500000400000091000000",
+          "records": 145,
+          "pool_units": 2203,
+          "pool_offset": 15844
+        },
+        {
+          "section": 3,
+          "header_hex": "f400804900000000100080fb24810000c88d00000400000095010000",
+          "records": 405,
+          "pool_units": 10852,
+          "pool_offset": 31622
+        },
+        {
+          "section": 4,
+          "header_hex": "220380c4847e0000d0820000040000008a000000",
+          "records": 138,
+          "pool_units": 14254,
+          "pool_offset": 57214
+        },
+        {
+          "section": 5,
+          "header_hex": "9d0980fb52480000564f000004000000e1000000",
+          "records": 225,
+          "pool_units": 6099,
+          "pool_offset": 92046
+        },
+        {
+          "section": 6,
+          "header_hex": "230a80fbd8240000742700000400000054000000",
+          "records": 84,
+          "pool_units": 3532,
+          "pool_offset": 106620
+        },
+        {
+          "section": 7,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "records": 36,
+          "pool_units": 72,
+          "pool_offset": 114716
+        },
+        {
+          "section": 8,
+          "header_hex": "fba480fb0a7c010086ba010004000000d0070000",
+          "records": 2000,
+          "pool_units": 20637,
+          "pool_offset": 170884
+        }
+      ]
+    },
+    "1730021e": {
+      "locale": "ES",
+      "kind": "source_locale",
+      "sha256": "a714b56fdebae0ad661ad96ed83a0327290f5e38da309f51447089d371d0a329",
+      "bytes": 209804,
+      "archive_offset": 8804012,
+      "archive_size": 67549,
+      "sections": [
+        {
+          "section": 0,
+          "header_hex": "88330300f5008049e2080000260a00000400000029000000",
+          "records": 41,
+          "pool_units": 555,
+          "pool_offset": 1176
+        },
+        {
+          "section": 1,
+          "header_hex": "63993109c82400008c2900000400000099000000",
+          "records": 153,
+          "pool_units": 2558,
+          "pool_offset": 6594
+        },
+        {
+          "section": 2,
+          "header_hex": "e501808c22210000a62500000400000091000000",
+          "records": 145,
+          "pool_units": 2203,
+          "pool_offset": 15794
+        },
+        {
+          "section": 3,
+          "header_hex": "f500804900000000110080fbe87a00008c8700000400000095010000",
+          "records": 405,
+          "pool_units": 10054,
+          "pool_offset": 31572
+        },
+        {
+          "section": 4,
+          "header_hex": "210380c4947f0000e0830000040000008a000000",
+          "records": 138,
+          "pool_units": 14390,
+          "pool_offset": 55568
+        },
+        {
+          "section": 5,
+          "header_hex": "9e0980fb32460000364d000004000000e1000000",
+          "records": 225,
+          "pool_units": 5827,
+          "pool_offset": 90672
+        },
+        {
+          "section": 6,
+          "header_hex": "240a80fb24230000c02500000400000054000000",
+          "records": 84,
+          "pool_units": 3314,
+          "pool_offset": 104702
+        },
+        {
+          "section": 7,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "records": 36,
+          "pool_units": 72,
+          "pool_offset": 112362
+        },
+        {
+          "section": 8,
+          "header_hex": "fba480fb0a7c010086ba010004000000d0070000",
+          "records": 2000,
+          "pool_units": 20637,
+          "pool_offset": 168530
+        }
+      ]
+    },
+    "1730021f": {
+      "locale": "EN_VARIANT_1F",
+      "kind": "source_locale",
+      "sha256": "820e846274125de07c5e1e093ea9d18f85ebd52bb8a3375ef05a53189f6b1b33",
+      "bytes": 206208,
+      "archive_offset": 8871596,
+      "archive_size": 67109,
+      "sections": [
+        {
+          "section": 0,
+          "header_hex": "7c250300f60080491a0a00005e0b00000400000029000000",
+          "records": 41,
+          "pool_units": 711,
+          "pool_offset": 1176
+        },
+        {
+          "section": 1,
+          "header_hex": "63993109c82400008c2900000400000099000000",
+          "records": 153,
+          "pool_units": 2558,
+          "pool_offset": 6906
+        },
+        {
+          "section": 2,
+          "header_hex": "e501808c22210000a62500000400000091000000",
+          "records": 145,
+          "pool_units": 2203,
+          "pool_offset": 16106
+        },
+        {
+          "section": 3,
+          "header_hex": "f600804900000000120080fbb0800000548d00000400000095010000",
+          "records": 405,
+          "pool_units": 10794,
+          "pool_offset": 31884
+        },
+        {
+          "section": 4,
+          "header_hex": "1f0080fb0870000054740000040000008a000000",
+          "records": 138,
+          "pool_units": 12400,
+          "pool_offset": 57360
+        },
+        {
+          "section": 5,
+          "header_hex": "9f0980fbce430000d24a000004000000e1000000",
+          "records": 225,
+          "pool_units": 5521,
+          "pool_offset": 88484
+        },
+        {
+          "section": 6,
+          "header_hex": "250a80fb08200000a42200000400000054000000",
+          "records": 84,
+          "pool_units": 2916,
+          "pool_offset": 101902
+        },
+        {
+          "section": 7,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "records": 36,
+          "pool_units": 72,
+          "pool_offset": 108766
+        },
+        {
+          "section": 8,
+          "header_hex": "fba480fb0a7c010086ba010004000000d0070000",
+          "records": 2000,
+          "pool_units": 20637,
+          "pool_offset": 164934
+        }
+      ]
+    },
+    "17300220": {
+      "locale": "AUX_20",
+      "kind": "auxiliary_reference",
+      "sha256": "91304a70e8f88d6efec8ecbd8ceba1c7ae98c2845fe98cf7616e8fe835214e99",
+      "bytes": 5938,
+      "archive_offset": 8938740,
+      "archive_size": 1258,
+      "sections": [
+        {
+          "section": 0,
+          "header_hex": "2e1700002b0b80fb26170000721b0000040000008a000000",
+          "records": 138,
+          "pool_units": 1023,
+          "pool_offset": 3892
+        }
+      ]
+    },
+    "17300221": {
+      "locale": "AUX_21",
+      "kind": "auxiliary_reference",
+      "sha256": "1ede55205456a355045f71e3ba92d05ea47e67617dfcb58dfa4fb517d1a0d12e",
+      "bytes": 4602,
+      "archive_offset": 8940032,
+      "archive_size": 1296,
+      "sections": [
+        {
+          "section": 0,
+          "header_hex": "f61100002c0b80fbee1100003a160000040000008a000000",
+          "records": 138,
+          "pool_units": 355,
+          "pool_offset": 3892
+        }
+      ]
+    }
+  },
+  "counts": {
+    "native_keys": 3227,
+    "physical_source": 22589,
+    "physical_auxiliary": 276,
+    "canonical_variant_overrides": 37
+  }
+}

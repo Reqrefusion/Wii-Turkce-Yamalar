@@ -1,0 +1,1114 @@
+{
+  "version": 1,
+  "format": "GX RGBA8 split-plane; PNG RGBA keeps zero-alpha RGB",
+  "source_mix_sha256": "90bfaf91c9cd91177032a6c6922c4c2d753e9f03f5e9597ad2bcc69b153535a4",
+  "baseline_mix_sha256": "6afe31a5ed28c15159fee87914bbf55f65d1a4a4ef3a71c478e355a1600506a0",
+  "faces": {
+    "32": {
+      "metric_id": 32,
+      "atlas_id": 34,
+      "source_metric_sha256": "26c0f95a9219e78bcba7b04f97fc1c2ba6de3e887ad40a1c87f64cfa5f17a23e",
+      "source_texture_sha256": "cc20ea8dfa50cf0ded73fe0406ce9ca4a4eff0acfc64e99b1e3610cc8d1f7484",
+      "baseline_metric_sha256": "49450f85617ccdfb73b22c901d908737b21111d7c41ed6131a2d2c36e32c70e3",
+      "baseline_texture_sha256": "f2d834f81276502fd6ea8d09b4f596009da2ede20afe4b2ac08d7212f32ecc20",
+      "texture_size": [
+        256,
+        256
+      ],
+      "glyphs": [
+        {
+          "char": "ğ",
+          "donor": "g",
+          "source_roi": [
+            161,
+            40,
+            171,
+            60
+          ],
+          "target_roi": [
+            148,
+            140,
+            158,
+            160
+          ],
+          "size": [
+            10,
+            20
+          ],
+          "source_crop_sha256": "136038dc5f89a49e2fd6839903260624f094cf16efc4bb6f3d512a09e5152abf",
+          "source_blank_roi_sha256": "67042dfda5683aead81b6055d19c4dba238341f9dd82f49c0e7cc0c19c5f10d1",
+          "baseline_crop_sha256": "122d5d33e5b2f8e80588470f8cc2d34d086eb0171e5dedd0f4889bf9663b4d27",
+          "mask": "32/011f.png"
+        },
+        {
+          "char": "Ğ",
+          "donor": "G",
+          "source_roi": [
+            89,
+            20,
+            101,
+            40
+          ],
+          "target_roi": [
+            158,
+            140,
+            170,
+            160
+          ],
+          "size": [
+            12,
+            20
+          ],
+          "source_crop_sha256": "552d5958b4e03cf4b3cb173539303b94689a5c4da0ac92824b11c9353bfa36e3",
+          "source_blank_roi_sha256": "3dc463a76fc170607c07b104c3cb531362ce7d6e10c1a34e0c0f370aeae08ce8",
+          "baseline_crop_sha256": "150044789ef4b5af1d36201b86a95fc71871ca725d0c0f250bb1c75e7d58b42c",
+          "mask": "32/011e.png"
+        },
+        {
+          "char": "ı",
+          "donor": "i",
+          "source_roi": [
+            180,
+            40,
+            184,
+            60
+          ],
+          "target_roi": [
+            252,
+            20,
+            256,
+            40
+          ],
+          "size": [
+            4,
+            20
+          ],
+          "source_crop_sha256": "97d91f540d08e3936b44c8c837917c06a0d99b2f65f979fe605511a6aad2c765",
+          "source_blank_roi_sha256": "7b6436b0c98f62380866d9432c2af0ee08ce16a171bda6951aecd95ee1307d61",
+          "baseline_crop_sha256": "bfbb418d4f283b977674c86f97ce6d28a570cac9d88e62b6ac6cafc763ca88af",
+          "mask": "32/0131.png"
+        },
+        {
+          "char": "İ",
+          "donor": "I",
+          "source_roi": [
+            112,
+            20,
+            117,
+            40
+          ],
+          "target_roi": [
+            249,
+            60,
+            254,
+            80
+          ],
+          "size": [
+            5,
+            20
+          ],
+          "source_crop_sha256": "92bf393a78598def26e1018c376e5f6389faa7fa9188b3ce7b355073ae14b155",
+          "source_blank_roi_sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5",
+          "baseline_crop_sha256": "20cb8f9badd42fb0f890f1f428aad22fa104d9ae5cb14286c32aa75b3ea4a931",
+          "mask": "32/0130.png"
+        },
+        {
+          "char": "ş",
+          "donor": "s",
+          "source_roi": [
+            7,
+            60,
+            16,
+            80
+          ],
+          "target_roi": [
+            170,
+            140,
+            179,
+            160
+          ],
+          "size": [
+            9,
+            20
+          ],
+          "source_crop_sha256": "965c36db5c4709ee2d99b1ca4fb7209b82db10a433cf0a23aa1dabb6b972b593",
+          "source_blank_roi_sha256": "fe2f74a1e0b16a66452888eb4d734bc455cf1304481bb495d59afa8cf9cae93b",
+          "baseline_crop_sha256": "6d788ec2c9ac5b7d2223696b7e7a50d9b8ee4f407c204d46b5e906e94b26288f",
+          "mask": "32/015f.png"
+        },
+        {
+          "char": "Ş",
+          "donor": "S",
+          "source_roi": [
+            218,
+            20,
+            230,
+            40
+          ],
+          "target_roi": [
+            179,
+            140,
+            191,
+            160
+          ],
+          "size": [
+            12,
+            20
+          ],
+          "source_crop_sha256": "8e4c3d61d4425a1f66613134051badd804a9e18c6d9f2a90b0c1dcc08f4aa081",
+          "source_blank_roi_sha256": "3dc463a76fc170607c07b104c3cb531362ce7d6e10c1a34e0c0f370aeae08ce8",
+          "baseline_crop_sha256": "e4e7efedfcd192f2466bdf1ba3bf640d8be399e96457b5fec8a6533f96bc9e20",
+          "mask": "32/015e.png"
+        }
+      ]
+    },
+    "38": {
+      "metric_id": 38,
+      "atlas_id": 40,
+      "source_metric_sha256": "9412d6c1e0e3c52bbb1bec5086155797439a63aa857f679e849bcb80f1e313ae",
+      "source_texture_sha256": "b9efaab26f8cc665203d2cc7fb0bc66756303a81ab52a1f9c8e3bfc13e578ca1",
+      "baseline_metric_sha256": "2c557e4152a7d50d468648e4cfdbae1c66b230e24ce6553b8daf9e0e710e1689",
+      "baseline_texture_sha256": "5653477e2750b6fe8023fd636ea75b76f13fe4f4e6da14808d82398f6b3ccbad",
+      "texture_size": [
+        256,
+        256
+      ],
+      "glyphs": [
+        {
+          "char": "ğ",
+          "donor": "g",
+          "source_roi": [
+            202,
+            40,
+            212,
+            60
+          ],
+          "target_roi": [
+            245,
+            40,
+            255,
+            60
+          ],
+          "size": [
+            10,
+            20
+          ],
+          "source_crop_sha256": "abfd23c8e64e2450a37e8bb8ac57bd047d5474bd249bf55ea3572ed8d2e379ca",
+          "source_blank_roi_sha256": "67042dfda5683aead81b6055d19c4dba238341f9dd82f49c0e7cc0c19c5f10d1",
+          "baseline_crop_sha256": "ac42b56fc40c4b6e7b9d027fccb12af7d75ebea4ef854fb65259eb117cb2cdc4",
+          "mask": "38/011f.png"
+        },
+        {
+          "char": "Ğ",
+          "donor": "G",
+          "source_roi": [
+            113,
+            20,
+            126,
+            40
+          ],
+          "target_roi": [
+            193,
+            140,
+            206,
+            160
+          ],
+          "size": [
+            13,
+            20
+          ],
+          "source_crop_sha256": "0ce653cb5cbf9502c7baebcfd007005d5b6f34b5c2b94476d83255335b897ab9",
+          "source_blank_roi_sha256": "256fb9c4796b15a7ec4b0d5319e9e493ca4cffda658310420bdfd31e1c59da79",
+          "baseline_crop_sha256": "b3e88e24a6515c3dc3ebcf550cfd2434f7a538e57543677a41186ef9654efadd",
+          "mask": "38/011e.png"
+        },
+        {
+          "char": "ı",
+          "donor": "i",
+          "source_roi": [
+            221,
+            40,
+            225,
+            60
+          ],
+          "target_roi": [
+            250,
+            20,
+            254,
+            40
+          ],
+          "size": [
+            4,
+            20
+          ],
+          "source_crop_sha256": "4a178820d5e3cb5658b05e947e963db0dabb56b83840c2df7fccc601752b509d",
+          "source_blank_roi_sha256": "7b6436b0c98f62380866d9432c2af0ee08ce16a171bda6951aecd95ee1307d61",
+          "baseline_crop_sha256": "14d20bbb8572c16138fffb410282e5d3495d7935267d657a53b02956b3a6a34d",
+          "mask": "38/0131.png"
+        },
+        {
+          "char": "İ",
+          "donor": "I",
+          "source_roi": [
+            138,
+            20,
+            142,
+            40
+          ],
+          "target_roi": [
+            248,
+            80,
+            252,
+            100
+          ],
+          "size": [
+            4,
+            20
+          ],
+          "source_crop_sha256": "4e5fcc5ccd972f9de52923d90d50a23d06c40c9a046ed9069f85d7239f8511e2",
+          "source_blank_roi_sha256": "7b6436b0c98f62380866d9432c2af0ee08ce16a171bda6951aecd95ee1307d61",
+          "baseline_crop_sha256": "5d6ecac5dc565ca9b257f13d9fcfcaf6cbc59f9875c85853a3949b98a5a9b194",
+          "mask": "38/0130.png"
+        },
+        {
+          "char": "ş",
+          "donor": "s",
+          "source_roi": [
+            63,
+            60,
+            73,
+            80
+          ],
+          "target_roi": [
+            206,
+            140,
+            216,
+            160
+          ],
+          "size": [
+            10,
+            20
+          ],
+          "source_crop_sha256": "5ae744760cf914f4457065e4ba1b9ed383d7fd5947abde3a89489f3e6ee8fc15",
+          "source_blank_roi_sha256": "67042dfda5683aead81b6055d19c4dba238341f9dd82f49c0e7cc0c19c5f10d1",
+          "baseline_crop_sha256": "eefad2ae7722b018ccf9e97129db3b539833534c0daf0d6c5da412f05ccada58",
+          "mask": "38/015f.png"
+        },
+        {
+          "char": "Ş",
+          "donor": "S",
+          "source_roi": [
+            0,
+            40,
+            11,
+            60
+          ],
+          "target_roi": [
+            216,
+            140,
+            227,
+            160
+          ],
+          "size": [
+            11,
+            20
+          ],
+          "source_crop_sha256": "1c9674c3bdd503b9f832c538e1d89b96dde69b3624004371f8fd976e2b2ec6a6",
+          "source_blank_roi_sha256": "c23a5cc2d7277749c47ddcad301aa92fcbbaeab54e552813333c1306c5cf2425",
+          "baseline_crop_sha256": "a0e869934b30116e94c0e80e6da4117fad63b413d5ccff7c3d3e5cb690ef8650",
+          "mask": "38/015e.png"
+        }
+      ]
+    },
+    "44": {
+      "metric_id": 44,
+      "atlas_id": 46,
+      "source_metric_sha256": "c84d27e0730d7a0c8bc15c2fe7549cb05780d8248cba0117b29af408f4e8e1de",
+      "source_texture_sha256": "507cda7a33b187d0224c75d20c504bdd243938a90a1dbeac4ee0c2628a74261d",
+      "baseline_metric_sha256": "86ee7deb640f0607c95ff38b4c6b1ca13932bfcfce67f69fbeb9b928e976a7d2",
+      "baseline_texture_sha256": "4b62203bd9f2793e49849de1c93997be5bc3a0e8bbf32b85d0d5067d371c56fa",
+      "texture_size": [
+        256,
+        256
+      ],
+      "glyphs": [
+        {
+          "char": "ğ",
+          "donor": "g",
+          "source_roi": [
+            200,
+            42,
+            210,
+            63
+          ],
+          "target_roi": [
+            244,
+            84,
+            254,
+            105
+          ],
+          "size": [
+            10,
+            21
+          ],
+          "source_crop_sha256": "8d0eac88e194a2ccb34ce821cd159798a22c047861b0c1c33c19c775d03fb6b8",
+          "source_blank_roi_sha256": "16d0edc8b7ad7705b23a14058f366ff1c0dfa16a0ad14f741924c308754cf8d1",
+          "baseline_crop_sha256": "47c02f1073e2fd34e7a5605415f24215c37809e2fd7a2bebb8feccaed2958239",
+          "mask": "44/011f.png"
+        },
+        {
+          "char": "Ğ",
+          "donor": "G",
+          "source_roi": [
+            113,
+            21,
+            126,
+            42
+          ],
+          "target_roi": [
+            178,
+            147,
+            191,
+            168
+          ],
+          "size": [
+            13,
+            21
+          ],
+          "source_crop_sha256": "4d526e7165ba75f710bf973d1cf8fedb8850e9414a9a8e8bc24351a9c38b58d0",
+          "source_blank_roi_sha256": "f7ec4d08c90f5b50f1f30152df1641a2e411b8714623dee9004a813246261d0f",
+          "baseline_crop_sha256": "361809b53163e5770569513f805f125b7ddb17424594c69701031878404f1f16",
+          "mask": "44/011e.png"
+        },
+        {
+          "char": "ı",
+          "donor": "i",
+          "source_roi": [
+            220,
+            42,
+            224,
+            63
+          ],
+          "target_roi": [
+            248,
+            21,
+            252,
+            42
+          ],
+          "size": [
+            4,
+            21
+          ],
+          "source_crop_sha256": "a4ff9f7ef254bc9bf93447f74902de5918bfb44ed898e88cd622c4d8b95dd7d4",
+          "source_blank_roi_sha256": "52a3e0804d93dc525ec3c67ef8ac5b01756ecf0513e36f3c19435e4c82cb5d29",
+          "baseline_crop_sha256": "e9a663d3ad42a1a5c44a31607e7d7def1fb69507f71cf70f405e42884e5e5a62",
+          "mask": "44/0131.png"
+        },
+        {
+          "char": "İ",
+          "donor": "I",
+          "source_roi": [
+            137,
+            21,
+            141,
+            42
+          ],
+          "target_roi": [
+            252,
+            21,
+            256,
+            42
+          ],
+          "size": [
+            4,
+            21
+          ],
+          "source_crop_sha256": "25b5bad08191f3a17eb119e00b75f5e3908b2e2327ff27744c60def79f25f1e1",
+          "source_blank_roi_sha256": "52a3e0804d93dc525ec3c67ef8ac5b01756ecf0513e36f3c19435e4c82cb5d29",
+          "baseline_crop_sha256": "7224a9831760f51be6be8d68bdc1900b51db4ea4c617dbbc9816fbce4d2edd6c",
+          "mask": "44/0130.png"
+        },
+        {
+          "char": "ş",
+          "donor": "s",
+          "source_roi": [
+            48,
+            63,
+            57,
+            84
+          ],
+          "target_roi": [
+            246,
+            105,
+            255,
+            126
+          ],
+          "size": [
+            9,
+            21
+          ],
+          "source_crop_sha256": "35061d5a7388859e5a6cce78c830a428ac82d68da20f09641b27cb9640025cae",
+          "source_blank_roi_sha256": "dfae75e86c3e349de212f970c922f6c3bf1cf09787ffab21ebae82d2a5df2b2a",
+          "baseline_crop_sha256": "249907995183d6ac4de492e90414b296c26f7325317955f2a7c20ad1f23dda2e",
+          "mask": "44/015f.png"
+        },
+        {
+          "char": "Ş",
+          "donor": "S",
+          "source_roi": [
+            0,
+            42,
+            11,
+            63
+          ],
+          "target_roi": [
+            191,
+            147,
+            202,
+            168
+          ],
+          "size": [
+            11,
+            21
+          ],
+          "source_crop_sha256": "944cde8ec4797c51f25ce6439686a9019c21758d44ee899fca87f438cf56c491",
+          "source_blank_roi_sha256": "ce7c16adff608d624a412164fdc692305fb461f4b14f9167e6efa78dbbad12ba",
+          "baseline_crop_sha256": "964ea75438fe9055f3f85b3f0ae9ad0ed46ed0d2df74070d1ab31f28411f0801",
+          "mask": "44/015e.png"
+        }
+      ]
+    },
+    "50": {
+      "metric_id": 50,
+      "atlas_id": 52,
+      "source_metric_sha256": "0b52f6e0cc6ed21a1c39a6335413b1d2818d3173b6347b2e35902b9831afd6f9",
+      "source_texture_sha256": "6f721d08ccc6b5184267f6b912f1e1dbe859836a33c09c994dab8f0cc3400f72",
+      "baseline_metric_sha256": "c6c292bc7412f6eab5a10b2f0d9ee65c0406c43b3d8c0af2031af08e7d6c490e",
+      "baseline_texture_sha256": "e321cc7d990ccefad57b56730dca89640d710991b31bf7720b815cae64451f18",
+      "texture_size": [
+        256,
+        256
+      ],
+      "glyphs": [
+        {
+          "char": "ğ",
+          "donor": "g",
+          "source_roi": [
+            8,
+            66,
+            19,
+            88
+          ],
+          "target_roi": [
+            245,
+            110,
+            256,
+            132
+          ],
+          "size": [
+            11,
+            22
+          ],
+          "source_crop_sha256": "59c15fb435d7e058e2dd2b1353f677c27f972ddd706f4e35b0658f692acceb3e",
+          "source_blank_roi_sha256": "a038ee252f6057f767a2e97566457a8ade06fc1203c8e9be326a5c29181df5ba",
+          "baseline_crop_sha256": "905898d0befd023e87e452f9945c6d65edcc5a7f467eb306d07dde57a33d06a3",
+          "mask": "50/011f.png"
+        },
+        {
+          "char": "Ğ",
+          "donor": "G",
+          "source_roi": [
+            137,
+            22,
+            151,
+            44
+          ],
+          "target_roi": [
+            109,
+            176,
+            123,
+            198
+          ],
+          "size": [
+            14,
+            22
+          ],
+          "source_crop_sha256": "f9ef1ddbba7885313359a5f91ece70082e9bebbcf839241f7e44009ce3fde139",
+          "source_blank_roi_sha256": "0abe90866c4fbc89ae5b4512dde9df1c441a2f5923ee3e7932cf34532a6bf773",
+          "baseline_crop_sha256": "0cc89bc57a020ca22b3b176a7114dc8ab04ce2cad24dc9bdce77cf0d0a901fff",
+          "mask": "50/011e.png"
+        },
+        {
+          "char": "ı",
+          "donor": "i",
+          "source_roi": [
+            29,
+            66,
+            33,
+            88
+          ],
+          "target_roi": [
+            247,
+            22,
+            251,
+            44
+          ],
+          "size": [
+            4,
+            22
+          ],
+          "source_crop_sha256": "604b6149f55922e674c8325003c7efb62821776e1c877816d086679f3f7456ec",
+          "source_blank_roi_sha256": "627f6149015f853f26db2f3dffba1b7c30b3b74b87c5cfb9f346c1616e3636d0",
+          "baseline_crop_sha256": "41c3bc6b435c0d1e5890705a120b0d840f01255bed48fd0f346d65d5877c9f7a",
+          "mask": "50/0131.png"
+        },
+        {
+          "char": "İ",
+          "donor": "I",
+          "source_roi": [
+            164,
+            22,
+            168,
+            44
+          ],
+          "target_roi": [
+            251,
+            22,
+            255,
+            44
+          ],
+          "size": [
+            4,
+            22
+          ],
+          "source_crop_sha256": "8adcdb4d0855a53915286cc10beedea475db39a7e5e9a8f905c573dfb653fe79",
+          "source_blank_roi_sha256": "627f6149015f853f26db2f3dffba1b7c30b3b74b87c5cfb9f346c1616e3636d0",
+          "baseline_crop_sha256": "ed12b9c09983353da65ee00d7b082d1e3379f6475dffac4dcf2bae1b71ebdceb",
+          "mask": "50/0130.png"
+        },
+        {
+          "char": "ş",
+          "donor": "s",
+          "source_roi": [
+            122,
+            66,
+            132,
+            88
+          ],
+          "target_roi": [
+            246,
+            154,
+            256,
+            176
+          ],
+          "size": [
+            10,
+            22
+          ],
+          "source_crop_sha256": "45a1542d2991313328370418bd4477fe2cd81444f74b0b208c12396db8037e1e",
+          "source_blank_roi_sha256": "c23a5cc2d7277749c47ddcad301aa92fcbbaeab54e552813333c1306c5cf2425",
+          "baseline_crop_sha256": "b0ab583faf34179f02e6c792b1fbf4d4df1a479254f58380448ddacf71c1c4dd",
+          "mask": "50/015f.png"
+        },
+        {
+          "char": "Ş",
+          "donor": "S",
+          "source_roi": [
+            39,
+            44,
+            52,
+            66
+          ],
+          "target_roi": [
+            123,
+            176,
+            136,
+            198
+          ],
+          "size": [
+            13,
+            22
+          ],
+          "source_crop_sha256": "7990b76ad7cd55e863cdede2030fe8d50970a21f9b062c002965e7250fee6453",
+          "source_blank_roi_sha256": "7f079a43b601f72ccb08113d0e16422786f18f27e3e2c01d88e1b24b3b239f12",
+          "baseline_crop_sha256": "cfbc45ee52d17c62cb2a8e9219aefbdc7bd351c37dd8734f56c953823d2343cf",
+          "mask": "50/015e.png"
+        }
+      ]
+    },
+    "56": {
+      "metric_id": 56,
+      "atlas_id": 58,
+      "source_metric_sha256": "e85aff813bb8fbc5db28f5d2cdd85b7f23d1826a63b7a3da3ccdf1a860cf7dc8",
+      "source_texture_sha256": "ad0f40165c2fcd49a818f2f75472c139fd0330b11e2239f969db5cfaf9055368",
+      "baseline_metric_sha256": "cec4a40d57808cb5f29c8e096d9afbcd881eb0fffd43d349c88dd46671c10ba3",
+      "baseline_texture_sha256": "0bc212308a36af7b2c35c814d8d7f6c970b3cc1af76d028a9ce52b281b24af8d",
+      "texture_size": [
+        256,
+        256
+      ],
+      "glyphs": [
+        {
+          "char": "ğ",
+          "donor": "g",
+          "source_roi": [
+            73,
+            75,
+            86,
+            100
+          ],
+          "target_roi": [
+            242,
+            200,
+            255,
+            225
+          ],
+          "size": [
+            13,
+            25
+          ],
+          "source_crop_sha256": "5398c025b32ca4aa16012ed1e8d6ade367911a0fc8c854035b54478b669d33f4",
+          "source_blank_roi_sha256": "2555bb5583cd7eecea012833776c74683ce3479d1c1553733366905bc820ea83",
+          "baseline_crop_sha256": "ef5762c9bf488430c78d8259f5cfcc9369ff875f7c730c738cc25930786812cf",
+          "mask": "56/011f.png"
+        },
+        {
+          "char": "Ğ",
+          "donor": "G",
+          "source_roi": [
+            184,
+            25,
+            200,
+            50
+          ],
+          "target_roi": [
+            24,
+            225,
+            40,
+            250
+          ],
+          "size": [
+            16,
+            25
+          ],
+          "source_crop_sha256": "41097965c3152abe10b1d0d8622f82e803ab714bfc34d80f4c8d98146ecafd5f",
+          "source_blank_roi_sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865",
+          "baseline_crop_sha256": "6841fc2bc3f322bf09ba4aee83ff76263ffb8b3914949b8da6d0144c6bc613b0",
+          "mask": "56/011e.png"
+        },
+        {
+          "char": "ı",
+          "donor": "i",
+          "source_roi": [
+            97,
+            75,
+            102,
+            100
+          ],
+          "target_roi": [
+            249,
+            0,
+            254,
+            25
+          ],
+          "size": [
+            5,
+            25
+          ],
+          "source_crop_sha256": "2a2ff5da6bcdf629087a37dd6bd2f411acd9dd3034a6736ffea4a6daedba79a3",
+          "source_blank_roi_sha256": "e6304a473c65ecd0ccffbd2f5925a8f51c44b11f59b66cfcc055e4bb911b8fa0",
+          "baseline_crop_sha256": "1937d0a7be384ece60e2a01a50a5dad2fe2be08760a1b525adfbc64bedd73c5c",
+          "mask": "56/0131.png"
+        },
+        {
+          "char": "İ",
+          "donor": "I",
+          "source_roi": [
+            214,
+            25,
+            219,
+            50
+          ],
+          "target_roi": [
+            251,
+            125,
+            256,
+            150
+          ],
+          "size": [
+            5,
+            25
+          ],
+          "source_crop_sha256": "3083ed7ec9c2c39bd78dd7649a7aa155efbeda18eeb369601e945aefee2fc586",
+          "source_blank_roi_sha256": "e6304a473c65ecd0ccffbd2f5925a8f51c44b11f59b66cfcc055e4bb911b8fa0",
+          "baseline_crop_sha256": "de2333a319d3a41a8b576419e58e6339c7696d5266acb78a53349d1c446c9461",
+          "mask": "56/0130.png"
+        },
+        {
+          "char": "ş",
+          "donor": "s",
+          "source_roi": [
+            197,
+            75,
+            208,
+            100
+          ],
+          "target_roi": [
+            244,
+            150,
+            255,
+            175
+          ],
+          "size": [
+            11,
+            25
+          ],
+          "source_crop_sha256": "f89d7d01150ed8c1d55bf5589d7d3d24a45307262c3db134d4fb50fa4bf974c5",
+          "source_blank_roi_sha256": "a805fd6f7ad225e289321ba6e2b079e92c3accc1675a7ba6626101da38f727f2",
+          "baseline_crop_sha256": "c47fe83c7287c6aaf3d381a7bad6425ed937ef7020a702ab71818b429f34c924",
+          "mask": "56/015f.png"
+        },
+        {
+          "char": "Ş",
+          "donor": "S",
+          "source_roi": [
+            90,
+            50,
+            103,
+            75
+          ],
+          "target_roi": [
+            40,
+            225,
+            53,
+            250
+          ],
+          "size": [
+            13,
+            25
+          ],
+          "source_crop_sha256": "8e4ba8a5714838c0b23a9ddd97c5183814d36dc331a504b6d238076886312d39",
+          "source_blank_roi_sha256": "2555bb5583cd7eecea012833776c74683ce3479d1c1553733366905bc820ea83",
+          "baseline_crop_sha256": "747dac920dc77237139161fa684d235a28209308ef87588e77896e82651b67dd",
+          "mask": "56/015e.png"
+        }
+      ]
+    },
+    "62": {
+      "metric_id": 62,
+      "atlas_id": 64,
+      "source_metric_sha256": "09af25404e97da2f61ceb9eac3d590d87b46fe226442f633c66a1f761961d4de",
+      "source_texture_sha256": "0c5a983a45ed5bb3cea7d3fac8ae9e13b6666b5cfb430b29788ee6f16c0f3186",
+      "baseline_metric_sha256": "3e6b63eea4253108194c2cadbea69224520fc455f755194fb0459aac560b5d56",
+      "baseline_texture_sha256": "6ce6410f94c4b841d166414d821d48814227b434f72d0e4b05fddf933d5a90a0",
+      "texture_size": [
+        512,
+        256
+      ],
+      "glyphs": [
+        {
+          "char": "ğ",
+          "donor": "g",
+          "source_roi": [
+            394,
+            27,
+            407,
+            54
+          ],
+          "target_roi": [
+            471,
+            108,
+            484,
+            135
+          ],
+          "size": [
+            13,
+            27
+          ],
+          "source_crop_sha256": "040b3d541e50fb157568a75a63450427f7e6fed3aed107ac1991e2d0ff1e22f1",
+          "source_blank_roi_sha256": "6d2daae4540f6324b95176ba838095a8487cd57fd596bb19a2284238325fa84b",
+          "baseline_crop_sha256": "66110052e7a086e20c9ec8e399c26e4a08f509d531f2a7143d1b0e075a87c59a",
+          "mask": "62/011f.png"
+        },
+        {
+          "char": "Ğ",
+          "donor": "G",
+          "source_roi": [
+            457,
+            0,
+            474,
+            27
+          ],
+          "target_roi": [
+            484,
+            108,
+            501,
+            135
+          ],
+          "size": [
+            17,
+            27
+          ],
+          "source_crop_sha256": "4998a37ba679ef4e6ad764b1449569a2ebcbf637d18656755a3d8116487a0462",
+          "source_blank_roi_sha256": "2b1677a1e2e7af682bb225824537c7495a77670ae56e69e8bd967ce11edb2f23",
+          "baseline_crop_sha256": "e28372024a16a6088afffd73520da6f6297510cce23ea8feaba0d298628ba02c",
+          "mask": "62/011e.png"
+        },
+        {
+          "char": "ı",
+          "donor": "i",
+          "source_roi": [
+            419,
+            27,
+            424,
+            54
+          ],
+          "target_roi": [
+            506,
+            0,
+            511,
+            27
+          ],
+          "size": [
+            5,
+            27
+          ],
+          "source_crop_sha256": "ab720cf688d68050f15b4463735d7a91a34d78c630a6726f85cd9481018631fd",
+          "source_blank_roi_sha256": "f7bce5f450d01d8da55246e6c310697e2e1f3f6b90b328177d64d793d06fcea8",
+          "baseline_crop_sha256": "78269ad15d31b0382fc165ba8e70e34f249f258fdb1435a8079ec14c0358ffa1",
+          "mask": "62/0131.png"
+        },
+        {
+          "char": "İ",
+          "donor": "I",
+          "source_roi": [
+            489,
+            0,
+            494,
+            27
+          ],
+          "target_roi": [
+            506,
+            27,
+            511,
+            54
+          ],
+          "size": [
+            5,
+            27
+          ],
+          "source_crop_sha256": "2efee32b103cd6a328c0cc18b18e7f9f721bc031bccd04add8ec4ef4fb3c7072",
+          "source_blank_roi_sha256": "f7bce5f450d01d8da55246e6c310697e2e1f3f6b90b328177d64d793d06fcea8",
+          "baseline_crop_sha256": "905cb54688c91b852159f2140233e5bd727df2f965f728992f4e15d06c254a1f",
+          "mask": "62/0130.png"
+        },
+        {
+          "char": "ş",
+          "donor": "s",
+          "source_roi": [
+            23,
+            54,
+            35,
+            81
+          ],
+          "target_roi": [
+            0,
+            135,
+            12,
+            162
+          ],
+          "size": [
+            12,
+            27
+          ],
+          "source_crop_sha256": "67b06355918d1b6e99ce36f2fc27596fa701d5cd3fc35f9af0bd96bf98d4c7ce",
+          "source_blank_roi_sha256": "94637c6efefbdcc3d3bb74d61732b22250552654c8c11f0fa9c3b3ed11d38373",
+          "baseline_crop_sha256": "ff81374baf2528dd9870521054c5430268f17a0cdac1a8c8da837b49f1fe3a6b",
+          "mask": "62/015f.png"
+        },
+        {
+          "char": "Ş",
+          "donor": "S",
+          "source_roi": [
+            128,
+            27,
+            143,
+            54
+          ],
+          "target_roi": [
+            12,
+            135,
+            27,
+            162
+          ],
+          "size": [
+            15,
+            27
+          ],
+          "source_crop_sha256": "98ffe9752e0f8e6fc4b19ee2fb52dddcd3d403b09153d582115fdbae52c3e788",
+          "source_blank_roi_sha256": "2342951c074ccb18aa68eb2c5dfe4c6dfa4bf75cb13789871392612e84a16db7",
+          "baseline_crop_sha256": "725312efc47a6ef920303230d24b70e623d355abc7c45a06e83a24434c48c2ba",
+          "mask": "62/015e.png"
+        }
+      ]
+    },
+    "68": {
+      "metric_id": 68,
+      "atlas_id": 70,
+      "source_metric_sha256": "49c5a868ca3927d38a56f5d51cf3cd7080e12956aecf6597a5513961568a796f",
+      "source_texture_sha256": "c19716d26ecdd061ff0a51fd649a8b7a3a66b7453646f2b25b1d4357c1499e46",
+      "baseline_metric_sha256": "f86c309e158748254943ae4798aaabafe8fad3cb850974a6440b26ee507329ee",
+      "baseline_texture_sha256": "c81694a0b238dec43fe245f3fdbd770be9c31d4dce8223aa0331499e6827749b",
+      "texture_size": [
+        512,
+        256
+      ],
+      "glyphs": [
+        {
+          "char": "ğ",
+          "donor": "g",
+          "source_roi": [
+            439,
+            29,
+            453,
+            58
+          ],
+          "target_roi": [
+            498,
+            0,
+            512,
+            29
+          ],
+          "size": [
+            14,
+            29
+          ],
+          "source_crop_sha256": "cb8c065c7c2854cdb09261abdf8d290965026ae8ee99523902ce4def7f845027",
+          "source_blank_roi_sha256": "6cdcef7920eeed7c365634796f672ae01d3d4eb4568b9ff3ae4260460421c2aa",
+          "baseline_crop_sha256": "9e5c063ec89ce83cb74beaf49dd8899acb73247829f28a9726ed2e3d866106f8",
+          "mask": "68/011f.png"
+        },
+        {
+          "char": "Ğ",
+          "donor": "G",
+          "source_roi": [
+            481,
+            0,
+            498,
+            29
+          ],
+          "target_roi": [
+            61,
+            145,
+            78,
+            174
+          ],
+          "size": [
+            17,
+            29
+          ],
+          "source_crop_sha256": "83e307c3438dd2576c9f66a647ad89cb9d4f0217407c3843d8c8bcabd2adb06c",
+          "source_blank_roi_sha256": "b86ac75c1cd8e279100a1755ef4de98cb896596b7ea745bb7503ff7398c0f4b8",
+          "baseline_crop_sha256": "a03de87f12ea7ec3a5ff4f700bf6183856397dd332543479feaffb3a6f5e333d",
+          "mask": "68/011e.png"
+        },
+        {
+          "char": "ı",
+          "donor": "i",
+          "source_roi": [
+            466,
+            29,
+            471,
+            58
+          ],
+          "target_roi": [
+            497,
+            29,
+            502,
+            58
+          ],
+          "size": [
+            5,
+            29
+          ],
+          "source_crop_sha256": "a65bd1fd50e2c8d058b2bc8a2e7c7a71bf2eb1bdf8b23ae18e3478be31a74c46",
+          "source_blank_roi_sha256": "b92428daaf38be6775a2b1ce78f5c8ce213b90c6e6fbd95bae56458ab90f7437",
+          "baseline_crop_sha256": "3df9a2f233e94610ee130efe716fd2a0669ac6c1744950a63209ed92a0214361",
+          "mask": "68/0131.png"
+        },
+        {
+          "char": "İ",
+          "donor": "I",
+          "source_roi": [
+            15,
+            29,
+            20,
+            58
+          ],
+          "target_roi": [
+            502,
+            29,
+            507,
+            58
+          ],
+          "size": [
+            5,
+            29
+          ],
+          "source_crop_sha256": "b3d8aeeaf956fd30d7a7bbfe264078ed3a0e1675dec71b23da8e135326443d20",
+          "source_blank_roi_sha256": "b92428daaf38be6775a2b1ce78f5c8ce213b90c6e6fbd95bae56458ab90f7437",
+          "baseline_crop_sha256": "c6a468ae729c3a12c29068026db459557b5e52280a84aee25a64284f88d4eebd",
+          "mask": "68/0130.png"
+        },
+        {
+          "char": "ş",
+          "donor": "s",
+          "source_roi": [
+            86,
+            58,
+            99,
+            87
+          ],
+          "target_roi": [
+            78,
+            145,
+            91,
+            174
+          ],
+          "size": [
+            13,
+            29
+          ],
+          "source_crop_sha256": "75ea30eb3a5b5f2d2765d691befdbc0ab6ca2650178b891cbba0adbbaeadbe8f",
+          "source_blank_roi_sha256": "1e65b5486df03b8177b5693aa828d8ea901b56c74e62c26e1bcf465c19ea9544",
+          "baseline_crop_sha256": "244b58f8135498112ae46754d8789149ef994ea623630be7bf8608e06bafbbbb",
+          "mask": "68/015f.png"
+        },
+        {
+          "char": "Ş",
+          "donor": "S",
+          "source_roi": [
+            159,
+            29,
+            175,
+            58
+          ],
+          "target_roi": [
+            91,
+            145,
+            107,
+            174
+          ],
+          "size": [
+            16,
+            29
+          ],
+          "source_crop_sha256": "318f22bcaf34e007545a8b685355b56854d27b24b0a88633365105e86e8471e5",
+          "source_blank_roi_sha256": "8df33479f953d7860ad0f279a610303ff12bfca57a8610d3adda43663809f34b",
+          "baseline_crop_sha256": "51699efbf30767049158b993598f1b3aa41a0307129b400bb5eef2d44bde5f59",
+          "mask": "68/015e.png"
+        }
+      ]
+    }
+  }
+}

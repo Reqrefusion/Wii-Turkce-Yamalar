@@ -1,0 +1,1 @@
+Yalnız pikmin12 ortak launcher BRFNT: 6 gerçek native glif, ayrı intensity/alpha PNG ve donor/metric/ROI/SHA. R9IP01_FONT_MODE=generated önceki üretim, font_work.py --capture doğrulanmış maskeleri kaydeder. Ana oyun P2DFont farklı iki geometri nedeniyle bu arşiv kapsamına dahil değildir.

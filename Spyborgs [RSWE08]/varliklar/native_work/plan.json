@@ -1,0 +1,1874 @@
+{
+  "game": {
+    "0d0dced997e298c6166a050ae18ce5cd2e9939fb49508b67d4a298f3ed830020": {
+      "name": "Global/Fonts/latin_charset.wmt",
+      "atlas_sha256": "31fa89b6bb9dc897b7e16b6c7b5a4fe67547ccb3170cda468939d419ec193929",
+      "source_ctx_sha256": "a2cfc57768db64331da7fb0520df3e45d85e9c2433c9bc81cd814b2caa9b9e15",
+      "member": 1,
+      "texture": 266,
+      "texture_hash": 3512550380,
+      "format": 1,
+      "source_count": 156,
+      "metric_offset": 5136,
+      "glyphs": [
+        {
+          "char": "Ğ",
+          "base": "G",
+          "gid": 156,
+          "box": [
+            2,
+            429,
+            25,
+            25
+          ],
+          "pixels_sha256": "9d680f1ee0ea172d44f88c5d16c652aa005ebf6266cebd91984144e8cd8205b4",
+          "source_gid": 4294967295,
+          "donor_gid": 39,
+          "donor_metric": [
+            0,
+            0,
+            195,
+            60,
+            25,
+            25,
+            1,
+            1
+          ],
+          "donor_pixel_sha256": "e8b63ab650174bb845d9718379a2367ee83162c0ed48608e30c4cff8cd908f4c",
+          "metric": [
+            0,
+            0,
+            2,
+            429,
+            25,
+            25,
+            1,
+            1
+          ],
+          "map_offset": 2184,
+          "png": "game_1_011e.png",
+          "mode": "L",
+          "size": [
+            25,
+            25
+          ],
+          "initial_pixel_sha256": "9d680f1ee0ea172d44f88c5d16c652aa005ebf6266cebd91984144e8cd8205b4"
+        },
+        {
+          "char": "İ",
+          "base": "I",
+          "gid": 157,
+          "box": [
+            31,
+            429,
+            3,
+            25
+          ],
+          "pixels_sha256": "a8c370f425b97c87eae18758081e6d775357bd08b6cea8259a2f1cff1ec41526",
+          "source_gid": 4294967295,
+          "donor_gid": 41,
+          "donor_metric": [
+            0,
+            0,
+            253,
+            60,
+            3,
+            25,
+            1,
+            1
+          ],
+          "donor_pixel_sha256": "e4d23829cd79f9281a5e3816809bd3345fb2df2a8fe24195feac34f33972ce37",
+          "metric": [
+            0,
+            0,
+            31,
+            429,
+            3,
+            25,
+            1,
+            1
+          ],
+          "map_offset": 2256,
+          "png": "game_1_0130.png",
+          "mode": "L",
+          "size": [
+            3,
+            25
+          ],
+          "initial_pixel_sha256": "a8c370f425b97c87eae18758081e6d775357bd08b6cea8259a2f1cff1ec41526"
+        },
+        {
+          "char": "Ö",
+          "base": "O",
+          "gid": 158,
+          "box": [
+            38,
+            429,
+            26,
+            25
+          ],
+          "pixels_sha256": "0b240d9f4aeea1e8705e0e06e09602e9e90bccd264a6c2b04f21268ddcb1d2f5",
+          "source_gid": 4294967295,
+          "donor_gid": 47,
+          "donor_metric": [
+            0,
+            0,
+            146,
+            89,
+            26,
+            25,
+            1,
+            1
+          ],
+          "donor_pixel_sha256": "c82362a4a80cacbfc1895a4314450df4c975b1998f4517132b5252bece6540f3",
+          "metric": [
+            0,
+            0,
+            38,
+            429,
+            26,
+            25,
+            1,
+            1
+          ],
+          "map_offset": 1896,
+          "png": "game_1_00d6.png",
+          "mode": "L",
+          "size": [
+            26,
+            25
+          ],
+          "initial_pixel_sha256": "0b240d9f4aeea1e8705e0e06e09602e9e90bccd264a6c2b04f21268ddcb1d2f5"
+        },
+        {
+          "char": "Ş",
+          "base": "S",
+          "gid": 159,
+          "box": [
+            68,
+            429,
+            24,
+            25
+          ],
+          "pixels_sha256": "74226b17cef1445670a4db7633245393b6ce1689b26756c7fd10f59412aa3a93",
+          "source_gid": 4294967295,
+          "donor_gid": 51,
+          "donor_metric": [
+            0,
+            0,
+            32,
+            118,
+            24,
+            25,
+            1,
+            1
+          ],
+          "donor_pixel_sha256": "f211f7a20ec3bc1001516a4b7091f19e094967721d032f866b2295225990486a",
+          "metric": [
+            0,
+            0,
+            68,
+            429,
+            24,
+            25,
+            1,
+            1
+          ],
+          "map_offset": 2440,
+          "png": "game_1_015e.png",
+          "mode": "L",
+          "size": [
+            24,
+            25
+          ],
+          "initial_pixel_sha256": "74226b17cef1445670a4db7633245393b6ce1689b26756c7fd10f59412aa3a93"
+        },
+        {
+          "char": "ğ",
+          "base": "g",
+          "gid": 160,
+          "box": [
+            96,
+            429,
+            17,
+            25
+          ],
+          "pixels_sha256": "3a39ba81b66e2f4198d4b0fb8220fa1ac99396a57d7ff066b923e032750ae8d5",
+          "source_gid": 4294967295,
+          "donor_gid": 69,
+          "donor_metric": [
+            0,
+            0,
+            203,
+            147,
+            17,
+            25,
+            1,
+            1
+          ],
+          "donor_pixel_sha256": "bcf0f92c2263fafd2852d72e88a883e706acd358a00fb117efb84dd42c13be9c",
+          "metric": [
+            0,
+            0,
+            96,
+            429,
+            17,
+            25,
+            1,
+            1
+          ],
+          "map_offset": 2188,
+          "png": "game_1_011f.png",
+          "mode": "L",
+          "size": [
+            17,
+            25
+          ],
+          "initial_pixel_sha256": "3a39ba81b66e2f4198d4b0fb8220fa1ac99396a57d7ff066b923e032750ae8d5"
+        },
+        {
+          "char": "ı",
+          "base": "i",
+          "gid": 161,
+          "box": [
+            117,
+            429,
+            3,
+            25
+          ],
+          "pixels_sha256": "0d035102f0056514af14239cf1568263a21814823d7c3d9baae929eb4eebad23",
+          "source_gid": 4294967295,
+          "donor_gid": 71,
+          "donor_metric": [
+            0,
+            0,
+            245,
+            147,
+            3,
+            25,
+            1,
+            1
+          ],
+          "donor_pixel_sha256": "ba2757cf9439c887d17b0d8144fac9abbf6737be7f5fc74303b4db7d6547d881",
+          "metric": [
+            0,
+            0,
+            117,
+            429,
+            3,
+            25,
+            1,
+            1
+          ],
+          "map_offset": 2260,
+          "png": "game_1_0131.png",
+          "mode": "L",
+          "size": [
+            3,
+            25
+          ],
+          "initial_pixel_sha256": "0d035102f0056514af14239cf1568263a21814823d7c3d9baae929eb4eebad23"
+        },
+        {
+          "char": "ş",
+          "base": "s",
+          "gid": 162,
+          "box": [
+            124,
+            429,
+            16,
+            25
+          ],
+          "pixels_sha256": "39f8bd930687072b445e593aea4728545b7025df5385a711fabc6f87e53b7894",
+          "source_gid": 4294967295,
+          "donor_gid": 81,
+          "donor_metric": [
+            0,
+            0,
+            165,
+            176,
+            16,
+            25,
+            1,
+            1
+          ],
+          "donor_pixel_sha256": "e12af0f3a1c5b07fb2d23386829678efe486e289368c7baac4021d788c46fc51",
+          "metric": [
+            0,
+            0,
+            124,
+            429,
+            16,
+            25,
+            1,
+            1
+          ],
+          "map_offset": 2444,
+          "png": "game_1_015f.png",
+          "mode": "L",
+          "size": [
+            16,
+            25
+          ],
+          "initial_pixel_sha256": "39f8bd930687072b445e593aea4728545b7025df5385a711fabc6f87e53b7894"
+        }
+      ]
+    },
+    "ffe4ed753403b5af2e2459454006dea18756c695a600652786e61b0949945cf0": {
+      "name": "Global/Fonts/latinsmall_charset.wmt",
+      "atlas_sha256": "b9289e4e2e2610791471f1a931219a227d7df9ffb4f4ea0bab105fc29a78eae4",
+      "source_ctx_sha256": "a2cfc57768db64331da7fb0520df3e45d85e9c2433c9bc81cd814b2caa9b9e15",
+      "member": 2,
+      "texture": 265,
+      "texture_hash": 3326375043,
+      "format": 1,
+      "source_count": 156,
+      "metric_offset": 5136,
+      "glyphs": [
+        {
+          "char": "Ğ",
+          "base": "G",
+          "gid": 156,
+          "box": [
+            2,
+            273,
+            20,
+            19
+          ],
+          "pixels_sha256": "f34e2c5d9dbf810d2bf8bba71d1195a997bb5112ef3e255056dcea38f059cc2e",
+          "source_gid": 4294967295,
+          "donor_gid": 39,
+          "donor_metric": [
+            0,
+            0,
+            66,
+            43,
+            20,
+            19,
+            0,
+            0
+          ],
+          "donor_pixel_sha256": "637872aa27ce39e4e109ce8768171074f2000aa08a72833db6909f41e57380d8",
+          "metric": [
+            0,
+            0,
+            2,
+            273,
+            20,
+            19,
+            0,
+            0
+          ],
+          "map_offset": 2184,
+          "png": "game_2_011e.png",
+          "mode": "L",
+          "size": [
+            20,
+            19
+          ],
+          "initial_pixel_sha256": "f34e2c5d9dbf810d2bf8bba71d1195a997bb5112ef3e255056dcea38f059cc2e"
+        },
+        {
+          "char": "İ",
+          "base": "I",
+          "gid": 157,
+          "box": [
+            26,
+            273,
+            4,
+            19
+          ],
+          "pixels_sha256": "8fd4e099be488fb4a30f8af9e9f49502812f34401e8cef151af4ac7210805092",
+          "source_gid": 4294967295,
+          "donor_gid": 41,
+          "donor_metric": [
+            0,
+            0,
+            110,
+            43,
+            4,
+            19,
+            0,
+            0
+          ],
+          "donor_pixel_sha256": "8d3e56609caf136e05e02d8364bfd3408c3d4de8c33639c068337a0552841116",
+          "metric": [
+            0,
+            0,
+            26,
+            273,
+            4,
+            19,
+            0,
+            0
+          ],
+          "map_offset": 2256,
+          "png": "game_2_0130.png",
+          "mode": "L",
+          "size": [
+            4,
+            19
+          ],
+          "initial_pixel_sha256": "8fd4e099be488fb4a30f8af9e9f49502812f34401e8cef151af4ac7210805092"
+        },
+        {
+          "char": "Ö",
+          "base": "O",
+          "gid": 158,
+          "box": [
+            34,
+            273,
+            21,
+            19
+          ],
+          "pixels_sha256": "53b20e09feac3342a41faabc3a7d4e51d7571a9e8ae80286a2995f89aa34e98a",
+          "source_gid": 4294967295,
+          "donor_gid": 47,
+          "donor_metric": [
+            0,
+            0,
+            227,
+            43,
+            21,
+            19,
+            0,
+            0
+          ],
+          "donor_pixel_sha256": "0b6aae9c9a880b380054fbb19ec14ecd74d98f7480ab62bc7b0329ddedd4619c",
+          "metric": [
+            0,
+            0,
+            34,
+            273,
+            21,
+            19,
+            0,
+            0
+          ],
+          "map_offset": 1896,
+          "png": "game_2_00d6.png",
+          "mode": "L",
+          "size": [
+            21,
+            19
+          ],
+          "initial_pixel_sha256": "53b20e09feac3342a41faabc3a7d4e51d7571a9e8ae80286a2995f89aa34e98a"
+        },
+        {
+          "char": "Ş",
+          "base": "S",
+          "gid": 159,
+          "box": [
+            59,
+            273,
+            20,
+            19
+          ],
+          "pixels_sha256": "526d8fe41f5eff46de5e2772bc5f78413388fc597afdf2611c39f5eaa4464ca2",
+          "source_gid": 4294967295,
+          "donor_gid": 51,
+          "donor_metric": [
+            0,
+            0,
+            67,
+            64,
+            20,
+            19,
+            0,
+            0
+          ],
+          "donor_pixel_sha256": "33f44ada47141e8386de06fb2c2ae0cae8fa66e0a357cf88ef7e423561efd8e7",
+          "metric": [
+            0,
+            0,
+            59,
+            273,
+            20,
+            19,
+            0,
+            0
+          ],
+          "map_offset": 2440,
+          "png": "game_2_015e.png",
+          "mode": "L",
+          "size": [
+            20,
+            19
+          ],
+          "initial_pixel_sha256": "526d8fe41f5eff46de5e2772bc5f78413388fc597afdf2611c39f5eaa4464ca2"
+        },
+        {
+          "char": "ğ",
+          "base": "g",
+          "gid": 160,
+          "box": [
+            83,
+            273,
+            14,
+            19
+          ],
+          "pixels_sha256": "f488030518ed0d6f606ca407583019d6cc554c552236bc2732b93e198927dc35",
+          "source_gid": 4294967295,
+          "donor_gid": 69,
+          "donor_metric": [
+            0,
+            0,
+            130,
+            85,
+            14,
+            19,
+            0,
+            0
+          ],
+          "donor_pixel_sha256": "07e09d7bb5fbb18f496521fee09954832c2f9f3759bf229a63d6d4ce37f48730",
+          "metric": [
+            0,
+            0,
+            83,
+            273,
+            14,
+            19,
+            0,
+            0
+          ],
+          "map_offset": 2188,
+          "png": "game_2_011f.png",
+          "mode": "L",
+          "size": [
+            14,
+            19
+          ],
+          "initial_pixel_sha256": "f488030518ed0d6f606ca407583019d6cc554c552236bc2732b93e198927dc35"
+        },
+        {
+          "char": "ı",
+          "base": "i",
+          "gid": 161,
+          "box": [
+            101,
+            273,
+            4,
+            19
+          ],
+          "pixels_sha256": "2ef1396f46c2694457d39dae42b09e63fa0669c7538479ab6f3bf64b0acc9b5e",
+          "source_gid": 4294967295,
+          "donor_gid": 71,
+          "donor_metric": [
+            0,
+            0,
+            162,
+            85,
+            4,
+            19,
+            0,
+            0
+          ],
+          "donor_pixel_sha256": "c1d2b86bb81a5fc3706771c231d08c14ffb3d47e6bde2c800c7a6202bdd03589",
+          "metric": [
+            0,
+            0,
+            101,
+            273,
+            4,
+            19,
+            0,
+            0
+          ],
+          "map_offset": 2260,
+          "png": "game_2_0131.png",
+          "mode": "L",
+          "size": [
+            4,
+            19
+          ],
+          "initial_pixel_sha256": "2ef1396f46c2694457d39dae42b09e63fa0669c7538479ab6f3bf64b0acc9b5e"
+        },
+        {
+          "char": "ş",
+          "base": "s",
+          "gid": 162,
+          "box": [
+            109,
+            273,
+            13,
+            19
+          ],
+          "pixels_sha256": "94ea4b71dfb6523d29076f7a3ffe35c7b4d222ca4d8d355937f127f3d810a355",
+          "source_gid": 4294967295,
+          "donor_gid": 81,
+          "donor_metric": [
+            0,
+            0,
+            44,
+            106,
+            13,
+            19,
+            0,
+            0
+          ],
+          "donor_pixel_sha256": "ce7f8e908bacd79b41425427c2e89a03507833ec59ac6af5adc2e001480decfd",
+          "metric": [
+            0,
+            0,
+            109,
+            273,
+            13,
+            19,
+            0,
+            0
+          ],
+          "map_offset": 2444,
+          "png": "game_2_015f.png",
+          "mode": "L",
+          "size": [
+            13,
+            19
+          ],
+          "initial_pixel_sha256": "94ea4b71dfb6523d29076f7a3ffe35c7b4d222ca4d8d355937f127f3d810a355"
+        }
+      ]
+    },
+    "b32161cac770f87b2cb31440fb51f7da04c8272769ccf77383899abc035e34b1": {
+      "name": "Global/Fonts/combo_charset.wmt",
+      "atlas_sha256": "5a1dbd3affcb506499757009f10b997e06a34e19267d90c566155dc3dd335d1f",
+      "source_ctx_sha256": "a2cfc57768db64331da7fb0520df3e45d85e9c2433c9bc81cd814b2caa9b9e15",
+      "member": 3,
+      "texture": 240,
+      "texture_hash": 3029027847,
+      "format": 6,
+      "source_count": 135,
+      "metric_offset": 4112,
+      "glyphs": [
+        {
+          "char": "Ç",
+          "base": "C",
+          "gid": 100,
+          "box": [
+            2,
+            297,
+            18,
+            40
+          ],
+          "pixels_sha256": "10bf9640c1d157b56cd6f3f04fc9fd98e6e8d4f33b2cf5e2392d3a4771b75889",
+          "source_gid": 100,
+          "donor_gid": 35,
+          "donor_metric": [
+            0,
+            0,
+            77,
+            85,
+            18,
+            40,
+            -1,
+            -2
+          ],
+          "donor_pixel_sha256": "d886a23f3c41fb64fd52e5c2d785736657f7513702adf86c0665dfcdb4eb9cad",
+          "metric": [
+            0,
+            0,
+            2,
+            297,
+            18,
+            40,
+            -1,
+            -2
+          ],
+          "map_offset": 1836,
+          "png": "game_3_00c7.png",
+          "mode": "RGBA",
+          "size": [
+            18,
+            40
+          ],
+          "initial_pixel_sha256": "10bf9640c1d157b56cd6f3f04fc9fd98e6e8d4f33b2cf5e2392d3a4771b75889"
+        },
+        {
+          "char": "Ğ",
+          "base": "G",
+          "gid": 135,
+          "box": [
+            24,
+            297,
+            20,
+            40
+          ],
+          "pixels_sha256": "305ba82ca485f1f446aca0843cba7401f48e82da010751a8f8bea191c641b356",
+          "source_gid": 4294967295,
+          "donor_gid": 39,
+          "donor_metric": [
+            0,
+            0,
+            155,
+            85,
+            20,
+            40,
+            -1,
+            -1
+          ],
+          "donor_pixel_sha256": "52cf0cd7d30e5d9febc23e619522ac027d37daf960be3af00ae13df2bd459ea3",
+          "metric": [
+            0,
+            0,
+            24,
+            297,
+            20,
+            40,
+            -1,
+            -1
+          ],
+          "map_offset": 2184,
+          "png": "game_3_011e.png",
+          "mode": "RGBA",
+          "size": [
+            20,
+            40
+          ],
+          "initial_pixel_sha256": "305ba82ca485f1f446aca0843cba7401f48e82da010751a8f8bea191c641b356"
+        },
+        {
+          "char": "İ",
+          "base": "I",
+          "gid": 136,
+          "box": [
+            48,
+            297,
+            11,
+            40
+          ],
+          "pixels_sha256": "4e583eff9cf37646a4575a8b16dc745eeb2563c02d4557ab76ac5892b9800687",
+          "source_gid": 4294967295,
+          "donor_gid": 41,
+          "donor_metric": [
+            0,
+            0,
+            199,
+            85,
+            11,
+            40,
+            -1,
+            -2
+          ],
+          "donor_pixel_sha256": "848441bba63655ca1681e9729d455ad23965e638e7cef057f5736568e405b329",
+          "metric": [
+            0,
+            0,
+            48,
+            297,
+            11,
+            40,
+            -1,
+            -2
+          ],
+          "map_offset": 2256,
+          "png": "game_3_0130.png",
+          "mode": "RGBA",
+          "size": [
+            11,
+            40
+          ],
+          "initial_pixel_sha256": "4e583eff9cf37646a4575a8b16dc745eeb2563c02d4557ab76ac5892b9800687"
+        },
+        {
+          "char": "Ö",
+          "base": "O",
+          "gid": 137,
+          "box": [
+            63,
+            297,
+            20,
+            40
+          ],
+          "pixels_sha256": "b47613de26f6ecc1a883d409ba60d59778d87ae3c243475b82e7d8fe1a11e778",
+          "source_gid": 4294967295,
+          "donor_gid": 47,
+          "donor_metric": [
+            0,
+            0,
+            67,
+            127,
+            20,
+            40,
+            -1,
+            -1
+          ],
+          "donor_pixel_sha256": "036836c2f1154c9affa2ca0bb45c7f896a690df274bf9edd109b913de5aae6e2",
+          "metric": [
+            0,
+            0,
+            63,
+            297,
+            20,
+            40,
+            -1,
+            -1
+          ],
+          "map_offset": 1896,
+          "png": "game_3_00d6.png",
+          "mode": "RGBA",
+          "size": [
+            20,
+            40
+          ],
+          "initial_pixel_sha256": "b47613de26f6ecc1a883d409ba60d59778d87ae3c243475b82e7d8fe1a11e778"
+        },
+        {
+          "char": "Ş",
+          "base": "S",
+          "gid": 138,
+          "box": [
+            87,
+            297,
+            17,
+            40
+          ],
+          "pixels_sha256": "d795b5c4bef89b531b37caa7b065a8ff5feedb596a8f75c034a3bdc7307180bb",
+          "source_gid": 4294967295,
+          "donor_gid": 51,
+          "donor_metric": [
+            0,
+            0,
+            152,
+            127,
+            17,
+            40,
+            -1,
+            0
+          ],
+          "donor_pixel_sha256": "580e26878428138d0acc9aa0367c3488ba76322e614e7ad910f2defcb8517f78",
+          "metric": [
+            0,
+            0,
+            87,
+            297,
+            17,
+            40,
+            -1,
+            0
+          ],
+          "map_offset": 2440,
+          "png": "game_3_015e.png",
+          "mode": "RGBA",
+          "size": [
+            17,
+            40
+          ],
+          "initial_pixel_sha256": "d795b5c4bef89b531b37caa7b065a8ff5feedb596a8f75c034a3bdc7307180bb"
+        },
+        {
+          "char": "Ü",
+          "base": "U",
+          "gid": 104,
+          "box": [
+            108,
+            297,
+            19,
+            40
+          ],
+          "pixels_sha256": "655f316f1a56147baaa491252bc8ad107d051f393e049a2e988686b2bc1cd3c4",
+          "source_gid": 104,
+          "donor_gid": 53,
+          "donor_metric": [
+            0,
+            0,
+            188,
+            127,
+            19,
+            40,
+            -1,
+            -2
+          ],
+          "donor_pixel_sha256": "7a51fb22096b32c7b532b582f1529c8fa220284d0f439bf708c2060e8f0bb514",
+          "metric": [
+            0,
+            0,
+            108,
+            297,
+            19,
+            40,
+            -1,
+            -2
+          ],
+          "map_offset": 1920,
+          "png": "game_3_00dc.png",
+          "mode": "RGBA",
+          "size": [
+            19,
+            40
+          ],
+          "initial_pixel_sha256": "655f316f1a56147baaa491252bc8ad107d051f393e049a2e988686b2bc1cd3c4"
+        },
+        {
+          "char": "ç",
+          "base": "c",
+          "gid": 110,
+          "box": [
+            131,
+            297,
+            18,
+            40
+          ],
+          "pixels_sha256": "10bf9640c1d157b56cd6f3f04fc9fd98e6e8d4f33b2cf5e2392d3a4771b75889",
+          "source_gid": 110,
+          "donor_gid": 65,
+          "donor_metric": [
+            0,
+            0,
+            111,
+            169,
+            18,
+            40,
+            -1,
+            -2
+          ],
+          "donor_pixel_sha256": "d886a23f3c41fb64fd52e5c2d785736657f7513702adf86c0665dfcdb4eb9cad",
+          "metric": [
+            0,
+            0,
+            131,
+            297,
+            18,
+            40,
+            -1,
+            -2
+          ],
+          "map_offset": 1964,
+          "png": "game_3_00e7.png",
+          "mode": "RGBA",
+          "size": [
+            18,
+            40
+          ],
+          "initial_pixel_sha256": "10bf9640c1d157b56cd6f3f04fc9fd98e6e8d4f33b2cf5e2392d3a4771b75889"
+        },
+        {
+          "char": "ğ",
+          "base": "g",
+          "gid": 139,
+          "box": [
+            153,
+            297,
+            20,
+            40
+          ],
+          "pixels_sha256": "305ba82ca485f1f446aca0843cba7401f48e82da010751a8f8bea191c641b356",
+          "source_gid": 4294967295,
+          "donor_gid": 69,
+          "donor_metric": [
+            0,
+            0,
+            189,
+            169,
+            20,
+            40,
+            -1,
+            -1
+          ],
+          "donor_pixel_sha256": "52cf0cd7d30e5d9febc23e619522ac027d37daf960be3af00ae13df2bd459ea3",
+          "metric": [
+            0,
+            0,
+            153,
+            297,
+            20,
+            40,
+            -1,
+            -1
+          ],
+          "map_offset": 2188,
+          "png": "game_3_011f.png",
+          "mode": "RGBA",
+          "size": [
+            20,
+            40
+          ],
+          "initial_pixel_sha256": "305ba82ca485f1f446aca0843cba7401f48e82da010751a8f8bea191c641b356"
+        },
+        {
+          "char": "ı",
+          "base": "i",
+          "gid": 140,
+          "box": [
+            177,
+            297,
+            11,
+            40
+          ],
+          "pixels_sha256": "2b831779a32679cace582a9c6c15b38abd53b549153858b7014eb3f5e0d0f031",
+          "source_gid": 4294967295,
+          "donor_gid": 71,
+          "donor_metric": [
+            0,
+            0,
+            233,
+            169,
+            11,
+            40,
+            -1,
+            -2
+          ],
+          "donor_pixel_sha256": "848441bba63655ca1681e9729d455ad23965e638e7cef057f5736568e405b329",
+          "metric": [
+            0,
+            0,
+            177,
+            297,
+            11,
+            40,
+            -1,
+            -2
+          ],
+          "map_offset": 2260,
+          "png": "game_3_0131.png",
+          "mode": "RGBA",
+          "size": [
+            11,
+            40
+          ],
+          "initial_pixel_sha256": "2b831779a32679cace582a9c6c15b38abd53b549153858b7014eb3f5e0d0f031"
+        },
+        {
+          "char": "ö",
+          "base": "o",
+          "gid": 122,
+          "box": [
+            192,
+            297,
+            20,
+            40
+          ],
+          "pixels_sha256": "b47613de26f6ecc1a883d409ba60d59778d87ae3c243475b82e7d8fe1a11e778",
+          "source_gid": 122,
+          "donor_gid": 77,
+          "donor_metric": [
+            0,
+            0,
+            107,
+            211,
+            20,
+            40,
+            -1,
+            -1
+          ],
+          "donor_pixel_sha256": "036836c2f1154c9affa2ca0bb45c7f896a690df274bf9edd109b913de5aae6e2",
+          "metric": [
+            0,
+            0,
+            192,
+            297,
+            20,
+            40,
+            -1,
+            -1
+          ],
+          "map_offset": 2024,
+          "png": "game_3_00f6.png",
+          "mode": "RGBA",
+          "size": [
+            20,
+            40
+          ],
+          "initial_pixel_sha256": "b47613de26f6ecc1a883d409ba60d59778d87ae3c243475b82e7d8fe1a11e778"
+        },
+        {
+          "char": "ş",
+          "base": "s",
+          "gid": 141,
+          "box": [
+            216,
+            297,
+            17,
+            40
+          ],
+          "pixels_sha256": "d795b5c4bef89b531b37caa7b065a8ff5feedb596a8f75c034a3bdc7307180bb",
+          "source_gid": 4294967295,
+          "donor_gid": 81,
+          "donor_metric": [
+            0,
+            0,
+            192,
+            211,
+            17,
+            40,
+            -1,
+            0
+          ],
+          "donor_pixel_sha256": "580e26878428138d0acc9aa0367c3488ba76322e614e7ad910f2defcb8517f78",
+          "metric": [
+            0,
+            0,
+            216,
+            297,
+            17,
+            40,
+            -1,
+            0
+          ],
+          "map_offset": 2444,
+          "png": "game_3_015f.png",
+          "mode": "RGBA",
+          "size": [
+            17,
+            40
+          ],
+          "initial_pixel_sha256": "d795b5c4bef89b531b37caa7b065a8ff5feedb596a8f75c034a3bdc7307180bb"
+        },
+        {
+          "char": "ü",
+          "base": "u",
+          "gid": 126,
+          "box": [
+            2,
+            340,
+            19,
+            40
+          ],
+          "pixels_sha256": "655f316f1a56147baaa491252bc8ad107d051f393e049a2e988686b2bc1cd3c4",
+          "source_gid": 126,
+          "donor_gid": 83,
+          "donor_metric": [
+            0,
+            0,
+            228,
+            211,
+            19,
+            40,
+            -1,
+            -2
+          ],
+          "donor_pixel_sha256": "7a51fb22096b32c7b532b582f1529c8fa220284d0f439bf708c2060e8f0bb514",
+          "metric": [
+            0,
+            0,
+            2,
+            340,
+            19,
+            40,
+            -1,
+            -2
+          ],
+          "map_offset": 2048,
+          "png": "game_3_00fc.png",
+          "mode": "RGBA",
+          "size": [
+            19,
+            40
+          ],
+          "initial_pixel_sha256": "655f316f1a56147baaa491252bc8ad107d051f393e049a2e988686b2bc1cd3c4"
+        }
+      ]
+    }
+  },
+  "home_font": {
+    "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb": {
+      "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+      "source_geometry": [
+        29,
+        31,
+        25,
+        30,
+        4096,
+        14,
+        1,
+        8,
+        32,
+        256
+      ],
+      "source_metric_count": 108,
+      "glyphs": [
+        {
+          "char": "K",
+          "gid": 108,
+          "metric": [
+            0,
+            18,
+            17
+          ],
+          "page": 13,
+          "roi": [
+            1,
+            129,
+            30,
+            160
+          ],
+          "png": "home_glyph_004b.png",
+          "mode": "L",
+          "size": [
+            29,
+            31
+          ],
+          "initial_pixel_sha256": "3cdeed672fa78a7fce1362fa4f8e2099d9be5623cc996b5913c66c836f5de27c"
+        },
+        {
+          "char": "Y",
+          "gid": 109,
+          "metric": [
+            0,
+            18,
+            17
+          ],
+          "page": 13,
+          "roi": [
+            1,
+            161,
+            30,
+            192
+          ],
+          "png": "home_glyph_0059.png",
+          "mode": "L",
+          "size": [
+            29,
+            31
+          ],
+          "initial_pixel_sha256": "136c193c77ad7786622da57d9ed3450afc0a0da54a73eb97fec3c9b6af85a4bc"
+        },
+        {
+          "char": "Ç",
+          "gid": 110,
+          "metric": [
+            0,
+            19,
+            19
+          ],
+          "page": 13,
+          "roi": [
+            1,
+            193,
+            30,
+            224
+          ],
+          "png": "home_glyph_00c7.png",
+          "mode": "L",
+          "size": [
+            29,
+            31
+          ],
+          "initial_pixel_sha256": "850fb09c33216edf0dedd7b2f824e966ffa85c1350b17a71de70e60e5a2d7551"
+        },
+        {
+          "char": "Ö",
+          "gid": 111,
+          "metric": [
+            0,
+            20,
+            20
+          ],
+          "page": 13,
+          "roi": [
+            1,
+            225,
+            30,
+            256
+          ],
+          "png": "home_glyph_00d6.png",
+          "mode": "L",
+          "size": [
+            29,
+            31
+          ],
+          "initial_pixel_sha256": "bc0b66522f072ac4c86ab5d12de218b8528a0632cbb23fe4896f55a9e8b34b5f"
+        },
+        {
+          "char": "Ü",
+          "gid": 112,
+          "metric": [
+            0,
+            19,
+            19
+          ],
+          "page": 14,
+          "roi": [
+            1,
+            1,
+            30,
+            32
+          ],
+          "png": "home_glyph_00dc.png",
+          "mode": "L",
+          "size": [
+            29,
+            31
+          ],
+          "initial_pixel_sha256": "e475d92e167b42ed856b5b0db378980890b35bfe1056e59a8f4d171c05b4d5db"
+        },
+        {
+          "char": "ç",
+          "gid": 113,
+          "metric": [
+            0,
+            13,
+            13
+          ],
+          "page": 14,
+          "roi": [
+            1,
+            33,
+            30,
+            64
+          ],
+          "png": "home_glyph_00e7.png",
+          "mode": "L",
+          "size": [
+            29,
+            31
+          ],
+          "initial_pixel_sha256": "b3e9362036ef0ac0a8607dc723a9112d665226346417143d2f74ede6dbbcf67f"
+        },
+        {
+          "char": "ö",
+          "gid": 114,
+          "metric": [
+            0,
+            14,
+            14
+          ],
+          "page": 14,
+          "roi": [
+            1,
+            65,
+            30,
+            96
+          ],
+          "png": "home_glyph_00f6.png",
+          "mode": "L",
+          "size": [
+            29,
+            31
+          ],
+          "initial_pixel_sha256": "d796d0fc37d3a549e32f14c8d4cd76a57bbaa796e504dc0453ecf2f75c9126b4"
+        },
+        {
+          "char": "Ğ",
+          "gid": 115,
+          "metric": [
+            0,
+            20,
+            20
+          ],
+          "page": 14,
+          "roi": [
+            1,
+            97,
+            30,
+            128
+          ],
+          "png": "home_glyph_011e.png",
+          "mode": "L",
+          "size": [
+            29,
+            31
+          ],
+          "initial_pixel_sha256": "382e8c55a13a284d1cc9c8e50fe40c5a84178e408dc34f2f66197bce63b5d964"
+        },
+        {
+          "char": "ğ",
+          "gid": 116,
+          "metric": [
+            0,
+            14,
+            14
+          ],
+          "page": 14,
+          "roi": [
+            1,
+            129,
+            30,
+            160
+          ],
+          "png": "home_glyph_011f.png",
+          "mode": "L",
+          "size": [
+            29,
+            31
+          ],
+          "initial_pixel_sha256": "1b8dbe016b9485fe0bca4cd0d0f0affc0d93df7682e74a0f22dcd3a85e6966a1"
+        },
+        {
+          "char": "İ",
+          "gid": 117,
+          "metric": [
+            0,
+            7,
+            7
+          ],
+          "page": 14,
+          "roi": [
+            1,
+            161,
+            30,
+            192
+          ],
+          "png": "home_glyph_0130.png",
+          "mode": "L",
+          "size": [
+            29,
+            31
+          ],
+          "initial_pixel_sha256": "cc47e1f25cac3fd496703599ec2456b4cde54a1fedb46532d041750c98fbf48e"
+        },
+        {
+          "char": "ı",
+          "gid": 118,
+          "metric": [
+            0,
+            7,
+            7
+          ],
+          "page": 14,
+          "roi": [
+            1,
+            193,
+            30,
+            224
+          ],
+          "png": "home_glyph_0131.png",
+          "mode": "L",
+          "size": [
+            29,
+            31
+          ],
+          "initial_pixel_sha256": "662c6584b8ba8d871f043b988ad7ea1aeb3933e1e6faebc845db8a4fb669ceb8"
+        },
+        {
+          "char": "Ş",
+          "gid": 119,
+          "metric": [
+            0,
+            17,
+            17
+          ],
+          "page": 14,
+          "roi": [
+            1,
+            225,
+            30,
+            256
+          ],
+          "png": "home_glyph_015e.png",
+          "mode": "L",
+          "size": [
+            29,
+            31
+          ],
+          "initial_pixel_sha256": "90b6d320831629b5871cbe09a5a60fe178960ae081f3116a650e6a89ecdba5a5"
+        },
+        {
+          "char": "ş",
+          "gid": 120,
+          "metric": [
+            0,
+            13,
+            13
+          ],
+          "page": 15,
+          "roi": [
+            1,
+            1,
+            30,
+            32
+          ],
+          "png": "home_glyph_015f.png",
+          "mode": "L",
+          "size": [
+            29,
+            31
+          ],
+          "initial_pixel_sha256": "3204d2ac51c440ddda56b9591fd368eebd9b474615e985daae9dd19caf3f781c"
+        }
+      ]
+    }
+  },
+  "label": {
+    "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437": {
+      "member": "/arc/timg/tx_btn_00.tpl",
+      "text": "Kapat",
+      "source_bbox": [
+        20,
+        5,
+        118,
+        35
+      ],
+      "roi": [
+        27,
+        5,
+        110,
+        35
+      ],
+      "native_size": [
+        136,
+        40
+      ],
+      "data_offset": 64,
+      "png": "home_label_00.png",
+      "mode": "L",
+      "size": [
+        83,
+        30
+      ],
+      "initial_pixel_sha256": "8c9e9dc71c5373b00c925b83af80aab2606cb94ba9d9e8ddeba07d89cf3470e6"
+    },
+    "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70": {
+      "member": "/arc/timg/tx_btn_L_00.tpl",
+      "text": "Wii Menüsü",
+      "source_bbox": [
+        61,
+        21,
+        178,
+        43
+      ],
+      "roi": [
+        42,
+        21,
+        197,
+        43
+      ],
+      "native_size": [
+        240,
+        64
+      ],
+      "data_offset": 64,
+      "png": "home_label_01.png",
+      "mode": "L",
+      "size": [
+        155,
+        22
+      ],
+      "initial_pixel_sha256": "be15b145f65226222535931aca0174598d4d47ecea359a3024ffb8ece4d0c81e"
+    },
+    "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c": {
+      "member": "/arc/timg/tx_btn_L_11.tpl",
+      "text": "Sıfırla",
+      "source_bbox": [
+        85,
+        21,
+        157,
+        43
+      ],
+      "roi": [
+        83,
+        21,
+        159,
+        43
+      ],
+      "native_size": [
+        240,
+        64
+      ],
+      "data_offset": 64,
+      "png": "home_label_02.png",
+      "mode": "L",
+      "size": [
+        76,
+        22
+      ],
+      "initial_pixel_sha256": "1b80165b1abc22aa2ac525442aeaa79dc8ceb8b98dfd63ffc7dba63baf8019ea"
+    },
+    "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86": {
+      "member": "/arc/timg/tx_cntrl_00.tpl",
+      "text": "Wii Remote Ayarları",
+      "source_bbox": [
+        82,
+        4,
+        342,
+        31
+      ],
+      "roi": [
+        84,
+        4,
+        339,
+        31
+      ],
+      "native_size": [
+        424,
+        32
+      ],
+      "data_offset": 64,
+      "png": "home_label_03.png",
+      "mode": "L",
+      "size": [
+        255,
+        27
+      ],
+      "initial_pixel_sha256": "2c808bc0b9d7eb31c4fdb7828259a0c3f25795bd35d56233f71debadfa12a979"
+    },
+    "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced": {
+      "member": "/arc/timg/tx_cntrl_01.tpl",
+      "text": "Wii Remote Ayarlarını Kapat",
+      "source_bbox": [
+        42,
+        4,
+        382,
+        31
+      ],
+      "roi": [
+        28,
+        4,
+        395,
+        31
+      ],
+      "native_size": [
+        424,
+        32
+      ],
+      "data_offset": 64,
+      "png": "home_label_04.png",
+      "mode": "L",
+      "size": [
+        367,
+        27
+      ],
+      "initial_pixel_sha256": "01f544d63d15ecde56a852cf16d5aa5f2d1d536d781b0092fc8f24aace4d1503"
+    },
+    "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d": {
+      "member": "/arc/timg/tx_msgBtn_00.tpl",
+      "text": "Evet",
+      "source_bbox": [
+        77,
+        5,
+        122,
+        27
+      ],
+      "roi": [
+        70,
+        5,
+        128,
+        27
+      ],
+      "native_size": [
+        200,
+        32
+      ],
+      "data_offset": 64,
+      "png": "home_label_05.png",
+      "mode": "L",
+      "size": [
+        58,
+        22
+      ],
+      "initial_pixel_sha256": "3ea65e4152e767b83f537f2b51763c9ed3c414c8fb02954fee6845b94d2fc838"
+    },
+    "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff": {
+      "member": "/arc/timg/tx_msgBtn_01.tpl",
+      "text": "Hayır",
+      "source_bbox": [
+        84,
+        5,
+        118,
+        27
+      ],
+      "roi": [
+        73,
+        5,
+        128,
+        27
+      ],
+      "native_size": [
+        200,
+        32
+      ],
+      "data_offset": 64,
+      "png": "home_label_06.png",
+      "mode": "L",
+      "size": [
+        55,
+        22
+      ],
+      "initial_pixel_sha256": "a8e9fa53c173ef391807887d90e16d860495ff244a0fc0baba2a5cdb5d38096f"
+    },
+    "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42": {
+      "member": "/arc/timg/tx_optnBtn_10.tpl",
+      "text": "Açık",
+      "source_bbox": [
+        47,
+        21,
+        81,
+        43
+      ],
+      "roi": [
+        41,
+        21,
+        87,
+        43
+      ],
+      "native_size": [
+        128,
+        64
+      ],
+      "data_offset": 64,
+      "png": "home_label_07.png",
+      "mode": "L",
+      "size": [
+        46,
+        22
+      ],
+      "initial_pixel_sha256": "a96c204471b635e05c76a8447174ae20bacf35550baef9f2189fc15c3af4dacd"
+    },
+    "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11": {
+      "member": "/arc/timg/tx_optnBtn_11.tpl",
+      "text": "Kapalı",
+      "source_bbox": [
+        48,
+        21,
+        82,
+        43
+      ],
+      "roi": [
+        33,
+        21,
+        97,
+        43
+      ],
+      "native_size": [
+        128,
+        64
+      ],
+      "data_offset": 64,
+      "png": "home_label_08.png",
+      "mode": "L",
+      "size": [
+        64,
+        22
+      ],
+      "initial_pixel_sha256": "1d3df0e458b53cd7d9132847d3f65e322bb6dd8e477be6b8656f174fe4d3387e"
+    },
+    "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e": {
+      "member": "/arc/timg/tx_optnBtn_20.tpl",
+      "text": "Yeniden Bağlan",
+      "source_bbox": [
+        93,
+        21,
+        229,
+        43
+      ],
+      "roi": [
+        78,
+        21,
+        244,
+        43
+      ],
+      "native_size": [
+        320,
+        64
+      ],
+      "data_offset": 64,
+      "png": "home_label_09.png",
+      "mode": "L",
+      "size": [
+        166,
+        22
+      ],
+      "initial_pixel_sha256": "c44f480ebf4ebf92f43ca7e94ba2f3310bf9bbbcfd9210a379065d443ade967b"
+    },
+    "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504": {
+      "member": "/arc/timg/tx_optn_00.tpl",
+      "text": "Ses",
+      "source_bbox": [
+        8,
+        21,
+        104,
+        43
+      ],
+      "roi": [
+        31,
+        21,
+        80,
+        43
+      ],
+      "native_size": [
+        112,
+        64
+      ],
+      "data_offset": 64,
+      "png": "home_label_10.png",
+      "mode": "L",
+      "size": [
+        49,
+        22
+      ],
+      "initial_pixel_sha256": "a1807788d2abfde6e3dc89a57a0c8286c60bb499b8ea6399fd3841f0e8aa3fe2"
+    },
+    "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362": {
+      "member": "/arc/timg/tx_optn_10.tpl",
+      "text": "Titreşim",
+      "source_bbox": [
+        10,
+        21,
+        104,
+        43
+      ],
+      "roi": [
+        16,
+        21,
+        97,
+        43
+      ],
+      "native_size": [
+        112,
+        64
+      ],
+      "data_offset": 64,
+      "png": "home_label_11.png",
+      "mode": "L",
+      "size": [
+        81,
+        22
+      ],
+      "initial_pixel_sha256": "301dd7a6d0a9749a3be859d5c8df36bfca4386f6a33cdfd29885b1d7a117dbbf"
+    },
+    "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f": {
+      "member": "/arc/timg/tx_optn_20.tpl",
+      "text": "Bağlantı",
+      "source_bbox": [
+        0,
+        21,
+        112,
+        43
+      ],
+      "roi": [
+        0,
+        21,
+        84,
+        43
+      ],
+      "native_size": [
+        112,
+        64
+      ],
+      "data_offset": 64,
+      "png": "home_label_12.png",
+      "mode": "L",
+      "size": [
+        84,
+        22
+      ],
+      "initial_pixel_sha256": "389988498b8254230b74f7f77cebf715cb8d5355a76c7cc990f34c7bf5704036"
+    },
+    "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3": {
+      "member": "/arc/timg/tx_ttl_wrd_a.tpl",
+      "text": "HOME Menüsü",
+      "source_bbox": [
+        1,
+        5,
+        222,
+        35
+      ],
+      "roi": [
+        0,
+        5,
+        272,
+        35
+      ],
+      "native_size": [
+        368,
+        40
+      ],
+      "data_offset": 64,
+      "png": "home_label_13.png",
+      "mode": "L",
+      "size": [
+        272,
+        30
+      ],
+      "initial_pixel_sha256": "475e840f0aec4d4d10ba94daba6550da2eeb895ac0bb05020d0889af940ba471"
+    }
+  }
+}

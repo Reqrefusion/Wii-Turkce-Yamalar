@@ -1,0 +1,307 @@
+﻿member,index,key,EN,TR
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,0,guiPs2ErrController,The ,The 
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,1,guiPs2ErrController2,The ,The 
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,2,guiXboxErrController,Please reconnect the controller and press {s:C1} to continue.,Lütfen kumandayı yeniden bağla ve devam etmek için {s:C1} tuşuna bas.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,3,guiXboxErrController2,Please reconnect the controller to port {v:lastController} and press {s:C1} to continue.,Lütfen kumandayı {v:lastController} numaralı bağlantı noktasına yeniden bağla ve devam etmek için {s:C1} tuşuna bas.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,4,guiXbox360ErrController,Please reconnect the Xbox 360 Controller and{n}{n}press {s:C1} to continue.,Lütfen Xbox 360 kumandasını yeniden bağla ve{n}{n}devam etmek için {s:C1} tuşuna bas.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,5,guiGcnErrController,No controller.,Kumanda yok.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,6,guiGcnErrController2,No controller.,Kumanda yok.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,7,guiWiiErrController,Communications with the Wii Remote have been interrupted.,Wii kumandasıyla bağlantı kesildi.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,8,guiWiiErrController2,Communications with the Wii Remote ({v:lastController}P) have been interrupted.,Wii kumandasıyla ({v:lastController}P) bağlantı kesildi.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,9,guiWiiErrControllerExt,Connect Nunchuk to the Wii Remote.,Nunchuk'u Wii kumandasına bağla.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,10,guiWiiErrControllerExt2,Connect Nunchuk to the Wii Remote ({v:lastController}P).,Nunchuk'u Wii kumandasına ({v:lastController}P) bağla.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,11,guiPs3ErrController,Please reconnect the wireless controller to continue.,Devam etmek için kablosuz kumandayı yeniden bağla.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,12,guiPs3ErrController2,Please reconnect the wireless controller {v:lastController} to continue.,Devam etmek için {v:lastController} numaralı kablosuz kumandayı yeniden bağla.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,13,guiPs3ErrMoveController2,Please reconnect the motion controller {v:lastController} to continue.,Devam etmek için {v:lastController} numaralı hareket kumandasını yeniden bağla.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,14,guiPs3ErrControllerExt,Please connect the PlayStation®Eye to continue.,Devam etmek için PlayStation®Eye'ı bağla.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,15,guiPs3ErrControllerExt2,Please connect the PlayStation®Eye to continue.,Devam etmek için PlayStation®Eye'ı bağla.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,16,guiErrController,Controller Error.,Kumanda hatası.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,17,guiErrController2,Controller Error {v:lastController}.,Kumanda hatası: {v:lastController}.
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,18,sym,© ®,© ®
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,19,ctrlpane_ready,Press {s:c1} if ready,Hazırsan {s:c1} tuşuna bas
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,20,ctrlpane_uready,Press {s:B1} if not ready,Hazır değilsen {s:B1} tuşuna bas
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,21,ctrlpane_start,Press {s:B1} to start,Başlamak için {s:B1} tuşuna bas
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,22,ctrlpane_cancel,Press {s:B2} to cancel,İptal için {s:B2} tuşuna bas
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,23,ctrlpane_cancel_nun,Press {s:B2} to cancel,İptal için {s:B2} tuşuna bas
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,24,ctrlpane_cancel_zapp,Press {s:R2} to cancel,İptal için {s:R2} tuşuna bas
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,25,ctrlpane_cancel_ts,Press {s:L2} to cancel,İptal için {s:L2} tuşuna bas
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,26,ctrlpane_cancel_tse,Press {s:L2} to cancel,İptal için {s:L2} tuşuna bas
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,27,ctrlpane_notsigned,Not signed in,Oturum açılmadı
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,28,ctrlpane_guest,Guest,Misafir
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,29,keyb_space,Space,Boşluk
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,30,keyb_delete,Delete,Sil
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,31,keyb_caps,Caps,Büyük Harf
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,32,keyb_cancel,Cancel,İptal
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,33,keyb_accept,Accept,Onayla
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,34,ts_calibrate,You should calibrate your Top Shot Elite controller before playing. You can access the calibration page by going to  My Profile and selecting Calibrate Controller. Do you want to calibrate your controller now?,Oynamadan önce Top Shot Elite kumandanı kalibre etmelisin. Profilim menüsünden Kumandayı Kalibre Et seçeneğine giderek kalibrasyon yapabilirsin. Kumandanı şimdi kalibre etmek ister misin?
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,35,but_yes,Yes,Evet
+INTERFACE\SCRIPTS\GUICOMMON\COMMONTEXT_EN.INC,36,but_no,No,Hayır
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,0,msgboxb_manage,Return to the Wii Menu\nData Management screen,Wii Menüsü'ndeki\nVeri Yönetimi ekranına dön
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,1,msgboxb_del,Delete file,Dosyayı sil
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,2,msgboxb_format,Format,Biçimlendir
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,3,msgboxb_retry,Retry,Tekrar Dene
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,4,msgboxb_contl,{p}Continue without loading{~p},{p}Yüklemeden devam et{~p}
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,5,msgboxb_cont,{p}Continue without saving{~p},{p}Kaydetmeden devam et{~p}
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,6,msgboxb_load,Load,Yükle
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,7,msgboxb_save,Save,Kaydet
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,8,msgboxb_ok,OK,Tamam
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,9,msgboxb_cancel,Cancel,İptal
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,10,msgboxb_yes,Yes,Evet
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,11,msgboxb_no,No,Hayır
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,12,msgboxb_back,Back,Geri
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,13,msgboxb_seldev,{p}Select Storage Device{~p},{p}Depolama Aygıtı Seç{~p}
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,14,msgboxb_signin,{p}Sign In{~p},{p}Oturum Aç{~p}
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,15,msgboxb_select,{p}{s:B1} Continue{~p},{p}{s:B1} Devam{~p}
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,16,msgboxb_tcancel,{p}{s:B2} Cancel{~p},{p}{s:B2} İptal{~p}
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,17,msgboxb_tback,{p}{s:B2} Back{~p},{p}{s:B2} Geri{~p}
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,18,msgboxb_tyes,{p}{s:B1} Yes{~p},{p}{s:B1} Evet{~p}
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,19,msgboxb_tno,{p}{s:B1} No{~p},{p}{s:B1} Hayır{~p}
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,20,msgboxb_tretry,{p}{s:B1} Retry{~p},{p}{s:B1} Tekrar Dene{~p}
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\MCSTRINGS_EN.INC,21,msgboxb_tcontsave,{p}{s:B2} Continue without saving{~p},{p}{s:B2} Kaydetmeden devam et{~p}
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,0,wii_nocard,wii_nocard,wii_nocard
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,1,wii_nospace,There is not enough free space. {p}{v:gameName}{~p} requires at least {v:mc_space} to save a new file. Existing files may be loaded and overwritten.,Yeterli boş alan yok. {p}{v:gameName}{~p} yeni bir dosya kaydetmek için en az {v:mc_space} blok boş alan gerektiriyor. Mevcut dosyalar yüklenip üzerine yazılabilir.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,2,wii_saveask,Save Profile?,Profil kaydedilsin mi?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,3,wii_saveprog,Saving in progress. Please do not touch the Power Button or RESET.,Veriler kaydediliyor. Lütfen POWER veya RESET düğmesine basma.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,4,wii_savefail,Save Failed!,Kayıt başarısız!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,5,wii_savesucc,Save successful!,Başarıyla kaydedildi!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,6,wii_savecancel,Do you want to continue without saving?\nThe autosave feature will be turned off.,Kaydetmeden devam etmek istiyor musun?\nOtomatik kayıt özelliği kapatılacak.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,7,wii_overask,Overwrite profile?,Mevcut profilin üzerine yazılsın mı?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,8,wii_overprog,Overwriting in progress. Please do not touch the Power Button or RESET.,Verilerin üzerine yazılıyor. Lütfen POWER veya RESET düğmesine basma.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,9,wii_overfail,Overwrite Failed!,Üzerine yazılamadı!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,10,wii_oversucc,Overwrite successful!,Başarıyla üzerine yazıldı!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,11,wii_autoask,Data has changed. Overwrite previous {p}{v:gameName}{~p} data?,Veriler değişti. Önceki {p}{v:gameName}{~p} verilerinin üzerine yazılsın mı?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,12,wii_autocancel,Cancel save?,Kayıt iptal edilsin mi?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,13,wii_autoprog,Autosaving in progress. Please do not touch the Power Button or RESET.,Veriler otomatik olarak kaydediliyor. Lütfen POWER veya RESET düğmesine basma.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,14,wii_autofail_nospace,Autosave failed!,Otomatik kayıt başarısız!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,15,wii_autofail_noformat,wii_autofail_noformat,wii_autofail_noformat
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,16,wii_autofail_nocard,Autosave failed!,Otomatik kayıt başarısız!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,17,wii_autofail,Autosave failed!,Otomatik kayıt başarısız!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,18,wii_autoaskoff,Do you want to turn Autosave off?,Otomatik kaydı kapatmak istiyor musun?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,19,wii_loadask,Load profile?,Profil yüklensin mi?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,20,wii_loadnodata,There is no {p}{v:gameName}{~p} save data.,{p}{v:gameName}{~p} için kayıt verisi bulunamadı.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,21,wii_loadprog,Loading in progress. Please do not touch the Power Button or RESET.,Veriler yükleniyor. Lütfen POWER veya RESET düğmesine basma.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,22,wii_loadfail,Load Failed!,Yüklenemedi!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,23,wii_loadfailcorrupt,Load failed! Data may be corrupt.,Yüklenemedi! Veriler bozuk olabilir.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,24,wii_loadsucc,Load successful!,Başarıyla yüklendi!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,25,wii_deleteask,Delete profile?,Profil silinsin mi?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,26,wii_deleteprog,Deleting in progress. Please do not touch the Power Button or RESET.,Veriler siliniyor. Lütfen POWER veya RESET düğmesine basma.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,27,wii_deletefail,Delete Failed!,Silinemedi!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,28,wii_deletesucc,Delete successful.,Başarıyla silindi.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,29,wii_bootnospace,There is not enough free space. {p}{v:gameName}{~p} requires at least {v:mc_space} to save a new file. Existing files may be loaded and overwritten.,Yeterli boş alan yok. {p}{v:gameName}{~p} yeni bir dosya kaydetmek için en az {v:mc_space} blok boş alan gerektiriyor. Mevcut dosyalar yüklenip üzerine yazılabilir.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,30,wii_bootnocard,wii_bootnocard,wii_bootnocard
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,31,wii_bootnocardauto,wii_bootnocardauto,wii_bootnocardauto
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,32,wii_corruptask,This file cannot be used because the data is corrupted.\n,Veriler bozuk olduğundan bu dosya kullanılamıyor.\n
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,33,wii_corruptprog,Deleting corrupt file. Do not turn off the power.,Bozuk dosya siliniyor. Gücü kapatma.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,34,wii_badtype,wii_badtype,wii_badtype
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,35,wii_sysnospacefs,There is no more available space in Wii system memory. Refer to the Wii Operations Manual for further information.,Wii sistem belleğinde boş alan kalmadı. Ayrıntılı bilgi için Wii kullanım kılavuzuna bak.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,36,wii_fsnoblocks,There is not enough available space in Wii system memory. Create {v:mc_space} of free space either by moving data to an SD Card or deleting data in the Wii console's Data Management screen.,Wii sistem belleğinde yeterli boş alan yok. Verileri SD karta taşıyarak veya Wii konsolundaki Veri Yönetimi ekranından silerek {v:mc_space} blok boş alan aç.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,37,wii_fsnofiles,There is not enough available space in Wii system memory. Either move data to an SD Card or delete data in the Wii console's Data Management screen.,Wii sistem belleğinde yeterli boş alan yok. Verileri SD karta taşı veya Wii konsolundaki Veri Yönetimi ekranından sil.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,38,wii_damaged,The Wii system memory has been damaged. Refer to the Wii Operations Manual for further instructions.,Wii sistem belleği hasarlı. Ayrıntılı talimatlar için Wii kullanım kılavuzuna bak.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,39,wii_checking,"Checking, please wait.","Kontrol ediliyor, lütfen bekle."
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,40,wiib_man,Return to the Wii Menu\nData Management screen,Wii Menüsü'ndeki\nVeri Yönetimi ekranına dön
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,41,wiib_del,Delete File,Dosyayı Sil
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,42,wiib_format,wiib_format,wiib_format
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,43,wiib_retry,Retry,Tekrar Dene
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,44,wiib_contl,Continue Without Loading,Yüklemeden Devam Et
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,45,wiib_cont,Continue without saving,Kaydetmeden devam et
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,46,wiib_load,Load,Yükle
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,47,wiib_save,Save,Kaydet
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,48,wiib_ok,Ok,Tamam
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,49,wiib_cancel,Cancel,İptal
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,50,wiib_yes,Yes,Evet
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,51,wiib_no,No,Hayır
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,52,wiib_select,{s:B1}Continue,{s:B1}Devam
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,53,wiib_tcancel,{s:B2}Cancel,{s:B2}İptal
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.DEF,54,wiib_tback,{s:B2}Back,{s:B2}Geri
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,0,wii_saveask,Save Profile?,Profil kaydedilsin mi?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,1,wii_saveprog,Saving in progress. Please do not touch the POWER Button or RESET.,Veriler kaydediliyor. Lütfen POWER veya RESET düğmesine basma.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,2,wii_savefail,Save Failed!,Kayıt başarısız!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,3,wii_savesucc,Save successful!,Başarıyla kaydedildi!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,4,wii_savecancel,Do you want to continue without saving?\nThe autosave feature will be turned off.,Kaydetmeden devam etmek istiyor musun?\nOtomatik kayıt özelliği kapatılacak.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,5,wii_overask,Overwrite profile?,Mevcut profilin üzerine yazılsın mı?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,6,wii_overprog,Overwriting in progress. Please do not touch the POWER Button or RESET.,Verilerin üzerine yazılıyor. Lütfen POWER veya RESET düğmesine basma.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,7,wii_overfail,Overwrite Failed!,Üzerine yazılamadı!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,8,wii_oversucc,Overwrite successful!,Başarıyla üzerine yazıldı!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,9,wii_autoask,Data has changed. Overwrite previous {p}{v:gameName}{~p} data?,Veriler değişti. Önceki {p}{v:gameName}{~p} verilerinin üzerine yazılsın mı?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,10,wii_autocancel,Cancel save?,Kayıt iptal edilsin mi?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,11,wii_autoprog,Autosaving in progress. Please do not touch the POWER Button or RESET.,Veriler otomatik olarak kaydediliyor. Lütfen POWER veya RESET düğmesine basma.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,12,wii_autofail_nospace,Autosave failed!,Otomatik kayıt başarısız!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,13,wii_autofail_nocard,Autosave failed!,Otomatik kayıt başarısız!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,14,wii_autofail,Autosave failed!,Otomatik kayıt başarısız!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,15,wii_autoaskoff,Do you want to turn Autosave off?,Otomatik kaydı kapatmak istiyor musun?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,16,wii_loadask,Load profile?,Profil yüklensin mi?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,17,wii_loadnodata,There is no {p}{v:gameName}{~p} save data.,{p}{v:gameName}{~p} için kayıt verisi bulunamadı.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,18,wii_loadprog,Loading in progress. Please do not touch the POWER Button or RESET.,Veriler yükleniyor. Lütfen POWER veya RESET düğmesine basma.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,19,wii_loadfail,Load Failed!,Yüklenemedi!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,20,wii_loadfailcorrupt,Load failed! Data may be corrupt.,Yüklenemedi! Veriler bozuk olabilir.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,21,wii_loadsucc,Load successful!,Başarıyla yüklendi!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,22,wii_deleteask,Delete profile?,Profil silinsin mi?
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,23,wii_deleteprog,Deleting in progress. Please do not touch the POWER Button or RESET.,Veriler siliniyor. Lütfen POWER veya RESET düğmesine basma.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,24,wii_deletefail,Delete Failed!,Silinemedi!
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,25,wii_deletesucc,Delete successful.,Başarıyla silindi.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,26,wii_corruptask,This file cannot be used because the data is corrupted.\n,Veriler bozuk olduğundan bu dosya kullanılamıyor.\n
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,27,wii_corruptprog,Deleting corrupt file. Please do not touch the POWER Button or RESET.,Bozuk dosya siliniyor. Lütfen güç düğmesine veya RESET'e dokunma.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,28,wii_sysnospacefs,There is no more available space in the Wii System Memory. Refer to the Wii Operations Manual for further information.,Wii sistem belleğinde boş alan kalmadı. Ayrıntılı bilgi için Wii kullanım kılavuzuna bak.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,29,wii_fsnoblocks,There is not enough available space in the Wii System Memory. Create {v:mc_space} blocks of free space either by moving data to an SD Card or deleting data in the Wii console's Data Management screen.,Wii sistem belleğinde yeterli boş alan yok. Verileri SD karta taşıyarak veya Wii konsolundaki Veri Yönetimi ekranından silerek {v:mc_space} blok boş alan aç.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,30,wii_fsnofiles,There is not enough available space in the Wii System Memory. Either move data to an SD Card or delete data in the Wii console's Data Management screen.,Wii sistem belleğinde yeterli boş alan yok. Verileri SD karta taşı veya Wii konsolundaki Veri Yönetimi ekranından sil.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,31,wii_damaged,The Wii System Memory has been damaged. Refer to the Wii Operations Manual for details.,Wii sistem belleği hasarlı. Ayrıntılı bilgi için Wii kullanım kılavuzuna bak.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,32,wii_NAND11,Could not access the Wii System Memory. Refer to the Wii Operations Manual for details.,Wii sistem belleğine erişilemedi. Ayrıntılı bilgi için Wii kullanım kılavuzuna bak.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,33,wii_NAND12,An error occurred while accessing the Wii System Memory. Refer to the Wii Operations Manual for details.,Wii sistem belleğine erişilirken bir hata oluştu. Ayrıntılı bilgi için Wii kullanım kılavuzuna bak.
+INTERFACE\SCRIPTS\GUICOMMON\SAVE\WII\MCSTRINGS_WII_EN.INC,34,wii_checking,"Checking, please wait.","Kontrol ediliyor, lütfen bekle."
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,0,facebook_license_agreement,"{x:0.8}By submitting your email address and password, you certify that you have read and accept Facebook's Terms of Use, agree that Activision may retain and use your information for authentication and other functions solely as required for this application's functionality, which will comply with Facebook's Privacy Policy, and acknowledge that Activision makes no guarantees about the availability of the Facebook features and may withdraw access to such features in its discretion without notice. Facebook's Terms of Use and Privacy Policy can be found on Facebook's website.{~x}","{x:0.8}E-posta adresini ve şifreni göndererek Facebook Kullanım Koşulları'nı okuyup kabul ettiğini, Activision'ın bilgilerini yalnızca bu uygulamanın çalışması için gereken kimlik doğrulama ve diğer işlevlerde saklayıp kullanmasını kabul ettiğini onaylarsın. Bu işlemler Facebook Gizlilik İlkesi'ne uygun olacaktır. Activision, Facebook özelliklerinin kullanılabilirliğini garanti etmez ve dilediğinde haber vermeden erişimi kaldırabilir. Facebook Kullanım Koşulları ve Gizlilik İlkesi Facebook'un sitesinde bulunabilir.{~x}"
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,1,but_accept,Accept,Onayla
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,2,but_decline,Decline,Reddet
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,3,facebook_authenticating,Authenticating...,Kimlik doğrulanıyor...
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,4,invalid_account_or_password,Unable to connect to Facebook. Please check your Email or username and password.,Facebook'a bağlanılamadı. Lütfen e-posta adresini veya kullanıcı adını ve şifreni kontrol et.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,5,facebook_authenticated,You are now connected with Facebook. Share game stories with your friends.,Artık Facebook'a bağlısın. Oyun hikayelerini arkadaşlarınla paylaş.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,6,server_general_error,The Cabela's game server is not available at this time. Please try again later.,Cabela's oyun sunucusuna şu anda erişilemiyor. Lütfen daha sonra tekrar dene.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,7,online_connection_lost_360,You have been disconnected from Xbox LIVE.,Xbox LIVE bağlantın kesildi.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,8,online_connection_lost_ps3,You have been disconnected from PlayStation®Network.,PlayStation®Network bağlantın kesildi.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,9,online_connection_lost_return,Returning to the previous menu.,Önceki menüye dönülüyor.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,10,not_connected_360,You must be connected to Xbox LIVE to access this feature.,Bu özelliği kullanmak için Xbox LIVE'a bağlı olmalısın.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,11,txt_connect_facebook,{p}Login with Facebook{~p},{p}Facebook ile Giriş Yap{~p}
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,12,txt_disconnect_facebook,{p}Logout from Facebook{~p},{p}Facebook'tan Çıkış Yap{~p}
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,13,disconnecting_from_facebook,Logging out from Facebook.,Facebook'tan çıkış yapılıyor.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,14,facebook_disconnected,You are now logged out from Facebook.,Artık Facebook oturumun kapalı.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,15,facebook_post_error,There was an error while sending.,Gönderme sırasında bir hata oluştu.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,16,facebook_connection_error,There was an error with your Facebook connection.,Facebook bağlantısında bir hata oluştu.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,17,facebook_posting,Sending...,Gönderiliyor...
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,18,facebook_posted,Your story has been published to Facebook.,Hikayen Facebook'ta yayımlandı.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,19,txt_auth_title,Login with Facebook,Facebook ile Giriş Yap
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,20,username_label,email,e-posta
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,21,password_label,password,şifre
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,22,txt_connect,Login,Giriş Yap
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,23,fb_enter_username,Please enter your email address or username,Lütfen e-posta adresini veya kullanıcı adını gir
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,24,fb_enter_password,Please enter your Facebook password,Lütfen Facebook şifreni gir
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,25,txt_trademark_facebook,"Facebook is a trademark of Facebook, Inc.","Facebook, Facebook, Inc.'in ticari markasıdır."
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,26,tip_share_1,,
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,27,tip_share_2,{s:B4}Share on Facebook,{s:B4}Facebook'ta Paylaş
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,28,txt_share,Share on Facebook?,Facebook'ta paylaşılsın mı?
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,29,txt_comment,comment,yorum
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,30,txt_title,title,başlık
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,31,txt_caption,caption,alt yazı
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,32,txt_description,description,açıklama
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,33,txt_shared_stories,Shared stories will appear on Facebook,Paylaşılan hikayeler Facebook'ta görünecek
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,34,tip_share_window,{s:B1}Share on Facebook  {s:B2}Back  {s:B3}Add comment,{s:B1}Facebook'ta Paylaş  {s:B2}Geri  {s:B3}Yorum Ekle
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,35,connecting_to_demonware,Connecting...,Bağlanıyor...
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,36,connected_to_demonware,Connected,Bağlandı
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,37,security_code_title,Enter Security Code,Güvenlik Kodunu Gir
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,38,send_code_button,Submit Code,Kodu Gönder
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,39,msg_security_code,This device is not recognized by Facebook.,Bu cihaz Facebook tarafından tanınmıyor.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,40,desc_security_code,Please check your text messages on your registered phone and enter the security code below:,Lütfen kayıtlı telefonundaki mesajları kontrol et ve güvenlik kodunu aşağıya gir:
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,41,invalid_security_code,You have entered an incorrect code. Please try again.,Yanlış kod girdin. Lütfen tekrar dene.
+INTERFACE\SCRIPTS\GUICOMMON\SOCIALNETWORK\TEXT\FACEBOOK_EN.INC,42,enter_security_code,Please enter your security code recieved from Facebook,Lütfen Facebook'tan aldığın güvenlik kodunu gir
+INTERFACE\TEXT\LOADING_EN.INC,0,txt_change_tips,%s Change tip,%s İpucunu değiştir
+INTERFACE\TEXT\LOADING_EN.INC,1,txt_tips_continue,{s:B1} Continue,{s:B1} Devam
+INTERFACE\TEXT\LOADING_EN.INC,2,txt_tips_title,LOADING...,YÜKLENİYOR...
+INTERFACE\TEXT\LOADING_EN.INC,3,txt_profile_change,"{n}THE ACTIVE GAMER PROFILE HAS CHANGED, RETURNING TO THE \""PRESS START\"" SCREEN.{n}","{n}ETKİN OYUNCU PROFİLİ DEĞİŞTİ, \""BAŞLAMAK İÇİN BAS\"" EKRANINA DÖNÜLÜYOR.{n}"
+INTERFACE\TEXT\LOADING_EN.INC,4,guiLoadingST01,{n}Different situations call for different firearms. Press {v:menu_key_firearm_nextgen} to access your inventory.{n},{n}Farklı durumlarda farklı silahlar gerekir. Envanterine erişmek için {v:menu_key_firearm_nextgen} tuşuna bas.{n}
+INTERFACE\TEXT\LOADING_EN.INC,5,guiLoadingST02,{n}Standing still makes you an easier target for predators. You should keep moving during fights.{n},{n}Hareketsiz durursan yırtıcılara kolay hedef olursun. Çatışmalarda hareket etmeye devam et.{n}
+INTERFACE\TEXT\LOADING_EN.INC,6,guiLoadingST03,{n}Remember to dodge  {s:Lstick} + {v:dodge_key} to get out of the way of charging predators.{n},{n}Üzerine saldıran yırtıcılardan sıyrılmak için  {s:Lstick} + {v:dodge_key} ile kaçınmayı unutma.{n}
+INTERFACE\TEXT\LOADING_EN.INC,7,guiLoadingST04,{n}Drive your sled with care. Hitting an obstacle at high speed will hurt and slow you down.{n},{n}Kızağını dikkatli sür. Hızla bir engele çarpmak yaralanmana ve yavaşlamana neden olur.{n}
+INTERFACE\TEXT\LOADING_EN.INC,8,guiLoadingST05,{n}Save your Focus Shots for the big battles; they will increase your chances of coming out alive.{n},{n}Odak Atışlarını büyük mücadelelere sakla; sağ çıkma şansını artırırlar.{n}
+INTERFACE\TEXT\LOADING_EN.INC,9,guiLoadingST06,"{n}Your grapple gun allows you to swing across wide gaps. It only attaches to certain spots, so look for grapple point icons in the environment.{n}","{n}Kanca silahın geniş boşluklardan sallanarak geçmeni sağlar. Yalnızca belirli noktalara tutunur, o yüzden çevrende kanca noktası simgelerini ara.{n}"
+INTERFACE\TEXT\LOADING_EN.INC,10,guiLoadingST07,{n}Togo knows the best hunting spots; follow him to get to your quarry.{n},{n}Togo en iyi av alanlarını bilir; avına ulaşmak için onu takip et.{n}
+INTERFACE\TEXT\LOADING_EN.INC,11,guiLoadingST08,"{n}Keep an eye out for camp fire sites throughout your journey; lighting a fire saves your progress, restores your health and replenishes your Focus Shots.{n}","{n}Yolculuk boyunca kamp ateşi yerlerini gözle; ateş yakmak ilerlemeni kaydeder, canını ve Odak Atışlarını yeniler.{n}"
+INTERFACE\TEXT\LOADING_EN.INC,12,guiLoadingST09,{n}You'll find hidden items scattered throughout the game; some of them hold great rewards.{n},{n}Oyun boyunca gizli eşyalar bulacaksın; bazıları büyük ödüller içerir.{n}
+INTERFACE\TEXT\LOADING_EN.INC,13,guiLoadingST10,{n}These hungry predators are hunting on their turf. Be prepared for ambushes.{n},{n}Bu aç yırtıcılar kendi bölgelerinde avlanıyor. Pusuya hazırlıklı ol.{n}
+INTERFACE\TEXT\LOADING_EN.INC,14,guiLoadingST11,{n}Some items are buried in the snow. You'll need to dig to collect them.{n},{n}Bazı eşyalar kar altında gömülüdür. Toplamak için kazman gerekir.{n}
+INTERFACE\TEXT\LOADING_EN.INC,15,guiLoadingST12,"{n}When your path is blocked, explore your surroundings for other paths or alternate means to continue your journey.{n}",{n}Yolun kapanırsa alternatif geçitler veya yolculuğa devam etmenin başka yolları için çevreni incele.{n}
+INTERFACE\TEXT\LOADING_EN.INC,16,guiLoadingST13,{n}Paths blocked by breakable objects such as icicles can sometimes be cleared by using firearms.{n},{n}Buz sarkıtları gibi kırılabilir nesnelerin kapattığı yollar bazen silahlarla açılabilir.{n}
+INTERFACE\TEXT\LOADING_EN.INC,17,guiLoadingST14,"{n}Activating Focus Shots slows down time for a few moments and reveals animal vitals for precise, deadly shots.{n}",{n}Odak Atışlarını etkinleştirmek zamanı birkaç saniye yavaşlatıp hayvanların hayati bölgelerini gösterir; isabetli atış yapmanı sağlar.{n}
+INTERFACE\TEXT\LOADING_EN.INC,18,guiLoadingST15,"{n}While climbing, repeated bird attacks can cause you to lose your grip. Press {v:jump_key} to recover!{n}",{n}Tırmanırken art arda kuş saldırıları tutunduğun yerden kaymana neden olabilir. Yeniden tutunmak için {v:jump_key} tuşuna bas!{n}
+INTERFACE\TEXT\LOADING_EN.INC,19,guiLoadingSG01,{n}You will be penalized for using the rifle against flying birds.{n},{n}Uçan kuşlara tüfekle ateş etmek puan kaybettirir.{n}
+INTERFACE\TEXT\LOADING_EN.INC,20,guiLoadingSG02,{n}You can switch between the rifle and the shotgun using {v:change_weapon_sg_loading}.{n},{n}Tüfek ile av tüfeği arasında {v:change_weapon_sg_loading} ile geçiş yapabilirsin.{n}
+INTERFACE\TEXT\LOADING_EN.INC,21,guiLoadingSG03,{n}Shotgun is for birds and rifle for everything else.  Use them right to get good scores.{n},"{n}Av tüfeği kuşlar, tüfek diğer hayvanlar içindir.  İyi puan almak için doğru olanı kullan.{n}"
+INTERFACE\TEXT\LOADING_EN.INC,22,guiLoadingSG04,{n}Some downed trophies leave behind power-ups for you to pick up. Shoot them to collect them. Activate them using {v:perk_key_sg}{n},{n}Bazı vurulan avlar geride toplanabilir güçlendirmeler bırakır. Toplamak için onları vur. Etkinleştirmek için {v:perk_key_sg} tuşuna bas.{n}
+INTERFACE\TEXT\LOADING_EN.INC,23,guiLoadingSG05,{n}Shooting a floating power-up picks it up. To use it press {v:perk_key_sg}.{n},{n}Havada duran güçlendirmeyi vurduğunda onu alırsın. Kullanmak için {v:perk_key_sg} tuşuna bas.{n}
+INTERFACE\TEXT\LOADING_EN.INC,24,guiLoadingSG06,{n}Once you have picked up a power-up you can use it at any time by pressing {v:perk_key_sg}. Its effects will last for a limited time.{n},{n}Bir güçlendirme aldıktan sonra istediğin zaman {v:perk_key_sg} tuşuyla kullanabilirsin. Etkisi sınırlı süre devam eder.{n}
+INTERFACE\TEXT\LOADING_EN.INC,25,guiLoadingSG07,{n}Collect and use the Double Points power-up  to get twice the normal score from each trophy.{n},{n}Her avdan normalin iki katı puan almak için Çift Puan güçlendirmesini topla ve kullan.{n}
+INTERFACE\TEXT\LOADING_EN.INC,26,guiLoadingSG08,"{n}To maximize your score, use the Double Points power-up.{n}",{n}Puanını artırmak için Çift Puan güçlendirmesini kullan.{n}
+INTERFACE\TEXT\LOADING_EN.INC,27,guiLoadingSG09,{n}The Rapid Fire power-up increases your firearm's rate of fire.{n},{n}Seri Atış güçlendirmesi silahının atış hızını artırır.{n}
+INTERFACE\TEXT\LOADING_EN.INC,28,guiLoadingSG10,{n}The Rapid Fire power-up helps you deal with tough animals.{n},{n}Seri Atış güçlendirmesi zorlu hayvanlarla başa çıkmana yardım eder.{n}
+INTERFACE\TEXT\LOADING_EN.INC,29,guiLoadingSG11,{n}The Rapid Fire power-up allows you to clear the area faster.{n},{n}Seri Atış güçlendirmesi bölgeyi daha hızlı temizlemeni sağlar.{n}
+INTERFACE\TEXT\LOADING_EN.INC,30,guiLoadingSG12,{n}The Health Pack power-up partially restores your health.{n},{n}Sağlık Paketi güçlendirmesi canını kısmen yeniler.{n}
+INTERFACE\TEXT\LOADING_EN.INC,31,guiLoadingSG13,{n}Use the Health Pack power-up when you're are low on health.{n},{n}Canın azaldığında Sağlık Paketi güçlendirmesini kullan.{n}
+INTERFACE\TEXT\LOADING_EN.INC,32,guiLoadingSG14,{n}The Slow Time power-up slows down time.{n},{n}Zamanı Yavaşlat güçlendirmesi zamanı yavaşlatır.{n}
+INTERFACE\TEXT\LOADING_EN.INC,33,guiLoadingSG15,{n}The Slow Time power-up can give you an edge when the situation becomes overwhelming.{n},{n}Zamanı Yavaşlat güçlendirmesi zor bir durumdayken sana avantaj sağlar.{n}
+INTERFACE\TEXT\LOADING_EN.INC,34,guiLoadingSG16,{n}It is a good idea to use the Slow Time power-up whenever dealing with fast animals or multiple targets.{n},{n}Hızlı hayvanlarla veya birden çok hedefle karşılaştığında Zamanı Yavaşlat güçlendirmesi işe yarar.{n}
+INTERFACE\TEXT\LOADING_EN.INC,35,guiLoadingSG17,{n}The Thermal Camera power-up helps you notice less visible targets.{n},{n}Termal Kamera güçlendirmesi zor görünen hedefleri fark etmene yardımcı olur.{n}
+INTERFACE\TEXT\LOADING_EN.INC,36,guiLoadingSG18,{n}Use the Thermal Camera power-up to spot animals hiding behind bushes and trees.{n},{n}Çalıların ve ağaçların arkasına gizlenen hayvanları görmek için Termal Kamera güçlendirmesini kullan.{n}
+INTERFACE\TEXT\LOADING_EN.INC,37,guiLoadingSG19,{n}While using the Infinite Ammo power-up you don't have to worry about reloading.{n},{n}Sınırsız Cephane güçlendirmesi etkinken yeniden doldurmayı düşünmen gerekmez.{n}
+INTERFACE\TEXT\LOADING_EN.INC,38,guiLoadingSG20,{n}Use the Infinite Ammo power-up when there are many targets onscreen.{n},{n}Ekranda çok sayıda hedef varsa Sınırsız Cephane güçlendirmesini kullan.{n}
+INTERFACE\TEXT\LOADING_EN.INC,39,guiLoadingSG21,{n}The Infinite Ammo power-up is best used with the shotgun.{n},{n}Sınırsız Cephane güçlendirmesi en iyi av tüfeğiyle işe yarar.{n}
+INTERFACE\TEXT\LOADING_EN.INC,40,guiLoadingSG22,"{n}Whenever you see a bullseye, shoot it!{n}",{n}Hedef tahtası gördüğünde vur!{n}
+INTERFACE\TEXT\LOADING_EN.INC,41,guiLoadingSG23,"{n}Crossroads are marked by arrow signs, shoot them to decide which way to go.{n}",{n}Yol ayrımları ok işaretleriyle belirtilir; rotanı seçmek için işaretleri vur.{n}
+INTERFACE\TEXT\LOADING_EN.INC,42,guiLoadingSG24,{n}Shoot animal cutout targets and campfires for extra points.{n},{n}Fazladan puan için hayvan maketlerini ve kamp ateşlerini vur.{n}
+INTERFACE\TEXT\LOADING_EN.INC,43,guiLoadingSG25,{n}Use {v:focus_shot_sg_loading} for a clearer shot on distant targets.{n},{n}Uzak hedeflere daha net atış yapmak için {v:focus_shot_sg_loading} kullan.{n}
+INTERFACE\TEXT\LOADING_EN.INC,44,guiLoadingSG26,{n}In Survival Missions it's all about time; resist longer to get higher scores.{n},{n}Hayatta Kalma görevlerinde her şey süreye bağlıdır; daha yüksek puan için daha uzun dayan.{n}
+INTERFACE\TEXT\LOADING_EN.INC,45,guiLoadingSG27,{n}In Trek Missions getting a good score is all that matters.{n},{n}Yürüyüş görevlerinde en önemli şey iyi bir puan almaktır.{n}
+INTERFACE\TEXT\LOADING_EN.INC,46,guiLoadingSG28,"{n}In QuickDraw Missions,  accumulate points to take your firearm to the next level. When taking damage your firearm loses an upgrade level. Reach level 8 to complete the mission.{n}",{n}Hızlı Çekiş görevlerinde silahının seviyesini yükseltmek için puan biriktir.  Hasar aldığında silahın bir seviye düşer. Görevi tamamlamak için 8. seviyeye ulaş.{n}
+INTERFACE\TEXT\LOADING_EN.INC,47,guiLoadingSG29,"{n}In Survival's Multiplayer Mode, players have combined health but separate scores.{n}",{n}Hayatta Kalma'nın çok oyunculu modunda oyuncular ortak cana fakat ayrı puanlara sahiptir.{n}
+INTERFACE\TEXT\LOADING_EN.INC,48,guiLoadingSG30,{n}In Friend Challenge always keep an eye on the stats you need to outdo to beat the challenge.{n},{n}Arkadaş Meydan Okumasında rakibini yenmek için aşman gereken istatistikleri sürekli takip et.{n}
+RESOURCES\INC\RESSTRINGS_EN.INC,0,level_Level_01_szName,Into the Storm ,Fırtınanın İçine 
+RESOURCES\INC\RESSTRINGS_EN.INC,1,level_Level_02_szName,Fortune Smiles ,Talih Gülümsüyor 
+RESOURCES\INC\RESSTRINGS_EN.INC,2,level_Level_03_szName,To the Rescue ,Kurtarmaya 
+RESOURCES\INC\RESSTRINGS_EN.INC,3,level_Level_04_szName,A Hopeful Goodbye ,Umutlu Bir Veda 
+RESOURCES\INC\RESSTRINGS_EN.INC,4,level_Level_05a_szName,The Trek Begins ,Yolculuk Başlıyor 
+RESOURCES\INC\RESSTRINGS_EN.INC,5,level_Level_05b_szName,Watch Your Steps ,Adımlarına Dikkat Et 
+RESOURCES\INC\RESSTRINGS_EN.INC,6,level_Level_06_szName,A Glimmer of Hope ,Bir Umut Işığı 
+RESOURCES\INC\RESSTRINGS_EN.INC,7,level_Level_07_szName,Against All Odds ,Her Şeye Rağmen 
+RESOURCES\INC\RESSTRINGS_EN.INC,8,levelSG_level_sg01_szName,Survival 1,Hayatta Kalma 1
+RESOURCES\INC\RESSTRINGS_EN.INC,9,levelSG_level_sg02_szName,Survival 2,Hayatta Kalma 2
+RESOURCES\INC\RESSTRINGS_EN.INC,10,levelSG_level_sg03_szName,Survival 3,Hayatta Kalma 3
+RESOURCES\INC\RESSTRINGS_EN.INC,11,levelSG_level_sg04_szName,Survival 4,Hayatta Kalma 4
+RESOURCES\INC\RESSTRINGS_EN.INC,12,levelSG_level_sg05_szName,Survival 5,Hayatta Kalma 5
+RESOURCES\INC\RESSTRINGS_EN.INC,13,levelSG_level_sg06_szName,Survival 6,Hayatta Kalma 6
+RESOURCES\INC\RESSTRINGS_EN.INC,14,levelSG_level_sg07_szName,Survival 7,Hayatta Kalma 7
+RESOURCES\INC\RESSTRINGS_EN.INC,15,levelSG_level_sg08_szName,Survival 8,Hayatta Kalma 8
+RESOURCES\INC\RESSTRINGS_EN.INC,16,levelTG_level_tg01_szName,Trek 1,Yürüyüş 1
+RESOURCES\INC\RESSTRINGS_EN.INC,17,levelTG_level_tg02_szName,Trek 2,Yürüyüş 2
+RESOURCES\INC\RESSTRINGS_EN.INC,18,levelTG_level_tg03_szName,Trek 3,Yürüyüş 3
+RESOURCES\INC\RESSTRINGS_EN.INC,19,levelTG_level_tg04_szName,Trek 4,Yürüyüş 4
+RESOURCES\INC\RESSTRINGS_EN.INC,20,levelTG_level_tg05_szName,Trek 5,Yürüyüş 5
+RESOURCES\INC\RESSTRINGS_EN.INC,21,levelTG_level_tg06_szName,Trek 6,Yürüyüş 6
+RESOURCES\INC\RESSTRINGS_EN.INC,22,levelTG_level_tg07_szName,Trek 7,Yürüyüş 7
+RESOURCES\INC\RESSTRINGS_EN.INC,23,levelTG_level_tg08_szName,Trek 8,Yürüyüş 8
+RESOURCES\INC\RESSTRINGS_EN.INC,24,levelGG_level_gg01_szName,Quick Draw 1,Hızlı Çekiş 1
+RESOURCES\INC\RESSTRINGS_EN.INC,25,levelGG_level_gg02_szName,Quick Draw 2,Hızlı Çekiş 2
+RESOURCES\INC\RESSTRINGS_EN.INC,26,levelGG_level_gg03_szName,Quick Draw 3,Hızlı Çekiş 3
+RESOURCES\INC\RESSTRINGS_EN.INC,27,levelGG_level_gg04_szName,Quick Draw 4,Hızlı Çekiş 4
+RESOURCES\INC\RESSTRINGS_EN.INC,28,levelGG_level_gg05_szName,Quick Draw 5,Hızlı Çekiş 5
+RESOURCES\INC\RESSTRINGS_EN.INC,29,levelGG_level_gg06_szName,Quick Draw 6,Hızlı Çekiş 6
+RESOURCES\INC\RESSTRINGS_EN.INC,30,levelGG_level_gg07_szName,Quick Draw 7,Hızlı Çekiş 7
+RESOURCES\INC\RESSTRINGS_EN.INC,31,levelGG_level_gg08_szName,Quick Draw 8,Hızlı Çekiş 8
+RESOURCES\INC\RESSTRINGS_EN.INC,32,weather_sunny_szMoodName,Sunny,Güneşli
+RESOURCES\INC\RESSTRINGS_EN.INC,33,weather_overcast_szMoodName,Overcast,Bulutlu
+RESOURCES\INC\RESSTRINGS_EN.INC,34,weather_rainy_szMoodName,Rainy,Yağmurlu
+RESOURCES\INC\RESSTRINGS_EN.INC,35,Journals_audio_journal01_szName,Audio Journal 1,Sesli Günlük 1
+RESOURCES\INC\RESSTRINGS_EN.INC,36,Journals_audio_journal02_szName,Audio Journal 2,Sesli Günlük 2
+RESOURCES\INC\RESSTRINGS_EN.INC,37,Journals_audio_journal03_szName,Audio Journal 3,Sesli Günlük 3
+RESOURCES\INC\RESSTRINGS_EN.INC,38,Journals_audio_journal04_szName,Audio Journal 4,Sesli Günlük 4
+RESOURCES\INC\RESSTRINGS_EN.INC,39,Journals_audio_journal05_szName,Audio Journal 5,Sesli Günlük 5
+RESOURCES\INC\RESSTRINGS_EN.INC,40,Journals_audio_journal06_szName,Audio Journal 6,Sesli Günlük 6
+RESOURCES\INC\RESSTRINGS_EN.INC,41,Journals_audio_journal07_szName,Audio Journal 7,Sesli Günlük 7
+RESOURCES\INC\RESSTRINGS_EN.INC,42,Journals_audio_journal08_szName,Audio Journal 8,Sesli Günlük 8
+RESOURCES\INC\RESSTRINGS_EN.INC,43,Journals_audio_journal09_szName,Audio Journal 9,Sesli Günlük 9
+RESOURCES\INC\RESSTRINGS_EN.INC,44,Journals_audio_journal10_szName,Audio Journal 10,Sesli Günlük 10
+RESOURCES\INC\RESSTRINGS_EN.INC,45,MapPieces_map_piece_1_szName,Map Piece 1,Harita Parçası 1
+RESOURCES\INC\RESSTRINGS_EN.INC,46,MapPieces_map_piece_2_szName,Map Piece 2,Harita Parçası 2
+RESOURCES\INC\RESSTRINGS_EN.INC,47,MapPieces_map_piece_3_szName,Map Piece 3,Harita Parçası 3
+RESOURCES\INC\RESSTRINGS_EN.INC,48,MapPieces_map_piece_4_szName,Map Piece 4,Harita Parçası 4
+RESOURCES\INC\RESSTRINGS_EN.INC,49,MapPieces_map_piece_5_szName,Map Piece 5,Harita Parçası 5
+RESOURCES\INC\RESSTRINGS_EN.INC,50,MapPieces_map_piece_6_szName,Map Piece 6,Harita Parçası 6
+RESOURCES\INC\RESSTRINGS_EN.INC,51,MapPieces_map_piece_7_szName,Map Piece 7,Harita Parçası 7
+RESOURCES\INC\RESSTRINGS_EN.INC,52,Artwork_artwork_1_szName,Artwork 1,Çizim 1
+RESOURCES\INC\RESSTRINGS_EN.INC,53,Artwork_artwork_2_szName,Artwork 2,Çizim 2
+RESOURCES\INC\RESSTRINGS_EN.INC,54,Artwork_artwork_3_szName,Artwork 3,Çizim 3
+RESOURCES\INC\RESSTRINGS_EN.INC,55,Artwork_artwork_4_szName,Artwork 4,Çizim 4
+RESOURCES\INC\RESSTRINGS_EN.INC,56,Artwork_artwork_5_szName,Artwork 5,Çizim 5
+RESOURCES\INC\RESSTRINGS_EN.INC,57,Artwork_artwork_6_szName,Artwork 6,Çizim 6
+RESOURCES\INC\RESSTRINGS_EN.INC,58,Artwork_artwork_7_szName,Artwork 7,Çizim 7
+RESOURCES\INC\RESSTRINGS_EN.INC,59,Artwork_artwork_8_szName,Artwork 8,Çizim 8
+RESOURCES\INC\RESSTRINGS_EN.INC,60,Artwork_artwork_9_szName,Artwork 9,Çizim 9
+RESOURCES\INC\RESSTRINGS_EN.INC,61,Artwork_artwork_10_szName,Artwork 10,Çizim 10
+RESOURCES\INC\RESSTRINGS_EN.INC,62,Artwork_artwork_11_szName,Artwork 11,Çizim 11
+RESOURCES\INC\RESSTRINGS_EN.INC,63,Artwork_artwork_12_szName,Artwork 12,Çizim 12
+RESOURCES\INC\RESSTRINGS_EN.INC,64,Artwork_artwork_13_szName,Artwork 13,Çizim 13

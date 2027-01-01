@@ -1,0 +1,191 @@
+{
+  "font_member": "kart_kanji_font.brfnt",
+  "original_font_sha256": "8ce58dac7f7a830bb89d86d15ec7224c94961dd449c3d0598171ec198b2f9ccc",
+  "baseline_generated_font_sha256": "979a3f23e9d45baeef53c7f6abac5d2a98fb2eec5bff96bd8cd5c36e628f05d2",
+  "texture_layout": {
+    "cw": 42,
+    "ch": 51,
+    "size": 1048576,
+    "sheets": 2,
+    "fmt": 2,
+    "cols": 23,
+    "rows": 19,
+    "tw": 1024,
+    "th": 1024,
+    "ptr": 96
+  },
+  "cmap_changes": [
+    {
+      "eski_glif": 849,
+      "eski_kod": "U+FF5E",
+      "yeni_kod": "U+011E",
+      "yeni_glif": 298
+    },
+    {
+      "eski_glif": 848,
+      "eski_kod": "U+FF3D",
+      "yeni_kod": "U+011F",
+      "yeni_glif": 297
+    },
+    {
+      "eski_glif": 847,
+      "eski_kod": "U+FF3B",
+      "yeni_kod": "U+0130",
+      "yeni_glif": 300
+    },
+    {
+      "eski_glif": 846,
+      "eski_kod": "U+FF27",
+      "yeni_kod": "U+0131",
+      "yeni_glif": 299
+    },
+    {
+      "eski_glif": 845,
+      "eski_kod": "U+FF23",
+      "yeni_kod": "U+015E",
+      "yeni_glif": 302
+    },
+    {
+      "eski_glif": 844,
+      "eski_kod": "U+FF1F",
+      "yeni_kod": "U+015F",
+      "yeni_glif": 301
+    }
+  ],
+  "glyphs": {
+    "ğ": {
+      "codepoint": 287,
+      "gid": 297,
+      "sheet_xy": [
+        0,
+        904,
+        625
+      ],
+      "metric_hex": "fe1916",
+      "metric": [
+        -2,
+        25,
+        22
+      ],
+      "source_slot_codepoints": [
+        12288
+      ],
+      "source_slot_metric_hex": "230023",
+      "source_slot_pixel_sha256": "5ece1fcfb83a2c7ab9ecacd4ece16074fa3003ead66cca60db719e3f5d4e0e4a",
+      "baseline_pixel_sha256": "fe24db6889cfed998d8bfe032b24313f4d7004be5980479fb3fde3f694eb9d51",
+      "png": "U011F.png"
+    },
+    "Ğ": {
+      "codepoint": 286,
+      "gid": 298,
+      "sheet_xy": [
+        0,
+        947,
+        625
+      ],
+      "metric_hex": "fe1e1a",
+      "metric": [
+        -2,
+        30,
+        26
+      ],
+      "source_slot_codepoints": [
+        12289
+      ],
+      "source_slot_metric_hex": "fd1423",
+      "source_slot_pixel_sha256": "15b1240c16329e94084155a7592abb5d31a034b25a8b694a7e3a7bd54b473e31",
+      "baseline_pixel_sha256": "caefc777646bc8be31d05d08aedfe5306fd2dd360498663cf9426a58a01e6e7e",
+      "png": "U011E.png"
+    },
+    "ı": {
+      "codepoint": 305,
+      "gid": 299,
+      "sheet_xy": [
+        0,
+        1,
+        677
+      ],
+      "metric_hex": "000d0c",
+      "metric": [
+        0,
+        13,
+        12
+      ],
+      "source_slot_codepoints": [
+        12290
+      ],
+      "source_slot_metric_hex": "fd1323",
+      "source_slot_pixel_sha256": "406abb5e5fe3511d42cf14afba927dd990c1a7f827e06bff1fa875586af01d0d",
+      "baseline_pixel_sha256": "d11223e93b5a45780bd2dc8b5a36ea68ceb020bfb37c903fbb08922987d658cd",
+      "png": "U0131.png"
+    },
+    "İ": {
+      "codepoint": 304,
+      "gid": 300,
+      "sheet_xy": [
+        0,
+        44,
+        677
+      ],
+      "metric_hex": "ff0d0a",
+      "metric": [
+        -1,
+        13,
+        10
+      ],
+      "source_slot_codepoints": [
+        12293
+      ],
+      "source_slot_metric_hex": "012023",
+      "source_slot_pixel_sha256": "03f94d180c1e1991e0cee6959eec2289f84de8fc49ffca7418d76727cc78af17",
+      "baseline_pixel_sha256": "fc055afd574e65974b03868347732f1fc1cf23e077e5e6cd65e303e676ae7eb5",
+      "png": "U0130.png"
+    },
+    "ş": {
+      "codepoint": 351,
+      "gid": 301,
+      "sheet_xy": [
+        0,
+        87,
+        677
+      ],
+      "metric_hex": "fd1813",
+      "metric": [
+        -3,
+        24,
+        19
+      ],
+      "source_slot_codepoints": [
+        12300
+      ],
+      "source_slot_metric_hex": "001314",
+      "source_slot_pixel_sha256": "2973111b873136daabe9d4dbb42e2181bc219edce0eb2cb980507bd9dc23347d",
+      "baseline_pixel_sha256": "7eeffffdbb04b71bef8a79cd6fb55bcca816f292026676502c36e398112b0396",
+      "png": "U015F.png"
+    },
+    "Ş": {
+      "codepoint": 350,
+      "gid": 302,
+      "sheet_xy": [
+        0,
+        130,
+        677
+      ],
+      "metric_hex": "fd1c17",
+      "metric": [
+        -3,
+        28,
+        23
+      ],
+      "source_slot_codepoints": [
+        12301
+      ],
+      "source_slot_metric_hex": "ff1412",
+      "source_slot_pixel_sha256": "619c6d3baa3d6d0e377576eae5f32e95cab2b16e24010a7b8abb2fbe0b5e7302",
+      "baseline_pixel_sha256": "dc63a9b648d6ba1f31a91a1066c3fd67d829b5babca4c1d12d35000dfa58681a",
+      "png": "U015E.png"
+    }
+  },
+  "pixel_convention": "LA PNG, alpha upper nibble, luminance lower nibble; quantize to nearest 4-bit levels",
+  "baseline_without_editable_pixels_sha256": "2e07b4645da992d663d9b5f8ffc364b472c6247ca201e401a1854316827fb196"
+}

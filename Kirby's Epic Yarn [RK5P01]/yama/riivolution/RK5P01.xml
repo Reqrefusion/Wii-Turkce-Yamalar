@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RK5P" />
+  <options>
+    <section name="Kirby's Epic Yarn Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- GFMC mesaj çevirisi + GameFont1/GameFont2 Türkçe glifler -->
+    <file disc="/env/CommonEU/GameFont1.gfa" external="RK5P01/files/env/CommonEU/GameFont1.gfa" />
+    <file disc="/env/CommonEU/GameFont2.gfa" external="RK5P01/files/env/CommonEU/GameFont2.gfa" />
+    <file disc="/message/EnglishEU/DemoMessage_EnvDemo.bin" external="RK5P01/files/message/EnglishEU/DemoMessage_EnvDemo.bin" />
+    <file disc="/message/EnglishEU/DemoMessage_StoryDemo.bin" external="RK5P01/files/message/EnglishEU/DemoMessage_StoryDemo.bin" />
+    <file disc="/message/EnglishEU/FlfMessage_Game.bin" external="RK5P01/files/message/EnglishEU/FlfMessage_Game.bin" />
+    <file disc="/message/EnglishEU/FlfMessage_System.bin" external="RK5P01/files/message/EnglishEU/FlfMessage_System.bin" />
+    <file disc="/message/EnglishEU/ItemMessage_Character.bin" external="RK5P01/files/message/EnglishEU/ItemMessage_Character.bin" />
+    <file disc="/message/EnglishEU/ItemMessage_Demo.bin" external="RK5P01/files/message/EnglishEU/ItemMessage_Demo.bin" />
+    <file disc="/message/EnglishEU/ItemMessage_Interior.bin" external="RK5P01/files/message/EnglishEU/ItemMessage_Interior.bin" />
+    <file disc="/message/EnglishEU/ItemMessage_KeyItem.bin" external="RK5P01/files/message/EnglishEU/ItemMessage_KeyItem.bin" />
+    <file disc="/message/EnglishEU/ItemMessage_Operation.bin" external="RK5P01/files/message/EnglishEU/ItemMessage_Operation.bin" />
+    <file disc="/message/EnglishEU/ItemMessage_Pattern.bin" external="RK5P01/files/message/EnglishEU/ItemMessage_Pattern.bin" />
+    <file disc="/message/EnglishEU/ItemMessage_Room.bin" external="RK5P01/files/message/EnglishEU/ItemMessage_Room.bin" />
+    <file disc="/message/EnglishEU/ItemMessage_Sound.bin" external="RK5P01/files/message/EnglishEU/ItemMessage_Sound.bin" />
+    <file disc="/message/EnglishEU/ItemMessage_StageName.bin" external="RK5P01/files/message/EnglishEU/ItemMessage_StageName.bin" />
+    <file disc="/env/EnglishEU/StandUpTex.gfa" external="RK5P01/files/env/EnglishEU/StandUpTex.gfa" />
+    <file disc="/env/EnglishUS/StandUpTex.gfa" external="RK5P01/files/env/EnglishUS/StandUpTex.gfa" />
+    <file disc="/homemenu/HomeButton2/homeBtn_ENG.arc" external="RK5P01/files/homemenu/HomeButton2/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

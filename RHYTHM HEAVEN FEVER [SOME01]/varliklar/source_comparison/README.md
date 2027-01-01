@@ -1,0 +1,9 @@
+# Actual SOME01 source locale audit
+
+SOME01 is USA. A fresh source FST contains 349 files (348 under EN, plus opening.bnr); the only native main message archive is /EN/content2/message/riq_E.szs. It contains five English BMG members: riq_bonus_E, riq_cafe_E, riq_comment_E, riq_E, riq_title_E. Their actual independent native MID1 numeric IDs are unique within each member. No alternative main language bank exists in this source title; no foreign-language equivalent is fabricated.
+
+native_main.csv records 1817 canonical-aligned source rows, member identity, actual MID1 ID and native ordinal, INF1 extra metadata, DAT1 pool offset, exact UTF-16BE source text representation, original byte SHA and all 697 source 0x1A escapes in order with raw hex, plus source control character codepoints. Missing/unaligned main records: zero. Manifest includes FST/archive/U8 section and member SHA evidence.
+
+Separately, actual /EN/hbm/HomeButton2 and HomeButton3 source SDK text tables contain 167 auxiliary physical fields. Their native path/row/column and exact UTF-16BE text/hash are recorded in home_source_only.csv; these are NOT translated game BMG equivalents. Columns are identified from actual source languages. Column 8 duplicates column 1 English in all 16 source rows, without assigning an unsupported regional label. HOME configs are source-proof metadata only.
+
+Re-check using python araclar/source_comparison.py, which reads the original riq_E.szs and small FST/HOME extracts in the title-specific locale-audit temp directory. If needed, WIT extract only /sys/fst.bin, /files/EN/hbm/HomeButton{2,3}/{home.csv,home_nosave.csv,config.txt}, and /files/EN/hbm/HomeButton3/network.csv. --export creates a fresh corpus only. Full existing dogrula.py passed HATA 0. No source albums, media, original bank files, canonical translation or patch modified/copied.

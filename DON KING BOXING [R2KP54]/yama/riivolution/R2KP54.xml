@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="R2KP" />
+  <options>
+    <section name="Don King Boxing Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- CP1252 eşlemeli Türkçe metin ve font -->
+    <file disc="/_Res/Language/English.txt" external="R2KP54/files/_Res/Language/English.txt" />
+    <file disc="/GP_Data/sections/fightgame/data/English-Ingame.xml" external="R2KP54/files/GP_Data/sections/fightgame/data/English-Ingame.xml" />
+    <file disc="/GP_Data/sections/global/data/MasterCommentary.xml" external="R2KP54/files/GP_Data/sections/global/data/MasterCommentary.xml" />
+    <file disc="/WiiBitmapFontType1.brfnt" external="R2KP54/files/WiiBitmapFontType1.brfnt" />
+    <file disc="/StrapReminderData/strapA_640x480_English.tpl" external="R2KP54/files/StrapReminderData/strapA_640x480_English.tpl" />
+    <file disc="/StrapReminderData/strapB_640x480_English.tpl" external="R2KP54/files/StrapReminderData/strapB_640x480_English.tpl" />
+    <file disc="/_Res/HomeButtonMenu/homeBtn_ENG.arc" external="R2KP54/files/_Res/HomeButtonMenu/homeBtn_ENG.arc" />
+    <file disc="/_Res/HomeButtonMenu/homeBtn_nwm_eng.arc" external="R2KP54/files/_Res/HomeButtonMenu/homeBtn_nwm_eng.arc" />
+    <file disc="/GP_Data/sections/global/data/MasterPundit.xml" external="R2KP54/files/GP_Data/sections/global/data/MasterPundit.xml" />
+    <file disc="/videos/LiveVideo/01/doc01.srt" external="R2KP54/files/videos/LiveVideo/01/doc01.srt" />
+    <file disc="/videos/LiveVideo/02/doc02.srt" external="R2KP54/files/videos/LiveVideo/02/doc02.srt" />
+    <file disc="/videos/LiveVideo/03/doc03.srt" external="R2KP54/files/videos/LiveVideo/03/doc03.srt" />
+    <file disc="/videos/LiveVideo/04/doc04.srt" external="R2KP54/files/videos/LiveVideo/04/doc04.srt" />
+    <file disc="/videos/LiveVideo/05/doc05.srt" external="R2KP54/files/videos/LiveVideo/05/doc05.srt" />
+    <file disc="/videos/LiveVideo/06/doc06.srt" external="R2KP54/files/videos/LiveVideo/06/doc06.srt" />
+    <file disc="/videos/LiveVideo/07/doc07.srt" external="R2KP54/files/videos/LiveVideo/07/doc07.srt" />
+    <file disc="/videos/LiveVideo/08/doc08.srt" external="R2KP54/files/videos/LiveVideo/08/doc08.srt" />
+    <file disc="/videos/LiveVideo/09/doc09.srt" external="R2KP54/files/videos/LiveVideo/09/doc09.srt" />
+    <file disc="/videos/LiveVideo/10/doc10.srt" external="R2KP54/files/videos/LiveVideo/10/doc10.srt" />
+    <file disc="/videos/LiveVideo/11/doc11.srt" external="R2KP54/files/videos/LiveVideo/11/doc11.srt" />
+    <file disc="/videos/LiveVideo/12/doc12.srt" external="R2KP54/files/videos/LiveVideo/12/doc12.srt" />
+    <file disc="/videos/LiveVideo/failure/failure.srt" external="R2KP54/files/videos/LiveVideo/failure/failure.srt" />
+    <file disc="/videos/LiveVideo/intro/intro.srt" external="R2KP54/files/videos/LiveVideo/intro/intro.srt" />
+    <file disc="/videos/LiveVideo/outro/outro.srt" external="R2KP54/files/videos/LiveVideo/outro/outro.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/doc01_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/doc01_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/doc02_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/doc02_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/doc03_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/doc03_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/doc04_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/doc04_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/doc05_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/doc05_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/doc06_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/doc06_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/doc07_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/doc07_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/doc08_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/doc08_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/doc09_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/doc09_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/doc10_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/doc10_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/doc11_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/doc11_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/doc12_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/doc12_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/failure_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/failure_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/intro_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/intro_En.srt" />
+    <file disc="/videos/LiveVideo/subtitles/En/outro_En.srt" external="R2KP54/files/videos/LiveVideo/subtitles/En/outro_En.srt" />
+    <file disc="/videos/TrainingBig/srt/Menu_Trainer_Combo.srt" external="R2KP54/files/videos/TrainingBig/srt/Menu_Trainer_Combo.srt" />
+    <file disc="/videos/TrainingBig/srt/Menu_Trainer_Dash.srt" external="R2KP54/files/videos/TrainingBig/srt/Menu_Trainer_Dash.srt" />
+    <file disc="/videos/TrainingBig/srt/Menu_Trainer_Dodge.srt" external="R2KP54/files/videos/TrainingBig/srt/Menu_Trainer_Dodge.srt" />
+    <file disc="/videos/TrainingBig/srt/Menu_Trainer_Hook.srt" external="R2KP54/files/videos/TrainingBig/srt/Menu_Trainer_Hook.srt" />
+    <file disc="/videos/TrainingBig/srt/Menu_Trainer_Jab.srt" external="R2KP54/files/videos/TrainingBig/srt/Menu_Trainer_Jab.srt" />
+    <file disc="/videos/TrainingBig/srt/Menu_Trainer_Special_Attack.srt" external="R2KP54/files/videos/TrainingBig/srt/Menu_Trainer_Special_Attack.srt" />
+    <file disc="/videos/TrainingBig/srt/Menu_Trainer_Straight.srt" external="R2KP54/files/videos/TrainingBig/srt/Menu_Trainer_Straight.srt" />
+    <file disc="/videos/TrainingBig/srt/Menu_Trainer_Upper_Cut.srt" external="R2KP54/files/videos/TrainingBig/srt/Menu_Trainer_Upper_Cut.srt" />
+    <file disc="/videos/TrainingBig/srt/Menu_Trainer_Wii_Fit.srt" external="R2KP54/files/videos/TrainingBig/srt/Menu_Trainer_Wii_Fit.srt" />
+    <file disc="/Package/gpdata.pak" external="R2KP54/files/Package/gpdata.pak" />
+  </patch>
+</wiidisc>

@@ -1,0 +1,286 @@
+{
+  "code_post_gfx.ff": {
+    "sha256": "87daf51cf99723055008767e088d676e086c93a690e646bf49408fe0e761e741",
+    "runs": [
+      [
+        85607,
+        3218
+      ],
+      [
+        693769,
+        50
+      ],
+      [
+        915305,
+        90
+      ]
+    ],
+    "assets": 3358
+  },
+  "code_post_gfx_mp.ff": {
+    "sha256": "70a0c654e4050e16d337eb1c609c99611b3ccc26a74390cb285f2781f2e54d6b",
+    "runs": [
+      [
+        243462,
+        425
+      ],
+      [
+        721480,
+        1643
+      ],
+      [
+        839338,
+        512
+      ],
+      [
+        952602,
+        442
+      ]
+    ],
+    "assets": 3022
+  },
+  "common_mp.ff": {
+    "sha256": "9b202dd7094f37e4b54ed3eee704585ed7b07ea7f3677c361ef85996e2a90738",
+    "runs": [
+      [
+        22300311,
+        1430
+      ],
+      [
+        22458157,
+        53
+      ]
+    ],
+    "assets": 1483
+  },
+  "ac130.ff": {
+    "sha256": "6ea58bcfce9893db0ccee61632a8f8bd48e005e9d7e2e9551afa02e47e09e913",
+    "runs": [
+      [
+        22736127,
+        1367
+      ]
+    ],
+    "assets": 1367
+  },
+  "aftermath.ff": {
+    "sha256": "5f0372d35ec2bfcc03fd2255cadf1a55c77f9f3c79db99e2402de991ce1614ef",
+    "runs": [
+      [
+        986341,
+        2
+      ]
+    ],
+    "assets": 2
+  },
+  "airlift.ff": {
+    "sha256": "68161779294ed27d0feca4cc2e66799c470e534999d9350e987c1b31810933d9",
+    "runs": [
+      [
+        27670535,
+        71
+      ]
+    ],
+    "assets": 71
+  },
+  "airplane.ff": {
+    "sha256": "cef290a4392b8259f5938aa01fa8d6218ca2cc26b6b5e80a1eab9a820c1342dd",
+    "runs": [
+      [
+        23159417,
+        23
+      ]
+    ],
+    "assets": 23
+  },
+  "ambush_a.ff": {
+    "sha256": "eeebccadb13058304f7f15276c19b21a3ae27275c9aee4ff9fe7c5ae70071f9e",
+    "runs": [
+      [
+        27628496,
+        113
+      ]
+    ],
+    "assets": 113
+  },
+  "ambush_b.ff": {
+    "sha256": "599641eb6441ba82112d6f329f1598629353a437a26670ade32977230ff0c43b",
+    "runs": [
+      [
+        28318955,
+        113
+      ]
+    ],
+    "assets": 113
+  },
+  "armada.ff": {
+    "sha256": "55d315af9126bc5be0bc4d7d6c404c0fbe3d8d0e35a0031c0471fc74c5a858d8",
+    "runs": [
+      [
+        28637132,
+        61
+      ]
+    ],
+    "assets": 61
+  },
+  "blackout.ff": {
+    "sha256": "77c00f0116b2211337919f333d50417a64da9b7946133ff9b72ff468614af947",
+    "runs": [
+      [
+        27826876,
+        103
+      ]
+    ],
+    "assets": 103
+  },
+  "bog_a.ff": {
+    "sha256": "773d52ec5459dee011524af13924e00b57732b26fd20727b81761773e82bdc58",
+    "runs": [
+      [
+        28532534,
+        164
+      ]
+    ],
+    "assets": 164
+  },
+  "bog_b.ff": {
+    "sha256": "e782fba7af5c8af915453048b030a02936496cf7669f32bb5457980446bf50e9",
+    "runs": [
+      [
+        27685913,
+        156
+      ]
+    ],
+    "assets": 156
+  },
+  "cargoship.ff": {
+    "sha256": "0e3efa9d1d1fb9f3630cc9f7899a752203b00d939172af2d05d4234af53b5dec",
+    "runs": [
+      [
+        26764668,
+        152
+      ]
+    ],
+    "assets": 152
+  },
+  "coup.ff": {
+    "sha256": "b3f62a295e3b5c692e5c3ffb6ed8f6e23592ff1935fd73ffaf7db06594e73e54",
+    "runs": [
+      [
+        25232557,
+        1096
+      ]
+    ],
+    "assets": 1096
+  },
+  "hunted.ff": {
+    "sha256": "f1671d3c2ee23e27038f806fb941ec450a1d13b4c6ced2a88efde772de3731c9",
+    "runs": [
+      [
+        28469479,
+        71
+      ]
+    ],
+    "assets": 71
+  },
+  "icbm.ff": {
+    "sha256": "2871ab27c5f749e7f7e362e24fe1b43a686d71e5f99860359109fbceec61b059",
+    "runs": [
+      [
+        28070511,
+        114
+      ]
+    ],
+    "assets": 114
+  },
+  "jeepride.ff": {
+    "sha256": "72f3050a07f4730e639bc361d2e0be10d79080cd315c041d85d59293e0bd183f",
+    "runs": [
+      [
+        19488290,
+        100
+      ]
+    ],
+    "assets": 100
+  },
+  "killhouse.ff": {
+    "sha256": "4bb8cb519c9f7e1758f29eb713ba38dabca42788ed481b5fcfe44737ef73f82e",
+    "runs": [
+      [
+        28316122,
+        379
+      ]
+    ],
+    "assets": 379
+  },
+  "launchfacility_a.ff": {
+    "sha256": "d525f5daf901a03abf9a5d4c5b3dc99618599b8e4eb89d3cc7c0d465d073763b",
+    "runs": [
+      [
+        27583816,
+        87
+      ]
+    ],
+    "assets": 87
+  },
+  "launchfacility_b.ff": {
+    "sha256": "d4101fa58fc6b97c615a94a635175d20110abb33a49ba6b6adabd8d0eaf37cef",
+    "runs": [
+      [
+        27318435,
+        79
+      ]
+    ],
+    "assets": 79
+  },
+  "scoutsniper.ff": {
+    "sha256": "27ba6dd21f385686fb22910ae30e43ba958c76726ea16eef81d352a8bc97740f",
+    "runs": [
+      [
+        27492006,
+        166
+      ]
+    ],
+    "assets": 166
+  },
+  "simplecredits.ff": {
+    "sha256": "c3451c7b6e74758333f5820719ec9c14444a6fbb5d1af5cd100173dceb5b66ba",
+    "runs": [
+      [
+        5759805,
+        1079
+      ]
+    ],
+    "assets": 1079
+  },
+  "sniperescape.ff": {
+    "sha256": "d0ea78b668d27fbb5a2904b003ec0af464e1b7dfb0609ba5a3965902daaa021f",
+    "runs": [
+      [
+        28348579,
+        202
+      ]
+    ],
+    "assets": 202
+  },
+  "village_assault.ff": {
+    "sha256": "b22892e75a86348fcf317e672f400392b19377bb4b4c9d1d587475a9be37d8fc",
+    "runs": [
+      [
+        29676681,
+        45
+      ]
+    ],
+    "assets": 45
+  },
+  "village_defend.ff": {
+    "sha256": "91dc7e4a4a0b0ef4964b40c319f378d31601b8c5c0fdc18b61658bb506222721",
+    "runs": [
+      [
+        28651592,
+        146
+      ]
+    ],
+    "assets": 146
+  }
+}

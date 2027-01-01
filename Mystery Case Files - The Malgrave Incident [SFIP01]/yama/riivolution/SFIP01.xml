@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SFIP" />
+  <options>
+    <section name="Mystery Case Files: The Malgrave Incident Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- araclar/yama_uret.py tarafından üretildi -->
+    <file disc="/GUI/Fonts/BeachBold_EU_01.bmp" external="SFIP01/files/GUI/Fonts/BeachBold_EU_01.bmp" />
+    <file disc="/GUI/Fonts/BeachBold_EU_01.tga" external="SFIP01/files/GUI/Fonts/BeachBold_EU_01.tga" />
+    <file disc="/GUI/Fonts/Valley_EU_01.bmp" external="SFIP01/files/GUI/Fonts/Valley_EU_01.bmp" />
+    <file disc="/GUI/Fonts/ValleyBOLD_EU_01.tga" external="SFIP01/files/GUI/Fonts/ValleyBOLD_EU_01.tga" />
+    <file disc="/Scripts/common/UI/Strings_Dutch.msbt" external="SFIP01/files/Scripts/common/UI/Strings_Dutch.msbt" />
+    <file disc="/Scripts/common/UI/Strings_EU_English.msbt" external="SFIP01/files/Scripts/common/UI/Strings_EU_English.msbt" />
+    <file disc="/Scripts/common/UI/Strings_EU_French.msbt" external="SFIP01/files/Scripts/common/UI/Strings_EU_French.msbt" />
+    <file disc="/Scripts/common/UI/Strings_EU_German.msbt" external="SFIP01/files/Scripts/common/UI/Strings_EU_German.msbt" />
+    <file disc="/Scripts/common/UI/Strings_EU_Italian.msbt" external="SFIP01/files/Scripts/common/UI/Strings_EU_Italian.msbt" />
+    <file disc="/Scripts/common/UI/Strings_EU_Spanish.msbt" external="SFIP01/files/Scripts/common/UI/Strings_EU_Spanish.msbt" />
+    <file disc="/Scripts/common/UI/Strings_JP_Japanese.msbt" external="SFIP01/files/Scripts/common/UI/Strings_JP_Japanese.msbt" />
+    <file disc="/Scripts/common/UI/Strings_US_English.msbt" external="SFIP01/files/Scripts/common/UI/Strings_US_English.msbt" />
+    <file disc="/Scripts/common/UI/Strings_US_French.msbt" external="SFIP01/files/Scripts/common/UI/Strings_US_French.msbt" />
+    <file disc="/Scripts/common/UI/Strings_US_Spanish.msbt" external="SFIP01/files/Scripts/common/UI/Strings_US_Spanish.msbt" />
+    <file disc="/System/homebutton/homeBtn_ENG.arc" external="SFIP01/files/System/homebutton/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

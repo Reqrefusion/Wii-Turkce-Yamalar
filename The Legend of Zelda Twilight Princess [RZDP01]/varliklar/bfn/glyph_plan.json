@@ -1,0 +1,297 @@
+{
+  "pixel_convention": "I4 gray PNG, 0..255 quantizes to 0..15. Native linear MAP1 code slots already exist, reused for Turkish.",
+  "fonts": {
+    "fontres.arc": {
+      "member": "rodan_b_24_22.bfn",
+      "source_sha256": "41ea963848cda80d1c8866d7604782c1add13d1e6c6f7a86c5f0f8d8f049136c",
+      "baseline_generated_sha256": "75571f3c300eebd4893fd4e5f7a4c6769f015ca9b034c36d44a58376bf13a9f1",
+      "native_layout": {
+        "gly": 64,
+        "gly_size": 73760,
+        "start": 0,
+        "end": 224,
+        "cw": 24,
+        "ch": 24,
+        "size": 8192,
+        "fmt": 0,
+        "cols": 5,
+        "rows": 5,
+        "w": 128,
+        "h": 128,
+        "map": 73824,
+        "map_size": 32,
+        "map_method": 0,
+        "map_start": 32,
+        "map_end": 255,
+        "map_count": 0,
+        "wid": 73856,
+        "wid_size": 480,
+        "wid_start": 0,
+        "wid_end": 224
+      },
+      "glyphs": {
+        "161": {
+          "unicode": 287,
+          "native_charcode": 161,
+          "gid": 129,
+          "sheet_xy": [
+            5,
+            96,
+            0
+          ],
+          "metric_hex": "050e",
+          "source_base_charcode": 103,
+          "source_base_gid": 71,
+          "source_base_metric_hex": "050e",
+          "source_base_pixel_sha256": "99e77467f3c1fb6ad2fa053ab3c1e8f169e7125ee6623983e42bb4c246cfec89",
+          "source_slot_metric_hex": "0809",
+          "source_slot_pixel_sha256": "49b2fd7b4cc084761958896430f40b39f162bcc600336f0f58e2a884a7f955c3",
+          "baseline_pixel_sha256": "abfbe18dc2176541f20bef0e4a363139618cd4ad9a0179db40cc93421e4c8a33",
+          "png": "U011F.png"
+        },
+        "162": {
+          "unicode": 286,
+          "native_charcode": 162,
+          "gid": 130,
+          "sheet_xy": [
+            5,
+            0,
+            24
+          ],
+          "metric_hex": "0311",
+          "source_base_charcode": 71,
+          "source_base_gid": 39,
+          "source_base_metric_hex": "0311",
+          "source_base_pixel_sha256": "40b223dfa6e2d7b4f51e019297bb92881c11c5f99639e314661da3d93fec9cf0",
+          "source_slot_metric_hex": "050d",
+          "source_slot_pixel_sha256": "9d342a7c43b35542a4987d7489f08cead441da3e76dcbf43c60b0f47ef10b9fd",
+          "baseline_pixel_sha256": "11d914fffb04970a437848cfd0df767ff5df29210bd755835dd1046bff4004f9",
+          "png": "U011E.png"
+        },
+        "163": {
+          "unicode": 305,
+          "native_charcode": 163,
+          "gid": 131,
+          "sheet_xy": [
+            5,
+            24,
+            24
+          ],
+          "metric_hex": "0807",
+          "source_base_charcode": 105,
+          "source_base_gid": 73,
+          "source_base_metric_hex": "0807",
+          "source_base_pixel_sha256": "19af7be253e1f6b9855e38610a1b2dffd42e0993451d58dc1a9cd7151589af03",
+          "source_slot_metric_hex": "0311",
+          "source_slot_pixel_sha256": "8862716f77afa4d6040b55e9faf87365d4ed2e36cfe061ddb38cd863196bfa79",
+          "baseline_pixel_sha256": "1d7fe4b6f6a1a99f72476564953d752046f5fc7c2bc73b0fad5e5597968eb22d",
+          "png": "U0131.png"
+        },
+        "165": {
+          "unicode": 304,
+          "native_charcode": 165,
+          "gid": 133,
+          "sheet_xy": [
+            5,
+            72,
+            24
+          ],
+          "metric_hex": "0808",
+          "source_base_charcode": 73,
+          "source_base_gid": 41,
+          "source_base_metric_hex": "0808",
+          "source_base_pixel_sha256": "61e578281c24a2e7995c15563fc1ff28806ff3e7d382599f96cc0f4396d41c78",
+          "source_slot_metric_hex": "0214",
+          "source_slot_pixel_sha256": "7cc1465a229dd8d6316e3dbb13daf85d715986435a015057887f3bdb5bd7c503",
+          "baseline_pixel_sha256": "09a1c3029404342d5126f46a93db9ed13f0514f97d40a9c0d32c8feed77f213e",
+          "png": "U0130.png"
+        },
+        "166": {
+          "unicode": 351,
+          "native_charcode": 166,
+          "gid": 134,
+          "sheet_xy": [
+            5,
+            96,
+            24
+          ],
+          "metric_hex": "050d",
+          "source_base_charcode": 115,
+          "source_base_gid": 83,
+          "source_base_metric_hex": "050d",
+          "source_base_pixel_sha256": "e1b7fdef70dcf37c7a5b3721ba33aaed2cbaa6227c3e2908782e8f079f95300f",
+          "source_slot_metric_hex": "0808",
+          "source_slot_pixel_sha256": "c33f30718d8986af46ba01096ae1a7f78635502c3fdc89d808344b7faa549939",
+          "baseline_pixel_sha256": "181b6ebcf096a99a4bc56ecbbffe3009bc423f589fdadd990fb88fb3acc69b9f",
+          "png": "U015F.png"
+        },
+        "167": {
+          "unicode": 350,
+          "native_charcode": 167,
+          "gid": 135,
+          "sheet_xy": [
+            5,
+            0,
+            48
+          ],
+          "metric_hex": "0410",
+          "source_base_charcode": 83,
+          "source_base_gid": 51,
+          "source_base_metric_hex": "0410",
+          "source_base_pixel_sha256": "c141feb9e906ede70bfd348d7c742c3b22b655d3114e9a8f732f263888978185",
+          "source_slot_metric_hex": "0116",
+          "source_slot_pixel_sha256": "d78634cd7bad779b878d205313c10389b525ace0efc1fe8470bcc527b4606e66",
+          "baseline_pixel_sha256": "774fe1d28501ccb2a4c6151d40e91026e02cadeca307700f55166862c56668bf",
+          "png": "U015E.png"
+        }
+      },
+      "baseline_without_editable_pixels_sha256": "1cd42f890521415bcb48d5dd76d68e7398d852ed153bcd6f581495b675732483"
+    },
+    "rubyres.arc": {
+      "member": "reishotai_24_22.bfn",
+      "source_sha256": "db8b255fd1d869391f161e33a0d23b0090ee6c78869341c92288a9cb20ea2f2e",
+      "baseline_generated_sha256": "c999aec0a039aa3ae726f7e803e5454166e785c96f1afe5812c3e740c18e3d49",
+      "native_layout": {
+        "gly": 64,
+        "gly_size": 73760,
+        "start": 0,
+        "end": 224,
+        "cw": 24,
+        "ch": 24,
+        "size": 8192,
+        "fmt": 0,
+        "cols": 5,
+        "rows": 5,
+        "w": 128,
+        "h": 128,
+        "map": 73824,
+        "map_size": 32,
+        "map_method": 0,
+        "map_start": 32,
+        "map_end": 255,
+        "map_count": 0,
+        "wid": 73856,
+        "wid_size": 480,
+        "wid_start": 0,
+        "wid_end": 224
+      },
+      "glyphs": {
+        "161": {
+          "unicode": 287,
+          "native_charcode": 161,
+          "gid": 129,
+          "sheet_xy": [
+            5,
+            96,
+            0
+          ],
+          "metric_hex": "060c",
+          "source_base_charcode": 103,
+          "source_base_gid": 71,
+          "source_base_metric_hex": "060c",
+          "source_base_pixel_sha256": "c0d86f3d588f38181f4172165bc3550218e8f47f2cf570ebe9b45243e185ac71",
+          "source_slot_metric_hex": "0807",
+          "source_slot_pixel_sha256": "a451991f16ab12ee4f7a8fad26e499ec0590ac60fd3642458ecbc30ab8c3ca44",
+          "baseline_pixel_sha256": "40bd193ddae4ae1edfadf43bfdc3adcbb8b33b4c9b3f3e17e80e85f7baf0d688",
+          "png": "U011F.png"
+        },
+        "162": {
+          "unicode": 286,
+          "native_charcode": 162,
+          "gid": 130,
+          "sheet_xy": [
+            5,
+            0,
+            24
+          ],
+          "metric_hex": "0312",
+          "source_base_charcode": 71,
+          "source_base_gid": 39,
+          "source_base_metric_hex": "0312",
+          "source_base_pixel_sha256": "141db737ad26082edd42f1c1f9c402db309ba996392a71eb8a0b182ecb14cce0",
+          "source_slot_metric_hex": "060c",
+          "source_slot_pixel_sha256": "3d34cb7148bc7780042b82a5ade85024fa66c6487432e593492f94d54c990a8f",
+          "baseline_pixel_sha256": "ceb730e5fa70eccc500bbeb3b9bee313c6c864d3425d93cc6ecf22808fdd22f1",
+          "png": "U011E.png"
+        },
+        "163": {
+          "unicode": 305,
+          "native_charcode": 163,
+          "gid": 131,
+          "sheet_xy": [
+            5,
+            24,
+            24
+          ],
+          "metric_hex": "0905",
+          "source_base_charcode": 105,
+          "source_base_gid": 73,
+          "source_base_metric_hex": "0905",
+          "source_base_pixel_sha256": "bda59e1ef187bfaff66bf70d268241e72bebd268f70a9289f03c90500f8cc7d0",
+          "source_slot_metric_hex": "050e",
+          "source_slot_pixel_sha256": "65db5b5142bf1651e264f820cf6e8c4dddbb9062b6979544918294b9905f2f22",
+          "baseline_pixel_sha256": "9229fb299136c12cc5a6cfd93c97397dd55c9426e73a762a1d53d7ac7d2c85dd",
+          "png": "U0131.png"
+        },
+        "165": {
+          "unicode": 304,
+          "native_charcode": 165,
+          "gid": 133,
+          "sheet_xy": [
+            5,
+            72,
+            24
+          ],
+          "metric_hex": "0a04",
+          "source_base_charcode": 73,
+          "source_base_gid": 41,
+          "source_base_metric_hex": "0a04",
+          "source_base_pixel_sha256": "18d1227632ef3c307939c2d6e383efd323a57b8931a0141f11276dd9c20b3515",
+          "source_slot_metric_hex": "050d",
+          "source_slot_pixel_sha256": "d83b39b475d9a78ec72096ab99a6ba81f573d7d2f45fe3a1e5312d8d20b6052b",
+          "baseline_pixel_sha256": "11694e3eba9d345cf873a1135f10fa86139beab58acfa6dc93f403b1e78b6e22",
+          "png": "U0130.png"
+        },
+        "166": {
+          "unicode": 351,
+          "native_charcode": 166,
+          "gid": 134,
+          "sheet_xy": [
+            5,
+            96,
+            24
+          ],
+          "metric_hex": "070a",
+          "source_base_charcode": 115,
+          "source_base_gid": 83,
+          "source_base_metric_hex": "070a",
+          "source_base_pixel_sha256": "f2d539f165102b826dda6b7468b779f68c0fdbd11957aa88459d2b22867b7d6e",
+          "source_slot_metric_hex": "0807",
+          "source_slot_pixel_sha256": "886d538258bb3207af8605ff94567e11d43b9f6a3fcb8bf70f445bd2803f26b5",
+          "baseline_pixel_sha256": "f38e8a3072a227c59772bb54f01d45972704bb2c6754886e0b346a7147fed0b3",
+          "png": "U015F.png"
+        },
+        "167": {
+          "unicode": 350,
+          "native_charcode": 167,
+          "gid": 135,
+          "sheet_xy": [
+            5,
+            0,
+            48
+          ],
+          "metric_hex": "050d",
+          "source_base_charcode": 83,
+          "source_base_gid": 51,
+          "source_base_metric_hex": "050d",
+          "source_base_pixel_sha256": "0ca898206981ed55b511b29443bebe797a134107634e85e03937724ea8ed3be3",
+          "source_slot_metric_hex": "070a",
+          "source_slot_pixel_sha256": "486acf14a449e72b798291220fa09584dca53327e479d74f141e6294931bd599",
+          "baseline_pixel_sha256": "849c5c00e8207d7ef78b113fa36974eb3f78a5e00590569b7859641cc89bab17",
+          "png": "U015E.png"
+        }
+      },
+      "baseline_without_editable_pixels_sha256": "2c69a515ff8591b8ea207b80a2887cf684d766ccaee65a3457f4e66a79f58a63"
+    }
+  }
+}

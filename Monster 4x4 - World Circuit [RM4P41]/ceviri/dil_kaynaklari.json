@@ -1,0 +1,238 @@
+{
+  "fst_sha": "e62484cfca0bfd7fabc42eab012d60877ab11da067f089e2000ce77f3639945c",
+  "files": {
+    "others/dict/0/fore.txt": {
+      "sha256": "09d0f2fc536ef0994694979cd4753241b09fcc486399e6b63790b2daa9a03d52",
+      "size": 2495,
+      "rows": 176,
+      "disc_path": "/data/others/dict/0/fore.txt",
+      "folder": "0",
+      "locale": "EN",
+      "family": "fore",
+      "patch_sha": "be92482061f9aba5046077c253e7afd4ee28456cebd35fae059bf51748b4209e",
+      "patch_size": 2515
+    },
+    "others/dict/0/MCDic0.txt": {
+      "sha256": "1146e33c81ea98d0acdc18c677280bc83070ea70a55e2726a7c9d1c7ad0586d2",
+      "size": 1137,
+      "rows": 45,
+      "disc_path": "/data/others/dict/0/MCDic0.txt",
+      "folder": "0",
+      "locale": "EN",
+      "family": "MCDic",
+      "patch_sha": "8993afe30132956619ed1189854d2baa4ac989548f78295ba67c3d5557aceb70",
+      "patch_size": 977
+    },
+    "others/dict/0/menu.txt": {
+      "sha256": "98ed8b48035350f4bc7a27d9bc2ccc00b6fef76e1b969c3bba6e0b5c01ef8379",
+      "size": 5508,
+      "rows": 270,
+      "disc_path": "/data/others/dict/0/menu.txt",
+      "folder": "0",
+      "locale": "EN",
+      "family": "menu",
+      "patch_sha": "c7e9d498e8f039475f1d9219f04688522ad978f5857939a7da7cd6d8ed32fd66",
+      "patch_size": 5614
+    },
+    "others/dict/0A/menu.txt": {
+      "sha256": "65b1eb1aaeee7d4aba4b58d4cee596a2328b9bd7378cbc580c92e507a7aea89b",
+      "size": 5505,
+      "rows": 270,
+      "disc_path": "/data/others/dict/0A/menu.txt",
+      "folder": "0A",
+      "locale": "EN_0A",
+      "family": "menu",
+      "patch_sha": "c7e9d498e8f039475f1d9219f04688522ad978f5857939a7da7cd6d8ed32fd66",
+      "patch_size": 5614
+    },
+    "others/dict/1/fore.txt": {
+      "sha256": "4deb5e3081f6854ffeec71958827af5be012a364c5e560a3980b14c08650232a",
+      "size": 2704,
+      "rows": 176,
+      "disc_path": "/data/others/dict/1/fore.txt",
+      "folder": "1",
+      "locale": "ES",
+      "family": "fore",
+      "patch_sha": "7e3f4ecededfdb97d8826ca53600a204695aa87cc07e7dab8c438802c45b5862",
+      "patch_size": 2486
+    },
+    "others/dict/1/MCDic1.txt": {
+      "sha256": "5f02759e198c2d824768753ee72041c937d331dbdbda5c7192f600f280133f84",
+      "size": 1266,
+      "rows": 46,
+      "disc_path": "/data/others/dict/1/MCDic1.txt",
+      "folder": "1",
+      "locale": "ES",
+      "family": "MCDic",
+      "patch_sha": "ec80793534450c2e01d900d90c9dfa1881d4ff9deaa3a00cbf3ec3267b08fd46",
+      "patch_size": 1013
+    },
+    "others/dict/1/menu.txt": {
+      "sha256": "a58a2eb422a88f98bc8b922de801010b4c91d6b1c7d979f99b98b8f963c76ef7",
+      "size": 5907,
+      "rows": 270,
+      "disc_path": "/data/others/dict/1/menu.txt",
+      "folder": "1",
+      "locale": "ES",
+      "family": "menu",
+      "patch_sha": "f58d8ec5e08032c6d0f90f78c875ae07cb0ed87e39ac0f928d6fd057f3e267b2",
+      "patch_size": 5608
+    },
+    "others/dict/2/fore.txt": {
+      "sha256": "9918d9f71c7f7da65308f79fb5028da9d32b8e62ca1a41f62ab3347a75545ce0",
+      "size": 2720,
+      "rows": 176,
+      "disc_path": "/data/others/dict/2/fore.txt",
+      "folder": "2",
+      "locale": "FR",
+      "family": "fore",
+      "patch_sha": "c71bf630c60874cccdeb362a627a1b260831f97f8562bee174ea274027afc497",
+      "patch_size": 2475
+    },
+    "others/dict/2/MCDic2.txt": {
+      "sha256": "9362bcb90ea47e6ba5a61130b769f3d63e2dd5010a6608e3576e46e8b82b4b6d",
+      "size": 1301,
+      "rows": 45,
+      "disc_path": "/data/others/dict/2/MCDic2.txt",
+      "folder": "2",
+      "locale": "FR",
+      "family": "MCDic",
+      "patch_sha": "9d28d5e09f72ae00ea2985b41d1688f68caf09c088a367d3138b0e5fcdbc53db",
+      "patch_size": 1010
+    },
+    "others/dict/2/menu.txt": {
+      "sha256": "cf2895884adffbabc86e00495ce3b7d339896ca20287c3779067a6ee6123fc1e",
+      "size": 6186,
+      "rows": 270,
+      "disc_path": "/data/others/dict/2/menu.txt",
+      "folder": "2",
+      "locale": "FR",
+      "family": "menu",
+      "patch_sha": "268d79678760cc17df77b428511550e823e0ffe87b148468d661f5c763674c3a",
+      "patch_size": 5596
+    },
+    "others/dict/3/fore.txt": {
+      "sha256": "2595ce7006bb08f2de847659cdbb07711627ea3321463b76695334842bd547e2",
+      "size": 2692,
+      "rows": 176,
+      "disc_path": "/data/others/dict/3/fore.txt",
+      "folder": "3",
+      "locale": "DE",
+      "family": "fore",
+      "patch_sha": "dcd15ae3e1341cccdc992711142a741179d095d7d807f703eda293bc693d35b7",
+      "patch_size": 2442
+    },
+    "others/dict/3/MCDic3.txt": {
+      "sha256": "2ceff237a075da14bb74233bf383c6f15efeee77aa26847c6a71dfc7a2c9537b",
+      "size": 1349,
+      "rows": 45,
+      "disc_path": "/data/others/dict/3/MCDic3.txt",
+      "folder": "3",
+      "locale": "DE",
+      "family": "MCDic",
+      "patch_sha": "9949ce8666e9c801892de03ba238ffd4fc2ee66059558d6db29cc01bf92a791d",
+      "patch_size": 1039
+    },
+    "others/dict/3/menu.txt": {
+      "sha256": "92155b217db06de60ae100be958ba4daa11bddb91fc78209037cfbccbd64f6a4",
+      "size": 4832,
+      "rows": 270,
+      "disc_path": "/data/others/dict/3/menu.txt",
+      "folder": "3",
+      "locale": "DE",
+      "family": "menu",
+      "patch_sha": "3c25b3dad9688cb8287d023d906d20285b5313786f4cbcc206455f89d2077280",
+      "patch_size": 4603
+    },
+    "others/dict/4/fore.txt": {
+      "sha256": "f3a4dbee16a224c4cd63c2f55dd85a60d8e5a3705814ae50fb8b9ee11fbb55ee",
+      "size": 2504,
+      "rows": 176,
+      "disc_path": "/data/others/dict/4/fore.txt",
+      "folder": "4",
+      "locale": "IT",
+      "family": "fore",
+      "patch_sha": "6b1359402704f8c581454ccb548dfeeeaf04d0af243f54008adf30b40609fbee",
+      "patch_size": 2402
+    },
+    "others/dict/4/MCDic4.txt": {
+      "sha256": "ebad52991151330ca1d7bf86b20b076660a460f31e400a9ed1a7ea8dfae10708",
+      "size": 1292,
+      "rows": 45,
+      "disc_path": "/data/others/dict/4/MCDic4.txt",
+      "folder": "4",
+      "locale": "IT",
+      "family": "MCDic",
+      "patch_sha": "58013a78291ca01f5178e06b29d0c66a0a0602f115f5daecf844420e93222d0a",
+      "patch_size": 1025
+    },
+    "others/dict/4/menu.txt": {
+      "sha256": "a846cc12c8fe1e27be8f24072e9b2f50a6a06cd130aecebe3d01853dbd858bea",
+      "size": 5448,
+      "rows": 271,
+      "disc_path": "/data/others/dict/4/menu.txt",
+      "folder": "4",
+      "locale": "IT",
+      "family": "menu",
+      "patch_sha": "38cc8744f8884823991508514aa07b91812a1c1a865946c6e639e36c574b745f",
+      "patch_size": 5617
+    }
+  },
+  "language_evidence": {
+    "0": {
+      "0": "Move",
+      "2": "Accept",
+      "3": "Back",
+      "5": "Main Menu"
+    },
+    "0A": {
+      "0": "Move",
+      "2": "Accept",
+      "3": "Back",
+      "5": "Main Menu"
+    },
+    "1": {
+      "0": "Mover",
+      "2": "Aceptar",
+      "3": "Atrás",
+      "5": "Menú principal"
+    },
+    "2": {
+      "0": "Déplacer",
+      "2": "Accepter",
+      "3": "Retour",
+      "5": "Menu Principal"
+    },
+    "3": {
+      "0": "Bewegen",
+      "2": "Bestätigen",
+      "3": "Zurück",
+      "5": "Hauptmenü"
+    },
+    "4": {
+      "0": "Muovi",
+      "2": "Accetta",
+      "3": "Indietro",
+      "5": "Principale"
+    }
+  },
+  "source_folder_codes": {
+    "0": "EN",
+    "0A": "EN_0A",
+    "1": "ES",
+    "2": "FR",
+    "3": "DE",
+    "4": "IT"
+  },
+  "stats": {
+    "files": 16,
+    "physical_lines": 2727,
+    "native_id_rows": 2717,
+    "literal_unaligned_rows": 10,
+    "native_family_ids": 490,
+    "source_only_nonempty_vs_EN": 17,
+    "missing_ids_in_existing_banks": 3,
+    "marker_occurrences": 93,
+    "source_blank_text_rows": 548
+  }
+}

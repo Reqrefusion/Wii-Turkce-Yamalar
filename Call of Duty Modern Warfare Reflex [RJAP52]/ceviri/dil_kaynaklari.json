@@ -1,0 +1,357 @@
+{
+  "game": "RJAP52",
+  "scope": "Only explicit ordinary noncombat display/audio/language/save/profile/connection menu keys; no weapons, gameplay, tactics, combat, technical instructions, music, audio, video content.",
+  "source_locale_fst_counts": {
+    "EN": 51,
+    "FR": 51
+  },
+  "sources": [
+    {
+      "locale": "EN",
+      "FST": "/english/code_post_gfx.ff",
+      "source_sha256": "87daf51cf99723055008767e088d676e086c93a690e646bf49408fe0e761e741",
+      "source_size": 299392,
+      "zone_sha256": "652577fa0de07f15a3226454c697f234e18a19d009ca359221eef680d7c6f726",
+      "localize_assets": 3358,
+      "native_runs": [
+        [
+          85607,
+          3218
+        ],
+        [
+          693769,
+          50
+        ],
+        [
+          915305,
+          90
+        ]
+      ],
+      "ordinary_source_count": 110
+    },
+    {
+      "locale": "FR",
+      "FST": "/french/code_post_gfx.ff",
+      "source_sha256": "3574758e47bf3ba95c72df951f4798291653ff372813c69baf5387e4b4cf0264",
+      "source_size": 305824,
+      "zone_sha256": "65260e4d0e2f44296eea0b0e88a376d68e3a803a05331fee5cc00ae5520a840d",
+      "localize_assets": 3358,
+      "native_runs": [
+        [
+          85607,
+          3218
+        ],
+        [
+          709867,
+          50
+        ],
+        [
+          931567,
+          90
+        ]
+      ],
+      "ordinary_source_count": 108
+    },
+    {
+      "locale": "EN",
+      "FST": "/english/code_post_gfx_mp.ff",
+      "source_sha256": "70a0c654e4050e16d337eb1c609c99611b3ccc26a74390cb285f2781f2e54d6b",
+      "source_size": 385440,
+      "zone_sha256": "7401a8c4b474ebb327fc49c8addbaa49e83f40e7904ae6d60293e4f44cebdd7f",
+      "localize_assets": 3022,
+      "native_runs": [
+        [
+          243462,
+          425
+        ],
+        [
+          721480,
+          1643
+        ],
+        [
+          839338,
+          512
+        ],
+        [
+          952602,
+          442
+        ]
+      ],
+      "ordinary_source_count": 104
+    },
+    {
+      "locale": "FR",
+      "FST": "/french/code_post_gfx_mp.ff",
+      "source_sha256": "f7f541f1abded02c0923f06f994759ea08b1f2894b76d8819b867d30886075f2",
+      "source_size": 389472,
+      "zone_sha256": "0f8f11fc101609a6186a49bf0e7f45fcab0c6c0573902aad91ce6f5776ceaef8",
+      "localize_assets": 3022,
+      "native_runs": [
+        [
+          242670,
+          425
+        ],
+        [
+          724933,
+          1643
+        ],
+        [
+          849416,
+          512
+        ],
+        [
+          965056,
+          442
+        ]
+      ],
+      "ordinary_source_count": 101
+    },
+    {
+      "locale": "EN",
+      "FST": "/english/ui.ff",
+      "source_sha256": "88001fa156e58e41a393f4e2187eeb7afa3e23e282621aeae534eb2cdb635f84",
+      "source_size": 3367168,
+      "zone_sha256": "2f7d71064bff7dc08af64e9c17926a09fb9c7ba4b3b1bc9438d52eb373d124f1",
+      "localize_assets": 0,
+      "native_runs": [],
+      "ordinary_source_count": 0
+    },
+    {
+      "locale": "FR",
+      "FST": "/french/ui.ff",
+      "source_sha256": "623874d99c77ece4569bd4121dec747177fd3249d40587f4d6be838951801af7",
+      "source_size": 3367424,
+      "zone_sha256": "321085c8275f18029058177be49bf155909a0509711d74115c35d6f2f8aad27f",
+      "localize_assets": 0,
+      "native_runs": [],
+      "ordinary_source_count": 0
+    },
+    {
+      "locale": "EN",
+      "FST": "/english/ui_mp.ff",
+      "source_sha256": "a424eaaaa2abce47f31a1aa8ed784dd2e72c0fe61ac07179776b67462b78d1dd",
+      "source_size": 3027648,
+      "zone_sha256": "d9a555d6189278e150c9f36e02c121dc2d0fde3672e11cd2409a3d4ffb8add7d",
+      "localize_assets": 0,
+      "native_runs": [],
+      "ordinary_source_count": 0
+    },
+    {
+      "locale": "FR",
+      "FST": "/french/ui_mp.ff",
+      "source_sha256": "43724539fabd016aa09618064d9c019b046d726d5b263a8e596d25440d2291dd",
+      "source_size": 3027648,
+      "zone_sha256": "30b57badcaca392ab4faae29079a1b16b7ba6ad3b774afc8530b6b2aea1ad292",
+      "localize_assets": 0,
+      "native_runs": [],
+      "ordinary_source_count": 0
+    }
+  ],
+  "allowlist": [
+    "MENU_ALLOW_DOWNLOAD",
+    "MENU_APPLY_LANGUAGE_CHANGE",
+    "MENU_APPLY_LANGUAGE_SETTINGS",
+    "MENU_APPLY_SETTINGS",
+    "MENU_ARE_YOU_SURE_QUIT",
+    "MENU_A_PROFILE_WITH_THE_SAME_NAME_ALREADY_EXISTS",
+    "MENU_BACK",
+    "MENU_BACKTOGAME",
+    "MENU_BRIGHTNESS",
+    "MENU_BRIGHTNESS1",
+    "MENU_BRIGHTNESS_BARELY_VISIBLE",
+    "MENU_BRIGHTNESS_DESC1",
+    "MENU_BRIGHTNESS_DESC2",
+    "MENU_BRIGHTNESS_EASILY_VISIBLE",
+    "MENU_BRIGHTNESS_NOT_VISIBLE",
+    "MENU_CANCEL",
+    "MENU_CAN_NOT_CHANGE_SETTINGS",
+    "MENU_CINEMATICS_VOLUME",
+    "MENU_CONNECTING_DW",
+    "MENU_CONNECTING_TO_LOBBY",
+    "MENU_CONNECTION",
+    "MENU_CONNECTION_COLON",
+    "MENU_CONNECTION_TYPE",
+    "MENU_CONTINUE",
+    "MENU_CONTINUEGAME_NOSAVE",
+    "MENU_CONTINUE_QUIT",
+    "MENU_CONTINUE_SAVING",
+    "MENU_CONTROLLER_DISCONNECTED",
+    "MENU_CONTROLLER_VIBRATION",
+    "MENU_CONTROLS_OPTIONS",
+    "MENU_CREATE_ONLINE_PLAYER_PROFILE",
+    "MENU_CREATE_PLAYER_PROFILE",
+    "MENU_CREATING_PROFILE",
+    "MENU_DELETE_PROFILE",
+    "MENU_DELETING_PROFILE",
+    "MENU_DEL_SEL_SAVEGAME",
+    "MENU_DISCONNECT",
+    "MENU_DOWNLOADING",
+    "MENU_DOWNLOADING_ACCOUNT_DATA",
+    "MENU_DOWNLOADING_GAME_SETTINGS",
+    "MENU_DOWNLOAD_AUTOUPDATE_PATCH",
+    "MENU_DW_ERROR_CANNOTCONNECT",
+    "MENU_EFFECTS_VOLUME",
+    "MENU_ERROR_CREATING_PROFILE",
+    "MENU_ERROR_DELETING_PROFILE",
+    "MENU_EXIT",
+    "MENU_LANGUAGE",
+    "MENU_LANGUAGE_CHANGE_AND_RETURN",
+    "MENU_LOAD",
+    "MENU_LOADGAME",
+    "MENU_LOADING_DOTS",
+    "MENU_LOAD_LAST_SAVE",
+    "MENU_LOAD_SELECTED_GAME",
+    "MENU_MAIN_MENU",
+    "MENU_MASTER_VOLUME",
+    "MENU_MUSIC_VOLUME",
+    "MENU_NEED_ONLINE_PLAYER_PROFILE",
+    "MENU_NEED_PLAYER_PROFILE",
+    "MENU_NO",
+    "MENU_NONE",
+    "MENU_NOTICE",
+    "MENU_NOTICE_CAP",
+    "MENU_NOT_FRIENDS_YET",
+    "MENU_NOT_USED",
+    "MENU_NO_SELF_REQUEST_ALLOWED",
+    "MENU_OK",
+    "MENU_OPTIONS",
+    "MENU_OPTIONS_CONTROLS",
+    "MENU_OPTIONS_CONTROLS_CAP",
+    "MENU_OPTIONS_SYSTEM",
+    "MENU_OPTIONS_UPPER_CASE",
+    "MENU_PAUSED",
+    "MENU_PAUSED_CAP",
+    "MENU_PROFILE_CREATE_TOO_MANY",
+    "MENU_PROFILE_CREATION_FAILED",
+    "MENU_PROFILE_DELETION_FAILED",
+    "MENU_PROFILE_LEN_INCORRECT",
+    "MENU_QUICK_LOAD",
+    "MENU_QUICK_OPTIONS",
+    "MENU_QUICK_SAVE",
+    "MENU_QUIT",
+    "MENU_QUIT_CURRENT_GAME",
+    "MENU_QUIT_NO_SAVE",
+    "MENU_QUIT_TEXT_1",
+    "MENU_READING_SAVE_DEVICE",
+    "MENU_RECOMMENDED_VIDEO_SETTINGS",
+    "MENU_RESELECT_SAVE_DEVICE",
+    "MENU_RESUMEGAME",
+    "MENU_RESUMEGAME_CAP",
+    "MENU_RESUMEGAME_NOSAVE",
+    "MENU_RESUMEGAME_Q",
+    "MENU_RESUME_CREDITS",
+    "MENU_RESUME_CREDITS_CAP",
+    "MENU_RETRY_SAVE",
+    "MENU_RETURN",
+    "MENU_SAVE",
+    "MENU_SAVEAS",
+    "MENU_SAVEDATA_CORRUPTED",
+    "MENU_SAVEGAMELIST",
+    "MENU_SAVELOADGAME",
+    "MENU_SAVEQUIT_TEXT_1",
+    "MENU_SAVEQUIT_TEXT_2",
+    "MENU_SAVEQUIT_TEXT_3",
+    "MENU_SAVEQUIT_TEXT_4",
+    "MENU_SAVEQUIT_TEXT_5",
+    "MENU_SAVEQUIT_TEXT_6",
+    "MENU_SAVEQUIT_TEXT_WITHOUT_DEVICE_CHANGE",
+    "MENU_SAVEQUIT_TEXT_WITH_DEVICE_CHANGE",
+    "MENU_SAVE_AND_QUIT",
+    "MENU_SAVE_CORRUPTED",
+    "MENU_SAVE_DEVICE",
+    "MENU_SAVE_ERROR",
+    "MENU_SAVE_ERROR_NOW_OKAY",
+    "MENU_SAVE_INTERACT",
+    "MENU_SELECT_ONLINE_PROFILE",
+    "MENU_SELECT_PROFILE",
+    "MENU_SELECT_SAVE_DEVICE",
+    "MENU_SETTINGS",
+    "MENU_SETTINGS_AND_RETURN",
+    "MENU_SETTINGS_WILL_BE_APPLIED_NEXT_TIME",
+    "MENU_SETTINGS_WILL_BE_REAPPLIED",
+    "MENU_SFX_VOLUME",
+    "MENU_SHOWAUTOSAVES",
+    "MENU_SHOWMANUALSAVES",
+    "MENU_SPLIT_SCREEN_SIGNIN",
+    "MENU_SUBTITLES",
+    "MENU_TEXTURE_SETTINGS",
+    "MENU_THIS_WILL_APPLY_VIDEO",
+    "MENU_THIS_WILL_RESTORE_ALL_SETTINGS",
+    "MENU_VIDEO_MODE",
+    "MENU_VOICE_VOLUME",
+    "MENU_VOIP_VOLUME",
+    "MENU_VOLUME",
+    "MENU_YES",
+    "MENU_YOUR_NETWORK_SETTINGS",
+    "MENU_YOUR_SETTINGS_ARE_NOW_SET"
+  ],
+  "missing_game_locale": [
+    "DE",
+    "IT",
+    "ES",
+    "JP",
+    "NL"
+  ],
+  "HOME_SDK": {
+    "source_files": {
+      "hbm/HomeButton2/home.csv": {
+        "sha256": "670d37a7857c66f677580793bf561a6c42e1fe52c7577847a24d49e648d9a664",
+        "size": 4528,
+        "rows": 4,
+        "cells": 40,
+        "encoding": "UTF-16BE",
+        "bom": "feff"
+      },
+      "hbm/HomeButton2/home_nosave.csv": {
+        "sha256": "c1add6f75385a4464b272dda1314cc5e3ba8fa7c2a2ecb6f83eac975bd270bf5",
+        "size": 3168,
+        "rows": 4,
+        "cells": 40,
+        "encoding": "UTF-16BE",
+        "bom": "feff"
+      },
+      "hbm/HomeButton3/home.csv": {
+        "sha256": "670d37a7857c66f677580793bf561a6c42e1fe52c7577847a24d49e648d9a664",
+        "size": 4528,
+        "rows": 4,
+        "cells": 40,
+        "encoding": "UTF-16BE",
+        "bom": "feff"
+      },
+      "hbm/HomeButton3/home_nosave.csv": {
+        "sha256": "c1add6f75385a4464b272dda1314cc5e3ba8fa7c2a2ecb6f83eac975bd270bf5",
+        "size": 3168,
+        "rows": 4,
+        "cells": 40,
+        "encoding": "UTF-16BE",
+        "bom": "feff"
+      },
+      "hbm/HomeButton3/network.csv": {
+        "sha256": "e65e66e0a478f871192980eae6b24a13c20928c5598768aca1961d41ed6b336b",
+        "size": 1138,
+        "rows": 1,
+        "cells": 7,
+        "encoding": "UTF-16BE",
+        "bom": "feff"
+      }
+    },
+    "physical_cells": 167,
+    "native_rows": 17,
+    "scope": "independent SDK source locale slot, not game FF language",
+    "slot8": "English auxiliary source slot; regional meaning not inferred"
+  },
+  "counts": {
+    "unique_ordinary_FILE_keys": 214,
+    "physical_ordinary_source_occurrences": 423,
+    "states": {
+      "active": 423,
+      "missing_key": 5
+    }
+  },
+  "output_sha256": {
+    "dil_karsilastirma.csv": "7397650928c48339267bdf17333e1d27a15c5c2d9ffa3f35dd393b2d41dce58a",
+    "dil_karsilastirma_fiziksel.csv": "f7de25e378a256b549e23dc87e2855e4faeafbb53b486d91cb9d77322215ef82",
+    "dil_home_sdk.csv": "83ebf369d3bb85412134a4124b188d84d8aca0facd936c0f8706fa6f145b9d51",
+    "dil_home_sdk_satirlari.csv": "4c9d094fe67263beea027f4d1bd8ca78a40409adab2d1b367525d1c6218b3025"
+  }
+}

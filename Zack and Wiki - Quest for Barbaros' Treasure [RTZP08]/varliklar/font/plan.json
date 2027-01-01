@@ -1,0 +1,107 @@
+{
+  "source_sha256": "db2eecd0063a0b4819b0c3ff8749f9da147d6d9575069ff5a0e92515920e5d8a",
+  "target_sha256": "49a1efa2d62d31f294d1094884661e4163b2cda2219a5f997cb27e1be10445cb",
+  "native_format": "RFNT GX I4",
+  "glyphs": {
+    "ğ": {
+      "png": "011f.png",
+      "gid": 253,
+      "cell": [
+        16,
+        872,
+        1
+      ],
+      "donor_gid": 71,
+      "donor_cell": [
+        4,
+        738,
+        1
+      ],
+      "metrics": [
+        1,
+        21,
+        23
+      ],
+      "donor_sha256": "6fa93c6e1b849a964c9c1771968192eb19876114508fb1e176db4377f5fb12cb",
+      "size": [
+        66,
+        61
+      ]
+    },
+    "Ğ": {
+      "png": "011e.png",
+      "gid": 254,
+      "cell": [
+        16,
+        939,
+        1
+      ],
+      "donor_gid": 39,
+      "donor_cell": [
+        2,
+        604,
+        1
+      ],
+      "metrics": [
+        1,
+        29,
+        32
+      ],
+      "donor_sha256": "45639ec1822f4aa3991d0a63ab97fdf83621d81d953970b7c56ab92bd6e0524e",
+      "size": [
+        66,
+        61
+      ]
+    },
+    "ı": {
+      "png": "0131.png",
+      "gid": 255,
+      "cell": [
+        17,
+        1,
+        1
+      ],
+      "donor_gid": 73,
+      "donor_cell": [
+        4,
+        872,
+        1
+      ],
+      "metrics": [
+        2,
+        10,
+        14
+      ],
+      "donor_sha256": "7a69821d6844627c189be76323ee2e2f25e325d6a13b9ef4537a48c91506f8c2",
+      "size": [
+        66,
+        61
+      ]
+    },
+    "İ": {
+      "png": "0130.png",
+      "gid": 256,
+      "cell": [
+        17,
+        68,
+        1
+      ],
+      "donor_gid": 41,
+      "donor_cell": [
+        2,
+        738,
+        1
+      ],
+      "metrics": [
+        2,
+        12,
+        16
+      ],
+      "donor_sha256": "9692681c1ee58b86ffa963eb70a30c27f87e145a8de61a2bf29454e9a1f83fa8",
+      "size": [
+        66,
+        61
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "unique": 6511,
+  "physical": 14495,
+  "reviewed": 6511,
+  "changed": 6316,
+  "physical_changed": 13957,
+  "native_font_faces": 4,
+  "native_font_glyphs": 48,
+  "added_glyphs": 12,
+  "paths": 4,
+  "patch_bytes": 1822248,
+  "csv_sha256": {
+    "metin.csv": "bc7afaab169a53c9c3907668ec15ee79858b7c80e5e99da07395d8269b5defe7"
+  },
+  "native_validation": "HATA 0",
+  "device_test": false,
+  "terminology_normalization": {
+    "rows": 65,
+    "shards": 18
+  },
+  "redaction_2026_12_30": {
+    "rows": 17,
+    "physical": 34,
+    "source_languages": [
+      "EN",
+      "FR",
+      "DE"
+    ]
+  },
+  "legacy_csv_sha256_historical_snapshot": {
+    "metin_0000.csv": "569da6e51e11c19c87af65cfad7a33b395052489b00fbe1759ead6f3e0d61ce6",
+    "metin_0300.csv": "b35a0e85570d8e7551676dccc1c1a72e5f365c389f8cb44a55f83f893eff9c41",
+    "metin_0600.csv": "3cf58a6245502f3041004291458b87c047ae01df635838c9ec50db960c77dd5a",
+    "metin_0900.csv": "be442407eb0424fc36ba44994e08db3f0b02cf3316e93f7880afa3de6faa2f26",
+    "metin_1200.csv": "8db60db105819d380c008ce7771b2b05a5cd46993cbafd98d8db50af3a3d3a86",
+    "metin_1500.csv": "fc64c97ece2efee08294fdc8a287d4bc4ff5c8d965bc03809d512e2088cc873d",
+    "metin_1800.csv": "d01176de01ae3a334f9d27ff346b93c517ba94972fd0e0eb6f3389f65640745b",
+    "metin_2100.csv": "743f680f82053b0379b1b3aeaa8b4b47231596a715f717468821a38a7bcf3abd",
+    "metin_2400.csv": "8eb0cad3067e7b5db15353eb4ef4ef02c1cc9684199e30a3db0ab58bb11fb569",
+    "metin_2700.csv": "dab5ccf5cb3c71c6a7339c2c0f1e48d972a70389abc67c43b39dd3cbc4b6145c",
+    "metin_3000.csv": "1999b79c44db4ece1117802751285b5e71fd6cd364012c05c92403824b4415eb",
+    "metin_3300.csv": "72ab6dc6fa805274572fad2a08fe01b0ed9724a9e36214fef6be24fa4ed1de3e",
+    "metin_3600.csv": "c4929bc539c531c32a4c58ee6cc7d35398da7104ad0c05339fa8b9937731b8fb",
+    "metin_3900.csv": "4e5f2586bc4f495fe2119b8007a6f02dbcebab3bd64167dc94126446277f98cf",
+    "metin_4200.csv": "0494a097eaeedec7642d0b277120733fb53f3ec007ba88a58406b2b3141d71a7",
+    "metin_4500.csv": "c38d251d7b81425b88e83679b46624676d84959006fe57fc50645dc93cdf1854",
+    "metin_4800.csv": "2bdeb20b986e77fcd33f3f075f7afffedf2be23d2e5784a8418a7d269bf9510a",
+    "metin_5100.csv": "bdf49382b49eb688ccf26c4651e046605fa61b634c6a00bc87caeb1644908d30",
+    "metin_5400.csv": "72377b2510c7343c15cc0888a618bf3ce3824813d66bafcbbfb6a88923034749",
+    "metin_5700.csv": "365af14e131cc73494a89da6b3d43fe6c39f178ce4ddabd389e27f9d044975ab",
+    "metin_6000.csv": "03e15b82204bcd65fb19709e99cf3eba3112f7958b3bf96b7fdab245ecc7ab7e",
+    "metin_6300.csv": "a0f9b1b96498f9861d2a64fb34e6360e3bf2959d1b62c0c1caad3e9f8721df40"
+  },
+  "translation_table_layout": "Single canonical metin.csv; previous historical per-shard hash snapshot retained for provenance only, not active inputs.",
+  "redaction_2026_12_31": {
+    "manually_modified_unique": 81,
+    "physical_occurrences": 184,
+    "sprite_peri": 19,
+    "previous_canonical_sha256": "acb381052093c472cb5a250c48e1ad2983253e55ebe5a17a465de0603eca75eb",
+    "current_canonical_sha256": "bc7afaab169a53c9c3907668ec15ee79858b7c80e5e99da07395d8269b5defe7",
+    "changed_native_paths": [
+      "packfiles/English_PAL.pak",
+      "packfiles/English_NTSC.pak"
+    ],
+    "native_validation": "HATA 0",
+    "patch_files": 24,
+    "patch_bytes": 8404705,
+    "device_test": false
+  }
+}

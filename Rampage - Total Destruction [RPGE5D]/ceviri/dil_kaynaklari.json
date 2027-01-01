@@ -1,0 +1,306 @@
+{
+  "game": "RPGE5D",
+  "scope": "15 native LOC tables, English region slots unassigned; FR/DE/IT/ES lexical source verified",
+  "source_tables": [
+    {
+      "disc": "/Game/Chicago.bdg",
+      "file_sha256": "d7f203e738e89259234b959b1ed9bf2cdb4eae607d01938d1d70857d9871cd9c",
+      "source_base": 113216,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        176,
+        268,
+        360,
+        452,
+        544,
+        636,
+        728,
+        820,
+        912
+      ],
+      "records": 23,
+      "table_name": "Chicago"
+    },
+    {
+      "disc": "/Game/Dallas.bdg",
+      "file_sha256": "b7f44afa9f0c75ca8b005ae6771b8e137a7704ee596d7ce4ca8cdec2d98e2b53",
+      "source_base": 137056,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        172,
+        260,
+        348,
+        436,
+        524,
+        612,
+        700,
+        788,
+        876
+      ],
+      "records": 22,
+      "table_name": "Dallas"
+    },
+    {
+      "disc": "/Game/HongKong.bdg",
+      "file_sha256": "d3b38a9a8a8df10441ac2f098a0a8274972baf246a1779acda664f462263c784",
+      "source_base": 112448,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        176,
+        268,
+        360,
+        452,
+        544,
+        636,
+        728,
+        820,
+        912
+      ],
+      "records": 23,
+      "table_name": "HongKong"
+    },
+    {
+      "disc": "/Game/LasVegas.bdg",
+      "file_sha256": "d8b3e19962a21446d4b4ea778bc2f3bdd6d87e391fabb11f4b166d40fdd4656f",
+      "source_base": 77568,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840
+      ],
+      "records": 21,
+      "table_name": "LasVegas"
+    },
+    {
+      "disc": "/Game/London.bdg",
+      "file_sha256": "bfd096d590259dcf9eee2e8aa98e5f5f450b3b066a4798bd6fbb0b02290833e0",
+      "source_base": 105536,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840
+      ],
+      "records": 21,
+      "table_name": "London"
+    },
+    {
+      "disc": "/Game/LosAngeles.bdg",
+      "file_sha256": "cab51964b1a2b8f92d9673d079addb2859d174ba45b931a8da21e12a2ebf1be7",
+      "source_base": 116544,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        160,
+        236,
+        312,
+        388,
+        464,
+        540,
+        616,
+        692,
+        768
+      ],
+      "records": 19,
+      "table_name": "LosAngeles"
+    },
+    {
+      "disc": "/Game/NewYork.bdg",
+      "file_sha256": "db487fea4ffa9fa86521d8c5946ed6a511ead7c66bc1c90eea28cf306d4ec5c5",
+      "source_base": 121504,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        180,
+        276,
+        372,
+        468,
+        564,
+        660,
+        756,
+        852,
+        948
+      ],
+      "records": 24,
+      "table_name": "NewYork"
+    },
+    {
+      "disc": "/Game/SanFrancisco.bdg",
+      "file_sha256": "b2612c72306a9be60f40bf8e503035b6475771d570b0bd030a6668ad1bfbc1f9",
+      "source_base": 111168,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        176,
+        268,
+        360,
+        452,
+        544,
+        636,
+        728,
+        820,
+        912
+      ],
+      "records": 23,
+      "table_name": "SanFrancisco"
+    },
+    {
+      "disc": "/Game/WorldGui.bdg",
+      "file_sha256": "0ff8598a36e4f125f55948eb58acc6e02d87bdb30937d74b4d11e6535aa65efe",
+      "source_base": 9888,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        424,
+        764,
+        1104,
+        1444,
+        1784,
+        2124,
+        2464,
+        2804,
+        3144
+      ],
+      "records": 85,
+      "table_name": "common"
+    },
+    {
+      "disc": "/Game/WorldGui.bdg",
+      "file_sha256": "0ff8598a36e4f125f55948eb58acc6e02d87bdb30937d74b4d11e6535aa65efe",
+      "source_base": 22496,
+      "table_index": 1,
+      "static_offsets": [
+        84,
+        412,
+        740,
+        1068,
+        1396,
+        1724,
+        2052,
+        2380,
+        2708,
+        3036
+      ],
+      "records": 82,
+      "table_name": "game"
+    },
+    {
+      "disc": "/Shell/Loading.bdg",
+      "file_sha256": "ee711dc486b4b66b5260e91541956ca24703aca5db171e122fa2d45e022e01e4",
+      "source_base": 1312,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        424,
+        764,
+        1104,
+        1444,
+        1784,
+        2124,
+        2464,
+        2804,
+        3144
+      ],
+      "records": 85,
+      "table_name": "common"
+    },
+    {
+      "disc": "/Shell/Loading_Controller.bdg",
+      "file_sha256": "7f2a6fc0d31dedb47f32203b8a3828efa80ee163df633aa8040a3560cea76ac7",
+      "source_base": 1824,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        424,
+        764,
+        1104,
+        1444,
+        1784,
+        2124,
+        2464,
+        2804,
+        3144
+      ],
+      "records": 85,
+      "table_name": "common"
+    },
+    {
+      "disc": "/Shell/MemoryCard.bdg",
+      "file_sha256": "b06dfd67d843d8f2596d0563d5c434d6a2f5c57bde39452e8ae80d5ececf976a",
+      "source_base": 12608,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        400,
+        716,
+        1032,
+        1348,
+        1664,
+        1980,
+        2296,
+        2612,
+        2928
+      ],
+      "records": 79,
+      "table_name": "memory"
+    },
+    {
+      "disc": "/Shell/Shell.bdg",
+      "file_sha256": "324dac87777d6b77635dadfe50e63e3c7d63d21ac7997c88d7e1094e6caa99e4",
+      "source_base": 22784,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        408,
+        732,
+        1056,
+        1380,
+        1704,
+        2028,
+        2352,
+        2676,
+        3000
+      ],
+      "records": 81,
+      "table_name": "shell"
+    },
+    {
+      "disc": "/Shell/VShell.bdg",
+      "file_sha256": "b58967fd9c466493f60c0ff3be033d93102fd2d05d29e29ebb6ede6a21b47547",
+      "source_base": 864,
+      "table_index": 0,
+      "static_offsets": [
+        84,
+        424,
+        764,
+        1104,
+        1444,
+        1784,
+        2124,
+        2464,
+        2804,
+        3144
+      ],
+      "records": 85,
+      "table_name": "common"
+    }
+  ]
+}

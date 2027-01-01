@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SIIP" developer="8P" />
+  <options>
+    <section name="Mario &amp; Sonic London 2012">
+      <option name="Türkçe oyun metinleri" id="tr" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/William.cpk" external="SIIP8P/files/cpk_index.bin" offset="0x0" length="0x6e640" resize="false" />
+    <file disc="/William.cpk" external="SIIP8P/files/cpk_append.bin" offset="0x3b683000" length="0xd20000" resize="true" />
+  </patch>
+</wiidisc>

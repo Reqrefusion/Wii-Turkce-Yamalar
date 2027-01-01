@@ -1,0 +1,48 @@
+{
+  "banks": {
+    "EN": {
+      "disc": "DATA/files/art/FE/english.loc",
+      "header_hex": "4e4c4f43000000017a947b290000030300000001",
+      "sha256": "b4d40e07c4813fe0ac8c9178babc1f0082e7ce121a0f12d169e13d0c0bca97ed",
+      "count": 771
+    },
+    "FR": {
+      "disc": "DATA/files/art/FE/french.loc",
+      "header_hex": "4e4c4f4300000001a93c20350000030300000001",
+      "sha256": "09085f64d97878e61165db4267ecde773f36c0df22f0f0879e6d9034550997f9",
+      "count": 771
+    },
+    "DE": {
+      "disc": "DATA/files/art/FE/german.loc",
+      "header_hex": "4e4c4f4300000001aaad26b90000030300000001",
+      "sha256": "5fc51ded85414cdfa2bdc04fae3f5bb60abc12d89a49de135f1c956b5791b880",
+      "count": 771
+    },
+    "IT": {
+      "disc": "DATA/files/art/FE/italian.loc",
+      "header_hex": "4e4c4f4300000001bc0fcca10000030300000001",
+      "sha256": "e03740427c3d113ad06f9175713bdd0a33e3511525553d30a82447e8562e75b7",
+      "count": 771
+    },
+    "ES": {
+      "disc": "DATA/files/art/FE/spanish.loc",
+      "header_hex": "4e4c4f4300000001b482a4b50000030300000001",
+      "sha256": "517add101cffd85a0ca5976d77ff023334723a543c9728d9ae030405b96d166f",
+      "count": 771
+    },
+    "ID": {
+      "disc": "DATA/files/art/FE/id.loc",
+      "header_hex": "4e4c4f4300000001000009ac0000030300000001",
+      "sha256": "e2e85eaa822c4e220aa2e9296c9285f8b8821748736c0f0de8ded478377861bc",
+      "count": 771
+    }
+  },
+  "unchanged": {
+    "ceviri/strings.csv": "9761d1819e45acca8228480fd477f9d008e21724b9700819887f77e4d1a6a0fe",
+    "yama/riivolution/SGHE41/files/art/FE/english.loc": "2c6882450f6dcc75acdb93227ae554f567175ba182e9b81c8dc6b0d112bb12ab",
+    "yama/riivolution/SGHE41/files/art/FE/fonts/Impact18.res": "491f169eef1f95138f84164a5385144f30de098fedf37c93f6c2d7710a8bad74",
+    "yama/riivolution/SGHE41/files/art/FE/fonts/TANGO_CHARLIE_REG20.res": "6e1d95baa2be7ca32b8791cd9575b86f0e95657df7768ec1c03bd1397ad83a76",
+    "yama/riivolution/SGHE41/files/art/FE/fonts/waukegan20.res": "a039782d329cf9a0f24f721707e02b7e163f435c997410d83f2a60ea30eb7a50",
+    "yama/riivolution/SGHE41.xml": "c71e532bc04f2fb5f16bed552dc99fb867aec9bca256f55f56c538e8f6ce9051"
+  }
+}

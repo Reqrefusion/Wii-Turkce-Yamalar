@@ -1,0 +1,1 @@
+12 gerçek TGA alfa glifi ve BMP saydam/yeşil metrik çerçeve genişliği. Native kaynak SHA, ROI ve piksel/metric kanıtı plan.json. PNG tam hücre boyutunu korur. SFIP01_FONT_MODE=generated önceki çizim, font_work.py --capture doğrulanmış maskeyi yeniden çıkarır.

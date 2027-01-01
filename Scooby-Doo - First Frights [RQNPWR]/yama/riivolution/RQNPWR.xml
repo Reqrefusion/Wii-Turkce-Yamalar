@@ -1,0 +1,88 @@
+<wiidisc version="1" root="/riivolution">
+  <id game="RQNP" developer="WR" />
+  <options>
+    <section name="Scooby-Doo! First Frights">
+      <option name="Türkçe" id="turkce" default="1">
+        <choice name="Etkin">
+          <patch id="turkce" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="turkce">
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.index" offset="0x0" length="0x40e8" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0020.bin" offset="0x120c6280" length="0x2e76e1" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0021.bin" offset="0x647cfc0" length="0x872245" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0029.bin" offset="0x15032d80" length="0x43c868" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0099.bin" offset="0x721ea80" length="0x31d55c" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0107.bin" offset="0x21f29500" length="0x7065f" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0176.bin" offset="0x24f7ca00" length="0x626582" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0195.bin" offset="0x19b02680" length="0x40275c" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0198.bin" offset="0x1d96ebc0" length="0x4125c1" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0205.bin" offset="0x226ea680" length="0x3170db" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0211.bin" offset="0x25c5e3c0" length="0x69630" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0214.bin" offset="0x1f692a80" length="0x37d930" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0215.bin" offset="0x391780" length="0x7ffa" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0235.bin" offset="0x1dd91e00" length="0x52203" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0239.bin" offset="0x24e815c0" length="0x6c4ad" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0258.bin" offset="0xf715800" length="0x13ea5" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0261.bin" offset="0x16c46000" length="0x4ff3a" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0277.bin" offset="0x1c1f4500" length="0x6fd64" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0331.bin" offset="0x19ae55c0" length="0x58cd" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0336.bin" offset="0x18cdce40" length="0x59ae0" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0342.bin" offset="0x25cc8240" length="0x62650b" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0343.bin" offset="0x1a914500" length="0x3575" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0344.bin" offset="0xb0fc880" length="0x50e74" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0345.bin" offset="0x7629940" length="0x3f0f19" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0346.bin" offset="0x173adac0" length="0x39d54" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0359.bin" offset="0x1432af00" length="0x2812" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0364.bin" offset="0xe773f40" length="0x39d54" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0365.bin" offset="0x24e6fc80" length="0x3575" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0382.bin" offset="0x918f540" length="0x31ac7e" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0393.bin" offset="0x19f16f00" length="0x5dbd9" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0443.bin" offset="0x11ca9a40" length="0x3d2371" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0474.bin" offset="0xe49f780" length="0x2c51b6" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0483.bin" offset="0x263f3700" length="0x62650c" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0517.bin" offset="0x1c1e2c40" length="0x3572" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0520.bin" offset="0x22a060c0" length="0x3575" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0557.bin" offset="0x62ec500" length="0x4d058" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0561.bin" offset="0x22690200" length="0x59825" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0576.bin" offset="0x21bfeac0" length="0x31bc1f" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0611.bin" offset="0x123b2e40" length="0x14cd7" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0617.bin" offset="0x633a340" length="0x22c01" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0625.bin" offset="0xeea5d00" length="0x58d0" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0642.bin" offset="0xf35a700" length="0x3b4aa6" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0644.bin" offset="0xdab6800" length="0x38656d" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0657.bin" offset="0xef2d6c0" length="0x41a72d" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0674.bin" offset="0x255a80c0" length="0x62c752" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0677.bin" offset="0x7540f80" length="0x14eb8" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0699.bin" offset="0x13f68dc0" length="0x3be2ad" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0740.bin" offset="0xc717140" length="0x67973" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0744.bin" offset="0x1a925e40" length="0x39d54" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0751.bin" offset="0x189a1300" length="0x32b84a" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0775.bin" offset="0x1bea3b00" length="0x33c167" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0815.bin" offset="0x1fa1f3c0" length="0x6962a" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0875.bin" offset="0x14338000" length="0x571eb" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0890.bin" offset="0x117d2d00" length="0x50297" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0912.bin" offset="0x1a611080" length="0x300357" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0940.bin" offset="0x1208bf00" length="0x39d54" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0979.bin" offset="0x168a8d40" length="0x38d9c5" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.0993.bin" offset="0x94b9ac0" length="0x6a8a5" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1065.bin" offset="0x19f09e00" length="0x2812" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1076.bin" offset="0x27095b00" length="0x23ff73" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1091.bin" offset="0x24aee5c0" length="0x37dbc1" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1095.bin" offset="0x2266d580" length="0x58ed" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1105.bin" offset="0x23535380" length="0x732f8" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1131.bin" offset="0x170d5a40" length="0x2c80dd" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1140.bin" offset="0xc36fc80" length="0x397eb0" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1147.bin" offset="0x230d4780" length="0x44c95e" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1168.bin" offset="0x173a09c0" length="0x2812" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1176.bin" offset="0xeec2dc0" length="0x69c6c" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1217.bin" offset="0xad1c4c0" length="0x35a193" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1272.bin" offset="0x11405900" length="0x3bd9b6" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1331.bin" offset="0xde4b780" length="0x7e84f" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1332.bin" offset="0x22dc9700" length="0x58eb" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.1360.bin" offset="0x15481740" length="0x85d12" resize="false" />
+    <file disc="/packfile/packfile.dat" external="RQNPWR/files/packfile/packfile.tail" offset="0x2733e060" length="0xd911e1" resize="true" />
+  </patch>
+</wiidisc>

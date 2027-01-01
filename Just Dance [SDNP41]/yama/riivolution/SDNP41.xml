@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SDNP" developer="41" />
+  <options>
+    <section name="Türkçe Yama">
+      <option name="Türkçe" id="tr" default="1">
+        <choice name="Etkin">
+          <patch id="tr" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr">
+    <file disc="/HomeButton2/home.csv" external="SDNP41/files/HomeButton2/home.csv" />
+    <file disc="/HomeButton2/homeBtn_ENG.arc" external="SDNP41/files/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/HomeButton2/home_nosave.csv" external="SDNP41/files/HomeButton2/home_nosave.csv" />
+    <file disc="/WD_bin_wii.bf" external="SDNP41/files/WD_bin_wii.bf" resize="true" />
+    <file disc="/strapA0.tpl" external="SDNP41/files/strapA0.tpl" />
+    <file disc="/strapA0_16x9.tpl" external="SDNP41/files/strapA0_16x9.tpl" />
+    <file disc="/strapA7.tpl" external="SDNP41/files/strapA7.tpl" />
+    <file disc="/strapA7_16x9.tpl" external="SDNP41/files/strapA7_16x9.tpl" />
+  </patch>
+</wiidisc>

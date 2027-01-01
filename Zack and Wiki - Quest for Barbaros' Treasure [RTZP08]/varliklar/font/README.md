@@ -1,0 +1,1 @@
+UNBlew native I4 fontun dört gerçek yeni glif maskesi. PNG 17 katı yoğunlukları ve sabit boyutu korur. RTZP08_FONT_MODE=generated önceki font üretimi, font_work.py --capture güncel doğrulanmış çıktıyı kaydeder. font_work.py varsayılanı metin ve fontu byte-exact denetler.

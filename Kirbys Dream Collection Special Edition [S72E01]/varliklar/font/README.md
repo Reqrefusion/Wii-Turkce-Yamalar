@@ -1,0 +1,7 @@
+# Düzenlenebilir yerel RFNT glifleri
+
+Sekiz ana fontun 48 yeni Türkçe glifi ve ortak HOME fontunun dört yeni glifi; HOME aynı kaynak ve çıkış SHA256 ile iki ayrı fiziksel arşivde kullanılır (toplam 56 fiziksel glif, 52 ayrı düzenlenebilir hücre, 82 PGM düzlemi). I4 için tek 0–15 gri düzlem; IA4 için ayrı üst/alt nibble düzlemleri saklanır. Özgün atlas veya ROM/font kopyası tutulmaz.
+
+Her hücre PGM P2 olarak düzenlenebilir, dosya boyutu ve 0–15 örnek değerleri korunmalıdır. Plan doğal RFNT kaynak SHA, önceki sonuç SHA, gerçek CWDH metrikleri, Unicode/GID/ROI ve başlangıç piksel özetlerini içerir. Başlangıç özetleri değişiklik karşılaştırması içindir; düzenlenmiş maske yasaklanmaz. Var olan üreticiler maskeleri varsayılan olarak okur. Ana fontlarda önceki yamanın kullanmadığı özgün karakterlere bağlı seçilmiş glif yuvaları (source_aliases) hâlâ aynı Unicode eşlemelerini taşır; bu davranış korunur, değiştirilmez. HOME ise dört boş hücreyi ekler. Var olan kaynak/donor metrikleri korunur.
+
+python -B araclar/dogrula.py bağımsız doğal RFNT blok sayısı, FINF–CMAP bağlı zincirinin tüm fiziksel bloklarını kapsaması, son sıfır bağlantı, Unicode eşlemeleri, glif metrikleri, düzenlenen piksel düzlemi ve hedef dışı tüm doku baytlarını doğrular. Sekiz BRFNT ve iki HOME arşivi yeniden üretimde eski çıktı ile bayt bayt aynı. Tam statik sonuç HATA 0; 48 XML / 7.640.627 B. VC/ROM fontlarına, müzik/ses/video ve özgün medya kaynaklarına dokunulmadı; cihaz testi yapılmadı.

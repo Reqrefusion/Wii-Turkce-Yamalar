@@ -1,0 +1,278 @@
+{
+  "dol": {
+    "source_sha": "384881d9cb58481150ee7c552992754788b56f2eed8cb16ac0819539c63def88",
+    "baseline_font_sha": "861e3dcad7a89c5b64d099686f40f9a1d38d30cee7398f6ec3123d19d01ab75c",
+    "baseline_render_sha": "9a9395106be49ad151034c2533af04ada6ca3bfcdc1488ce6878714180186f14",
+    "geometry": [
+      25,
+      33,
+      2,
+      13,
+      1,
+      15,
+      32,
+      512
+    ],
+    "png": "dol_tr.png",
+    "glyphs": {
+      "ğ": {
+        "gid": 96,
+        "roi": [
+          0,
+          0,
+          25,
+          33
+        ],
+        "native_cell": [
+          6,
+          1,
+          205
+        ],
+        "metric": [
+          0,
+          17,
+          17
+        ],
+        "metric_donor": "g"
+      },
+      "Ğ": {
+        "gid": 97,
+        "roi": [
+          25,
+          0,
+          50,
+          33
+        ],
+        "native_cell": [
+          6,
+          1,
+          239
+        ],
+        "metric": [
+          0,
+          19,
+          19
+        ],
+        "metric_donor": "G"
+      },
+      "ı": {
+        "gid": 98,
+        "roi": [
+          50,
+          0,
+          75,
+          33
+        ],
+        "native_cell": [
+          6,
+          1,
+          273
+        ],
+        "metric": [
+          0,
+          4,
+          4
+        ],
+        "metric_donor": "i"
+      },
+      "İ": {
+        "gid": 99,
+        "roi": [
+          75,
+          0,
+          100,
+          33
+        ],
+        "native_cell": [
+          6,
+          1,
+          307
+        ],
+        "metric": [
+          0,
+          4,
+          4
+        ],
+        "metric_donor": "I"
+      },
+      "ş": {
+        "gid": 100,
+        "roi": [
+          100,
+          0,
+          125,
+          33
+        ],
+        "native_cell": [
+          6,
+          1,
+          341
+        ],
+        "metric": [
+          0,
+          14,
+          14
+        ],
+        "metric_donor": "s"
+      },
+      "Ş": {
+        "gid": 101,
+        "roi": [
+          125,
+          0,
+          150,
+          33
+        ],
+        "native_cell": [
+          6,
+          1,
+          375
+        ],
+        "metric": [
+          0,
+          18,
+          18
+        ],
+        "metric_donor": "S"
+      }
+    }
+  },
+  "name": {
+    "source_sha": "c211c2c39d4a05038744f561a6b46fdd109010d00a0c710b7660e8a35a24b591",
+    "baseline_font_sha": "6eddb8a997ee72092862edc9c370ebed0bc4f86f7e0e50a51dfde14f077003eb",
+    "baseline_render_sha": "ca705251f1daed873be39d58691f146379b0abc4df36e662ddc2b06fd5e7a40b",
+    "geometry": [
+      25,
+      33,
+      1,
+      13,
+      1,
+      15,
+      32,
+      512
+    ],
+    "png": "name_tr.png",
+    "glyphs": {
+      "ğ": {
+        "gid": 192,
+        "roi": [
+          0,
+          0,
+          25,
+          33
+        ],
+        "native_cell": [
+          12,
+          1,
+          409
+        ],
+        "metric": [
+          4,
+          17,
+          25
+        ],
+        "metric_donor": "g"
+      },
+      "Ğ": {
+        "gid": 193,
+        "roi": [
+          25,
+          0,
+          50,
+          33
+        ],
+        "native_cell": [
+          12,
+          1,
+          443
+        ],
+        "metric": [
+          3,
+          19,
+          25
+        ],
+        "metric_donor": "G"
+      },
+      "ı": {
+        "gid": 194,
+        "roi": [
+          50,
+          0,
+          75,
+          33
+        ],
+        "native_cell": [
+          12,
+          1,
+          477
+        ],
+        "metric": [
+          10,
+          4,
+          25
+        ],
+        "metric_donor": "i"
+      },
+      "İ": {
+        "gid": 195,
+        "roi": [
+          75,
+          0,
+          100,
+          33
+        ],
+        "native_cell": [
+          13,
+          1,
+          1
+        ],
+        "metric": [
+          10,
+          4,
+          25
+        ],
+        "metric_donor": "I"
+      },
+      "ş": {
+        "gid": 196,
+        "roi": [
+          100,
+          0,
+          125,
+          33
+        ],
+        "native_cell": [
+          13,
+          1,
+          35
+        ],
+        "metric": [
+          5,
+          14,
+          25
+        ],
+        "metric_donor": "s"
+      },
+      "Ş": {
+        "gid": 197,
+        "roi": [
+          125,
+          0,
+          150,
+          33
+        ],
+        "native_cell": [
+          13,
+          1,
+          69
+        ],
+        "metric": [
+          3,
+          18,
+          25
+        ],
+        "metric_donor": "S"
+      }
+    }
+  }
+}

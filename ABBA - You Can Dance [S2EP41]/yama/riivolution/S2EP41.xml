@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="S2EP" />
+  <options>
+    <section name="ABBA: You Can Dance Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- Türkçe yerelleştirme: EXP2.bf içindeki 16304c48/63/6c/75.bin metin listeleri; ArialUnicodeMS ve WiiBitmapFontType1 BRFNT fontlarına Türkçe glifler eklendi -->
+    <file disc="/ArialUnicodeMS_JapFilter.brfnt" external="S2EP41/files/ArialUnicodeMS_JapFilter.brfnt" />
+    <file disc="/ArialUnicodeMS_Latinfilter.brfnt" external="S2EP41/files/ArialUnicodeMS_Latinfilter.brfnt" />
+    <file disc="/EXP2.bf" external="S2EP41/files/EXP2.bf" />
+    <file disc="/HomeButton2/homeBtn_ENG.arc" external="S2EP41/files/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/logos/strap/noa/strap_en_169_0.tpl" external="S2EP41/files/logos/strap/noa/strap_en_169_0.tpl" />
+    <file disc="/logos/strap/noa/strap_en_43_0.tpl" external="S2EP41/files/logos/strap/noa/strap_en_43_0.tpl" />
+    <file disc="/logos/strap/noe/strap_en_169_0.tpl" external="S2EP41/files/logos/strap/noe/strap_en_169_0.tpl" />
+    <file disc="/logos/strap/noe/strap_en_43_0.tpl" external="S2EP41/files/logos/strap/noe/strap_en_43_0.tpl" />
+    <file disc="/WiiBitmapFontType1.brfnt" external="S2EP41/files/WiiBitmapFontType1.brfnt" />
+  </patch>
+</wiidisc>

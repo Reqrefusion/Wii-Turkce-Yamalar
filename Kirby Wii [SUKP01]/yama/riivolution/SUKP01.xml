@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SUKP" />
+  <options>
+    <section name="Kirby Wii Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- araclar/yama_uret.py tarafından üretildi -->
+    <file disc="/font/jp/CommonEB.brfnt" external="SUKP01/files/font/jp/CommonEB.brfnt" />
+    <file disc="/font/jp/CommonEBOL.brfnt" external="SUKP01/files/font/jp/CommonEBOL.brfnt" />
+    <file disc="/font/jp/CommonEBOLP.brfnt" external="SUKP01/files/font/jp/CommonEBOLP.brfnt" />
+    <file disc="/font/jp/CommonEBP.brfnt" external="SUKP01/files/font/jp/CommonEBP.brfnt" />
+    <file disc="/font/jp/GunShooting.brfnt" external="SUKP01/files/font/jp/GunShooting.brfnt" />
+    <file disc="/font/jp/Movie.brfnt" external="SUKP01/files/font/jp/Movie.brfnt" />
+    <file disc="/font/jp/Setsuna1.brfnt" external="SUKP01/files/font/jp/Setsuna1.brfnt" />
+    <file disc="/font/jp/Setsuna2.brfnt" external="SUKP01/files/font/jp/Setsuna2.brfnt" />
+    <file disc="/font/jp/StaffCredits.brfnt" external="SUKP01/files/font/jp/StaffCredits.brfnt" />
+    <file disc="/msg/EU_English/Arena.msbt" external="SUKP01/files/msg/EU_English/Arena.msbt" />
+    <file disc="/msg/EU_English/Challenge.msbt" external="SUKP01/files/msg/EU_English/Challenge.msbt" />
+    <file disc="/msg/EU_English/Common.msbt" external="SUKP01/files/msg/EU_English/Common.msbt" />
+    <file disc="/msg/EU_English/LvMap.msbt" external="SUKP01/files/msg/EU_English/LvMap.msbt" />
+    <file disc="/msg/EU_English/Movie.msbt" external="SUKP01/files/msg/EU_English/Movie.msbt" />
+    <file disc="/msg/EU_English/Name.msbt" external="SUKP01/files/msg/EU_English/Name.msbt" />
+    <file disc="/msg/EU_English/Option.msbt" external="SUKP01/files/msg/EU_English/Option.msbt" />
+    <file disc="/msg/EU_English/Pause.msbt" external="SUKP01/files/msg/EU_English/Pause.msbt" />
+    <file disc="/msg/EU_English/Resident.msbt" external="SUKP01/files/msg/EU_English/Resident.msbt" />
+    <file disc="/msg/EU_English/Ship.msbt" external="SUKP01/files/msg/EU_English/Ship.msbt" />
+    <file disc="/msg/EU_English/SoundRoom.msbt" external="SUKP01/files/msg/EU_English/SoundRoom.msbt" />
+    <file disc="/msg/EU_English/StaffCredit.msbt" external="SUKP01/files/msg/EU_English/StaffCredit.msbt" />
+    <file disc="/msg/EU_English/Step.msbt" external="SUKP01/files/msg/EU_English/Step.msbt" />
+    <file disc="/msg/EU_English/SubgameCommon.msbt" external="SUKP01/files/msg/EU_English/SubgameCommon.msbt" />
+    <file disc="/msg/EU_English/SubgameGunShoot.msbt" external="SUKP01/files/msg/EU_English/SubgameGunShoot.msbt" />
+    <file disc="/msg/EU_English/SubgameSetsuna.msbt" external="SUKP01/files/msg/EU_English/SubgameSetsuna.msbt" />
+    <file disc="/msg/EU_English/TheaterRoom.msbt" external="SUKP01/files/msg/EU_English/TheaterRoom.msbt" />
+    <file disc="/msg/EU_English/TitleMenu.msbt" external="SUKP01/files/msg/EU_English/TitleMenu.msbt" />
+    <file disc="/msg/EU_English/Unlock.msbt" external="SUKP01/files/msg/EU_English/Unlock.msbt" />
+    <file disc="/msg/EU_English/WMap.msbt" external="SUKP01/files/msg/EU_English/WMap.msbt" />
+    <file disc="/msg/EU_French/Arena.msbt" external="SUKP01/files/msg/EU_French/Arena.msbt" />
+    <file disc="/msg/EU_French/Challenge.msbt" external="SUKP01/files/msg/EU_French/Challenge.msbt" />
+    <file disc="/msg/EU_French/Common.msbt" external="SUKP01/files/msg/EU_French/Common.msbt" />
+    <file disc="/msg/EU_French/LvMap.msbt" external="SUKP01/files/msg/EU_French/LvMap.msbt" />
+    <file disc="/msg/EU_French/Movie.msbt" external="SUKP01/files/msg/EU_French/Movie.msbt" />
+    <file disc="/msg/EU_French/Name.msbt" external="SUKP01/files/msg/EU_French/Name.msbt" />
+    <file disc="/msg/EU_French/Option.msbt" external="SUKP01/files/msg/EU_French/Option.msbt" />
+    <file disc="/msg/EU_French/Pause.msbt" external="SUKP01/files/msg/EU_French/Pause.msbt" />
+    <file disc="/msg/EU_French/Resident.msbt" external="SUKP01/files/msg/EU_French/Resident.msbt" />
+    <file disc="/msg/EU_French/Ship.msbt" external="SUKP01/files/msg/EU_French/Ship.msbt" />
+    <file disc="/msg/EU_French/SoundRoom.msbt" external="SUKP01/files/msg/EU_French/SoundRoom.msbt" />
+    <file disc="/msg/EU_French/StaffCredit.msbt" external="SUKP01/files/msg/EU_French/StaffCredit.msbt" />
+    <file disc="/msg/EU_French/Step.msbt" external="SUKP01/files/msg/EU_French/Step.msbt" />
+    <file disc="/msg/EU_French/SubgameCommon.msbt" external="SUKP01/files/msg/EU_French/SubgameCommon.msbt" />
+    <file disc="/msg/EU_French/SubgameGunShoot.msbt" external="SUKP01/files/msg/EU_French/SubgameGunShoot.msbt" />
+    <file disc="/msg/EU_French/SubgameSetsuna.msbt" external="SUKP01/files/msg/EU_French/SubgameSetsuna.msbt" />
+    <file disc="/msg/EU_French/TheaterRoom.msbt" external="SUKP01/files/msg/EU_French/TheaterRoom.msbt" />
+    <file disc="/msg/EU_French/TitleMenu.msbt" external="SUKP01/files/msg/EU_French/TitleMenu.msbt" />
+    <file disc="/msg/EU_French/Unlock.msbt" external="SUKP01/files/msg/EU_French/Unlock.msbt" />
+    <file disc="/msg/EU_French/WMap.msbt" external="SUKP01/files/msg/EU_French/WMap.msbt" />
+    <file disc="/msg/EU_German/Arena.msbt" external="SUKP01/files/msg/EU_German/Arena.msbt" />
+    <file disc="/msg/EU_German/Challenge.msbt" external="SUKP01/files/msg/EU_German/Challenge.msbt" />
+    <file disc="/msg/EU_German/Common.msbt" external="SUKP01/files/msg/EU_German/Common.msbt" />
+    <file disc="/msg/EU_German/LvMap.msbt" external="SUKP01/files/msg/EU_German/LvMap.msbt" />
+    <file disc="/msg/EU_German/Movie.msbt" external="SUKP01/files/msg/EU_German/Movie.msbt" />
+    <file disc="/msg/EU_German/Name.msbt" external="SUKP01/files/msg/EU_German/Name.msbt" />
+    <file disc="/msg/EU_German/Option.msbt" external="SUKP01/files/msg/EU_German/Option.msbt" />
+    <file disc="/msg/EU_German/Pause.msbt" external="SUKP01/files/msg/EU_German/Pause.msbt" />
+    <file disc="/msg/EU_German/Resident.msbt" external="SUKP01/files/msg/EU_German/Resident.msbt" />
+    <file disc="/msg/EU_German/Ship.msbt" external="SUKP01/files/msg/EU_German/Ship.msbt" />
+    <file disc="/msg/EU_German/SoundRoom.msbt" external="SUKP01/files/msg/EU_German/SoundRoom.msbt" />
+    <file disc="/msg/EU_German/StaffCredit.msbt" external="SUKP01/files/msg/EU_German/StaffCredit.msbt" />
+    <file disc="/msg/EU_German/Step.msbt" external="SUKP01/files/msg/EU_German/Step.msbt" />
+    <file disc="/msg/EU_German/SubgameCommon.msbt" external="SUKP01/files/msg/EU_German/SubgameCommon.msbt" />
+    <file disc="/msg/EU_German/SubgameGunShoot.msbt" external="SUKP01/files/msg/EU_German/SubgameGunShoot.msbt" />
+    <file disc="/msg/EU_German/SubgameSetsuna.msbt" external="SUKP01/files/msg/EU_German/SubgameSetsuna.msbt" />
+    <file disc="/msg/EU_German/TheaterRoom.msbt" external="SUKP01/files/msg/EU_German/TheaterRoom.msbt" />
+    <file disc="/msg/EU_German/TitleMenu.msbt" external="SUKP01/files/msg/EU_German/TitleMenu.msbt" />
+    <file disc="/msg/EU_German/Unlock.msbt" external="SUKP01/files/msg/EU_German/Unlock.msbt" />
+    <file disc="/msg/EU_German/WMap.msbt" external="SUKP01/files/msg/EU_German/WMap.msbt" />
+    <file disc="/msg/EU_Italian/Arena.msbt" external="SUKP01/files/msg/EU_Italian/Arena.msbt" />
+    <file disc="/msg/EU_Italian/Challenge.msbt" external="SUKP01/files/msg/EU_Italian/Challenge.msbt" />
+    <file disc="/msg/EU_Italian/Common.msbt" external="SUKP01/files/msg/EU_Italian/Common.msbt" />
+    <file disc="/msg/EU_Italian/LvMap.msbt" external="SUKP01/files/msg/EU_Italian/LvMap.msbt" />
+    <file disc="/msg/EU_Italian/Movie.msbt" external="SUKP01/files/msg/EU_Italian/Movie.msbt" />
+    <file disc="/msg/EU_Italian/Name.msbt" external="SUKP01/files/msg/EU_Italian/Name.msbt" />
+    <file disc="/msg/EU_Italian/Option.msbt" external="SUKP01/files/msg/EU_Italian/Option.msbt" />
+    <file disc="/msg/EU_Italian/Pause.msbt" external="SUKP01/files/msg/EU_Italian/Pause.msbt" />
+    <file disc="/msg/EU_Italian/Resident.msbt" external="SUKP01/files/msg/EU_Italian/Resident.msbt" />
+    <file disc="/msg/EU_Italian/Ship.msbt" external="SUKP01/files/msg/EU_Italian/Ship.msbt" />
+    <file disc="/msg/EU_Italian/SoundRoom.msbt" external="SUKP01/files/msg/EU_Italian/SoundRoom.msbt" />
+    <file disc="/msg/EU_Italian/StaffCredit.msbt" external="SUKP01/files/msg/EU_Italian/StaffCredit.msbt" />
+    <file disc="/msg/EU_Italian/Step.msbt" external="SUKP01/files/msg/EU_Italian/Step.msbt" />
+    <file disc="/msg/EU_Italian/SubgameCommon.msbt" external="SUKP01/files/msg/EU_Italian/SubgameCommon.msbt" />
+    <file disc="/msg/EU_Italian/SubgameGunShoot.msbt" external="SUKP01/files/msg/EU_Italian/SubgameGunShoot.msbt" />
+    <file disc="/msg/EU_Italian/SubgameSetsuna.msbt" external="SUKP01/files/msg/EU_Italian/SubgameSetsuna.msbt" />
+    <file disc="/msg/EU_Italian/TheaterRoom.msbt" external="SUKP01/files/msg/EU_Italian/TheaterRoom.msbt" />
+    <file disc="/msg/EU_Italian/TitleMenu.msbt" external="SUKP01/files/msg/EU_Italian/TitleMenu.msbt" />
+    <file disc="/msg/EU_Italian/Unlock.msbt" external="SUKP01/files/msg/EU_Italian/Unlock.msbt" />
+    <file disc="/msg/EU_Italian/WMap.msbt" external="SUKP01/files/msg/EU_Italian/WMap.msbt" />
+    <file disc="/msg/EU_Spanish/Arena.msbt" external="SUKP01/files/msg/EU_Spanish/Arena.msbt" />
+    <file disc="/msg/EU_Spanish/Challenge.msbt" external="SUKP01/files/msg/EU_Spanish/Challenge.msbt" />
+    <file disc="/msg/EU_Spanish/Common.msbt" external="SUKP01/files/msg/EU_Spanish/Common.msbt" />
+    <file disc="/msg/EU_Spanish/LvMap.msbt" external="SUKP01/files/msg/EU_Spanish/LvMap.msbt" />
+    <file disc="/msg/EU_Spanish/Movie.msbt" external="SUKP01/files/msg/EU_Spanish/Movie.msbt" />
+    <file disc="/msg/EU_Spanish/Name.msbt" external="SUKP01/files/msg/EU_Spanish/Name.msbt" />
+    <file disc="/msg/EU_Spanish/Option.msbt" external="SUKP01/files/msg/EU_Spanish/Option.msbt" />
+    <file disc="/msg/EU_Spanish/Pause.msbt" external="SUKP01/files/msg/EU_Spanish/Pause.msbt" />
+    <file disc="/msg/EU_Spanish/Resident.msbt" external="SUKP01/files/msg/EU_Spanish/Resident.msbt" />
+    <file disc="/msg/EU_Spanish/Ship.msbt" external="SUKP01/files/msg/EU_Spanish/Ship.msbt" />
+    <file disc="/msg/EU_Spanish/SoundRoom.msbt" external="SUKP01/files/msg/EU_Spanish/SoundRoom.msbt" />
+    <file disc="/msg/EU_Spanish/StaffCredit.msbt" external="SUKP01/files/msg/EU_Spanish/StaffCredit.msbt" />
+    <file disc="/msg/EU_Spanish/Step.msbt" external="SUKP01/files/msg/EU_Spanish/Step.msbt" />
+    <file disc="/msg/EU_Spanish/SubgameCommon.msbt" external="SUKP01/files/msg/EU_Spanish/SubgameCommon.msbt" />
+    <file disc="/msg/EU_Spanish/SubgameGunShoot.msbt" external="SUKP01/files/msg/EU_Spanish/SubgameGunShoot.msbt" />
+    <file disc="/msg/EU_Spanish/SubgameSetsuna.msbt" external="SUKP01/files/msg/EU_Spanish/SubgameSetsuna.msbt" />
+    <file disc="/msg/EU_Spanish/TheaterRoom.msbt" external="SUKP01/files/msg/EU_Spanish/TheaterRoom.msbt" />
+    <file disc="/msg/EU_Spanish/TitleMenu.msbt" external="SUKP01/files/msg/EU_Spanish/TitleMenu.msbt" />
+    <file disc="/msg/EU_Spanish/Unlock.msbt" external="SUKP01/files/msg/EU_Spanish/Unlock.msbt" />
+    <file disc="/msg/EU_Spanish/WMap.msbt" external="SUKP01/files/msg/EU_Spanish/WMap.msbt" />
+    <file disc="/lyt/strap/Main.EU_ENG.arc.cmp" external="SUKP01/files/lyt/strap/Main.EU_ENG.arc.cmp" />
+    <file disc="/hbm/homeBtn_ENG.arc" external="SUKP01/files/hbm/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

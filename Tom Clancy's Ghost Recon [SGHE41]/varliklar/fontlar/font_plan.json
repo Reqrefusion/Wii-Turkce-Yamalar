@@ -1,0 +1,787 @@
+{
+  "version": 1,
+  "format": "GX IA8 native two channels; editable LA PNG strips",
+  "fonts": {
+    "Impact18.res": {
+      "source_sha256": "3f6cb9e54f6baafdfb06b811b49134714e92ce7a8a570dae8ad6f6179756a88b",
+      "baseline_output_sha256": "491f169eef1f95138f84164a5385144f30de098fedf37c93f6c2d7710a8bad74",
+      "page_size": 128,
+      "page_count": 3,
+      "render_height": 35,
+      "source_record_count": 96,
+      "mip_counts": [
+        6,
+        6,
+        6
+      ],
+      "source_declared_TR": "",
+      "source_resource_table": [
+        [
+          3605918633,
+          3,
+          43792
+        ],
+        [
+          3605918634,
+          1372,
+          43792
+        ],
+        [
+          3605918635,
+          2741,
+          43792
+        ],
+        [
+          3383280889,
+          4110,
+          3646
+        ]
+      ],
+      "glyphs": [
+        {
+          "target": "ğ",
+          "donor": "g",
+          "source_line": "Glyph g Width 11 11 1",
+          "target_line": "Glyph 287 Width 11 11 1",
+          "source_rect": [
+            0,
+            63,
+            0,
+            11,
+            35
+          ],
+          "target_rect": [
+            2,
+            20,
+            70,
+            11,
+            35
+          ],
+          "strip_x": 0,
+          "width": 11
+        },
+        {
+          "target": "Ğ",
+          "donor": "G",
+          "source_line": "Glyph G Width 12 11 1",
+          "target_line": "Glyph 286 Width 12 11 1",
+          "source_rect": [
+            0,
+            112,
+            70,
+            11,
+            35
+          ],
+          "target_rect": [
+            2,
+            31,
+            70,
+            11,
+            35
+          ],
+          "strip_x": 11,
+          "width": 11
+        },
+        {
+          "target": "ı",
+          "donor": "i",
+          "source_line": "Glyph i Width 5 5 1",
+          "target_line": "Glyph 305 Width 5 5 1",
+          "source_rect": [
+            0,
+            86,
+            0,
+            5,
+            35
+          ],
+          "target_rect": [
+            2,
+            42,
+            70,
+            5,
+            35
+          ],
+          "strip_x": 22,
+          "width": 5
+        },
+        {
+          "target": "İ",
+          "donor": "I",
+          "source_line": "Glyph I Width 6 5 1",
+          "target_line": "Glyph 304 Width 6 5 1",
+          "source_rect": [
+            1,
+            11,
+            0,
+            5,
+            35
+          ],
+          "target_rect": [
+            2,
+            47,
+            70,
+            5,
+            35
+          ],
+          "strip_x": 27,
+          "width": 5
+        },
+        {
+          "target": "ş",
+          "donor": "s",
+          "source_line": "Glyph s Width 10 10 1",
+          "target_line": "Glyph 351 Width 10 10 1",
+          "source_rect": [
+            0,
+            71,
+            35,
+            10,
+            35
+          ],
+          "target_rect": [
+            2,
+            52,
+            70,
+            10,
+            35
+          ],
+          "strip_x": 32,
+          "width": 10
+        },
+        {
+          "target": "Ş",
+          "donor": "S",
+          "source_line": "Glyph S Width 12 12 0",
+          "target_line": "Glyph 350 Width 12 12 0",
+          "source_rect": [
+            1,
+            114,
+            0,
+            12,
+            35
+          ],
+          "target_rect": [
+            2,
+            62,
+            70,
+            12,
+            35
+          ],
+          "strip_x": 42,
+          "width": 12
+        },
+        {
+          "target": "ç",
+          "donor": "c",
+          "source_line": "Glyph c Width 11 11 1",
+          "target_line": "Glyph 231 Width 11 11 1",
+          "source_rect": [
+            0,
+            22,
+            0,
+            11,
+            35
+          ],
+          "target_rect": [
+            2,
+            74,
+            70,
+            11,
+            35
+          ],
+          "strip_x": 54,
+          "width": 11
+        },
+        {
+          "target": "Ç",
+          "donor": "C",
+          "source_line": "Glyph C Width 12 11 1",
+          "target_line": "Glyph 199 Width 12 11 1",
+          "source_rect": [
+            0,
+            72,
+            70,
+            11,
+            35
+          ],
+          "target_rect": [
+            2,
+            85,
+            70,
+            11,
+            35
+          ],
+          "strip_x": 65,
+          "width": 11
+        },
+        {
+          "target": "ü",
+          "donor": "u",
+          "source_line": "Glyph u Width 12 12 1",
+          "target_line": "Glyph 252 Width 12 12 1",
+          "source_rect": [
+            0,
+            89,
+            35,
+            12,
+            35
+          ],
+          "target_rect": [
+            2,
+            96,
+            70,
+            12,
+            35
+          ],
+          "strip_x": 76,
+          "width": 12
+        },
+        {
+          "target": "Ü",
+          "donor": "U",
+          "source_line": "Glyph U Width 12 11 1",
+          "target_line": "Glyph 220 Width 12 11 1",
+          "source_rect": [
+            1,
+            11,
+            35,
+            11,
+            35
+          ],
+          "target_rect": [
+            2,
+            108,
+            70,
+            11,
+            35
+          ],
+          "strip_x": 88,
+          "width": 11
+        }
+      ],
+      "strip": "Impact18_strip.png",
+      "strip_size": [
+        99,
+        35
+      ]
+    },
+    "TANGO_CHARLIE_BOLD20.res": {
+      "source_sha256": "a3420baafd1772efdd2fbd11f395453d67a4801787835f9a11355bcbc773d7ba",
+      "baseline_output_sha256": "a3420baafd1772efdd2fbd11f395453d67a4801787835f9a11355bcbc773d7ba",
+      "page_size": 512,
+      "page_count": 1,
+      "render_height": 41,
+      "source_record_count": 218,
+      "mip_counts": [
+        1
+      ],
+      "source_declared_TR": "çÇğĞıİöÖşŞüÜ",
+      "source_resource_table": [
+        [
+          2805390612,
+          2,
+          524400
+        ],
+        [
+          1296193444,
+          16390,
+          6744
+        ]
+      ],
+      "glyphs": null,
+      "strip": null,
+      "strip_size": null
+    },
+    "TANGO_CHARLIE_REG14.res": {
+      "source_sha256": "cabe3b27f431b2f6c6954eb02f57eda51e8af8d81e7a5a6e14490bc8e1bb9041",
+      "baseline_output_sha256": "cabe3b27f431b2f6c6954eb02f57eda51e8af8d81e7a5a6e14490bc8e1bb9041",
+      "page_size": 256,
+      "page_count": 2,
+      "render_height": 27,
+      "source_record_count": 223,
+      "mip_counts": [
+        1,
+        1
+      ],
+      "source_declared_TR": "çÇğĞıİöÖşŞüÜ",
+      "source_resource_table": [
+        [
+          2909216468,
+          3,
+          131184
+        ],
+        [
+          2909216469,
+          4103,
+          131184
+        ],
+        [
+          318187876,
+          8203,
+          6812
+        ]
+      ],
+      "glyphs": null,
+      "strip": null,
+      "strip_size": null
+    },
+    "TANGO_CHARLIE_REG20.res": {
+      "source_sha256": "e4ae143728a2af791a3dd9359188cb2b4c2a29a505e571a5e2231a1377d1a7b1",
+      "baseline_output_sha256": "6e1d95baa2be7ca32b8791cd9575b86f0e95657df7768ec1c03bd1397ad83a76",
+      "page_size": 256,
+      "page_count": 1,
+      "render_height": 51,
+      "source_record_count": 71,
+      "mip_counts": [
+        1
+      ],
+      "source_declared_TR": "",
+      "source_resource_table": [
+        [
+          2909248049,
+          2,
+          131184
+        ],
+        [
+          318187905,
+          4102,
+          2432
+        ]
+      ],
+      "glyphs": [
+        {
+          "target": "ğ",
+          "donor": "g",
+          "source_line": "Glyph g Width 13 17 1",
+          "target_line": "Glyph 287 Width 13 15 1",
+          "source_rect": [
+            0,
+            83,
+            153,
+            17,
+            51
+          ],
+          "target_rect": [
+            0,
+            180,
+            204,
+            15,
+            51
+          ],
+          "strip_x": 0,
+          "width": 15
+        },
+        {
+          "target": "Ğ",
+          "donor": "G",
+          "source_line": "Glyph G Width 14 18 1",
+          "target_line": "Glyph 286 Width 14 16 1",
+          "source_rect": [
+            0,
+            129,
+            51,
+            18,
+            51
+          ],
+          "target_rect": [
+            0,
+            195,
+            204,
+            16,
+            51
+          ],
+          "strip_x": 15,
+          "width": 16
+        },
+        {
+          "target": "ı",
+          "donor": "i",
+          "source_line": "Glyph i Width 3 8 1",
+          "target_line": "Glyph 305 Width 3 6 1",
+          "source_rect": [
+            0,
+            117,
+            153,
+            8,
+            51
+          ],
+          "target_rect": [
+            0,
+            211,
+            204,
+            6,
+            51
+          ],
+          "strip_x": 31,
+          "width": 6
+        },
+        {
+          "target": "İ",
+          "donor": "I",
+          "source_line": "Glyph I Width 4 8 1",
+          "target_line": "Glyph 304 Width 4 6 1",
+          "source_rect": [
+            0,
+            165,
+            51,
+            8,
+            51
+          ],
+          "target_rect": [
+            0,
+            217,
+            204,
+            6,
+            51
+          ],
+          "strip_x": 37,
+          "width": 6
+        },
+        {
+          "target": "ş",
+          "donor": "s",
+          "source_line": "Glyph s Width 13 17 1",
+          "target_line": "Glyph 351 Width 13 16 1",
+          "source_rect": [
+            0,
+            16,
+            204,
+            17,
+            51
+          ],
+          "target_rect": [
+            0,
+            223,
+            204,
+            16,
+            51
+          ],
+          "strip_x": 43,
+          "width": 16
+        },
+        {
+          "target": "Ş",
+          "donor": "S",
+          "source_line": "Glyph S Width 14 18 1",
+          "target_line": "Glyph 350 Width 14 17 1",
+          "source_rect": [
+            0,
+            90,
+            102,
+            18,
+            51
+          ],
+          "target_rect": [
+            0,
+            239,
+            204,
+            17,
+            51
+          ],
+          "strip_x": 59,
+          "width": 17
+        }
+      ],
+      "strip": "TANGO_CHARLIE_REG20_strip.png",
+      "strip_size": [
+        76,
+        51
+      ]
+    },
+    "waukegan20.res": {
+      "source_sha256": "2762a475ee50865066561650cd7aabef9986254ac97b22edefa71162ae4e88a6",
+      "baseline_output_sha256": "a039782d329cf9a0f24f721707e02b7e163f435c997410d83f2a60ea30eb7a50",
+      "page_size": 256,
+      "page_count": 1,
+      "render_height": 32,
+      "source_record_count": 73,
+      "mip_counts": [
+        7
+      ],
+      "source_declared_TR": "",
+      "source_resource_table": [
+        [
+          3149928023,
+          2,
+          174864
+        ],
+        [
+          1016488999,
+          5467,
+          2668
+        ]
+      ],
+      "glyphs": [
+        {
+          "target": "ğ",
+          "donor": "g",
+          "source_line": "Glyph g Width 15 17 0",
+          "target_line": "Glyph 287 Width 15 17 0",
+          "source_rect": [
+            0,
+            133,
+            96,
+            17,
+            32
+          ],
+          "target_rect": [
+            0,
+            195,
+            128,
+            17,
+            32
+          ],
+          "strip_x": 0,
+          "width": 17
+        },
+        {
+          "target": "Ğ",
+          "donor": "G",
+          "source_line": "Glyph G Width 20 20 1",
+          "target_line": "Glyph 286 Width 20 20 1",
+          "source_rect": [
+            0,
+            150,
+            32,
+            20,
+            32
+          ],
+          "target_rect": [
+            0,
+            212,
+            128,
+            20,
+            32
+          ],
+          "strip_x": 17,
+          "width": 20
+        },
+        {
+          "target": "ı",
+          "donor": "i",
+          "source_line": "Glyph i Width 4 4 1",
+          "target_line": "Glyph 305 Width 4 4 1",
+          "source_rect": [
+            0,
+            165,
+            96,
+            4,
+            32
+          ],
+          "target_rect": [
+            0,
+            232,
+            128,
+            4,
+            32
+          ],
+          "strip_x": 37,
+          "width": 4
+        },
+        {
+          "target": "İ",
+          "donor": "I",
+          "source_line": "Glyph I Width 4 4 1",
+          "target_line": "Glyph 304 Width 4 4 1",
+          "source_rect": [
+            0,
+            190,
+            32,
+            4,
+            32
+          ],
+          "target_rect": [
+            0,
+            236,
+            128,
+            4,
+            32
+          ],
+          "strip_x": 41,
+          "width": 4
+        },
+        {
+          "target": "ş",
+          "donor": "s",
+          "source_line": "Glyph s Width 14 15 1",
+          "target_line": "Glyph 351 Width 14 15 1",
+          "source_rect": [
+            0,
+            44,
+            128,
+            15,
+            32
+          ],
+          "target_rect": [
+            0,
+            240,
+            128,
+            15,
+            32
+          ],
+          "strip_x": 45,
+          "width": 15
+        },
+        {
+          "target": "Ş",
+          "donor": "S",
+          "source_line": "Glyph S Width 18 18 1",
+          "target_line": "Glyph 350 Width 18 18 1",
+          "source_rect": [
+            0,
+            123,
+            64,
+            18,
+            32
+          ],
+          "target_rect": [
+            0,
+            0,
+            160,
+            18,
+            32
+          ],
+          "strip_x": 60,
+          "width": 18
+        },
+        {
+          "target": "ç",
+          "donor": "c",
+          "source_line": "Glyph c Width 14 15 1",
+          "target_line": "Glyph 231 Width 14 15 1",
+          "source_rect": [
+            0,
+            74,
+            96,
+            15,
+            32
+          ],
+          "target_rect": [
+            0,
+            18,
+            160,
+            15,
+            32
+          ],
+          "strip_x": 78,
+          "width": 15
+        },
+        {
+          "target": "Ç",
+          "donor": "C",
+          "source_line": "Glyph C Width 19 19 1",
+          "target_line": "Glyph 199 Width 19 19 1",
+          "source_rect": [
+            0,
+            80,
+            32,
+            19,
+            32
+          ],
+          "target_rect": [
+            0,
+            33,
+            160,
+            19,
+            32
+          ],
+          "strip_x": 93,
+          "width": 19
+        },
+        {
+          "target": "ü",
+          "donor": "u",
+          "source_line": "Glyph u Width 14 15 1",
+          "target_line": "Glyph 252 Width 14 15 1",
+          "source_rect": [
+            0,
+            73,
+            128,
+            15,
+            32
+          ],
+          "target_rect": [
+            0,
+            52,
+            160,
+            15,
+            32
+          ],
+          "strip_x": 112,
+          "width": 15
+        },
+        {
+          "target": "Ü",
+          "donor": "U",
+          "source_line": "Glyph U Width 19 19 1",
+          "target_line": "Glyph 220 Width 19 19 1",
+          "source_rect": [
+            0,
+            160,
+            64,
+            19,
+            32
+          ],
+          "target_rect": [
+            0,
+            67,
+            160,
+            19,
+            32
+          ],
+          "strip_x": 127,
+          "width": 19
+        },
+        {
+          "target": "ö",
+          "donor": "o",
+          "source_line": "Glyph o Width 15 15 1",
+          "target_line": "Glyph 246 Width 15 15 1",
+          "source_rect": [
+            0,
+            235,
+            96,
+            15,
+            32
+          ],
+          "target_rect": [
+            0,
+            86,
+            160,
+            15,
+            32
+          ],
+          "strip_x": 146,
+          "width": 15
+        },
+        {
+          "target": "Ö",
+          "donor": "O",
+          "source_line": "Glyph O Width 19 19 1",
+          "target_line": "Glyph 214 Width 19 19 1",
+          "source_rect": [
+            0,
+            47,
+            64,
+            19,
+            32
+          ],
+          "target_rect": [
+            0,
+            101,
+            160,
+            19,
+            32
+          ],
+          "strip_x": 161,
+          "width": 19
+        }
+      ],
+      "strip": "waukegan20_strip.png",
+      "strip_size": [
+        180,
+        32
+      ]
+    }
+  }
+}

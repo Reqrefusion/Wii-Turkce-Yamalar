@@ -1,0 +1,1 @@
+5 EN kaynak fontun gerçek native intensity/alpha maskeleri. 5 locale arşivi önceki gibi aynı fontları alır. PNG L/LA native boyutu ve I4/IA4 17 katları korunur. RSPP01_FONT_MODE=generated eski üretim; font_work.py --capture doğrulanmış çıktıdan maskeleri tekrar saklar.

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RQ8E" />
+  <options>
+    <section name="MotoGP 08 Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/MENU.MIX" external="RQ8E08/files/MENU.MIX" />
+    <file disc="/GFXPAK.MIX" external="RQ8E08/parts/gfxpak_space.bin" offset="0x89a6c" length="0x23000" resize="false" />
+    <file disc="/GFXPAK.MIX" external="RQ8E08/parts/gfxpak_bottom.bin" offset="0xe126c" length="0x32000" resize="false" />
+    <file disc="/GFXPAK.MIX" external="RQ8E08/parts/gfxpak_connector.bin" offset="0x40e18c" length="0x41000" resize="false" />
+    <file disc="/GFXPAK.MIX" external="RQ8E08/parts/gfxpak_bottom.bin" offset="0x46598c" length="0x32000" resize="false" />
+    <file disc="/GFXPAK.MIX" external="RQ8E08/parts/gfxpak_space.bin" offset="0x8beb0c" length="0x23000" resize="false" />
+    <file disc="/GFXPAK.MIX" external="RQ8E08/parts/gfxpak_bottom.bin" offset="0x91630c" length="0x32000" resize="false" />
+    <file disc="/GFXPAK.MIX" external="RQ8E08/parts/gfxpak_connector.bin" offset="0xfc794c" length="0x41000" resize="false" />
+    <file disc="/GFXPAK.MIX" external="RQ8E08/parts/gfxpak_bottom.bin" offset="0x101f14c" length="0x32000" resize="false" />
+    <file disc="/HomeMenuData/HomeButton2/homeBtn_ENG.arc" external="RQ8E08/files/HomeMenuData/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/HomeMenuData/HomeButton3/homeBtn_ENG.arc" external="RQ8E08/files/HomeMenuData/HomeButton3/homeBtn_ENG.arc" />
+    <file disc="/HomeMenuData/HomeButton3/homeBtn_nwm_eng.arc" external="RQ8E08/files/HomeMenuData/HomeButton3/homeBtn_nwm_eng.arc" />
+  </patch>
+</wiidisc>

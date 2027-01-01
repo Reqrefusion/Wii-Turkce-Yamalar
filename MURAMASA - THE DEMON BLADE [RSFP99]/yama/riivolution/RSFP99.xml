@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RSFP" />
+  <options>
+    <section name="Muramasa: The Demon Blade Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- NMSB msgsheet cevirisi + FTEX/TPL fontlara Turkce glifler -->
+    <file disc="/_DE/msgsheet/_itemdata.nms" external="RSFP99/files/_DE/msgsheet/_itemdata.nms" />
+    <file disc="/_DE/msgsheet/scemsg.nms" external="RSFP99/files/_DE/msgsheet/scemsg.nms" />
+    <file disc="/_DE/msgsheet/scename_US.nms" external="RSFP99/files/_DE/msgsheet/scename_US.nms" />
+    <file disc="/_DE/msgsheet/sysmsg.nms" external="RSFP99/files/_DE/msgsheet/sysmsg.nms" />
+    <file disc="/_ES/msgsheet/_itemdata.nms" external="RSFP99/files/_ES/msgsheet/_itemdata.nms" />
+    <file disc="/_ES/msgsheet/scemsg.nms" external="RSFP99/files/_ES/msgsheet/scemsg.nms" />
+    <file disc="/_ES/msgsheet/scename_US.nms" external="RSFP99/files/_ES/msgsheet/scename_US.nms" />
+    <file disc="/_ES/msgsheet/sysmsg.nms" external="RSFP99/files/_ES/msgsheet/sysmsg.nms" />
+    <file disc="/_FR/msgsheet/_itemdata.nms" external="RSFP99/files/_FR/msgsheet/_itemdata.nms" />
+    <file disc="/_FR/msgsheet/scemsg.nms" external="RSFP99/files/_FR/msgsheet/scemsg.nms" />
+    <file disc="/_FR/msgsheet/scename_US.nms" external="RSFP99/files/_FR/msgsheet/scename_US.nms" />
+    <file disc="/_FR/msgsheet/sysmsg.nms" external="RSFP99/files/_FR/msgsheet/sysmsg.nms" />
+    <file disc="/_IT/msgsheet/_itemdata.nms" external="RSFP99/files/_IT/msgsheet/_itemdata.nms" />
+    <file disc="/_IT/msgsheet/scemsg.nms" external="RSFP99/files/_IT/msgsheet/scemsg.nms" />
+    <file disc="/_IT/msgsheet/scename_US.nms" external="RSFP99/files/_IT/msgsheet/scename_US.nms" />
+    <file disc="/_IT/msgsheet/sysmsg.nms" external="RSFP99/files/_IT/msgsheet/sysmsg.nms" />
+    <file disc="/_NL/msgsheet/_itemdata.nms" external="RSFP99/files/_NL/msgsheet/_itemdata.nms" />
+    <file disc="/_NL/msgsheet/scemsg.nms" external="RSFP99/files/_NL/msgsheet/scemsg.nms" />
+    <file disc="/_NL/msgsheet/scename_US.nms" external="RSFP99/files/_NL/msgsheet/scename_US.nms" />
+    <file disc="/_NL/msgsheet/sysmsg.nms" external="RSFP99/files/_NL/msgsheet/sysmsg.nms" />
+    <file disc="/_UK/msgsheet/_itemdata.nms" external="RSFP99/files/_UK/msgsheet/_itemdata.nms" />
+    <file disc="/_UK/msgsheet/scemsg.nms" external="RSFP99/files/_UK/msgsheet/scemsg.nms" />
+    <file disc="/_UK/msgsheet/scename_US.nms" external="RSFP99/files/_UK/msgsheet/scename_US.nms" />
+    <file disc="/_UK/msgsheet/sysmsg.nms" external="RSFP99/files/_UK/msgsheet/sysmsg.nms" />
+    <file disc="/_US/msgsheet/_itemdata.nms" external="RSFP99/files/_US/msgsheet/_itemdata.nms" />
+    <file disc="/_US/msgsheet/scemsg.nms" external="RSFP99/files/_US/msgsheet/scemsg.nms" />
+    <file disc="/_US/msgsheet/scename_US.nms" external="RSFP99/files/_US/msgsheet/scename_US.nms" />
+    <file disc="/_US/msgsheet/sysmsg.nms" external="RSFP99/files/_US/msgsheet/sysmsg.nms" />
+    <file disc="/_US/other/font.ftx" external="RSFP99/files/_US/other/font.ftx" />
+    <file disc="/_US/other/font2a.ftx" external="RSFP99/files/_US/other/font2a.ftx" />
+    <file disc="/_US/other/font2b.ftx" external="RSFP99/files/_US/other/font2b.ftx" />
+    <file disc="/other/font.ftx" external="RSFP99/files/other/font.ftx" />
+    <file disc="/other/font2a.ftx" external="RSFP99/files/other/font2a.ftx" />
+    <file disc="/other/font2b.ftx" external="RSFP99/files/other/font2b.ftx" />
+    <file disc="/hbm/HomeButton2/homeBtn_ENG.arc" external="RSFP99/files/hbm/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/hbm/HomeButton3/homeBtn_ENG.arc" external="RSFP99/files/hbm/HomeButton3/homeBtn_ENG.arc" />
+    <file disc="/hbm/HomeButton3/homeBtn_nwm_eng.arc" external="RSFP99/files/hbm/HomeButton3/homeBtn_nwm_eng.arc" />
+  </patch>
+</wiidisc>

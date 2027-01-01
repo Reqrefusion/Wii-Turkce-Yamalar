@@ -1,0 +1,291 @@
+{
+ "source_fat_sha": "7c30338bd7117700999f6162e181f4194515004b91bbcfc028bb6df883122a8b",
+ "source_dat_sha": "471c279f8a3165921aa0762316c28336bfd418c18f9236bedafa0786ddc96e2c",
+ "output_fat_sha": "d91d3b71b098e6b096beffa602774d534569d6bb4ee6554e2ffe5aef77de2f5c",
+ "output_tail_sha": "6537d71917b1202a54f7be8ca9d6e175939b43f5126de1ae1acacdc0b1c89ed5",
+ "tail_base": 13297664,
+ "resources": {
+  "4370d6b6": {
+   "hash": 1131468470,
+   "source_record": [
+    4297167,
+    11421
+   ],
+   "target_record": [
+    13407580,
+    9577
+   ],
+   "source_sha": "c0a289488f348a45d4c705ce35063f61196a6bf377bbe4f8b506d33b042e1b78",
+   "target_sha": "78e694ab5fd8343e9db690868765d0c91819f468611a4a2b93b3b19dc1b4ee8d",
+   "source_decoded_sha": "559f1a6f3309a759d3f571949ba16982d90d3e440b583b542c69be35a31a800d",
+   "target_decoded_sha": "148bde1a02eadc8940f5ecb576f5fcf449cf3dec0b067d651a7985d1ee8880be",
+   "header_sha": "50f5654792bb18b429b05fa3af4501e4dadbc5080bdf32dc56f243f4d3e0b9b9",
+   "dimensions": [
+    832,
+    456
+   ],
+   "regions": [
+    {
+     "roi": [
+      164,
+      40,
+      612,
+      92
+     ],
+     "translation": "UYARI:|Bu oyun Nunchuk kullanımı gerektirir.",
+     "style": "cyan",
+     "source_roi_sha": "1aa91ff1f410bee87554b1386b00942b8696e348da716296259d05762097a156",
+     "native_sha": "dda27226762e9dba00c9da63c567f56782e89c1d609adb29e2eccbaee22d4185",
+     "pixel_sha": "939cbb637f751109de436ef8a26881638b17d9b970097b67b5faa3e0852fd916",
+     "png": "4370d6b6_0.png",
+     "blocks": "4370d6b6_0.cmpr"
+    }
+   ]
+  },
+  "bbacc37d": {
+   "hash": 3148661629,
+   "source_record": [
+    4212369,
+    11744
+   ],
+   "target_record": [
+    13492408,
+    9534
+   ],
+   "source_sha": "8a48a4857d59575fe53949626d07dc373249d82b46ded21d0b9882b3b0e4b920",
+   "target_sha": "fa4cee94d64283565c2087e10212d0c1072641c380b85636476e85e8a1536190",
+   "source_decoded_sha": "66baeffd90aabd9edf098137bcc05e0400cb5d922b6f4bf8e5aa17277d16ec81",
+   "target_decoded_sha": "cb3485e42d85c9052abcc7c99c0361907aefb3ca86d97a87eff1e7eed90f8c0c",
+   "header_sha": "f2ab9fe819c590531f189033f40566f56c439e4e4be896aafc5b937f3e778c30",
+   "dimensions": [
+    640,
+    480
+   ],
+   "regions": [
+    {
+     "roi": [
+      56,
+      44,
+      524,
+      96
+     ],
+     "translation": "UYARI:|Bu oyun Nunchuk kullanımı gerektirir.",
+     "style": "cyan",
+     "source_roi_sha": "6450edad127276dc900ce50e2eed14b2cc093b0464ea0d7a9d248d4ac98e93be",
+     "native_sha": "b2d0df6c10880fc3e4b3ca277b71d0b3abbd8f6379990802c2cecf6964e710ca",
+     "pixel_sha": "f9c63b42a2f3ea72085314d74b373c0ae1d14a5d46eeafc533d216962e93e8ab",
+     "png": "bbacc37d_0.png",
+     "blocks": "bbacc37d_0.cmpr"
+    }
+   ]
+  },
+  "d5e1cacd": {
+   "hash": 3588344525,
+   "source_record": [
+    4384925,
+    13283
+   ],
+   "target_record": [
+    13538313,
+    10338
+   ],
+   "source_sha": "a97e008eb651b4f9c3029a1e570869e479b3ea33b1adc9699240ae41826705f4",
+   "target_sha": "f6b96bafe69d1ff6617ac0af3db404535cdff42094071127bd93be047784c3d9",
+   "source_decoded_sha": "342e8962dd082f9ba3b80b006b0a981e5f7bb81e356ce224480099ef00b31182",
+   "target_decoded_sha": "52b0fe63dcdc7ea6f06128afad2e7e85167628fa1cab16942ce7394c499cc94b",
+   "header_sha": "f2ab9fe819c590531f189033f40566f56c439e4e4be896aafc5b937f3e778c30",
+   "dimensions": [
+    640,
+    480
+   ],
+   "regions": [
+    {
+     "roi": [
+      56,
+      44,
+      524,
+      96
+     ],
+     "translation": "UYARI:|Bu oyun Nunchuk kullanımı gerektirir.",
+     "style": "cyan",
+     "source_roi_sha": "6450edad127276dc900ce50e2eed14b2cc093b0464ea0d7a9d248d4ac98e93be",
+     "native_sha": "b2d0df6c10880fc3e4b3ca277b71d0b3abbd8f6379990802c2cecf6964e710ca",
+     "pixel_sha": "f9c63b42a2f3ea72085314d74b373c0ae1d14a5d46eeafc533d216962e93e8ab",
+     "png": "d5e1cacd_0.png",
+     "blocks": "d5e1cacd_0.cmpr"
+    },
+    {
+     "roi": [
+      180,
+      384,
+      464,
+      412
+     ],
+     "translation": "Devam etmek için bir tuşa basın.",
+     "style": "gray_center",
+     "source_roi_sha": "ad4b8471ddba76c2f99265294ab186bdf1dc25f12532f133799a1f123d3d236d",
+     "native_sha": "68e9f93baf58d918b1747b9080874d90aac5136ae0ca9fd269c3e14ee2b0fc6b",
+     "pixel_sha": "2cd7953571b41003ca18cd4474c9c16d39123da0e0cb943005ff77d30e6ce7ec",
+     "png": "d5e1cacd_1.png",
+     "blocks": "d5e1cacd_1.cmpr"
+    }
+   ]
+  },
+  "de69aee7": {
+   "hash": 3731468007,
+   "source_record": [
+    4483189,
+    12907
+   ],
+   "target_record": [
+    13641392,
+    10410
+   ],
+   "source_sha": "d4c19668d13c0c69df948b2083464fc87ef09adf6194ef600256f866f4c2ffb7",
+   "target_sha": "e0820f2d5d34325d95f5d9165acb95eb7ccbdc7c964e3e1229dc35c165fe46d1",
+   "source_decoded_sha": "4864ae09419a5194be5fc6df945c7af876da937b80bab4dd0b3736c82040f6a4",
+   "target_decoded_sha": "79d0512df65fcf7225215f21b1042c4977b5e0b487b1ce4b86070989a9d5a9dd",
+   "header_sha": "50f5654792bb18b429b05fa3af4501e4dadbc5080bdf32dc56f243f4d3e0b9b9",
+   "dimensions": [
+    832,
+    456
+   ],
+   "regions": [
+    {
+     "roi": [
+      164,
+      40,
+      612,
+      92
+     ],
+     "translation": "UYARI:|Bu oyun Nunchuk kullanımı gerektirir.",
+     "style": "cyan",
+     "source_roi_sha": "1aa91ff1f410bee87554b1386b00942b8696e348da716296259d05762097a156",
+     "native_sha": "dda27226762e9dba00c9da63c567f56782e89c1d609adb29e2eccbaee22d4185",
+     "pixel_sha": "939cbb637f751109de436ef8a26881638b17d9b970097b67b5faa3e0852fd916",
+     "png": "de69aee7_0.png",
+     "blocks": "de69aee7_0.cmpr"
+    },
+    {
+     "roi": [
+      280,
+      364,
+      556,
+      392
+     ],
+     "translation": "Devam etmek için bir tuşa basın.",
+     "style": "gray_center",
+     "source_roi_sha": "47dad4295f80db4f9914375e1e7e26e9af1d1ac5c1392c02773a134fa0993f95",
+     "native_sha": "35c3e4bad2662205857a0471dae6ad54830f5c807020d0ca2e422661bc581170",
+     "pixel_sha": "4050eff7657940a6c1699c9380a2791eb877f3e8b0ea3ad2ccb96e73cdccc200",
+     "png": "de69aee7_1.png",
+     "blocks": "de69aee7_1.cmpr"
+    }
+   ]
+  },
+  "e6ace7e9": {
+   "hash": 3870091241,
+   "source_record": [
+    3983081,
+    40512
+   ],
+   "target_record": [
+    13750362,
+    29591
+   ],
+   "source_sha": "ac3aa743630982f18d377fe996b3b398b1f9bc02c1938307d98a59be4dcd5d7d",
+   "target_sha": "7e7c83eacca7b909b0291c17b6661ff85bad64ff6c42435290ad25322878b11c",
+   "source_decoded_sha": "47d5854748ef2a30f11c146f0ec62cca5c26de695d2be6540571fcf9c8a03e42",
+   "target_decoded_sha": "57a00d53bb321cd41de5f34c61cffdea0b214371bf14d939020d1bb5692457e6",
+   "header_sha": "50f5654792bb18b429b05fa3af4501e4dadbc5080bdf32dc56f243f4d3e0b9b9",
+   "dimensions": [
+    832,
+    456
+   ],
+   "regions": [
+    {
+     "roi": [
+      148,
+      28,
+      688,
+      88
+     ],
+     "translation": "Hatırlatma:|Bilek kayışını gösterildiği gibi sıkıca takın.",
+     "style": "cyan",
+     "source_roi_sha": "b67a53263db29f69017da7707a52933dbd4879994dc8ce37e7b91357eac3b0dc",
+     "native_sha": "50e047c9d2bb9b20c71df44be6ed03264d747385a9ac03fca7c68c60a4dd9412",
+     "pixel_sha": "793b9e8e4b3e39b7c4c59421aae416895615f609841d697653f2b7d23f3fb379",
+     "png": "e6ace7e9_0.png",
+     "blocks": "e6ace7e9_0.cmpr"
+    },
+    {
+     "roi": [
+      420,
+      312,
+      712,
+      416
+     ],
+     "translation": "Wii Remote’a bağlı bir|kumanda kullanırken|bilek kayışını|bağlantı kancasından geçirin.",
+     "style": "gray_red",
+     "source_roi_sha": "cf527e1b0afac4b2e7929f033f3be09410f2b6a36b5e99f43fe6a0929c99b2db",
+     "native_sha": "e23f14a65fa5be73938cdd000e890cc82596f75c9813e87622514c7a856a5ed0",
+     "pixel_sha": "5eeceb748812b601262503c1b8320833dda82002e6b0cda08f49d8c97f87ac31",
+     "png": "e6ace7e9_1.png",
+     "blocks": "e6ace7e9_1.cmpr"
+    }
+   ]
+  },
+  "e93b0cdd": {
+   "hash": 3912961245,
+   "source_record": [
+    3711914,
+    40407
+   ],
+   "target_record": [
+    13779953,
+    28952
+   ],
+   "source_sha": "c648bad2cc46c15e65cb1322a6bff80f0194d6a081d21873dcefced90696dd98",
+   "target_sha": "1bca904acb9f830405d656d4a68363e5c5f8b90abac53c4396d7cb726854209e",
+   "source_decoded_sha": "8b85ae70cb7cd9cb3059ff3a34936c99c7eae2dec08eeee424138b443ffd4c4d",
+   "target_decoded_sha": "9f99aa85ec62d74f547be0d09b7ba78f5f923dc1e3272def7ae20076bf0ccd6c",
+   "header_sha": "f2ab9fe819c590531f189033f40566f56c439e4e4be896aafc5b937f3e778c30",
+   "dimensions": [
+    640,
+    480
+   ],
+   "regions": [
+    {
+     "roi": [
+      52,
+      40,
+      588,
+      100
+     ],
+     "translation": "Hatırlatma:|Bilek kayışını gösterildiği gibi sıkıca takın.",
+     "style": "cyan",
+     "source_roi_sha": "459bc51fffab344d0ad78eca895e2392855c3c98c3dfb7dd367fe30a47274499",
+     "native_sha": "2467e4c6818f87b9943a5466201f52b3a5bf13170815110d0173ea5814428098",
+     "pixel_sha": "be76a859cfbc315ef7720a1791c8b1b81b87f89ed401d9dc3c8be3ee03d8955a",
+     "png": "e93b0cdd_0.png",
+     "blocks": "e93b0cdd_0.cmpr"
+    },
+    {
+     "roi": [
+      316,
+      324,
+      612,
+      424
+     ],
+     "translation": "Wii Remote’a bağlı bir|kumanda kullanırken|bilek kayışını|bağlantı kancasından geçirin.",
+     "style": "gray_red",
+     "source_roi_sha": "c655db9606526f71f537cd182f8f813a88d9dd795ccd74e0637712d1b6162a45",
+     "native_sha": "95001664fcd9436e70071ed6362c20f4b1808c714a79f29da84ae7181c6d07e4",
+     "pixel_sha": "c966a5e6fc0930634ff854bf820cccac3f765131a7c8f305958749904cf05706",
+     "png": "e93b0cdd_1.png",
+     "blocks": "e93b0cdd_1.cmpr"
+    }
+   ]
+  }
+ }
+}

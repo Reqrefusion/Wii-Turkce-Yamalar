@@ -1,0 +1,742 @@
+{
+  "tango_charlie_360": {
+    "source_off_sha256": "0b3bf803e94b2869756127d876add3c883327d3f8b5736f765fe28672ffe615a",
+    "source_tpl_sha256": "99296805160dfeafcd48c73b30cbc911d58c93dd0c586ff2d589e3c2aca1cd1b",
+    "source_geometry": [
+      512,
+      188,
+      5,
+      64
+    ],
+    "old_records": 153,
+    "source_ordered_off_records_sha256": "33a644e110afcb4db650e5cbbf0707db5ca6a3a62ca8084b472645e937be71b7",
+    "source_alias_slots": {
+      "23": [
+        [
+          348,
+          64,
+          16,
+          27
+        ],
+        [
+          53,
+          95,
+          16,
+          27
+        ]
+      ],
+      "2d": [
+        [
+          418,
+          33,
+          13,
+          27
+        ],
+        [
+          429,
+          64,
+          13,
+          27
+        ]
+      ]
+    },
+    "baseline_off_sha256": "4dc01c275f5cdb90f41b145bc6b9f0cdc16d6924ac2a340fd99b14c1156b34d4",
+    "baseline_tpl_sha256": "062229bbc2e11cd4d37f6fa1982d5ec5d577f1bb837ac02ad4c67a54da613179",
+    "output_geometry": [
+      512,
+      216,
+      5,
+      64
+    ],
+    "appended_records": [
+      [
+        129,
+        [
+          2,
+          188,
+          13,
+          27
+        ]
+      ],
+      [
+        141,
+        [
+          19,
+          188,
+          15,
+          27
+        ]
+      ],
+      [
+        143,
+        [
+          38,
+          188,
+          6,
+          27
+        ]
+      ],
+      [
+        144,
+        [
+          48,
+          188,
+          6,
+          27
+        ]
+      ],
+      [
+        157,
+        [
+          58,
+          188,
+          13,
+          27
+        ]
+      ],
+      [
+        158,
+        [
+          75,
+          188,
+          14,
+          27
+        ]
+      ]
+    ],
+    "palette_native_values": [
+      0,
+      273,
+      546,
+      4096,
+      4369,
+      4642,
+      8192,
+      8465,
+      8738,
+      9011,
+      9284,
+      12288,
+      12561,
+      12834,
+      13107,
+      13380,
+      16657,
+      16930,
+      17203,
+      17476,
+      17749,
+      20753,
+      21026,
+      21299,
+      21572,
+      21845,
+      22118,
+      22391,
+      22664,
+      25122,
+      25395,
+      25668,
+      25941,
+      26214,
+      26487,
+      26760,
+      38053,
+      39110,
+      40167,
+      41224,
+      42281,
+      43338,
+      44395,
+      45452,
+      46509,
+      47566,
+      48623,
+      49680,
+      50737,
+      51794,
+      52851,
+      53908,
+      54965,
+      56022,
+      57079,
+      58136,
+      59193,
+      60250,
+      61307,
+      62364,
+      63421,
+      64478,
+      65535
+    ],
+    "noneditable_tpl_sha256": "f68fb12a3c731042b3932913955a451587a859377401f1fd102a52882fff7ce1",
+    "cells": [
+      {
+        "code": 105,
+        "rect": [
+          128,
+          33,
+          6,
+          27
+        ],
+        "png": "tango_charlie_360/0x69.png",
+        "baseline_cell_sha256": "fb54021b5abd38da1f70b530aba984ab0462cefb85709df0dc7dcdba1d563b07",
+        "donors": [
+          {
+            "code": 105,
+            "rect": [
+              128,
+              33,
+              6,
+              27
+            ],
+            "native_sha256": "400d7f98643387e8ece49994835a073ebf3f5a0c42548b97fe01f5dc0453d0bc"
+          }
+        ]
+      },
+      {
+        "code": 129,
+        "rect": [
+          2,
+          188,
+          13,
+          27
+        ],
+        "png": "tango_charlie_360/0x81.png",
+        "baseline_cell_sha256": "cf637c0be6693584c6e743f3b8a70b81f8a42391edf958afc6c8f53597b39068",
+        "donors": [
+          {
+            "code": 103,
+            "rect": [
+              93,
+              33,
+              13,
+              27
+            ],
+            "native_sha256": "84a66834cf8ae001b401c69ad8633ec38216df74ecdeff3c8198ec10761ed27c"
+          }
+        ]
+      },
+      {
+        "code": 141,
+        "rect": [
+          19,
+          188,
+          15,
+          27
+        ],
+        "png": "tango_charlie_360/0x8d.png",
+        "baseline_cell_sha256": "89a2a05ed00374bdccca22be8cfae15bcbaa1b5aa70a3a09113a51115cb34ef6",
+        "donors": [
+          {
+            "code": 71,
+            "rect": [
+              121,
+              2,
+              15,
+              27
+            ],
+            "native_sha256": "f43ec3b6b7cbac13f5e5cba1e0b03baa7163735cea358e9af60be8f7b47de770"
+          }
+        ]
+      },
+      {
+        "code": 143,
+        "rect": [
+          38,
+          188,
+          6,
+          27
+        ],
+        "png": "tango_charlie_360/0x8f.png",
+        "baseline_cell_sha256": "400d7f98643387e8ece49994835a073ebf3f5a0c42548b97fe01f5dc0453d0bc",
+        "donors": [
+          {
+            "code": 105,
+            "rect": [
+              128,
+              33,
+              6,
+              27
+            ],
+            "native_sha256": "400d7f98643387e8ece49994835a073ebf3f5a0c42548b97fe01f5dc0453d0bc"
+          }
+        ]
+      },
+      {
+        "code": 144,
+        "rect": [
+          48,
+          188,
+          6,
+          27
+        ],
+        "png": "tango_charlie_360/0x90.png",
+        "baseline_cell_sha256": "06509820ca46f4016eeffa60cc132734fc1f46686ed4a71372fdb1647c1b4376",
+        "donors": [
+          {
+            "code": 73,
+            "rect": [
+              158,
+              2,
+              6,
+              27
+            ],
+            "native_sha256": "d10076c446cc4e1c5866e06fa8e2ab6323cceae1841ba36e23d1b3362fddf186"
+          }
+        ]
+      },
+      {
+        "code": 157,
+        "rect": [
+          58,
+          188,
+          13,
+          27
+        ],
+        "png": "tango_charlie_360/0x9d.png",
+        "baseline_cell_sha256": "13b89e0e22ff7f084e21ac2d90b982dada86e3e7d5bcc83dc8594e978c6a323f",
+        "donors": [
+          {
+            "code": 115,
+            "rect": [
+              286,
+              33,
+              13,
+              27
+            ],
+            "native_sha256": "fc75e9d64812acb3bb9848e78abfd69edf76a365e79f409288441ab0235ce87c"
+          },
+          {
+            "code": 99,
+            "rect": [
+              30,
+              33,
+              13,
+              27
+            ],
+            "native_sha256": "2aaa02bd90b8cd9c19b77648096484311ad5fdfa05514f4710e46235f7bda5f5"
+          },
+          {
+            "code": 231,
+            "rect": [
+              478,
+              95,
+              14,
+              27
+            ],
+            "native_sha256": "4c367be9f6487fa08cd95bedae1d7c4f05c7d662984e8ecabc078a9e8d6a57b2"
+          }
+        ]
+      },
+      {
+        "code": 158,
+        "rect": [
+          75,
+          188,
+          14,
+          27
+        ],
+        "png": "tango_charlie_360/0x9e.png",
+        "baseline_cell_sha256": "df1fb5598778cead47773c01fce3c0ecfe755d2c3852b515f960ee586bf5b4d3",
+        "donors": [
+          {
+            "code": 83,
+            "rect": [
+              330,
+              2,
+              14,
+              27
+            ],
+            "native_sha256": "e40f0d513a5c0d1dd6962b77f321b8ee80f88782317c732b649ecbdf3b0e1389"
+          },
+          {
+            "code": 67,
+            "rect": [
+              49,
+              2,
+              14,
+              27
+            ],
+            "native_sha256": "e1fca5200ac314de02ab324b547151fc46d04b0ea052d4f17c2c241e02ce144b"
+          },
+          {
+            "code": 199,
+            "rect": [
+              393,
+              126,
+              15,
+              27
+            ],
+            "native_sha256": "7453b8423d7363079566c8c607c2cd6e5dd403a9db2bbc4038f701c91a59df33"
+          }
+        ]
+      }
+    ]
+  },
+  "tango_charlie_menu48px": {
+    "source_off_sha256": "cc75f0a1eb1e21d3610713f2cef3803bf87d097c7603801b3e0f068c0550b4b2",
+    "source_tpl_sha256": "c528b0b0ccbc1748cf07aea9c825938fd10f405cd4ad52bec39e6fd3ea5543cc",
+    "source_geometry": [
+      1024,
+      588,
+      2,
+      64
+    ],
+    "old_records": 151,
+    "source_ordered_off_records_sha256": "215015bd44b33834fed8d13b143ba0f09b08b1d296687f02a32b9fb0f4e5d78a",
+    "source_alias_slots": {
+      "23": [
+        [
+          342,
+          262,
+          37,
+          61
+        ],
+        [
+          9,
+          327,
+          37,
+          61
+        ]
+      ],
+      "2d": [
+        [
+          9,
+          197,
+          35,
+          61
+        ],
+        [
+          673,
+          262,
+          35,
+          61
+        ]
+      ]
+    },
+    "baseline_off_sha256": "cf46950edce95b40906e07df11cdfa401df0d4b7c9b8f45028fe1fff493d22be",
+    "baseline_tpl_sha256": "186fa4e4853b762a7c59a688910c0d7e897208eb93c2111c30b86529a25e65af",
+    "output_geometry": [
+      1024,
+      652,
+      2,
+      64
+    ],
+    "appended_records": [
+      [
+        129,
+        [
+          2,
+          588,
+          35,
+          61
+        ]
+      ],
+      [
+        141,
+        [
+          41,
+          588,
+          47,
+          61
+        ]
+      ],
+      [
+        143,
+        [
+          92,
+          588,
+          12,
+          61
+        ]
+      ],
+      [
+        144,
+        [
+          108,
+          588,
+          13,
+          61
+        ]
+      ],
+      [
+        157,
+        [
+          125,
+          588,
+          35,
+          61
+        ]
+      ],
+      [
+        158,
+        [
+          164,
+          588,
+          47,
+          61
+        ]
+      ]
+    ],
+    "palette_native_values": [
+      15,
+      30,
+      31,
+      45,
+      47,
+      60,
+      63,
+      75,
+      79,
+      90,
+      93,
+      95,
+      105,
+      109,
+      110,
+      111,
+      120,
+      122,
+      127,
+      135,
+      137,
+      143,
+      150,
+      159,
+      165,
+      175,
+      180,
+      191,
+      195,
+      207,
+      210,
+      214,
+      217,
+      223,
+      225,
+      236,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255
+    ],
+    "noneditable_tpl_sha256": "b692e38ad15d950102124122ba57ce3ba1b31cb04d7f4f09f9eaa6615a5efdad",
+    "cells": [
+      {
+        "code": 105,
+        "rect": [
+          115,
+          132,
+          12,
+          61
+        ],
+        "png": "tango_charlie_menu48px/0x69.png",
+        "baseline_cell_sha256": "226a0037229caaaad08eb1b788a2f3e8a2bcc11ebd2c041e8bd5e17a45007a4a",
+        "donors": [
+          {
+            "code": 105,
+            "rect": [
+              115,
+              132,
+              12,
+              61
+            ],
+            "native_sha256": "95507addc38951848a41e522db7275faaeabab4543603ee09125a0cc9ab18107"
+          }
+        ]
+      },
+      {
+        "code": 129,
+        "rect": [
+          2,
+          588,
+          35,
+          61
+        ],
+        "png": "tango_charlie_menu48px/0x81.png",
+        "baseline_cell_sha256": "802c67920f526b288a99653e8d8edd9c32f14ddd3c65ce8e4b14da5ba656c039",
+        "donors": [
+          {
+            "code": 103,
+            "rect": [
+              10,
+              132,
+              35,
+              61
+            ],
+            "native_sha256": "c2f5d16f4baf584a587a658de6cb0cd20e623d69634a7a6e848b09b552862c9d"
+          }
+        ]
+      },
+      {
+        "code": 141,
+        "rect": [
+          41,
+          588,
+          47,
+          61
+        ],
+        "png": "tango_charlie_menu48px/0x8d.png",
+        "baseline_cell_sha256": "e6008ff74e642bc0249d937b828abe1e7ae9824e10603b1cfb8d1c43007c6dab",
+        "donors": [
+          {
+            "code": 71,
+            "rect": [
+              389,
+              2,
+              47,
+              61
+            ],
+            "native_sha256": "c89a0b49f1a8aba3b672b55291e9a234ed3b1c69d81e7db806e4e78a5f41905d"
+          }
+        ]
+      },
+      {
+        "code": 143,
+        "rect": [
+          92,
+          588,
+          12,
+          61
+        ],
+        "png": "tango_charlie_menu48px/0x8f.png",
+        "baseline_cell_sha256": "95507addc38951848a41e522db7275faaeabab4543603ee09125a0cc9ab18107",
+        "donors": [
+          {
+            "code": 105,
+            "rect": [
+              115,
+              132,
+              12,
+              61
+            ],
+            "native_sha256": "95507addc38951848a41e522db7275faaeabab4543603ee09125a0cc9ab18107"
+          }
+        ]
+      },
+      {
+        "code": 144,
+        "rect": [
+          108,
+          588,
+          13,
+          61
+        ],
+        "png": "tango_charlie_menu48px/0x90.png",
+        "baseline_cell_sha256": "c0a3eeb942817cf43a6b9ec581637b7a83b0dad33d965f617e6ca7da2c9b8b72",
+        "donors": [
+          {
+            "code": 73,
+            "rect": [
+              517,
+              2,
+              13,
+              61
+            ],
+            "native_sha256": "c5d7761cae9f68af39fa79177880f233a49849ad066ee2aadcad3ac51ad51bd2"
+          }
+        ]
+      },
+      {
+        "code": 157,
+        "rect": [
+          125,
+          588,
+          35,
+          61
+        ],
+        "png": "tango_charlie_menu48px/0x9d.png",
+        "baseline_cell_sha256": "2a999079ff49be372df9050d9d666965a3d291182682cdb7186356b5bab54f32",
+        "donors": [
+          {
+            "code": 115,
+            "rect": [
+              580,
+              132,
+              35,
+              61
+            ],
+            "native_sha256": "9f9b9a6b8dc1ac2049a7fe3180c53d90faa2dc4eab197c1d6800c4fd8c8cae66"
+          },
+          {
+            "code": 99,
+            "rect": [
+              754,
+              67,
+              35,
+              61
+            ],
+            "native_sha256": "7857e6e83404ace38e011852a4ed95b455c43fb0714f1ae651743681d2bbfbf3"
+          },
+          {
+            "code": 231,
+            "rect": [
+              311,
+              392,
+              35,
+              61
+            ],
+            "native_sha256": "9f0c9427aa809a49d4f97ac3a8931af9d75319e444cca3fa533db4a47892bbd5"
+          }
+        ]
+      },
+      {
+        "code": 158,
+        "rect": [
+          164,
+          588,
+          47,
+          61
+        ],
+        "png": "tango_charlie_menu48px/0x9e.png",
+        "baseline_cell_sha256": "cdf178724945567f7155c04be9271dfff58a4f382c993e05b2cca38f3d4c6060",
+        "donors": [
+          {
+            "code": 83,
+            "rect": [
+              137,
+              67,
+              47,
+              61
+            ],
+            "native_sha256": "d3394a78e6ff466e90312eba6e165eeff6ac4b7bfda1d20f82d14876cbfa0f39"
+          },
+          {
+            "code": 67,
+            "rect": [
+              134,
+              2,
+              47,
+              61
+            ],
+            "native_sha256": "90376ca204542d7bf33f606388fb2020f1ab4ee71d6827233b7af734bfaeea26"
+          },
+          {
+            "code": 199,
+            "rect": [
+              665,
+              457,
+              47,
+              61
+            ],
+            "native_sha256": "786d3927b067e1b9a133fee1c26883308c2b7147dba732d50ffe440eea24ddd7"
+          }
+        ]
+      }
+    ]
+  }
+}

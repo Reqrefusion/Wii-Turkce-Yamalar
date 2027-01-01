@@ -1,0 +1,557 @@
+{
+  "game": "RWLP01",
+  "format": "GFAC/GFCP BPE + BMG UTF16BE",
+  "missing_locales": [
+    "Dutch"
+  ],
+  "identity": "bank kind + same count + full per-index INF1 metadata vector; BMG has no MID1, ordinal-only matching not asserted if vector differs",
+  "files": {
+    "/env/Message/English_EUR/__PACK__.gfa": {
+      "sha256": "948b2846929c20ed671bf74f0eb1f2054ec260afe047641a37f852f8e564017f",
+      "bytes": 23091,
+      "members": [
+        {
+          "member": "message_english_EUR_area.bmg",
+          "name_hash": "6c4ca68d",
+          "archive_nameoff": 144,
+          "SHA256": "1c15f00f54673e9daa218cbe501ace3afd340ce1c9211317983dba2e1db2b138",
+          "bytes": 352,
+          "records": 7
+        },
+        {
+          "member": "message_english_EUR_demo.bmg",
+          "name_hash": "adcebd51",
+          "archive_nameoff": 173,
+          "SHA256": "2abef3e539dfb35b4d9cbab53c39b15c898ec91a96f94369b2e999b1e0b2b248",
+          "bytes": 8192,
+          "records": 126
+        },
+        {
+          "member": "message_english_EUR_error.bmg",
+          "name_hash": "375f4ac6",
+          "archive_nameoff": 202,
+          "SHA256": "05a7bb39dd232591e07049fd3f0fb781241e18654dfa98506929a21a40549069",
+          "bytes": 7200,
+          "records": 57
+        },
+        {
+          "member": "message_english_EUR_game.bmg",
+          "name_hash": "0e7c822e",
+          "archive_nameoff": 232,
+          "SHA256": "dd6e63f9fd313977736f9395835cd017d97dcc73684fb34e33d511864fe5131c",
+          "bytes": 9696,
+          "records": 117
+        },
+        {
+          "member": "message_english_EUR_stage.bmg",
+          "name_hash": "c9cbafd0",
+          "archive_nameoff": 261,
+          "SHA256": "1686407b477cf46691708f342e2c8594a4d12199a57e8b45a72e3411297a7630",
+          "bytes": 1696,
+          "records": 42
+        },
+        {
+          "member": "message_english_EUR_treasure.bmg",
+          "name_hash": "a55a274f",
+          "archive_nameoff": 2147483939,
+          "SHA256": "b8f0b92e84cd2c034f8c88aaeb6d737ad8e806dda018cf886147e9c43eca55bb",
+          "bytes": 21760,
+          "records": 228
+        }
+      ]
+    },
+    "/env/Message/English_USA/__PACK__.gfa": {
+      "sha256": "8a98a5ef867d65694bac8d635ac153b1098bcf8f940b0ff6ec14fcac3e28d5ca",
+      "bytes": 21844,
+      "members": [
+        {
+          "member": "message_english_USA_area.bmg",
+          "name_hash": "7691dca2",
+          "archive_nameoff": 144,
+          "SHA256": "1c15f00f54673e9daa218cbe501ace3afd340ce1c9211317983dba2e1db2b138",
+          "bytes": 352,
+          "records": 7
+        },
+        {
+          "member": "message_english_USA_demo.bmg",
+          "name_hash": "b813f366",
+          "archive_nameoff": 173,
+          "SHA256": "c9df828daeda72dd074403ecb8c6988f14bb23ae0d8653fa00698e5908f5e49c",
+          "bytes": 8128,
+          "records": 126
+        },
+        {
+          "member": "message_english_USA_error.bmg",
+          "name_hash": "b6693c03",
+          "archive_nameoff": 202,
+          "SHA256": "6742cdbcf3cda6e9c7d504b5b40962f1343241bc886cfe7d79a48b44f2c8156c",
+          "bytes": 7200,
+          "records": 57
+        },
+        {
+          "member": "message_english_USA_game.bmg",
+          "name_hash": "18c1b843",
+          "archive_nameoff": 232,
+          "SHA256": "71171047542a548c7fb02da46f8efac82b838d5a2c9f87b15791df31be04c22c",
+          "bytes": 9664,
+          "records": 116
+        },
+        {
+          "member": "message_english_USA_stage.bmg",
+          "name_hash": "48d5a10d",
+          "archive_nameoff": 261,
+          "SHA256": "5002292dc2e00bef92ef6987a1cb75756bb01a20d9ceacc02f8d252b5cbfaf16",
+          "bytes": 1696,
+          "records": 42
+        },
+        {
+          "member": "message_english_USA_treasure.bmg",
+          "name_hash": "e4a45184",
+          "archive_nameoff": 2147483939,
+          "SHA256": "96605d400173e000401a92f2955f08fb87e00218b1223288a0dea5e8a40ccd56",
+          "bytes": 21824,
+          "records": 228
+        }
+      ]
+    },
+    "/env/Message/French_EUR/__PACK__.gfa": {
+      "sha256": "def1d1dcac54e4103fded17030d727b107f198dea710b610f52e68117c8f2513",
+      "bytes": 24662,
+      "members": [
+        {
+          "member": "message_french_EUR_area.bmg",
+          "name_hash": "73c640b1",
+          "archive_nameoff": 144,
+          "SHA256": "220c696d787aa79d0f7a64b0c48123e5bd066155b69b77d3e8bfdeeb0d614f47",
+          "bytes": 416,
+          "records": 7
+        },
+        {
+          "member": "message_french_EUR_demo.bmg",
+          "name_hash": "b5485775",
+          "archive_nameoff": 172,
+          "SHA256": "732c95a11eaf8706ca4cd5e3b1f1e32645c7a5c0708ec460fee3f414905f5fb4",
+          "bytes": 9248,
+          "records": 126
+        },
+        {
+          "member": "message_french_EUR_error.bmg",
+          "name_hash": "3772c80a",
+          "archive_nameoff": 200,
+          "SHA256": "abdcc708cd8601958e667493e8a7fea5d6e6fec8fafe5bc0260d4f5cc8c34495",
+          "bytes": 7808,
+          "records": 57
+        },
+        {
+          "member": "message_french_EUR_game.bmg",
+          "name_hash": "15f61c52",
+          "archive_nameoff": 229,
+          "SHA256": "159e31d59ecb376eef3e113fb2f4b79d4f8ad4d3a1c6232706d8a269e99830d9",
+          "bytes": 11328,
+          "records": 117
+        },
+        {
+          "member": "message_french_EUR_stage.bmg",
+          "name_hash": "c9df2d14",
+          "archive_nameoff": 257,
+          "SHA256": "933deac81bb3d23b442c35d691415027b7ad2ea2eddcc3efcfc9b9e2cff5bdbc",
+          "bytes": 1664,
+          "records": 42
+        },
+        {
+          "member": "message_french_EUR_treasure.bmg",
+          "name_hash": "52d8a3f3",
+          "archive_nameoff": 2147483934,
+          "SHA256": "75ead45a62946038d605d3905775ad9a08dd75111f83a077318688659086df0d",
+          "bytes": 24000,
+          "records": 228
+        }
+      ]
+    },
+    "/env/Message/French_USA/__PACK__.gfa": {
+      "sha256": "016a72ffb1340ec21bc9bf4468b2902a1f009b037275bc5f8df9e00c3f7c7056",
+      "bytes": 23989,
+      "members": [
+        {
+          "member": "message_french_USA_area.bmg",
+          "name_hash": "7e0b76c6",
+          "archive_nameoff": 144,
+          "SHA256": "88e21323a438575b1612adfb0fc0d8ea306e2454383b288cff22628afe898fb1",
+          "bytes": 416,
+          "records": 7
+        },
+        {
+          "member": "message_french_USA_demo.bmg",
+          "name_hash": "bf8d8d8a",
+          "archive_nameoff": 172,
+          "SHA256": "dbaf66065ad0daebd059b293e402943745730d5d9bdda5e35a432b765087e5c4",
+          "bytes": 8992,
+          "records": 126
+        },
+        {
+          "member": "message_french_USA_error.bmg",
+          "name_hash": "b67cb947",
+          "archive_nameoff": 200,
+          "SHA256": "e322be4d1bec47ccd2768d0c1a7432d58f0a71b26fa8a6fd8379548bc720e768",
+          "bytes": 9088,
+          "records": 57
+        },
+        {
+          "member": "message_french_USA_game.bmg",
+          "name_hash": "203b5267",
+          "archive_nameoff": 229,
+          "SHA256": "fcda8a6045d0eefac57616b0c25b0057eb920825ce168bee92357caa4aebe5c8",
+          "bytes": 11232,
+          "records": 116
+        },
+        {
+          "member": "message_french_USA_stage.bmg",
+          "name_hash": "48e91e51",
+          "archive_nameoff": 257,
+          "SHA256": "0c2622ac573389cc641718bdaad969f9df17628ff602e7f85de7065708d058dc",
+          "bytes": 1696,
+          "records": 42
+        },
+        {
+          "member": "message_french_USA_treasure.bmg",
+          "name_hash": "9222ce28",
+          "archive_nameoff": 2147483934,
+          "SHA256": "7f07ad485d2290a633f01f94415f2085eec6b9f9299ee5f3e03becbbd04a9894",
+          "bytes": 25024,
+          "records": 228
+        }
+      ]
+    },
+    "/env/Message/German_EUR/__PACK__.gfa": {
+      "sha256": "520b87f544aa395ea1c700181d758cf2b248a415c83341169d486bceafe25dee",
+      "bytes": 24939,
+      "members": [
+        {
+          "member": "message_german_EUR_area.bmg",
+          "name_hash": "6bdc8f75",
+          "archive_nameoff": 144,
+          "SHA256": "0ea56902eb840c1759f796866790db1e746dfb6c7852ec7e9842969a302bc712",
+          "bytes": 352,
+          "records": 7
+        },
+        {
+          "member": "message_german_EUR_demo.bmg",
+          "name_hash": "ad5ea639",
+          "archive_nameoff": 172,
+          "SHA256": "8550ee1e15a467c3a991491768adb2a8b9ad99d80c6e931778585348435f168b",
+          "bytes": 9344,
+          "records": 126
+        },
+        {
+          "member": "message_german_EUR_error.bmg",
+          "name_hash": "fb62eeee",
+          "archive_nameoff": 200,
+          "SHA256": "99497dc3b465ed272426b12db0a47336bb2dfea8f75a3dd67efb24f9755e5a0e",
+          "bytes": 8768,
+          "records": 57
+        },
+        {
+          "member": "message_german_EUR_game.bmg",
+          "name_hash": "0e0c6b16",
+          "archive_nameoff": 229,
+          "SHA256": "d1c0d5bb609ec732517256e96aa33b7e736ade6106f371f36543642171e083e9",
+          "bytes": 11200,
+          "records": 117
+        },
+        {
+          "member": "message_german_EUR_stage.bmg",
+          "name_hash": "8dcf53f8",
+          "archive_nameoff": 257,
+          "SHA256": "464fe34fb8ed0c106e092bdc9cd79323fb6ad35ec6fd4a4b9a2e21a23facb5bd",
+          "bytes": 1696,
+          "records": 42
+        },
+        {
+          "member": "message_german_EUR_treasure.bmg",
+          "name_hash": "a72f9937",
+          "archive_nameoff": 2147483934,
+          "SHA256": "9f8ba6f4add761707e29772340c2cac8c090804a8dd49ef39fb6d1b60ac31329",
+          "bytes": 24576,
+          "records": 228
+        }
+      ]
+    },
+    "/env/Message/Italiano_EUR/__PACK__.gfa": {
+      "sha256": "15ac738fbfc8aad36f234c29d0eb3c832501076e3df1b1ce70914bb5d23f02cb",
+      "bytes": 23662,
+      "members": [
+        {
+          "member": "message_italiano_EUR_area.bmg",
+          "name_hash": "74ddb19c",
+          "archive_nameoff": 144,
+          "SHA256": "117f3588b99326b5ab29af5bc3dd8a1246ded81782552cf88269a0f96e44f9c9",
+          "bytes": 384,
+          "records": 7
+        },
+        {
+          "member": "message_italiano_EUR_demo.bmg",
+          "name_hash": "b65fc860",
+          "archive_nameoff": 174,
+          "SHA256": "6fb5cbc5e1cad03dbb78623feac4b9fa8f3b5fd1ba538505ae5286b8fb086d52",
+          "bytes": 8864,
+          "records": 126
+        },
+        {
+          "member": "message_italiano_EUR_error.bmg",
+          "name_hash": "ccfe35cd",
+          "archive_nameoff": 204,
+          "SHA256": "3f7b06be073518a86f2724b72e7a401371c082bb260d18493d85d198a5595058",
+          "bytes": 7552,
+          "records": 57
+        },
+        {
+          "member": "message_italiano_EUR_game.bmg",
+          "name_hash": "170d8d3d",
+          "archive_nameoff": 235,
+          "SHA256": "6297835e489f95c133a20090245d02798bc6f2d066c617ae384c278ae46de336",
+          "bytes": 11328,
+          "records": 117
+        },
+        {
+          "member": "message_italiano_EUR_stage.bmg",
+          "name_hash": "5f6a9ad7",
+          "archive_nameoff": 265,
+          "SHA256": "99a3f6889c4bb6867ea1156c5cc0100e1343915691662f6a5ad2dc7d8d10c781",
+          "bytes": 1664,
+          "records": 42
+        },
+        {
+          "member": "message_italiano_EUR_treasure.bmg",
+          "name_hash": "b6c080be",
+          "archive_nameoff": 2147483944,
+          "SHA256": "d89d87ec79ec5ee3f16e329a22cc85c0053013db97209c666b5bec6402ca0f97",
+          "bytes": 24416,
+          "records": 228
+        }
+      ]
+    },
+    "/env/Message/Japanese/__PACK__.gfa": {
+      "sha256": "a2cc1bc75823ebab16f01baef5f7d47fe1860846ddcedf76b5d49b4d321e3e28",
+      "bytes": 14401,
+      "members": [
+        {
+          "member": "message_japan_area.bmg",
+          "name_hash": "6faeee02",
+          "archive_nameoff": 144,
+          "SHA256": "3e292a493e7d9641e36dfdad540bdc1e42edbfafc92bb20ab22bc01c3f4c555b",
+          "bytes": 288,
+          "records": 7
+        },
+        {
+          "member": "message_japan_demo.bmg",
+          "name_hash": "b13104c6",
+          "archive_nameoff": 167,
+          "SHA256": "b839aafd14c024b62f0a567c94c41bf85b0e563baa92802bdf66dfc3b00b58f5",
+          "bytes": 4224,
+          "records": 126
+        },
+        {
+          "member": "message_japan_error.bmg",
+          "name_hash": "06f78863",
+          "archive_nameoff": 190,
+          "SHA256": "22c6773250c9974fcea85b55501fd90b529a4069a5903767fae3fedf4d0ae150",
+          "bytes": 3904,
+          "records": 57
+        },
+        {
+          "member": "message_japan_game.bmg",
+          "name_hash": "11dec9a3",
+          "archive_nameoff": 214,
+          "SHA256": "9a62e90d634239c44c8a0e3d96cdebc9a677bc150020f9ec5a9023178e2c9e11",
+          "bytes": 5376,
+          "records": 116
+        },
+        {
+          "member": "message_japan_stage.bmg",
+          "name_hash": "9963ed6d",
+          "archive_nameoff": 237,
+          "SHA256": "7731919873707c0625bd8c9feba4cef2b37b796d994821d98be9cc353a9be514",
+          "bytes": 1152,
+          "records": 42
+        },
+        {
+          "member": "message_japan_treasure.bmg",
+          "name_hash": "e2a35ee4",
+          "archive_nameoff": 2147483909,
+          "SHA256": "de2b687925cfac520b02b9f21def45e97b3e0083fbe8fa2aa71b7ecb7efa5021",
+          "bytes": 9696,
+          "records": 228
+        }
+      ]
+    },
+    "/env/Message/Korean/__PACK__.gfa": {
+      "sha256": "4c010242ed83ca3562c1116d314d3fd60f199ec5c4d9a331792341a04086c91d",
+      "bytes": 1895,
+      "members": [
+        {
+          "member": "message_korean_area.bmg",
+          "name_hash": "fa107088",
+          "archive_nameoff": 144,
+          "SHA256": "ee056c177ab8147a1862d8b9f96d303d4684dbf842a0e6cb7aaf13ac7a35174e",
+          "bytes": 160,
+          "records": 7
+        },
+        {
+          "member": "message_korean_demo.bmg",
+          "name_hash": "3b92874c",
+          "archive_nameoff": 168,
+          "SHA256": "442d336ed01c0542cee91363ea362c3c22e041b0c969caf7dfcd3551bcbb7813",
+          "bytes": 1344,
+          "records": 126
+        },
+        {
+          "member": "message_korean_error.bmg",
+          "name_hash": "15266219",
+          "archive_nameoff": 192,
+          "SHA256": "4d481a93f3a51f5e4fb60a1b6380d5580705966e988412187e7f322b07f3fac8",
+          "bytes": 768,
+          "records": 57
+        },
+        {
+          "member": "message_korean_game.bmg",
+          "name_hash": "9c404c29",
+          "archive_nameoff": 217,
+          "SHA256": "3558e8092f5f406dc6183c7550a3a0a5100d9e84df572ba243bddc5d5bba57f7",
+          "bytes": 1248,
+          "records": 116
+        },
+        {
+          "member": "message_korean_stage.bmg",
+          "name_hash": "a792c723",
+          "archive_nameoff": 241,
+          "SHA256": "09cceae18b98edcc128155617a1c6d302cb717953c1c6e16b8daf1f4fc0c7ede",
+          "bytes": 480,
+          "records": 42
+        },
+        {
+          "member": "message_korean_treasure.bmg",
+          "name_hash": "f6adb72a",
+          "archive_nameoff": 2147483914,
+          "SHA256": "2461b9da40718f602d925a1d9d6a64f30f0925cfd2be9247b51cf1d71be4fbfd",
+          "bytes": 2368,
+          "records": 228
+        }
+      ]
+    },
+    "/env/Message/Spanish_EUR/__PACK__.gfa": {
+      "sha256": "acf348b721a77e8684175ef3039c99fe0cda6675ff42af06f3b2060ec1b29bf6",
+      "bytes": 24672,
+      "members": [
+        {
+          "member": "message_spanish_EUR_area.bmg",
+          "name_hash": "70a270d9",
+          "archive_nameoff": 144,
+          "SHA256": "7639f1c6f8758f196c266764b4e1453e542262a2a15441565b031492469ae232",
+          "bytes": 384,
+          "records": 7
+        },
+        {
+          "member": "message_spanish_EUR_demo.bmg",
+          "name_hash": "b224879d",
+          "archive_nameoff": 173,
+          "SHA256": "80a6f8fe4ebde0ad1cb1948d4ab98eb8475a6c01879902cbafdf246d4127521d",
+          "bytes": 8256,
+          "records": 126
+        },
+        {
+          "member": "message_spanish_EUR_error.bmg",
+          "name_hash": "89488d72",
+          "archive_nameoff": 202,
+          "SHA256": "d85386eb772ef2631ce1cb2d9cc2bf7b1184c990e1a7eb8923b7b145873931e4",
+          "bytes": 8640,
+          "records": 57
+        },
+        {
+          "member": "message_spanish_EUR_game.bmg",
+          "name_hash": "12d24c7a",
+          "archive_nameoff": 232,
+          "SHA256": "1d6c018d6428facddb916710772a48bac5de52f7348a5ce12e570ee60270e6b2",
+          "bytes": 10208,
+          "records": 117
+        },
+        {
+          "member": "message_spanish_EUR_stage.bmg",
+          "name_hash": "1bb4f27c",
+          "archive_nameoff": 261,
+          "SHA256": "2cb265a6c843df753180b135d72638313d458e28a5c5de7436023ccfa98f3679",
+          "bytes": 1824,
+          "records": 42
+        },
+        {
+          "member": "message_spanish_EUR_treasure.bmg",
+          "name_hash": "f346a51b",
+          "archive_nameoff": 2147483939,
+          "SHA256": "f139319b3ffc4326e4d38c56ded839ad6cfe39e20a411e4532ca5b72c6345dd4",
+          "bytes": 22560,
+          "records": 228
+        }
+      ]
+    },
+    "/env/Message/Spanish_USA/__PACK__.gfa": {
+      "sha256": "5adb0a6146f4112f70035f3387b86e934e0e3f4374f284e4e6a3322a2d2012bd",
+      "bytes": 23794,
+      "members": [
+        {
+          "member": "message_spanish_USA_area.bmg",
+          "name_hash": "7ae7a6ee",
+          "archive_nameoff": 144,
+          "SHA256": "0086c9362274877e69080d81b0a3115132534dec6bdb34065a56ca96f4a85dac",
+          "bytes": 416,
+          "records": 7
+        },
+        {
+          "member": "message_spanish_USA_demo.bmg",
+          "name_hash": "bc69bdb2",
+          "archive_nameoff": 173,
+          "SHA256": "238737a209f0eeae704f030bc0a00c0fdaf6c54b1e26c64b619d99f807854aca",
+          "bytes": 8320,
+          "records": 126
+        },
+        {
+          "member": "message_spanish_USA_error.bmg",
+          "name_hash": "08527eaf",
+          "archive_nameoff": 202,
+          "SHA256": "6137f907d34c89cc54651f7947747156e874b695b7df5db0eb1f9ecc14c202f2",
+          "bytes": 8608,
+          "records": 57
+        },
+        {
+          "member": "message_spanish_USA_game.bmg",
+          "name_hash": "1d17828f",
+          "archive_nameoff": 232,
+          "SHA256": "9d2e5a86fb447e629d6f65c490dd5f5c3ae38db87c49ae068a5c58c9b5960696",
+          "bytes": 9984,
+          "records": 116
+        },
+        {
+          "member": "message_spanish_USA_stage.bmg",
+          "name_hash": "9abee3b9",
+          "archive_nameoff": 261,
+          "SHA256": "55e57233b347d769712ac02116e1808f084a085db5f95db67e7ab11d6236997f",
+          "bytes": 1920,
+          "records": 42
+        },
+        {
+          "member": "message_spanish_USA_treasure.bmg",
+          "name_hash": "3290cf50",
+          "archive_nameoff": 2147483939,
+          "SHA256": "224ab2024e676214c2418fcd5289227df7e92587b097b381cb19bc3f78d9d6f5",
+          "bytes": 22688,
+          "records": 228
+        }
+      ]
+    }
+  },
+  "counts": {
+    "canonical_rows": 577,
+    "physical_source_rows": 5765,
+    "verified_ordinal_rows": 3899,
+    "source_only_unmatched_or_uncertain": 1866,
+    "nonempty": 4699
+  }
+}

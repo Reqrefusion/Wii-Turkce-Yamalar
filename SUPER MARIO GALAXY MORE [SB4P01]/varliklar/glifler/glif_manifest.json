@@ -1,0 +1,268 @@
+{
+  "source_font_sha256": "e41e3f9163c3b7bfaf74ea5ce9bdbaba02c3b93894b14c3c3db9cf885f7396f6",
+  "baseline_font_sha256": "fb390181e2e84f6809234a8bf18dfb3c49308634650bc082cc6469fe20e8a2cd",
+  "source_font_bytes": 398272,
+  "old_cmap_sha256": "59673d57bb463c52646e267a220e97f361ac4c2cf0842464dda570c0c51fef4b",
+  "new_cmap_sha256": "1a44081751feab23bb4ef5274acc13f14f2cddff9fca0b6a1f7e4d0f95cf8494",
+  "removed_source_cmap": [
+    {
+      "codepoint": 40644,
+      "gid": 770
+    },
+    {
+      "codepoint": 65281,
+      "gid": 802
+    },
+    {
+      "codepoint": 65288,
+      "gid": 803
+    },
+    {
+      "codepoint": 65289,
+      "gid": 804
+    },
+    {
+      "codepoint": 65311,
+      "gid": 805
+    },
+    {
+      "codepoint": 65374,
+      "gid": 806
+    }
+  ],
+  "unchanged_old_donor_excluded_gids": 801,
+  "font_format": "I4",
+  "sheet_size": [
+    161,
+    32
+  ],
+  "png": "MessageFont26_calisma.png",
+  "glyphs": [
+    {
+      "codepoint": 286,
+      "gid": 282,
+      "source_gid_aliases": [
+        12290
+      ],
+      "target_gid_aliases": [
+        286,
+        12290
+      ],
+      "donor_metric": "00090b",
+      "donor_mask_sha256": "e4efbb1734591301c10324ad05d5c35d1f8ee6792090379f3aec19a77c611be8",
+      "base_codepoint": 71,
+      "base_gid": 39,
+      "base_metric": "001313",
+      "base_mask_sha256": "9ef715f56b10a6b1f3b336ecb81c22edbfc15cbcc4087384c4d1b3c4adc55ab0",
+      "target_metric": "001313",
+      "native_cell": [
+        2,
+        82,
+        34
+      ],
+      "sheet_xywh": [
+        0,
+        0,
+        26,
+        32
+      ],
+      "working_mask_sha256": "531af488b9a8c923cd5dc9702dc350f2dbd275848e932aa946428d309266d6c1"
+    },
+    {
+      "codepoint": 287,
+      "gid": 281,
+      "source_gid_aliases": [
+        12289
+      ],
+      "target_gid_aliases": [
+        287,
+        12289
+      ],
+      "donor_metric": "000909",
+      "donor_mask_sha256": "c1b81099c2ae197765158945a60f251b5268ddd3612dbc89299b8e251f29566f",
+      "base_codepoint": 103,
+      "base_gid": 71,
+      "base_metric": "000e0e",
+      "base_mask_sha256": "ad94f12a844334cce48c1042ad8d4014c8c82410ebec2aef848831e662ee7240",
+      "target_metric": "000e0e",
+      "native_cell": [
+        2,
+        55,
+        34
+      ],
+      "sheet_xywh": [
+        27,
+        0,
+        26,
+        32
+      ],
+      "working_mask_sha256": "dec3a86dc98b589bdcf422dc0fd57a12077c35a797125b5640ea80d1447a93cd"
+    },
+    {
+      "codepoint": 304,
+      "gid": 284,
+      "source_gid_aliases": [
+        12301
+      ],
+      "target_gid_aliases": [
+        304,
+        12301
+      ],
+      "donor_metric": "000808",
+      "donor_mask_sha256": "dc064ea6facb5bb95e80e9256745188aab21e316a90cc63bc249fe19b54c4952",
+      "base_codepoint": 73,
+      "base_gid": 41,
+      "base_metric": "000606",
+      "base_mask_sha256": "1d08d46060c05816f6dff2023aed7b07e3e6d906f41a43906e2005dbf3c536b6",
+      "target_metric": "000606",
+      "native_cell": [
+        2,
+        136,
+        34
+      ],
+      "sheet_xywh": [
+        54,
+        0,
+        26,
+        32
+      ],
+      "working_mask_sha256": "23c6f83466de8276e32819e99d34ad2b46332955e01a5a6012832067c2ff0ee9"
+    },
+    {
+      "codepoint": 305,
+      "gid": 283,
+      "source_gid_aliases": [
+        12300
+      ],
+      "target_gid_aliases": [
+        305,
+        12300
+      ],
+      "donor_metric": "000908",
+      "donor_mask_sha256": "04007871d373d6a839930fbc34b3e24bc8af6b72c0620532d40f4acca1277008",
+      "base_codepoint": 105,
+      "base_gid": 73,
+      "base_metric": "000606",
+      "base_mask_sha256": "573bea1fb444f0759a435010d4d4bf6dbcedbe9652a78b32dafc0a9a2de41e36",
+      "target_metric": "000606",
+      "native_cell": [
+        2,
+        109,
+        34
+      ],
+      "sheet_xywh": [
+        81,
+        0,
+        26,
+        32
+      ],
+      "working_mask_sha256": "a29682a7af311f212117c466bd427ccecbcf7fc914c0ecc05a105f192645b38d"
+    },
+    {
+      "codepoint": 350,
+      "gid": 286,
+      "source_gid_aliases": [
+        12353
+      ],
+      "target_gid_aliases": [
+        350,
+        12353
+      ],
+      "donor_metric": "001212",
+      "donor_mask_sha256": "919967b0ed631b140cd24d22c7f71600ff4fa32d9b158f1d07df7c84dca5f153",
+      "base_codepoint": 83,
+      "base_gid": 51,
+      "base_metric": "000f0f",
+      "base_mask_sha256": "ace2eb10ad8f043cf26e3d73cc4c71a140a84986eafb4901326a92cbdb53354b",
+      "target_metric": "000f0f",
+      "native_cell": [
+        2,
+        190,
+        34
+      ],
+      "sheet_xywh": [
+        108,
+        0,
+        26,
+        32
+      ],
+      "working_mask_sha256": "33291ec8ce99975721c75626c3678a24063fbb38b80270cfa818269bccd3f5c3"
+    },
+    {
+      "codepoint": 351,
+      "gid": 285,
+      "source_gid_aliases": [
+        12306
+      ],
+      "target_gid_aliases": [
+        351,
+        12306
+      ],
+      "donor_metric": "011314",
+      "donor_mask_sha256": "75c62a87c0452de81e407a0245b71bb1925a8d24ae281be70051403129e65202",
+      "base_codepoint": 115,
+      "base_gid": 83,
+      "base_metric": "000d0d",
+      "base_mask_sha256": "5f4634256a45ab037086cb592acc12505e72ccbf46d08777fbac64f62cff9938",
+      "target_metric": "000d0d",
+      "native_cell": [
+        2,
+        163,
+        34
+      ],
+      "sheet_xywh": [
+        135,
+        0,
+        26,
+        32
+      ],
+      "working_mask_sha256": "10b9e02c2cddbf609d1948153a2b138f094ff76f6a898814fe3615609040bd64"
+    }
+  ],
+  "identities": [
+    {
+      "locale": "EuEnglish",
+      "FST": "LocalizeData/EuEnglish/LayoutData/Font.arc",
+      "archive_source_sha256": "ecef53c5f89b343b7693701e34bf6fde0788fa895cdbf6aa1951c780d1a379d6",
+      "baseline_archive_sha256": "5c2379daac46fdbf8e8daab093e3c25a92e25af72c304759f96f030141cda6b7",
+      "member": "MessageFont26.brfnt"
+    },
+    {
+      "locale": "EuFrench",
+      "FST": "LocalizeData/EuFrench/LayoutData/Font.arc",
+      "archive_source_sha256": "73c9a028a01775b667e0f4577fa66fb92108b06579a0f24a98f1a26f8f2729d9",
+      "baseline_archive_sha256": "321af3193bf8b81904a43d741275b6eddee9ebf77ea2a47f4594773d29f9736b",
+      "member": "MessageFont26.brfnt"
+    },
+    {
+      "locale": "EuGerman",
+      "FST": "LocalizeData/EuGerman/LayoutData/Font.arc",
+      "archive_source_sha256": "6cb26f44ee8dfa9715cdd70e96ebbd30c8724d589b2aacc5baa5eb37dfce6d91",
+      "baseline_archive_sha256": "4473a3604fb8ab0541573905f51620fe427a54a29ea50e33391e45d4a765b9bd",
+      "member": "MessageFont26.brfnt"
+    },
+    {
+      "locale": "EuItalian",
+      "FST": "LocalizeData/EuItalian/LayoutData/Font.arc",
+      "archive_source_sha256": "1b46c54820a4d8a369cc6d15125d5da3c4b8e78d9caa26811f3bad30a8415380",
+      "baseline_archive_sha256": "89fb2512fe618f94f2688115620c9b7998ec2636d7b21780dac760de9241ecd2",
+      "member": "MessageFont26.brfnt"
+    },
+    {
+      "locale": "EuSpanish",
+      "FST": "LocalizeData/EuSpanish/LayoutData/Font.arc",
+      "archive_source_sha256": "3c0d2aa9e4e839529920fbd193029e9c2950f0be85d832d3598f92783e3cffff",
+      "baseline_archive_sha256": "c80e527a475dbefd76125562a417f01cda17a918fe0657a5cda31ef2670c5476",
+      "member": "MessageFont26.brfnt"
+    },
+    {
+      "locale": "EuDutch",
+      "FST": "LocalizeData/EuDutch/LayoutData/Font.arc",
+      "archive_source_sha256": "ecef53c5f89b343b7693701e34bf6fde0788fa895cdbf6aa1951c780d1a379d6",
+      "baseline_archive_sha256": "5c2379daac46fdbf8e8daab093e3c25a92e25af72c304759f96f030141cda6b7",
+      "member": "MessageFont26.brfnt"
+    }
+  ],
+  "physical_glyphs": 36,
+  "unique_editable_cells": 6
+}

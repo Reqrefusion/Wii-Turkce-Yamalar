@@ -1,0 +1,665 @@
+﻿family,object_index,entry_key,EN_CANONICAL_SOURCE,TR_actual,FR_historical_source,FR_markers,FR_native_object_key,EN_native_object_key,DE_historical_source,DE_markers,DE_native_object_key,IT_historical_source,IT_markers,IT_native_object_key,ES_historical_source,ES_markers,ES_native_object_key
+28017c60,0,C4800320,Saving. Please do not touch the POWER Button or RESET.,Kaydediliyor. Lütfen POWER Düğmesine veya RESET'e dokunmayın.,"Sauvegarde.
+Ne touchez pas au bouton POWER ni au bouton RESET.","[{""byte_offset"":22,""absolute_decoded_offset"":1790,""hex"":""0a00""}]",C480031A,C480031B,Speichervorgang. Bitte betätige weder den POWER-Schalter noch den RESET-Knopf.,[],C480031C,Salvataggio. Non toccare il pulsante POWER o il pulsante RESET.,[],C4800322,Guardando. No toques el Botón POWER ni el Botón RESET.,[],C4800321
+28017c60,0,C4800326,"/S10/There is not enough available space in the Wii System Memory.
+Create 1 block of free space either by moving data to an SD Card or deleting data in the Wii console's Data Management screen.","/S10/Wii Sistem Belleğinde yeterli boş alan yok.
+Verileri SD Karta taşıyarak veya Wii konsolunun Veri Yönetimi ekranından veri silerek 1 blok boş alan oluşturun.","/S10/Il n'y a pas assez d'espace libre dans la mémoire de la console Wii.
+Libérez 1 bloc en transférant des données vers une carte SD ou en les effaçant depuis l'écran de gestion des données de la console Wii.","[{""byte_offset"":0,""absolute_decoded_offset"":1894,""hex"":""2f005300310030002f00""},{""byte_offset"":146,""absolute_decoded_offset"":2040,""hex"":""0a00""}]",C480031A,C480031B,"/S10/Nicht genügend freier Platz im Speicher der Wii-Konsole vorhanden.
+Bitte rufe den Datenverwaltungsbildschirm der Wii-Konsole auf, um Daten auf eine SD Card zu verschieben oder zu löschen (erforderliche Blöcke: 1).","[{""byte_offset"":0,""absolute_decoded_offset"":1926,""hex"":""2f005300310030002f00""},{""byte_offset"":142,""absolute_decoded_offset"":2068,""hex"":""0a00""}]",C480031C,"/S10/Non c'è abbastanza spazio libero nella memoria della console Wii. Blocchi liberi necessari: 1.
+Per creare spazio, vai allo schermo Gestione dati della console Wii e cancella alcuni dati o trasferiscili in una scheda SD.","[{""byte_offset"":0,""absolute_decoded_offset"":1896,""hex"":""2f005300310030002f00""},{""byte_offset"":198,""absolute_decoded_offset"":2094,""hex"":""0a00""}]",C4800322,"/S10/No hay suficiente espacio libre en la memoria de la consola Wii.
+Bloques libres necesarios: 1.
+Transfiere datos a una tarjeta SD o borra los que no necesites en la pantalla de gestión de datos de la consola Wii.","[{""byte_offset"":0,""absolute_decoded_offset"":1878,""hex"":""2f005300310030002f00""},{""byte_offset"":138,""absolute_decoded_offset"":2016,""hex"":""0a00""},{""byte_offset"":198,""absolute_decoded_offset"":2076,""hex"":""0a00""}]",C4800321
+28017c60,0,C480032C,/S7/Continue without saving,/S7/Kaydetmeden devam et,/S7/Continuer sans sauvegarder,"[{""byte_offset"":0,""absolute_decoded_offset"":2314,""hex"":""2f00530037002f00""}]",C480031A,C480031B,/S7/Ohne Speichern fortfahren,"[{""byte_offset"":0,""absolute_decoded_offset"":2364,""hex"":""2f00530037002f00""}]",C480031C,/S7/Prosegui senza salvare,"[{""byte_offset"":0,""absolute_decoded_offset"":2346,""hex"":""2f00530037002f00""}]",C4800322,/S7/Continuar sin guardar,"[{""byte_offset"":0,""absolute_decoded_offset"":2312,""hex"":""2f00530037002f00""}]",C4800321
+28017c60,0,C480032D,/S7/Return to the Wii Menu Data Management screen,/S7/Wii Menüsü Veri Yönetimi ekranına dön,/S7/Retourner à l'écran de gestion des données du menu Wii,"[{""byte_offset"":0,""absolute_decoded_offset"":2376,""hex"":""2f00530037002f00""}]",C480031A,C480031B,/S7/Zum Wii Menü-Datenverwaltungsbildschirm ,"[{""byte_offset"":0,""absolute_decoded_offset"":2424,""hex"":""2f00530037002f00""}]",C480031C,/S7/Vai allo schermo Gestione dati del menu Wii,"[{""byte_offset"":0,""absolute_decoded_offset"":2400,""hex"":""2f00530037002f00""}]",C4800322,/S7/Ir a la pantalla de gestión de datos del menú de Wii,"[{""byte_offset"":0,""absolute_decoded_offset"":2364,""hex"":""2f00530037002f00""}]",C4800321
+28017c60,0,C4800327,"/S10/There is not enough available space in the Wii System Memory.
+Either move data to an SD Card or delete data in the Wii console's Data Management screen.","/S10/Wii Sistem Belleğinde yeterli boş alan yok.
+Verileri SD Karta taşıyın veya Wii konsolunun Veri Yönetimi ekranından veri silin.","/S10/Il n'y a pas assez d'espace libre dans la mémoire de la console Wii.
+Transférez des données sur une carte SD ou effacez des données inutiles depuis l'écran de gestion des données de la console Wii.","[{""byte_offset"":0,""absolute_decoded_offset"":2494,""hex"":""2f005300310030002f00""},{""byte_offset"":146,""absolute_decoded_offset"":2640,""hex"":""0a00""}]",C480031A,C480031B,"/S10/Nicht genügend freier Platz im Speicher der Wii-Konsole vorhanden. Bitte rufe den
+Datenverwaltungsbildschirm der Wii-Konsole auf, um Daten auf eine SD Card zu verschieben oder zu löschen.","[{""byte_offset"":0,""absolute_decoded_offset"":2514,""hex"":""2f005300310030002f00""},{""byte_offset"":172,""absolute_decoded_offset"":2686,""hex"":""0a00""}]",C480031C,"/S10/Non c'è abbastanza spazio libero nella memoria della console Wii. Per creare spazio, vai allo schermo Gestione dati della console Wii e cancella alcuni dati o trasferiscili in una scheda SD.","[{""byte_offset"":0,""absolute_decoded_offset"":2496,""hex"":""2f005300310030002f00""}]",C4800322,"/S10/No hay suficiente espacio libre en la memoria de la consola Wii.
+Transfiere datos a una tarjeta SD o borra los que no necesites en la pantalla de gestión de datos de la consola Wii.","[{""byte_offset"":0,""absolute_decoded_offset"":2478,""hex"":""2f005300310030002f00""},{""byte_offset"":138,""absolute_decoded_offset"":2616,""hex"":""0a00""}]",C4800321
+28017c60,0,FB800070,/S7/Continue without saving,/S7/Kaydetmeden devam et,/S7/Continuer sans sauvegarder,"[{""byte_offset"":0,""absolute_decoded_offset"":2900,""hex"":""2f00530037002f00""}]",C480031A,C480031B,/S7/Ohne Speichern fortfahren,"[{""byte_offset"":0,""absolute_decoded_offset"":2900,""hex"":""2f00530037002f00""}]",C480031C,/S7/Prosegui senza salvare,"[{""byte_offset"":0,""absolute_decoded_offset"":2888,""hex"":""2f00530037002f00""}]",C4800322,/S7/Continuar sin guardar,"[{""byte_offset"":0,""absolute_decoded_offset"":2852,""hex"":""2f00530037002f00""}]",C4800321
+28017c60,0,FB800071,/S7/Return to the Wii Menu Data Management screen,/S7/Wii Menüsü Veri Yönetimi ekranına dön,/S7/Retourner à l'écran de gestion des données du menu Wii,"[{""byte_offset"":0,""absolute_decoded_offset"":2962,""hex"":""2f00530037002f00""}]",C480031A,C480031B,/S7/Zum Wii Menü-Datenverwaltungsbildschirm ,"[{""byte_offset"":0,""absolute_decoded_offset"":2960,""hex"":""2f00530037002f00""}]",C480031C,/S7/Vai allo schermo Gestione dati del menu Wii,"[{""byte_offset"":0,""absolute_decoded_offset"":2942,""hex"":""2f00530037002f00""}]",C4800322,/S7/Ir a la pantalla de gestión de datos del menú de Wii,"[{""byte_offset"":0,""absolute_decoded_offset"":2904,""hex"":""2f00530037002f00""}]",C4800321
+28017c60,0,C4800328,The file cannot be used because the data is corrupted.,Veriler bozuk olduğu için dosya kullanılamıyor.,Le fichier est corrompu et ne peut pas être utilisé.,[],C480031A,C480031B,Die Datei ist fehlerhaft und kann daher nicht verwendet werden.,[],C480031C,Il file non può essere usato perché i dati sono danneggiati.,[],C4800322,Los datos están dañados y no se pueden usar.,[],C4800321
+28017c60,0,FB800072,Continue without saving//loading,Kaydetmeden//yüklemeden devam et,Continuer sans sauvegarder//charger,"[{""byte_offset"":52,""absolute_decoded_offset"":3238,""hex"":""2f002f00""}]",C480031A,C480031B,Ohne Speichern//Laden fortfahren,"[{""byte_offset"":28,""absolute_decoded_offset"":3206,""hex"":""2f002f00""}]",C480031C,Prosegui senza salvare//caricare,"[{""byte_offset"":44,""absolute_decoded_offset"":3204,""hex"":""2f002f00""}]",C4800322,Continuar sin guardar//cargar,"[{""byte_offset"":42,""absolute_decoded_offset"":3150,""hex"":""2f002f00""}]",C4800321
+28017c60,0,FB800073,Delete file,Dosyayı sil,Effacer le fichier,[],C480031A,C480031B,Fehlerhafte Datei löschen,[],C480031C,Cancella il file,[],C4800322,Borrar datos,[],C4800321
+28017c60,0,C4800329,"The Wii System Memory has been damaged.
+Refer to the Wii Operations Manual for details.","Wii Sistem Belleği hasar görmüş.
+Ayrıntılar için Wii Kullanım Kılavuzu'na bakın.",La mémoire de la console Wii est endommagée. Veuillez vous référer au mode d'emploi Wii pour plus de détails.,[],C480031A,C480031B,"Der Speicher der Wii-Konsole ist beschädigt. Bitte lies die Wii-Bedienungsanleitung, um weitere Informationen zu erhalten.",[],C480031C,"La memoria della console Wii è danneggiata. Per maggiori informazioni, consulta il manuale di istruzioni della console Wii.",[],C4800322,La memoria de la consola Wii está dañada. Consulta el manual de instrucciones de la consola Wii para obtener más información.,[],C4800321
+28017c60,0,C480032A,"Could not access the Wii System Memory.
+Refer to the Wii Operations Manual for details.
+","Wii Sistem Belleğine erişilemedi.
+Ayrıntılar için Wii Kullanım Kılavuzu'na bakın.
+",Impossible d'accéder à la mémoire de la console Wii. Veuillez vous référer au mode d'emploi Wii pour plus de détails.,[],C480031A,C480031B,"Auf den Speicher der Wii-Konsole konnte nicht zugegriffen werden.
+Bitte lies die Wii-Bedienungsanleitung, um weitere Informationen zu erhalten.","[{""byte_offset"":130,""absolute_decoded_offset"":3672,""hex"":""0a00""}]",C480031C,"Impossibile accedere alla memoria della console Wii.
+Per maggiori informazioni, consulta il manuale di istruzioni della console Wii.","[{""byte_offset"":104,""absolute_decoded_offset"":3612,""hex"":""0a00""}]",C4800322,"No se ha podido acceder a la memoria de la consola Wii.
+Consulta el manual de instrucciones de la consola Wii para obtener más información.","[{""byte_offset"":110,""absolute_decoded_offset"":3556,""hex"":""0a00""}]",C4800321
+28017c60,0,C480032B,"An error occurred while accessing the Wii System Memory.
+Refer to the Wii Operations Manual for details.","Wii Sistem Belleğine erişilirken bir hata oluştu.
+Ayrıntılar için Wii Kullanım Kılavuzu'na bakın.",Une erreur est survenue lors de l'accès à la mémoire de la console Wii. Veuillez vous référer au mode d'emploi Wii pour plus de détails.,[],C480031A,C480031B,"Beim Zugriff auf den Speicher der Wii-Konsole ist ein Fehler aufgetreten. Bitte lies die Wii-Bedienungsanleitung, um weitere Informationen zu erhalten.",[],C480031C,"Si è verificato un errore durante l'accesso ai dati contenuti nella memoria della console Wii. Per maggiori informazioni, consulta il manuale di istruzioni della console Wii.",[],C4800322,Se ha producido un error al acceder a la memoria de la consola Wii. Consulta el manual de instrucciones de la consola Wii para obtener más información.,[],C4800321
+28017c60,0,FB800024,Please insert the Michael Jackson The Experience disc.,Lütfen Michael Jackson The Experience diskini takın.,Veuillez insérer le disque Michael Jackson The Experience.,[],C480031A,C480031B,Bitte schiebe die Michael Jackson The Experience-Disc ein.,[],C480031C,Inserisci il disco di Michael Jackson The Experience.,[],C4800322,Inserta el disco de Michael Jackson The Experience.,[],C4800321
+28017c60,0,FB800025,Please insert the Michael Jackson The Experience disc.,Lütfen Michael Jackson The Experience diskini takın.,Veuillez insérer le disque Michael Jackson The Experience.,[],C480031A,C480031B,Bitte schiebe die Michael Jackson The Experience-Disc ein.,[],C480031C,Inserisci il disco di Michael Jackson The Experience,[],C4800322,Inserta el disco de Michael Jackson The Experience.,[],C4800321
+28017c60,0,FB800026,The disc could not be read. Refer to the Wii Operations Manual for details.,Disk okunamadı. Ayrıntılar için Wii Kullanım Kılavuzu'na bakın.,"Impossible de lire le disque.
+Veuillez vous référer au mode d'emploi Wii pour plus de détails.","[{""byte_offset"":58,""absolute_decoded_offset"":4320,""hex"":""0a00""}]",C480031A,C480031B,"Diese Disc kann nicht gelesen werden. Bitte lies die Wii-Bedienungsanleitung, um weitere Informationen zu erhalten.",[],C480031C,"Impossibile leggere il disco. Per maggiori informazioni, consulta il manuale di istruzioni della console Wii.",[],C4800322,No se puede leer el disco. Consulta el manual de instrucciones de la consola Wii para obtener más información.,[],C4800321
+28017c60,0,FB800023,"An error has occurred.
+
+Press the EJECT Button, remove the disc, and turn off the power to the console. Please read the Wii Operations Manual for further instructions.
+","Bir hata oluştu.
+
+EJECT Düğmesine basın, diski çıkarın ve konsolun gücünü kapatın. Daha fazla bilgi için lütfen Wii Kullanım Kılavuzu'nu okuyun.
+","Une erreur est survenue.
+
+Appuyez sur le bouton EJECT, retirez le disque et éteignez la console. Veuillez vous référer au mode d'emploi Wii pour plus de détails.","[{""byte_offset"":48,""absolute_decoded_offset"":4500,""hex"":""0a00""},{""byte_offset"":50,""absolute_decoded_offset"":4502,""hex"":""0a00""}]",C480031A,C480031B,"Ein Fehler ist aufgetreten.
+
+Drücke den Ausgabeknopf, entnimm die Disc und schalte die Wii-Konsole aus. Bitte lies die Wii-Bedienungsanleitung, um weitere Informationen zu erhalten.","[{""byte_offset"":54,""absolute_decoded_offset"":4656,""hex"":""0a00""},{""byte_offset"":56,""absolute_decoded_offset"":4658,""hex"":""0a00""}]",C480031C,"Si è verificato un errore.
+
+Premi il pulsante EJECT, estrai il disco e spegni la console. Per maggiori informazioni, consulta il manuale di istruzioni della console Wii.","[{""byte_offset"":52,""absolute_decoded_offset"":4610,""hex"":""0a00""},{""byte_offset"":54,""absolute_decoded_offset"":4612,""hex"":""0a00""}]",C4800322,"Se ha producido un error.
+
+Pulsa el Botón EJECT, extrae el disco y apaga la consola. Consulta el manual de instrucciones de la consola Wii para obtener más información.","[{""byte_offset"":50,""absolute_decoded_offset"":4510,""hex"":""0a00""},{""byte_offset"":52,""absolute_decoded_offset"":4512,""hex"":""0a00""}]",C4800321
+28017c60,0,FB800027,"Your current progress will be lost.
+Are you sure you want to restart?","Mevcut ilerlemeniz kaybolacak.
+Yeniden başlatmak istediğinizden emin misiniz?","Toute progression sera perdue.
+Êtes-vous sûr(e) de vouloir redémarrer ?","[{""byte_offset"":60,""absolute_decoded_offset"":4836,""hex"":""0a00""}]",C480031A,C480031B,"Dein aktueller Fortschritt geht verloren.
+Möchtest du wirklich neu starten?","[{""byte_offset"":82,""absolute_decoded_offset"":5048,""hex"":""0a00""}]",C480031C,"I tuoi progressi attuali saranno perduti.
+Sei sicuro di voler ricominciare?","[{""byte_offset"":82,""absolute_decoded_offset"":4980,""hex"":""0a00""}]",C4800322,"Perderás lo que has avanzado.
+¿Seguro que quieres empezar de nuevo?","[{""byte_offset"":58,""absolute_decoded_offset"":4856,""hex"":""0a00""}]",C4800321
+28017c60,0,FB800028,Yes,Evet,Oui,[],C480031A,C480031B,Ja,[],C480031C,Sì,[],C4800322,Sí,[],C4800321
+28017c60,0,FB800029,No,Hayır,Non,[],C480031A,C480031B,Nein,[],C480031C,No,[],C4800322,No,[],C4800321
+28017c60,0,FB80002B,"Your current progress will be lost.
+Are you sure you want to return to the Main menu?","Mevcut ilerlemeniz kaybolacak.
+Ana menüye dönmek istediğinizden emin misiniz?","Toute progression sera perdue.
+Êtes-vous sûr(e) de vouloir retourner au Menu principal ?","[{""byte_offset"":60,""absolute_decoded_offset"":4996,""hex"":""0a00""}]",C480031A,C480031B,"Dein aktueller Fortschritt geht verloren.
+Möchtest du wirklich zum Hauptmenü zurückkehren?","[{""byte_offset"":82,""absolute_decoded_offset"":5216,""hex"":""0a00""}]",C480031C,"I tuoi attuali progressi saranno perduti.
+Sei sicuro di voler tornare al menu principale?","[{""byte_offset"":82,""absolute_decoded_offset"":5144,""hex"":""0a00""}]",C4800322,"Perderás lo que has avanzado.
+¿Seguro que quieres volver al menú principal?","[{""byte_offset"":58,""absolute_decoded_offset"":5004,""hex"":""0a00""}]",C4800321
+28017c60,0,FB800031,texte non appelé,metin çağrılmadı,texte non appelé,[],C480031A,C480031B,texte non appelé,[],C480031C,texte non appelé,[],C4800322,texte non appelé,[],C4800321
+28017c60,0,FB800032,texte non appelé,metin çağrılmadı,texte non appelé,[],C480031A,C480031B,texte non appelé,[],C480031C,texte non appelé,[],C4800322,texte non appelé,[],C4800321
+28017c60,0,FB800034,texte non appelé,metin çağrılmadı,texte non appelé,[],C480031A,C480031B,texte non appelé,[],C480031C,texte non appelé,[],C4800322,texte non appelé,[],C4800321
+28017c60,0,FB800035,texte non appelé,metin çağrılmadı,texte non appelé,[],C480031A,C480031B,texte non appelé,[],C480031C,texte non appelé,[],C4800322,texte non appelé,[],C4800321
+28017c60,0,FB800039, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB800048, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB800050,texte non appelé,metin çağrılmadı,texte non appelé,[],C480031A,C480031B,texte non appelé,[],C480031C,texte non appelé,[],C4800322,texte non appelé,[],C4800321
+28017c60,0,FB800075,texte non appelé,metin çağrılmadı,texte non appelé,[],C480031A,C480031B,texte non appelé,[],C480031C,texte non appelé,[],C4800322,texte non appelé,[],C4800321
+28017c60,0,FB80005A, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB80005B, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB80005C, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB80005D, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB80005F, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB800060, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB800061, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB800062, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB800065, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB800066, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB800067, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB800068, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB800069, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB80006A, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB80006B, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB80006C, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB80006D, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB80006E, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB80006F, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB800076,Back,Geri,Retour,[],C480031A,C480031B,Zurück,[],C480031C,Indietro,[],C4800322,Atrás,[],C4800321
+28017c60,0,FB80007B,blocks,blok,blocs,[],C480031A,C480031B,Blöcke,[],C480031C,blocchi,[],C4800322,bloques,[],C4800321
+28017c60,0,78800F5B,block,blok,bloc,[],C480031A,C480031B,Blöcke,[],C480031C,blocco,[],C4800322,bloque,[],C4800321
+28017c60,0,FB800691,Error Code,Hata Kodu,Code Erreur,[],C480031A,C480031B,Fehlercode,[],C480031C,Codice errore,[],C4800322,Error de código,[],C4800321
+28017c60,0,FB8006BF, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB8006C0, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB8006C1, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB8006C7, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB800833,"Your current progress will be lost.
+Are you sure you want to return to the Song Selection?","Mevcut ilerlemeniz kaybolacak.
+Şarkı Seçimine dönmek istediğinizden emin misiniz?","Toute progression sera perdue.
+Êtes-vous sûr(e) de vouloir retourner à l'écran de sélection des chansons ?","[{""byte_offset"":60,""absolute_decoded_offset"":5538,""hex"":""0a00""}]",C480031A,C480031B,"Dein aktueller Fortschritt geht verloren.
+Möchtest du wirklich zur Songauswahl zurückkehren?","[{""byte_offset"":82,""absolute_decoded_offset"":5766,""hex"":""0a00""}]",C480031C,"I tuoi progressi attuali saranno perduti.
+Sei sicuro di voler tornare alla schermata di scelta del brano?","[{""byte_offset"":82,""absolute_decoded_offset"":5704,""hex"":""0a00""}]",C4800322,"Perderás lo que has avanzado.
+¿Seguro que quieres volver a la selección de canciones?","[{""byte_offset"":58,""absolute_decoded_offset"":5534,""hex"":""0a00""}]",C4800321
+28017c60,0,FB800858, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,FB800875,Please disconnect the Nunchuk.,Lütfen Nunchuk'u çıkarın.,Veuillez déconnecter le Nunchuk,[],C480031A,C480031B,Entferne das Nunchuk.,[],C480031C,Disconnetti il Nunchuk.,[],C4800322,Desconecta el Nunchuk.,[],C4800321
+28017c60,0,FB800877, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,78801B59, , , ,[],C480031A,C480031B, ,[],C480031C, ,[],C4800322, ,[],C4800321
+28017c60,0,64D0A215,Are you sure you want to return to the Video Selection?,Video Seçimine dönmek istediğinizden emin misiniz?,Êtes-vous sûr(e) de vouloir retourner à l'écran de sélection des vidéos ?,[],C480031A,C480031B,Möchtest du wirklich zum Video-Auswahlbildschirm zurückkehren?,[],C480031C,Sei sicuro di voler tornare alla schermata di selezione del filmato?,[],C4800322, ¿Seguro que quieres volver a la pantalla de selección de vídeos?,[],C4800321
+28017c65,2,498000F2,/S0.25/Press √ to skip,/S0.25/Atlamak için √ tuşuna basın,/S0.25/Appuyez sur √ pour continuer,"[{""byte_offset"":0,""absolute_decoded_offset"":3466,""hex"":""2f00530030002e00320035002f00""},{""byte_offset"":38,""absolute_decoded_offset"":3504,""hex"":""1a22""}]",0931C581,0931C582,"/S0.25/Zum Überspringen 
+√ drücken","[{""byte_offset"":0,""absolute_decoded_offset"":3466,""hex"":""2f00530030002e00320035002f00""},{""byte_offset"":48,""absolute_decoded_offset"":3514,""hex"":""0a00""},{""byte_offset"":50,""absolute_decoded_offset"":3516,""hex"":""1a22""}]",0931C583,/S0.25/Premi √ per saltare,"[{""byte_offset"":0,""absolute_decoded_offset"":3466,""hex"":""2f00530030002e00320035002f00""},{""byte_offset"":26,""absolute_decoded_offset"":3492,""hex"":""1a22""}]",498000F4,"/S0.25/Pulsa √ para
+continuar","[{""byte_offset"":0,""absolute_decoded_offset"":3466,""hex"":""2f00530030002e00320035002f00""},{""byte_offset"":26,""absolute_decoded_offset"":3492,""hex"":""1a22""},{""byte_offset"":38,""absolute_decoded_offset"":3504,""hex"":""0a00""}]",498000F5
+28017c65,2,498000F7,Player 1,Oyuncu 1,Joueur 1,[],0931C581,0931C582,Spieler 1,[],0931C583,Giocatore 1,[],498000F4,Jugador 1,[],498000F5
+28017c65,2,498000FB,Player,Oyuncu,Joueur,[],0931C581,0931C582,Spieler,[],0931C583,Giocatore,[],498000F4,Jugador,[],498000F5
+28017c65,2,49800104,"/S0.4/Press
+/s0.05/ 
+/s0.45/√ 
+/s0.05/ 
+/S0.3/to /CBAFF00/START","/S0.4/Başlatmak
+/s0.05/ 
+/s0.45/√ 
+/s0.05/ 
+/S0.3/için /CBAFF00/BASIN","/S0.4/Appuyez sur
+/s0.05/ 
+/s0.45/√
+/s0.05/ 
+/S0.3/pour /CBAFF00/JOUER","[{""byte_offset"":0,""absolute_decoded_offset"":3570,""hex"":""2f00530030002e0034002f00""},{""byte_offset"":34,""absolute_decoded_offset"":3604,""hex"":""0a00""},{""byte_offset"":36,""absolute_decoded_offset"":3606,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":52,""absolute_decoded_offset"":3622,""hex"":""0a00""},{""byte_offset"":54,""absolute_decoded_offset"":3624,""hex"":""2f00730030002e00340035002f00""},{""byte_offset"":68,""absolute_decoded_offset"":3638,""hex"":""1a22""},{""byte_offset"":70,""absolute_decoded_offset"":3640,""hex"":""0a00""},{""byte_offset"":72,""absolute_decoded_offset"":3642,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":88,""absolute_decoded_offset"":3658,""hex"":""0a00""},{""byte_offset"":90,""absolute_decoded_offset"":3660,""hex"":""2f00530030002e0033002f00""},{""byte_offset"":112,""absolute_decoded_offset"":3682,""hex"":""2f0043004200410046004600300030002f00""}]",0931C581,0931C582,"/S0.4/Drücke
+/s0.05/ 
+/s0.45/√ 
+/s0.05/ 
+/S0.3/zum /CBAFF00/START","[{""byte_offset"":0,""absolute_decoded_offset"":3572,""hex"":""2f00530030002e0034002f00""},{""byte_offset"":24,""absolute_decoded_offset"":3596,""hex"":""0a00""},{""byte_offset"":26,""absolute_decoded_offset"":3598,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":42,""absolute_decoded_offset"":3614,""hex"":""0a00""},{""byte_offset"":44,""absolute_decoded_offset"":3616,""hex"":""2f00730030002e00340035002f00""},{""byte_offset"":58,""absolute_decoded_offset"":3630,""hex"":""1a22""},{""byte_offset"":62,""absolute_decoded_offset"":3634,""hex"":""0a00""},{""byte_offset"":64,""absolute_decoded_offset"":3636,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":80,""absolute_decoded_offset"":3652,""hex"":""0a00""},{""byte_offset"":82,""absolute_decoded_offset"":3654,""hex"":""2f00530030002e0033002f00""},{""byte_offset"":102,""absolute_decoded_offset"":3674,""hex"":""2f0043004200410046004600300030002f00""}]",0931C583,"/S0.4/Premi
+/s0.05/ 
+/s0.45/√ 
+/s0.05/ 
+/S0.3/per /CBAFF00/INIZIARE","[{""byte_offset"":0,""absolute_decoded_offset"":3564,""hex"":""2f00530030002e0034002f00""},{""byte_offset"":22,""absolute_decoded_offset"":3586,""hex"":""0a00""},{""byte_offset"":24,""absolute_decoded_offset"":3588,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":40,""absolute_decoded_offset"":3604,""hex"":""0a00""},{""byte_offset"":42,""absolute_decoded_offset"":3606,""hex"":""2f00730030002e00340035002f00""},{""byte_offset"":56,""absolute_decoded_offset"":3620,""hex"":""1a22""},{""byte_offset"":60,""absolute_decoded_offset"":3624,""hex"":""0a00""},{""byte_offset"":62,""absolute_decoded_offset"":3626,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":78,""absolute_decoded_offset"":3642,""hex"":""0a00""},{""byte_offset"":80,""absolute_decoded_offset"":3644,""hex"":""2f00530030002e0033002f00""},{""byte_offset"":100,""absolute_decoded_offset"":3664,""hex"":""2f0043004200410046004600300030002f00""}]",498000F4,"/S0.4/Pulsa
+/s0.05/ 
+/s0.45/√ 
+/s0.05/ 
+/S0.3/para /CBAFF00/EMPEZAR","[{""byte_offset"":0,""absolute_decoded_offset"":3562,""hex"":""2f00530030002e0034002f00""},{""byte_offset"":22,""absolute_decoded_offset"":3584,""hex"":""0a00""},{""byte_offset"":24,""absolute_decoded_offset"":3586,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":40,""absolute_decoded_offset"":3602,""hex"":""0a00""},{""byte_offset"":42,""absolute_decoded_offset"":3604,""hex"":""2f00730030002e00340035002f00""},{""byte_offset"":56,""absolute_decoded_offset"":3618,""hex"":""1a22""},{""byte_offset"":60,""absolute_decoded_offset"":3622,""hex"":""0a00""},{""byte_offset"":62,""absolute_decoded_offset"":3624,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":78,""absolute_decoded_offset"":3640,""hex"":""0a00""},{""byte_offset"":80,""absolute_decoded_offset"":3642,""hex"":""2f00530030002e0033002f00""},{""byte_offset"":102,""absolute_decoded_offset"":3664,""hex"":""2f0043004200410046004600300030002f00""}]",498000F5
+28017c65,2,49800105,"/S0.4/Press
+/s0.05/ 
+/s0.45/√
+/s0.05/ 
+/S0.3/to JOIN","/S0.4/Katılmak
+/s0.05/ 
+/s0.45/√
+/s0.05/ 
+/S0.3/için BASIN","/S0.4/Appuyez sur
+/s0.05/ 
+/s0.45/√
+/s0.05/ 
+/S0.3/pour REJOINDRE","[{""byte_offset"":0,""absolute_decoded_offset"":3712,""hex"":""2f00530030002e0034002f00""},{""byte_offset"":34,""absolute_decoded_offset"":3746,""hex"":""0a00""},{""byte_offset"":36,""absolute_decoded_offset"":3748,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":52,""absolute_decoded_offset"":3764,""hex"":""0a00""},{""byte_offset"":54,""absolute_decoded_offset"":3766,""hex"":""2f00730030002e00340035002f00""},{""byte_offset"":68,""absolute_decoded_offset"":3780,""hex"":""1a22""},{""byte_offset"":70,""absolute_decoded_offset"":3782,""hex"":""0a00""},{""byte_offset"":72,""absolute_decoded_offset"":3784,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":88,""absolute_decoded_offset"":3800,""hex"":""0a00""},{""byte_offset"":90,""absolute_decoded_offset"":3802,""hex"":""2f00530030002e0033002f00""}]",0931C581,0931C582,"/S0.4/Drücke
+/s0.05/ 
+/s0.45/√
+/s0.05/ 
+/S0.3/zum MITSPIELEN","[{""byte_offset"":0,""absolute_decoded_offset"":3704,""hex"":""2f00530030002e0034002f00""},{""byte_offset"":24,""absolute_decoded_offset"":3728,""hex"":""0a00""},{""byte_offset"":26,""absolute_decoded_offset"":3730,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":42,""absolute_decoded_offset"":3746,""hex"":""0a00""},{""byte_offset"":44,""absolute_decoded_offset"":3748,""hex"":""2f00730030002e00340035002f00""},{""byte_offset"":58,""absolute_decoded_offset"":3762,""hex"":""1a22""},{""byte_offset"":60,""absolute_decoded_offset"":3764,""hex"":""0a00""},{""byte_offset"":62,""absolute_decoded_offset"":3766,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":78,""absolute_decoded_offset"":3782,""hex"":""0a00""},{""byte_offset"":80,""absolute_decoded_offset"":3784,""hex"":""2f00530030002e0033002f00""}]",0931C583,"/S0.4/Premi
+/s0.05/ 
+/s0.45/√
+/s0.05/ 
+/S0.3/per PARTECIPARE","[{""byte_offset"":0,""absolute_decoded_offset"":3700,""hex"":""2f00530030002e0034002f00""},{""byte_offset"":22,""absolute_decoded_offset"":3722,""hex"":""0a00""},{""byte_offset"":24,""absolute_decoded_offset"":3724,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":40,""absolute_decoded_offset"":3740,""hex"":""0a00""},{""byte_offset"":42,""absolute_decoded_offset"":3742,""hex"":""2f00730030002e00340035002f00""},{""byte_offset"":56,""absolute_decoded_offset"":3756,""hex"":""1a22""},{""byte_offset"":58,""absolute_decoded_offset"":3758,""hex"":""0a00""},{""byte_offset"":60,""absolute_decoded_offset"":3760,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":76,""absolute_decoded_offset"":3776,""hex"":""0a00""},{""byte_offset"":78,""absolute_decoded_offset"":3778,""hex"":""2f00530030002e0033002f00""}]",498000F4,"/S0.4/Pulsa
+/s0.05/ 
+/s0.45/√
+/s0.05/ 
+/S0.3/para UNIRTE","[{""byte_offset"":0,""absolute_decoded_offset"":3698,""hex"":""2f00530030002e0034002f00""},{""byte_offset"":22,""absolute_decoded_offset"":3720,""hex"":""0a00""},{""byte_offset"":24,""absolute_decoded_offset"":3722,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":40,""absolute_decoded_offset"":3738,""hex"":""0a00""},{""byte_offset"":42,""absolute_decoded_offset"":3740,""hex"":""2f00730030002e00340035002f00""},{""byte_offset"":56,""absolute_decoded_offset"":3754,""hex"":""1a22""},{""byte_offset"":58,""absolute_decoded_offset"":3756,""hex"":""0a00""},{""byte_offset"":60,""absolute_decoded_offset"":3758,""hex"":""2f00730030002e00300035002f00""},{""byte_offset"":76,""absolute_decoded_offset"":3774,""hex"":""0a00""},{""byte_offset"":78,""absolute_decoded_offset"":3776,""hex"":""2f00530030002e0033002f00""}]",498000F5
+28017c65,2,49800107,/f5//s0.65/BExit,/f5//s0.65/BÇıkış,/f5//s0.65/BQuitter,"[{""byte_offset"":0,""absolute_decoded_offset"":3844,""hex"":""2f00660035002f00""},{""byte_offset"":8,""absolute_decoded_offset"":3852,""hex"":""2f00730030002e00360035002f00""}]",0931C581,0931C582,/f5//s0.65/BVerlassen,"[{""byte_offset"":0,""absolute_decoded_offset"":3826,""hex"":""2f00660035002f00""},{""byte_offset"":8,""absolute_decoded_offset"":3834,""hex"":""2f00730030002e00360035002f00""}]",0931C583,/f5//s0.65/BEsci,"[{""byte_offset"":0,""absolute_decoded_offset"":3822,""hex"":""2f00660035002f00""},{""byte_offset"":8,""absolute_decoded_offset"":3830,""hex"":""2f00730030002e00360035002f00""}]",498000F4,/f5//s0.65/BSalir,"[{""byte_offset"":0,""absolute_decoded_offset"":3812,""hex"":""2f00660035002f00""},{""byte_offset"":8,""absolute_decoded_offset"":3820,""hex"":""2f00730030002e00360035002f00""}]",498000F5
+28017c65,2,49800108,/f5//s0.65/A5More,/f5//s0.65/A5Daha fazla,/f5//s0.65/A5Plus,"[{""byte_offset"":0,""absolute_decoded_offset"":3884,""hex"":""2f00660035002f00""},{""byte_offset"":8,""absolute_decoded_offset"":3892,""hex"":""2f00730030002e00360035002f00""}]",0931C581,0931C582,/f5//s0.65/A5Mehr,"[{""byte_offset"":0,""absolute_decoded_offset"":3870,""hex"":""2f00660035002f00""},{""byte_offset"":8,""absolute_decoded_offset"":3878,""hex"":""2f00730030002e00360035002f00""}]",0931C583,/f5//s0.65/A5Altro,"[{""byte_offset"":0,""absolute_decoded_offset"":3856,""hex"":""2f00660035002f00""},{""byte_offset"":8,""absolute_decoded_offset"":3864,""hex"":""2f00730030002e00360035002f00""}]",498000F4,/f5//s0.65/A5Más,"[{""byte_offset"":0,""absolute_decoded_offset"":3848,""hex"":""2f00660035002f00""},{""byte_offset"":8,""absolute_decoded_offset"":3856,""hex"":""2f00730030002e00360035002f00""}]",498000F5
+28017c65,2,5A800395,OK,Tamam,OK,[],0931C581,0931C582,OK,[],0931C583,OK,[],498000F4,OK,[],498000F5
+28017c65,2,FB800684,Please enter your name,Lütfen adınızı girin,Entrez votre nom s'il vous plaît,[],0931C581,0931C582,Bitte gib deinen Namen ein,[],0931C583,Inserisci il tuo nome,[],498000F4,Introduce tu nombre,[],498000F5
+28017c65,2,C58025A6,Game mode,Oyun modu,Mode de jeu,[],0931C581,0931C582,Spielmodus,[],0931C583,Modalità di gioco,[],498000F4,Modo de juego,[],498000F5
+28017c65,2,11004791,"/S1.3/Always hold the Wii Remote firmly in your right hand,
+exactly as shown here. Mirror the dancer’s movements 
+on-screen as if he//she was your own reflection.
+Copy the dancer's movements as closely as possible.","/S1.3/Wii Remote'u her zaman sağ elinizde, burada gösterildiği gibi sıkıca tutun.
+Ekrandaki dansçının hareketlerini sanki o sizin//kendi
+aynada yansımanızmış gibi taklit edin.
+Dansçının hareketlerini olabildiğince yakından kopyalayın.","/S1.3/Tenez fermement la télécommande Wii dans votre main droite,
+dans la même position qu’indiqué sur l’image. Suivez le danseur à l'écran
+comme si il//elle était votre reflet dans un miroir. Copiez ses mouvements
+du mieux possible.
+","[{""byte_offset"":0,""absolute_decoded_offset"":4016,""hex"":""2f00530031002e0033002f00""},{""byte_offset"":130,""absolute_decoded_offset"":4146,""hex"":""0a00""},{""byte_offset"":180,""absolute_decoded_offset"":4196,""hex"":""1920""},{""byte_offset"":208,""absolute_decoded_offset"":4224,""hex"":""1920""},{""byte_offset"":278,""absolute_decoded_offset"":4294,""hex"":""0a00""},{""byte_offset"":302,""absolute_decoded_offset"":4318,""hex"":""2f002f00""},{""byte_offset"":428,""absolute_decoded_offset"":4444,""hex"":""0a00""},{""byte_offset"":466,""absolute_decoded_offset"":4482,""hex"":""0a00""}]",0931C581,0931C582,"/S1.3/Halte die Wii-Fernbedienung fest in der rechten Hand,
+wie auf dem Bild gezeigt. Folge den Bewegungen des Tänzers
+auf dem Bildschirm, als ob er dein Spiegelbild wäre.
+Ahme die Bewegungen so gut du kannst nach.","[{""byte_offset"":0,""absolute_decoded_offset"":3988,""hex"":""2f00530031002e0033002f00""},{""byte_offset"":118,""absolute_decoded_offset"":4106,""hex"":""0a00""},{""byte_offset"":236,""absolute_decoded_offset"":4224,""hex"":""0a00""},{""byte_offset"":342,""absolute_decoded_offset"":4330,""hex"":""0a00""}]",0931C583,"/S1.3/Tieni sempre il telecomando Wii fermamente nella mano destra,
+come illustrato nell'immagine. Segui il ballerino sullo schermo
+come se fosse la tua immagine riflessa in uno specchio.
+Copia i movimenti del ballerino il più fedelmente possibile.","[{""byte_offset"":0,""absolute_decoded_offset"":3980,""hex"":""2f00530031002e0033002f00""},{""byte_offset"":134,""absolute_decoded_offset"":4114,""hex"":""0a00""},{""byte_offset"":262,""absolute_decoded_offset"":4242,""hex"":""0a00""},{""byte_offset"":374,""absolute_decoded_offset"":4354,""hex"":""0a00""}]",498000F4,"/S1.3/Sujeta el mando de Wii con firmeza en tu mano derecha,
+como se muestra en la imagen. Sigue los movimientos del bailarín
+en pantalla, como si fuera tu reflejo en un espejo.
+Imita los movimientos del bailarín lo más fielmente posible.","[{""byte_offset"":0,""absolute_decoded_offset"":3956,""hex"":""2f00530031002e0033002f00""},{""byte_offset"":120,""absolute_decoded_offset"":4076,""hex"":""0a00""},{""byte_offset"":250,""absolute_decoded_offset"":4206,""hex"":""0a00""},{""byte_offset"":354,""absolute_decoded_offset"":4310,""hex"":""0a00""}]",498000F5
+28017c65,2,11004FEC,Select your dancer,Dansçınızı seçin,Choisissez votre danseur,[],0931C581,0931C582,Wähle deinen Tänzer,[],0931C583,Scegli il tuo ballerino,[],498000F4,Elige tu bailarín,[],498000F5
+28017c65,2,F7800E74,P,P,J,[],0931C581,0931C582,S,[],0931C583,G,[],498000F4,J,[],498000F5
+28017c65,2,F7800E75,Everyone follows Michael's choreography.,Herkes Michael'ın koreografisini izler.,Tout le monde suit la chorégraphie de Michael,[],0931C581,0931C582,Jeder folgt Michaels Choreographie,[],0931C583,Tutti seguono i passi di Michael,[],498000F4,Todos siguen la coreografía de Michael,[],498000F5
+28017c65,2,F7800E76,Choose one of the choreographies and pair up for a duo!,Koreografilerden birini seçin ve ikili olmak için eşleşin!,Choisissez une chorégraphie chacun et dansez en duo,[],0931C581,0931C582,Wählt eine Choreographie und stellt euch als Duett auf,[],0931C583,Scegliete una coreografia ciascuno e ballate un duetto,[],498000F4,Cada uno elige una coreografía y forman un dúo,[],498000F5
+28017c65,2,F7800E77,Follow Michael's choreography or join the back up dancers.,Michael'ın koreografisini izleyin ya da yedek dansçılara katılın.,Suivez la chorégraphie de Michael ou celle de la troupe,[],0931C581,0931C582,Folgt Michaels Choreographie oder der der Crew-Mitglieder,[],0931C583,Seguite i passi di Michael o quelli del gruppo,[],498000F4,Sigue la coreografía de Michael o la de su cuerpo de baile,[],498000F5
+28017c65,2,F7800E78,P1 press here to <br />Start Game,P1 oyunu başlatmak için <br />buraya basın,J1 appuyez ici <br\>pour commencer,"[{""byte_offset"":36,""absolute_decoded_offset"":4884,""hex"":""5c003e00""}]",0931C581,0931C582,"S1, drücke hier,<br/> um zu starten",[],0931C583,G1 premi qui<br/>per iniziare la partita,[],498000F4," J1, pulsa aquí para <br />empezar a jugar",[],498000F5
+28017c65,2,F7800E79,Difficulty,Zorluk,Difficulté,[],0931C581,0931C582,Niveau,[],0931C583,Difficoltà,[],498000F4,Dificultad,[],498000F5
+28017c65,2,F7800F3B,Easy,Kolay,Facile,[],0931C581,0931C582,Leicht,[],0931C583,Facile,[],498000F4,Fácil,[],498000F5
+28017c65,2,F7800F3C,Medium,Orta,Normale,[],0931C581,0931C582,Mittel,[],0931C583,Media,[],498000F4,Media,[],498000F5
+28017c65,2,F7800F3D,Hard,Zor,Difficile,[],0931C581,0931C582,Schwer,[],0931C583,Difficile,[],498000F4,Difícil,[],498000F5
+28017c65,2,F7800F3E,Inhuman,İnsanüstü,Cauchemar,[],0931C581,0931C582,Albtraum,[],0931C583,Incubo,[],498000F4,Pesadilla,[],498000F5
+28017c65,2,F7800F4E,Classic,Klasik,Classique,[],0931C581,0931C582,Klassisch,[],0931C583,Classico,[],498000F4,Clásico,[],498000F5
+28017c65,2,F7800F4F,Duo,İkili,Duo,[],0931C581,0931C582,Duett,[],0931C583,Duetto,[],498000F4,Dúo,[],498000F5
+28017c65,2,F7800F50,Crew,Grup,Troupe,[],0931C581,0931C582,Crew,[],0931C583,Gruppo,[],498000F4,Grupo,[],498000F5
+28017c65,2,F7800F51,Michael's Choreography,Michael'ın Koreografisi,Chorégraphie de Michael,[],0931C581,0931C582,Michaels Choreographie,[],0931C583,Coreografia di Michael,[],498000F4,Coreografía de Michael,[],498000F5
+28017c65,2,F7800F54,Back Up's Choreography,Yedek Dansçı Koreografisi,Chorégraphie de la troupe,[],0931C581,0931C582,Crew-Choreographie,[],0931C583,Coreografia del gruppo ,[],498000F4,Coreografía en grupo,[],498000F5
+28017c65,2,F7800F55,Partner's Choreography,Partner Koreografisi,Chorégraphie en duo,[],0931C581,0931C582,Partner-Choreographie,[],0931C583,Coreografia del partner,[],498000F4,Coreografía en pareja,[],498000F5
+28017c6a,0,09319BA3,Back,Geri,Retour,[],09319B99,09319B9A,Zurück,[],09319B9B,Indietro,[],FB800010,Atrás,[],FB800011
+28017c6a,0,11004FCD,Press,Basın,Appuyez sur,[],09319B99,09319B9A,Drücke,[],09319B9B,Premi,[],FB800010,Pulsa,[],FB800011
+28017c6a,0,11004FCE,to start,başlamak için,pour commencer,[],09319B99,09319B9A,zum START,[],09319B9B,per iniziare,[],FB800010,para empezar,[],FB800011
+28017c6a,0,293006BB,/S19/Options,/S19/Seçenekler,/S19/Options,"[{""byte_offset"":0,""absolute_decoded_offset"":2144,""hex"":""2f005300310039002f00""}]",09319B99,09319B9A,/S19/Optionen,"[{""byte_offset"":0,""absolute_decoded_offset"":2124,""hex"":""2f005300310039002f00""}]",09319B9B,/S19/Opzioni,"[{""byte_offset"":0,""absolute_decoded_offset"":2132,""hex"":""2f005300310039002f00""}]",FB800010,/S19/Opciones,"[{""byte_offset"":0,""absolute_decoded_offset"":2126,""hex"":""2f005300310039002f00""}]",FB800011
+28017c6a,0,29300956,/S19/Dance,/S19/Dans,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":2170,""hex"":""2f005300310039002f00""}]",09319B99,09319B9A,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":2152,""hex"":""2f005300310039002f00""}]",09319B9B,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":2158,""hex"":""2f005300310039002f00""}]",FB800010,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":2154,""hex"":""2f005300310039002f00""}]",FB800011
+28017c6a,0,C580019E,√ to join,√ katılmak için,√ pour rejoindre,"[{""byte_offset"":0,""absolute_decoded_offset"":2192,""hex"":""1a22""}]",09319B99,09319B9A,√ zum Beitreten,"[{""byte_offset"":0,""absolute_decoded_offset"":2174,""hex"":""1a22""}]",09319B9B,√ per partecipare,"[{""byte_offset"":0,""absolute_decoded_offset"":2180,""hex"":""1a22""}]",FB800010,√ para unirte,"[{""byte_offset"":0,""absolute_decoded_offset"":2176,""hex"":""1a22""}]",FB800011
+28017c6a,0,C5800309,Start,Başla,Commencer,[],09319B99,09319B9A,Start,[],09319B9B,Inizia,[],FB800010,Comenzar,[],FB800011
+28017c6a,0,C5800419,/S13/Resume,/S13/Devam et,/S13/Reprendre,"[{""byte_offset"":0,""absolute_decoded_offset"":2246,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Weiter,"[{""byte_offset"":0,""absolute_decoded_offset"":2218,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Riprendi,"[{""byte_offset"":0,""absolute_decoded_offset"":2230,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Continuar,"[{""byte_offset"":0,""absolute_decoded_offset"":2222,""hex"":""2f005300310033002f00""}]",FB800011
+28017c6a,0,C580047C,/S13/Main menu,/S13/Ana menü,/S13/Menu principal,"[{""byte_offset"":0,""absolute_decoded_offset"":2276,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Hauptmenü,"[{""byte_offset"":0,""absolute_decoded_offset"":2242,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Menu principale,"[{""byte_offset"":0,""absolute_decoded_offset"":2258,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Menú principal,"[{""byte_offset"":0,""absolute_decoded_offset"":2252,""hex"":""2f005300310033002f00""}]",FB800011
+28017c6a,0,C5800550,/S13/Retry,/S13/Yeniden dene,/S13/Réessayer,"[{""byte_offset"":0,""absolute_decoded_offset"":2316,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Wiederholen,"[{""byte_offset"":0,""absolute_decoded_offset"":2272,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Riprova,"[{""byte_offset"":0,""absolute_decoded_offset"":2300,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Reintentar,"[{""byte_offset"":0,""absolute_decoded_offset"":2292,""hex"":""2f005300310033002f00""}]",FB800011
+28017c6a,0,C5800552,/S13/Song selection,/S13/Şarkı seçimi,/S13/Sélection de chanson,"[{""byte_offset"":0,""absolute_decoded_offset"":2346,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Song-Auswahl,"[{""byte_offset"":0,""absolute_decoded_offset"":2306,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Scelta del brano,"[{""byte_offset"":0,""absolute_decoded_offset"":2326,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Elegir canción,"[{""byte_offset"":0,""absolute_decoded_offset"":2324,""hex"":""2f005300310033002f00""}]",FB800011
+28017c6a,0,C58005A0,Pause,Duraklat,Pause,[],09319B99,09319B9A,Pause,[],09319B9B,Pausa,[],FB800010,Pausa,[],FB800011
+28017c6a,0,C58005FC,Retry,Yeniden dene,Réessayer,[],09319B99,09319B9A,/S12/Wiederholen,"[{""byte_offset"":0,""absolute_decoded_offset"":2354,""hex"":""2f005300310032002f00""}]",09319B9B,Riprova,[],FB800010,Reintentar,[],FB800011
+28017c6a,0,C580061C,Continue,Devam et,Continuer,[],09319B99,09319B9A,/S12/Fortsetzen,"[{""byte_offset"":0,""absolute_decoded_offset"":2388,""hex"":""2f005300310032002f00""}]",09319B9B,Continua,[],FB800010,Continuar,[],FB800011
+28017c6a,0,C58006BA,Cancel,İptal,Annuler,[],09319B99,09319B9A,Abbruch,[],09319B9B,Annulla,[],FB800010,Cancelar,[],FB800011
+28017c6a,0,C58006BB,Ok,Tamam,Ok,[],09319B99,09319B9A,Ok,[],09319B9B,Ok,[],FB800010,Ok,[],FB800011
+28017c6a,0,C58006BC,Retry,Yeniden dene,Réessayer,[],09319B99,09319B9A,Wiederholen,[],09319B9B,Riprova,[],FB800010,Reintentar,[],FB800011
+28017c6a,0,C58006BD,Yes,Evet,Oui,[],09319B99,09319B9A,Ja,[],09319B9B,Sì,[],FB800010,Sí,[],FB800011
+28017c6a,0,C58006BE,No,Hayır,Non,[],09319B99,09319B9A,Nein,[],09319B9B,No,[],FB800010,No,[],FB800011
+28017c6a,0,C5800759,Press √ to continue,Devam etmek için √ basın,Appuyez sur √ pour continuer,"[{""byte_offset"":24,""absolute_decoded_offset"":2532,""hex"":""1a22""}]",09319B99,09319B9A,Drücke √ zum Fortsetzen,"[{""byte_offset"":14,""absolute_decoded_offset"":2496,""hex"":""1a22""}]",09319B9B,Premi √ per continuare,"[{""byte_offset"":12,""absolute_decoded_offset"":2478,""hex"":""1a22""}]",FB800010,Pulsa √ para continuar,"[{""byte_offset"":12,""absolute_decoded_offset"":2488,""hex"":""1a22""}]",FB800011
+28017c6a,0,FB800015,Settings,Ayarlar,Paramètres,[],09319B99,09319B9A,Einstellungen,[],09319B9B,Impostazioni,[],FB800010,Configuración,[],FB800011
+28017c6a,0,FB800017,Credits,Krediler,Crédits,[],09319B99,09319B9A,Mitwirkende,[],09319B9B,Riconoscimenti,[],FB800010,Créditos,[],FB800011
+28017c6a,0,FB80001B,/S10/Lyrics ,/S10/Şarkı sözleri ,/S10/Paroles,"[{""byte_offset"":0,""absolute_decoded_offset"":2604,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Texte,"[{""byte_offset"":0,""absolute_decoded_offset"":2582,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Testi,"[{""byte_offset"":0,""absolute_decoded_offset"":2568,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Letras,"[{""byte_offset"":0,""absolute_decoded_offset"":2568,""hex"":""2f005300310030002f00""}]",FB800011
+28017c6a,0,FB80001C,/S10/Pictograms,/S10/Piktogramlar,/S10/Pictogrammes,"[{""byte_offset"":0,""absolute_decoded_offset"":2630,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Piktogramme,"[{""byte_offset"":0,""absolute_decoded_offset"":2604,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Pittogrammi,"[{""byte_offset"":0,""absolute_decoded_offset"":2590,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Pictogramas,"[{""byte_offset"":0,""absolute_decoded_offset"":2592,""hex"":""2f005300310030002f00""}]",FB800011
+28017c6a,0,C580101A,"Press
+√
+to JOIN","Katılmak için
+√
+basın","Appuyez
+sur √ pour
+REJOINDRE","[{""byte_offset"":14,""absolute_decoded_offset"":2680,""hex"":""0a00""},{""byte_offset"":24,""absolute_decoded_offset"":2690,""hex"":""1a22""},{""byte_offset"":36,""absolute_decoded_offset"":2702,""hex"":""0a00""}]",09319B99,09319B9A,"Drücke
+√ zum
+BEITRITT","[{""byte_offset"":12,""absolute_decoded_offset"":2650,""hex"":""0a00""},{""byte_offset"":14,""absolute_decoded_offset"":2652,""hex"":""1a22""},{""byte_offset"":24,""absolute_decoded_offset"":2662,""hex"":""0a00""}]",09319B9B,"Premi
+√
+per PARTECIPARE","[{""byte_offset"":10,""absolute_decoded_offset"":2634,""hex"":""0a00""},{""byte_offset"":12,""absolute_decoded_offset"":2636,""hex"":""1a22""},{""byte_offset"":14,""absolute_decoded_offset"":2638,""hex"":""0a00""}]",FB800010,"Pulsa
+√ para
+UNIRTE","[{""byte_offset"":10,""absolute_decoded_offset"":2636,""hex"":""0a00""},{""byte_offset"":12,""absolute_decoded_offset"":2638,""hex"":""1a22""},{""byte_offset"":24,""absolute_decoded_offset"":2650,""hex"":""0a00""}]",FB800011
+28017c6a,0,C58011EB,Quit,Çık,Quitter,[],09319B99,09319B9A,Verlassen,[],09319B9B,Esci,[],FB800010,Salir,[],FB800011
+28017c6a,0,C580144E,1,1,1,[],09319B99,09319B9A,1,[],09319B9B,1,[],FB800010,1,[],FB800011
+28017c6a,0,C580144F,st,.,er,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c6a,0,C5801450,2,2,2,[],09319B99,09319B9A,2,[],09319B9B,2,[],FB800010,2,[],FB800011
+28017c6a,0,C5801451,nd,.,ème,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c6a,0,C5801452,3,3,3,[],09319B99,09319B9A,3,[],09319B9B,3,[],FB800010,3,[],FB800011
+28017c6a,0,C5801453,rd,.,ème,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c6a,0,C5801454,4,4,4,[],09319B99,09319B9A,4,[],09319B9B,4,[],FB800010,4,[],FB800011
+28017c6a,0,C5801455,th,.,ème,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c6a,0,FB8000A0,Score,Puan,Score,[],09319B99,09319B9A,Punkte,[],09319B9B,Punteggio,[],FB800010,Puntos,[],FB800011
+28017c6a,0,C58018F1,Press π to quit,Çıkmak için π basın,Appuyez sur π pour quitter,"[{""byte_offset"":24,""absolute_decoded_offset"":2822,""hex"":""c003""}]",09319B99,09319B9A,Drücke π zum Verlassen,"[{""byte_offset"":14,""absolute_decoded_offset"":2762,""hex"":""c003""}]",09319B9B,Premi π per uscire,"[{""byte_offset"":12,""absolute_decoded_offset"":2738,""hex"":""c003""}]",FB800010,Pulsa π para salir,"[{""byte_offset"":12,""absolute_decoded_offset"":2736,""hex"":""c003""}]",FB800011
+28017c6a,0,FB800686,/Fw0.7//l2/Hold the Wii Remote firmly in your /C00FF00/right /CFFFFFF/hand as shown on screen.,/Fw0.7//l2/Wii Remote'u ekranda gösterildiği gibi /C00FF00/sağ /CFFFFFF/elinizde sıkıca tutun.,/Fw0.65//l2/Tenez fermement la télécommande Wii dans votre main /C00FF00/droite /CFFFFFF/comme indiqué sur l'image.,"[{""byte_offset"":0,""absolute_decoded_offset"":2852,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":2868,""hex"":""2f006c0032002f00""},{""byte_offset"":128,""absolute_decoded_offset"":2980,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":160,""absolute_decoded_offset"":3012,""hex"":""2f0043004600460046004600460046002f00""}]",09319B99,09319B9A,"/Fw0.65//l2/Halte die Wii-Fernbedienung, wie auf dem Bildschirm gezeigt, fest in der /C00FF00/rechten /CFFFFFF/Hand.","[{""byte_offset"":0,""absolute_decoded_offset"":2794,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":2810,""hex"":""2f006c0032002f00""},{""byte_offset"":170,""absolute_decoded_offset"":2964,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":204,""absolute_decoded_offset"":2998,""hex"":""2f0043004600460046004600460046002f00""}]",09319B9B,/Fw0.65//l2/Impugna il telecomando Wii con la mano /C00FF00/destra /CFFFFFF/come mostrato sullo schermo.,"[{""byte_offset"":0,""absolute_decoded_offset"":2764,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":2780,""hex"":""2f006c0032002f00""},{""byte_offset"":102,""absolute_decoded_offset"":2866,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":134,""absolute_decoded_offset"":2898,""hex"":""2f0043004600460046004600460046002f00""}]",FB800010,/Fw0.65//l2/Sujeta el mando de Wii con firmeza en tu mano /C00FF00/derecha/CFFFFFF/como se indica en la imagen.,"[{""byte_offset"":0,""absolute_decoded_offset"":2762,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":2778,""hex"":""2f006c0032002f00""},{""byte_offset"":116,""absolute_decoded_offset"":2878,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":148,""absolute_decoded_offset"":2910,""hex"":""2f0043004600460046004600460046002f00""}]",FB800011
+28017c6a,0,C5801BCF,Quit,Çık,Abandonner,[],09319B99,09319B9A,Verlassen,[],09319B9B,Esci,[],FB800010,Salir,[],FB800011
+28017c6a,0,FB800690,"Follow the dancer on screen
+as if it were your reflection 
+in a mirror.","Ekrandaki dansçıyı
+aynada yansımanızmış gibi 
+takip edin.","Suivez le danseur à l'écran
+comme si c'était votre reflet
+dans un miroir.","[{""byte_offset"":54,""absolute_decoded_offset"":3160,""hex"":""0a00""},{""byte_offset"":114,""absolute_decoded_offset"":3220,""hex"":""0a00""}]",09319B99,09319B9A,"Folge den Bewegungen
+des Tänzers, als ob er dein 
+Spiegelbild wäre.","[{""byte_offset"":40,""absolute_decoded_offset"":3088,""hex"":""0a00""},{""byte_offset"":98,""absolute_decoded_offset"":3146,""hex"":""0a00""}]",09319B9B,"Segui il ballerino sullo
+schermo come se fosse
+il tuo riflesso nello specchio.","[{""byte_offset"":48,""absolute_decoded_offset"":3032,""hex"":""0a00""},{""byte_offset"":92,""absolute_decoded_offset"":3076,""hex"":""0a00""}]",FB800010,"Imita los movimientos
+del bailarín como si fuera
+tu reflejo en un espejo.","[{""byte_offset"":42,""absolute_decoded_offset"":3040,""hex"":""0a00""},{""byte_offset"":96,""absolute_decoded_offset"":3094,""hex"":""0a00""}]",FB800011
+28017c6a,0,C58020C1,Good job!,Aferin!,Bravo !,[],09319B99,09319B9A,Gut gemacht!,[],09319B9B,Bel lavoro!,[],FB800010,¡Muy bien!,[],FB800011
+28017c6a,0,C58020C2,Good job!,Aferin!,Bravo !,[],09319B99,09319B9A,Gut gemacht!,[],09319B9B,Bel lavoro!,[],FB800010,¡Muy bien!,[],FB800011
+28017c6a,0,C5802126,Contest winners,Yarışma kazananları,Gagnants du concours,[],09319B99,09319B9A,Sieger des Wettbewerbs,[],09319B9B,Vincitori del concorso,[],FB800010,Ganadores del concurso,[],FB800011
+28017c6a,0,C580263A,Done,Bitti,Ok,[],09319B99,09319B9A,Fertig,[],09319B9B,Fine,[],FB800010,Ok,[],FB800011
+28017c6a,0,FB8008D6,"Your current progress will be lost.
+Are you sure you want to quit?","Mevcut ilerlemeniz kaybolacak.
+Çıkmak istediğinizden emin misiniz?","Toute progression sera perdue.
+Êtes-vous sûr(e) de vouloir quitter ?","[{""byte_offset"":60,""absolute_decoded_offset"":3394,""hex"":""0a00""}]",09319B99,09319B9A,"Dein aktueller Fortschritt geht verloren.
+Möchtest du wirklich aufhören?","[{""byte_offset"":82,""absolute_decoded_offset"":3378,""hex"":""0a00""}]",09319B9B,"I tuoi attuali progressi saranno perduti.
+Sei sicuro di voler uscire?","[{""byte_offset"":82,""absolute_decoded_offset"":3328,""hex"":""0a00""}]",FB800010,"Perderás lo que has avanzado.
+¿Seguro que quieres salir?","[{""byte_offset"":58,""absolute_decoded_offset"":3300,""hex"":""0a00""}]",FB800011
+28017c6a,0,11004FCF,/S19/Dance School,/S19/Dans Okulu,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":3472,""hex"":""2f005300310039002f00""}]",09319B99,09319B9A,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":3442,""hex"":""2f005300310039002f00""}]",09319B9B,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":3386,""hex"":""2f005300310039002f00""}]",FB800010,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":3356,""hex"":""2f005300310039002f00""}]",FB800011
+28017c6a,0,0CE020B5,Exclusive code,Özel kod,Code exclusif,[],09319B99,09319B9A,Exklusiver Code,[],09319B9B,Codice esclusivo,[],FB800010,Código exclusivo,[],FB800011
+28017c6a,0,0CE020B6,New Exclusive track unlocked,Yeni özel parça açıldı,Nouvelle chanson exclusive débloquée,[],09319B99,09319B9A,Neuer exklusiver Track freigeschaltet,[],09319B9B,Nuovo brano esclusivo sbloccato,[],FB800010,Nuevo tema exclusivo desbloqueado,[],FB800011
+28017c6a,0,0CE020B7,"Click to play directely
+","Doğrudan oynamak için tıklayın
+",Cliquez pour jouer directement,[],09319B99,09319B9A,"drücken, um sofort zu spielen",[],09319B9B,Fai clic per giocare direttamente,[],FB800010,Haz clic para jugar directamente,[],FB800011
+28017c6a,0,0CE020B8,"Wrong code.
+Retype the code carefully.","Yanlış kod.
+Kodu dikkatlice yeniden yazın.","Code erroné.
+Veuillez vérifier le code entré.","[{""byte_offset"":24,""absolute_decoded_offset"":3696,""hex"":""0a00""}]",09319B99,09319B9A,"Falscher Code.
+Gib den Code noch einmal sorgfältig ein.","[{""byte_offset"":28,""absolute_decoded_offset"":3674,""hex"":""0a00""}]",09319B9B,"Codice errato.
+Inserisci di nuovo il codice con attenzione.","[{""byte_offset"":28,""absolute_decoded_offset"":3616,""hex"":""0a00""}]",FB800010,"Código incorrecto.
+Pon atención y vuelve a introducirlo.","[{""byte_offset"":36,""absolute_decoded_offset"":3596,""hex"":""0a00""}]",FB800011
+28017c6a,0,0CE020B9,Coverflow,Coverflow,Coverflow,[],09319B99,09319B9A,Coverflow,[],09319B9B,Coverflow,[],FB800010,Selector,[],FB800011
+28017c6a,0,1FD00EBB,Earn,Kazan,Obtenez,[],09319B99,09319B9A,Zum Freischalten benötigst du,[],09319B9B,Ottieni almeno,[],FB800010,Consigue,[],FB800011
+28017c6a,0,1FD00EBC,≈ to unlock,≈ açmak için,≈ pour débloquer,"[{""byte_offset"":0,""absolute_decoded_offset"":3800,""hex"":""4822""}]",09319B99,09319B9A,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":3838,""hex"":""4822""}]",09319B9B,≈ per sbloccarlo.,"[{""byte_offset"":0,""absolute_decoded_offset"":3758,""hex"":""4822""}]",FB800010,≈ para desbloquear,"[{""byte_offset"":0,""absolute_decoded_offset"":3710,""hex"":""4822""}]",FB800011
+28017c6a,0,1FD00EBD,Score ,Puan ,Obtenez,[],09319B99,09319B9A,Zum Freischalten benötigst du,[],09319B9B,Ottieni almeno,[],FB800010,Consigue,[],FB800011
+28017c6a,0,1FD00EBE,≈ on every song to unlock,≈ her şarkıda açmak için,≈ sur chaque chanson pour débloquer,"[{""byte_offset"":0,""absolute_decoded_offset"":3850,""hex"":""4822""}]",09319B99,09319B9A,≈ bei jedem Song,"[{""byte_offset"":0,""absolute_decoded_offset"":3902,""hex"":""4822""}]",09319B9B,≈ in ogni brano per sbloccarlo,"[{""byte_offset"":0,""absolute_decoded_offset"":3824,""hex"":""4822""}]",FB800010,≈ en cada canción para desbloquear,"[{""byte_offset"":0,""absolute_decoded_offset"":3766,""hex"":""4822""}]",FB800011
+28017c6a,0,1FD00EBF,Next bonus unlocks in,Sonraki bonusun açılmasına,Prochaine vidéo dans,[],09319B99,09319B9A,Nächste Bonusfreischaltung in,[],09319B9B,Prossimo bonus sbloccato fra,[],FB800010,Siguiente vídeo desbloqueable con,[],FB800011
+28017c6a,0,1FD00EC0,≈,≈,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":3964,""hex"":""4822""}]",09319B99,09319B9A,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":3996,""hex"":""4822""}]",09319B9B,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":3944,""hex"":""4822""}]",FB800010,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":3904,""hex"":""4822""}]",FB800011
+28017c6a,0,0CE021E8,Best score!,En iyi puan!,Meilleur score !,[],09319B99,09319B9A,Bestergebnis!,[],09319B9B,Miglior punteggio!,[],FB800010,¡Mejor puntuación!,[],FB800011
+28017c6a,0,0CE021E9,Enter the name of,Adını girin:,Saisissez le nom de,[],09319B99,09319B9A,"Wie heißt du,",[],09319B9B,Inserisci il nome di,[],FB800010,Pon el nombre de,[],FB800011
+28017c6a,0,0CE021EA,pts,puan,pts,[],09319B99,09319B9A,Punkte,[],09319B9B,pti,[],FB800010,ptos,[],FB800011
+28017c6a,0,0CE021EB,Training video unlocked!,Eğitim videosu açıldı!,vidéo bonus débloquée !,[],09319B99,09319B9A,Trainingsvideo freigeschaltet!,[],09319B9B,Filmato di allenamento sbloccato!,[],FB800010,vídeo de entrenamiento desbloqueado,[],FB800011
+28017c6a,0,0CE0221B,Training videos unlocked!,Eğitim videoları açıldı!,vidéos bonus débloquées !,[],09319B99,09319B9A,Trainingsvideos freigeschaltet!,[],09319B9B,Sbloccati filmati di allenamento!,[],FB800010,vídeos de entrenamiento desbloqueados,[],FB800011
+28017c6a,0,0CE0221C,Congratulations!,Tebrikler!,Félicitations !,[],09319B99,09319B9A,Glückwunsch!,[],09319B9B,Congratulazioni!,[],FB800010,¡Enhorabuena!,[],FB800011
+28017c6a,0,1FD00FB9,High Scores,Yüksek Puanlar,Meilleurs scores,[],09319B99,09319B9A,Bestergebnisse,[],09319B9B,Record,[],FB800010,Récords,[],FB800011
+28017c6a,0,0CE02224,Skip,Atla,Passer,[],09319B99,09319B9A,Überspringen,[],09319B9B,Salta,[],FB800010,Saltar,[],FB800011
+28017c6a,0,0CE02237,/S10/Videos in Mirror mode,/S10/Ayna modunda videolar,/S10/Vidéos en mode miroir,"[{""byte_offset"":0,""absolute_decoded_offset"":4230,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Videos spiegelverkehrt,"[{""byte_offset"":0,""absolute_decoded_offset"":4278,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Filmati riflessi,"[{""byte_offset"":0,""absolute_decoded_offset"":4232,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Vídeos en modo espejo,"[{""byte_offset"":0,""absolute_decoded_offset"":4196,""hex"":""2f005300310030002f00""}]",FB800011
+28017c6a,0,0CE02238,"/S10/""How To"" Screen","/S10/""Nasıl Yapılır"" Ekranı",/S10/Écran d'aide,"[{""byte_offset"":0,""absolute_decoded_offset"":4284,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Hilfe-Bildschirm,"[{""byte_offset"":0,""absolute_decoded_offset"":4334,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Schermata di guida,"[{""byte_offset"":0,""absolute_decoded_offset"":4276,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Ayuda,"[{""byte_offset"":0,""absolute_decoded_offset"":4250,""hex"":""2f005300310030002f00""}]",FB800011
+28017c6a,0,1FD0157F,Play all songs to unlock,Açmak için tüm şarkıları çalın,Jouez toutes les chansons,[],09319B99,09319B9A,Alle Songs spielen,[],09319B9B,Gioca tutti i brani,[],FB800010,Todas las canciones,[],FB800011
+28017c6a,0,1FD01580,Score 5 ≈ on any song to unlock,Açmak için herhangi bir şarkıda 5 ≈ puan kazanın,Obtenez 5 ≈ sur n'importe quelle chanson,"[{""byte_offset"":20,""absolute_decoded_offset"":4392,""hex"":""4822""}]",09319B99,09319B9A,Hole 5 ≈ bei einem beliebigen Song,"[{""byte_offset"":14,""absolute_decoded_offset"":4430,""hex"":""4822""}]",09319B9B,Ottieni 5 ≈ in ogni brano,"[{""byte_offset"":20,""absolute_decoded_offset"":4384,""hex"":""4822""}]",FB800010,Consigue 5 ≈ en cualquier canción,"[{""byte_offset"":22,""absolute_decoded_offset"":4334,""hex"":""4822""}]",FB800011
+28017c6a,0,0CE02DB5,,,,[],09319B99,09319B9A,?,[],09319B9B,,[],FB800010,,[],FB800011
+28017c6a,0,64D0AD4D,Pause,Duraklat,Pause,[],09319B99,09319B9A,Pause,[],09319B9B,Pausa,[],FB800010,Pausa,[],FB800011
+28017c6a,0,64D0ADC6,Play,Oynat,Voir,[],09319B99,09319B9A,Weiter,[],09319B9B,Continua,[],FB800010,Ver,[],FB800011
+28017c6a,0,64D0ADC7,Play again,Tekrar oynat,Revoir,[],09319B99,09319B9A,Wiederholen,[],09319B9B,Rivedi,[],FB800010,"Ver de nuevo
+","[{""byte_offset"":24,""absolute_decoded_offset"":4426,""hex"":""0a00""}]",FB800011
+28017c6a,0,0CE03531,Special Edition,Özel Sürüm,Special Edition,[],09319B99,09319B9A,Special Edition,[],09319B9B,Special Edition,[],FB800010,Special Edition,[],FB800011
+28017c6f,1,09319BA3,Back,Geri,Retour,[],09319B99,09319B9A,Zurück,[],09319B9B,Indietro,[],FB800010,Atrás,[],FB800011
+28017c6f,1,11004FCD,Press,Basın,Appuyez sur,[],09319B99,09319B9A,Drücke,[],09319B9B,Premi,[],FB800010,Pulsa,[],FB800011
+28017c6f,1,11004FCE,to start,başlamak için,pour commencer,[],09319B99,09319B9A,zum START,[],09319B9B,per iniziare,[],FB800010,para empezar,[],FB800011
+28017c6f,1,293006BB,/S19/Options,/S19/Seçenekler,/S19/Options,"[{""byte_offset"":0,""absolute_decoded_offset"":3782,""hex"":""2f005300310039002f00""}]",09319B99,09319B9A,/S19/Optionen,"[{""byte_offset"":0,""absolute_decoded_offset"":3716,""hex"":""2f005300310039002f00""}]",09319B9B,/S19/Opzioni,"[{""byte_offset"":0,""absolute_decoded_offset"":3772,""hex"":""2f005300310039002f00""}]",FB800010,/S19/Opciones,"[{""byte_offset"":0,""absolute_decoded_offset"":3752,""hex"":""2f005300310039002f00""}]",FB800011
+28017c6f,1,29300956,/S19/Dance,/S19/Dans,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":3808,""hex"":""2f005300310039002f00""}]",09319B99,09319B9A,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":3744,""hex"":""2f005300310039002f00""}]",09319B9B,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":3798,""hex"":""2f005300310039002f00""}]",FB800010,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":3780,""hex"":""2f005300310039002f00""}]",FB800011
+28017c6f,1,C580019E,√ to join,√ katılmak için,√ pour rejoindre,"[{""byte_offset"":0,""absolute_decoded_offset"":3830,""hex"":""1a22""}]",09319B99,09319B9A,√ zum Beitreten,"[{""byte_offset"":0,""absolute_decoded_offset"":3766,""hex"":""1a22""}]",09319B9B,√ per partecipare,"[{""byte_offset"":0,""absolute_decoded_offset"":3820,""hex"":""1a22""}]",FB800010,√ para unirte,"[{""byte_offset"":0,""absolute_decoded_offset"":3802,""hex"":""1a22""}]",FB800011
+28017c6f,1,C5800309,Start,Başla,Commencer,[],09319B99,09319B9A,Start,[],09319B9B,Inizia,[],FB800010,Comenzar,[],FB800011
+28017c6f,1,C5800419,/S13/Resume,/S13/Devam et,/S13/Reprendre,"[{""byte_offset"":0,""absolute_decoded_offset"":3884,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Weiter,"[{""byte_offset"":0,""absolute_decoded_offset"":3810,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Riprendi,"[{""byte_offset"":0,""absolute_decoded_offset"":3870,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Continuar,"[{""byte_offset"":0,""absolute_decoded_offset"":3848,""hex"":""2f005300310033002f00""}]",FB800011
+28017c6f,1,C580047C,/S13/Main menu,/S13/Ana menü,/S13/Menu principal,"[{""byte_offset"":0,""absolute_decoded_offset"":3914,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Hauptmenü,"[{""byte_offset"":0,""absolute_decoded_offset"":3834,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Menu principale,"[{""byte_offset"":0,""absolute_decoded_offset"":3898,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Menú principal,"[{""byte_offset"":0,""absolute_decoded_offset"":3878,""hex"":""2f005300310033002f00""}]",FB800011
+28017c6f,1,C5800550,/S13/Retry,/S13/Yeniden dene,/S13/Réessayer,"[{""byte_offset"":0,""absolute_decoded_offset"":3954,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Wiederholen,"[{""byte_offset"":0,""absolute_decoded_offset"":3864,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Riprova,"[{""byte_offset"":0,""absolute_decoded_offset"":3940,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Reintentar,"[{""byte_offset"":0,""absolute_decoded_offset"":3918,""hex"":""2f005300310033002f00""}]",FB800011
+28017c6f,1,C5800552,/S13/Song selection,/S13/Şarkı seçimi,/S13/Sélection de chanson,"[{""byte_offset"":0,""absolute_decoded_offset"":3984,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Song-Auswahl,"[{""byte_offset"":0,""absolute_decoded_offset"":3898,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Scelta del brano,"[{""byte_offset"":0,""absolute_decoded_offset"":3966,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Elegir canción,"[{""byte_offset"":0,""absolute_decoded_offset"":3950,""hex"":""2f005300310033002f00""}]",FB800011
+28017c6f,1,C58005A0,Pause,Duraklat,Pause,[],09319B99,09319B9A,Pause,[],09319B9B,Pausa,[],FB800010,Pausa,[],FB800011
+28017c6f,1,C58005FC,Retry,Yeniden dene,Réessayer,[],09319B99,09319B9A,/S12/Wiederholen,"[{""byte_offset"":0,""absolute_decoded_offset"":3946,""hex"":""2f005300310032002f00""}]",09319B9B,Riprova,[],FB800010,Reintentar,[],FB800011
+28017c6f,1,C580061C,Continue,Devam et,Continuer,[],09319B99,09319B9A,/S12/Fortsetzen,"[{""byte_offset"":0,""absolute_decoded_offset"":3980,""hex"":""2f005300310032002f00""}]",09319B9B,Continua,[],FB800010,Continuar,[],FB800011
+28017c6f,1,C58006BA,Cancel,İptal,Annuler,[],09319B99,09319B9A,Abbruch,[],09319B9B,Annulla,[],FB800010,Cancelar,[],FB800011
+28017c6f,1,C58006BB,Ok,Tamam,Ok,[],09319B99,09319B9A,Ok,[],09319B9B,Ok,[],FB800010,Ok,[],FB800011
+28017c6f,1,C58006BC,Retry,Yeniden dene,Réessayer,[],09319B99,09319B9A,Wiederholen,[],09319B9B,Riprova,[],FB800010,Reintentar,[],FB800011
+28017c6f,1,C58006BD,Yes,Evet,Oui,[],09319B99,09319B9A,Ja,[],09319B9B,Sì,[],FB800010,Sí,[],FB800011
+28017c6f,1,C58006BE,No,Hayır,Non,[],09319B99,09319B9A,Nein,[],09319B9B,No,[],FB800010,No,[],FB800011
+28017c6f,1,C5800759,Press √ to continue,Devam etmek için √ basın,Appuyez sur √ pour continuer,"[{""byte_offset"":24,""absolute_decoded_offset"":4170,""hex"":""1a22""}]",09319B99,09319B9A,Drücke √ zum Fortsetzen,"[{""byte_offset"":14,""absolute_decoded_offset"":4088,""hex"":""1a22""}]",09319B9B,Premi √ per continuare,"[{""byte_offset"":12,""absolute_decoded_offset"":4118,""hex"":""1a22""}]",FB800010,Pulsa √ para continuar,"[{""byte_offset"":12,""absolute_decoded_offset"":4114,""hex"":""1a22""}]",FB800011
+28017c6f,1,FB800015,Settings,Ayarlar,Paramètres,[],09319B99,09319B9A,Einstellungen,[],09319B9B,Impostazioni,[],FB800010,Configuración,[],FB800011
+28017c6f,1,FB800017,Credits,Krediler,Crédits,[],09319B99,09319B9A,Mitwirkende,[],09319B9B,Riconoscimenti,[],FB800010,Créditos,[],FB800011
+28017c6f,1,FB80001B,/S10/Lyrics ,/S10/Şarkı sözleri ,/S10/Paroles,"[{""byte_offset"":0,""absolute_decoded_offset"":4242,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Texte,"[{""byte_offset"":0,""absolute_decoded_offset"":4174,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Testi,"[{""byte_offset"":0,""absolute_decoded_offset"":4208,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Letras,"[{""byte_offset"":0,""absolute_decoded_offset"":4194,""hex"":""2f005300310030002f00""}]",FB800011
+28017c6f,1,FB80001C,/S10/Pictograms,/S10/Piktogramlar,/S10/Pictogrammes,"[{""byte_offset"":0,""absolute_decoded_offset"":4268,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Piktogramme,"[{""byte_offset"":0,""absolute_decoded_offset"":4196,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Pittogrammi,"[{""byte_offset"":0,""absolute_decoded_offset"":4230,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Pictogramas,"[{""byte_offset"":0,""absolute_decoded_offset"":4218,""hex"":""2f005300310030002f00""}]",FB800011
+28017c6f,1,C580101A,"Press
+√
+to JOIN","Katılmak için
+√
+basın","Appuyez
+sur √ pour
+REJOINDRE","[{""byte_offset"":14,""absolute_decoded_offset"":4318,""hex"":""0a00""},{""byte_offset"":24,""absolute_decoded_offset"":4328,""hex"":""1a22""},{""byte_offset"":36,""absolute_decoded_offset"":4340,""hex"":""0a00""}]",09319B99,09319B9A,"Drücke
+√ zum
+BEITRITT","[{""byte_offset"":12,""absolute_decoded_offset"":4242,""hex"":""0a00""},{""byte_offset"":14,""absolute_decoded_offset"":4244,""hex"":""1a22""},{""byte_offset"":24,""absolute_decoded_offset"":4254,""hex"":""0a00""}]",09319B9B,"Premi
+√
+per PARTECIPARE","[{""byte_offset"":10,""absolute_decoded_offset"":4274,""hex"":""0a00""},{""byte_offset"":12,""absolute_decoded_offset"":4276,""hex"":""1a22""},{""byte_offset"":14,""absolute_decoded_offset"":4278,""hex"":""0a00""}]",FB800010,"Pulsa
+√ para
+UNIRTE","[{""byte_offset"":10,""absolute_decoded_offset"":4262,""hex"":""0a00""},{""byte_offset"":12,""absolute_decoded_offset"":4264,""hex"":""1a22""},{""byte_offset"":24,""absolute_decoded_offset"":4276,""hex"":""0a00""}]",FB800011
+28017c6f,1,C58011EB,Quit,Çık,Quitter,[],09319B99,09319B9A,Verlassen,[],09319B9B,Esci,[],FB800010,Salir,[],FB800011
+28017c6f,1,C580144E,1,1,1,[],09319B99,09319B9A,1,[],09319B9B,1,[],FB800010,1,[],FB800011
+28017c6f,1,C580144F,st,.,er,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c6f,1,C5801450,2,2,2,[],09319B99,09319B9A,2,[],09319B9B,2,[],FB800010,2,[],FB800011
+28017c6f,1,C5801451,nd,.,ème,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c6f,1,C5801452,3,3,3,[],09319B99,09319B9A,3,[],09319B9B,3,[],FB800010,3,[],FB800011
+28017c6f,1,C5801453,rd,.,ème,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c6f,1,C5801454,4,4,4,[],09319B99,09319B9A,4,[],09319B9B,4,[],FB800010,4,[],FB800011
+28017c6f,1,C5801455,th,.,ème,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c6f,1,FB8000A0,Score,Puan,Score,[],09319B99,09319B9A,Punkte,[],09319B9B,Punteggio,[],FB800010,Puntos,[],FB800011
+28017c6f,1,C58018F1,Press π to quit,Çıkmak için π basın,Appuyez sur π pour quitter,"[{""byte_offset"":24,""absolute_decoded_offset"":4460,""hex"":""c003""}]",09319B99,09319B9A,Drücke π zum Verlassen,"[{""byte_offset"":14,""absolute_decoded_offset"":4354,""hex"":""c003""}]",09319B9B,Premi π per uscire,"[{""byte_offset"":12,""absolute_decoded_offset"":4378,""hex"":""c003""}]",FB800010,Pulsa π para salir,"[{""byte_offset"":12,""absolute_decoded_offset"":4362,""hex"":""c003""}]",FB800011
+28017c6f,1,FB800686,/Fw0.7//l2/Hold the Wii Remote firmly in your /C00FF00/right /CFFFFFF/hand as shown on screen.,/Fw0.7//l2/Wii Remote'u ekranda gösterildiği gibi /C00FF00/sağ /CFFFFFF/elinizde sıkıca tutun.,/Fw0.65//l2/Tenez fermement la télécommande Wii dans votre main /C00FF00/droite /CFFFFFF/comme indiqué sur l'image.,"[{""byte_offset"":0,""absolute_decoded_offset"":4490,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":4506,""hex"":""2f006c0032002f00""},{""byte_offset"":128,""absolute_decoded_offset"":4618,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":160,""absolute_decoded_offset"":4650,""hex"":""2f0043004600460046004600460046002f00""}]",09319B99,09319B9A,"/Fw0.65//l2/Halte die Wii-Fernbedienung, wie auf dem Bildschirm gezeigt, fest in der /C00FF00/rechten /CFFFFFF/Hand.","[{""byte_offset"":0,""absolute_decoded_offset"":4386,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":4402,""hex"":""2f006c0032002f00""},{""byte_offset"":170,""absolute_decoded_offset"":4556,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":204,""absolute_decoded_offset"":4590,""hex"":""2f0043004600460046004600460046002f00""}]",09319B9B,/Fw0.65//l2/Impugna il telecomando Wii con la mano /C00FF00/destra /CFFFFFF/come mostrato sullo schermo.,"[{""byte_offset"":0,""absolute_decoded_offset"":4404,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":4420,""hex"":""2f006c0032002f00""},{""byte_offset"":102,""absolute_decoded_offset"":4506,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":134,""absolute_decoded_offset"":4538,""hex"":""2f0043004600460046004600460046002f00""}]",FB800010,/Fw0.65//l2/Sujeta el mando de Wii con firmeza en tu mano /C00FF00/derecha/CFFFFFF/como se indica en la imagen.,"[{""byte_offset"":0,""absolute_decoded_offset"":4388,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":4404,""hex"":""2f006c0032002f00""},{""byte_offset"":116,""absolute_decoded_offset"":4504,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":148,""absolute_decoded_offset"":4536,""hex"":""2f0043004600460046004600460046002f00""}]",FB800011
+28017c6f,1,C5801BCF,Quit,Çık,Abandonner,[],09319B99,09319B9A,Verlassen,[],09319B9B,Esci,[],FB800010,Salir,[],FB800011
+28017c6f,1,FB800690,"Follow the dancer on screen
+as if it were your reflection 
+in a mirror.","Ekrandaki dansçıyı
+aynada yansımanızmış gibi 
+takip edin.","Suivez le danseur à l'écran
+comme si c'était votre reflet
+dans un miroir.","[{""byte_offset"":54,""absolute_decoded_offset"":4798,""hex"":""0a00""},{""byte_offset"":114,""absolute_decoded_offset"":4858,""hex"":""0a00""}]",09319B99,09319B9A,"Folge den Bewegungen
+des Tänzers, als ob er dein 
+Spiegelbild wäre.","[{""byte_offset"":40,""absolute_decoded_offset"":4680,""hex"":""0a00""},{""byte_offset"":98,""absolute_decoded_offset"":4738,""hex"":""0a00""}]",09319B9B,"Segui il ballerino sullo
+schermo come se fosse
+il tuo riflesso nello specchio.","[{""byte_offset"":48,""absolute_decoded_offset"":4672,""hex"":""0a00""},{""byte_offset"":92,""absolute_decoded_offset"":4716,""hex"":""0a00""}]",FB800010,"Imita los movimientos
+del bailarín como si fuera
+tu reflejo en un espejo.","[{""byte_offset"":42,""absolute_decoded_offset"":4666,""hex"":""0a00""},{""byte_offset"":96,""absolute_decoded_offset"":4720,""hex"":""0a00""}]",FB800011
+28017c6f,1,C58020C1,Good job!,Aferin!,Bravo !,[],09319B99,09319B9A,Gut gemacht!,[],09319B9B,Bel lavoro!,[],FB800010,¡Muy bien!,[],FB800011
+28017c6f,1,C58020C2,Good job!,Aferin!,Bravo !,[],09319B99,09319B9A,Gut gemacht!,[],09319B9B,Bel lavoro!,[],FB800010,¡Muy bien!,[],FB800011
+28017c6f,1,C5802126,Contest winners,Yarışma kazananları,Gagnants du concours,[],09319B99,09319B9A,Sieger des Wettbewerbs,[],09319B9B,Vincitori del concorso,[],FB800010,Ganadores del concurso,[],FB800011
+28017c6f,1,C580263A,Done,Bitti,Ok,[],09319B99,09319B9A,Fertig,[],09319B9B,Fine,[],FB800010,Ok,[],FB800011
+28017c6f,1,FB8008D6,"Your current progress will be lost.
+Are you sure you want to quit?","Mevcut ilerlemeniz kaybolacak.
+Çıkmak istediğinizden emin misiniz?","Toute progression sera perdue.
+Êtes-vous sûr(e) de vouloir quitter ?","[{""byte_offset"":60,""absolute_decoded_offset"":5032,""hex"":""0a00""}]",09319B99,09319B9A,"Dein aktueller Fortschritt geht verloren.
+Möchtest du wirklich aufhören?","[{""byte_offset"":82,""absolute_decoded_offset"":4970,""hex"":""0a00""}]",09319B9B,"I tuoi attuali progressi saranno perduti.
+Sei sicuro di voler uscire?","[{""byte_offset"":82,""absolute_decoded_offset"":4968,""hex"":""0a00""}]",FB800010,"Perderás lo que has avanzado.
+¿Seguro que quieres salir?","[{""byte_offset"":58,""absolute_decoded_offset"":4926,""hex"":""0a00""}]",FB800011
+28017c6f,1,11004FCF,/S19/Dance School,/S19/Dans Okulu,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":5110,""hex"":""2f005300310039002f00""}]",09319B99,09319B9A,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":5034,""hex"":""2f005300310039002f00""}]",09319B9B,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":5026,""hex"":""2f005300310039002f00""}]",FB800010,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":4982,""hex"":""2f005300310039002f00""}]",FB800011
+28017c6f,1,0CE020B5,Exclusive code,Özel kod,Code exclusif,[],09319B99,09319B9A,Exklusiver Code,[],09319B9B,Codice esclusivo,[],FB800010,Código exclusivo,[],FB800011
+28017c6f,1,0CE020B6,New Exclusive track unlocked,Yeni özel parça açıldı,Nouvelle chanson exclusive débloquée,[],09319B99,09319B9A,Neuer exklusiver Track freigeschaltet,[],09319B9B,Nuovo brano esclusivo sbloccato,[],FB800010,Nuevo tema exclusivo desbloqueado,[],FB800011
+28017c6f,1,0CE020B7,"Click to play directely
+","Doğrudan oynamak için tıklayın
+",Cliquez pour jouer directement,[],09319B99,09319B9A,"drücken, um sofort zu spielen",[],09319B9B,Fai clic per giocare direttamente,[],FB800010,Haz clic para jugar directamente,[],FB800011
+28017c6f,1,0CE020B8,"Wrong code.
+Retype the code carefully.","Yanlış kod.
+Kodu dikkatlice yeniden yazın.","Code erroné.
+Veuillez vérifier le code entré.","[{""byte_offset"":24,""absolute_decoded_offset"":5334,""hex"":""0a00""}]",09319B99,09319B9A,"Falscher Code.
+Gib den Code noch einmal sorgfältig ein.","[{""byte_offset"":28,""absolute_decoded_offset"":5266,""hex"":""0a00""}]",09319B9B,"Codice errato.
+Inserisci di nuovo il codice con attenzione.","[{""byte_offset"":28,""absolute_decoded_offset"":5256,""hex"":""0a00""}]",FB800010,"Código incorrecto.
+Pon atención y vuelve a introducirlo.","[{""byte_offset"":36,""absolute_decoded_offset"":5222,""hex"":""0a00""}]",FB800011
+28017c6f,1,0CE020B9,Coverflow,Coverflow,Coverflow,[],09319B99,09319B9A,Coverflow,[],09319B9B,Coverflow,[],FB800010,Selector,[],FB800011
+28017c6f,1,1FD00EBB,Earn,Kazan,Obtenez,[],09319B99,09319B9A,Zum Freischalten benötigst du,[],09319B9B,Ottieni almeno,[],FB800010,Consigue,[],FB800011
+28017c6f,1,1FD00EBC,≈ to unlock,≈ açmak için,≈ pour débloquer,"[{""byte_offset"":0,""absolute_decoded_offset"":5438,""hex"":""4822""}]",09319B99,09319B9A,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":5430,""hex"":""4822""}]",09319B9B,≈ per sbloccarlo.,"[{""byte_offset"":0,""absolute_decoded_offset"":5398,""hex"":""4822""}]",FB800010,≈ para desbloquear,"[{""byte_offset"":0,""absolute_decoded_offset"":5336,""hex"":""4822""}]",FB800011
+28017c6f,1,1FD00EBD,Score ,Puan ,Obtenez,[],09319B99,09319B9A,Zum Freischalten benötigst du,[],09319B9B,Ottieni almeno,[],FB800010,Consigue,[],FB800011
+28017c6f,1,1FD00EBE,≈ on every song to unlock,≈ her şarkıda açmak için,≈ sur chaque chanson pour débloquer,"[{""byte_offset"":0,""absolute_decoded_offset"":5488,""hex"":""4822""}]",09319B99,09319B9A,≈ bei jedem Song,"[{""byte_offset"":0,""absolute_decoded_offset"":5494,""hex"":""4822""}]",09319B9B,≈ in ogni brano per sbloccarlo,"[{""byte_offset"":0,""absolute_decoded_offset"":5464,""hex"":""4822""}]",FB800010,≈ en cada canción para desbloquear,"[{""byte_offset"":0,""absolute_decoded_offset"":5392,""hex"":""4822""}]",FB800011
+28017c6f,1,1FD00EBF,Next bonus unlocks in,Sonraki bonusun açılmasına,Prochaine vidéo dans,[],09319B99,09319B9A,Nächste Bonusfreischaltung in,[],09319B9B,Prossimo bonus sbloccato fra,[],FB800010,Siguiente vídeo desbloqueable con,[],FB800011
+28017c6f,1,1FD00EC0,≈,≈,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":5602,""hex"":""4822""}]",09319B99,09319B9A,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":5588,""hex"":""4822""}]",09319B9B,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":5584,""hex"":""4822""}]",FB800010,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":5530,""hex"":""4822""}]",FB800011
+28017c6f,1,0CE021E8,Best score!,En iyi puan!,Meilleur score !,[],09319B99,09319B9A,Bestergebnis!,[],09319B9B,Miglior punteggio!,[],FB800010,¡Mejor puntuación!,[],FB800011
+28017c6f,1,0CE021E9,Enter the name of,Adını girin:,Saisissez le nom de,[],09319B99,09319B9A,"Wie heißt du,",[],09319B9B,Inserisci il nome di,[],FB800010,Pon el nombre de,[],FB800011
+28017c6f,1,0CE021EA,pts,puan,pts,[],09319B99,09319B9A,Punkte,[],09319B9B,pti,[],FB800010,ptos,[],FB800011
+28017c6f,1,0CE021EB,Training video unlocked!,Eğitim videosu açıldı!,vidéo bonus débloquée !,[],09319B99,09319B9A,Trainingsvideo freigeschaltet!,[],09319B9B,Filmato di allenamento sbloccato!,[],FB800010,vídeo de entrenamiento desbloqueado,[],FB800011
+28017c6f,1,0CE0221B,Training videos unlocked!,Eğitim videoları açıldı!,vidéos bonus débloquées !,[],09319B99,09319B9A,Trainingsvideos freigeschaltet!,[],09319B9B,Sbloccati filmati di allenamento!,[],FB800010,vídeos de entrenamiento desbloqueados,[],FB800011
+28017c6f,1,0CE0221C,Congratulations!,Tebrikler!,Félicitations !,[],09319B99,09319B9A,Glückwunsch!,[],09319B9B,Congratulazioni!,[],FB800010,¡Enhorabuena!,[],FB800011
+28017c6f,1,1FD00FB9,High Scores,Yüksek Puanlar,Meilleurs scores,[],09319B99,09319B9A,Bestergebnisse,[],09319B9B,Record,[],FB800010,Récords,[],FB800011
+28017c6f,1,0CE02224,Skip,Atla,Passer,[],09319B99,09319B9A,Überspringen,[],09319B9B,Salta,[],FB800010,Saltar,[],FB800011
+28017c6f,1,0CE02237,/S10/Videos in Mirror mode,/S10/Ayna modunda videolar,/S10/Vidéos en mode miroir,"[{""byte_offset"":0,""absolute_decoded_offset"":5868,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Videos spiegelverkehrt,"[{""byte_offset"":0,""absolute_decoded_offset"":5870,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Filmati riflessi,"[{""byte_offset"":0,""absolute_decoded_offset"":5872,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Vídeos en modo espejo,"[{""byte_offset"":0,""absolute_decoded_offset"":5822,""hex"":""2f005300310030002f00""}]",FB800011
+28017c6f,1,0CE02238,"/S10/""How To"" Screen","/S10/""Nasıl Yapılır"" Ekranı",/S10/Écran d'aide,"[{""byte_offset"":0,""absolute_decoded_offset"":5922,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Hilfe-Bildschirm,"[{""byte_offset"":0,""absolute_decoded_offset"":5926,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Schermata di guida,"[{""byte_offset"":0,""absolute_decoded_offset"":5916,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Ayuda,"[{""byte_offset"":0,""absolute_decoded_offset"":5876,""hex"":""2f005300310030002f00""}]",FB800011
+28017c6f,1,1FD0157F,Play all songs to unlock,Açmak için tüm şarkıları çalın,Jouez toutes les chansons,[],09319B99,09319B9A,Alle Songs spielen,[],09319B9B,Gioca tutti i brani,[],FB800010,Todas las canciones,[],FB800011
+28017c6f,1,1FD01580,Score 5 ≈ on any song to unlock,Açmak için herhangi bir şarkıda 5 ≈ puan kazanın,Obtenez 5 ≈ sur n'importe quelle chanson,"[{""byte_offset"":20,""absolute_decoded_offset"":6030,""hex"":""4822""}]",09319B99,09319B9A,Hole 5 ≈ bei einem beliebigen Song,"[{""byte_offset"":14,""absolute_decoded_offset"":6022,""hex"":""4822""}]",09319B9B,Ottieni 5 ≈ in ogni brano,"[{""byte_offset"":20,""absolute_decoded_offset"":6024,""hex"":""4822""}]",FB800010,Consigue 5 ≈ en cualquier canción,"[{""byte_offset"":22,""absolute_decoded_offset"":5960,""hex"":""4822""}]",FB800011
+28017c6f,1,0CE02DB5,,,,[],09319B99,09319B9A,?,[],09319B9B,,[],FB800010,,[],FB800011
+28017c6f,1,64D0AD4D,Pause,Duraklat,Pause,[],09319B99,09319B9A,Pause,[],09319B9B,Pausa,[],FB800010,Pausa,[],FB800011
+28017c6f,1,64D0ADC6,Play,Oynat,Voir,[],09319B99,09319B9A,Weiter,[],09319B9B,Continua,[],FB800010,Ver,[],FB800011
+28017c6f,1,64D0ADC7,Play again,Tekrar oynat,Revoir,[],09319B99,09319B9A,Wiederholen,[],09319B9B,Rivedi,[],FB800010,"Ver de nuevo
+","[{""byte_offset"":24,""absolute_decoded_offset"":6052,""hex"":""0a00""}]",FB800011
+28017c6f,1,0CE03531,Special Edition,Özel Sürüm,Special Edition,[],09319B99,09319B9A,Special Edition,[],09319B9B,Special Edition,[],FB800010,Special Edition,[],FB800011
+28017c79,0,09319BA3,Back,Geri,Retour,[],09319B99,09319B9A,Zurück,[],09319B9B,Indietro,[],FB800010,Atrás,[],FB800011
+28017c79,0,11004FCD,Press,Basın,Appuyez sur,[],09319B99,09319B9A,Drücke,[],09319B9B,Premi,[],FB800010,Pulsa,[],FB800011
+28017c79,0,11004FCE,to start,başlamak için,pour commencer,[],09319B99,09319B9A,zum START,[],09319B9B,per iniziare,[],FB800010,para empezar,[],FB800011
+28017c79,0,293006BB,/S19/Options,/S19/Seçenekler,/S19/Options,"[{""byte_offset"":0,""absolute_decoded_offset"":2144,""hex"":""2f005300310039002f00""}]",09319B99,09319B9A,/S19/Optionen,"[{""byte_offset"":0,""absolute_decoded_offset"":2124,""hex"":""2f005300310039002f00""}]",09319B9B,/S19/Opzioni,"[{""byte_offset"":0,""absolute_decoded_offset"":2132,""hex"":""2f005300310039002f00""}]",FB800010,/S19/Opciones,"[{""byte_offset"":0,""absolute_decoded_offset"":2126,""hex"":""2f005300310039002f00""}]",FB800011
+28017c79,0,29300956,/S19/Dance,/S19/Dans,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":2170,""hex"":""2f005300310039002f00""}]",09319B99,09319B9A,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":2152,""hex"":""2f005300310039002f00""}]",09319B9B,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":2158,""hex"":""2f005300310039002f00""}]",FB800010,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":2154,""hex"":""2f005300310039002f00""}]",FB800011
+28017c79,0,C580019E,√ to join,√ katılmak için,√ pour rejoindre,"[{""byte_offset"":0,""absolute_decoded_offset"":2192,""hex"":""1a22""}]",09319B99,09319B9A,√ zum Beitreten,"[{""byte_offset"":0,""absolute_decoded_offset"":2174,""hex"":""1a22""}]",09319B9B,√ per partecipare,"[{""byte_offset"":0,""absolute_decoded_offset"":2180,""hex"":""1a22""}]",FB800010,√ para unirte,"[{""byte_offset"":0,""absolute_decoded_offset"":2176,""hex"":""1a22""}]",FB800011
+28017c79,0,C5800309,Start,Başla,Commencer,[],09319B99,09319B9A,Start,[],09319B9B,Inizia,[],FB800010,Comenzar,[],FB800011
+28017c79,0,C5800419,/S13/Resume,/S13/Devam et,/S13/Reprendre,"[{""byte_offset"":0,""absolute_decoded_offset"":2246,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Weiter,"[{""byte_offset"":0,""absolute_decoded_offset"":2218,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Riprendi,"[{""byte_offset"":0,""absolute_decoded_offset"":2230,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Continuar,"[{""byte_offset"":0,""absolute_decoded_offset"":2222,""hex"":""2f005300310033002f00""}]",FB800011
+28017c79,0,C580047C,/S13/Main menu,/S13/Ana menü,/S13/Menu principal,"[{""byte_offset"":0,""absolute_decoded_offset"":2276,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Hauptmenü,"[{""byte_offset"":0,""absolute_decoded_offset"":2242,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Menu principale,"[{""byte_offset"":0,""absolute_decoded_offset"":2258,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Menú principal,"[{""byte_offset"":0,""absolute_decoded_offset"":2252,""hex"":""2f005300310033002f00""}]",FB800011
+28017c79,0,C5800550,/S13/Retry,/S13/Yeniden dene,/S13/Réessayer,"[{""byte_offset"":0,""absolute_decoded_offset"":2316,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Wiederholen,"[{""byte_offset"":0,""absolute_decoded_offset"":2272,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Riprova,"[{""byte_offset"":0,""absolute_decoded_offset"":2300,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Reintentar,"[{""byte_offset"":0,""absolute_decoded_offset"":2292,""hex"":""2f005300310033002f00""}]",FB800011
+28017c79,0,C5800552,/S13/Song selection,/S13/Şarkı seçimi,/S13/Sélection de chanson,"[{""byte_offset"":0,""absolute_decoded_offset"":2346,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Song-Auswahl,"[{""byte_offset"":0,""absolute_decoded_offset"":2306,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Scelta del brano,"[{""byte_offset"":0,""absolute_decoded_offset"":2326,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Elegir canción,"[{""byte_offset"":0,""absolute_decoded_offset"":2324,""hex"":""2f005300310033002f00""}]",FB800011
+28017c79,0,C58005A0,Pause,Duraklat,Pause,[],09319B99,09319B9A,Pause,[],09319B9B,Pausa,[],FB800010,Pausa,[],FB800011
+28017c79,0,C58005FC,Retry,Yeniden dene,Réessayer,[],09319B99,09319B9A,/S12/Wiederholen,"[{""byte_offset"":0,""absolute_decoded_offset"":2354,""hex"":""2f005300310032002f00""}]",09319B9B,Riprova,[],FB800010,Reintentar,[],FB800011
+28017c79,0,C580061C,Continue,Devam et,Continuer,[],09319B99,09319B9A,/S12/Fortsetzen,"[{""byte_offset"":0,""absolute_decoded_offset"":2388,""hex"":""2f005300310032002f00""}]",09319B9B,Continua,[],FB800010,Continuar,[],FB800011
+28017c79,0,C58006BA,Cancel,İptal,Annuler,[],09319B99,09319B9A,Abbruch,[],09319B9B,Annulla,[],FB800010,Cancelar,[],FB800011
+28017c79,0,C58006BB,Ok,Tamam,Ok,[],09319B99,09319B9A,Ok,[],09319B9B,Ok,[],FB800010,Ok,[],FB800011
+28017c79,0,C58006BC,Retry,Yeniden dene,Réessayer,[],09319B99,09319B9A,Wiederholen,[],09319B9B,Riprova,[],FB800010,Reintentar,[],FB800011
+28017c79,0,C58006BD,Yes,Evet,Oui,[],09319B99,09319B9A,Ja,[],09319B9B,Sì,[],FB800010,Sí,[],FB800011
+28017c79,0,C58006BE,No,Hayır,Non,[],09319B99,09319B9A,Nein,[],09319B9B,No,[],FB800010,No,[],FB800011
+28017c79,0,C5800759,Press √ to continue,Devam etmek için √ basın,Appuyez sur √ pour continuer,"[{""byte_offset"":24,""absolute_decoded_offset"":2532,""hex"":""1a22""}]",09319B99,09319B9A,Drücke √ zum Fortsetzen,"[{""byte_offset"":14,""absolute_decoded_offset"":2496,""hex"":""1a22""}]",09319B9B,Premi √ per continuare,"[{""byte_offset"":12,""absolute_decoded_offset"":2478,""hex"":""1a22""}]",FB800010,Pulsa √ para continuar,"[{""byte_offset"":12,""absolute_decoded_offset"":2488,""hex"":""1a22""}]",FB800011
+28017c79,0,FB800015,Settings,Ayarlar,Paramètres,[],09319B99,09319B9A,Einstellungen,[],09319B9B,Impostazioni,[],FB800010,Configuración,[],FB800011
+28017c79,0,FB800017,Credits,Krediler,Crédits,[],09319B99,09319B9A,Mitwirkende,[],09319B9B,Riconoscimenti,[],FB800010,Créditos,[],FB800011
+28017c79,0,FB80001B,/S10/Lyrics ,/S10/Şarkı sözleri ,/S10/Paroles,"[{""byte_offset"":0,""absolute_decoded_offset"":2604,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Texte,"[{""byte_offset"":0,""absolute_decoded_offset"":2582,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Testi,"[{""byte_offset"":0,""absolute_decoded_offset"":2568,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Letras,"[{""byte_offset"":0,""absolute_decoded_offset"":2568,""hex"":""2f005300310030002f00""}]",FB800011
+28017c79,0,FB80001C,/S10/Pictograms,/S10/Piktogramlar,/S10/Pictogrammes,"[{""byte_offset"":0,""absolute_decoded_offset"":2630,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Piktogramme,"[{""byte_offset"":0,""absolute_decoded_offset"":2604,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Pittogrammi,"[{""byte_offset"":0,""absolute_decoded_offset"":2590,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Pictogramas,"[{""byte_offset"":0,""absolute_decoded_offset"":2592,""hex"":""2f005300310030002f00""}]",FB800011
+28017c79,0,C580101A,"Press
+√
+to JOIN","Katılmak için
+√
+basın","Appuyez
+sur √ pour
+REJOINDRE","[{""byte_offset"":14,""absolute_decoded_offset"":2680,""hex"":""0a00""},{""byte_offset"":24,""absolute_decoded_offset"":2690,""hex"":""1a22""},{""byte_offset"":36,""absolute_decoded_offset"":2702,""hex"":""0a00""}]",09319B99,09319B9A,"Drücke
+√ zum
+BEITRITT","[{""byte_offset"":12,""absolute_decoded_offset"":2650,""hex"":""0a00""},{""byte_offset"":14,""absolute_decoded_offset"":2652,""hex"":""1a22""},{""byte_offset"":24,""absolute_decoded_offset"":2662,""hex"":""0a00""}]",09319B9B,"Premi
+√
+per PARTECIPARE","[{""byte_offset"":10,""absolute_decoded_offset"":2634,""hex"":""0a00""},{""byte_offset"":12,""absolute_decoded_offset"":2636,""hex"":""1a22""},{""byte_offset"":14,""absolute_decoded_offset"":2638,""hex"":""0a00""}]",FB800010,"Pulsa
+√ para
+UNIRTE","[{""byte_offset"":10,""absolute_decoded_offset"":2636,""hex"":""0a00""},{""byte_offset"":12,""absolute_decoded_offset"":2638,""hex"":""1a22""},{""byte_offset"":24,""absolute_decoded_offset"":2650,""hex"":""0a00""}]",FB800011
+28017c79,0,C58011EB,Quit,Çık,Quitter,[],09319B99,09319B9A,Verlassen,[],09319B9B,Esci,[],FB800010,Salir,[],FB800011
+28017c79,0,C580144E,1,1,1,[],09319B99,09319B9A,1,[],09319B9B,1,[],FB800010,1,[],FB800011
+28017c79,0,C580144F,st,.,er,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c79,0,C5801450,2,2,2,[],09319B99,09319B9A,2,[],09319B9B,2,[],FB800010,2,[],FB800011
+28017c79,0,C5801451,nd,.,ème,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c79,0,C5801452,3,3,3,[],09319B99,09319B9A,3,[],09319B9B,3,[],FB800010,3,[],FB800011
+28017c79,0,C5801453,rd,.,ème,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c79,0,C5801454,4,4,4,[],09319B99,09319B9A,4,[],09319B9B,4,[],FB800010,4,[],FB800011
+28017c79,0,C5801455,th,.,ème,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c79,0,FB8000A0,Score,Puan,Score,[],09319B99,09319B9A,Punkte,[],09319B9B,Punteggio,[],FB800010,Puntos,[],FB800011
+28017c79,0,C58018F1,Press π to quit,Çıkmak için π basın,Appuyez sur π pour quitter,"[{""byte_offset"":24,""absolute_decoded_offset"":2822,""hex"":""c003""}]",09319B99,09319B9A,Drücke π zum Verlassen,"[{""byte_offset"":14,""absolute_decoded_offset"":2762,""hex"":""c003""}]",09319B9B,Premi π per uscire,"[{""byte_offset"":12,""absolute_decoded_offset"":2738,""hex"":""c003""}]",FB800010,Pulsa π para salir,"[{""byte_offset"":12,""absolute_decoded_offset"":2736,""hex"":""c003""}]",FB800011
+28017c79,0,FB800686,/Fw0.7//l2/Hold the Wii Remote firmly in your /C00FF00/right /CFFFFFF/hand as shown on screen.,/Fw0.7//l2/Wii Remote'u ekranda gösterildiği gibi /C00FF00/sağ /CFFFFFF/elinizde sıkıca tutun.,/Fw0.65//l2/Tenez fermement la télécommande Wii dans votre main /C00FF00/droite /CFFFFFF/comme indiqué sur l'image.,"[{""byte_offset"":0,""absolute_decoded_offset"":2852,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":2868,""hex"":""2f006c0032002f00""},{""byte_offset"":128,""absolute_decoded_offset"":2980,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":160,""absolute_decoded_offset"":3012,""hex"":""2f0043004600460046004600460046002f00""}]",09319B99,09319B9A,"/Fw0.65//l2/Halte die Wii-Fernbedienung, wie auf dem Bildschirm gezeigt, fest in der /C00FF00/rechten /CFFFFFF/Hand.","[{""byte_offset"":0,""absolute_decoded_offset"":2794,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":2810,""hex"":""2f006c0032002f00""},{""byte_offset"":170,""absolute_decoded_offset"":2964,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":204,""absolute_decoded_offset"":2998,""hex"":""2f0043004600460046004600460046002f00""}]",09319B9B,/Fw0.65//l2/Impugna il telecomando Wii con la mano /C00FF00/destra /CFFFFFF/come mostrato sullo schermo.,"[{""byte_offset"":0,""absolute_decoded_offset"":2764,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":2780,""hex"":""2f006c0032002f00""},{""byte_offset"":102,""absolute_decoded_offset"":2866,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":134,""absolute_decoded_offset"":2898,""hex"":""2f0043004600460046004600460046002f00""}]",FB800010,/Fw0.65//l2/Sujeta el mando de Wii con firmeza en tu mano /C00FF00/derecha/CFFFFFF/como se indica en la imagen.,"[{""byte_offset"":0,""absolute_decoded_offset"":2762,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":2778,""hex"":""2f006c0032002f00""},{""byte_offset"":116,""absolute_decoded_offset"":2878,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":148,""absolute_decoded_offset"":2910,""hex"":""2f0043004600460046004600460046002f00""}]",FB800011
+28017c79,0,C5801BCF,Quit,Çık,Abandonner,[],09319B99,09319B9A,Verlassen,[],09319B9B,Esci,[],FB800010,Salir,[],FB800011
+28017c79,0,FB800690,"Follow the dancer on screen
+as if it were your reflection 
+in a mirror.","Ekrandaki dansçıyı
+aynada yansımanızmış gibi 
+takip edin.","Suivez le danseur à l'écran
+comme si c'était votre reflet
+dans un miroir.","[{""byte_offset"":54,""absolute_decoded_offset"":3160,""hex"":""0a00""},{""byte_offset"":114,""absolute_decoded_offset"":3220,""hex"":""0a00""}]",09319B99,09319B9A,"Folge den Bewegungen
+des Tänzers, als ob er dein 
+Spiegelbild wäre.","[{""byte_offset"":40,""absolute_decoded_offset"":3088,""hex"":""0a00""},{""byte_offset"":98,""absolute_decoded_offset"":3146,""hex"":""0a00""}]",09319B9B,"Segui il ballerino sullo
+schermo come se fosse
+il tuo riflesso nello specchio.","[{""byte_offset"":48,""absolute_decoded_offset"":3032,""hex"":""0a00""},{""byte_offset"":92,""absolute_decoded_offset"":3076,""hex"":""0a00""}]",FB800010,"Imita los movimientos
+del bailarín como si fuera
+tu reflejo en un espejo.","[{""byte_offset"":42,""absolute_decoded_offset"":3040,""hex"":""0a00""},{""byte_offset"":96,""absolute_decoded_offset"":3094,""hex"":""0a00""}]",FB800011
+28017c79,0,C58020C1,Good job!,Aferin!,Bravo !,[],09319B99,09319B9A,Gut gemacht!,[],09319B9B,Bel lavoro!,[],FB800010,¡Muy bien!,[],FB800011
+28017c79,0,C58020C2,Good job!,Aferin!,Bravo !,[],09319B99,09319B9A,Gut gemacht!,[],09319B9B,Bel lavoro!,[],FB800010,¡Muy bien!,[],FB800011
+28017c79,0,C5802126,Contest winners,Yarışma kazananları,Gagnants du concours,[],09319B99,09319B9A,Sieger des Wettbewerbs,[],09319B9B,Vincitori del concorso,[],FB800010,Ganadores del concurso,[],FB800011
+28017c79,0,C580263A,Done,Bitti,Ok,[],09319B99,09319B9A,Fertig,[],09319B9B,Fine,[],FB800010,Ok,[],FB800011
+28017c79,0,FB8008D6,"Your current progress will be lost.
+Are you sure you want to quit?","Mevcut ilerlemeniz kaybolacak.
+Çıkmak istediğinizden emin misiniz?","Toute progression sera perdue.
+Êtes-vous sûr(e) de vouloir quitter ?","[{""byte_offset"":60,""absolute_decoded_offset"":3394,""hex"":""0a00""}]",09319B99,09319B9A,"Dein aktueller Fortschritt geht verloren.
+Möchtest du wirklich aufhören?","[{""byte_offset"":82,""absolute_decoded_offset"":3378,""hex"":""0a00""}]",09319B9B,"I tuoi attuali progressi saranno perduti.
+Sei sicuro di voler uscire?","[{""byte_offset"":82,""absolute_decoded_offset"":3328,""hex"":""0a00""}]",FB800010,"Perderás lo que has avanzado.
+¿Seguro que quieres salir?","[{""byte_offset"":58,""absolute_decoded_offset"":3300,""hex"":""0a00""}]",FB800011
+28017c79,0,11004FCF,/S19/Dance School,/S19/Dans Okulu,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":3472,""hex"":""2f005300310039002f00""}]",09319B99,09319B9A,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":3442,""hex"":""2f005300310039002f00""}]",09319B9B,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":3386,""hex"":""2f005300310039002f00""}]",FB800010,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":3356,""hex"":""2f005300310039002f00""}]",FB800011
+28017c79,0,0CE020B5,Exclusive code,Özel kod,Code exclusif,[],09319B99,09319B9A,Exklusiver Code,[],09319B9B,Codice esclusivo,[],FB800010,Código exclusivo,[],FB800011
+28017c79,0,0CE020B6,New Exclusive track unlocked,Yeni özel parça açıldı,Nouvelle chanson exclusive débloquée,[],09319B99,09319B9A,Neuer exklusiver Track freigeschaltet,[],09319B9B,Nuovo brano esclusivo sbloccato,[],FB800010,Nuevo tema exclusivo desbloqueado,[],FB800011
+28017c79,0,0CE020B7,"Click to play directely
+","Doğrudan oynamak için tıklayın
+",Cliquez pour jouer directement,[],09319B99,09319B9A,"drücken, um sofort zu spielen",[],09319B9B,Fai clic per giocare direttamente,[],FB800010,Haz clic para jugar directamente,[],FB800011
+28017c79,0,0CE020B8,"Wrong code.
+Retype the code carefully.","Yanlış kod.
+Kodu dikkatlice yeniden yazın.","Code erroné.
+Veuillez vérifier le code entré.","[{""byte_offset"":24,""absolute_decoded_offset"":3696,""hex"":""0a00""}]",09319B99,09319B9A,"Falscher Code.
+Gib den Code noch einmal sorgfältig ein.","[{""byte_offset"":28,""absolute_decoded_offset"":3674,""hex"":""0a00""}]",09319B9B,"Codice errato.
+Inserisci di nuovo il codice con attenzione.","[{""byte_offset"":28,""absolute_decoded_offset"":3616,""hex"":""0a00""}]",FB800010,"Código incorrecto.
+Pon atención y vuelve a introducirlo.","[{""byte_offset"":36,""absolute_decoded_offset"":3596,""hex"":""0a00""}]",FB800011
+28017c79,0,0CE020B9,Coverflow,Coverflow,Coverflow,[],09319B99,09319B9A,Coverflow,[],09319B9B,Coverflow,[],FB800010,Selector,[],FB800011
+28017c79,0,1FD00EBB,Earn,Kazan,Obtenez,[],09319B99,09319B9A,Zum Freischalten benötigst du,[],09319B9B,Ottieni almeno,[],FB800010,Consigue,[],FB800011
+28017c79,0,1FD00EBC,≈ to unlock,≈ açmak için,≈ pour débloquer,"[{""byte_offset"":0,""absolute_decoded_offset"":3800,""hex"":""4822""}]",09319B99,09319B9A,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":3838,""hex"":""4822""}]",09319B9B,≈ per sbloccarlo.,"[{""byte_offset"":0,""absolute_decoded_offset"":3758,""hex"":""4822""}]",FB800010,≈ para desbloquear,"[{""byte_offset"":0,""absolute_decoded_offset"":3710,""hex"":""4822""}]",FB800011
+28017c79,0,1FD00EBD,Score ,Puan ,Obtenez,[],09319B99,09319B9A,Zum Freischalten benötigst du,[],09319B9B,Ottieni almeno,[],FB800010,Consigue,[],FB800011
+28017c79,0,1FD00EBE,≈ on every song to unlock,≈ her şarkıda açmak için,≈ sur chaque chanson pour débloquer,"[{""byte_offset"":0,""absolute_decoded_offset"":3850,""hex"":""4822""}]",09319B99,09319B9A,≈ bei jedem Song,"[{""byte_offset"":0,""absolute_decoded_offset"":3902,""hex"":""4822""}]",09319B9B,≈ in ogni brano per sbloccarlo,"[{""byte_offset"":0,""absolute_decoded_offset"":3824,""hex"":""4822""}]",FB800010,≈ en cada canción para desbloquear,"[{""byte_offset"":0,""absolute_decoded_offset"":3766,""hex"":""4822""}]",FB800011
+28017c79,0,1FD00EBF,Next bonus unlocks in,Sonraki bonusun açılmasına,Prochaine vidéo dans,[],09319B99,09319B9A,Nächste Bonusfreischaltung in,[],09319B9B,Prossimo bonus sbloccato fra,[],FB800010,Siguiente vídeo desbloqueable con,[],FB800011
+28017c79,0,1FD00EC0,≈,≈,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":3964,""hex"":""4822""}]",09319B99,09319B9A,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":3996,""hex"":""4822""}]",09319B9B,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":3944,""hex"":""4822""}]",FB800010,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":3904,""hex"":""4822""}]",FB800011
+28017c79,0,0CE021E8,Best score!,En iyi puan!,Meilleur score !,[],09319B99,09319B9A,Bestergebnis!,[],09319B9B,Miglior punteggio!,[],FB800010,¡Mejor puntuación!,[],FB800011
+28017c79,0,0CE021E9,Enter the name of,Adını girin:,Saisissez le nom de,[],09319B99,09319B9A,"Wie heißt du,",[],09319B9B,Inserisci il nome di,[],FB800010,Pon el nombre de,[],FB800011
+28017c79,0,0CE021EA,pts,puan,pts,[],09319B99,09319B9A,Punkte,[],09319B9B,pti,[],FB800010,ptos,[],FB800011
+28017c79,0,0CE021EB,Training video unlocked!,Eğitim videosu açıldı!,vidéo bonus débloquée !,[],09319B99,09319B9A,Trainingsvideo freigeschaltet!,[],09319B9B,Filmato di allenamento sbloccato!,[],FB800010,vídeo de entrenamiento desbloqueado,[],FB800011
+28017c79,0,0CE0221B,Training videos unlocked!,Eğitim videoları açıldı!,vidéos bonus débloquées !,[],09319B99,09319B9A,Trainingsvideos freigeschaltet!,[],09319B9B,Sbloccati filmati di allenamento!,[],FB800010,vídeos de entrenamiento desbloqueados,[],FB800011
+28017c79,0,0CE0221C,Congratulations!,Tebrikler!,Félicitations !,[],09319B99,09319B9A,Glückwunsch!,[],09319B9B,Congratulazioni!,[],FB800010,¡Enhorabuena!,[],FB800011
+28017c79,0,1FD00FB9,High Scores,Yüksek Puanlar,Meilleurs scores,[],09319B99,09319B9A,Bestergebnisse,[],09319B9B,Record,[],FB800010,Récords,[],FB800011
+28017c79,0,0CE02224,Skip,Atla,Passer,[],09319B99,09319B9A,Überspringen,[],09319B9B,Salta,[],FB800010,Saltar,[],FB800011
+28017c79,0,0CE02237,/S10/Videos in Mirror mode,/S10/Ayna modunda videolar,/S10/Vidéos en mode miroir,"[{""byte_offset"":0,""absolute_decoded_offset"":4230,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Videos spiegelverkehrt,"[{""byte_offset"":0,""absolute_decoded_offset"":4278,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Filmati riflessi,"[{""byte_offset"":0,""absolute_decoded_offset"":4232,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Vídeos en modo espejo,"[{""byte_offset"":0,""absolute_decoded_offset"":4196,""hex"":""2f005300310030002f00""}]",FB800011
+28017c79,0,0CE02238,"/S10/""How To"" Screen","/S10/""Nasıl Yapılır"" Ekranı",/S10/Écran d'aide,"[{""byte_offset"":0,""absolute_decoded_offset"":4284,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Hilfe-Bildschirm,"[{""byte_offset"":0,""absolute_decoded_offset"":4334,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Schermata di guida,"[{""byte_offset"":0,""absolute_decoded_offset"":4276,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Ayuda,"[{""byte_offset"":0,""absolute_decoded_offset"":4250,""hex"":""2f005300310030002f00""}]",FB800011
+28017c79,0,1FD0157F,Play all songs to unlock,Açmak için tüm şarkıları çalın,Jouez toutes les chansons,[],09319B99,09319B9A,Alle Songs spielen,[],09319B9B,Gioca tutti i brani,[],FB800010,Todas las canciones,[],FB800011
+28017c79,0,1FD01580,Score 5 ≈ on any song to unlock,Açmak için herhangi bir şarkıda 5 ≈ puan kazanın,Obtenez 5 ≈ sur n'importe quelle chanson,"[{""byte_offset"":20,""absolute_decoded_offset"":4392,""hex"":""4822""}]",09319B99,09319B9A,Hole 5 ≈ bei einem beliebigen Song,"[{""byte_offset"":14,""absolute_decoded_offset"":4430,""hex"":""4822""}]",09319B9B,Ottieni 5 ≈ in ogni brano,"[{""byte_offset"":20,""absolute_decoded_offset"":4384,""hex"":""4822""}]",FB800010,Consigue 5 ≈ en cualquier canción,"[{""byte_offset"":22,""absolute_decoded_offset"":4334,""hex"":""4822""}]",FB800011
+28017c79,0,0CE02DB5,,,,[],09319B99,09319B9A,?,[],09319B9B,,[],FB800010,,[],FB800011
+28017c79,0,64D0AD4D,Pause,Duraklat,Pause,[],09319B99,09319B9A,Pause,[],09319B9B,Pausa,[],FB800010,Pausa,[],FB800011
+28017c79,0,64D0ADC6,Play,Oynat,Voir,[],09319B99,09319B9A,Weiter,[],09319B9B,Continua,[],FB800010,Ver,[],FB800011
+28017c79,0,64D0ADC7,Play again,Tekrar oynat,Revoir,[],09319B99,09319B9A,Wiederholen,[],09319B9B,Rivedi,[],FB800010,"Ver de nuevo
+","[{""byte_offset"":24,""absolute_decoded_offset"":4426,""hex"":""0a00""}]",FB800011
+28017c79,0,0CE03531,Special Edition,Özel Sürüm,Special Edition,[],09319B99,09319B9A,Special Edition,[],09319B9B,Special Edition,[],FB800010,Special Edition,[],FB800011
+28017c7e,1,09319BA3,Back,Geri,Retour,[],09319B99,09319B9A,Zurück,[],09319B9B,Indietro,[],FB800010,Atrás,[],FB800011
+28017c7e,1,11004FCD,Press,Basın,Appuyez sur,[],09319B99,09319B9A,Drücke,[],09319B9B,Premi,[],FB800010,Pulsa,[],FB800011
+28017c7e,1,11004FCE,to start,başlamak için,pour commencer,[],09319B99,09319B9A,zum START,[],09319B9B,per iniziare,[],FB800010,para empezar,[],FB800011
+28017c7e,1,293006BB,/S19/Options,/S19/Seçenekler,/S19/Options,"[{""byte_offset"":0,""absolute_decoded_offset"":48198,""hex"":""2f005300310039002f00""}]",09319B99,09319B9A,/S19/Optionen,"[{""byte_offset"":0,""absolute_decoded_offset"":47784,""hex"":""2f005300310039002f00""}]",09319B9B,/S19/Opzioni,"[{""byte_offset"":0,""absolute_decoded_offset"":47630,""hex"":""2f005300310039002f00""}]",FB800010,/S19/Opciones,"[{""byte_offset"":0,""absolute_decoded_offset"":47798,""hex"":""2f005300310039002f00""}]",FB800011
+28017c7e,1,29300956,/S19/Dance,/S19/Dans,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":48224,""hex"":""2f005300310039002f00""}]",09319B99,09319B9A,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":47812,""hex"":""2f005300310039002f00""}]",09319B9B,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":47656,""hex"":""2f005300310039002f00""}]",FB800010,/S19/Dance,"[{""byte_offset"":0,""absolute_decoded_offset"":47826,""hex"":""2f005300310039002f00""}]",FB800011
+28017c7e,1,C580019E,√ to join,√ katılmak için,√ pour rejoindre,"[{""byte_offset"":0,""absolute_decoded_offset"":48246,""hex"":""1a22""}]",09319B99,09319B9A,√ zum Beitreten,"[{""byte_offset"":0,""absolute_decoded_offset"":47834,""hex"":""1a22""}]",09319B9B,√ per partecipare,"[{""byte_offset"":0,""absolute_decoded_offset"":47678,""hex"":""1a22""}]",FB800010,√ para unirte,"[{""byte_offset"":0,""absolute_decoded_offset"":47848,""hex"":""1a22""}]",FB800011
+28017c7e,1,C5800309,Start,Başla,Commencer,[],09319B99,09319B9A,Start,[],09319B9B,Inizia,[],FB800010,Comenzar,[],FB800011
+28017c7e,1,C5800419,/S13/Resume,/S13/Devam et,/S13/Reprendre,"[{""byte_offset"":0,""absolute_decoded_offset"":48300,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Weiter,"[{""byte_offset"":0,""absolute_decoded_offset"":47878,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Riprendi,"[{""byte_offset"":0,""absolute_decoded_offset"":47728,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Continuar,"[{""byte_offset"":0,""absolute_decoded_offset"":47894,""hex"":""2f005300310033002f00""}]",FB800011
+28017c7e,1,C580047C,/S13/Main menu,/S13/Ana menü,/S13/Menu principal,"[{""byte_offset"":0,""absolute_decoded_offset"":48330,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Hauptmenü,"[{""byte_offset"":0,""absolute_decoded_offset"":47902,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Menu principale,"[{""byte_offset"":0,""absolute_decoded_offset"":47756,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Menú principal,"[{""byte_offset"":0,""absolute_decoded_offset"":47924,""hex"":""2f005300310033002f00""}]",FB800011
+28017c7e,1,C5800550,/S13/Retry,/S13/Yeniden dene,/S13/Réessayer,"[{""byte_offset"":0,""absolute_decoded_offset"":48370,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Wiederholen,"[{""byte_offset"":0,""absolute_decoded_offset"":47932,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Riprova,"[{""byte_offset"":0,""absolute_decoded_offset"":47798,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Reintentar,"[{""byte_offset"":0,""absolute_decoded_offset"":47964,""hex"":""2f005300310033002f00""}]",FB800011
+28017c7e,1,C5800552,/S13/Song selection,/S13/Şarkı seçimi,/S13/Sélection de chanson,"[{""byte_offset"":0,""absolute_decoded_offset"":48400,""hex"":""2f005300310033002f00""}]",09319B99,09319B9A,/S13/Song-Auswahl,"[{""byte_offset"":0,""absolute_decoded_offset"":47966,""hex"":""2f005300310033002f00""}]",09319B9B,/S13/Scelta del brano,"[{""byte_offset"":0,""absolute_decoded_offset"":47824,""hex"":""2f005300310033002f00""}]",FB800010,/S13/Elegir canción,"[{""byte_offset"":0,""absolute_decoded_offset"":47996,""hex"":""2f005300310033002f00""}]",FB800011
+28017c7e,1,C58005A0,Pause,Duraklat,Pause,[],09319B99,09319B9A,Pause,[],09319B9B,Pausa,[],FB800010,Pausa,[],FB800011
+28017c7e,1,C58005FC,Retry,Yeniden dene,Réessayer,[],09319B99,09319B9A,/S12/Wiederholen,"[{""byte_offset"":0,""absolute_decoded_offset"":48014,""hex"":""2f005300310032002f00""}]",09319B9B,Riprova,[],FB800010,Reintentar,[],FB800011
+28017c7e,1,C580061C,Continue,Devam et,Continuer,[],09319B99,09319B9A,/S12/Fortsetzen,"[{""byte_offset"":0,""absolute_decoded_offset"":48048,""hex"":""2f005300310032002f00""}]",09319B9B,Continua,[],FB800010,Continuar,[],FB800011
+28017c7e,1,C58006BA,Cancel,İptal,Annuler,[],09319B99,09319B9A,Abbruch,[],09319B9B,Annulla,[],FB800010,Cancelar,[],FB800011
+28017c7e,1,C58006BB,Ok,Tamam,Ok,[],09319B99,09319B9A,Ok,[],09319B9B,Ok,[],FB800010,Ok,[],FB800011
+28017c7e,1,C58006BC,Retry,Yeniden dene,Réessayer,[],09319B99,09319B9A,Wiederholen,[],09319B9B,Riprova,[],FB800010,Reintentar,[],FB800011
+28017c7e,1,C58006BD,Yes,Evet,Oui,[],09319B99,09319B9A,Ja,[],09319B9B,Sì,[],FB800010,Sí,[],FB800011
+28017c7e,1,C58006BE,No,Hayır,Non,[],09319B99,09319B9A,Nein,[],09319B9B,No,[],FB800010,No,[],FB800011
+28017c7e,1,C5800759,Press √ to continue,Devam etmek için √ basın,Appuyez sur √ pour continuer,"[{""byte_offset"":24,""absolute_decoded_offset"":48586,""hex"":""1a22""}]",09319B99,09319B9A,Drücke √ zum Fortsetzen,"[{""byte_offset"":14,""absolute_decoded_offset"":48156,""hex"":""1a22""}]",09319B9B,Premi √ per continuare,"[{""byte_offset"":12,""absolute_decoded_offset"":47976,""hex"":""1a22""}]",FB800010,Pulsa √ para continuar,"[{""byte_offset"":12,""absolute_decoded_offset"":48160,""hex"":""1a22""}]",FB800011
+28017c7e,1,FB800015,Settings,Ayarlar,Paramètres,[],09319B99,09319B9A,Einstellungen,[],09319B9B,Impostazioni,[],FB800010,Configuración,[],FB800011
+28017c7e,1,FB800017,Credits,Krediler,Crédits,[],09319B99,09319B9A,Mitwirkende,[],09319B9B,Riconoscimenti,[],FB800010,Créditos,[],FB800011
+28017c7e,1,FB80001B,/S10/Lyrics ,/S10/Şarkı sözleri ,/S10/Paroles,"[{""byte_offset"":0,""absolute_decoded_offset"":48658,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Texte,"[{""byte_offset"":0,""absolute_decoded_offset"":48242,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Testi,"[{""byte_offset"":0,""absolute_decoded_offset"":48066,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Letras,"[{""byte_offset"":0,""absolute_decoded_offset"":48240,""hex"":""2f005300310030002f00""}]",FB800011
+28017c7e,1,FB80001C,/S10/Pictograms,/S10/Piktogramlar,/S10/Pictogrammes,"[{""byte_offset"":0,""absolute_decoded_offset"":48684,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Piktogramme,"[{""byte_offset"":0,""absolute_decoded_offset"":48264,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Pittogrammi,"[{""byte_offset"":0,""absolute_decoded_offset"":48088,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Pictogramas,"[{""byte_offset"":0,""absolute_decoded_offset"":48264,""hex"":""2f005300310030002f00""}]",FB800011
+28017c7e,1,C580101A,"Press
+√
+to JOIN","Katılmak için
+√
+basın","Appuyez
+sur √ pour
+REJOINDRE","[{""byte_offset"":14,""absolute_decoded_offset"":48734,""hex"":""0a00""},{""byte_offset"":24,""absolute_decoded_offset"":48744,""hex"":""1a22""},{""byte_offset"":36,""absolute_decoded_offset"":48756,""hex"":""0a00""}]",09319B99,09319B9A,"Drücke
+√ zum
+BEITRITT","[{""byte_offset"":12,""absolute_decoded_offset"":48310,""hex"":""0a00""},{""byte_offset"":14,""absolute_decoded_offset"":48312,""hex"":""1a22""},{""byte_offset"":24,""absolute_decoded_offset"":48322,""hex"":""0a00""}]",09319B9B,"Premi
+√
+per PARTECIPARE","[{""byte_offset"":10,""absolute_decoded_offset"":48132,""hex"":""0a00""},{""byte_offset"":12,""absolute_decoded_offset"":48134,""hex"":""1a22""},{""byte_offset"":14,""absolute_decoded_offset"":48136,""hex"":""0a00""}]",FB800010,"Pulsa
+√ para
+UNIRTE","[{""byte_offset"":10,""absolute_decoded_offset"":48308,""hex"":""0a00""},{""byte_offset"":12,""absolute_decoded_offset"":48310,""hex"":""1a22""},{""byte_offset"":24,""absolute_decoded_offset"":48322,""hex"":""0a00""}]",FB800011
+28017c7e,1,C58011EB,Quit,Çık,Quitter,[],09319B99,09319B9A,Verlassen,[],09319B9B,Esci,[],FB800010,Salir,[],FB800011
+28017c7e,1,C580144E,1,1,1,[],09319B99,09319B9A,1,[],09319B9B,1,[],FB800010,1,[],FB800011
+28017c7e,1,C580144F,st,.,er,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c7e,1,C5801450,2,2,2,[],09319B99,09319B9A,2,[],09319B9B,2,[],FB800010,2,[],FB800011
+28017c7e,1,C5801451,nd,.,ème,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c7e,1,C5801452,3,3,3,[],09319B99,09319B9A,3,[],09319B9B,3,[],FB800010,3,[],FB800011
+28017c7e,1,C5801453,rd,.,ème,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c7e,1,C5801454,4,4,4,[],09319B99,09319B9A,4,[],09319B9B,4,[],FB800010,4,[],FB800011
+28017c7e,1,C5801455,th,.,ème,[],09319B99,09319B9A,.,[],09319B9B,,[],FB800010, ,[],FB800011
+28017c7e,1,FB8000A0,Score,Puan,Score,[],09319B99,09319B9A,Punkte,[],09319B9B,Punteggio,[],FB800010,Puntos,[],FB800011
+28017c7e,1,C58018F1,Press π to quit,Çıkmak için π basın,Appuyez sur π pour quitter,"[{""byte_offset"":24,""absolute_decoded_offset"":48876,""hex"":""c003""}]",09319B99,09319B9A,Drücke π zum Verlassen,"[{""byte_offset"":14,""absolute_decoded_offset"":48422,""hex"":""c003""}]",09319B9B,Premi π per uscire,"[{""byte_offset"":12,""absolute_decoded_offset"":48236,""hex"":""c003""}]",FB800010,Pulsa π para salir,"[{""byte_offset"":12,""absolute_decoded_offset"":48408,""hex"":""c003""}]",FB800011
+28017c7e,1,FB800686,/Fw0.7//l2/Hold the Wii Remote firmly in your /C00FF00/right /CFFFFFF/hand as shown on screen.,/Fw0.7//l2/Wii Remote'u ekranda gösterildiği gibi /C00FF00/sağ /CFFFFFF/elinizde sıkıca tutun.,/Fw0.65//l2/Tenez fermement la télécommande Wii dans votre main /C00FF00/droite /CFFFFFF/comme indiqué sur l'image.,"[{""byte_offset"":0,""absolute_decoded_offset"":48906,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":48922,""hex"":""2f006c0032002f00""},{""byte_offset"":128,""absolute_decoded_offset"":49034,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":160,""absolute_decoded_offset"":49066,""hex"":""2f0043004600460046004600460046002f00""}]",09319B99,09319B9A,"/Fw0.65//l2/Halte die Wii-Fernbedienung, wie auf dem Bildschirm gezeigt, fest in der /C00FF00/rechten /CFFFFFF/Hand.","[{""byte_offset"":0,""absolute_decoded_offset"":48454,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":48470,""hex"":""2f006c0032002f00""},{""byte_offset"":170,""absolute_decoded_offset"":48624,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":204,""absolute_decoded_offset"":48658,""hex"":""2f0043004600460046004600460046002f00""}]",09319B9B,/Fw0.65//l2/Impugna il telecomando Wii con la mano /C00FF00/destra /CFFFFFF/come mostrato sullo schermo.,"[{""byte_offset"":0,""absolute_decoded_offset"":48262,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":48278,""hex"":""2f006c0032002f00""},{""byte_offset"":102,""absolute_decoded_offset"":48364,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":134,""absolute_decoded_offset"":48396,""hex"":""2f0043004600460046004600460046002f00""}]",FB800010,/Fw0.65//l2/Sujeta el mando de Wii con firmeza en tu mano /C00FF00/derecha/CFFFFFF/como se indica en la imagen.,"[{""byte_offset"":0,""absolute_decoded_offset"":48434,""hex"":""2f004600770030002e00360035002f00""},{""byte_offset"":16,""absolute_decoded_offset"":48450,""hex"":""2f006c0032002f00""},{""byte_offset"":116,""absolute_decoded_offset"":48550,""hex"":""2f0043003000300046004600300030002f00""},{""byte_offset"":148,""absolute_decoded_offset"":48582,""hex"":""2f0043004600460046004600460046002f00""}]",FB800011
+28017c7e,1,C5801BCF,Quit,Çık,Abandonner,[],09319B99,09319B9A,Verlassen,[],09319B9B,Esci,[],FB800010,Salir,[],FB800011
+28017c7e,1,FB800690,"Follow the dancer on screen
+as if it were your reflection 
+in a mirror.","Ekrandaki dansçıyı
+aynada yansımanızmış gibi 
+takip edin.","Suivez le danseur à l'écran
+comme si c'était votre reflet
+dans un miroir.","[{""byte_offset"":54,""absolute_decoded_offset"":49214,""hex"":""0a00""},{""byte_offset"":114,""absolute_decoded_offset"":49274,""hex"":""0a00""}]",09319B99,09319B9A,"Folge den Bewegungen
+des Tänzers, als ob er dein 
+Spiegelbild wäre.","[{""byte_offset"":40,""absolute_decoded_offset"":48748,""hex"":""0a00""},{""byte_offset"":98,""absolute_decoded_offset"":48806,""hex"":""0a00""}]",09319B9B,"Segui il ballerino sullo
+schermo come se fosse
+il tuo riflesso nello specchio.","[{""byte_offset"":48,""absolute_decoded_offset"":48530,""hex"":""0a00""},{""byte_offset"":92,""absolute_decoded_offset"":48574,""hex"":""0a00""}]",FB800010,"Imita los movimientos
+del bailarín como si fuera
+tu reflejo en un espejo.","[{""byte_offset"":42,""absolute_decoded_offset"":48712,""hex"":""0a00""},{""byte_offset"":96,""absolute_decoded_offset"":48766,""hex"":""0a00""}]",FB800011
+28017c7e,1,C58020C1,Good job!,Aferin!,Bravo !,[],09319B99,09319B9A,Gut gemacht!,[],09319B9B,Bel lavoro!,[],FB800010,¡Muy bien!,[],FB800011
+28017c7e,1,C58020C2,Good job!,Aferin!,Bravo !,[],09319B99,09319B9A,Gut gemacht!,[],09319B9B,Bel lavoro!,[],FB800010,¡Muy bien!,[],FB800011
+28017c7e,1,C5802126,Contest winners,Yarışma kazananları,Gagnants du concours,[],09319B99,09319B9A,Sieger des Wettbewerbs,[],09319B9B,Vincitori del concorso,[],FB800010,Ganadores del concurso,[],FB800011
+28017c7e,1,C580263A,Done,Bitti,Ok,[],09319B99,09319B9A,Fertig,[],09319B9B,Fine,[],FB800010,Ok,[],FB800011
+28017c7e,1,FB8008D6,"Your current progress will be lost.
+Are you sure you want to quit?","Mevcut ilerlemeniz kaybolacak.
+Çıkmak istediğinizden emin misiniz?","Toute progression sera perdue.
+Êtes-vous sûr(e) de vouloir quitter ?","[{""byte_offset"":60,""absolute_decoded_offset"":49448,""hex"":""0a00""}]",09319B99,09319B9A,"Dein aktueller Fortschritt geht verloren.
+Möchtest du wirklich aufhören?","[{""byte_offset"":82,""absolute_decoded_offset"":49038,""hex"":""0a00""}]",09319B9B,"I tuoi attuali progressi saranno perduti.
+Sei sicuro di voler uscire?","[{""byte_offset"":82,""absolute_decoded_offset"":48826,""hex"":""0a00""}]",FB800010,"Perderás lo que has avanzado.
+¿Seguro que quieres salir?","[{""byte_offset"":58,""absolute_decoded_offset"":48972,""hex"":""0a00""}]",FB800011
+28017c7e,1,11004FCF,/S19/Dance School,/S19/Dans Okulu,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":49526,""hex"":""2f005300310039002f00""}]",09319B99,09319B9A,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":49102,""hex"":""2f005300310039002f00""}]",09319B9B,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":48884,""hex"":""2f005300310039002f00""}]",FB800010,/S19/Dance School,"[{""byte_offset"":0,""absolute_decoded_offset"":49028,""hex"":""2f005300310039002f00""}]",FB800011
+28017c7e,1,0CE020B5,Exclusive code,Özel kod,Code exclusif,[],09319B99,09319B9A,Exklusiver Code,[],09319B9B,Codice esclusivo,[],FB800010,Código exclusivo,[],FB800011
+28017c7e,1,0CE020B6,New Exclusive track unlocked,Yeni özel parça açıldı,Nouvelle chanson exclusive débloquée,[],09319B99,09319B9A,Neuer exklusiver Track freigeschaltet,[],09319B9B,Nuovo brano esclusivo sbloccato,[],FB800010,Nuevo tema exclusivo desbloqueado,[],FB800011
+28017c7e,1,0CE020B7,"Click to play directely
+","Doğrudan oynamak için tıklayın
+",Cliquez pour jouer directement,[],09319B99,09319B9A,"drücken, um sofort zu spielen",[],09319B9B,Fai clic per giocare direttamente,[],FB800010,Haz clic para jugar directamente,[],FB800011
+28017c7e,1,0CE020B8,"Wrong code.
+Retype the code carefully.","Yanlış kod.
+Kodu dikkatlice yeniden yazın.","Code erroné.
+Veuillez vérifier le code entré.","[{""byte_offset"":24,""absolute_decoded_offset"":49750,""hex"":""0a00""}]",09319B99,09319B9A,"Falscher Code.
+Gib den Code noch einmal sorgfältig ein.","[{""byte_offset"":28,""absolute_decoded_offset"":49334,""hex"":""0a00""}]",09319B9B,"Codice errato.
+Inserisci di nuovo il codice con attenzione.","[{""byte_offset"":28,""absolute_decoded_offset"":49114,""hex"":""0a00""}]",FB800010,"Código incorrecto.
+Pon atención y vuelve a introducirlo.","[{""byte_offset"":36,""absolute_decoded_offset"":49268,""hex"":""0a00""}]",FB800011
+28017c7e,1,0CE020B9,Coverflow,Coverflow,Coverflow,[],09319B99,09319B9A,Coverflow,[],09319B9B,Coverflow,[],FB800010,Selector,[],FB800011
+28017c7e,1,1FD00EBB,Earn,Kazan,Obtenez,[],09319B99,09319B9A,Zum Freischalten benötigst du,[],09319B9B,Ottieni almeno,[],FB800010,Consigue,[],FB800011
+28017c7e,1,1FD00EBC,≈ to unlock,≈ açmak için,≈ pour débloquer,"[{""byte_offset"":0,""absolute_decoded_offset"":49854,""hex"":""4822""}]",09319B99,09319B9A,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":49498,""hex"":""4822""}]",09319B9B,≈ per sbloccarlo.,"[{""byte_offset"":0,""absolute_decoded_offset"":49256,""hex"":""4822""}]",FB800010,≈ para desbloquear,"[{""byte_offset"":0,""absolute_decoded_offset"":49382,""hex"":""4822""}]",FB800011
+28017c7e,1,1FD00EBD,Score ,Puan ,Obtenez,[],09319B99,09319B9A,Zum Freischalten benötigst du,[],09319B9B,Ottieni almeno,[],FB800010,Consigue,[],FB800011
+28017c7e,1,1FD00EBE,≈ on every song to unlock,≈ her şarkıda açmak için,≈ sur chaque chanson pour débloquer,"[{""byte_offset"":0,""absolute_decoded_offset"":49904,""hex"":""4822""}]",09319B99,09319B9A,≈ bei jedem Song,"[{""byte_offset"":0,""absolute_decoded_offset"":49562,""hex"":""4822""}]",09319B9B,≈ in ogni brano per sbloccarlo,"[{""byte_offset"":0,""absolute_decoded_offset"":49322,""hex"":""4822""}]",FB800010,≈ en cada canción para desbloquear,"[{""byte_offset"":0,""absolute_decoded_offset"":49438,""hex"":""4822""}]",FB800011
+28017c7e,1,1FD00EBF,Next bonus unlocks in,Sonraki bonusun açılmasına,Prochaine vidéo dans,[],09319B99,09319B9A,Nächste Bonusfreischaltung in,[],09319B9B,Prossimo bonus sbloccato fra,[],FB800010,Siguiente vídeo desbloqueable con,[],FB800011
+28017c7e,1,1FD00EC0,≈,≈,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":50018,""hex"":""4822""}]",09319B99,09319B9A,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":49656,""hex"":""4822""}]",09319B9B,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":49442,""hex"":""4822""}]",FB800010,≈,"[{""byte_offset"":0,""absolute_decoded_offset"":49576,""hex"":""4822""}]",FB800011
+28017c7e,1,0CE021E8,Best score!,En iyi puan!,Meilleur score !,[],09319B99,09319B9A,Bestergebnis!,[],09319B9B,Miglior punteggio!,[],FB800010,¡Mejor puntuación!,[],FB800011
+28017c7e,1,0CE021E9,Enter the name of,Adını girin:,Saisissez le nom de,[],09319B99,09319B9A,"Wie heißt du,",[],09319B9B,Inserisci il nome di,[],FB800010,Pon el nombre de,[],FB800011
+28017c7e,1,0CE021EA,pts,puan,pts,[],09319B99,09319B9A,Punkte,[],09319B9B,pti,[],FB800010,ptos,[],FB800011
+28017c7e,1,0CE021EB,Training video unlocked!,Eğitim videosu açıldı!,vidéo bonus débloquée !,[],09319B99,09319B9A,Trainingsvideo freigeschaltet!,[],09319B9B,Filmato di allenamento sbloccato!,[],FB800010,vídeo de entrenamiento desbloqueado,[],FB800011
+28017c7e,1,0CE0221B,Training videos unlocked!,Eğitim videoları açıldı!,vidéos bonus débloquées !,[],09319B99,09319B9A,Trainingsvideos freigeschaltet!,[],09319B9B,Sbloccati filmati di allenamento!,[],FB800010,vídeos de entrenamiento desbloqueados,[],FB800011
+28017c7e,1,0CE0221C,Congratulations!,Tebrikler!,Félicitations !,[],09319B99,09319B9A,Glückwunsch!,[],09319B9B,Congratulazioni!,[],FB800010,¡Enhorabuena!,[],FB800011
+28017c7e,1,1FD00FB9,High Scores,Yüksek Puanlar,Meilleurs scores,[],09319B99,09319B9A,Bestergebnisse,[],09319B9B,Record,[],FB800010,Récords,[],FB800011
+28017c7e,1,0CE02224,Skip,Atla,Passer,[],09319B99,09319B9A,Überspringen,[],09319B9B,Salta,[],FB800010,Saltar,[],FB800011
+28017c7e,1,0CE02237,/S10/Videos in Mirror mode,/S10/Ayna modunda videolar,/S10/Vidéos en mode miroir,"[{""byte_offset"":0,""absolute_decoded_offset"":50284,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Videos spiegelverkehrt,"[{""byte_offset"":0,""absolute_decoded_offset"":49938,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Filmati riflessi,"[{""byte_offset"":0,""absolute_decoded_offset"":49730,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Vídeos en modo espejo,"[{""byte_offset"":0,""absolute_decoded_offset"":49868,""hex"":""2f005300310030002f00""}]",FB800011
+28017c7e,1,0CE02238,"/S10/""How To"" Screen","/S10/""Nasıl Yapılır"" Ekranı",/S10/Écran d'aide,"[{""byte_offset"":0,""absolute_decoded_offset"":50338,""hex"":""2f005300310030002f00""}]",09319B99,09319B9A,/S10/Hilfe-Bildschirm,"[{""byte_offset"":0,""absolute_decoded_offset"":49994,""hex"":""2f005300310030002f00""}]",09319B9B,/S10/Schermata di guida,"[{""byte_offset"":0,""absolute_decoded_offset"":49774,""hex"":""2f005300310030002f00""}]",FB800010,/S10/Ayuda,"[{""byte_offset"":0,""absolute_decoded_offset"":49922,""hex"":""2f005300310030002f00""}]",FB800011
+28017c7e,1,1FD0157F,Play all songs to unlock,Açmak için tüm şarkıları çalın,Jouez toutes les chansons,[],09319B99,09319B9A,Alle Songs spielen,[],09319B9B,Gioca tutti i brani,[],FB800010,Todas las canciones,[],FB800011
+28017c7e,1,1FD01580,Score 5 ≈ on any song to unlock,Açmak için herhangi bir şarkıda 5 ≈ puan kazanın,Obtenez 5 ≈ sur n'importe quelle chanson,"[{""byte_offset"":20,""absolute_decoded_offset"":50446,""hex"":""4822""}]",09319B99,09319B9A,Hole 5 ≈ bei einem beliebigen Song,"[{""byte_offset"":14,""absolute_decoded_offset"":50090,""hex"":""4822""}]",09319B9B,Ottieni 5 ≈ in ogni brano,"[{""byte_offset"":20,""absolute_decoded_offset"":49882,""hex"":""4822""}]",FB800010,Consigue 5 ≈ en cualquier canción,"[{""byte_offset"":22,""absolute_decoded_offset"":50006,""hex"":""4822""}]",FB800011
+28017c7e,1,0CE02DB5,,,,[],09319B99,09319B9A,?,[],09319B9B,,[],FB800010,,[],FB800011
+28017c7e,1,64D0AD4D,Pause,Duraklat,Pause,[],09319B99,09319B9A,Pause,[],09319B9B,Pausa,[],FB800010,Pausa,[],FB800011
+28017c7e,1,64D0ADC6,Play,Oynat,Voir,[],09319B99,09319B9A,Weiter,[],09319B9B,Continua,[],FB800010,Ver,[],FB800011
+28017c7e,1,64D0ADC7,Play again,Tekrar oynat,Revoir,[],09319B99,09319B9A,Wiederholen,[],09319B9B,Rivedi,[],FB800010,"Ver de nuevo
+","[{""byte_offset"":24,""absolute_decoded_offset"":50098,""hex"":""0a00""}]",FB800011
+28017c7e,1,0CE03531,Special Edition,Özel Sürüm,Special Edition,[],09319B99,09319B9A,Special Edition,[],09319B9B,Special Edition,[],FB800010,Special Edition,[],FB800011

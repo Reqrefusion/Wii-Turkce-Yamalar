@@ -1,0 +1,480 @@
+{
+  "fonts": {
+    "GameFont1.gfa": {
+      "source_gfa_sha256": "eac8610fa62d6cbad1d58b2d5b93e2ad2422dc30dbce4b70db62319561851874",
+      "previous_gfa_sha256": "7eba9f28944421fb1455acf173fd7a02fd8f589fa6f9b61d89120c0ecf0d48d4",
+      "source_dec_sha256": "c91c366e728ccffdae1f0bc0cb79d509a9d23567217899d1bfec4a0d0396a37c",
+      "source_rfnt_sha256": "2cd605e65546147f6ec1a44818b1a1c577dd84457cc37407d59adba36a3efc33",
+      "previous_dec_sha256": "a724227ecea7f2c508bf030d677f5e652d553c483d41e3126071a814564afa54",
+      "geometry": {
+        "offset": 640,
+        "length": 263316,
+        "first": 0,
+        "last": 249,
+        "cw": 35,
+        "ch": 46,
+        "fmt": 0,
+        "ss": 65536,
+        "sheets": 4,
+        "tw": 128,
+        "th": 1024,
+        "ptr": 96,
+        "rows": 3,
+        "cols": 21
+      },
+      "block_count": 6,
+      "removed_maps": [
+        {
+          "codepoint": 65311,
+          "gid": 244
+        },
+        {
+          "codepoint": 65313,
+          "gid": 245
+        },
+        {
+          "codepoint": 65318,
+          "gid": 246
+        },
+        {
+          "codepoint": 65327,
+          "gid": 247
+        },
+        {
+          "codepoint": 65333,
+          "gid": 248
+        },
+        {
+          "codepoint": 65374,
+          "gid": 249
+        }
+      ],
+      "glyphs": [
+        {
+          "codepoint": 286,
+          "gid": 222,
+          "roi": [
+            3,
+            1,
+            518
+          ],
+          "metrics": [
+            1,
+            24,
+            26
+          ],
+          "source_metric": [
+            1,
+            10,
+            12
+          ],
+          "source_aliases": [
+            12289
+          ],
+          "donor_codepoint": 71,
+          "donor_metric": [
+            1,
+            24,
+            26
+          ],
+          "donor_pixels_sha256": "0ab3feb3525fad625d9421656d67862af4f55c48f9a352964541005c6eea592a",
+          "mask": "GameFont1/U+011E.pgm",
+          "initial_mask_sha256": "746c38e2ff7ad10a71800aeaa6bd2c191371d6000574a1428f3d120824177fd1"
+        },
+        {
+          "codepoint": 287,
+          "gid": 221,
+          "roi": [
+            3,
+            73,
+            471
+          ],
+          "metrics": [
+            1,
+            18,
+            21
+          ],
+          "source_metric": [
+            34,
+            0,
+            34
+          ],
+          "source_aliases": [
+            12288
+          ],
+          "donor_codepoint": 103,
+          "donor_metric": [
+            1,
+            18,
+            21
+          ],
+          "donor_pixels_sha256": "568704cb756a7b775c3559326da593599c7a85981423b9c0a5495b4716cb9ef4",
+          "mask": "GameFont1/U+011F.pgm",
+          "initial_mask_sha256": "9ae52bfe5e0a5cc8c2b03d014c5ecb9c77e973244feaacc68e69d88d4c30bfa6"
+        },
+        {
+          "codepoint": 304,
+          "gid": 224,
+          "roi": [
+            3,
+            73,
+            518
+          ],
+          "metrics": [
+            2,
+            7,
+            11
+          ],
+          "source_metric": [
+            1,
+            10,
+            12
+          ],
+          "source_aliases": [
+            12300
+          ],
+          "donor_codepoint": 73,
+          "donor_metric": [
+            2,
+            7,
+            11
+          ],
+          "donor_pixels_sha256": "e2cc6b1e24da9fdaaca016fdd9e0511220d8a2bd5ab024518157cd407d1adb4b",
+          "mask": "GameFont1/U+0130.pgm",
+          "initial_mask_sha256": "960a208c1f861f580bd05e09f92e54acea46dbb076a58c73ec0e85f297d3a1a6"
+        },
+        {
+          "codepoint": 305,
+          "gid": 223,
+          "roi": [
+            3,
+            37,
+            518
+          ],
+          "metrics": [
+            2,
+            7,
+            11
+          ],
+          "source_metric": [
+            1,
+            10,
+            12
+          ],
+          "source_aliases": [
+            12290
+          ],
+          "donor_codepoint": 105,
+          "donor_metric": [
+            2,
+            7,
+            11
+          ],
+          "donor_pixels_sha256": "844cd5a007c0725afa8388cd60351271c0b64a84e6f59bdb7f54449ac57aadb5",
+          "mask": "GameFont1/U+0131.pgm",
+          "initial_mask_sha256": "d9d366ab7ade5a3e8a0bedb014b6a8653c02d61d993eabc9a706440d15cff257"
+        },
+        {
+          "codepoint": 350,
+          "gid": 226,
+          "roi": [
+            3,
+            37,
+            565
+          ],
+          "metrics": [
+            1,
+            19,
+            21
+          ],
+          "source_metric": [
+            1,
+            9,
+            11
+          ],
+          "source_aliases": [
+            12539
+          ],
+          "donor_codepoint": 83,
+          "donor_metric": [
+            1,
+            19,
+            21
+          ],
+          "donor_pixels_sha256": "622630a578c08d91727b8bee582831994420189239a97a7d353ede0568806d57",
+          "mask": "GameFont1/U+015E.pgm",
+          "initial_mask_sha256": "473964cff35275a128302a2dcb76df135fa976196e334f992dada6e952e4b96f"
+        },
+        {
+          "codepoint": 351,
+          "gid": 225,
+          "roi": [
+            3,
+            1,
+            565
+          ],
+          "metrics": [
+            1,
+            14,
+            16
+          ],
+          "source_metric": [
+            1,
+            10,
+            12
+          ],
+          "source_aliases": [
+            12301
+          ],
+          "donor_codepoint": 115,
+          "donor_metric": [
+            1,
+            14,
+            16
+          ],
+          "donor_pixels_sha256": "4e8874a0f95c774b22891faf2f321f72d08da29514e325d7248c9b0d565c14af",
+          "mask": "GameFont1/U+015F.pgm",
+          "initial_mask_sha256": "45b2962923af20c5650e7ba7e372c89d0919222271f0018b17b0439dfe42dd02"
+        }
+      ]
+    },
+    "GameFont2.gfa": {
+      "source_gfa_sha256": "0df509cc0f663cbdd15420f1f33c51e5dec64b4d1aa149b091e799f01e3ef04e",
+      "previous_gfa_sha256": "eceb421e674bf75a68043ff8a1d461068ad8fb6a5fab4d9b9350e990f7e4012c",
+      "source_dec_sha256": "f16e1953df75a6604c324dc36583290b6cf25e5af00ac6ef297110dc7846a533",
+      "source_rfnt_sha256": "c1008138983724b41f3cf534620dfb46fd06f8ba5d14ee9fa43d090872787fa4",
+      "previous_dec_sha256": "e481720686fb086751daa2c6d4e34459053dffdbc2b9362610b186700bc83090",
+      "geometry": {
+        "offset": 704,
+        "length": 132228,
+        "first": 0,
+        "last": 247,
+        "cw": 24,
+        "ch": 32,
+        "fmt": 0,
+        "ss": 16384,
+        "sheets": 8,
+        "tw": 32,
+        "th": 1024,
+        "ptr": 96,
+        "rows": 1,
+        "cols": 31
+      },
+      "block_count": 6,
+      "removed_maps": [
+        {
+          "codepoint": 65311,
+          "gid": 242
+        },
+        {
+          "codepoint": 65313,
+          "gid": 243
+        },
+        {
+          "codepoint": 65318,
+          "gid": 244
+        },
+        {
+          "codepoint": 65327,
+          "gid": 245
+        },
+        {
+          "codepoint": 65333,
+          "gid": 246
+        },
+        {
+          "codepoint": 65374,
+          "gid": 247
+        }
+      ],
+      "glyphs": [
+        {
+          "codepoint": 286,
+          "gid": 220,
+          "roi": [
+            7,
+            1,
+            100
+          ],
+          "metrics": [
+            1,
+            17,
+            19
+          ],
+          "source_metric": [
+            1,
+            9,
+            11
+          ],
+          "source_aliases": [
+            12289
+          ],
+          "donor_codepoint": 71,
+          "donor_metric": [
+            1,
+            17,
+            19
+          ],
+          "donor_pixels_sha256": "d388c49658e3747fff0ca783939283bfa8bc30ad68305c812007f9b529e0e614",
+          "mask": "GameFont2/U+011E.pgm",
+          "initial_mask_sha256": "4ebf7d19aa36c9063b349232dcf9364a4f97d2f011f2c4d3f952d25717c3007f"
+        },
+        {
+          "codepoint": 287,
+          "gid": 219,
+          "roi": [
+            7,
+            1,
+            67
+          ],
+          "metrics": [
+            2,
+            13,
+            16
+          ],
+          "source_metric": [
+            25,
+            0,
+            25
+          ],
+          "source_aliases": [
+            12288
+          ],
+          "donor_codepoint": 103,
+          "donor_metric": [
+            2,
+            13,
+            16
+          ],
+          "donor_pixels_sha256": "4ffa85356b0724a83d55ef1063e13de190ba6bd8158d42a653043615e391e13c",
+          "mask": "GameFont2/U+011F.pgm",
+          "initial_mask_sha256": "5e2a8f3fb0ca98883b248013086f8f286d19cd71d1322a9d0c974c975a1babe7"
+        },
+        {
+          "codepoint": 304,
+          "gid": 222,
+          "roi": [
+            7,
+            1,
+            166
+          ],
+          "metrics": [
+            1,
+            5,
+            7
+          ],
+          "source_metric": [
+            1,
+            8,
+            10
+          ],
+          "source_aliases": [
+            12300
+          ],
+          "donor_codepoint": 73,
+          "donor_metric": [
+            1,
+            5,
+            7
+          ],
+          "donor_pixels_sha256": "05f9ad57a58d4f7e63cb955202e49000274563fc057a777ae8d5665c28f90b2d",
+          "mask": "GameFont2/U+0130.pgm",
+          "initial_mask_sha256": "9aca157d381297c2209769c4a4882be23eb56b4c2e729108d054f91ee98ec596"
+        },
+        {
+          "codepoint": 305,
+          "gid": 221,
+          "roi": [
+            7,
+            1,
+            133
+          ],
+          "metrics": [
+            2,
+            5,
+            8
+          ],
+          "source_metric": [
+            1,
+            9,
+            11
+          ],
+          "source_aliases": [
+            12290
+          ],
+          "donor_codepoint": 105,
+          "donor_metric": [
+            2,
+            5,
+            8
+          ],
+          "donor_pixels_sha256": "3249c36e862aff0a345833dc26524e50f1394e291edae5435a6300d4f25cb3f0",
+          "mask": "GameFont2/U+0131.pgm",
+          "initial_mask_sha256": "8af03f8f54af18c11d4577e6e848258b5f79eb3431abdd9437e1a0c4710fad50"
+        },
+        {
+          "codepoint": 350,
+          "gid": 224,
+          "roi": [
+            7,
+            1,
+            232
+          ],
+          "metrics": [
+            1,
+            15,
+            17
+          ],
+          "source_metric": [
+            1,
+            6,
+            8
+          ],
+          "source_aliases": [
+            12539
+          ],
+          "donor_codepoint": 83,
+          "donor_metric": [
+            1,
+            15,
+            17
+          ],
+          "donor_pixels_sha256": "998eeef10b577428cf1535957f5f629334d9a31a62ce065ebf3e6727df290f64",
+          "mask": "GameFont2/U+015E.pgm",
+          "initial_mask_sha256": "fafb010ac732fa6680d43ca787d8f40451e3e17ba049e80171c3ef60c642b77e"
+        },
+        {
+          "codepoint": 351,
+          "gid": 223,
+          "roi": [
+            7,
+            1,
+            199
+          ],
+          "metrics": [
+            1,
+            12,
+            14
+          ],
+          "source_metric": [
+            1,
+            8,
+            10
+          ],
+          "source_aliases": [
+            12301
+          ],
+          "donor_codepoint": 115,
+          "donor_metric": [
+            1,
+            12,
+            14
+          ],
+          "donor_pixels_sha256": "b699a818ae107f62d3dbcbaa61f3a28ba2df9a8e4c10a64592b44f2f548d9f8a",
+          "mask": "GameFont2/U+015F.pgm",
+          "initial_mask_sha256": "055302b205ce5e86db71b259602a46627a1345f55772e8b8c943ccdeb8146306"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "base_size": 71622210,
+  "base_sha": "6d24bc6b4b444ef504a2322cb38abfa7b99d589aba089f7656efde2d7b7debec",
+  "source_sha": "e6af616ffca9122bff5bfeeb1844d808e708b718d3884d6ebb54b5060d2c4606",
+  "csv_sha": "9cc890a80ee2dcc410af78249afc439e950ee176eb0088acc54a4476fdff5aec",
+  "entries": {
+    "1730021a.bin": {
+      "rec": 104736,
+      "record": "aaaaaaaaaaaaaaaaaaaaaaaa31373330303231612e62696e00aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa00aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa00000000f0010000f82c0300f14949ad82e5cc011a0230170000000040328200000a0000982c03000000010000000000000000000000000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "base_table_sha": "4ff5c206440a7b6764b194d27212376038f5ab21a3a096bbab757dcc7b7c2de1",
+      "source_table_sha": "167724390a1e17414e801fbdf80d151e983098257100d0a94997435c922694a9",
+      "protected_sha": "ab4cc605df075db8c355128d5acb9882ff34ad7733ea4bb42f1e38fcdc5cd49c",
+      "protected_count": 2334,
+      "restore_count": 251
+    },
+    "1730021b.bin": {
+      "rec": 104936,
+      "record": "aaaaaaaaaaaaaaaaaaaaaaaa31373330303231622e62696e00aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa00aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa00000000f101000004290300910e4ead82e5cc011b02301700000000385f8500000a0000a42803000000010000000000000000000000000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "base_table_sha": "0c07bf583f89e3daf27083585161b22a51633083feb68455693009b122b57f7a",
+      "source_table_sha": "59de1805b8b4b7553b4afce562ffcdc130bd0d4a09a9325f6453d6ff2e636fd1",
+      "protected_sha": "ab4cc605df075db8c355128d5acb9882ff34ad7733ea4bb42f1e38fcdc5cd49c",
+      "protected_count": 2334,
+      "restore_count": 251
+    },
+    "1730021f.bin": {
+      "rec": 105736,
+      "record": "aaaaaaaaaaaaaaaaaaaaaaaa31373330303231662e62696e00aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa00aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa00000000f5010000923103000fb853ad82e5cc011f0230170000000034ac8b00000a0000323103000000010000000000000000000000000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "base_table_sha": "29fade6f2e404c66333bdc413ac748d3326afb4c19f200116d071bcbf44e5f93",
+      "source_table_sha": "820e846274125de07c5e1e093ea9d18f85ebd52bb8a3375ef05a53189f6b1b33",
+      "protected_sha": "ab4cc605df075db8c355128d5acb9882ff34ad7733ea4bb42f1e38fcdc5cd49c",
+      "protected_count": 2334,
+      "restore_count": 251
+    }
+  }
+}

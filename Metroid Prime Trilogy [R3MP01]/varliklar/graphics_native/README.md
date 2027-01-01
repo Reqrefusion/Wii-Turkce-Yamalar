@@ -1,0 +1,1 @@
+23 benzersiz HOME I4 text-only alanı (24 fiziksel üye), 1 CMPR başlık ROI. Orijinal düğme simgesi source/target ROI ve source SHA doğrulanır. R3MP01_GRAPHICS_MODE=generated eski render. graphics_work.py --capture doğrulanmış mevcut maskeleri üretir (generated mod gereklidir), varsayılan HOME ve title çıktılarını birebir denetler.

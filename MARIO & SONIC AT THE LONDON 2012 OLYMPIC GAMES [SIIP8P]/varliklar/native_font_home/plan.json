@@ -1,0 +1,375 @@
+{
+  "fonts": {
+    "game": {
+      "source_sha256": "ea387019f71aad5d66b4f71a8970decc28b443e1f1ae49472a194a8f7c522b90",
+      "target_sha256": "70cb9fda187134b43dcd27e4e88f7eafd373623564ba45524f5efa63026a52ef",
+      "size": [
+        20,
+        23
+      ],
+      "format": 0,
+      "glyphs": [
+        {
+          "text": "Ğ",
+          "png": "game_011e.png",
+          "gid": 4211,
+          "donor_gid": 39,
+          "cell": [
+            66,
+            43,
+            409
+          ],
+          "donor_cell": [
+            0,
+            1,
+            313
+          ],
+          "metrics": [
+            1,
+            13,
+            15
+          ],
+          "donor_sha256": "136160669d7f31c1c8a8cf920a5a3082087d3cafca41dc6bb6f8fe8b149f905d",
+          "target_pixel_sha256": "e20fbfe9b8a1249dd6c37e56b542ebdc9ea36c439496261c3392f207a95bf7fe"
+        },
+        {
+          "text": "ğ",
+          "png": "game_011f.png",
+          "gid": 4210,
+          "donor_gid": 71,
+          "cell": [
+            66,
+            22,
+            409
+          ],
+          "donor_cell": [
+            1,
+            43,
+            49
+          ],
+          "metrics": [
+            1,
+            10,
+            12
+          ],
+          "donor_sha256": "7aede54b483e9549556f481a3db54b9dfe6251eced653b7d6d1be75a0b518a13",
+          "target_pixel_sha256": "fab127ec3f03531f106da7a10bf58a6d0c7b604dec8cd121463e0b81a0450e88"
+        },
+        {
+          "text": "İ",
+          "png": "game_0130.png",
+          "gid": 4212,
+          "donor_gid": 41,
+          "cell": [
+            66,
+            1,
+            433
+          ],
+          "donor_cell": [
+            0,
+            43,
+            313
+          ],
+          "metrics": [
+            1,
+            4,
+            6
+          ],
+          "donor_sha256": "7cd5dc3e8420603899074cc9bc71043d8f2eda6fbbef5e7477e4ccc1e6defbeb",
+          "target_pixel_sha256": "324854d13ebe55ca7ae4a084a2e1aae611dde004232e2667dd457c35a329bd27"
+        },
+        {
+          "text": "Ş",
+          "png": "game_015e.png",
+          "gid": 4214,
+          "donor_gid": 51,
+          "cell": [
+            66,
+            43,
+            433
+          ],
+          "donor_cell": [
+            0,
+            1,
+            409
+          ],
+          "metrics": [
+            1,
+            13,
+            14
+          ],
+          "donor_sha256": "f13641f051afe4e4277da486f9d86a97f6516c2df105aaac2a0bbd3351c9c120",
+          "target_pixel_sha256": "3dc5f26b0083387f1270005effe90994d889bacd98bcd517c8cad6c1d15222b6"
+        },
+        {
+          "text": "ş",
+          "png": "game_015f.png",
+          "gid": 4213,
+          "donor_gid": 83,
+          "cell": [
+            66,
+            22,
+            433
+          ],
+          "donor_cell": [
+            1,
+            43,
+            145
+          ],
+          "metrics": [
+            1,
+            10,
+            11
+          ],
+          "donor_sha256": "9591080e536e7cae69d549c786670c86e3a7690dce1a3b8d08a1bc22b0ee4e57",
+          "target_pixel_sha256": "8e8eb6564691c32cb4ca0aabab7f6da0dda73451711819ac06e63af4b035471a"
+        }
+      ]
+    },
+    "home": {
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+      "size": [
+        29,
+        31
+      ],
+      "format": 0,
+      "glyphs": [
+        {
+          "text": "ö",
+          "png": "home_00f6.png",
+          "gid": 108,
+          "donor_gid": 37,
+          "cell": [
+            13,
+            1,
+            129
+          ],
+          "donor_cell": [
+            4,
+            1,
+            161
+          ],
+          "metrics": [
+            1,
+            13,
+            16
+          ],
+          "donor_sha256": "7fe48a55bdfb2eb760e68297a45819d0d855acadec21f00a2b46f648329d661e",
+          "target_pixel_sha256": "f8ca6056925d60b647eb6787843e60667dfe1288c7cb742388200d9def734326"
+        },
+        {
+          "text": "ğ",
+          "png": "home_011f.png",
+          "gid": 109,
+          "donor_gid": 29,
+          "cell": [
+            13,
+            1,
+            161
+          ],
+          "donor_cell": [
+            3,
+            1,
+            161
+          ],
+          "metrics": [
+            1,
+            13,
+            15
+          ],
+          "donor_sha256": "c90b90e46089af22e633ae0697c2718b3e3c74417552a4aeede5f272cd32a6de",
+          "target_pixel_sha256": "515f8f96c491b9aea9ae83ddce8e13c3a04d032c6a18efdb1fe47af36573a695"
+        },
+        {
+          "text": "ı",
+          "png": "home_0131.png",
+          "gid": 110,
+          "donor_gid": 31,
+          "cell": [
+            13,
+            1,
+            193
+          ],
+          "donor_cell": [
+            3,
+            1,
+            225
+          ],
+          "metrics": [
+            1,
+            7,
+            9
+          ],
+          "donor_sha256": "3891f31c481c4c5d21f78025bf3abe0326910f27b68c927f94ba4bbbaa1ddf71",
+          "target_pixel_sha256": "75935eba168eb9899cadacc8bc767853fbb7412e8ed89f0e6c017ece0fc01710"
+        },
+        {
+          "text": "ş",
+          "png": "home_015f.png",
+          "gid": 111,
+          "donor_gid": 41,
+          "cell": [
+            13,
+            1,
+            225
+          ],
+          "donor_cell": [
+            5,
+            1,
+            33
+          ],
+          "metrics": [
+            2,
+            10,
+            13
+          ],
+          "donor_sha256": "42dd9ee34cdd863a2ebf752ff1466f20f74bf936358abfdab7a9ec33fb0e1d0f",
+          "target_pixel_sha256": "bf0124d5a86c0322ab1ff7b97b5482c3005d6ad83896c2403dd5cf12635b86f1"
+        }
+      ]
+    }
+  },
+  "home_labels": {
+    "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437|Kapat": {
+      "png": "home_label_00.png",
+      "size": [
+        136,
+        40
+      ],
+      "source_sha256": "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437",
+      "target_sha256": "c9e03af25097823995a8a3e2e73550e51785212786fd8f456f9a2ac3cda27f7a",
+      "native_path": "/arc/timg/tx_btn_00.tpl"
+    },
+    "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70|Wii Menüsü": {
+      "png": "home_label_01.png",
+      "size": [
+        240,
+        64
+      ],
+      "source_sha256": "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70",
+      "target_sha256": "95e001f8506b4e4785aaa58d86bfdd8a16daedf75b87467ccf7012fa953aa053",
+      "native_path": "/arc/timg/tx_btn_L_00.tpl"
+    },
+    "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c|Sıfırla": {
+      "png": "home_label_02.png",
+      "size": [
+        240,
+        64
+      ],
+      "source_sha256": "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c",
+      "target_sha256": "7a27285b46702f491eb2afbccab5cd544cb69a61a31336008be8c803dd6600ef",
+      "native_path": "/arc/timg/tx_btn_L_11.tpl"
+    },
+    "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86|Wii Kumandası Ayarları": {
+      "png": "home_label_03.png",
+      "size": [
+        424,
+        32
+      ],
+      "source_sha256": "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86",
+      "target_sha256": "36bc25ece9c38d720bf21852a901c839763a27a16267126c5f7cc88fa950bc13",
+      "native_path": "/arc/timg/tx_cntrl_00.tpl"
+    },
+    "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced|Wii Kumandası Ayarlarını Kapat": {
+      "png": "home_label_04.png",
+      "size": [
+        424,
+        32
+      ],
+      "source_sha256": "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced",
+      "target_sha256": "c52bf8d2dc11610a0f5412068ed550d46889825fec9fc8520eb0a9d7114486f2",
+      "native_path": "/arc/timg/tx_cntrl_01.tpl"
+    },
+    "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d|Evet": {
+      "png": "home_label_05.png",
+      "size": [
+        200,
+        32
+      ],
+      "source_sha256": "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d",
+      "target_sha256": "e95848e319b617df5b906904ea245d3442daa1991fbf14b262b939fdff0b73bb",
+      "native_path": "/arc/timg/tx_msgBtn_00.tpl"
+    },
+    "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff|Hayır": {
+      "png": "home_label_06.png",
+      "size": [
+        200,
+        32
+      ],
+      "source_sha256": "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff",
+      "target_sha256": "f91a31a86f3c97d25528339f2df71d6b7bfe9dfcfb41cd4d0fd73c7b0a2ef578",
+      "native_path": "/arc/timg/tx_msgBtn_01.tpl"
+    },
+    "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42|Açık": {
+      "png": "home_label_07.png",
+      "size": [
+        128,
+        64
+      ],
+      "source_sha256": "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42",
+      "target_sha256": "e8b28d9507c1a54044c9a25bfbe9796b8de2f522bdc3c290ece956a3d3cda460",
+      "native_path": "/arc/timg/tx_optnBtn_10.tpl"
+    },
+    "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11|Kapalı": {
+      "png": "home_label_08.png",
+      "size": [
+        128,
+        64
+      ],
+      "source_sha256": "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11",
+      "target_sha256": "3f74c8045e5d33adad8cb9e0c3e17fb5cf4a207576efea01796afe365dffa5e2",
+      "native_path": "/arc/timg/tx_optnBtn_11.tpl"
+    },
+    "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e|Yeniden Bağlan": {
+      "png": "home_label_09.png",
+      "size": [
+        320,
+        64
+      ],
+      "source_sha256": "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e",
+      "target_sha256": "4279d7c1c7f7fab6aea03952dbfaa67ab2e4fd1f60a4f8ac1b5c060e77a73c19",
+      "native_path": "/arc/timg/tx_optnBtn_20.tpl"
+    },
+    "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504|Ses": {
+      "png": "home_label_10.png",
+      "size": [
+        112,
+        64
+      ],
+      "source_sha256": "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504",
+      "target_sha256": "6c365ae6ab8881ee43fb1710b62cb3ab9f5b94e2f476386931ff2f4788aab87b",
+      "native_path": "/arc/timg/tx_optn_00.tpl"
+    },
+    "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362|Titreşim": {
+      "png": "home_label_11.png",
+      "size": [
+        112,
+        64
+      ],
+      "source_sha256": "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362",
+      "target_sha256": "fbbdc7739d98f44225b5e551190a4605928f2bed4067ec483d0870df09455633",
+      "native_path": "/arc/timg/tx_optn_10.tpl"
+    },
+    "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f|Bağlantı": {
+      "png": "home_label_12.png",
+      "size": [
+        112,
+        64
+      ],
+      "source_sha256": "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f",
+      "target_sha256": "b3d30b528a82bc08a890a8b36dc05bbbe73010a66955fdd6b47403c39ccc0d7d",
+      "native_path": "/arc/timg/tx_optn_20.tpl"
+    },
+    "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3|HOME Menüsü": {
+      "png": "home_label_13.png",
+      "size": [
+        368,
+        40
+      ],
+      "source_sha256": "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3",
+      "target_sha256": "e6354a91133e17db23b5ad4896b3f32d2a1740942dd2f34831874d4956dc6c27",
+      "native_path": "/arc/timg/tx_ttl_wrd_a.tpl"
+    }
+  }
+}

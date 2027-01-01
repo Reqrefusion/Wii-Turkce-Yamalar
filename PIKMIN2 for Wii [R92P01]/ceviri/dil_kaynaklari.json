@@ -1,0 +1,115 @@
+{
+  "game": "R92P01",
+  "wbfs": "E:\\wbfs\\PIKMIN2 for Wii [R92P01]\\R92P01.wbfs",
+  "entries": {
+    "story:EN": {
+      "disc": "/pikmin2/message/mesRes_engEU.szs",
+      "bank": "story",
+      "locale": "EN",
+      "size": 123296,
+      "sha256": "8cc542867382f0b51a4d61c9f3cd7da807c65e0d8ea049e2f265af4ad4cf430e",
+      "bmc_sha256": "4ec0e99bcbbdf3ddc589fba9a7a6f4c81e8b0a4b89322ab2b5c8ec581415a7d0",
+      "bmg_sha256": "8501d9bd83ecc77364adef30f813fe0d7d8dd3fb640775c41912b9d7e1d25022",
+      "mid_sha256": "87cbd10b468281bbd448edb7841548ae044e89102257e09dd2a970f3b751589b"
+    },
+    "common:EN": {
+      "disc": "/pikmin12/EngEU/message/pik12message.bmg",
+      "bank": "common",
+      "locale": "EN",
+      "size": 10944,
+      "sha256": "3eed2445d5a9d204b56a6b659caa2d549e1efd1c5e15e79ef87aa29ee4728c22",
+      "bmg_sha256": "3eed2445d5a9d204b56a6b659caa2d549e1efd1c5e15e79ef87aa29ee4728c22",
+      "mid_sha256": "1edef7dab650fc31e6cdc44f2a65cdd3792693f276919edac8af0aef1ca09136"
+    },
+    "story:FR": {
+      "disc": "/pikmin2/message/mesRes_fraEU.szs",
+      "bank": "story",
+      "locale": "FR",
+      "size": 126816,
+      "sha256": "8e8986d09ad2569f7488c8e1bc8cef79574ea7e0256780ee993936b57e9bea1b",
+      "bmc_sha256": "4ec0e99bcbbdf3ddc589fba9a7a6f4c81e8b0a4b89322ab2b5c8ec581415a7d0",
+      "bmg_sha256": "3cbd32e11d19f02d24b3af62474291e803e60aa9e58d5e9e85d0d49cdfa3ccf5",
+      "mid_sha256": "87cbd10b468281bbd448edb7841548ae044e89102257e09dd2a970f3b751589b"
+    },
+    "common:FR": {
+      "disc": "/pikmin12/FreEU/message/pik12message.bmg",
+      "bank": "common",
+      "locale": "FR",
+      "size": 11776,
+      "sha256": "9b1354fe23327d43558667b4ee1377339bfc9b7693f312430439cb91845d3a95",
+      "bmg_sha256": "9b1354fe23327d43558667b4ee1377339bfc9b7693f312430439cb91845d3a95",
+      "mid_sha256": "1edef7dab650fc31e6cdc44f2a65cdd3792693f276919edac8af0aef1ca09136"
+    },
+    "story:DE": {
+      "disc": "/pikmin2/message/mesRes_gerEU.szs",
+      "bank": "story",
+      "locale": "DE",
+      "size": 142080,
+      "sha256": "cc1a5f3c7a7782038ec684be8aeca0441ea572ed11f320ff92862e0590788b49",
+      "bmc_sha256": "4ec0e99bcbbdf3ddc589fba9a7a6f4c81e8b0a4b89322ab2b5c8ec581415a7d0",
+      "bmg_sha256": "050ec529fcc380cb7bf945f81a7e0a60df376ef30ecd2325fbf94f495d108af8",
+      "mid_sha256": "87cbd10b468281bbd448edb7841548ae044e89102257e09dd2a970f3b751589b"
+    },
+    "common:DE": {
+      "disc": "/pikmin12/GerEU/message/pik12message.bmg",
+      "bank": "common",
+      "locale": "DE",
+      "size": 11520,
+      "sha256": "58ca287b19a17ca37e9b8f829723933c82402060182e6e632e96cd90f79ce4fc",
+      "bmg_sha256": "58ca287b19a17ca37e9b8f829723933c82402060182e6e632e96cd90f79ce4fc",
+      "mid_sha256": "1edef7dab650fc31e6cdc44f2a65cdd3792693f276919edac8af0aef1ca09136"
+    },
+    "story:IT": {
+      "disc": "/pikmin2/message/mesRes_itaEU.szs",
+      "bank": "story",
+      "locale": "IT",
+      "size": 117440,
+      "sha256": "adcc1d37b6520971a407e1a7ece7ea07e7478765a15df8434d48a6a173f4651b",
+      "bmc_sha256": "4ec0e99bcbbdf3ddc589fba9a7a6f4c81e8b0a4b89322ab2b5c8ec581415a7d0",
+      "bmg_sha256": "74c044746e5d92bbeca760556c3cc01d343d08e60f6e54384a09d3d824632ff9",
+      "mid_sha256": "87cbd10b468281bbd448edb7841548ae044e89102257e09dd2a970f3b751589b"
+    },
+    "common:IT": {
+      "disc": "/pikmin12/ItaEU/message/pik12message.bmg",
+      "bank": "common",
+      "locale": "IT",
+      "size": 11680,
+      "sha256": "35e004b9ea31b625571e7be32660574caba0e528a5ded5e0c27c0bf3fa7e9b7b",
+      "bmg_sha256": "35e004b9ea31b625571e7be32660574caba0e528a5ded5e0c27c0bf3fa7e9b7b",
+      "mid_sha256": "1edef7dab650fc31e6cdc44f2a65cdd3792693f276919edac8af0aef1ca09136"
+    },
+    "story:ES": {
+      "disc": "/pikmin2/message/mesRes_spaEU.szs",
+      "bank": "story",
+      "locale": "ES",
+      "size": 128832,
+      "sha256": "f3042f0fba95cd7d77765aa9241ed0b0eb608f206f2e8b91f0290d26d50de69a",
+      "bmc_sha256": "4ec0e99bcbbdf3ddc589fba9a7a6f4c81e8b0a4b89322ab2b5c8ec581415a7d0",
+      "bmg_sha256": "a8ac8f8a43a0fb28a41d59063370348873f6475ba0b9667411fc53d2432a80d4",
+      "mid_sha256": "87cbd10b468281bbd448edb7841548ae044e89102257e09dd2a970f3b751589b"
+    },
+    "common:ES": {
+      "disc": "/pikmin12/SpaEU/message/pik12message.bmg",
+      "bank": "common",
+      "locale": "ES",
+      "size": 11392,
+      "sha256": "12dac80afd424d4806af4b442bbcef9a7b0bed245c2cb8e38081219fed53505e",
+      "bmg_sha256": "12dac80afd424d4806af4b442bbcef9a7b0bed245c2cb8e38081219fed53505e",
+      "mid_sha256": "1edef7dab650fc31e6cdc44f2a65cdd3792693f276919edac8af0aef1ca09136"
+    },
+    "independent:JP": {
+      "disc": "/pikmin2/message/pik12message.bmg",
+      "bank": "independent",
+      "locale": "JP_script_unlabelled",
+      "size": 106048,
+      "sha256": "dfda9dcb382e45b8870dd26d18174c0dd83538ebfc8e3796f53d2af2e514604d",
+      "bmg_sha256": "dfda9dcb382e45b8870dd26d18174c0dd83538ebfc8e3796f53d2af2e514604d",
+      "mid_sha256": "0794e5340644d2e435e08942ec554db2633362149ebe81cf8497b18690e9da74"
+    }
+  },
+  "missing_aligned_locales": [
+    "NL",
+    "JP"
+  ],
+  "independent_source": "/pikmin2/message/pik12message.bmg"
+}

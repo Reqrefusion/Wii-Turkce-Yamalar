@@ -1,0 +1,20 @@
+﻿format,file,locale,native_ID,index,state,source_text,offset,length,raw_utf8_hex
+STR,Strings_English.str,English,21a99719,0,active,Nachi you are cool!,59,20,4e6163686920796f752061726520636f6f6c2100
+STR,Strings_English.str,English,21a9971a,1,active,Greeting3 Greeting3!! Yo Yo Yo!,79,32,4772656574696e6733204772656574696e6733212120596f20596f20596f2100
+STR,Strings_English.str,English,3ae47039,2,active,"Hello1
+wow",48,11,48656c6c6f310a776f7700
+STR,Strings_French.str,French,,,empty_bank,,,,
+STR,Strings_German.str,German,,,empty_bank,,,,
+STR,Strings_Japanese.str,Japanese,21a99719,0,active,テジォ,58,10,e38386e382b8e382a900
+STR,Strings_Japanese.str,Japanese,21a9971a,1,active,グループ,68,13,e382b0e383abe383bce3839700
+STR,Strings_Japanese.str,Japanese,3ae47039,2,active,ボマヒ,48,10,e3839ce3839ee3839200
+STR,Strings_Spanish.str,Spanish,,,empty_bank,,,,
+XML,Strings.xml,English,Greeting,0,active,Hello1\nwow,,,48656c6c6f315c6e776f77
+XML,Strings.xml,Japanese,Greeting,0,active,ボマヒ,,,e3839ce3839ee38392
+XML,Strings.xml,Chinese,Greeting,0,active,傷,,,e582b7
+XML,Strings.xml,English,Greeting2,1,active,Nachi you are cool!,,,4e6163686920796f752061726520636f6f6c21
+XML,Strings.xml,Japanese,Greeting2,1,active,テジォ,,,e38386e382b8e382a9
+XML,Strings.xml,Chinese,Greeting2,1,active,桓梐傅,,,e6a193e6a290e58285
+XML,Strings.xml,English,Greeting3,2,active,Greeting3 Greeting3!! Yo Yo Yo!,,,4772656574696e6733204772656574696e6733212120596f20596f20596f21
+XML,Strings.xml,Japanese,Greeting3,2,active,グループ,,,e382b0e383abe383bce38397
+XML,Strings.xml,Chinese,Greeting3,2,active,內地昨日宣布推出,,,e585a7e59cb0e698a8e697a5e5aea3e5b883e68ea8e587ba

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="S7DP" />
+  <options>
+    <section name="Angry Birds Star Wars Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- XGSL metin cevirisi + XGSF/XGST Turkce glifler -->
+    <file disc="/Data/localization/font_credits.fnt" external="S7DP52/files/Data/localization/font_credits.fnt" />
+    <file disc="/Data/localization/font_credits_00.xgt" external="S7DP52/files/Data/localization/font_credits_00.xgt" />
+    <file disc="/Data/localization/font_headline.fnt" external="S7DP52/files/Data/localization/font_headline.fnt" />
+    <file disc="/Data/localization/font_headline_00.xgt" external="S7DP52/files/Data/localization/font_headline_00.xgt" />
+    <file disc="/Data/localization/font_headline_01.xgt" external="S7DP52/files/Data/localization/font_headline_01.xgt" />
+    <file disc="/Data/localization/font_large.fnt" external="S7DP52/files/Data/localization/font_large.fnt" />
+    <file disc="/Data/localization/font_large_00.xgt" external="S7DP52/files/Data/localization/font_large_00.xgt" />
+    <file disc="/Data/localization/font_medium.fnt" external="S7DP52/files/Data/localization/font_medium.fnt" />
+    <file disc="/Data/localization/font_medium_00.xgt" external="S7DP52/files/Data/localization/font_medium_00.xgt" />
+    <file disc="/Data/localization/font_small.fnt" external="S7DP52/files/Data/localization/font_small.fnt" />
+    <file disc="/Data/localization/font_small_00.xgt" external="S7DP52/files/Data/localization/font_small_00.xgt" />
+    <file disc="/Data/localization/text_embedded.xlc" external="S7DP52/files/Data/localization/text_embedded.xlc" />
+    <file disc="/Data/localization/text_game.xlc" external="S7DP52/files/Data/localization/text_game.xlc" />
+    <file disc="/Data/wii/hbm/homebtn_eng.arc" external="S7DP52/files/Data/wii/hbm/homebtn_eng.arc" />
+    <file disc="/Data/localization/eula_wii_en.txt" external="S7DP52/files/Data/localization/eula_wii_en.txt" />
+  </patch>
+</wiidisc>

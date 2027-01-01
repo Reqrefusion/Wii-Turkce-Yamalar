@@ -1,0 +1,1034 @@
+{
+  "game_id": "SD6PTV",
+  "official_turkish": {
+    "global_key": "FLAG_TU;Türkçe",
+    "fst_proof": [
+      "DATA/files/global/strings/copyright_tur.txt",
+      "DATA/files/language/images/btn_flag_tu.img",
+      "DATA/files/language/images/btn_flag_tu_down.img",
+      "DATA/files/language/images/btn_flag_tu_over.img"
+    ]
+  },
+  "source_files": {
+    "files/TestC1T1/strings_deu.csv": {
+      "size": 510,
+      "sha256": "860b65ca8d8e01f9c61d5235f69b8edb687e155b378f2978168a1ff5bb95f6cf",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T1/strings_fra.csv": {
+      "size": 502,
+      "sha256": "05b32e294fa134ecdd52c9dab3a22813b35d056e236fbac53ea37fc2e34d8ae8",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T1/strings_ita.csv": {
+      "size": 548,
+      "sha256": "c2d73b808162405ca9eccb998a890f7aaaf04222609fbe7ed60e05bb877fa791",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T1/strings_spa.csv": {
+      "size": 524,
+      "sha256": "9aef23979a18a573934a54ef0709cb922910530d5f5e8d4abe32e8aae6e9b089",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T1/strings_tur.csv": {
+      "size": 444,
+      "sha256": "b344aa290502ddc05346f4e8471b760df1548e2fec105af5ed53bd71b2d68377",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T2/strings_deu.csv": {
+      "size": 720,
+      "sha256": "7f34a015736eed9eeeef28889b681a74af96306c449e9a5b70ed1fba41195ba4",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T2/strings_fra.csv": {
+      "size": 766,
+      "sha256": "905ccad28ba95e725991da230b9db220c4b63622df90a50a6022fe034426730e",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T2/strings_ita.csv": {
+      "size": 760,
+      "sha256": "9f582cfaf96df8b0a39ba94e44c518c2cf283ba50f33e9a342f644056450e00f",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T2/strings_spa.csv": {
+      "size": 752,
+      "sha256": "460b6b2f2db7600af4b8ce1fc78f995d9fb6d03f0a31bd047dbf4265bb9a360e",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T2/strings_tur.csv": {
+      "size": 688,
+      "sha256": "3c01e79d686c255c6e2c94ab820fb762d2fe66804e2308a8042e319910906c62",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T3/strings_deu.csv": {
+      "size": 660,
+      "sha256": "d9975554748f9b98f4d2bfc8a373681f1309ee33194eed7d55a80a6e04ac587a",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T3/strings_fra.csv": {
+      "size": 644,
+      "sha256": "bcf36e2611eaa24b9c2ce5955bbb418152414d5bbb70baf05e66fc2e0717cb47",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T3/strings_ita.csv": {
+      "size": 684,
+      "sha256": "a8af42700eecbd0f740bec0b18093f9214d2ba28535ebe396e0f6d83de8c2720",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T3/strings_spa.csv": {
+      "size": 636,
+      "sha256": "0d316818e6a30b149630c40259922acdf482fc7237f518d2fdd1ee6e5c9ad0c5",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T3/strings_tur.csv": {
+      "size": 612,
+      "sha256": "0c6932f30160407eca39816a4f4ed4a43be8085c885d528a0dd643e0b0675daf",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T4/strings_deu.csv": {
+      "size": 646,
+      "sha256": "32cd6122f384f8354fd948e88d715c818fd209805db29d904e3e162a6194e164",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T4/strings_fra.csv": {
+      "size": 646,
+      "sha256": "8c788fca1bdedf648119f0a7c379eeced6022a7f18b04db8fa02c1a527f7c3d7",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T4/strings_ita.csv": {
+      "size": 662,
+      "sha256": "78885b4d0f89ce576770aa9cc019003e118f9bd7e9f87715ddce2fe371f3d747",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T4/strings_spa.csv": {
+      "size": 594,
+      "sha256": "f3293fdc6cd68dfec30c45cc00c7ac77c7c8b2031339ee0007405d87ab627c42",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T4/strings_tur.csv": {
+      "size": 572,
+      "sha256": "e8243cc64aa828756b5a1a41f3e4221154d208c398674d13cfdf52dfd5852c69",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T6/strings_deu.csv": {
+      "size": 690,
+      "sha256": "fee3ef15535737b17baba8b91db42255bb39f88003928fd3976cdb83faa74548",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T6/strings_fra.csv": {
+      "size": 712,
+      "sha256": "37375d5ca427427f96a486202be5e2188f7ae7c2710a55f9152c248e69c03302",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T6/strings_ita.csv": {
+      "size": 718,
+      "sha256": "d0209f990089159496fb6c8eea865d10e8a5f372f5e3c8a0a6fe3a63221ffe1b",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T6/strings_spa.csv": {
+      "size": 660,
+      "sha256": "d2f0c9317a0edb3cfa50fb877c0f3ae600cb0210e736290ac410aa3c1a09a4ac",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T6/strings_tur.csv": {
+      "size": 606,
+      "sha256": "2e812cf02148ee5e7d0d498755f970f90eeed1720469f780f274f7bcf9957328",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T8/strings_deu.csv": {
+      "size": 506,
+      "sha256": "46f55ebea6488c4cca22bcd79cd4830c79acfcb3f892050a759fd491855c5b8c",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T8/strings_fra.csv": {
+      "size": 504,
+      "sha256": "9b70bc94b082d13b75265c701f976cb22278e405f9a52d3f4f13cc6fe0c43669",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T8/strings_ita.csv": {
+      "size": 552,
+      "sha256": "2ed0623c11758ac98501f8f754eebd84b5e6b81b2a165b90fee8f9eed695aad8",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T8/strings_spa.csv": {
+      "size": 492,
+      "sha256": "fe980ef1045b761097cab0bfd30f0e4731f47694ff6b3a082d1f402b089eab47",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC1T8/strings_tur.csv": {
+      "size": 438,
+      "sha256": "dbe8cf19915f00259bc64afac16c44f7ffa1870f1735adf4e733530fc5d86b02",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T1/strings_deu.csv": {
+      "size": 418,
+      "sha256": "7965274f98aec7d9e0c3a4062edf22bf957ea3cec8588e31c8cca1d4d4e0226d",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T1/strings_fra.csv": {
+      "size": 410,
+      "sha256": "3ca3d00fe8b3f4734024032e0ec1160e82d6a546809ce684d9f2db4537cf5fc4",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T1/strings_ita.csv": {
+      "size": 456,
+      "sha256": "0f5ef73db38dbfdfde5ffc3fadffd8ee293d514479e20d18585336a9e8e58ddc",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T1/strings_spa.csv": {
+      "size": 432,
+      "sha256": "f87f5c911da4d85dd234a1780b464c926d66714d675012bc3819c6f4787175f3",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T1/strings_tur.csv": {
+      "size": 352,
+      "sha256": "1bb505b5693c567441dacec37cb1b7292894c08417f52db684d2822e4a0a16fc",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T2/strings_deu.csv": {
+      "size": 458,
+      "sha256": "a6113d571f2f4beb5b8f0ffb8decfd2af127cfe59b947991ef91e9823fc2e932",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T2/strings_fra.csv": {
+      "size": 480,
+      "sha256": "d9d5e76b92a346570cfbf83db6ca42d6735db2b5a6754fdcd762e00d42dc4d3b",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T2/strings_ita.csv": {
+      "size": 476,
+      "sha256": "cb390f0e623ca347b7d03b03ddc9703759447a924a78c3a81fb1f118e51d1c5d",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T2/strings_spa.csv": {
+      "size": 472,
+      "sha256": "4daafacfac681fd12f352cedf1dd9c60937a0b01a713b0a68a6d52430c158b07",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T2/strings_tur.csv": {
+      "size": 434,
+      "sha256": "9bf91b46ccbe699d210ff2b109f16df6bb11e90b4ced79039554f54d3a7ed5ac",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T3/strings_deu.csv": {
+      "size": 652,
+      "sha256": "24e94cfb1df04e0ba31dfb4265bccfdcc8724e98e89a5fb9165ff63ee09a0cdb",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T3/strings_fra.csv": {
+      "size": 646,
+      "sha256": "f29d38f3892c23f86330e43eaf4f36d2786f19e46613a77b8fdbabc110c9c637",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T3/strings_ita.csv": {
+      "size": 738,
+      "sha256": "4374f1ed2494feb847455ebb49c407a455c0761b93b7d7685934ee5e3a322b2b",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T3/strings_spa.csv": {
+      "size": 680,
+      "sha256": "1a011d721803e07bd187e6fdeed9d8070118de02bd90d905f27ad6671226cc00",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T3/strings_tur.csv": {
+      "size": 606,
+      "sha256": "efcabf551d3d54f49e245cb0b43589c62a65b37e8c6391571563c8774e875635",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T4/strings_deu.csv": {
+      "size": 524,
+      "sha256": "0ae81cf29aec70f961dc519558c3462b3abe28f88b1055e4de43730ce181825b",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T4/strings_fra.csv": {
+      "size": 524,
+      "sha256": "58f5f3a65f99a63db3076ef8a5e989bb14ac8396d245e89e391145817656d141",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T4/strings_ita.csv": {
+      "size": 540,
+      "sha256": "2b1ab7ce51a605b087ef9ef33e642692527a28ca594510c895a78d1b9aeea64e",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T4/strings_spa.csv": {
+      "size": 472,
+      "sha256": "ca0fdc2729aa32afeb894893ac8a1499af43b0967860e7827286b2b5f7c91705",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T4/strings_tur.csv": {
+      "size": 450,
+      "sha256": "a54c60a355b8ef067f7a7f974d487905de232fccb81c23e53001620d54984feb",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T7/strings_deu.csv": {
+      "size": 700,
+      "sha256": "de7c22c974a7e424deac7d7ea6c6b08c30d6aede233e6dee546cb11c62ea54f4",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T7/strings_fra.csv": {
+      "size": 758,
+      "sha256": "8ab4968e2a342a7f07cc3e5a721fcc8031bc9a702f956c3726a95d795a8e7055",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T7/strings_ita.csv": {
+      "size": 730,
+      "sha256": "2857f30debd4a9a6bb36aece9030c47a25ae90d97014b61132fbba77506fc2f6",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T7/strings_spa.csv": {
+      "size": 676,
+      "sha256": "663e24d5e4144d3b9eeb4b7210dd2d2bc5a605530dbd31bf6a1e9d3c6476a64a",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T7/strings_tur.csv": {
+      "size": 618,
+      "sha256": "24e44ca0afd92c2fb2c03d073c5560ea40384245d734fdb5cbb1e4fb43b951b5",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T8/strings_deu.csv": {
+      "size": 594,
+      "sha256": "fa3ab8d64e9716301b06af12eb49863023c24982a652172935a0b0e241426199",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T8/strings_fra.csv": {
+      "size": 638,
+      "sha256": "41e4c64900271e48f63f1bf770d700e8553c34f49e47dc7d5a381f6c09855ebe",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T8/strings_ita.csv": {
+      "size": 696,
+      "sha256": "de45fa6abd5df1ccf5990d4a528fff201e64a2e081bc03244c70ee6359e75efa",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T8/strings_spa.csv": {
+      "size": 626,
+      "sha256": "ed21734be72a433816d095d914c11cad0b004df4e1f2137c2037210978cfb863",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC3T8/strings_tur.csv": {
+      "size": 566,
+      "sha256": "d058855487906bee2002fff84cd48279c03f52b9ecd539b96d63957e121b5f01",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T1/strings_deu.csv": {
+      "size": 626,
+      "sha256": "27eed0f2cbda2d90acdec84da183021831348fdf4c77fe9e9c92be3dbd96a680",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T1/strings_fra.csv": {
+      "size": 660,
+      "sha256": "136d918b106e1f033e238bf5d5a69a014e19b7c5b140dc59fafa30364b25e5a4",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T1/strings_ita.csv": {
+      "size": 686,
+      "sha256": "029a749016749e61e06548974428be9fb2a05aec23594a85a776a40aa19fb753",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T1/strings_spa.csv": {
+      "size": 656,
+      "sha256": "3802dcb0529d1cdbebf4111bf18591c82a19eb957da26862234be58187b629b9",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T1/strings_tur.csv": {
+      "size": 604,
+      "sha256": "8f4dd88f393603bfc6f0d9f15fe9b873cb06ad7af0cc1ff217d4b84e13dbcfa0",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T3/strings_deu.csv": {
+      "size": 480,
+      "sha256": "961f349c38664ce35d4dde715ae89b86858e81e5c12143b9f57245e824f899b3",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T3/strings_fra.csv": {
+      "size": 450,
+      "sha256": "1f9adf1a018b6ddb305d3dc2437891532aaecb0843b4e886b51f64865816133b",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T3/strings_ita.csv": {
+      "size": 500,
+      "sha256": "1367dedff8b07168434a1ca8d8d309c08fd132c8c13c5b78c4b158d468886925",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T3/strings_spa.csv": {
+      "size": 466,
+      "sha256": "60f964e86f0a00e45963d597626778410d66538b5b4dd22d84bee1456bca3297",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T3/strings_tur.csv": {
+      "size": 434,
+      "sha256": "9317116b0cf8c7b5037ca9da94ca9284b853824e348b88a00203be7298220b6a",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T7/strings_deu.csv": {
+      "size": 728,
+      "sha256": "68a9c6a500eafb512f22ec6dbbb4083b75e189d660d5bb64375e8e29038ae65c",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T7/strings_fra.csv": {
+      "size": 788,
+      "sha256": "5bc2c3892be6a0d335bfb4f9e6796985fe324cf834a0bafc9545aa68d3cab83b",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T7/strings_ita.csv": {
+      "size": 720,
+      "sha256": "3a102578a823c6b93059ebb57a1babd55b0426c76858a29fc6168adbb8174a6f",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T7/strings_spa.csv": {
+      "size": 698,
+      "sha256": "7d9d441624a4e6a09380de76f2dde9f3240e262f6bd0ce43c71cea87ffd65745",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/TestC4T7/strings_tur.csv": {
+      "size": 628,
+      "sha256": "092bec8faccb05bb4f440cbfa1c8fdaf65383972ebb70a34969f2ae29b6dd138",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 4,
+      "eol": {
+        "CRLF": 4
+      }
+    },
+    "files/global/strings/strings_deu.txt": {
+      "size": 45054,
+      "sha256": "8627a715af0878672cb7b05569476fef037c5596f9068bf76b07d8bbff661d6a",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 317,
+      "eol": {
+        "CRLF": 317
+      }
+    },
+    "files/global/strings/strings_eng.txt": {
+      "size": 42388,
+      "sha256": "fe11a2233e39cf71d26075f307f0f6ae410f78d72e5cb8cbfa3a0f986c6684d4",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 317,
+      "eol": {
+        "CRLF": 317
+      }
+    },
+    "files/global/strings/strings_fra.txt": {
+      "size": 43760,
+      "sha256": "a05b66736a72c95d488a8736f33af47076a08458f2e8e2efef00178788fb8694",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 317,
+      "eol": {
+        "CRLF": 317
+      }
+    },
+    "files/global/strings/strings_ita.txt": {
+      "size": 44632,
+      "sha256": "c2a0adb66151b0aaba305d203866ce485430b5551a225cf5a576d3f8533610f1",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 317,
+      "eol": {
+        "CRLF": 317
+      }
+    },
+    "files/global/strings/strings_spa.txt": {
+      "size": 43430,
+      "sha256": "cf79a4c5ca120f13c6faa903b2ff1ddcbf365e73ce3517afcfb72d75a5ff3fc6",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 317,
+      "eol": {
+        "CRLF": 317
+      }
+    },
+    "files/global/strings/strings_tur.txt": {
+      "size": 43726,
+      "sha256": "51911529daa95b1bcec09d26ac4a3a7b59d448cb17630ff07767f3581e54366d",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 317,
+      "eol": {
+        "CRLF": 317
+      }
+    }
+  },
+  "global_keys": 317,
+  "global_records": 1902,
+  "exercise_banks": {
+    "files/TestC1T1": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC1T2": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC1T3": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC1T4": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC1T6": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC1T8": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC3T1": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC3T2": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC3T3": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC3T4": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC3T7": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC3T8": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC4T1": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC4T3": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    },
+    "files/TestC4T7": {
+      "languages": [
+        "deu",
+        "fra",
+        "ita",
+        "spa",
+        "tur"
+      ],
+      "reference": "deu",
+      "missing_languages": [
+        "eng"
+      ]
+    }
+  },
+  "exercise_records": 300,
+  "exercise_alignment": {
+    "source_only_no_metadata": 140,
+    "native_unique_metadata": 160
+  },
+  "physical_records": 2202,
+  "output_sha256": {
+    "dil_karsilastirma.csv": "3d003c7fdc4a65fda7ed5d847dfb2ef337851043a460a13ae369d8a0d6774d83",
+    "dil_kaynak_satirlari.csv": "7d5845f65718792de1aa5a31e4e2ba2472bd3dad1882c53c8f87755eea23fa85",
+    "dil_alistirma_karsilastirma.csv": "c7d3f485d33a68b4963dbd112fd93775cc5dc74be1b94a34d4f7274204c3d31b"
+  }
+}

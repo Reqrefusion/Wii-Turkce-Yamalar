@@ -1,0 +1,631 @@
+{
+  "script": [
+    {
+      "canonical_id": "2580",
+      "alternate_source_locales": [
+        "fr",
+        "it",
+        "jp",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "9b05c92c6a4cf93d1ce3782c9d13dedfe4e44fc25cbcceed054101c0d258086e",
+      "new_sha256": "a4a18ec3d7ae08c7a9ccbed4f412313dec6791016642b45d3c5845a6c5b4c5ed"
+    },
+    {
+      "canonical_id": "2603",
+      "alternate_source_locales": [
+        "de",
+        "fr",
+        "it",
+        "jp",
+        "sp"
+      ],
+      "uses": 2,
+      "old_sha256": "30ab802fef46a73115d6e3389b10215b6c58b3de052c54de9cc5d756e8a153fa",
+      "new_sha256": "32db62a235c4b75bd6df9f6f454d41fbebd826261915c727a3c8f335bb084f15"
+    },
+    {
+      "canonical_id": "2809",
+      "alternate_source_locales": [
+        "fr",
+        "it"
+      ],
+      "uses": 2,
+      "old_sha256": "c341cae176a1638e54a80c9f548b32b91294e00a6e98d5f52871331250563e51",
+      "new_sha256": "388080bf3999f295a9b2794229f374e26e952004b56e30a479c38397be0fc609"
+    },
+    {
+      "canonical_id": "2840",
+      "alternate_source_locales": [
+        "fr",
+        "it"
+      ],
+      "uses": 2,
+      "old_sha256": "eacd21529bbbc965e9a54b7ab17e7acb9e9b8f00ceef208a545dc09deb32a26d",
+      "new_sha256": "19810df27a2f31af131e7198dc87391df0353a0a3a9b483b568433d49a129277"
+    },
+    {
+      "canonical_id": "3018",
+      "alternate_source_locales": [
+        "de",
+        "fr"
+      ],
+      "uses": 2,
+      "old_sha256": "5c5158285d12819ebb76fcfe3c96e41e91916da9824f211fb3978e12dbc3b48c",
+      "new_sha256": "b66c1bfe4738bf62d1020b25289d2c013cb7ff8e7e874d225ec8245acea934e5"
+    },
+    {
+      "canonical_id": "3080",
+      "alternate_source_locales": [
+        "de",
+        "fr"
+      ],
+      "uses": 2,
+      "old_sha256": "134567aaffd8b28d9173d87fd29643442b444baf79b815d255bb52fb0140935b",
+      "new_sha256": "b34711d19556680de815f54cc80a1a138bca00c29dd9ed578c213dfacd67c0db"
+    },
+    {
+      "canonical_id": "3116",
+      "alternate_source_locales": [
+        "de",
+        "fr"
+      ],
+      "uses": 2,
+      "old_sha256": "775cc43dbda6f11bcae5ed90c0fc35f48c85a6bd851e3ab7d786a52eb3f2114b",
+      "new_sha256": "8e5c0e3e6207c838e756a8b68a5ba7c2f0ae9ce5c92f209e32d5c7657db2f469"
+    },
+    {
+      "canonical_id": "3609",
+      "alternate_source_locales": [
+        "de",
+        "fr",
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "b1e2522d92db9903d9b81fb6fa17fee033c0b6a7f86f6e29195205accc59b3b2",
+      "new_sha256": "4faeba450d40437b21cc6949a013313ca95ed62f0c36013ac13bb196bab9a541"
+    },
+    {
+      "canonical_id": "3653",
+      "alternate_source_locales": [
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "1ee87e0ab7e8610cfb0251429f83d813432b1f6a203855ec2c833f993e2be6e5",
+      "new_sha256": "bfdc6e9bf855e70ed1bd3bd4a0186c54c9167de6640ddfbe503a9f943f550783"
+    },
+    {
+      "canonical_id": "4010",
+      "alternate_source_locales": [
+        "fr",
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "a77f6e908b51aa081fea21ec445ebd3698cb8aa5128a8aeecf0692849d055c33",
+      "new_sha256": "ad975a7515f10607a1b4daa2bc8304f385da15d96bf6ee0054092477e6845390"
+    },
+    {
+      "canonical_id": "4011",
+      "alternate_source_locales": [
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "1ef38d519ebf42f036fe39732e65a92a8c73c7ffa98665c629408a8327617605",
+      "new_sha256": "d9a9da9318dcc6568d61da27f9a1f54c21ee6ff5833d7794311080eaf5f284e3"
+    },
+    {
+      "canonical_id": "4101",
+      "alternate_source_locales": [
+        "de",
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "4866331c092fd4bc0ae914ba5f2a25e6968062393bc58fbfb44c5f61938fe62b",
+      "new_sha256": "cc4624699ab45d41a2ba8b1f17d51b081e6aa629e3e3a16ff53baafd9123a8d2"
+    },
+    {
+      "canonical_id": "4131",
+      "alternate_source_locales": [
+        "fr",
+        "it",
+        "jp",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "774dc846afec742147bb605c11ae35f309ffc0b5f36a64d41c7afa5da6a8e2a3",
+      "new_sha256": "429cfd19b5ae493a27bed2f10fdf48d856edea1aad05046c1f7c680730290e98"
+    },
+    {
+      "canonical_id": "4135",
+      "alternate_source_locales": [
+        "de",
+        "fr",
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "ee367652ae703e81e38d3d883b8e241fc4b00c42133fe2fd61602b7d1f3eff78",
+      "new_sha256": "53f526dd6b8b2bf18c5df5c08c11cc4b90aec1878dcce2965e242aa633838550"
+    },
+    {
+      "canonical_id": "4282",
+      "alternate_source_locales": [
+        "de",
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "4ceaa2c9948f0216d32142bafcb5d17776f7a731f29355f0f77c6125762f332d",
+      "new_sha256": "cca4f0f8f19a1bef9f5ec9e518b6eec82a65c331dc37c8681dacaef21e613036"
+    },
+    {
+      "canonical_id": "4331",
+      "alternate_source_locales": [
+        "it",
+        "jp",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "5899562733635f434e01aa08c87135c4253138ba782aeca7425570a1792159f7",
+      "new_sha256": "4a74af4985d226a10d71ec298fe5f7b7d95dd77798592cbeb28fefb59f46235f"
+    },
+    {
+      "canonical_id": "4367",
+      "alternate_source_locales": [
+        "de",
+        "fr",
+        "it",
+        "jp",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "495894a5598333f59f21084dd37605628e5f0930462c2a05772e63f41191d7a1",
+      "new_sha256": "1adc30c6860afb842e627dddde4fd58158175e9f123fb5a92c20534d6a2c9630"
+    },
+    {
+      "canonical_id": "4523",
+      "alternate_source_locales": [
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "107f8c089184594b2158947f440766a2ec46d2ef06e241d847999b7e847ad090",
+      "new_sha256": "29cbe5e7db149aafd584f3a156def5452c65ec84d37f962390931bb424f0f338"
+    },
+    {
+      "canonical_id": "4924",
+      "alternate_source_locales": [
+        "de",
+        "fr",
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "742de2bea3e4697686b5705687697d3a6473bf560054a4bba6c67b37ad69af43",
+      "new_sha256": "ed6764b0c95917c9ad9f60765a3bfc0e981715a3ef187cfe92f8dfa70f6e2589"
+    },
+    {
+      "canonical_id": "5067",
+      "alternate_source_locales": [
+        "de",
+        "it"
+      ],
+      "uses": 2,
+      "old_sha256": "748787a27c6a967803f55372d14f1d4da636f418237b8202133fd23c01d87660",
+      "new_sha256": "7287e26029e8e2ee2d773d99079f0f29b8211938445408e5820ccca881263509"
+    },
+    {
+      "canonical_id": "5176",
+      "alternate_source_locales": [
+        "de",
+        "fr",
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "3f4c628425563864a113ffc2e0fabc1b356bc7ce55540a2b82354bc154e1c301",
+      "new_sha256": "b08156b34d960651be662e62724612f1a1bff92af2989f52ffeb418d315451d6"
+    },
+    {
+      "canonical_id": "5331",
+      "alternate_source_locales": [
+        "fr",
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "f5b5adc17357eefd9e52f573f07dbfe36e61b008210c879efaac00d1bd95940f",
+      "new_sha256": "322fc7e6fedd7732440b3afd77998c656c53c25ca1580d8e314a99d74a292de2"
+    },
+    {
+      "canonical_id": "5366",
+      "alternate_source_locales": [
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "5db19f587b73a44e32a96be038d3b3c7192660f486c920239b3cd35616fcca4d",
+      "new_sha256": "6fc1c3dec90f7cbaf2fc6f3d47cf7eeb2b47db231d58cc2a1a77f4ce5f95dc6d"
+    },
+    {
+      "canonical_id": "5432",
+      "alternate_source_locales": [
+        "de",
+        "fr",
+        "it",
+        "jp"
+      ],
+      "uses": 1,
+      "old_sha256": "92b789778a82a178d1ba5e5eeebc1f1897c1602a5acff47ca1a2e49ec6ad254c",
+      "new_sha256": "7bdb005ce80bfbcef0722e970884eaf5f9ae91f1590ee1cfb8be474e2631cae7"
+    },
+    {
+      "canonical_id": "5523",
+      "alternate_source_locales": [
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "2b306f285bd958b7cf586bd0521ae39a6347191c1795a1f0705feff8283f1de0",
+      "new_sha256": "75da5800f4d87bfa6a0371359763490bb7f4385186f4266cf91ab3ce7c172d27"
+    },
+    {
+      "canonical_id": "5575",
+      "alternate_source_locales": [
+        "fr",
+        "it"
+      ],
+      "uses": 2,
+      "old_sha256": "8902bc7b7e305d83fe1f6ecb2bfd05470b5dfd1bc166f60f76eb45422566e77e",
+      "new_sha256": "89b3d12fef758a7761e17369d73990c84627ce37e5d8fa9d7a9c4f98d61a8172"
+    },
+    {
+      "canonical_id": "5771",
+      "alternate_source_locales": [
+        "it",
+        "sp"
+      ],
+      "uses": 1,
+      "old_sha256": "685f3e5bb352af7f527e1342dde8f37dcd95a2d1028ae7b5cb2ccb5059bac75f",
+      "new_sha256": "d7df8bc9c162cb42c3042a86ceac5ef76d9318affc1435453c2498b9951a5ade"
+    }
+  ],
+  "bdat": [
+    {
+      "canonical_id": "7420",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "a904f536da789d03386e36466248b40cd505131186ab4d51b9017304c609d07b",
+      "new_sha256": "917914eda480704b426c80005df266a31cc6637b1fd1550e0c7fafa85bec3889"
+    },
+    {
+      "canonical_id": "8397",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT"
+      ],
+      "native_refs": 1,
+      "old_sha256": "8227fc8e5bdcf7a40c4317f71d460f2265623928342861e4aee6aea5363528c7",
+      "new_sha256": "49fe11abf50c8ec6333bde11a2ec7d8e85852fe6dd4a63fe931a397ec0826245"
+    },
+    {
+      "canonical_id": "8398",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT"
+      ],
+      "native_refs": 1,
+      "old_sha256": "f194dfbf1c45f1747f3cb5162329feb5abe46f68649ff9b867ad120e01d15d32",
+      "new_sha256": "60e10d86a0915181a97269f4c2d8fb2a12a489e7e9041c70eb0f11dcfcab35ed"
+    },
+    {
+      "canonical_id": "8402",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT"
+      ],
+      "native_refs": 1,
+      "old_sha256": "28e1721ba39f4485878d07889ae243e87149632d75f2195f29552e0040dfe887",
+      "new_sha256": "f4f136b7df1d551ca7bba790d84dc25429dba604e2c115eae3d1420d8f825ba6"
+    },
+    {
+      "canonical_id": "8432",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT"
+      ],
+      "native_refs": 1,
+      "old_sha256": "40add243c0306fcbf0f1aabebcfa99019040f238ce1605a79815c80395d54dac",
+      "new_sha256": "d77028cc3635e7d696fdaed4602d917e28ac66ac38b13d1054461bfa95f4f8e2"
+    },
+    {
+      "canonical_id": "8437",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT"
+      ],
+      "native_refs": 1,
+      "old_sha256": "983659556ab1085ac42b6b23b1197b4c86e1f4a69a2ade0256c6bd117045aaf7",
+      "new_sha256": "7f5cee0178d6f742c6f1b062fa7539eee3bdd5df583642323e3d52274830219f"
+    },
+    {
+      "canonical_id": "8572",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "f0149714725f9af4fe55fa08ac9bcf29422631bd875e869a5d37032ec94505d1",
+      "new_sha256": "00c6cf99ff05016951dab7455eb2bc8199d4953977fe2402a0266db8168aad3d"
+    },
+    {
+      "canonical_id": "8634",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "2ba6f7e26adad6193f20f7a29df8b9dd4d1a098967ebb6ab2435fd74ae9093cc",
+      "new_sha256": "6ceab43c153b22b9191f384180d47a162bb12291ad0ad4f72a64fdc961e2a4f4"
+    },
+    {
+      "canonical_id": "10038",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "58dfd0726fe278e2c6a9cae810b17f02323a279c51cd7a158f329f9b35082706",
+      "new_sha256": "cd5a5d71d509cbf208b6bc9825a359eb53fee0e80aa1e14da00eb996637ad88a"
+    },
+    {
+      "canonical_id": "10095",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "4a920a9f3dfa4cf22e613d8cb3427d125765a508d29e2d168a3caec3b1a722c1",
+      "new_sha256": "4b94b92ad1361713fcb312687fff2f13c3c9663175af67552c7bdf0bf9010e31"
+    },
+    {
+      "canonical_id": "10160",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "5084d0fd93a6750f9b621c0589591e518031e6568d5204563b6ea3262415867d",
+      "new_sha256": "0e47e34b097594449713d2874a1909a7b30fa1083559ac67ebb22ee1c2eb27a4"
+    },
+    {
+      "canonical_id": "10239",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "148cd4316c72bcc079fbb8df576309b3f08be9a27451737f275a10336ee806b3",
+      "new_sha256": "c1793aa4072de3c3ad0825f7e0e02d523969c143888b45ed2a8bf3ec5168d1a3"
+    },
+    {
+      "canonical_id": "10309",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "76a8b3db10baf74ae668071618f32422bbb94a6a87107758f8d3bfaf740e46a8",
+      "new_sha256": "b8f96496bede4f4c839dddfbd779ef750d7ffafc6a47c203742ea86d5a56ff5d"
+    },
+    {
+      "canonical_id": "10362",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "f037952e435ae296c9a6499d9c1d053ae5fcc4610308b20f3a6877d962d8f174",
+      "new_sha256": "0b3d9aeace3c03cefe51af525eb71e43cc27345cf7426a3bd753cbf90fc79119"
+    },
+    {
+      "canonical_id": "10464",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "9b649455185fbac6189ae3f9e867fc01f75904f89a47394442f8c51de4816644",
+      "new_sha256": "7c35b27535303ac3a49dc6f0b4e2035d85ecab9ca8afde2672da40b91a9caf47"
+    },
+    {
+      "canonical_id": "10487",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "a7b41707e8bb5b3d74ffe6967cd7b7df73ee6df69ce65476b7ac165a105b43ed",
+      "new_sha256": "77e417eeb834354ce3613e3c2ef5effcba652337041003f42e989d885b736745"
+    },
+    {
+      "canonical_id": "10583",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "2bd8f4a6fefd4e63387e7fe23125decba040846e0364dabf00ce65259fea4754",
+      "new_sha256": "ab8cfb8fd6939afb2a84f0475705e2d05f1e0b79937c1e07acdadf55f4b35d4a"
+    },
+    {
+      "canonical_id": "10586",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "afaaca1f007ec07ece5286cbfce0fcf8bc9c8459106881b123a2284be3f2c3c1",
+      "new_sha256": "d138803f0b2a92c3e59d231c498b032047f94f69c274ea979e94b5227029f373"
+    },
+    {
+      "canonical_id": "10692",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "448a42194ce20bf61e604dcb48daef7db713b556eb26f7ffe103b9c46274e8a1",
+      "new_sha256": "259ce0f8a46b6be05a902c7389699bb70af0b1ed443ed739f239a7d02a662f79"
+    },
+    {
+      "canonical_id": "10696",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "665234175053abd23ab499f8e531aaa78ca8dd116c348defbf1214c223adb5bb",
+      "new_sha256": "1a4daef9061842cfc0b8a21800d490491c9ae33fcca88cced133c94a537c2e8d"
+    },
+    {
+      "canonical_id": "13968",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "909a51b321afaf8477203a095be482334f1df5aa36da120b2e29c20918ef04af",
+      "new_sha256": "58ad18665b551664f4ff8df6cc3f278d538698e66f9e1fc302fe3b66eb524178"
+    },
+    {
+      "canonical_id": "14321",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "4dcbb7ecd7a2c0d3559705e3fa3ee46ace520eeefceb9fe25b10d8b8daa1de6d",
+      "new_sha256": "9e37fea5d99a1aa1c8d4b3d48387848d84b00305a732a7a074ba6e776012533e"
+    },
+    {
+      "canonical_id": "14412",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "b0dda8fa159f81b65c724901e1ea235d29b73f5680de69f0523a4d14e9a1d4a5",
+      "new_sha256": "ddc7a86f197cd50395cb1b884d660c6736f141dc154510b36de8a16f795b7a3d"
+    },
+    {
+      "canonical_id": "16038",
+      "alternate_source_locales": [
+        "DE",
+        "ES",
+        "FR",
+        "IT",
+        "JP"
+      ],
+      "native_refs": 1,
+      "old_sha256": "2e070faa43f2446b8871d90687e047da7495056162fcb18db1ad1e39e8d91a2c",
+      "new_sha256": "a3db65b5bd23067baad024ce847592dce9b063c63204a642a89b435a2daceea9"
+    }
+  ],
+  "payloads": {
+    "lang/en/static.arc": {
+      "old_sha256": "78a09ffe8c813ad24fa5818ef6ed34281e6faabbc5c7e7b4b4e06e79b56de4f5",
+      "new_sha256": "deba55b21cf13de5360983ffe3e6c7e7eb0566a38b3e68d5362346832ed93b3c",
+      "bytes": 2381048
+    },
+    "common/en/common.pkb": {
+      "old_sha256": "48dc740448e223b98b6da9c9e828ac2466d9f4ba33f5bb0dc99834e1f56bdb4c",
+      "new_sha256": "817aa61e65612190ac75f6a9164bdd90bbe34a66e452c581419a070dac0715b3",
+      "bytes": 464896
+    },
+    "mapbdat/en/mapbdat.pkb": {
+      "old_sha256": "3e771184348960f5771a5c7c86858929bce1811b2c95282690ec51ee18553ada",
+      "new_sha256": "0ae91585d3ffadc55fd512ae97a1edacf375e08cbdddd5c7660ce60c27d7da01",
+      "bytes": 1607680
+    },
+    "script/en/script.pkb": {
+      "old_sha256": "d6f69971e47eebaf64564deb87865dcbbfa3707b41adb6efb9b60cc7dde7c040",
+      "new_sha256": "478092520e35004f2de1ebb263c7acdd3c1267790a18c018b3a7f8310124f8d6",
+      "bytes": 23973888
+    }
+  },
+  "method": "Manual EN translation redaction with actual aligned native locale evidence; no control, source text or metadata changes."
+}

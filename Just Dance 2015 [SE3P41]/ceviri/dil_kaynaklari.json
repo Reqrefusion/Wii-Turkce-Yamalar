@@ -1,0 +1,150 @@
+{
+  "game": "SE3P41",
+  "sources": [
+    {
+      "locale": "DA",
+      "kind": "source_locale",
+      "archive": "/files/Bundle_WII.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_danish.loc8",
+      "absolute_offset": 30866945,
+      "header_hex": "000000010000000d00001575",
+      "tail_offset": 242509,
+      "tail_hex": "0000000000000000000000060000000e000000000000000e0000000e0000000e0000000000000000000000040000000000000000000000000000000200000002000000020000000200000002000000000000000e",
+      "record_count": 5493,
+      "sha256": "ae7766389fc4940ca357229a881e963d376625535fa41e4e04e20541c4c36f3b"
+    },
+    {
+      "locale": "DEV_REFERENCE",
+      "kind": "auxiliary_reference",
+      "archive": "/files/Bundle_WII.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_dev_reference.loc8",
+      "absolute_offset": 31109538,
+      "header_hex": "000000010000001200001575",
+      "tail_offset": 238198,
+      "tail_hex": "0000000000000000000000060000000e000000000000000e0000000e0000000e0000000000000000000000040000000000000000000000000000000200000002000000020000000200000002000000000000000e",
+      "record_count": 5493,
+      "sha256": "c78d26969d1bf0d09d95b0cc0dcb296cc56903030c67b839d11a14bcede471f3"
+    },
+    {
+      "locale": "NL",
+      "kind": "source_locale",
+      "archive": "/files/Bundle_WII.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_dutch.loc8",
+      "absolute_offset": 31347820,
+      "header_hex": "000000010000000c00001575",
+      "tail_offset": 248372,
+      "tail_hex": "0000000000000000000000060000000e000000000000000e0000000e0000000e0000000000000000000000040000000000000000000000000000000200000002000000020000000200000002000000000000000e",
+      "record_count": 5493,
+      "sha256": "d5c43a2e3268656e9fc625abbd478f8b7e7bbe207f5db00a5409759331933a86"
+    },
+    {
+      "locale": "EN",
+      "kind": "source_locale",
+      "archive": "/files/Bundle_WII.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_english.loc8",
+      "absolute_offset": 31596276,
+      "header_hex": "000000010000000000001575",
+      "tail_offset": 238449,
+      "tail_hex": "0000000000000000000000060000000e000000000000000e0000000e0000000e0000000000000000000000040000000000000000000000000000000200000002000000020000000200000002000000000000000e",
+      "record_count": 5493,
+      "sha256": "5f177dfdefd7ba08e5bd72120a082634a0a5fe1e54fd7f57641edc4fc64b055c"
+    },
+    {
+      "locale": "FI",
+      "kind": "source_locale",
+      "archive": "/files/Bundle_WII.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_finnish.loc8",
+      "absolute_offset": 31834809,
+      "header_hex": "000000010000001000001575",
+      "tail_offset": 246794,
+      "tail_hex": "0000000000000000000000060000000e000000000000000e0000000e0000000e0000000000000000000000040000000000000000000000000000000200000002000000020000000200000002000000000000000e",
+      "record_count": 5493,
+      "sha256": "3beb4fb18a6318534d561abf0ee57c7c896a4cbe5ccd1216c4a059030de14bf4"
+    },
+    {
+      "locale": "DE",
+      "kind": "source_locale",
+      "archive": "/files/Bundle_WII.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_german.loc8",
+      "absolute_offset": 32081687,
+      "header_hex": "000000010000000300001575",
+      "tail_offset": 260977,
+      "tail_hex": "0000000000000000000000060000000e000000000000000e0000000e0000000e0000000000000000000000040000000000000000000000000000000200000002000000020000000200000002000000000000000e",
+      "record_count": 5493,
+      "sha256": "268ad072f4c325df5c13b4797c4f04db9b75bc13bf9e51bc21f1f47f2dde185a"
+    },
+    {
+      "locale": "IT",
+      "kind": "source_locale",
+      "archive": "/files/Bundle_WII.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_italian.loc8",
+      "absolute_offset": 32342748,
+      "header_hex": "000000010000000500001575",
+      "tail_offset": 250776,
+      "tail_hex": "0000000000000000000000060000000e000000000000000e0000000e0000000e0000000000000000000000040000000000000000000000000000000200000002000000020000000200000002000000000000000e",
+      "record_count": 5493,
+      "sha256": "c347d34cc32f1da463fa4e72495cc820b7790acbafe0c63aa8db2d6b0f2e05b8"
+    },
+    {
+      "locale": "NO",
+      "kind": "source_locale",
+      "archive": "/files/Bundle_WII.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_norwegian.loc8",
+      "absolute_offset": 32593608,
+      "header_hex": "000000010000000e00001575",
+      "tail_offset": 239306,
+      "tail_hex": "0000000000000000000000060000000e000000000000000e0000000e0000000e0000000000000000000000040000000000000000000000000000000200000002000000020000000200000002000000000000000e",
+      "record_count": 5493,
+      "sha256": "4dfdda8e6b3c4072d5432bb95a518e8947338fc57fc91fa000babceeef7f2238"
+    },
+    {
+      "locale": "PT",
+      "kind": "source_locale",
+      "archive": "/files/Bundle_WII.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_portuguese.loc8",
+      "absolute_offset": 32832998,
+      "header_hex": "000000010000000800001575",
+      "tail_offset": 254534,
+      "tail_hex": "0000000000000000000000060000000e000000000000000e0000000e0000000e0000000000000000000000040000000000000000000000000000000200000002000000020000000200000002000000000000000e",
+      "record_count": 5493,
+      "sha256": "2709e3213fe8a8257a8704749a583335f772a383bcf8ce7dfc14be489d66696a"
+    },
+    {
+      "locale": "ES",
+      "kind": "source_locale",
+      "archive": "/files/Bundle_WII.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_spanish.loc8",
+      "absolute_offset": 33087616,
+      "header_hex": "000000010000000400001575",
+      "tail_offset": 257821,
+      "tail_hex": "0000000000000000000000060000000e000000000000000e0000000e0000000e0000000000000000000000040000000000000000000000000000000200000002000000020000000200000002000000000000000e",
+      "record_count": 5493,
+      "sha256": "0564a50feb9cc6ed8cf1c5cad842587db913e0d258c77856138769c705a80ac5"
+    },
+    {
+      "locale": "SV",
+      "kind": "source_locale",
+      "archive": "/files/Bundle_WII.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_swedish.loc8",
+      "absolute_offset": 33345521,
+      "header_hex": "000000010000000f00001575",
+      "tail_offset": 243657,
+      "tail_hex": "0000000000000000000000060000000e000000000000000e0000000e0000000e0000000000000000000000040000000000000000000000000000000200000002000000020000000200000002000000000000000e",
+      "record_count": 5493,
+      "sha256": "a34a950a3dd662895b94f3fd57621388e42e2ba47504e9fc54efcd3c5644057c"
+    },
+    {
+      "locale": "FR",
+      "kind": "source_locale",
+      "archive": "/files/BundleLogic_WII.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_french.loc8",
+      "absolute_offset": 698049,
+      "header_hex": "000000010000000100001575",
+      "tail_offset": 266266,
+      "tail_hex": "0000000000000000000000060000000e000000000000000e0000000e0000000e0000000000000000000000040000000000000000000000000000000200000002000000020000000200000002000000000000000e",
+      "record_count": 5493,
+      "sha256": "26f752b2148fd4694ad61b73e328aedfdda7ac113348245df32dd4817149f380"
+    }
+  ],
+  "notes": "UTF8 TEXT field + exact u32 ID/length, bank header and tail reconstruct source; auxiliary DEV_REFERENCE is not a locale."
+}

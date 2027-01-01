@@ -1,0 +1,1 @@
+İki gerçek native CMPR ekranın yalnız değişen yazı pikselleri RGBA PNG, alfa 0 olan alanlar kaynak çizimden alınır. Native kaynak SHA/ROI, eski mip/CMPR kuralları korunur. RIAP52_STRAP_MODE=generated eski render; strap_work.py --capture tekrar oluşturur.

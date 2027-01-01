@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "python": "3.14.8",
+  "packages": {
+    "Pillow": "13.0.0",
+    "numpy": "2.5.4",
+    "fonttools": "4.68.0",
+    "scipy": "1.18.1",
+    "python-lzo": "1.17"
+  },
+  "fonts": [
+    {
+      "name": "arial.ttf",
+      "bytes": 1045956,
+      "sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404"
+    },
+    {
+      "name": "arialbd.ttf",
+      "bytes": 990008,
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af"
+    },
+    {
+      "name": "arialbi.ttf",
+      "bytes": 725204,
+      "sha256": "d68bdf8ebfe67a72e6db02b104e8062de5e75c358ba9bb7ef5d0e5c70272a1c5"
+    },
+    {
+      "name": "arialnbi.ttf",
+      "bytes": 180084,
+      "sha256": "161b859efd20c69ddebb23012a49f4f2030d56a0c1b9bcfd4df753217ce3e358"
+    },
+    {
+      "name": "ariblk.ttf",
+      "bytes": 167592,
+      "sha256": "10df702864b1f89cb29ba0d6b97c04228338d16807e13e8d8c74b91aba5e5f23"
+    },
+    {
+      "name": "bahnschrift.ttf",
+      "bytes": 361564,
+      "sha256": "eaad201da94cb323401fdb8cc760650803ddf8fd704cb9fa56317e6c69bc6fd6"
+    },
+    {
+      "name": "comic.ttf",
+      "bytes": 272612,
+      "sha256": "fc7fbc3fb456a363f1f719b0ec62ae093c78124bb6da046006ae7e217a6b8575"
+    },
+    {
+      "name": "comicbd.ttf",
+      "bytes": 255972,
+      "sha256": "128fdcfdfdd358e1624c15dd1f84a4d0689e59afcdefb81f8105efb2253b9c00"
+    },
+    {
+      "name": "consolab.ttf",
+      "bytes": 391756,
+      "sha256": "7e8de70c92a891722bd3fbd623db005caab2bfe267e5dab5be46b95a44e0c7f1"
+    },
+    {
+      "name": "courbd.ttf",
+      "bytes": 818292,
+      "sha256": "11e629cef937cd08f942aa1bd994a71302dbe2819c72c6d4c183a623acbb421a"
+    },
+    {
+      "name": "georgia.ttf",
+      "bytes": 219712,
+      "sha256": "38dffcaf1fac89492f7c56c600a14daf36ae42f7c21985cd4134ae113124a58f"
+    },
+    {
+      "name": "georgiab.ttf",
+      "bytes": 207476,
+      "sha256": "72a6cd94fab6c179392075d3fb361e269cdddfad41bb7ab385fa22a37e49a900"
+    },
+    {
+      "name": "georgiaz.ttf",
+      "bytes": 211780,
+      "sha256": "3f9e512f82eaf6f1b7869b82013fb79f6eaf1a41e75a0e7b96f31f35b1022ae4"
+    },
+    {
+      "name": "impact.ttf",
+      "bytes": 206784,
+      "sha256": "d8bbdb72e3f930157824b2e59677d3a912d4512c14a948e6656a2e3fb0c935ad"
+    },
+    {
+      "name": "rockeb.ttf",
+      "bytes": 49168,
+      "sha256": "6c52077681d5d1831b9e8f6621deb82de960418d24fe39d8cdc88778fbb19e30"
+    },
+    {
+      "name": "segoeprb.ttf",
+      "bytes": 167800,
+      "sha256": "3cced0162ddb9e5f1e63ee1b36fd6e581c090318dce1a0af01b77f5ea9952c80"
+    },
+    {
+      "name": "segoeui.ttf",
+      "bytes": 960076,
+      "sha256": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e"
+    },
+    {
+      "name": "segoeuib.ttf",
+      "bytes": 947364,
+      "sha256": "b169e636719880976a97e94e3b1cb3dbe5f4a38eabc037bf9f2a9165154c3ad2"
+    },
+    {
+      "name": "times.ttf",
+      "bytes": 1190952,
+      "sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804"
+    },
+    {
+      "name": "timesbd.ttf",
+      "bytes": 1170312,
+      "sha256": "cb8f85dedb0ab01792baad20da28d26773485ac9c21e112bb5c511a8b2001eee"
+    },
+    {
+      "name": "timesbi.ttf",
+      "bytes": 904428,
+      "sha256": "5d78b5c66ac8e9c3fc94bd4ead792e1127f5f3faa29f768ff9b599339afe95bf"
+    },
+    {
+      "name": "timesi.ttf",
+      "bytes": 963084,
+      "sha256": "11e6aae7436a5f2442eada66493d1767c78dde02acedc0afa6e7d0afeb0f3a14"
+    }
+  ],
+  "unresolved_literal_names": [],
+  "note": "System-font fingerprints only; obtain the licensed font locally. Editable ROI/PNG inputs can make a renderer independent of future system-font changes."
+}

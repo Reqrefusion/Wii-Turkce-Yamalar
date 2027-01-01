@@ -1,0 +1,150 @@
+{
+  "game": "S2UP41",
+  "sources": [
+    {
+      "locale": "DA",
+      "kind": "source_locale",
+      "archive": "/files/bundle_wii.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_danish.loc8",
+      "absolute_offset": 1490904,
+      "header_hex": "000000010000000d00001e52",
+      "tail_offset": 381534,
+      "tail_hex": "0000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000002ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "record_count": 7762,
+      "sha256": "5bc67c27ba2b5385eec1651ebc0044afe65f79cef786a37c4fe0451c247d9a51"
+    },
+    {
+      "locale": "DEV_REFERENCE",
+      "kind": "auxiliary_reference",
+      "archive": "/files/bundle_wii.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_dev_reference.loc8",
+      "absolute_offset": 1872542,
+      "header_hex": "000000010000001700001e52",
+      "tail_offset": 371795,
+      "tail_hex": "0000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000000e",
+      "record_count": 7762,
+      "sha256": "3bd7234985ab699118ece277b349f2474ccf0ab400da069541186e16df9511ab"
+    },
+    {
+      "locale": "NL",
+      "kind": "source_locale",
+      "archive": "/files/bundle_wii.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_dutch.loc8",
+      "absolute_offset": 2244441,
+      "header_hex": "000000010000000c00001e52",
+      "tail_offset": 394180,
+      "tail_hex": "0000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000002ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "record_count": 7762,
+      "sha256": "7b55e60c4d6730750501fd9d8c5f14a86904ce06ce3a8c40243c284f64afbe22"
+    },
+    {
+      "locale": "EN",
+      "kind": "source_locale",
+      "archive": "/files/bundle_wii.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_english.loc8",
+      "absolute_offset": 2638725,
+      "header_hex": "000000010000000000001e52",
+      "tail_offset": 372542,
+      "tail_hex": "000000000000000000000006ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "record_count": 7762,
+      "sha256": "1ddc83891784ef65c6a493ce4ef700e9e62da873562637633ae47418321d0242"
+    },
+    {
+      "locale": "FI",
+      "kind": "source_locale",
+      "archive": "/files/bundle_wii.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_finnish.loc8",
+      "absolute_offset": 3011371,
+      "header_hex": "000000010000001000001e52",
+      "tail_offset": 390561,
+      "tail_hex": "0000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000002ffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "record_count": 7762,
+      "sha256": "2d5c35191ace0e341498d895e0ef557dbcf4a49dadd3cb566a94b8e323990290"
+    },
+    {
+      "locale": "DE",
+      "kind": "source_locale",
+      "archive": "/files/bundle_wii.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_german.loc8",
+      "absolute_offset": 3402036,
+      "header_hex": "000000010000000300001e52",
+      "tail_offset": 420056,
+      "tail_hex": "0000000000000000ffffffffffffffffffffffff0000000effffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "record_count": 7762,
+      "sha256": "b99f84cf0ff66d7e24d75e6ed76f582bf82b60836733d6a673c4387405ccc79e"
+    },
+    {
+      "locale": "IT",
+      "kind": "source_locale",
+      "archive": "/files/bundle_wii.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_italian.loc8",
+      "absolute_offset": 3822196,
+      "header_hex": "000000010000000500001e52",
+      "tail_offset": 399961,
+      "tail_hex": "0000000000000000ffffffffffffffffffffffffffffffffffffffff0000000effffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "record_count": 7762,
+      "sha256": "3a52294110f8a0f5b5880795fad02c42f403f2a03e00569eb92c14dac6c0bdc0"
+    },
+    {
+      "locale": "NO",
+      "kind": "source_locale",
+      "archive": "/files/bundle_wii.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_norwegian.loc8",
+      "absolute_offset": 4222261,
+      "header_hex": "000000010000000e00001e52",
+      "tail_offset": 381094,
+      "tail_hex": "0000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000002ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "record_count": 7762,
+      "sha256": "1e2083bc3a5b2d55de6e511c121a434af82bc94365aeabc9cf4d6e2c971c43d7"
+    },
+    {
+      "locale": "PTBR",
+      "kind": "source_locale",
+      "archive": "/files/bundle_wii.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_portuguese_br.loc8",
+      "absolute_offset": 4603459,
+      "header_hex": "000000010000000800001e52",
+      "tail_offset": 404863,
+      "tail_hex": "0000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000000effffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "record_count": 7762,
+      "sha256": "825012a5b5670f849f1ac22b4695f63db91ed53f05cdf9dbede9db0e15a38edb"
+    },
+    {
+      "locale": "ES",
+      "kind": "source_locale",
+      "archive": "/files/bundle_wii.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_spanish.loc8",
+      "absolute_offset": 5008426,
+      "header_hex": "000000010000000400001e52",
+      "tail_offset": 412397,
+      "tail_hex": "0000000000000000ffffffffffffffffffffffffffffffff0000000effffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "record_count": 7762,
+      "sha256": "80b6b399d519294afb69bb5b16c0d5ad51bc043437f56b74e0a97bc1f054c5a2"
+    },
+    {
+      "locale": "SV",
+      "kind": "source_locale",
+      "archive": "/files/bundle_wii.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_swedish.loc8",
+      "absolute_offset": 5420927,
+      "header_hex": "000000010000000f00001e52",
+      "tail_offset": 378730,
+      "tail_hex": "0000000000000000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000002ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "record_count": 7762,
+      "sha256": "7d39aec14945e244f5f6586f7ee8ad24c14f92c044d2f660062e66bda69e6e0f"
+    },
+    {
+      "locale": "FR",
+      "kind": "source_locale",
+      "archive": "/files/bundlelogic_wii.ipk",
+      "member": "enginedata/localisation/localisation.itf_language_french.loc8",
+      "absolute_offset": 623221,
+      "header_hex": "000000010000000100001e52",
+      "tail_offset": 438049,
+      "tail_hex": "0000000000000000ffffffff0000000effffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "record_count": 7762,
+      "sha256": "cf2d3bfaabdd488acb43603cd5f19da911e145c9a9077a3a6301959f540f085d"
+    }
+  ],
+  "notes": "UTF8 TEXT field + exact u32 ID/length, bank header and tail reconstruct source; auxiliary DEV_REFERENCE is not a locale."
+}

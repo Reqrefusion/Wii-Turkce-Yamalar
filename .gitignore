@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Geçici derleme/çalışma çıktıları
+calisma/**/*.log
+*.tmp
+*.bak
+*~
+
+# İşletim sistemi dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Çıkarılmış oyun imajları (telifli içerik; depoya girmez)
+calisma/
+**/calisma/
+
+# GitHub Releases'ten indirilen büyük yama dosyaları (bkz. buyuk-dosyalar/manifest.json)
+**/yama/riivolution/S2EP41/files/EXP2.bf
+**/yama/riivolution/SMOY41/files/MJ.bf
+**/yama/riivolution/R6OP78/files/E.arc
+**/yama/riivolution/SJDX41/files/JD3.bf
+**/yama/riivolution/SJTP41/files/JD3BESTOF.bf
+**/yama/riivolution/SX4E01/files/menu/en/menu.pkb
+**/yama/riivolution/S2UP41/files/bundle_wii.ipk

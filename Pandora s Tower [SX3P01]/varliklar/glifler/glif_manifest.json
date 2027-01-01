@@ -1,0 +1,208 @@
+{
+  "source": "main/font.aft",
+  "source_sha256": "2416cfcae99167df8ccbf7569859806fe244ab46a9145072326d14cecf2c6597",
+  "source_bytes": 2332080,
+  "baseline_patch_sha256": "d273b864f253d09a2fceb2e8d7b08f77ae22bbf599543d6e720b802dc4b5428c",
+  "native_ranges_sha256": "ba9e8a06fe4bcce4acc1f09c1f60bccd0aeac1d742eae2fa1bb5a202dcd23cc9",
+  "native_range_count": 56,
+  "width_count": 365,
+  "atlas": [
+    256,
+    18213
+  ],
+  "palette_sha256": "6528a5474a9379af5e630faa08abf00900c23b7ea4eb8c641c4517ec116eeb43",
+  "native_encoding": "PAL4RGBA, 4-bit linear alpha represented as 0..255 exact multiples of 17",
+  "png": "glifler_calisma.png",
+  "sheet_size": [
+    185,
+    39
+  ],
+  "glyphs": [
+    {
+      "character": "ğ",
+      "alias": "〆",
+      "shift_jis": "8159",
+      "mapping_range": [
+        33089,
+        33150,
+        157
+      ],
+      "same_gid_codes": [
+        "8159"
+      ],
+      "gid": 181,
+      "source_width": 29,
+      "target_width": 22,
+      "metric_offset": 533,
+      "atlas_xywh": [
+        151,
+        858,
+        30,
+        39
+      ],
+      "sheet_xywh": [
+        0,
+        0,
+        30,
+        39
+      ],
+      "source_native_mask_sha256": "9a70fc5300c78a3c900e34080703b60d2c4ccb46c8945a846455c43aeb147935",
+      "working_native_mask_sha256": "340e1ef781716f41964fee891abdee0fb68f391c523025567de85abc27b602ad"
+    },
+    {
+      "character": "Ğ",
+      "alias": "〇",
+      "shift_jis": "815a",
+      "mapping_range": [
+        33089,
+        33150,
+        157
+      ],
+      "same_gid_codes": [
+        "815a"
+      ],
+      "gid": 182,
+      "source_width": 29,
+      "target_width": 24,
+      "metric_offset": 534,
+      "atlas_xywh": [
+        181,
+        858,
+        30,
+        39
+      ],
+      "sheet_xywh": [
+        31,
+        0,
+        30,
+        39
+      ],
+      "source_native_mask_sha256": "dd0fd706342a8f7d98cbd4906b84a877836e7ade1027723cd4e6df7479992355",
+      "working_native_mask_sha256": "531a99ae45c9b0f047f757d44618a4d0b0ada42b2463ebd89d5deb78ca226d47"
+    },
+    {
+      "character": "ı",
+      "alias": "々",
+      "shift_jis": "8158",
+      "mapping_range": [
+        33089,
+        33150,
+        157
+      ],
+      "same_gid_codes": [
+        "8158"
+      ],
+      "gid": 180,
+      "source_width": 29,
+      "target_width": 11,
+      "metric_offset": 532,
+      "atlas_xywh": [
+        121,
+        858,
+        30,
+        39
+      ],
+      "sheet_xywh": [
+        62,
+        0,
+        30,
+        39
+      ],
+      "source_native_mask_sha256": "06dd6d7242a8e39f9c30219ff8971c139ae6ab5154bec5f171cb77d3021c141f",
+      "working_native_mask_sha256": "084522dee66cbe08acbe1f846766937e4e15bf4aa8f2529a8de778844ac9d4c9"
+    },
+    {
+      "character": "İ",
+      "alias": "〒",
+      "shift_jis": "81a7",
+      "mapping_range": [
+        33152,
+        33196,
+        219
+      ],
+      "same_gid_codes": [
+        "81a7"
+      ],
+      "gid": 258,
+      "source_width": 29,
+      "target_width": 11,
+      "metric_offset": 610,
+      "atlas_xywh": [
+        61,
+        1248,
+        30,
+        39
+      ],
+      "sheet_xywh": [
+        93,
+        0,
+        30,
+        39
+      ],
+      "source_native_mask_sha256": "5ff07a83f03fbce54ab7701fcf1fe256ddfaa9837db17f861e35ef5294c87657",
+      "working_native_mask_sha256": "c320f0e6a6e863278c57558136d503778d0699a536651e86aecf40e8866005ee"
+    },
+    {
+      "character": "ş",
+      "alias": "→",
+      "shift_jis": "81a8",
+      "mapping_range": [
+        33152,
+        33196,
+        219
+      ],
+      "same_gid_codes": [
+        "81a8"
+      ],
+      "gid": 259,
+      "source_width": 29,
+      "target_width": 18,
+      "metric_offset": 611,
+      "atlas_xywh": [
+        91,
+        1248,
+        30,
+        39
+      ],
+      "sheet_xywh": [
+        124,
+        0,
+        30,
+        39
+      ],
+      "source_native_mask_sha256": "610ff9e696d14a4c1b82bfd0180bf3d2a63a1c689ae0ed1b6c12f5b8ad4cec30",
+      "working_native_mask_sha256": "9c0fc9f161fa5603dcbf9d5816f956f35bbd7e3fe9d718347195181c06dcd232"
+    },
+    {
+      "character": "Ş",
+      "alias": "←",
+      "shift_jis": "81a9",
+      "mapping_range": [
+        33152,
+        33196,
+        219
+      ],
+      "same_gid_codes": [
+        "81a9"
+      ],
+      "gid": 260,
+      "source_width": 29,
+      "target_width": 22,
+      "metric_offset": 612,
+      "atlas_xywh": [
+        121,
+        1248,
+        30,
+        39
+      ],
+      "sheet_xywh": [
+        155,
+        0,
+        30,
+        39
+      ],
+      "source_native_mask_sha256": "c0262d887a627c7a9ae5e20ac281e9efe8dbf4774d72584a7af6e19267e31f24",
+      "working_native_mask_sha256": "1e6c616e43b25aa176661b5551f9986d4f6c6d39114acb8e19308f3b949f5e14"
+    }
+  ]
+}

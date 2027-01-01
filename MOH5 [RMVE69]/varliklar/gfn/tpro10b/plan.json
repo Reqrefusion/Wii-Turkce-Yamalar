@@ -1,0 +1,82 @@
+{
+  "source_sha256": "4728dd740ac0199d7a60609393bdd4b055a786ba5a45abbf2ba48010e1fe2dd0",
+  "native_width": 256,
+  "source_height": 96,
+  "source_records": 194,
+  "kerning_pairs": 77,
+  "strip_height": 16,
+  "records": [
+    {
+      "char": "ğ",
+      "donor": "g",
+      "x": 0,
+      "y": 0,
+      "width": 9,
+      "height": 11,
+      "advance": 10,
+      "x_bearing": 1,
+      "y_bearing": 2,
+      "kerning_count": 0
+    },
+    {
+      "char": "Ğ",
+      "donor": "G",
+      "x": 10,
+      "y": 0,
+      "width": 10,
+      "height": 13,
+      "advance": 12,
+      "x_bearing": 1,
+      "y_bearing": 0,
+      "kerning_count": 0
+    },
+    {
+      "char": "ı",
+      "donor": "i",
+      "x": 21,
+      "y": 0,
+      "width": 5,
+      "height": 8,
+      "advance": 5,
+      "x_bearing": 1,
+      "y_bearing": 5,
+      "kerning_count": 0
+    },
+    {
+      "char": "İ",
+      "donor": "I",
+      "x": 27,
+      "y": 0,
+      "width": 6,
+      "height": 13,
+      "advance": 6,
+      "x_bearing": 0,
+      "y_bearing": 0,
+      "kerning_count": 0
+    },
+    {
+      "char": "ş",
+      "donor": "s",
+      "x": 34,
+      "y": 0,
+      "width": 7,
+      "height": 11,
+      "advance": 7,
+      "x_bearing": 1,
+      "y_bearing": 5,
+      "kerning_count": 0
+    },
+    {
+      "char": "Ş",
+      "donor": "S",
+      "x": 42,
+      "y": 0,
+      "width": 7,
+      "height": 13,
+      "advance": 7,
+      "x_bearing": 1,
+      "y_bearing": 3,
+      "kerning_count": 0
+    }
+  ]
+}

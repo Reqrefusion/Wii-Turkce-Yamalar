@@ -1,0 +1,422 @@
+{
+  "records": {
+    "ia8_95b973627c229eb1992510da": {
+      "group": "ia8",
+      "proof": {
+        "member": "FONT03EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "FONT03EEN",
+        "frame": "11",
+        "source_sha256": "dec398363998076b24137e4f5b5acc179139f49ab31ca69ff717fd7317f719b8",
+        "sprx_sha256": "dbdeb2db58f780a42649965cc89b680b33a1e482850339c9a164cd08affae67f",
+        "box": "32 50 90 64",
+        "kind": "ia8",
+        "size": "11",
+        "color": "ffffff",
+        "EN": "DESTROYED:",
+        "TR": "İMHA:",
+        "texture_size": [
+          256,
+          64
+        ],
+        "format": 3,
+        "native_box": [
+          32,
+          50,
+          90,
+          64
+        ]
+      },
+      "metadata": {},
+      "png": "ia8_95b973627c229eb1992510da.png",
+      "mode": "LA",
+      "size": [
+        58,
+        14
+      ],
+      "initial_pixels_sha256": "f4688a9c79157c8414311e915b27ef2a7492a8afa5542c17dbac80a644e5a64e"
+    },
+    "ia8_18050c914c090501bff3d122": {
+      "group": "ia8",
+      "proof": {
+        "member": "FONT06EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "FONT06EEN",
+        "frame": "0",
+        "source_sha256": "b78837620ae7d1ea96c5f2aaa50d54798cff6989c87cc469c0d1e56182cde53e",
+        "sprx_sha256": "ff42536b96f778c5e32cc10d756973b080d3f2455f4c68ec7b79211cf33b3584",
+        "box": "0 0 240 24",
+        "kind": "ia8",
+        "size": "20",
+        "color": "ffffff",
+        "EN": "COMMANDER BONUS",
+        "TR": "KOMUTAN BONUSU",
+        "texture_size": [
+          256,
+          128
+        ],
+        "format": 3,
+        "native_box": [
+          0,
+          0,
+          240,
+          24
+        ]
+      },
+      "metadata": {},
+      "png": "ia8_18050c914c090501bff3d122.png",
+      "mode": "LA",
+      "size": [
+        240,
+        24
+      ],
+      "initial_pixels_sha256": "1ee286cd073f6670f8958aae5d98b215fcdc96a8ccdaf5682c227381ff90aff2"
+    },
+    "ia8_efabd125be3e2127abc23ca7": {
+      "group": "ia8",
+      "proof": {
+        "member": "FONT06EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "FONT06EEN",
+        "frame": "1",
+        "source_sha256": "b78837620ae7d1ea96c5f2aaa50d54798cff6989c87cc469c0d1e56182cde53e",
+        "sprx_sha256": "ff42536b96f778c5e32cc10d756973b080d3f2455f4c68ec7b79211cf33b3584",
+        "box": "0 24 152 48",
+        "kind": "ia8",
+        "size": "20",
+        "color": "ffffff",
+        "EN": "LIFE BONUS",
+        "TR": "CAN BONUSU",
+        "texture_size": [
+          256,
+          128
+        ],
+        "format": 3,
+        "native_box": [
+          0,
+          24,
+          152,
+          48
+        ]
+      },
+      "metadata": {},
+      "png": "ia8_efabd125be3e2127abc23ca7.png",
+      "mode": "LA",
+      "size": [
+        152,
+        24
+      ],
+      "initial_pixels_sha256": "9f8d62202b6e13c9bc734ff828ac7e90f010e4a31dacb48e9f75910dd3af28ca"
+    },
+    "ia8_71611f00bb9b955d262c29f3": {
+      "group": "ia8",
+      "proof": {
+        "member": "FONT06EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "FONT06EEN",
+        "frame": "2",
+        "source_sha256": "b78837620ae7d1ea96c5f2aaa50d54798cff6989c87cc469c0d1e56182cde53e",
+        "sprx_sha256": "ff42536b96f778c5e32cc10d756973b080d3f2455f4c68ec7b79211cf33b3584",
+        "box": "0 48 200 72",
+        "kind": "ia8",
+        "size": "20",
+        "color": "ffffff",
+        "EN": "SPECIAL BONUS",
+        "TR": "ÖZEL BONUS",
+        "texture_size": [
+          256,
+          128
+        ],
+        "format": 3,
+        "native_box": [
+          0,
+          48,
+          200,
+          72
+        ]
+      },
+      "metadata": {},
+      "png": "ia8_71611f00bb9b955d262c29f3.png",
+      "mode": "LA",
+      "size": [
+        200,
+        24
+      ],
+      "initial_pixels_sha256": "3c890dad624df2cb4dc9719b5c360c57e34dfcdc95b5ce14e5d6082968ccdb4b"
+    },
+    "ia8_e359e1b5b9bafa6f6a05173f": {
+      "group": "ia8",
+      "proof": {
+        "member": "FONT06EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "FONT06EEN",
+        "frame": "3",
+        "source_sha256": "b78837620ae7d1ea96c5f2aaa50d54798cff6989c87cc469c0d1e56182cde53e",
+        "sprx_sha256": "ff42536b96f778c5e32cc10d756973b080d3f2455f4c68ec7b79211cf33b3584",
+        "box": "0 72 80 96",
+        "kind": "ia8",
+        "size": "20",
+        "color": "ffffff",
+        "EN": "TOTAL",
+        "TR": "TOPLAM",
+        "texture_size": [
+          256,
+          128
+        ],
+        "format": 3,
+        "native_box": [
+          0,
+          72,
+          80,
+          96
+        ]
+      },
+      "metadata": {},
+      "png": "ia8_e359e1b5b9bafa6f6a05173f.png",
+      "mode": "LA",
+      "size": [
+        80,
+        24
+      ],
+      "initial_pixels_sha256": "a669310f989a5fc2a0e32c4c940d39d6bc9faef017d1c9520cea98fb3da66510"
+    },
+    "ia8_42dc4a166f69ab596f73d993": {
+      "group": "ia8",
+      "proof": {
+        "member": "FONT06EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "FONT06EEN",
+        "frame": "4",
+        "source_sha256": "b78837620ae7d1ea96c5f2aaa50d54798cff6989c87cc469c0d1e56182cde53e",
+        "sprx_sha256": "ff42536b96f778c5e32cc10d756973b080d3f2455f4c68ec7b79211cf33b3584",
+        "box": "0 96 192 120",
+        "kind": "ia8",
+        "size": "20",
+        "color": "ffffff",
+        "EN": "KACHI'S HEALTH",
+        "TR": "KACHI'NİN CANI",
+        "texture_size": [
+          256,
+          128
+        ],
+        "format": 3,
+        "native_box": [
+          0,
+          96,
+          192,
+          120
+        ]
+      },
+      "metadata": {},
+      "png": "ia8_42dc4a166f69ab596f73d993.png",
+      "mode": "LA",
+      "size": [
+        192,
+        24
+      ],
+      "initial_pixels_sha256": "013a9f90cd11c5cb2ba16223fcf2f806fb7d746d6f96d775cd2b1627f362d162"
+    },
+    "ia8_fb6bd16fdc429247dc3cdace": {
+      "group": "ia8",
+      "proof": {
+        "member": "FONT06EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "FONT06EEN",
+        "frame": "5",
+        "source_sha256": "b78837620ae7d1ea96c5f2aaa50d54798cff6989c87cc469c0d1e56182cde53e",
+        "sprx_sha256": "ff42536b96f778c5e32cc10d756973b080d3f2455f4c68ec7b79211cf33b3584",
+        "box": "136 72 248 96",
+        "kind": "ia8",
+        "size": "20",
+        "color": "ffffff",
+        "EN": "PERFECT",
+        "TR": "KUSURSUZ",
+        "texture_size": [
+          256,
+          128
+        ],
+        "format": 3,
+        "native_box": [
+          136,
+          72,
+          248,
+          96
+        ]
+      },
+      "metadata": {},
+      "png": "ia8_fb6bd16fdc429247dc3cdace.png",
+      "mode": "LA",
+      "size": [
+        112,
+        24
+      ],
+      "initial_pixels_sha256": "5f3a699630c393b88eb51aac4196947b33fb4370532bf3491b37bab06aed6cd0"
+    },
+    "rgb565_85ec8019547fc0036c129b44": {
+      "group": "rgb565",
+      "proof": {
+        "member": "STRAPAEEN",
+        "archive": "strapdateen.arc",
+        "sprite": "STRAP_EEN",
+        "frame": "0",
+        "source_sha256": "824adf053cca24a9f1516bb18528d732054f9d8cd390c48d87a7037331f9696b",
+        "sprx_sha256": "8562e1ca269fbaf7a6e59f97c5a8f8722e24847d417a5d30f9a73ba337189c2a",
+        "box": "214 236 480 290",
+        "kind": "rgb565",
+        "size": "21",
+        "color": "636363",
+        "EN": "Allow adequate room around you\nduring game play.",
+        "TR": "Oyun oynarken çevrenizde\nyeterli alan bırakın.",
+        "texture_size": [
+          512,
+          512
+        ],
+        "format": 4,
+        "native_box": [
+          214,
+          236,
+          480,
+          290
+        ]
+      },
+      "metadata": {},
+      "png": "rgb565_85ec8019547fc0036c129b44.png",
+      "mode": "L",
+      "size": [
+        266,
+        54
+      ],
+      "initial_pixels_sha256": "8605424ecf70191b2802d2c820a09a0dc29f8e3ab4931d8470e30653e5793147"
+    },
+    "rgb565_94ac927e8c005d0efc56420e": {
+      "group": "rgb565",
+      "proof": {
+        "member": "STRAPAEEN",
+        "archive": "strapdateen.arc",
+        "sprite": "STRAP_EEN",
+        "frame": "0",
+        "source_sha256": "824adf053cca24a9f1516bb18528d732054f9d8cd390c48d87a7037331f9696b",
+        "sprx_sha256": "8562e1ca269fbaf7a6e59f97c5a8f8722e24847d417a5d30f9a73ba337189c2a",
+        "box": "30 378 486 454",
+        "kind": "rgb565",
+        "size": "21",
+        "color": "00a5d6",
+        "EN": "Put on and tighten the wrist strap.\nHold the Wii Remote securely and do not let go of it.\nUse the Wii Remote Jacket.",
+        "TR": "Bilek kayışını takıp sıkın.\nWii kumandasını sıkıca tutun, elinizden bırakmayın.\nWii kumandası kılıfını kullanın.",
+        "texture_size": [
+          512,
+          512
+        ],
+        "format": 4,
+        "native_box": [
+          30,
+          378,
+          486,
+          454
+        ]
+      },
+      "metadata": {},
+      "png": "rgb565_94ac927e8c005d0efc56420e.png",
+      "mode": "L",
+      "size": [
+        456,
+        76
+      ],
+      "initial_pixels_sha256": "74f8f46938b0b03e9303dd1b90d357980e2d67ff19b4273bd0d67e50a52d4d0e"
+    },
+    "rgb565_377fdf251e2bace7ed5adeb3": {
+      "group": "rgb565",
+      "proof": {
+        "member": "STRAPBEEN",
+        "archive": "strapdateen.arc",
+        "sprite": "STRAP_EEN",
+        "frame": "1",
+        "source_sha256": "8afa43724502a47372c62667297bcd6375662554e09e93d343c5aabc28d21379",
+        "sprx_sha256": "8562e1ca269fbaf7a6e59f97c5a8f8722e24847d417a5d30f9a73ba337189c2a",
+        "box": "232 236 480 338",
+        "kind": "rgb565",
+        "size": "21",
+        "color": "636363",
+        "EN": "When using a controller\nconnected to the Wii Remote,\nput the wrist strap\nthrough the connector hook.",
+        "TR": "Wii kumandasına bağlı bir\nek kumanda kullanırken bilek\nkayışını bağlantı kancasından\ngeçirin.",
+        "texture_size": [
+          512,
+          512
+        ],
+        "format": 4,
+        "native_box": [
+          232,
+          236,
+          480,
+          338
+        ]
+      },
+      "metadata": {},
+      "png": "rgb565_377fdf251e2bace7ed5adeb3.png",
+      "mode": "L",
+      "size": [
+        248,
+        102
+      ],
+      "initial_pixels_sha256": "fe1199b48dec3e0ddf0d228257c1174b1d65c87c7598a05eca4a589bbba53257"
+    },
+    "rgb565_55c072d49b49fed15dc50d50": {
+      "group": "rgb565",
+      "proof": {
+        "member": "STRAPBEEN",
+        "archive": "strapdateen.arc",
+        "sprite": "STRAP_EEN",
+        "frame": "1",
+        "source_sha256": "8afa43724502a47372c62667297bcd6375662554e09e93d343c5aabc28d21379",
+        "sprx_sha256": "8562e1ca269fbaf7a6e59f97c5a8f8722e24847d417a5d30f9a73ba337189c2a",
+        "box": "30 378 486 454",
+        "kind": "rgb565",
+        "size": "21",
+        "color": "00a5d6",
+        "EN": "Put on and tighten the wrist strap.\nHold the Wii Remote securely and do not let go of it.\nUse the Wii Remote Jacket.",
+        "TR": "Bilek kayışını takıp sıkın.\nWii kumandasını sıkıca tutun, elinizden bırakmayın.\nWii kumandası kılıfını kullanın.",
+        "texture_size": [
+          512,
+          512
+        ],
+        "format": 4,
+        "native_box": [
+          30,
+          378,
+          486,
+          454
+        ]
+      },
+      "metadata": {},
+      "png": "rgb565_55c072d49b49fed15dc50d50.png",
+      "mode": "L",
+      "size": [
+        456,
+        76
+      ],
+      "initial_pixels_sha256": "74f8f46938b0b03e9303dd1b90d357980e2d67ff19b4273bd0d67e50a52d4d0e"
+    }
+  },
+  "payload_sha256": {
+    "FONT03EEN": {
+      "offset": 158636128,
+      "length": 32768,
+      "sha256": "10a8274a87485c072354422770691c74405a62b17907c88dfcc425c06db83f45"
+    },
+    "FONT06EEN": {
+      "offset": 158669152,
+      "length": 65536,
+      "sha256": "fa32da899a3c5aa0d399c58191dc19a16f64136fb42d1d462ad2702332271c39"
+    },
+    "STRAPAEEN": {
+      "offset": 1588704,
+      "length": 524288,
+      "sha256": "2bc61b715e226d5bb393fe470f126ebcafc3ab80703d5119be5f2f0513ff97a2"
+    },
+    "STRAPBEEN": {
+      "offset": 2113248,
+      "length": 524288,
+      "sha256": "dc25b6c5c1ffd4355d8db2811d10ddffd0bd727e15c6549958e8a78bf6bbe9ef"
+    }
+  }
+}

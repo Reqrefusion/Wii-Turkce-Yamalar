@@ -1,0 +1,382 @@
+{
+  "home": {
+    "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437|Kapat": {
+      "png": "home_00.png",
+      "size": [
+        136,
+        40
+      ],
+      "members": [
+        "/arc/timg/tx_btn_00.tpl"
+      ],
+      "source_sha256": "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437",
+      "target_sha256": "0872024df9cf414b0cadec9bd1fbce5d6f978fd2358fbf3a556e47e5e42670be",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70|Wii Menüsü": {
+      "png": "home_01.png",
+      "size": [
+        240,
+        64
+      ],
+      "members": [
+        "/arc/timg/tx_btn_L_00.tpl"
+      ],
+      "source_sha256": "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70",
+      "target_sha256": "344d7b19403b60dc17003e92cef2ae379736fe721cf7b2fc32c0335943ed85fe",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c|Sıfırla": {
+      "png": "home_02.png",
+      "size": [
+        240,
+        64
+      ],
+      "members": [
+        "/arc/timg/tx_btn_L_11.tpl"
+      ],
+      "source_sha256": "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c",
+      "target_sha256": "8de529bacd0aaf06035211fa916e23c28883440f79b51ed9174b35beef18dcc0",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86|Wii Kumandası Ayarları": {
+      "png": "home_03.png",
+      "size": [
+        424,
+        32
+      ],
+      "members": [
+        "/arc/timg/tx_cntrl_00.tpl"
+      ],
+      "source_sha256": "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86",
+      "target_sha256": "a74afcdef317b11702db0981ac657a64e168c3548ef5aae7f72d6abe3ee7b7e3",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced|Wii Kumandası Ayarlarını Kapat": {
+      "png": "home_04.png",
+      "size": [
+        424,
+        32
+      ],
+      "members": [
+        "/arc/timg/tx_cntrl_01.tpl"
+      ],
+      "source_sha256": "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced",
+      "target_sha256": "691d15554f37127b5979dace7039789e0a8ca5750e9df2a9c45e46d7241eea70",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d|Evet": {
+      "png": "home_05.png",
+      "size": [
+        200,
+        32
+      ],
+      "members": [
+        "/arc/timg/tx_msgBtn_00.tpl"
+      ],
+      "source_sha256": "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d",
+      "target_sha256": "9031127ed829d033286c9f2d35ebe40baff2643a3968d2a56472f957d4ce6d94",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff|Hayır": {
+      "png": "home_06.png",
+      "size": [
+        200,
+        32
+      ],
+      "members": [
+        "/arc/timg/tx_msgBtn_01.tpl"
+      ],
+      "source_sha256": "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff",
+      "target_sha256": "e60a1ccbf3191d45614187daeac6e57fc4991644d1cab97d0e7efc9065aacf05",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42|Açık": {
+      "png": "home_07.png",
+      "size": [
+        128,
+        64
+      ],
+      "members": [
+        "/arc/timg/tx_optnBtn_10.tpl"
+      ],
+      "source_sha256": "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42",
+      "target_sha256": "feaaadfd46697161cce3c54796c307bde09bd63218eaa6b6a29914394d8405ac",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11|Kapalı": {
+      "png": "home_08.png",
+      "size": [
+        128,
+        64
+      ],
+      "members": [
+        "/arc/timg/tx_optnBtn_11.tpl"
+      ],
+      "source_sha256": "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11",
+      "target_sha256": "7c10193644628cf863417e88905f0bf8521df8a43bc437d93629fb0ecbe6e300",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e|Yeniden Bağlan": {
+      "png": "home_09.png",
+      "size": [
+        320,
+        64
+      ],
+      "members": [
+        "/arc/timg/tx_optnBtn_20.tpl"
+      ],
+      "source_sha256": "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e",
+      "target_sha256": "89a4dfc9b13e4b4e3b032bfac6b1fb2bb1ea2a17a5fa1c8e527e3ff8d5080fb3",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504|Ses": {
+      "png": "home_10.png",
+      "size": [
+        112,
+        64
+      ],
+      "members": [
+        "/arc/timg/tx_optn_00.tpl"
+      ],
+      "source_sha256": "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504",
+      "target_sha256": "d1406fe0fe8f53c419e1a62703adb0cecb23b822ffaa5bfa56c064c14a05a023",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362|Titreşim": {
+      "png": "home_11.png",
+      "size": [
+        112,
+        64
+      ],
+      "members": [
+        "/arc/timg/tx_optn_10.tpl"
+      ],
+      "source_sha256": "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362",
+      "target_sha256": "d3fef5048b6c3a35097677832edfd52cf698c5c459238845d6e32b71cf76d2eb",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f|Bağlantı": {
+      "png": "home_12.png",
+      "size": [
+        112,
+        64
+      ],
+      "members": [
+        "/arc/timg/tx_optn_20.tpl"
+      ],
+      "source_sha256": "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f",
+      "target_sha256": "bab3715fe81d58f149063275bfd3afb94c91d27d0c2b3afb90193a8da60bd302",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3|HOME Menüsü": {
+      "png": "home_13.png",
+      "size": [
+        368,
+        40
+      ],
+      "members": [
+        "/arc/timg/tx_ttl_wrd_a.tpl"
+      ],
+      "source_sha256": "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3",
+      "target_sha256": "3e1ed306072abea94bbbec5e0b0ed250c6ef53cd487996519d82b85605262b37",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "1e3e1bd1f36b8b5f043aa399d7d731fa75f133fd90f15c5a655e7697e21e391f|Bağlantı kesiliyor...": {
+      "png": "home_14.png",
+      "size": [
+        381,
+        29
+      ],
+      "members": [
+        "/arc/msgs/tx_disc_1.tpl"
+      ],
+      "source_sha256": "1e3e1bd1f36b8b5f043aa399d7d731fa75f133fd90f15c5a655e7697e21e391f",
+      "target_sha256": "6fd7e4619578837eac7c19fbfa00fae5876de69065dcc7b215637e6c6128f567",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "5ea20937e4644c2e5efc9a0a28ab801a55f2b3955046a5d9949f6d13d3462f38|Aynı anda ① ve ②": {
+      "png": "home_15.png",
+      "size": [
+        406,
+        29
+      ],
+      "members": [
+        "/arc/msgs/tx_recon_1.tpl"
+      ],
+      "source_sha256": "5ea20937e4644c2e5efc9a0a28ab801a55f2b3955046a5d9949f6d13d3462f38",
+      "target_sha256": "88ac1bd6dbf5cb4d05938f779e091386ae291168817d5b1cb290ee59ec44d6cb",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": [
+        [
+          284,
+          215,
+          24
+        ],
+        [
+          380,
+          287,
+          24
+        ]
+      ]
+    },
+    "8574aa5d018027b9a38e0059255f587bf767ef2b6e2e9155f786bbc4783e9b48|tuşlarına her Wii kumandasında": {
+      "png": "home_16.png",
+      "size": [
+        428,
+        29
+      ],
+      "members": [
+        "/arc/msgs/tx_recon_2.tpl"
+      ],
+      "source_sha256": "8574aa5d018027b9a38e0059255f587bf767ef2b6e2e9155f786bbc4783e9b48",
+      "target_sha256": "efc8a4b865169bc7e2f44906d6078c16a85ff2f2158651ad6295022f76414175",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "1db134af7b8638aa445faae00a60a41ef99aefe453c87d4433058e23c52e5b80|oyuncu sırasına göre basın.": {
+      "png": "home_17.png",
+      "size": [
+        391,
+        29
+      ],
+      "members": [
+        "/arc/msgs/tx_recon_3.tpl"
+      ],
+      "source_sha256": "1db134af7b8638aa445faae00a60a41ef99aefe453c87d4433058e23c52e5b80",
+      "target_sha256": "ac4342e1509b676342761afa824fade79ca8fe08cae9b6658f915070d354b78e",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "449ce225012c239aba30b6bdfb8b93fb303348f9bc2e36240aabb1554ca884bb|Yazılım sıfırlansın mı?": {
+      "png": "home_18.png",
+      "size": [
+        438,
+        29
+      ],
+      "members": [
+        "/arc/msgs/tx_reset_1.tpl"
+      ],
+      "source_sha256": "449ce225012c239aba30b6bdfb8b93fb303348f9bc2e36240aabb1554ca884bb",
+      "target_sha256": "cd268741d6656cb27106703fac867148bde567eeeff41a5442d828fc6a80842f",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "90a52bb067b022cec80826eec617efdce4726293793e0d5562e535b6ab0e29ce|Yazılım sıfırlansın mı?": {
+      "png": "home_19.png",
+      "size": [
+        446,
+        29
+      ],
+      "members": [
+        "/arc/msgs/tx_reset_1s.tpl"
+      ],
+      "source_sha256": "90a52bb067b022cec80826eec617efdce4726293793e0d5562e535b6ab0e29ce",
+      "target_sha256": "fa180b77288aec9bae0d21e7b4f58b94cdc2313900244cc6c0af6a757abcaa8f",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "27641575faebff71e004f9b4fcc08898dfef3fb35d2a7f763ed8ca9bcddeefd8|(Kaydedilmeyen her şey kaybolacak.)": {
+      "png": "home_20.png",
+      "size": [
+        456,
+        29
+      ],
+      "members": [
+        "/arc/msgs/tx_reset_2.tpl"
+      ],
+      "source_sha256": "27641575faebff71e004f9b4fcc08898dfef3fb35d2a7f763ed8ca9bcddeefd8",
+      "target_sha256": "505a65821188d816b050e69d1b77c44353d8dc68e6f4f0229f3b1a52110006cb",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "fd759c964c0551e566b409417370d875cc7b3b94055cc95463b5b0fd012552cb|Wii Menüsüne dönülsün mü?": {
+      "png": "home_21.png",
+      "size": [
+        480,
+        29
+      ],
+      "members": [
+        "/arc/msgs/tx_return_1.tpl",
+        "/arc/msgs/tx_return_1s.tpl"
+      ],
+      "source_sha256": "fd759c964c0551e566b409417370d875cc7b3b94055cc95463b5b0fd012552cb",
+      "target_sha256": "3312b3ebb3b45ce8ce26dc15c43456224b6898679c2dc3fad8e074e7292808e6",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    },
+    "dcf1d90167818ca588cefcca0793e01d277140de76ef46f982f550113306aa7b|(Kaydedilmeyen her şey kaybolacak.)": {
+      "png": "home_22.png",
+      "size": [
+        467,
+        29
+      ],
+      "members": [
+        "/arc/msgs/tx_return_2.tpl"
+      ],
+      "source_sha256": "dcf1d90167818ca588cefcca0793e01d277140de76ef46f982f550113306aa7b",
+      "target_sha256": "9105000999120f3649b8a62395095a56fe8655d82e255584afbc3e1e14122da8",
+      "source_archive_sha256": "a07095250b0957e8f9bdaf84f9202f8b7b3152ea906cc4602768bf24b7e32001",
+      "offset": 64,
+      "icons": []
+    }
+  },
+  "title": {
+    "png": "title_roi.png",
+    "source_sha256": "646b6065ca27e378082e9b0065f3c64bd31126bdaf4bf3fc0179476844e7d8d0",
+    "TR": "START'A BAS",
+    "native_ROI": [
+      48,
+      0,
+      208,
+      32
+    ],
+    "members": [
+      [
+        "MP1/NoARAM.pak",
+        "124"
+      ],
+      [
+        "MP2/NoARAM.pak",
+        "10"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,301 @@
+bank,source_language,native_line,source_value,native_metadata,reference_language,reference_native_line,status
+files/TestC1T1,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T1,deu,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T1,deu,2,"Höre zu und finde die richtige Karte. Markiere sie mit dem A-Knopf. Vergiss nicht, deine Antwort zu bestätigen.","[""test_common/sounds/e_c1t1_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T1,deu,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T1,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T1,fra,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T1,fra,2,Écoute et trouve la bonne carte. Sélectionne-la à l'aide du bouton A. N'oublie pas de confirmer ta réponse.,"[""test_common/sounds/e_c1t1_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T1,fra,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T1,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T1,ita,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T1,ita,2,Ascolta attentamente e trova la carta giusta. Contrassegnala usando il pulsante A. Non dimenticare di confermare la risposta data.,"[""test_common/sounds/e_c1t1_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T1,ita,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T1,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T1,spa,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T1,spa,2,Escucha con atención y encuentra la tarjeta correcta. Márcala con el Botón A. No te olvides de confirmar tu respuesta.,"[""test_common/sounds/e_c1t1_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T1,spa,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T1,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T1,tur,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T1,tur,2,Dinle ve doğru kartı bul. A düğmesi ile işaretle. Cevabını onaylamayı unutma. ,"[""test_common/sounds/e_c1t1_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T1,tur,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T2,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T2,deu,1,Find the matching pairs.,"[""test_common/sounds/e_c1t2.adpcm""]",deu,1,native_unique_metadata
+files/TestC1T2,deu,2,"Zeige auf eine Lautsprecherkarte und drücke den A-Knopf. Du hörst dann, was wir suchen. Finde unter den verdeckten Karten die dazu passende. Bestätige jedes Paar.","[""test_common/sounds/e_c1t2_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T2,deu,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T2,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T2,fra,1,Find the matching pairs.,"[""test_common/sounds/e_c1t2.adpcm""]",deu,1,native_unique_metadata
+files/TestC1T2,fra,2,Pointe sur l'une des cartes haut-parleur et appuie sur le bouton A. Écoute ensuite ce que nous recherchons. Trouve parmi les cartes masquées celle qui correspond. Confirme chaque paire.,"[""test_common/sounds/e_c1t2_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T2,fra,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T2,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T2,ita,1,Find the matching pairs.,"[""test_common/sounds/e_c1t2.adpcm""]",deu,1,native_unique_metadata
+files/TestC1T2,ita,2,Indica una carta con l'altoparlante e premi il pulsante A. Adesso puoi sentire cosa stiamo cercando. Trova la carta corrispondente tra le carte coperte. Conferma ogni coppia formata.,"[""test_common/sounds/e_c1t2_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T2,ita,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T2,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T2,spa,1,Find the matching pairs.,"[""test_common/sounds/e_c1t2.adpcm""]",deu,1,native_unique_metadata
+files/TestC1T2,spa,2,Ve a una tarjeta de altavoz y pulsa el Botón A. Así escucharás lo que estamos buscando. Encuentra la tarjeta correspondiente entre las que están cara abajo. Confirma cada pareja.,"[""test_common/sounds/e_c1t2_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T2,spa,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T2,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T2,tur,1,Find the matching pairs.,"[""test_common/sounds/e_c1t2.adpcm""]",deu,1,native_unique_metadata
+files/TestC1T2,tur,2,Bir hoparlör düğmesinin üzerine git ve A düğmesine bas. Ne aradığımızı duyacaksın. Kapalı kartların arasından uygun olanını bul. Her çifti onayla.,"[""test_common/sounds/e_c1t2_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T2,tur,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T3,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T3,deu,1,Look at the pictures. Find the odd one out.,"[""test_common/sounds/e_c1t3.adpcm""]",deu,1,native_unique_metadata
+files/TestC1T3,deu,2,"Welches Bild passt nicht zu den anderen? Markiere es mit dem A-Knopf. Vergiss nicht, deine Antwort zu bestätigen.","[""test_common/sounds/e_c1t3_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T3,deu,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T3,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T3,fra,1,Look at the pictures. Find the odd one out.,"[""test_common/sounds/e_c1t3.adpcm""]",deu,1,native_unique_metadata
+files/TestC1T3,fra,2,Quelle image ne convient pas ? Sélectionne-la à l'aide du bouton A. N'oublie pas de confirmer ta réponse.,"[""test_common/sounds/e_c1t3_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T3,fra,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T3,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T3,ita,1,Look at the pictures. Find the odd one out.,"[""test_common/sounds/e_c1t3.adpcm""]",deu,1,native_unique_metadata
+files/TestC1T3,ita,2,Quale immagine non si abbina alle altre? Contrassegnala usando il pulsante A. Non dimenticare di confermare la risposta data.,"[""test_common/sounds/e_c1t3_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T3,ita,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T3,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T3,spa,1,Look at the pictures. Find the odd one out.,"[""test_common/sounds/e_c1t3.adpcm""]",deu,1,native_unique_metadata
+files/TestC1T3,spa,2,¿Qué dibujo no cuadra con los demás? Márcalo con el Botón A. No te olvides de confirmar tu respuesta.,"[""test_common/sounds/e_c1t3_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T3,spa,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T3,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T3,tur,1,Look at the pictures. Find the odd one out.,"[""test_common/sounds/e_c1t3.adpcm""]",deu,1,native_unique_metadata
+files/TestC1T3,tur,2,Hangi resim diğerlerine uymuyor? A düğmesi ile onu işaretle. Cevabını onaylamayı unutma. ,"[""test_common/sounds/e_c1t3_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T3,tur,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T4,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T4,deu,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T4,deu,2,"Wie oft siehst du das, was dir genannt wird? Gib deine Antwort über die Tastatur ein. Mit der Rücklöschtaste kannst du sie korrigieren. Vergiss nicht, deine Antwort zu bestätigen.","[""test_common/sounds/e_c1t4_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T4,deu,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T4,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T4,fra,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T4,fra,2,Combien de fois vois-tu ce que l'on te nomme ? Entre ta réponse sur le clavier. Tu peux la modifier en appuyant sur la touche retour arrière. N'oublie pas de confirmer ta réponse.,"[""test_common/sounds/e_c1t4_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T4,fra,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T4,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T4,ita,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T4,ita,2,Quante volte vedi ciò che ti è stato nominato? Inserisci la risposta servendoti della tastiera. Puoi correggerla usando il tasto backspace. Non dimenticare di confermare la risposta data.,"[""test_common/sounds/e_c1t4_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T4,ita,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T4,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T4,spa,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T4,spa,2,¿Cuántas veces ves lo que se te menciona? Responde usando el teclado. Con la tecla de retroceso puedes corregir. No te olvides de confirmar tu respuesta.,"[""test_common/sounds/e_c1t4_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T4,spa,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T4,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T4,tur,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T4,tur,2,Sana söyleneni kaç kez görüyorsun? Cevabını klavyeden gir. Geri silme (Backspace) tuşu ile düzeltme yapabilirsin. Cevabını onaylamayı unutma. ,"[""test_common/sounds/e_c1t4_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T4,tur,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T6,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T6,deu,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T6,deu,2,"Höre genau zu. Du erfährst, was du in welcher Farbe ausmalen sollst. Durch Drücken des A-Knopfes wählst du erst die Farbe aus und anschließend den Teil des Bildes. Bestätige jeden neu ausgemalten Teil.","[""test_common/sounds/e_c1t6_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T6,deu,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T6,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T6,fra,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T6,fra,2,"Écoute attentivement. Tu sauras quelle couleur utiliser pour peindre telle ou telle chose. En appuyant sur le bouton A, tu choisis tout d'abord la couleur puis la partie de l'image. Confirme chaque partie peinte.","[""test_common/sounds/e_c1t6_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T6,fra,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T6,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T6,ita,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T6,ita,2,Ascolta attentamente e saprai cosa dovrai colorare e con quale colore. Col pulsante A puoi selezionare prima il colore e quindi la parte dell'immagine da colorare. Conferma ogni parte dell'immagine che hai colorato.,"[""test_common/sounds/e_c1t6_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T6,ita,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T6,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T6,spa,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T6,spa,2,"Escucha con atención, oirás lo que debes colorear y en qué color. Pulsando el Botón A seleccionas primero el color y después la parte del dibujo. Confirma cada parte que hayas coloreado.","[""test_common/sounds/e_c1t6_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T6,spa,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T6,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T6,tur,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T6,tur,2,"İyice dinle. Neyi hangi renkte boyayacağını öğreneceksin. A düğmesine basarak önce rengi, ardından resmin parçasını seçersin. Her yeni boyanan parçayı onayla. ","[""test_common/sounds/e_c1t6_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T6,tur,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T8,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T8,deu,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T8,deu,2,"Höre zu und finde das richtige Bild. Markiere es mit dem A-Knopf. Vergiss nicht, deine Antwort zu bestätigen.","[""test_common/sounds/e_c1t8_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T8,deu,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T8,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T8,fra,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T8,fra,2,Écoute et trouve la bonne image. Sélectionne-la à l'aide du bouton A. N'oublie pas de confirmer ta réponse. ,"[""test_common/sounds/e_c1t8_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T8,fra,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T8,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T8,ita,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T8,ita,2,Ascolta attentamente e trova l'immagine giusta. Contrassegnala usando il pulsante A. Non dimenticare di confermare la risposta data.,"[""test_common/sounds/e_c1t8_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T8,ita,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T8,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T8,spa,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T8,spa,2,Escucha y encuentra el dibujo correcto. Marca con el Botón A. No te olvides de confirmar tu respuesta.,"[""test_common/sounds/e_c1t8_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T8,spa,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC1T8,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T8,tur,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC1T8,tur,2,Dinle ve doğru resmi bul. A düğmesi ile onayla. Cevabını onaylamayı unutma.,"[""test_common/sounds/e_c1t8_01_deu.adpcm"", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC1T8,tur,3,,"[""voice/g29_001_deu.adpcm"", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T1,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T1,deu,1,Listen and find.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T1,deu,2,"Höre zu und finde die richtige Karte. Markiere sie mit dem A-Knopf. Vergiss nicht, deine Antwort zu bestätigen.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T1,deu,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T1,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T1,fra,1,Listen and find.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T1,fra,2,Écoute et trouve la bonne carte. Sélectionne-la à l'aide du bouton A. N'oublie pas de confirmer ta réponse.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T1,fra,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T1,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T1,ita,1,Listen and find.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T1,ita,2,Ascolta attentamente e trova la carta giusta. Contrassegnala usando il pulsante A. Non dimenticare di confermare la risposta data.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T1,ita,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T1,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T1,spa,1,Listen and find.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T1,spa,2,Escucha con atención y encuentra la tarjeta correcta. Márcala con el Botón A. No te olvides de confirmar tu respuesta.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T1,spa,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T1,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T1,tur,1,Listen and find.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T1,tur,2,Dinle ve doğru kartı bul. A düğmesi ile işaretle. Cevabını onaylamayı unutma. ,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T1,tur,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T2,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T2,deu,1,Find the matching pairs.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T2,deu,2,Zeige auf eine Textkarte und drücke den A-Knopf. Finde unter den verdeckten Karten die dazu passende. Bestätige jedes Paar.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T2,deu,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T2,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T2,fra,1,Find the matching pairs.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T2,fra,2,Pointe sur l'une des légendes et appuie sur le bouton A. Trouve parmi les cartes masquées celle qui correspond. Confirme chaque paire.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T2,fra,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T2,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T2,ita,1,Find the matching pairs.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T2,ita,2,Punta una carta con testo e premi il pulsante A. Trova la carta corrispondente tra le carte nascoste. Conferma ogni coppia formata. ,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T2,ita,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T2,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T2,spa,1,Find the matching pairs.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T2,spa,2,Señala una tarjeta y pulsa el Botón A. Encuentra entre las tarjetas que están cara abajo la correspondiente. Confirma cada pareja.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T2,spa,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T2,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T2,tur,1,Find the matching pairs.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T2,tur,2,Bir metin kartına işaret et ve A düğmesine bas. Kapalı kartların arasından uygun olanını bul. Her çifti onayla.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T2,tur,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T3,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T3,deu,1,Look at the pictures and the words. Find the odd ones out.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T3,deu,2,"Hier siehst du fünf Bilder und dazugehörige Textkarten. Je eine Karte gehört nicht zu den anderen. Markiere die beiden Karten mit dem A-Knopf. Vergiss nicht, deine Antwort zu bestätigen.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T3,deu,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T3,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T3,fra,1,Look at the pictures and the words. Find the odd ones out.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T3,fra,2,"Tu vois ici cinq images et la légende correspondante. À chaque fois, une carte ne convient pas. Sélectionne les deux cartes à l'aide du bouton A. N'oublie pas de confirmer ta réponse.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T3,fra,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T3,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T3,ita,1,Look at the pictures and the words. Find the odd ones out.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T3,ita,2,Qui puoi vedere cinque carte con immagine e le rispettive carte con testo. Una carta di entrambi i tipi non si abbina alle altre. Contrassegna queste due carte usando il pulsante A. Non dimenticare di confermare la risposta data.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T3,ita,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T3,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T3,spa,1,Look at the pictures and the words. Find the odd ones out.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T3,spa,2,Aquí ves cinco dibujos y las tarjetas de texto correspondientes. Una de las tarjetas de cada tipo no cuadra con las demás. Marca ambas tarjetas con el Botón A. No te olvides de confirmar tu respuesta.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T3,spa,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T3,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T3,tur,1,Look at the pictures and the words. Find the odd ones out.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T3,tur,2,Burada beş resim ve bunlara ait metin kartlarını görüyorsun. Birer kart diğerlerine ait değildir. Bu iki kartı A düğmesi ile işaretle. Cevabını onaylamayı unutma. ,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T3,tur,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T4,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T4,deu,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T4,deu,2,"Wie oft siehst du das, was dir genannt wird? Gib deine Antwort über die Tastatur ein. Mit der Rücklöschtaste kannst du sie korrigieren. Vergiss nicht, deine Antwort zu bestätigen.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T4,deu,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T4,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T4,fra,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T4,fra,2,Combien de fois vois-tu ce que l'on te nomme ? Entre ta réponse sur le clavier. Tu peux la modifier en appuyant sur la touche retour arrière. N'oublie pas de confirmer ta réponse.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T4,fra,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T4,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T4,ita,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T4,ita,2,Quante volte vedi ciò che ti è stato nominato? Inserisci la risposta servendoti della tastiera. Puoi correggerla usando il tasto backspace. Non dimenticare di confermare la risposta data.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T4,ita,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T4,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T4,spa,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T4,spa,2,¿Cuántas veces ves lo que se te menciona? Responde usando el teclado. Con la tecla de retroceso puedes corregir. No te olvides de confirmar tu respuesta.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T4,spa,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T4,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T4,tur,1,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T4,tur,2,Sana söyleneni kaç kez görüyorsun? Cevabını klavyeden gir. Geri silme (Backspace) tuşu ile düzeltme yapabilirsin. Cevabını onaylamayı unutma. ,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T4,tur,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T7,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T7,deu,1,Listen carefully and fill in the missing words.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T7,deu,2,"Höre gut zu und ergänze den Satz richtig. Gib die Buchstaben mithilfe der Tastatur ein: Mit dem A-Knopf wählst du einen Buchstaben, mit der Rücklöschtaste kannst du korrigieren. Vergiss nicht, deine Eingabe zu bestätigen.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T7,deu,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T7,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T7,fra,1,Listen carefully and fill in the missing words.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T7,fra,2,"Écoute bien et complète correctement la phrase. Entre les lettres à l'aide du clavier : Tu choisis une lettre en appuyant sur le bouton A, tu peux modifier ton choix en utilisant la touche retour arrière. N'oublie pas de confirmer ce que tu as saisi.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T7,fra,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T7,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T7,ita,1,Listen carefully and fill in the missing words.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T7,ita,2,"Ascolta attentamente e completa la frase in maniera corretta. Inserisci le lettere servendoti della tastiera: col pulsante A seleziona una lettera, col tasto backspace puoi modificare. Non dimenticare di confermare l'inserimento fatto. ","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T7,ita,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T7,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T7,spa,1,Listen carefully and fill in the missing words.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T7,spa,2,"Escucha con atención y completa la frase correctamente. Escribe las letras con el teclado: Con el Botón A seleccionas la letra, con la tecla de retroceso puedes corregir, no te olvides de confirmar la entrada.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T7,spa,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T7,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T7,tur,1,Listen carefully and fill in the missing words.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T7,tur,2,İyice dinle ve cümleyi doğru tamamla. Klavye yardımı ile harfleri gir: A düğmesi ile bir harfi seçersin ve geri silme tuşu ile düzeltme yapabilirsin. Girişlerini onaylamayı unutma.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T7,tur,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T8,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T8,deu,1,Listen and match.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T8,deu,2,Höre gut zu und kombiniere die richtigen Bilder und Textkarten. Markiere zuerst ein Bild mit dem A-Knopf und ziehe dann die Textkarte mit gedrücktem A-Knopf auf das freie Feld. Bestätige jedes Paar.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T8,deu,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T8,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T8,fra,1,Listen and match.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T8,fra,2,"Écoute bien et associe correctement les images à leurs légendes. Sélectionne tout d'abord une image à l'aide du bouton A, puis déplace la légende sur la case vide en maintenant le bouton A enfoncé. Confirme chaque paire.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T8,fra,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T8,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T8,ita,1,Listen and match.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T8,ita,2,"Ascolta attentamente ed abbina correttamente le carte con immagine e le carte con testo. Per prima cosa contrassegna un'immagine col pulsante A, quindi trascina la carta con testo sul campo libero tenendo premuto il pulsante A. Conferma ogni coppia.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T8,ita,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T8,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T8,spa,1,Listen and match.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T8,spa,2,Escucha bien y combina las tarjetas de texto y los dibujos correctos. Marca primero una imagen con el Botón A y después lleva la tarjeta de texto al campo vacío manteniendo pulsado el Botón A. Confirma cada pareja.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T8,spa,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC3T8,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC3T8,tur,1,Listen and match.,"[""""]",deu,,source_only_no_metadata
+files/TestC3T8,tur,2,İyice dinle ve doğru resimleri ve metin kartlarını kombine et. İlk önce bir resmi A düğmesi ile işaretle ve ardından A düğmesi basılıyken metin kartını boş alana çek. Her çifti onayla.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC3T8,tur,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T1,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T1,deu,1,Drag all the cards with sentences or words to the correct picture cards.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T1,deu,2,"Kombiniere richtig! Ziehe dazu die Textkarten mit gedrücktem A-Knopf auf die freien Felder. Vergiss nicht zu bestätigen, wenn du alle Textkarten abgelegt hast.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T1,deu,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T1,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T1,fra,1,Drag all the cards with sentences or words to the correct picture cards.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T1,fra,2,Associe correctement ! Déplace pour ce faire les légendes sur les cases vides en maintenant le bouton A enfoncé. N'oublie pas de confirmer lorsque tu as posé toutes les cartes.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T1,fra,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T1,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T1,ita,1,Drag all the cards with sentences or words to the correct picture cards.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T1,ita,2,Abbina correttamente! Per far questo trascina le carte con testo sui campi liberi tenendo premuto il pulsante A. Non dimenticare di confermare dopo aver depositato tutte le carte con testo.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T1,ita,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T1,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T1,spa,1,Drag all the cards with sentences or words to the correct picture cards.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T1,spa,2,¡Combina correctamente! Lleva las tarjetas de texto con el Botón A pulsado hacia los campos libres. No te olvides de confirmar después de haber depositado todas las tarjetas.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T1,spa,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T1,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T1,tur,1,Drag all the cards with sentences or words to the correct picture cards.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T1,tur,2,Doğru kombine et! Bunun için basılı A düğmesi ile metin kartlarını boş alanlara çek. Bütün metin kartlarını yerleştirdikten sonra onaylamayı unutma.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T1,tur,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T3,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T3,deu,1,Look at the words. Find the odd one out.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T3,deu,2,"Welche Textkarte passt nicht zu den anderen? Markiere sie mit dem A-Knopf. Vergiss nicht, deine Antwort zu bestätigen.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T3,deu,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T3,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T3,fra,1,Look at the words. Find the odd one out.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T3,fra,2,Quel texte ne convient pas ? Sélectionne-le à l'aide du bouton A. N'oublie pas de confirmer ta réponse.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T3,fra,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T3,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T3,ita,1,Look at the words. Find the odd one out.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T3,ita,2,Quale carta con testo non si abbina con le altre? Contrassegnala col pulsante A. Non dimenticare di confermare la risposta data.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T3,ita,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T3,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T3,spa,1,Look at the words. Find the odd one out.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T3,spa,2,¿Qué tarjeta de texto no cuadra con las demás? Márcala con el Botón A. No te olvides de confirmar tu respuesta.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T3,spa,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T3,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T3,tur,1,Look at the words. Find the odd one out.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T3,tur,2,Hangi metin kartı diğerlerine uymuyor? A düğmesi ile onu işaretle. Cevabını onaylamayı unutma. ,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T3,tur,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T7,deu,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T7,deu,1,Listen carefully and fill in the missing words.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T7,deu,2,"Höre gut zu und vervollständige nacheinander die Sätze. Gib die Buchstaben mithilfe der Tastatur ein: Mit dem A-Knopf wählst du einen Buchstaben, mit der Rücklöschtaste kannst du korrigieren. Vergiss nicht, deine Eingabe zu bestätigen.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T7,deu,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T7,fra,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T7,fra,1,Listen carefully and fill in the missing words.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T7,fra,2,"Écoute bien et complète les phrases les unes après les autres. Entre les lettres à l'aide du clavier : Tu choisis une lettre en appuyant sur le bouton A, tu peux modifier ton choix en utilisant la touche retour arrière. N'oublie pas de confirmer ce que tu as saisi.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T7,fra,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T7,ita,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T7,ita,1,Listen carefully and fill in the missing words.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T7,ita,2,"Ascolta attentamente e completa le frasi una alla volta. Inserisci le lettere servendoti della tastiera: col pulsante A seleziona una lettera, col tasto backspace puoi modificare. Non dimenticare di confermare l'inserimento fatto. ","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T7,ita,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T7,spa,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T7,spa,1,Listen carefully and fill in the missing words.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T7,spa,2,"Escucha con atención y completa las frases una después de la otra. Escribe las letras con el teclado: Con el Botón A seleccionas la letra, con la tecla de retroceso puedes corregir, no te olvides de confirmar la entrada.","["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T7,spa,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata
+files/TestC4T7,tur,0,,"["""", """"]",deu,,source_only_no_metadata
+files/TestC4T7,tur,1,Listen carefully and fill in the missing words.,"[""""]",deu,,source_only_no_metadata
+files/TestC4T7,tur,2,İyice dinle ve peş peşe cümleleri tamamla. Klavye yardımı ile harfleri gir: A düğmesi ile bir harfi seçersin ve geri silme tuşu ile düzeltme yapabilirsin. Girişlerini onaylamayı unutma.,"["""", ""test_engine/scenes/help_text1.db""]",deu,2,native_unique_metadata
+files/TestC4T7,tur,3,,"["""", ""test_engine/scenes/help_buttons.db""]",deu,3,native_unique_metadata

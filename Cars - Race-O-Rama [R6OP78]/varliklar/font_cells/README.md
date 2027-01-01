@@ -1,0 +1,1 @@
+CI8 gerçek native palet indeks hücreleri. PNG P modunu, palet ve boyutunu koruyun; plan.json gerçek native RGB5A3 paletini, CEL UV ve metric kayıtlarını saklar. R6OP78_FONT_MODE=generated eski üretim; font_work.py --capture güncel doğrulanmış maskeleri kaydeder.

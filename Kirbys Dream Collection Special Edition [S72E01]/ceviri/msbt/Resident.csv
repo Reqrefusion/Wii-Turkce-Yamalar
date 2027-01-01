@@ -1,0 +1,16 @@
+﻿anahtar,EN,TR
+SaveInfoNowSaving,Saving...,Kaydediliyor...
+NANDErrorEmptyBlock,There is not enough available space in\nWii system memory. Create 31 blocks\nof free space either by moving data to\nan SD Card or deleting data in the Wii\nconsole's Data Management screen.,Wii sistem belleğinde yeterli boş alan\nyok. Verileri SD karta taşıyarak ya da\nWii konsolunun Veri Yönetimi ekranından\nveri silerek 31 blok boş alan\naçın.
+NANDErrorEmptyINode,There is not enough available space in\nWii system memory. Either move data\nto an SD Card or delete data in the Wii\nconsole's Data Management screen.,Wii sistem belleğinde yeterli boş alan\nyok. Verileri SD karta taşıyın ya da\nWii konsolunun Veri Yönetimi ekranından\nveri silin.
+NANDErrorBrokenWarn,The file cannot be used because\nthe data is corrupted.,Veriler bozuk olduğu için dosya\nkullanılamıyor.
+NANDErrorNoSave,"If you begin playing now,\nyou will be unable to save.\n\nIs that OK?",Şimdi oynamaya başlarsanız\nilerlemenizi kaydedemezsiniz.\n\nDevam edilsin mi?
+NANDErrorError,An error occurred while\naccessing Wii system memory.\n\nRefer to the Wii Operations\nManual for details.,Wii sistem belleğine erişilirken\nbir hata oluştu.\n\nAyrıntılar için Wii Kullanım\nKılavuzuna bakın.
+NANDErrorFailed,Could not access Wii\nsystem memory.\n\nRefer to the Wii Operations\nManual for details.,Wii sistem belleğine\nerişilemedi.\n\nAyrıntılar için Wii Kullanım\nKılavuzuna bakın.
+NANDErrorCorrupt,The Wii system memory\nhas been damaged.\n\nRefer to the Wii Operations\nManual for details.,Wii sistem belleği\nhasar görmüş.\n\nAyrıntılar için Wii Kullanım\nKılavuzuna bakın.
+NANDErrorItemNoSave,⟦MSBT:0E0000000200020050⟧Continue Without Saving⟦MSBT:0E0000000200020064⟧,⟦MSBT:0E0000000200020050⟧Kaydetmeden Devam Et⟦MSBT:0E0000000200020064⟧
+NANDErrorItemNoSaveLoad,⟦MSBT:0E0000000200020050⟧Continue Without Saving/Loading⟦MSBT:0E0000000200020064⟧,⟦MSBT:0E0000000200020050⟧Kaydetmeden/Yüklemeden Devam Et⟦MSBT:0E0000000200020064⟧
+NANDErrorItemDeleteFile,⟦MSBT:0E0000000200020050⟧Delete File & Create New File⟦MSBT:0E0000000200020064⟧,⟦MSBT:0E0000000200020050⟧Dosyayı Sil ve Yeni Dosya Oluştur⟦MSBT:0E0000000200020064⟧
+NANDErrorItemReturnToMenu,⟦MSBT:0E0000000200020050⟧Go to Data Management Screen⟦MSBT:0E0000000200020064⟧,⟦MSBT:0E0000000200020050⟧Veri Yönetimi Ekranına Git⟦MSBT:0E0000000200020064⟧
+NANDErrorItemYes,Yes,Evet
+NANDErrorItemNo,,
+NANDErrorItemCancel,Cancel,İptal

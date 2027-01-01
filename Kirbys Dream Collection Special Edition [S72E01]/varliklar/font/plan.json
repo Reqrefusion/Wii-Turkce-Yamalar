@@ -1,0 +1,1908 @@
+{
+  "fonts": {
+    "Arare": {
+      "source_sha256": "4af3ef68dc9c21d9caf4382d2cdd76b5eee3f608db8d42ea2e3987554ce38c5c",
+      "previous_output_sha256": "cca8d72cc08aa49958d2d3e65c018c118be4f44f83b4323399c1d6393277b63d",
+      "source_geometry": {
+        "cw": 26,
+        "ch": 32,
+        "fmt": 2,
+        "rows": 1,
+        "cols": 7,
+        "tw": 32,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 8192,
+        "sheets": 24,
+        "first": 0,
+        "last": 166
+      },
+      "output_geometry": {
+        "cw": 26,
+        "ch": 32,
+        "fmt": 2,
+        "rows": 1,
+        "cols": 7,
+        "tw": 32,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 8192,
+        "sheets": 24,
+        "first": 0,
+        "last": 166
+      },
+      "source_blocks": 6,
+      "output_blocks": 7,
+      "references": [
+        "font/jp/Arare.brfnt"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 286,
+          "gid": 97,
+          "source_aliases": [
+            171
+          ],
+          "roi": [
+            13,
+            1,
+            199
+          ],
+          "metrics": [
+            0,
+            19,
+            19
+          ],
+          "source_metrics": [
+            0,
+            14,
+            14
+          ],
+          "planes": {
+            "hi": {
+              "path": "Arare/U+011E_hi.pgm",
+              "initial_sha256": "7ee1904d7597315a7d47361f646eda08e7626ef3bc477bea77d1d3eeda760e5c"
+            },
+            "lo": {
+              "path": "Arare/U+011E_lo.pgm",
+              "initial_sha256": "980e3887a012b595c1ef8b363bc04bdaf2fe3d831a86c83cbcd220e9421fab44"
+            }
+          }
+        },
+        {
+          "codepoint": 287,
+          "gid": 95,
+          "source_aliases": [
+            161
+          ],
+          "roi": [
+            13,
+            1,
+            133
+          ],
+          "metrics": [
+            0,
+            18,
+            17
+          ],
+          "source_metrics": [
+            0,
+            8,
+            8
+          ],
+          "planes": {
+            "hi": {
+              "path": "Arare/U+011F_hi.pgm",
+              "initial_sha256": "4cbdffe8ca274aedc13f465f45c1869c07549a159ca1cbe1a10b599830ed6dd2"
+            },
+            "lo": {
+              "path": "Arare/U+011F_lo.pgm",
+              "initial_sha256": "4739faf952f479b4b02b0a82bdd809364fecff1671d0a2eac00478da75623495"
+            }
+          }
+        },
+        {
+          "codepoint": 304,
+          "gid": 99,
+          "source_aliases": [
+            191
+          ],
+          "roi": [
+            14,
+            1,
+            34
+          ],
+          "metrics": [
+            0,
+            8,
+            8
+          ],
+          "source_metrics": [
+            0,
+            18,
+            18
+          ],
+          "planes": {
+            "hi": {
+              "path": "Arare/U+0130_hi.pgm",
+              "initial_sha256": "6f1e5d742f7b927ca863ec6fe41fa1125a2879099ab365865815fc8e54c5215e"
+            },
+            "lo": {
+              "path": "Arare/U+0130_lo.pgm",
+              "initial_sha256": "ae0e52abc1a80e00c61e165445acedd954ef74e84e4bdae8181bf5d2ce31baa8"
+            }
+          }
+        },
+        {
+          "codepoint": 305,
+          "gid": 98,
+          "source_aliases": [
+            187
+          ],
+          "roi": [
+            14,
+            1,
+            1
+          ],
+          "metrics": [
+            0,
+            8,
+            8
+          ],
+          "source_metrics": [
+            0,
+            14,
+            14
+          ],
+          "planes": {
+            "hi": {
+              "path": "Arare/U+0131_hi.pgm",
+              "initial_sha256": "d6add6b3220ab93ecd2b94cf097bcafad2a69a8c964ec1772dbed714344e9bc9"
+            },
+            "lo": {
+              "path": "Arare/U+0131_lo.pgm",
+              "initial_sha256": "adc1189cbf174979f8d72ecbe8efcdd2116a5962198070366870a5ae8a386483"
+            }
+          }
+        },
+        {
+          "codepoint": 350,
+          "gid": 101,
+          "source_aliases": [
+            193
+          ],
+          "roi": [
+            14,
+            1,
+            100
+          ],
+          "metrics": [
+            0,
+            18,
+            18
+          ],
+          "source_metrics": [
+            0,
+            21,
+            21
+          ],
+          "planes": {
+            "hi": {
+              "path": "Arare/U+015E_hi.pgm",
+              "initial_sha256": "3b06f69905fccfaae3d378c11ede8bd99515148d125ded72e1fd399afccf7f48"
+            },
+            "lo": {
+              "path": "Arare/U+015E_lo.pgm",
+              "initial_sha256": "152e0d297b0c129abe25ad8f30963a261982e7c97351e69bb298a04d376a8bd7"
+            }
+          }
+        },
+        {
+          "codepoint": 351,
+          "gid": 100,
+          "source_aliases": [
+            192
+          ],
+          "roi": [
+            14,
+            1,
+            67
+          ],
+          "metrics": [
+            -1,
+            16,
+            14
+          ],
+          "source_metrics": [
+            0,
+            21,
+            21
+          ],
+          "planes": {
+            "hi": {
+              "path": "Arare/U+015F_hi.pgm",
+              "initial_sha256": "f62a0dc3234becf787c40129dbd64f9f0fab41a107c2da2bf5c5e7f03568fd18"
+            },
+            "lo": {
+              "path": "Arare/U+015F_lo.pgm",
+              "initial_sha256": "94d75d07cac7e11174d3595080bf45f093fc9fe95659d859c933b9d0ac18055b"
+            }
+          }
+        }
+      ]
+    },
+    "CommonEB": {
+      "source_sha256": "3caf601376e97609cfbb1a9b5bf2dcdcd33b0b1763bd379145812077572d3a1a",
+      "previous_output_sha256": "a9b651d7643dcf86d22ddc3ea75cccdbecc73885a7358d2621c3456fb9476dca",
+      "source_geometry": {
+        "cw": 29,
+        "ch": 39,
+        "fmt": 0,
+        "rows": 1,
+        "cols": 3,
+        "tw": 32,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 2048,
+        "sheets": 56,
+        "first": 0,
+        "last": 167
+      },
+      "output_geometry": {
+        "cw": 29,
+        "ch": 39,
+        "fmt": 0,
+        "rows": 1,
+        "cols": 3,
+        "tw": 32,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 2048,
+        "sheets": 56,
+        "first": 0,
+        "last": 167
+      },
+      "source_blocks": 6,
+      "output_blocks": 7,
+      "references": [
+        "font/jp/CommonEB.brfnt"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 286,
+          "gid": 95,
+          "source_aliases": [
+            161
+          ],
+          "roi": [
+            31,
+            1,
+            81
+          ],
+          "metrics": [
+            0,
+            23,
+            23
+          ],
+          "source_metrics": [
+            0,
+            6,
+            6
+          ],
+          "planes": {
+            "I4": {
+              "path": "CommonEB/U+011E_I4.pgm",
+              "initial_sha256": "d44cbd117d84adc08df92b2f45cc0e112747b14b37412b210eace4ede0e58f48"
+            }
+          }
+        },
+        {
+          "codepoint": 287,
+          "gid": 167,
+          "source_aliases": [
+            65368
+          ],
+          "roi": [
+            55,
+            1,
+            81
+          ],
+          "metrics": [
+            0,
+            18,
+            18
+          ],
+          "source_metrics": [
+            3,
+            15,
+            21
+          ],
+          "planes": {
+            "I4": {
+              "path": "CommonEB/U+011F_I4.pgm",
+              "initial_sha256": "f4a727cf78bf9db2a8ca54d370a75f6f8c05c1545a74c05229fbcfc0162e64b0"
+            }
+          }
+        },
+        {
+          "codepoint": 304,
+          "gid": 98,
+          "source_aliases": [
+            187
+          ],
+          "roi": [
+            32,
+            1,
+            81
+          ],
+          "metrics": [
+            1,
+            7,
+            9
+          ],
+          "source_metrics": [
+            1,
+            20,
+            23
+          ],
+          "planes": {
+            "I4": {
+              "path": "CommonEB/U+0130_I4.pgm",
+              "initial_sha256": "c83587e44122fd7f45a14a59b28840ac401366a9e43255d572f7c31e85d93946"
+            }
+          }
+        },
+        {
+          "codepoint": 305,
+          "gid": 97,
+          "source_aliases": [
+            171
+          ],
+          "roi": [
+            32,
+            1,
+            41
+          ],
+          "metrics": [
+            1,
+            8,
+            10
+          ],
+          "source_metrics": [
+            1,
+            20,
+            23
+          ],
+          "planes": {
+            "I4": {
+              "path": "CommonEB/U+0131_I4.pgm",
+              "initial_sha256": "5f74696dde3965016116bf7167791de752288cbf4e684663e93933dd2a368535"
+            }
+          }
+        },
+        {
+          "codepoint": 350,
+          "gid": 100,
+          "source_aliases": [
+            192
+          ],
+          "roi": [
+            33,
+            1,
+            41
+          ],
+          "metrics": [
+            0,
+            19,
+            19
+          ],
+          "source_metrics": [
+            0,
+            24,
+            24
+          ],
+          "planes": {
+            "I4": {
+              "path": "CommonEB/U+015E_I4.pgm",
+              "initial_sha256": "f37b565c8efaf0f488668588f426c1c67590d5c65a1934815e5c9a14abce1c43"
+            }
+          }
+        },
+        {
+          "codepoint": 351,
+          "gid": 99,
+          "source_aliases": [
+            191
+          ],
+          "roi": [
+            33,
+            1,
+            1
+          ],
+          "metrics": [
+            0,
+            16,
+            16
+          ],
+          "source_metrics": [
+            6,
+            19,
+            32
+          ],
+          "planes": {
+            "I4": {
+              "path": "CommonEB/U+015F_I4.pgm",
+              "initial_sha256": "d94c9f46ce559ae04217458b961c9a573ff82a7d94e30944db730c15263a4de9"
+            }
+          }
+        }
+      ]
+    },
+    "CommonEBFixed": {
+      "source_sha256": "bf0a21f1831575d82800f38cec1ca540892e3d535ef2d8b489e38862e3c71e6c",
+      "previous_output_sha256": "7e53264b17d0fcbe9bd42ae00cd6cf9aa9a608aca39b2c81fa1e6e0577b73e2e",
+      "source_geometry": {
+        "cw": 29,
+        "ch": 39,
+        "fmt": 0,
+        "rows": 1,
+        "cols": 3,
+        "tw": 32,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 2048,
+        "sheets": 56,
+        "first": 0,
+        "last": 167
+      },
+      "output_geometry": {
+        "cw": 29,
+        "ch": 39,
+        "fmt": 0,
+        "rows": 1,
+        "cols": 3,
+        "tw": 32,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 2048,
+        "sheets": 56,
+        "first": 0,
+        "last": 167
+      },
+      "source_blocks": 6,
+      "output_blocks": 7,
+      "references": [
+        "font/jp/CommonEBFixed.brfnt"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 286,
+          "gid": 95,
+          "source_aliases": [
+            161
+          ],
+          "roi": [
+            31,
+            1,
+            81
+          ],
+          "metrics": [
+            2,
+            23,
+            28
+          ],
+          "source_metrics": [
+            2,
+            6,
+            12
+          ],
+          "planes": {
+            "I4": {
+              "path": "CommonEBFixed/U+011E_I4.pgm",
+              "initial_sha256": "d44cbd117d84adc08df92b2f45cc0e112747b14b37412b210eace4ede0e58f48"
+            }
+          }
+        },
+        {
+          "codepoint": 287,
+          "gid": 167,
+          "source_aliases": [
+            65368
+          ],
+          "roi": [
+            55,
+            1,
+            81
+          ],
+          "metrics": [
+            3,
+            18,
+            24
+          ],
+          "source_metrics": [
+            3,
+            15,
+            21
+          ],
+          "planes": {
+            "I4": {
+              "path": "CommonEBFixed/U+011F_I4.pgm",
+              "initial_sha256": "f4a727cf78bf9db2a8ca54d370a75f6f8c05c1545a74c05229fbcfc0162e64b0"
+            }
+          }
+        },
+        {
+          "codepoint": 304,
+          "gid": 98,
+          "source_aliases": [
+            187
+          ],
+          "roi": [
+            32,
+            1,
+            81
+          ],
+          "metrics": [
+            2,
+            7,
+            12
+          ],
+          "source_metrics": [
+            1,
+            20,
+            23
+          ],
+          "planes": {
+            "I4": {
+              "path": "CommonEBFixed/U+0130_I4.pgm",
+              "initial_sha256": "c83587e44122fd7f45a14a59b28840ac401366a9e43255d572f7c31e85d93946"
+            }
+          }
+        },
+        {
+          "codepoint": 305,
+          "gid": 97,
+          "source_aliases": [
+            171
+          ],
+          "roi": [
+            32,
+            1,
+            41
+          ],
+          "metrics": [
+            3,
+            8,
+            14
+          ],
+          "source_metrics": [
+            1,
+            20,
+            23
+          ],
+          "planes": {
+            "I4": {
+              "path": "CommonEBFixed/U+0131_I4.pgm",
+              "initial_sha256": "5f74696dde3965016116bf7167791de752288cbf4e684663e93933dd2a368535"
+            }
+          }
+        },
+        {
+          "codepoint": 350,
+          "gid": 100,
+          "source_aliases": [
+            192
+          ],
+          "roi": [
+            33,
+            1,
+            41
+          ],
+          "metrics": [
+            3,
+            19,
+            25
+          ],
+          "source_metrics": [
+            2,
+            24,
+            28
+          ],
+          "planes": {
+            "I4": {
+              "path": "CommonEBFixed/U+015E_I4.pgm",
+              "initial_sha256": "f37b565c8efaf0f488668588f426c1c67590d5c65a1934815e5c9a14abce1c43"
+            }
+          }
+        },
+        {
+          "codepoint": 351,
+          "gid": 99,
+          "source_aliases": [
+            191
+          ],
+          "roi": [
+            33,
+            1,
+            1
+          ],
+          "metrics": [
+            3,
+            16,
+            22
+          ],
+          "source_metrics": [
+            6,
+            19,
+            32
+          ],
+          "planes": {
+            "I4": {
+              "path": "CommonEBFixed/U+015F_I4.pgm",
+              "initial_sha256": "d94c9f46ce559ae04217458b961c9a573ff82a7d94e30944db730c15263a4de9"
+            }
+          }
+        }
+      ]
+    },
+    "CommonEBOL": {
+      "source_sha256": "3b1f97b0c5c3f0aaed34a620bb7c93606bf8b4b6e1ac1ed3f21bb6d0b69855bc",
+      "previous_output_sha256": "ec94a9c8eaa971404a26d0dcd8fc889fe7bcaa3b7a5f87b1500ea5b284b30ff6",
+      "source_geometry": {
+        "cw": 32,
+        "ch": 39,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 3,
+        "tw": 256,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 8,
+        "first": 0,
+        "last": 166
+      },
+      "output_geometry": {
+        "cw": 32,
+        "ch": 39,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 3,
+        "tw": 256,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 8,
+        "first": 0,
+        "last": 166
+      },
+      "source_blocks": 6,
+      "output_blocks": 7,
+      "references": [
+        "font/jp/CommonEBOL.brfnt"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 286,
+          "gid": 97,
+          "source_aliases": [
+            171
+          ],
+          "roi": [
+            4,
+            199,
+            41
+          ],
+          "metrics": [
+            -1,
+            27,
+            26
+          ],
+          "source_metrics": [
+            2,
+            22,
+            26
+          ],
+          "planes": {
+            "hi": {
+              "path": "CommonEBOL/U+011E_hi.pgm",
+              "initial_sha256": "30736624336e6298778a9e8c260a1c36d3d933e6a97252cf3b6a344e6640fa6f"
+            },
+            "lo": {
+              "path": "CommonEBOL/U+011E_lo.pgm",
+              "initial_sha256": "77b4a8a79b34e5182a12581cf705152e80a6597b653c331f8d616a3f8f7794f5"
+            }
+          }
+        },
+        {
+          "codepoint": 287,
+          "gid": 95,
+          "source_aliases": [
+            161
+          ],
+          "roi": [
+            4,
+            133,
+            41
+          ],
+          "metrics": [
+            0,
+            22,
+            22
+          ],
+          "source_metrics": [
+            0,
+            10,
+            10
+          ],
+          "planes": {
+            "hi": {
+              "path": "CommonEBOL/U+011F_hi.pgm",
+              "initial_sha256": "ce904857fd46949e5a89827a56cb76023d627345841c930778de0ecbb1c0a955"
+            },
+            "lo": {
+              "path": "CommonEBOL/U+011F_lo.pgm",
+              "initial_sha256": "0e2d3d613f2f75c77b1cfbea852b738770e375ea3382aa185016ad92fd115f10"
+            }
+          }
+        },
+        {
+          "codepoint": 304,
+          "gid": 99,
+          "source_aliases": [
+            191
+          ],
+          "roi": [
+            4,
+            34,
+            81
+          ],
+          "metrics": [
+            -1,
+            11,
+            10
+          ],
+          "source_metrics": [
+            5,
+            21,
+            32
+          ],
+          "planes": {
+            "hi": {
+              "path": "CommonEBOL/U+0130_hi.pgm",
+              "initial_sha256": "5943c71933dd178859a2ae7a3f793bd56d3e8b6028303c6a1d5615f761c27f6d"
+            },
+            "lo": {
+              "path": "CommonEBOL/U+0130_lo.pgm",
+              "initial_sha256": "f097e8433c1ca84b8c3123aaa5a580cd73f1b20114072a22d6c8c514f9fda5f1"
+            }
+          }
+        },
+        {
+          "codepoint": 305,
+          "gid": 98,
+          "source_aliases": [
+            187
+          ],
+          "roi": [
+            4,
+            1,
+            81
+          ],
+          "metrics": [
+            0,
+            12,
+            12
+          ],
+          "source_metrics": [
+            2,
+            22,
+            26
+          ],
+          "planes": {
+            "hi": {
+              "path": "CommonEBOL/U+0131_hi.pgm",
+              "initial_sha256": "30da5a3c7986b3188a87de0a509ae82d8a4b2e0f79bf4d5343cdef4620371341"
+            },
+            "lo": {
+              "path": "CommonEBOL/U+0131_lo.pgm",
+              "initial_sha256": "63c3bebbc8b128ddf575375399e9afb53466b24d091aadfd12318eeb5db4f5ff"
+            }
+          }
+        },
+        {
+          "codepoint": 350,
+          "gid": 101,
+          "source_aliases": [
+            193
+          ],
+          "roi": [
+            4,
+            100,
+            81
+          ],
+          "metrics": [
+            0,
+            23,
+            23
+          ],
+          "source_metrics": [
+            -1,
+            29,
+            28
+          ],
+          "planes": {
+            "hi": {
+              "path": "CommonEBOL/U+015E_hi.pgm",
+              "initial_sha256": "794bf99315ca232f758249591b1a6f5ce2b76160648d658879bc81f532e81619"
+            },
+            "lo": {
+              "path": "CommonEBOL/U+015E_lo.pgm",
+              "initial_sha256": "15a6cbe5dde7e83fa41f0792080620d523421f1557f93d1fabe5d1023283de4d"
+            }
+          }
+        },
+        {
+          "codepoint": 351,
+          "gid": 100,
+          "source_aliases": [
+            192
+          ],
+          "roi": [
+            4,
+            67,
+            81
+          ],
+          "metrics": [
+            0,
+            20,
+            20
+          ],
+          "source_metrics": [
+            -1,
+            29,
+            28
+          ],
+          "planes": {
+            "hi": {
+              "path": "CommonEBOL/U+015F_hi.pgm",
+              "initial_sha256": "0a8df024ccc8d546211f51359ae94b158d3d309a3476c0216f2daddb4f7e3258"
+            },
+            "lo": {
+              "path": "CommonEBOL/U+015F_lo.pgm",
+              "initial_sha256": "6fa03eb1e0bc9e4cfbda268f5268157340b03e9171ded3ed84742e1a7120a9d3"
+            }
+          }
+        }
+      ]
+    },
+    "CommonEBOLFixed": {
+      "source_sha256": "1691c195b785491306a2b929cab1ab4d702a0dd3991cbba2bc3f6cccb69c2a35",
+      "previous_output_sha256": "e3f6205261394c0bce0ca97e8f19781d98e643ed051ef484f7f7e7f02a5fa824",
+      "source_geometry": {
+        "cw": 32,
+        "ch": 39,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 3,
+        "tw": 256,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 8,
+        "first": 0,
+        "last": 166
+      },
+      "output_geometry": {
+        "cw": 32,
+        "ch": 39,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 3,
+        "tw": 256,
+        "th": 128,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 8,
+        "first": 0,
+        "last": 166
+      },
+      "source_blocks": 6,
+      "output_blocks": 7,
+      "references": [
+        "font/jp/CommonEBOLFixed.brfnt"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 286,
+          "gid": 97,
+          "source_aliases": [
+            171
+          ],
+          "roi": [
+            4,
+            199,
+            41
+          ],
+          "metrics": [
+            -1,
+            27,
+            26
+          ],
+          "source_metrics": [
+            2,
+            22,
+            26
+          ],
+          "planes": {
+            "hi": {
+              "path": "CommonEBOLFixed/U+011E_hi.pgm",
+              "initial_sha256": "30736624336e6298778a9e8c260a1c36d3d933e6a97252cf3b6a344e6640fa6f"
+            },
+            "lo": {
+              "path": "CommonEBOLFixed/U+011E_lo.pgm",
+              "initial_sha256": "77b4a8a79b34e5182a12581cf705152e80a6597b653c331f8d616a3f8f7794f5"
+            }
+          }
+        },
+        {
+          "codepoint": 287,
+          "gid": 95,
+          "source_aliases": [
+            161
+          ],
+          "roi": [
+            4,
+            133,
+            41
+          ],
+          "metrics": [
+            0,
+            22,
+            22
+          ],
+          "source_metrics": [
+            0,
+            10,
+            10
+          ],
+          "planes": {
+            "hi": {
+              "path": "CommonEBOLFixed/U+011F_hi.pgm",
+              "initial_sha256": "ce904857fd46949e5a89827a56cb76023d627345841c930778de0ecbb1c0a955"
+            },
+            "lo": {
+              "path": "CommonEBOLFixed/U+011F_lo.pgm",
+              "initial_sha256": "0e2d3d613f2f75c77b1cfbea852b738770e375ea3382aa185016ad92fd115f10"
+            }
+          }
+        },
+        {
+          "codepoint": 304,
+          "gid": 99,
+          "source_aliases": [
+            191
+          ],
+          "roi": [
+            4,
+            34,
+            81
+          ],
+          "metrics": [
+            -1,
+            11,
+            10
+          ],
+          "source_metrics": [
+            5,
+            21,
+            32
+          ],
+          "planes": {
+            "hi": {
+              "path": "CommonEBOLFixed/U+0130_hi.pgm",
+              "initial_sha256": "5943c71933dd178859a2ae7a3f793bd56d3e8b6028303c6a1d5615f761c27f6d"
+            },
+            "lo": {
+              "path": "CommonEBOLFixed/U+0130_lo.pgm",
+              "initial_sha256": "f097e8433c1ca84b8c3123aaa5a580cd73f1b20114072a22d6c8c514f9fda5f1"
+            }
+          }
+        },
+        {
+          "codepoint": 305,
+          "gid": 98,
+          "source_aliases": [
+            187
+          ],
+          "roi": [
+            4,
+            1,
+            81
+          ],
+          "metrics": [
+            0,
+            12,
+            12
+          ],
+          "source_metrics": [
+            2,
+            22,
+            26
+          ],
+          "planes": {
+            "hi": {
+              "path": "CommonEBOLFixed/U+0131_hi.pgm",
+              "initial_sha256": "30da5a3c7986b3188a87de0a509ae82d8a4b2e0f79bf4d5343cdef4620371341"
+            },
+            "lo": {
+              "path": "CommonEBOLFixed/U+0131_lo.pgm",
+              "initial_sha256": "63c3bebbc8b128ddf575375399e9afb53466b24d091aadfd12318eeb5db4f5ff"
+            }
+          }
+        },
+        {
+          "codepoint": 350,
+          "gid": 101,
+          "source_aliases": [
+            193
+          ],
+          "roi": [
+            4,
+            100,
+            81
+          ],
+          "metrics": [
+            0,
+            23,
+            23
+          ],
+          "source_metrics": [
+            -1,
+            29,
+            28
+          ],
+          "planes": {
+            "hi": {
+              "path": "CommonEBOLFixed/U+015E_hi.pgm",
+              "initial_sha256": "794bf99315ca232f758249591b1a6f5ce2b76160648d658879bc81f532e81619"
+            },
+            "lo": {
+              "path": "CommonEBOLFixed/U+015E_lo.pgm",
+              "initial_sha256": "15a6cbe5dde7e83fa41f0792080620d523421f1557f93d1fabe5d1023283de4d"
+            }
+          }
+        },
+        {
+          "codepoint": 351,
+          "gid": 100,
+          "source_aliases": [
+            192
+          ],
+          "roi": [
+            4,
+            67,
+            81
+          ],
+          "metrics": [
+            0,
+            20,
+            20
+          ],
+          "source_metrics": [
+            -1,
+            29,
+            28
+          ],
+          "planes": {
+            "hi": {
+              "path": "CommonEBOLFixed/U+015F_hi.pgm",
+              "initial_sha256": "0a8df024ccc8d546211f51359ae94b158d3d309a3476c0216f2daddb4f7e3258"
+            },
+            "lo": {
+              "path": "CommonEBOLFixed/U+015F_lo.pgm",
+              "initial_sha256": "6fa03eb1e0bc9e4cfbda268f5268157340b03e9171ded3ed84742e1a7120a9d3"
+            }
+          }
+        }
+      ]
+    },
+    "Skip": {
+      "source_sha256": "82704d5195ea2500459b52ed9e38e00da97cde0f1ae6fddbc1b08b188e6cc824",
+      "previous_output_sha256": "98dde7c68abe152efb78b0a82d295356d692a223a84dbb8c3717e2920e829291",
+      "source_geometry": {
+        "cw": 33,
+        "ch": 45,
+        "fmt": 0,
+        "rows": 7,
+        "cols": 5,
+        "tw": 256,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 5,
+        "first": 0,
+        "last": 166
+      },
+      "output_geometry": {
+        "cw": 33,
+        "ch": 45,
+        "fmt": 0,
+        "rows": 7,
+        "cols": 5,
+        "tw": 256,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 32768,
+        "sheets": 5,
+        "first": 0,
+        "last": 166
+      },
+      "source_blocks": 6,
+      "output_blocks": 7,
+      "references": [
+        "font/jp/Skip.brfnt"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 286,
+          "gid": 97,
+          "source_aliases": [
+            171
+          ],
+          "roi": [
+            2,
+            205,
+            139
+          ],
+          "metrics": [
+            0,
+            24,
+            24
+          ],
+          "source_metrics": [
+            0,
+            21,
+            21
+          ],
+          "planes": {
+            "I4": {
+              "path": "Skip/U+011E_I4.pgm",
+              "initial_sha256": "7c52be491538905b6c550ba1f138bebdc1b37bf694a0d5b1f93ba27653ec843c"
+            }
+          }
+        },
+        {
+          "codepoint": 287,
+          "gid": 95,
+          "source_aliases": [
+            161
+          ],
+          "roi": [
+            2,
+            137,
+            139
+          ],
+          "metrics": [
+            0,
+            19,
+            19
+          ],
+          "source_metrics": [
+            0,
+            6,
+            6
+          ],
+          "planes": {
+            "I4": {
+              "path": "Skip/U+011F_I4.pgm",
+              "initial_sha256": "f1cd3ea9d08b1b951c114fd121f0fc19898afa5ed96057cf7f4b56f0b6271d96"
+            }
+          }
+        },
+        {
+          "codepoint": 304,
+          "gid": 99,
+          "source_aliases": [
+            191
+          ],
+          "roi": [
+            2,
+            35,
+            185
+          ],
+          "metrics": [
+            0,
+            6,
+            6
+          ],
+          "source_metrics": [
+            0,
+            17,
+            17
+          ],
+          "planes": {
+            "I4": {
+              "path": "Skip/U+0130_I4.pgm",
+              "initial_sha256": "0b90df3d416b7801ba8ecfca5d98d53dee0cf88a00f8d8c6bd76924f29263fd3"
+            }
+          }
+        },
+        {
+          "codepoint": 305,
+          "gid": 98,
+          "source_aliases": [
+            187
+          ],
+          "roi": [
+            2,
+            1,
+            185
+          ],
+          "metrics": [
+            0,
+            6,
+            6
+          ],
+          "source_metrics": [
+            0,
+            21,
+            21
+          ],
+          "planes": {
+            "I4": {
+              "path": "Skip/U+0131_I4.pgm",
+              "initial_sha256": "a724d4f0f5f9d6f1ad2fe626da52d6044074f2d3905654ba080ad8445a1b53e7"
+            }
+          }
+        },
+        {
+          "codepoint": 350,
+          "gid": 101,
+          "source_aliases": [
+            193
+          ],
+          "roi": [
+            2,
+            103,
+            185
+          ],
+          "metrics": [
+            0,
+            21,
+            21
+          ],
+          "source_metrics": [
+            0,
+            25,
+            25
+          ],
+          "planes": {
+            "I4": {
+              "path": "Skip/U+015E_I4.pgm",
+              "initial_sha256": "038eb3f7c3aca27fe7d623e3421748aee9247ee980c6321df97d191fd4a3ee2d"
+            }
+          }
+        },
+        {
+          "codepoint": 351,
+          "gid": 100,
+          "source_aliases": [
+            192
+          ],
+          "roi": [
+            2,
+            69,
+            185
+          ],
+          "metrics": [
+            0,
+            16,
+            16
+          ],
+          "source_metrics": [
+            0,
+            25,
+            25
+          ],
+          "planes": {
+            "I4": {
+              "path": "Skip/U+015F_I4.pgm",
+              "initial_sha256": "e52a897b89cf0bd137b8a72a479ac4bc53e24c7c3135e6bf49565a2a67af62d0"
+            }
+          }
+        }
+      ]
+    },
+    "SkipOutline": {
+      "source_sha256": "b7669ef85010a6b1cfa96cf9f751af15dc0d9b18787d56336242b6155b56903c",
+      "previous_output_sha256": "d86546d9d18216115d87612f4d27489225af85d2ed15f7e2023a7e2f3b9f666b",
+      "source_geometry": {
+        "cw": 34,
+        "ch": 45,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 5,
+        "tw": 256,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 65536,
+        "sheets": 5,
+        "first": 0,
+        "last": 166
+      },
+      "output_geometry": {
+        "cw": 34,
+        "ch": 45,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 5,
+        "tw": 256,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 65536,
+        "sheets": 5,
+        "first": 0,
+        "last": 166
+      },
+      "source_blocks": 6,
+      "output_blocks": 7,
+      "references": [
+        "font/jp/SkipOutline.brfnt"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 286,
+          "gid": 97,
+          "source_aliases": [
+            171
+          ],
+          "roi": [
+            2,
+            211,
+            139
+          ],
+          "metrics": [
+            -1,
+            28,
+            27
+          ],
+          "source_metrics": [
+            -1,
+            25,
+            23
+          ],
+          "planes": {
+            "hi": {
+              "path": "SkipOutline/U+011E_hi.pgm",
+              "initial_sha256": "cc53196a429d8ad010b8ec79fa4952bdf1a0408390609c23467293d39166f39b"
+            },
+            "lo": {
+              "path": "SkipOutline/U+011E_lo.pgm",
+              "initial_sha256": "0cb9b45b3e9f0c95b6739ba5534d66df5861551b44c4fffdf7088957dda45dac"
+            }
+          }
+        },
+        {
+          "codepoint": 287,
+          "gid": 95,
+          "source_aliases": [
+            161
+          ],
+          "roi": [
+            2,
+            141,
+            139
+          ],
+          "metrics": [
+            -1,
+            23,
+            20
+          ],
+          "source_metrics": [
+            0,
+            10,
+            11
+          ],
+          "planes": {
+            "hi": {
+              "path": "SkipOutline/U+011F_hi.pgm",
+              "initial_sha256": "791c24ae23de208ad036127ed9a2ea279fca1e58259eace492f55db491da9aaa"
+            },
+            "lo": {
+              "path": "SkipOutline/U+011F_lo.pgm",
+              "initial_sha256": "e80408f20d459b02841d83e410cd4ce01a58f998902075e6be940fc2c0903ec0"
+            }
+          }
+        },
+        {
+          "codepoint": 304,
+          "gid": 99,
+          "source_aliases": [
+            191
+          ],
+          "roi": [
+            2,
+            36,
+            185
+          ],
+          "metrics": [
+            0,
+            10,
+            10
+          ],
+          "source_metrics": [
+            0,
+            21,
+            21
+          ],
+          "planes": {
+            "hi": {
+              "path": "SkipOutline/U+0130_hi.pgm",
+              "initial_sha256": "baf2675aa8cf29527445642825a321c217d813c1b0577206b7d7202b8062c94d"
+            },
+            "lo": {
+              "path": "SkipOutline/U+0130_lo.pgm",
+              "initial_sha256": "0cff677dbcbacbb58d9f279598c19a85b37c00546406caa2fec7f9716ca95f35"
+            }
+          }
+        },
+        {
+          "codepoint": 305,
+          "gid": 98,
+          "source_aliases": [
+            187
+          ],
+          "roi": [
+            2,
+            1,
+            185
+          ],
+          "metrics": [
+            0,
+            10,
+            9
+          ],
+          "source_metrics": [
+            -1,
+            25,
+            23
+          ],
+          "planes": {
+            "hi": {
+              "path": "SkipOutline/U+0131_hi.pgm",
+              "initial_sha256": "1982c68bae40755f86771674ce3fa9d29762ece00468e5c658542f4c16692987"
+            },
+            "lo": {
+              "path": "SkipOutline/U+0131_lo.pgm",
+              "initial_sha256": "47f149e2f0227ec4c38617fda439a8dbfb95da6056ed51adccc5f934683388f8"
+            }
+          }
+        },
+        {
+          "codepoint": 350,
+          "gid": 101,
+          "source_aliases": [
+            193
+          ],
+          "roi": [
+            2,
+            106,
+            185
+          ],
+          "metrics": [
+            -1,
+            25,
+            23
+          ],
+          "source_metrics": [
+            -2,
+            29,
+            26
+          ],
+          "planes": {
+            "hi": {
+              "path": "SkipOutline/U+015E_hi.pgm",
+              "initial_sha256": "3268ee2aa455354dadaaca50341ad394d69258bf6bc928eb3b64997e4bc63cd5"
+            },
+            "lo": {
+              "path": "SkipOutline/U+015E_lo.pgm",
+              "initial_sha256": "3865ec1c3b40b7f3ca1de2c57c135d2481c685feafa814905b35317300eda927"
+            }
+          }
+        },
+        {
+          "codepoint": 351,
+          "gid": 100,
+          "source_aliases": [
+            192
+          ],
+          "roi": [
+            2,
+            71,
+            185
+          ],
+          "metrics": [
+            -1,
+            20,
+            17
+          ],
+          "source_metrics": [
+            -2,
+            29,
+            26
+          ],
+          "planes": {
+            "hi": {
+              "path": "SkipOutline/U+015F_hi.pgm",
+              "initial_sha256": "4baf53ca37aea97644dac78a5b8d3b0d11c213b0733cd8c865a9d0c4dd53d9b2"
+            },
+            "lo": {
+              "path": "SkipOutline/U+015F_lo.pgm",
+              "initial_sha256": "98b0bb8d33cf9009874f2300e507d0239c5ee764b87fea9d0afdc12a905b520f"
+            }
+          }
+        }
+      ]
+    },
+    "StaffCredits": {
+      "source_sha256": "b7669ef85010a6b1cfa96cf9f751af15dc0d9b18787d56336242b6155b56903c",
+      "previous_output_sha256": "d86546d9d18216115d87612f4d27489225af85d2ed15f7e2023a7e2f3b9f666b",
+      "source_geometry": {
+        "cw": 34,
+        "ch": 45,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 5,
+        "tw": 256,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 65536,
+        "sheets": 5,
+        "first": 0,
+        "last": 166
+      },
+      "output_geometry": {
+        "cw": 34,
+        "ch": 45,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 5,
+        "tw": 256,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 65536,
+        "sheets": 5,
+        "first": 0,
+        "last": 166
+      },
+      "source_blocks": 6,
+      "output_blocks": 7,
+      "references": [
+        "font/jp/StaffCredits.brfnt"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 286,
+          "gid": 97,
+          "source_aliases": [
+            171
+          ],
+          "roi": [
+            2,
+            211,
+            139
+          ],
+          "metrics": [
+            -1,
+            28,
+            27
+          ],
+          "source_metrics": [
+            -1,
+            25,
+            23
+          ],
+          "planes": {
+            "hi": {
+              "path": "StaffCredits/U+011E_hi.pgm",
+              "initial_sha256": "cc53196a429d8ad010b8ec79fa4952bdf1a0408390609c23467293d39166f39b"
+            },
+            "lo": {
+              "path": "StaffCredits/U+011E_lo.pgm",
+              "initial_sha256": "0cb9b45b3e9f0c95b6739ba5534d66df5861551b44c4fffdf7088957dda45dac"
+            }
+          }
+        },
+        {
+          "codepoint": 287,
+          "gid": 95,
+          "source_aliases": [
+            161
+          ],
+          "roi": [
+            2,
+            141,
+            139
+          ],
+          "metrics": [
+            -1,
+            23,
+            20
+          ],
+          "source_metrics": [
+            0,
+            10,
+            11
+          ],
+          "planes": {
+            "hi": {
+              "path": "StaffCredits/U+011F_hi.pgm",
+              "initial_sha256": "791c24ae23de208ad036127ed9a2ea279fca1e58259eace492f55db491da9aaa"
+            },
+            "lo": {
+              "path": "StaffCredits/U+011F_lo.pgm",
+              "initial_sha256": "e80408f20d459b02841d83e410cd4ce01a58f998902075e6be940fc2c0903ec0"
+            }
+          }
+        },
+        {
+          "codepoint": 304,
+          "gid": 99,
+          "source_aliases": [
+            191
+          ],
+          "roi": [
+            2,
+            36,
+            185
+          ],
+          "metrics": [
+            0,
+            10,
+            10
+          ],
+          "source_metrics": [
+            0,
+            21,
+            21
+          ],
+          "planes": {
+            "hi": {
+              "path": "StaffCredits/U+0130_hi.pgm",
+              "initial_sha256": "baf2675aa8cf29527445642825a321c217d813c1b0577206b7d7202b8062c94d"
+            },
+            "lo": {
+              "path": "StaffCredits/U+0130_lo.pgm",
+              "initial_sha256": "0cff677dbcbacbb58d9f279598c19a85b37c00546406caa2fec7f9716ca95f35"
+            }
+          }
+        },
+        {
+          "codepoint": 305,
+          "gid": 98,
+          "source_aliases": [
+            187
+          ],
+          "roi": [
+            2,
+            1,
+            185
+          ],
+          "metrics": [
+            0,
+            10,
+            9
+          ],
+          "source_metrics": [
+            -1,
+            25,
+            23
+          ],
+          "planes": {
+            "hi": {
+              "path": "StaffCredits/U+0131_hi.pgm",
+              "initial_sha256": "1982c68bae40755f86771674ce3fa9d29762ece00468e5c658542f4c16692987"
+            },
+            "lo": {
+              "path": "StaffCredits/U+0131_lo.pgm",
+              "initial_sha256": "47f149e2f0227ec4c38617fda439a8dbfb95da6056ed51adccc5f934683388f8"
+            }
+          }
+        },
+        {
+          "codepoint": 350,
+          "gid": 101,
+          "source_aliases": [
+            193
+          ],
+          "roi": [
+            2,
+            106,
+            185
+          ],
+          "metrics": [
+            -1,
+            25,
+            23
+          ],
+          "source_metrics": [
+            -2,
+            29,
+            26
+          ],
+          "planes": {
+            "hi": {
+              "path": "StaffCredits/U+015E_hi.pgm",
+              "initial_sha256": "3268ee2aa455354dadaaca50341ad394d69258bf6bc928eb3b64997e4bc63cd5"
+            },
+            "lo": {
+              "path": "StaffCredits/U+015E_lo.pgm",
+              "initial_sha256": "3865ec1c3b40b7f3ca1de2c57c135d2481c685feafa814905b35317300eda927"
+            }
+          }
+        },
+        {
+          "codepoint": 351,
+          "gid": 100,
+          "source_aliases": [
+            192
+          ],
+          "roi": [
+            2,
+            71,
+            185
+          ],
+          "metrics": [
+            -1,
+            20,
+            17
+          ],
+          "source_metrics": [
+            -2,
+            29,
+            26
+          ],
+          "planes": {
+            "hi": {
+              "path": "StaffCredits/U+015F_hi.pgm",
+              "initial_sha256": "4baf53ca37aea97644dac78a5b8d3b0d11c213b0733cd8c865a9d0c4dd53d9b2"
+            },
+            "lo": {
+              "path": "StaffCredits/U+015F_lo.pgm",
+              "initial_sha256": "98b0bb8d33cf9009874f2300e507d0239c5ee764b87fea9d0afdc12a905b520f"
+            }
+          }
+        }
+      ]
+    },
+    "HOME": {
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "previous_output_sha256": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+      "source_geometry": {
+        "cw": 29,
+        "ch": 31,
+        "fmt": 0,
+        "rows": 1,
+        "cols": 8,
+        "tw": 32,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 4096,
+        "sheets": 14,
+        "first": 0,
+        "last": 107
+      },
+      "output_geometry": {
+        "cw": 29,
+        "ch": 31,
+        "fmt": 0,
+        "rows": 1,
+        "cols": 8,
+        "tw": 32,
+        "th": 256,
+        "ptr": 96,
+        "sheet_size": 4096,
+        "sheets": 14,
+        "first": 0,
+        "last": 111
+      },
+      "source_blocks": 5,
+      "output_blocks": 5,
+      "references": [
+        "hbm/homeBtn_ENG.arc::arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+        "vc/content/HomeButton3/LZ77_homeBtn_ENG.arc::arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt"
+      ],
+      "glyphs": [
+        {
+          "codepoint": 246,
+          "gid": 108,
+          "source_aliases": [],
+          "roi": [
+            13,
+            1,
+            129
+          ],
+          "metrics": [
+            1,
+            13,
+            16
+          ],
+          "source_metrics": null,
+          "planes": {
+            "I4": {
+              "path": "HOME/U+00F6_I4.pgm",
+              "initial_sha256": "3f5cbef3d24c7a340f3664c15002a8c4c05cf412780aae4c2f5cfb6e0e94e992"
+            }
+          }
+        },
+        {
+          "codepoint": 287,
+          "gid": 109,
+          "source_aliases": [],
+          "roi": [
+            13,
+            1,
+            161
+          ],
+          "metrics": [
+            1,
+            13,
+            15
+          ],
+          "source_metrics": null,
+          "planes": {
+            "I4": {
+              "path": "HOME/U+011F_I4.pgm",
+              "initial_sha256": "e715eebf5d871f345023c8985c1a3e9ac92c41e4cfa644e328aa224792d2281e"
+            }
+          }
+        },
+        {
+          "codepoint": 305,
+          "gid": 110,
+          "source_aliases": [],
+          "roi": [
+            13,
+            1,
+            193
+          ],
+          "metrics": [
+            1,
+            7,
+            9
+          ],
+          "source_metrics": null,
+          "planes": {
+            "I4": {
+              "path": "HOME/U+0131_I4.pgm",
+              "initial_sha256": "f9cbed81fc306f62748cc47e3d5b006503de084ecd2be6f77bfffcd8e4a88586"
+            }
+          }
+        },
+        {
+          "codepoint": 351,
+          "gid": 111,
+          "source_aliases": [],
+          "roi": [
+            13,
+            1,
+            225
+          ],
+          "metrics": [
+            2,
+            10,
+            13
+          ],
+          "source_metrics": null,
+          "planes": {
+            "I4": {
+              "path": "HOME/U+015F_I4.pgm",
+              "initial_sha256": "de8bafddc457b8db83758f6d1a211790bb6c4b124755848a3942baed424f3eef"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

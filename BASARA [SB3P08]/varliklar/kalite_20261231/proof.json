@@ -1,0 +1,444 @@
+{
+  "reviewed_ids": [
+    1848,
+    1895,
+    1926,
+    1929,
+    2435,
+    2437,
+    2465,
+    2474,
+    2496,
+    2511,
+    2530,
+    2556,
+    2560,
+    3149,
+    3165,
+    3225,
+    3238,
+    3246,
+    4035,
+    4651,
+    4674,
+    4702,
+    5097,
+    5108,
+    5186,
+    5190,
+    5205,
+    5739,
+    5750,
+    5754,
+    5757,
+    5758,
+    5769,
+    5807,
+    5814,
+    5856,
+    5862,
+    5883,
+    5886,
+    5890,
+    6604,
+    6643,
+    6645,
+    6654,
+    6657,
+    6669,
+    6681,
+    6685,
+    6687,
+    7199,
+    7207,
+    7217,
+    7223,
+    8172,
+    8178,
+    8193,
+    8206,
+    8207,
+    8671,
+    8710,
+    8714,
+    8717,
+    8743,
+    8747,
+    8749,
+    8751
+  ],
+  "corrected_ids": [
+    1848,
+    1895,
+    1926,
+    1929,
+    2435,
+    2437,
+    2465,
+    2474,
+    2496,
+    2511,
+    2530,
+    2556,
+    2560,
+    3165,
+    3225,
+    3238,
+    4035,
+    4651,
+    4674,
+    4702,
+    5097,
+    5108,
+    5186,
+    5190,
+    5205,
+    5739,
+    5750,
+    5754,
+    5757,
+    5758,
+    5769,
+    5807,
+    5814,
+    5856,
+    5862,
+    5883,
+    5886,
+    5890,
+    6604,
+    6643,
+    6645,
+    6654,
+    6657,
+    6669,
+    6681,
+    6685,
+    6687,
+    7199,
+    7207,
+    7217,
+    7223,
+    8172,
+    8178,
+    8193,
+    8206,
+    8207,
+    8710,
+    8714,
+    8717,
+    8743,
+    8747,
+    8751
+  ],
+  "source_table_before_sha256": "43f72d78c37d6be38fccbaf08624c881c49299e6a4cd93d926f57f021e2f80eb",
+  "source_table_after_sha256": "87a0d25b880a824d66016947035869338fdbc8787fb98429df3c527fe5d33c4f",
+  "language_matches_per_corrected_id": {
+    "1848": [
+      "FR",
+      "IT"
+    ],
+    "1895": [
+      "ES"
+    ],
+    "1926": [
+      "FR"
+    ],
+    "1929": [
+      "DE",
+      "ES"
+    ],
+    "2435": [
+      "DE",
+      "ES",
+      "FR"
+    ],
+    "2437": [
+      "ES"
+    ],
+    "2465": [
+      "FR"
+    ],
+    "2474": [
+      "DE"
+    ],
+    "2496": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "2511": [
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "2530": [
+      "ES"
+    ],
+    "2556": [
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "2560": [
+      "DE"
+    ],
+    "3165": [
+      "DE",
+      "FR"
+    ],
+    "3225": [
+      "DE"
+    ],
+    "3238": [
+      "DE",
+      "FR"
+    ],
+    "4035": [
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "4651": [
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "4674": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "4702": [
+      "DE",
+      "ES"
+    ],
+    "5097": [
+      "DE",
+      "FR",
+      "IT"
+    ],
+    "5108": [
+      "ES"
+    ],
+    "5186": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "5190": [
+      "ES",
+      "FR"
+    ],
+    "5205": [
+      "FR",
+      "IT"
+    ],
+    "5739": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "5750": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "5754": [
+      "DE",
+      "ES",
+      "FR"
+    ],
+    "5757": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "5758": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "5769": [
+      "IT"
+    ],
+    "5807": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "5814": [
+      "DE",
+      "ES"
+    ],
+    "5856": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "5862": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "5883": [
+      "DE",
+      "FR"
+    ],
+    "5886": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "5890": [
+      "DE",
+      "ES"
+    ],
+    "6604": [
+      "FR"
+    ],
+    "6643": [
+      "ES"
+    ],
+    "6645": [
+      "DE",
+      "ES",
+      "FR"
+    ],
+    "6654": [
+      "FR"
+    ],
+    "6657": [
+      "ES"
+    ],
+    "6669": [
+      "ES"
+    ],
+    "6681": [
+      "IT"
+    ],
+    "6685": [
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "6687": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "7199": [
+      "DE",
+      "FR",
+      "IT"
+    ],
+    "7207": [
+      "FR"
+    ],
+    "7217": [
+      "DE",
+      "ES",
+      "IT"
+    ],
+    "7223": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "8172": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "8178": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "8193": [
+      "ES"
+    ],
+    "8206": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "8207": [
+      "DE",
+      "FR",
+      "IT"
+    ],
+    "8710": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "8714": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "8717": [
+      "DE",
+      "FR"
+    ],
+    "8743": [
+      "ES",
+      "IT"
+    ],
+    "8747": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ],
+    "8751": [
+      "DE",
+      "ES",
+      "FR",
+      "IT"
+    ]
+  },
+  "physical_runtime_occurrences": 191,
+  "native_changed_arc_files": 16,
+  "native_changed_msg_members": 16,
+  "unchanged_files": 1083,
+  "changed_patch_paths": [
+    "SB3P08.manifest.json",
+    "SB3P08/files/nativeWii/rom/eng/id/msg_pl000_m018.arc",
+    "SB3P08/files/nativeWii/rom/eng/id/msg_pl000_m028.arc",
+    "SB3P08/files/nativeWii/rom/eng/id/msg_pl007_m017.arc",
+    "SB3P08/files/nativeWii/rom/eng/id/msg_pl007_m036.arc",
+    "SB3P08/files/nativeWii/rom/eng/id/msg_pl011_m002.arc",
+    "SB3P08/files/nativeWii/rom/eng/tenka/tenka_pl000.arc",
+    "SB3P08/files/nativeWii/rom/eng/tenka/tenka_pl001.arc",
+    "SB3P08/files/nativeWii/rom/eng/tenka/tenka_pl002.arc",
+    "SB3P08/files/nativeWii/rom/eng/tenka/tenka_pl003.arc",
+    "SB3P08/files/nativeWii/rom/eng/tenka/tenka_pl004.arc",
+    "SB3P08/files/nativeWii/rom/eng/tenka/tenka_pl005.arc",
+    "SB3P08/files/nativeWii/rom/eng/tenka/tenka_pl006.arc",
+    "SB3P08/files/nativeWii/rom/eng/tenka/tenka_pl007.arc",
+    "SB3P08/files/nativeWii/rom/eng/tenka/tenka_pl008.arc",
+    "SB3P08/files/nativeWii/rom/eng/tenka/tenka_pl010.arc",
+    "SB3P08/files/nativeWii/rom/eng/tenka/tenka_pl011.arc"
+  ],
+  "native_validation": "HATA 0; independent check before publication; no device test"
+}

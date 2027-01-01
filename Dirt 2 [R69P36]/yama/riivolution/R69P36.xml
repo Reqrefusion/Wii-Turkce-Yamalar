@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="R69P" developer="36" />
+  <options>
+    <section name="DiRT 2">
+      <option name="Türkçe metin" id="tr" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/UI/front_EN.dat" external="R69P36/files/UI/front_EN.dat" />
+    <file disc="/UI/front_US.dat" external="R69P36/files/UI/front_US.dat" />
+    <file disc="/UI/global_EN.dat" external="R69P36/files/UI/global_EN.dat" />
+    <file disc="/UI/global_US.dat" external="R69P36/files/UI/global_US.dat" />
+    <file disc="/UI/mcmsgs_EN.dat" external="R69P36/files/UI/mcmsgs_EN.dat" />
+    <file disc="/UI/mcmsgs_US.dat" external="R69P36/files/UI/mcmsgs_US.dat" />
+    <file disc="/UI/race_EN.dat" external="R69P36/files/UI/race_EN.dat" />
+    <file disc="/UI/race_US.dat" external="R69P36/files/UI/race_US.dat" />
+    <file disc="/UI/wiifront_EN.dat" external="R69P36/files/UI/wiifront_EN.dat" />
+    <file disc="/UI/wiifront_US.dat" external="R69P36/files/UI/wiifront_US.dat" />
+    <file disc="/UI/race.dat" external="R69P36/files/UI/race.dat" />
+    <file disc="/UI/licence_EN.dat" external="R69P36/files/UI/licence_EN.dat" />
+    <file disc="/UI/wiistrap_EN.dat" external="R69P36/files/UI/wiistrap_EN.dat" />
+    <file disc="/WiiResources/hbm/HomeButton2/home.csv" external="R69P36/files/WiiResources/hbm/HomeButton2/home.csv" />
+    <file disc="/WiiResources/hbm/HomeButton2/homeBtn_ENG.arc" external="R69P36/files/WiiResources/hbm/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/WiiResources/hbm/HomeButton2/home_nosave.csv" external="R69P36/files/WiiResources/hbm/HomeButton2/home_nosave.csv" />
+  </patch>
+</wiidisc>

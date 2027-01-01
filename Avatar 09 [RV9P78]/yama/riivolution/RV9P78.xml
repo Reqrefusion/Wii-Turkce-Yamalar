@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RV9P" developer="78" />
+  <options>
+    <section name="Avatar: Aang Efsanesi">
+      <option name="Türkçe" id="tr" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/Data/00_worldmap_en_normal.pak" external="RV9P78/files/Data/00_worldmap_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/00_worldmap_en_normal.pak" external="RV9P78/files/Data/00_worldmap_en_normal_append.bin" offset="0x2a000" length="0x2a800" resize="true" />
+    <file disc="/Data/00_worldmap_en_wide.pak" external="RV9P78/files/Data/00_worldmap_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/00_worldmap_en_wide.pak" external="RV9P78/files/Data/00_worldmap_en_wide_append.bin" offset="0x28800" length="0x29800" resize="true" />
+    <file disc="/Data/01_fnship_en_normal.pak" external="RV9P78/files/Data/01_fnship_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/01_fnship_en_normal.pak" external="RV9P78/files/Data/01_fnship_en_normal_append.bin" offset="0x29800" length="0x2a000" resize="true" />
+    <file disc="/Data/01_fnship_en_wide.pak" external="RV9P78/files/Data/01_fnship_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/01_fnship_en_wide.pak" external="RV9P78/files/Data/01_fnship_en_wide_append.bin" offset="0x28000" length="0x29000" resize="true" />
+    <file disc="/Data/02_factory_en_normal.pak" external="RV9P78/files/Data/02_factory_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/02_factory_en_normal.pak" external="RV9P78/files/Data/02_factory_en_normal_append.bin" offset="0x29000" length="0x29800" resize="true" />
+    <file disc="/Data/02_factory_en_wide.pak" external="RV9P78/files/Data/02_factory_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/02_factory_en_wide.pak" external="RV9P78/files/Data/02_factory_en_wide_append.bin" offset="0x27800" length="0x28800" resize="true" />
+    <file disc="/Data/03_pier_en_normal.pak" external="RV9P78/files/Data/03_pier_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/03_pier_en_normal.pak" external="RV9P78/files/Data/03_pier_en_normal_append.bin" offset="0x29000" length="0x29800" resize="true" />
+    <file disc="/Data/03_pier_en_wide.pak" external="RV9P78/files/Data/03_pier_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/03_pier_en_wide.pak" external="RV9P78/files/Data/03_pier_en_wide_append.bin" offset="0x27800" length="0x28800" resize="true" />
+    <file disc="/Data/04_invasion_en_normal.pak" external="RV9P78/files/Data/04_invasion_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/04_invasion_en_normal.pak" external="RV9P78/files/Data/04_invasion_en_normal_append.bin" offset="0x29000" length="0x29800" resize="true" />
+    <file disc="/Data/04_invasion_en_wide.pak" external="RV9P78/files/Data/04_invasion_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/04_invasion_en_wide.pak" external="RV9P78/files/Data/04_invasion_en_wide_append.bin" offset="0x27800" length="0x28800" resize="true" />
+    <file disc="/Data/05_palace_en_normal.pak" external="RV9P78/files/Data/05_palace_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/05_palace_en_normal.pak" external="RV9P78/files/Data/05_palace_en_normal_append.bin" offset="0x28800" length="0x29000" resize="true" />
+    <file disc="/Data/05_palace_en_wide.pak" external="RV9P78/files/Data/05_palace_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/05_palace_en_wide.pak" external="RV9P78/files/Data/05_palace_en_wide_append.bin" offset="0x27000" length="0x28000" resize="true" />
+    <file disc="/Data/06_prison_en_normal.pak" external="RV9P78/files/Data/06_prison_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/06_prison_en_normal.pak" external="RV9P78/files/Data/06_prison_en_normal_append.bin" offset="0x29000" length="0x29800" resize="true" />
+    <file disc="/Data/06_prison_en_wide.pak" external="RV9P78/files/Data/06_prison_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/06_prison_en_wide.pak" external="RV9P78/files/Data/06_prison_en_wide_append.bin" offset="0x27800" length="0x28800" resize="true" />
+    <file disc="/Data/07_gondola_en_normal.pak" external="RV9P78/files/Data/07_gondola_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/07_gondola_en_normal.pak" external="RV9P78/files/Data/07_gondola_en_normal_append.bin" offset="0x29000" length="0x29800" resize="true" />
+    <file disc="/Data/07_gondola_en_wide.pak" external="RV9P78/files/Data/07_gondola_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/07_gondola_en_wide.pak" external="RV9P78/files/Data/07_gondola_en_wide_append.bin" offset="0x27800" length="0x28800" resize="true" />
+    <file disc="/Data/08_temple_en_normal.pak" external="RV9P78/files/Data/08_temple_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/08_temple_en_normal.pak" external="RV9P78/files/Data/08_temple_en_normal_append.bin" offset="0x29000" length="0x29800" resize="true" />
+    <file disc="/Data/08_temple_en_wide.pak" external="RV9P78/files/Data/08_temple_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/08_temple_en_wide.pak" external="RV9P78/files/Data/08_temple_en_wide_append.bin" offset="0x27800" length="0x28800" resize="true" />
+    <file disc="/Data/09_combustion_en_normal.pak" external="RV9P78/files/Data/09_combustion_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/09_combustion_en_normal.pak" external="RV9P78/files/Data/09_combustion_en_normal_append.bin" offset="0x28800" length="0x29000" resize="true" />
+    <file disc="/Data/09_combustion_en_wide.pak" external="RV9P78/files/Data/09_combustion_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/09_combustion_en_wide.pak" external="RV9P78/files/Data/09_combustion_en_wide_append.bin" offset="0x27000" length="0x28000" resize="true" />
+    <file disc="/Data/10_airship_en_normal.pak" external="RV9P78/files/Data/10_airship_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/10_airship_en_normal.pak" external="RV9P78/files/Data/10_airship_en_normal_append.bin" offset="0x29000" length="0x29800" resize="true" />
+    <file disc="/Data/10_airship_en_wide.pak" external="RV9P78/files/Data/10_airship_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/10_airship_en_wide.pak" external="RV9P78/files/Data/10_airship_en_wide_append.bin" offset="0x27800" length="0x28800" resize="true" />
+    <file disc="/Data/11_finale_en_normal.pak" external="RV9P78/files/Data/11_finale_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/11_finale_en_normal.pak" external="RV9P78/files/Data/11_finale_en_normal_append.bin" offset="0x29000" length="0x29800" resize="true" />
+    <file disc="/Data/11_finale_en_wide.pak" external="RV9P78/files/Data/11_finale_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/11_finale_en_wide.pak" external="RV9P78/files/Data/11_finale_en_wide_append.bin" offset="0x27800" length="0x28800" resize="true" />
+    <file disc="/Data/20_flying_en_normal.pak" external="RV9P78/files/Data/20_flying_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/20_flying_en_normal.pak" external="RV9P78/files/Data/20_flying_en_normal_append.bin" offset="0x3f000" length="0x40000" resize="true" />
+    <file disc="/Data/20_flying_en_wide.pak" external="RV9P78/files/Data/20_flying_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/20_flying_en_wide.pak" external="RV9P78/files/Data/20_flying_en_wide_append.bin" offset="0x3c800" length="0x3e000" resize="true" />
+    <file disc="/Data/boot_en_normal.pak" external="RV9P78/files/Data/boot_en_normal_index.bin" offset="0x0" length="0x1800" resize="false" />
+    <file disc="/Data/boot_en_normal.pak" external="RV9P78/files/Data/boot_en_normal_append.bin" offset="0x132800" length="0x49000" resize="true" />
+    <file disc="/Data/boot_en_wide.pak" external="RV9P78/files/Data/boot_en_wide_index.bin" offset="0x0" length="0x1800" resize="false" />
+    <file disc="/Data/boot_en_wide.pak" external="RV9P78/files/Data/boot_en_wide_append.bin" offset="0x130800" length="0x48000" resize="true" />
+    <file disc="/Data/mainmenu_en_normal.pak" external="RV9P78/files/Data/mainmenu_en_normal_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/mainmenu_en_normal.pak" external="RV9P78/files/Data/mainmenu_en_normal_append.bin" offset="0x3e800" length="0x23800" resize="true" />
+    <file disc="/Data/mainmenu_en_wide.pak" external="RV9P78/files/Data/mainmenu_en_wide_index.bin" offset="0x0" length="0x1000" resize="false" />
+    <file disc="/Data/mainmenu_en_wide.pak" external="RV9P78/files/Data/mainmenu_en_wide_append.bin" offset="0x3d000" length="0x22800" resize="true" />
+    <file disc="/Homebutton2/home.csv" external="RV9P78/files/Homebutton2/home.csv" />
+    <file disc="/Homebutton2/home_nosave.csv" external="RV9P78/files/Homebutton2/home_nosave.csv" />
+    <file disc="/Homebutton2/homeBtn_ENG.arc" external="RV9P78/files/Homebutton2/homeBtn_ENG.arc" />
+    <file disc="/Data/boot.pak" external="RV9P78/files/Data/boot_index.bin" offset="0x0" resize="false" length="0x2000" />
+    <file disc="/Data/boot.pak" external="RV9P78/files/Data/boot_append.bin" offset="0x269000" resize="true" length="0x1d000" />
+  </patch>
+</wiidisc>

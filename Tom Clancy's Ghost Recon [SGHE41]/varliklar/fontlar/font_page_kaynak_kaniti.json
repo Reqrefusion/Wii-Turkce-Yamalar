@@ -1,0 +1,257 @@
+{
+  "dol_sha256": "987303d74281cbf82e38199dd5e95f9c80bb386dba90207f505c7cc1ddd72c46",
+  "dol_size": 6741600,
+  "ranges": [
+    {
+      "start": "801a65b0",
+      "end_exclusive": "801a65e0",
+      "sha256": "074053ac87bccb7baa55d7efa836dd498c3670b0fd907fa857ec9e16957fe785"
+    },
+    {
+      "start": "801fd650",
+      "end_exclusive": "801fd65c",
+      "sha256": "5449ef9f76fd8931393029a3ac3537eab71eac1a54626d2c1f065d82a17f2f9d"
+    },
+    {
+      "start": "801fdbcc",
+      "end_exclusive": "801fddfc",
+      "sha256": "ef33746f79b80e54a4cb96e75c454ef7de4fa3b534dbd97c13cb1cc241a31b90"
+    },
+    {
+      "start": "801fe398",
+      "end_exclusive": "801fe43c",
+      "sha256": "a32e1272d42a7a6dd6c662cc4f7534b4ed2b62ccdbfaa889f9f1fe1396976837"
+    },
+    {
+      "start": "8061e2b8",
+      "end_exclusive": "8061e2c0",
+      "sha256": "249eeda140465b43ce0550eaa80f73922bc5111d0cae80bea34f8cefa6b691b7"
+    },
+    {
+      "start": "801cb224",
+      "end_exclusive": "801cb290",
+      "sha256": "5af88d50c5655973f41e4ab6fe996cf4493df8e62425bc207f1fb33c1c86725c"
+    },
+    {
+      "start": "801cb340",
+      "end_exclusive": "801cb404",
+      "sha256": "cd118f000fd2678ee9bac98242cb41ad503206516f8256e0a724c533c658a5b7"
+    },
+    {
+      "start": "801cb494",
+      "end_exclusive": "801cb4c4",
+      "sha256": "2f47c2d1021fc6e84fb98de6d02aabbe6f7db7bc4a78b21ca679c44566a0d061"
+    },
+    {
+      "start": "80260608",
+      "end_exclusive": "80260950",
+      "sha256": "7306ce7a2574ad3577397b4e14f4b640d37109ecc36cd727d19f112889ba53e2"
+    },
+    {
+      "start": "80200b00",
+      "end_exclusive": "80200c54",
+      "sha256": "bb73b60f7a8fd4ee9df0c7a5bdf39d777341b19da1acb7a274b91d52bffc3aa6"
+    },
+    {
+      "start": "801cb1f8",
+      "end_exclusive": "801cb224",
+      "sha256": "141bb7695a0ca0f0b0bbc72855f3003a99dc32491872459b46eff3d4a859341d"
+    },
+    {
+      "start": "801d641c",
+      "end_exclusive": "801d6468",
+      "sha256": "753e781e523cc60110dc1bf5f56a8aefb35b8c1cf59c595b48f7d10a6f9bd94e"
+    },
+    {
+      "start": "801d6ae0",
+      "end_exclusive": "801d6b38",
+      "sha256": "0cf3a9d73e85ff70c9170cdf23b5615f95b42cb407e7f4b3a53e7bd36a638b33"
+    }
+  ],
+  "fonts": {
+    "Impact18.res": {
+      "sha256": "3f6cb9e54f6baafdfb06b811b49134714e92ce7a8a570dae8ad6f6179756a88b",
+      "outer_name": "fe/fonts/impact18",
+      "inner_name": "art/fe/fonts/impact18",
+      "raw_res_header_hex": "0000002000000004000000010000000300000000000000000000000000000000",
+      "pages": [
+        {
+          "ordinal": 1,
+          "outer_hash": "d6edf3a9",
+          "inner_hash": "f649143f",
+          "offset_units_32": 3,
+          "size": 43792,
+          "raw_header_hex": "f649143f0000000157494900ffff008000800000555348020606380038fa12000000000100000000004164ed00000000000000416aab53970012fadc0012fba4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "opaque_34": "6aab5397"
+        },
+        {
+          "ordinal": 2,
+          "outer_hash": "d6edf3aa",
+          "inner_hash": "f6491440",
+          "offset_units_32": 1372,
+          "size": 43792,
+          "raw_header_hex": "f64914400000000157494900ffff008000800000555348020606380038fa12000000000100000000004164ed000000000000004143f6ee1a0012fadc0012fba4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "opaque_34": "43f6ee1a"
+        },
+        {
+          "ordinal": 3,
+          "outer_hash": "d6edf3ab",
+          "inner_hash": "f6491441",
+          "offset_units_32": 2741,
+          "size": 43792,
+          "raw_header_hex": "f64914410000000157494900ffff008000800000555348020606380038fa12000000000100000000004164ed00000000000000415612c9ea0012fadc0012fba4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "opaque_34": "5612c9ea"
+        }
+      ],
+      "footer_entry": [
+        3383280889,
+        4110,
+        3646
+      ],
+      "page_size": 128,
+      "page_count": 3,
+      "render_height": 35,
+      "mips_each": [
+        6,
+        6,
+        6
+      ],
+      "hypothetical_next_outer_hash": "d6edf3ac",
+      "hypothetical_next_inner_hash": "f6491442"
+    },
+    "TANGO_CHARLIE_BOLD20.res": {
+      "sha256": "a3420baafd1772efdd2fbd11f395453d67a4801787835f9a11355bcbc773d7ba",
+      "outer_name": "fe/fonts/tango_charlie_bold20",
+      "inner_name": "art/fe/fonts/tango_charlie_bold",
+      "raw_res_header_hex": "0000002000000002000000010000000200000000000000000000000000000000",
+      "pages": [
+        {
+          "ordinal": 1,
+          "outer_hash": "a736dd14",
+          "inner_hash": "5557b188",
+          "offset_units_32": 2,
+          "size": 524400,
+          "raw_header_hex": "5557b1880000000157494900ffff020002000000555348020101380038fa12000000000100000000004164620000000000000041f7c48e2f0012fadc0012fba4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "opaque_34": "f7c48e2f"
+        }
+      ],
+      "footer_entry": [
+        1296193444,
+        16390,
+        6744
+      ],
+      "page_size": 512,
+      "page_count": 1,
+      "render_height": 41,
+      "mips_each": [
+        1
+      ],
+      "hypothetical_next_outer_hash": "a736dd15",
+      "hypothetical_next_inner_hash": "5557b189"
+    },
+    "TANGO_CHARLIE_REG14.res": {
+      "sha256": "cabe3b27f431b2f6c6954eb02f57eda51e8af8d81e7a5a6e14490bc8e1bb9041",
+      "outer_name": "fe/fonts/tango_charlie_reg14",
+      "inner_name": "art/fe/fonts/tango_charlie_reg",
+      "raw_res_header_hex": "0000002000000003000000010000000300000000000000000000000000000000",
+      "pages": [
+        {
+          "ordinal": 1,
+          "outer_hash": "ad671ed4",
+          "inner_hash": "590758a5",
+          "offset_units_32": 3,
+          "size": 131184,
+          "raw_header_hex": "590758a50000000157494900ffff010001000000555348020101380038fa12000000000100000000004164620000000000000041859867740012fadc0012fba4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "opaque_34": "85986774"
+        },
+        {
+          "ordinal": 2,
+          "outer_hash": "ad671ed5",
+          "inner_hash": "590758a6",
+          "offset_units_32": 4103,
+          "size": 131184,
+          "raw_header_hex": "590758a60000000157494900ffff010001000000555348020101380038fa120000000001000000000041646200000000000000417eadfeb50012fadc0012fba4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "opaque_34": "7eadfeb5"
+        }
+      ],
+      "footer_entry": [
+        318187876,
+        8203,
+        6812
+      ],
+      "page_size": 256,
+      "page_count": 2,
+      "render_height": 27,
+      "mips_each": [
+        1,
+        1
+      ],
+      "hypothetical_next_outer_hash": "ad671ed6",
+      "hypothetical_next_inner_hash": "590758a7"
+    },
+    "TANGO_CHARLIE_REG20.res": {
+      "sha256": "e4ae143728a2af791a3dd9359188cb2b4c2a29a505e571a5e2231a1377d1a7b1",
+      "outer_name": "fe/fonts/tango_charlie_reg20",
+      "inner_name": "art/fe/fonts/tango_charlie_reg",
+      "raw_res_header_hex": "0000002000000002000000010000000200000000000000000000000000000000",
+      "pages": [
+        {
+          "ordinal": 1,
+          "outer_hash": "ad679a31",
+          "inner_hash": "590758a5",
+          "offset_units_32": 2,
+          "size": 131184,
+          "raw_header_hex": "590758a50000000157494900ffff010001000000555348020101380038fa12000000000100000000004164ed00000000000000414c2ac5ed0012fadc0012fba4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "opaque_34": "4c2ac5ed"
+        }
+      ],
+      "footer_entry": [
+        318187905,
+        4102,
+        2432
+      ],
+      "page_size": 256,
+      "page_count": 1,
+      "render_height": 51,
+      "mips_each": [
+        1
+      ],
+      "hypothetical_next_outer_hash": "ad679a32",
+      "hypothetical_next_inner_hash": "590758a6"
+    },
+    "waukegan20.res": {
+      "sha256": "2762a475ee50865066561650cd7aabef9986254ac97b22edefa71162ae4e88a6",
+      "outer_name": "fe/fonts/waukegan20",
+      "inner_name": "art/fe/fonts/waukegan",
+      "raw_res_header_hex": "0000002000000002000000010000000200000000000000000000000000000000",
+      "pages": [
+        {
+          "ordinal": 1,
+          "outer_hash": "bbc01657",
+          "inner_hash": "5bf18a8b",
+          "offset_units_32": 2,
+          "size": 174864,
+          "raw_header_hex": "5bf18a8b0000000157494900ffff010001000000555348020707380038fa12000000000100000000004164ed0000000000000041afb809a20012fadc0012fba4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "opaque_34": "afb809a2"
+        }
+      ],
+      "footer_entry": [
+        1016488999,
+        5467,
+        2668
+      ],
+      "page_size": 256,
+      "page_count": 1,
+      "render_height": 32,
+      "mips_each": [
+        7
+      ],
+      "hypothetical_next_outer_hash": "bbc01658",
+      "hypothetical_next_inner_hash": "5bf18a8c"
+    }
+  },
+  "unresolved": [
+    "RES header +0x0c opaque outside verified loader",
+    "WII texture header +0x34 opaque 32-bit word, no source generating rule proven"
+  ]
+}

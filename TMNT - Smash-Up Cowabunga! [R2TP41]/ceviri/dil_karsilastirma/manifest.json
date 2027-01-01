@@ -1,0 +1,336 @@
+{
+  "source_file": "/COMMON.PAC",
+  "source_sha256": "a3d5bba8c3266db5653f33538282d31de2481995edc13c2423e9deb52f67ecfe",
+  "source_bytes": 4537868,
+  "decoded_sha256": "7ee9153a8755a6297655b5be030bed8751adf223379495d1746859eac9e208f1",
+  "decoded_bytes": 7983488,
+  "native_member": "/COMMON/sprinter_text.csv",
+  "native_member_offset": 7083712,
+  "native_member_bytes": 329403,
+  "native_member_sha256": "e14fe2059c30af40bd8c26b992d2e68d3490949d8451d51d0151e04ec2f9ac0b",
+  "encoding": "UTF-8 BOM; native ID-record boundary and quoted field separators, not RFC CSV",
+  "records": 1202,
+  "locale_columns": [
+    "US_ENG",
+    "US_FRA",
+    "US_SPA",
+    "EU_ENG",
+    "EU_FRA",
+    "EU_ITA",
+    "EU_GER",
+    "EU_SPA",
+    "EU_NED"
+  ],
+  "physical_text_fields": 10818,
+  "duplicate_id_ordinals": {
+    "ON000": [
+      349,
+      355
+    ]
+  },
+  "locales": {
+    "US_ENG": {
+      "nonblank": 1157,
+      "equal_eu_english": 1132,
+      "marker_different": 21,
+      "blank_when_eu_english_nonblank": 0
+    },
+    "US_FRA": {
+      "nonblank": 1154,
+      "equal_eu_english": 169,
+      "marker_different": 146,
+      "blank_when_eu_english_nonblank": 3
+    },
+    "US_SPA": {
+      "nonblank": 1154,
+      "equal_eu_english": 105,
+      "marker_different": 170,
+      "blank_when_eu_english_nonblank": 3
+    },
+    "EU_ENG": {
+      "nonblank": 1157,
+      "equal_eu_english": 1202,
+      "marker_different": 0,
+      "blank_when_eu_english_nonblank": 0
+    },
+    "EU_FRA": {
+      "nonblank": 1154,
+      "equal_eu_english": 168,
+      "marker_different": 146,
+      "blank_when_eu_english_nonblank": 3
+    },
+    "EU_ITA": {
+      "nonblank": 1154,
+      "equal_eu_english": 137,
+      "marker_different": 120,
+      "blank_when_eu_english_nonblank": 3
+    },
+    "EU_GER": {
+      "nonblank": 1154,
+      "equal_eu_english": 206,
+      "marker_different": 119,
+      "blank_when_eu_english_nonblank": 3
+    },
+    "EU_SPA": {
+      "nonblank": 1154,
+      "equal_eu_english": 106,
+      "marker_different": 174,
+      "blank_when_eu_english_nonblank": 3
+    },
+    "EU_NED": {
+      "nonblank": 36,
+      "equal_eu_english": 46,
+      "marker_different": 314,
+      "blank_when_eu_english_nonblank": 1121
+    }
+  },
+  "inventory": [
+    {
+      "member": "/COMMON/bannner.tpl",
+      "offset": 672,
+      "bytes": 24640
+    },
+    {
+      "member": "/COMMON/COUNTER.arc",
+      "offset": 25312,
+      "bytes": 1788,
+      "children": [
+        {
+          "member": "/COUNTER/anim/COUNTER_Number_A.brlan",
+          "offset": 224,
+          "bytes": 336
+        },
+        {
+          "member": "/COUNTER/anim/COUNTER_Number_C.brlan",
+          "offset": 576,
+          "bytes": 336
+        },
+        {
+          "member": "/COUNTER/blyt/COUNTER.brlyt",
+          "offset": 928,
+          "bytes": 860
+        }
+      ]
+    },
+    {
+      "member": "/COMMON/DIALOG.arc",
+      "offset": 27104,
+      "bytes": 59872,
+      "children": [
+        {
+          "member": "/DIALOG/anim/DIALOG_dialog_A.brlan",
+          "offset": 704,
+          "bytes": 824
+        },
+        {
+          "member": "/DIALOG/anim/DIALOG_dialog_C.brlan",
+          "offset": 1536,
+          "bytes": 824
+        },
+        {
+          "member": "/DIALOG/anim/DIALOG_ring.brlan",
+          "offset": 2368,
+          "bytes": 892
+        },
+        {
+          "member": "/DIALOG/anim/DIALOG_select.brlan",
+          "offset": 3264,
+          "bytes": 892
+        },
+        {
+          "member": "/DIALOG/anim/DIALOG_selectL.brlan",
+          "offset": 4160,
+          "bytes": 892
+        },
+        {
+          "member": "/DIALOG/blyt/DIALOG.brlyt",
+          "offset": 5056,
+          "bytes": 10252
+        },
+        {
+          "member": "/DIALOG/timg/dialog_caution.tpl",
+          "offset": 15328,
+          "bytes": 5472
+        },
+        {
+          "member": "/DIALOG/timg/dialog_effect.tpl",
+          "offset": 20800,
+          "bytes": 6464
+        },
+        {
+          "member": "/DIALOG/timg/dialog_effectL1.tpl",
+          "offset": 27264,
+          "bytes": 1344
+        },
+        {
+          "member": "/DIALOG/timg/dialog_effectL2.tpl",
+          "offset": 28608,
+          "bytes": 1024
+        },
+        {
+          "member": "/DIALOG/timg/dialog_effectL3.tpl",
+          "offset": 29632,
+          "bytes": 1344
+        },
+        {
+          "member": "/DIALOG/timg/dialog_flame.tpl",
+          "offset": 30976,
+          "bytes": 11584
+        },
+        {
+          "member": "/DIALOG/timg/dialog_flame1.tpl",
+          "offset": 42560,
+          "bytes": 640
+        },
+        {
+          "member": "/DIALOG/timg/dialog_flame2.tpl",
+          "offset": 43200,
+          "bytes": 256
+        },
+        {
+          "member": "/DIALOG/timg/dialog_flameL1.tpl",
+          "offset": 43456,
+          "bytes": 2368
+        },
+        {
+          "member": "/DIALOG/timg/dialog_flameL2.tpl",
+          "offset": 45824,
+          "bytes": 1792
+        },
+        {
+          "member": "/DIALOG/timg/dialog_flameL3.tpl",
+          "offset": 47616,
+          "bytes": 2368
+        },
+        {
+          "member": "/DIALOG/timg/load_2.tpl",
+          "offset": 49984,
+          "bytes": 1632
+        },
+        {
+          "member": "/DIALOG/timg/load_3.tpl",
+          "offset": 51616,
+          "bytes": 8256
+        }
+      ]
+    },
+    {
+      "member": "/COMMON/ef_com_00.breff",
+      "offset": 86976,
+      "bytes": 944660
+    },
+    {
+      "member": "/COMMON/ef_com_00.breft",
+      "offset": 1031648,
+      "bytes": 1285760
+    },
+    {
+      "member": "/COMMON/ef_model_00.brres",
+      "offset": 2317408,
+      "bytes": 62848
+    },
+    {
+      "member": "/COMMON/gi_wbox.brres",
+      "offset": 2380256,
+      "bytes": 67712
+    },
+    {
+      "member": "/COMMON/icon.arc",
+      "offset": 2447968,
+      "bytes": 131508,
+      "children": [
+        {
+          "member": "/icon.brfnt",
+          "offset": 96,
+          "bytes": 131412
+        }
+      ]
+    },
+    {
+      "member": "/COMMON/it_dirk_00.brres",
+      "offset": 2579488,
+      "bytes": 35584
+    },
+    {
+      "member": "/COMMON/it_kans_00.brres",
+      "offset": 2615072,
+      "bytes": 45312
+    },
+    {
+      "member": "/COMMON/it_maki_00.brres",
+      "offset": 2660384,
+      "bytes": 49408
+    },
+    {
+      "member": "/COMMON/it_ninp_00.brres",
+      "offset": 2709792,
+      "bytes": 363392
+    },
+    {
+      "member": "/COMMON/it_pizh_00.brres",
+      "offset": 3073184,
+      "bytes": 16896
+    },
+    {
+      "member": "/COMMON/it_pizp_00.brres",
+      "offset": 3090080,
+      "bytes": 14848
+    },
+    {
+      "member": "/COMMON/name.arc",
+      "offset": 3104928,
+      "bytes": 213888,
+      "children": [
+        {
+          "member": "/name.brfnt",
+          "offset": 96,
+          "bytes": 213792
+        }
+      ]
+    },
+    {
+      "member": "/COMMON/number.arc",
+      "offset": 3318816,
+      "bytes": 65848,
+      "children": [
+        {
+          "member": "/number.brfnt",
+          "offset": 96,
+          "bytes": 65752
+        }
+      ]
+    },
+    {
+      "member": "/COMMON/ob_swingby00.brres",
+      "offset": 3384672,
+      "bytes": 18304
+    },
+    {
+      "member": "/COMMON/saveicon.tpl",
+      "offset": 3402976,
+      "bytes": 37248
+    },
+    {
+      "member": "/COMMON/SE.DAT",
+      "offset": 3440224,
+      "bytes": 3643488
+    },
+    {
+      "member": "/COMMON/sprinter_text.csv",
+      "offset": 7083712,
+      "bytes": 329403
+    },
+    {
+      "member": "/COMMON/st14col.brres",
+      "offset": 7413120,
+      "bytes": 13312
+    },
+    {
+      "member": "/COMMON/st14model.brres",
+      "offset": 7426432,
+      "bytes": 557056
+    }
+  ],
+  "canonical_source_columns": "ceviri/metin.csv: id is physical ordinal, ID is native identifier; all nine source strings are preserved exactly, so no redundant locale text export",
+  "note": "Empty native source cells and mismatched native control markers are evidence only; no inferred/fallback strings. Other graphics, layouts and nontext assets outside this index."
+}

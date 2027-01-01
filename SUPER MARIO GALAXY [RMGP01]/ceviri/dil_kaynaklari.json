@@ -1,0 +1,64 @@
+{
+  "game": "RMGP01",
+  "wbfs": "E:\\wbfs\\SUPER MARIO GALAXY [RMGP01]\\RMGP01.wbfs",
+  "count": 2464,
+  "entries": {
+    "EN": {
+      "disc": "/EuEnglish/MessageData/Message.arc",
+      "archive_size": 106208,
+      "archive_sha256": "b90d21938da360128a823502f1adfaf5d65ffa08aea8746bb31e38fa8c8e8214",
+      "native_bmg_sha256": "a9fdf5263ae4866bef963fd349b89b9faca8657d801b06b13dccb9f4f1f444cb",
+      "messageid_sha256": "e8c2250fba7721ebf1f6291be93a3ea0b454c3db2aab3b33adf63eb9ebb7eba7",
+      "struct_sha256": "ab008d527f8cf4ae00f14534e84bb624ecc011a7356699b7eaf45720f601a3dc",
+      "flow_sha256": "b72a3a14cf8e336fee66b0e40208a9d645c7e94a5fd2c21004fac2dbe2c4e6e6"
+    },
+    "FR": {
+      "disc": "/EuFrench/MessageData/Message.arc",
+      "archive_size": 110112,
+      "archive_sha256": "e0e44eccc06d49054eb6ba342fe10bf19bf7cc4d51d6a6d05e4571b7bb8bc62e",
+      "native_bmg_sha256": "08b4ce45ced194dccdfa1718c3a7786a5e8ac4d185b2285af5c1395a6f198e48",
+      "messageid_sha256": "e8c2250fba7721ebf1f6291be93a3ea0b454c3db2aab3b33adf63eb9ebb7eba7",
+      "struct_sha256": "ab008d527f8cf4ae00f14534e84bb624ecc011a7356699b7eaf45720f601a3dc",
+      "flow_sha256": "b72a3a14cf8e336fee66b0e40208a9d645c7e94a5fd2c21004fac2dbe2c4e6e6"
+    },
+    "DE": {
+      "disc": "/EuGerman/MessageData/Message.arc",
+      "archive_size": 110208,
+      "archive_sha256": "2daee689de29f718d843ba98c284f0df38d7306ee1660fc22f49c4c4ca6cad1c",
+      "native_bmg_sha256": "e298839fe89df90f5b413eb188da89201d86574710ad9a2057636094ce74c1dc",
+      "messageid_sha256": "e8c2250fba7721ebf1f6291be93a3ea0b454c3db2aab3b33adf63eb9ebb7eba7",
+      "struct_sha256": "ab008d527f8cf4ae00f14534e84bb624ecc011a7356699b7eaf45720f601a3dc",
+      "flow_sha256": "b72a3a14cf8e336fee66b0e40208a9d645c7e94a5fd2c21004fac2dbe2c4e6e6"
+    },
+    "IT": {
+      "disc": "/EuItalian/MessageData/Message.arc",
+      "archive_size": 104448,
+      "archive_sha256": "3ada856a32be89b6dc0e63251b4792bb955cfbb49176f292ad57c35d918e4a11",
+      "native_bmg_sha256": "35f3e74faedc28c2c474b0fb5d809b80916bd9306b59dc885c4695f0c7d08c13",
+      "messageid_sha256": "e8c2250fba7721ebf1f6291be93a3ea0b454c3db2aab3b33adf63eb9ebb7eba7",
+      "struct_sha256": "ab008d527f8cf4ae00f14534e84bb624ecc011a7356699b7eaf45720f601a3dc",
+      "flow_sha256": "b72a3a14cf8e336fee66b0e40208a9d645c7e94a5fd2c21004fac2dbe2c4e6e6"
+    },
+    "ES": {
+      "disc": "/EuSpanish/MessageData/Message.arc",
+      "archive_size": 108352,
+      "archive_sha256": "4ac9ff71ef93404f8f5c2d9cd2579676210525c018dbfa19a662a59c9b376710",
+      "native_bmg_sha256": "deeb5d5203f2c89eff76aa2b9ebdca70216a51d9b57e64512885b6721195c7cb",
+      "messageid_sha256": "e8c2250fba7721ebf1f6291be93a3ea0b454c3db2aab3b33adf63eb9ebb7eba7",
+      "struct_sha256": "ab008d527f8cf4ae00f14534e84bb624ecc011a7356699b7eaf45720f601a3dc",
+      "flow_sha256": "b72a3a14cf8e336fee66b0e40208a9d645c7e94a5fd2c21004fac2dbe2c4e6e6"
+    },
+    "NL": {
+      "disc": "/EuDutch/MessageData/Message.arc",
+      "archive_size": 106272,
+      "archive_sha256": "bf1bc2338192ac1b5fcf9904a411ffa54073b8cdbac48d17af05315703228e17",
+      "native_bmg_sha256": "c5f1414708edccf5acdc7b4d038c4e5a64c29beedf31130b00c68a8615aba726",
+      "messageid_sha256": "e8c2250fba7721ebf1f6291be93a3ea0b454c3db2aab3b33adf63eb9ebb7eba7",
+      "struct_sha256": "ab008d527f8cf4ae00f14534e84bb624ecc011a7356699b7eaf45720f601a3dc",
+      "flow_sha256": "b72a3a14cf8e336fee66b0e40208a9d645c7e94a5fd2c21004fac2dbe2c4e6e6"
+    }
+  },
+  "missing_locales": [
+    "JP"
+  ]
+}

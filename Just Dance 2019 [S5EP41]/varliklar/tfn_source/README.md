@@ -1,0 +1,1 @@
+Kaynak TFN font değişmedi, Türkçe glifleri zaten içeriyor. Bu arşiv 44 bayt kayıtlar, native offset, Unicode, ham metric/metadata, kaynak IPK/üye SHA ve header/tail ile font tablosunu kayıpsız yeniden kurar. tfn_source.py --export kaydeder; varsayılan doğrular. Orijinal texture, medya veya IPK kopyası yoktur.

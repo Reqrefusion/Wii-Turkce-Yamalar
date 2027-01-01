@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RMVE" />
+  <options>
+    <section name="Medal of Honor Heroes 2 Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- GFN + strings.viv + LOCL çevirisi -->
+    <file disc="/data/1/1_1/strings.viv" external="RMVE69/files/data/1/1_1/strings.viv" />
+    <file disc="/data/1/1_10/strings.viv" external="RMVE69/files/data/1/1_10/strings.viv" />
+    <file disc="/data/1/1_11/strings.viv" external="RMVE69/files/data/1/1_11/strings.viv" />
+    <file disc="/data/1/1_12/strings.viv" external="RMVE69/files/data/1/1_12/strings.viv" />
+    <file disc="/data/1/1_2/strings.viv" external="RMVE69/files/data/1/1_2/strings.viv" />
+    <file disc="/data/1/1_4/strings.viv" external="RMVE69/files/data/1/1_4/strings.viv" />
+    <file disc="/data/1/1_5/strings.viv" external="RMVE69/files/data/1/1_5/strings.viv" />
+    <file disc="/data/1/1_6/strings.viv" external="RMVE69/files/data/1/1_6/strings.viv" />
+    <file disc="/data/1/1_7/strings.viv" external="RMVE69/files/data/1/1_7/strings.viv" />
+    <file disc="/data/1/1_8/strings.viv" external="RMVE69/files/data/1/1_8/strings.viv" />
+    <file disc="/data/1/1_9/strings.viv" external="RMVE69/files/data/1/1_9/strings.viv" />
+    <file disc="/data/1/1_99/strings.viv" external="RMVE69/files/data/1/1_99/strings.viv" />
+    <file disc="/data/2/2_1/strings.viv" external="RMVE69/files/data/2/2_1/strings.viv" />
+    <file disc="/data/2/2_2/strings.viv" external="RMVE69/files/data/2/2_2/strings.viv" />
+    <file disc="/data/2/2_3/strings.viv" external="RMVE69/files/data/2/2_3/strings.viv" />
+    <file disc="/data/2/2_4/strings.viv" external="RMVE69/files/data/2/2_4/strings.viv" />
+    <file disc="/data/2/2_5/strings.viv" external="RMVE69/files/data/2/2_5/strings.viv" />
+    <file disc="/data/2/2_6/strings.viv" external="RMVE69/files/data/2/2_6/strings.viv" />
+    <file disc="/data/3/3_1/strings.viv" external="RMVE69/files/data/3/3_1/strings.viv" />
+    <file disc="/data/comicFnt.gfn" external="RMVE69/files/data/comicFnt.gfn" />
+    <file disc="/data/dbfnt.gfn" external="RMVE69/files/data/dbfnt.gfn" />
+    <file disc="/data/objFont.gfn" external="RMVE69/files/data/objFont.gfn" />
+    <file disc="/data/SaveGame/SaveGame.loc" external="RMVE69/files/data/SaveGame/SaveGame.loc" />
+    <file disc="/data/SaveGame/sg_misc.loc" external="RMVE69/files/data/SaveGame/sg_misc.loc" />
+    <file disc="/data/Shared/Movies/LOC/husIntro.loc" external="RMVE69/files/data/Shared/Movies/LOC/husIntro.loc" />
+    <file disc="/data/Shared/Movies/LOC/mgIntro.loc" external="RMVE69/files/data/Shared/Movies/LOC/mgIntro.loc" />
+    <file disc="/data/Shared/Movies/LOC/nepIntro.loc" external="RMVE69/files/data/Shared/Movies/LOC/nepIntro.loc" />
+    <file disc="/data/Shared/Movies/LOC/varIntro.loc" external="RMVE69/files/data/Shared/Movies/LOC/varIntro.loc" />
+    <file disc="/data/Shared/Movies/LOC/varOutro.loc" external="RMVE69/files/data/Shared/Movies/LOC/varOutro.loc" />
+    <file disc="/data/subFnt.gfn" external="RMVE69/files/data/subFnt.gfn" />
+    <file disc="/data/tpro10.gfn" external="RMVE69/files/data/tpro10.gfn" />
+    <file disc="/data/tpro10b.gfn" external="RMVE69/files/data/tpro10b.gfn" />
+    <file disc="/data/tpro12.gfn" external="RMVE69/files/data/tpro12.gfn" />
+    <file disc="/data/tpro12b.gfn" external="RMVE69/files/data/tpro12b.gfn" />
+  </patch>
+</wiidisc>

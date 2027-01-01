@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SOME" />
+  <options>
+    <section name="Rhythm Heaven Fever Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- araclar/yama_uret.py tarafından üretildi -->
+    <file disc="/EN/content2/layout/layout_common.szs" external="SOME01/files/EN/content2/layout/layout_common.szs" />
+    <file disc="/EN/content2/layout/layout_grading2P.szs" external="SOME01/files/EN/content2/layout/layout_grading2P.szs" />
+    <file disc="/EN/content2/layout/layout_receive.szs" external="SOME01/files/EN/content2/layout/layout_receive.szs" />
+    <file disc="/EN/content2/message/riq_E.szs" external="SOME01/files/EN/content2/message/riq_E.szs" />
+    <file disc="/EN/content2/cellanim/strap/verE/cellanim.szs" external="SOME01/files/EN/content2/cellanim/strap/verE/cellanim.szs" />
+    <file disc="/EN/content2/Riq_I4_28_RodinNTLGProDB.szs" external="SOME01/files/EN/content2/Riq_I4_28_RodinNTLGProDB.szs" />
+    <file disc="/EN/hbm/HomeButton2/homeBtn_ENG.arc" external="SOME01/files/EN/hbm/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/EN/hbm/HomeButton3/homeBtn_ENG.arc" external="SOME01/files/EN/hbm/HomeButton3/homeBtn_ENG.arc" />
+    <file disc="/EN/hbm/HomeButton3/homeBtn_nwm_eng.arc" external="SOME01/files/EN/hbm/HomeButton3/homeBtn_nwm_eng.arc" />
+  </patch>
+</wiidisc>

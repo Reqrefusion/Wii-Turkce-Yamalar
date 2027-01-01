@@ -1,0 +1,348 @@
+{
+  "fonts": {
+    "WiiBitmapFontType1.brfnt": {
+      "source_dec_sha256": "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97",
+      "source_rfnt_sha256": "d004260f488635784585552db21b1b67fb9ac6dd732c51151d382b1b2b4e2e97",
+      "previous_dec_sha256": "0d1414eab05deafd69bbf76061a3f2949f14a6ae3fe61b7c2da77195cdf311ed",
+      "geometry": {
+        "offset": 0,
+        "length": 4571612,
+        "first": 0,
+        "last": 7360,
+        "cw": 30,
+        "ch": 36,
+        "fmt": 0,
+        "ss": 65536,
+        "sheets": 69,
+        "tw": 128,
+        "th": 1024,
+        "ptr": 96,
+        "rows": 4,
+        "cols": 27
+      },
+      "block_count": 24,
+      "removed_maps": [
+        {
+          "codepoint": 40823,
+          "gid": 7084
+        },
+        {
+          "codepoint": 40845,
+          "gid": 7085
+        },
+        {
+          "codepoint": 40853,
+          "gid": 7086
+        },
+        {
+          "codepoint": 40860,
+          "gid": 7087
+        },
+        {
+          "codepoint": 40861,
+          "gid": 7088
+        },
+        {
+          "codepoint": 40864,
+          "gid": 7089
+        }
+      ],
+      "glyphs": [
+        {
+          "codepoint": 287,
+          "gid": 498,
+          "roi": [
+            4,
+            63,
+            593
+          ],
+          "metrics": [
+            1,
+            15,
+            19
+          ],
+          "source_metric": [
+            29,
+            0,
+            29
+          ],
+          "source_aliases": [
+            12288
+          ],
+          "donor_codepoint": 103,
+          "donor_metric": [
+            1,
+            15,
+            19
+          ],
+          "donor_pixels_sha256": "1717e367ff343968a445ce536adcadabdefcc5a4a49e5ff06939f8b03431d05f",
+          "mask": "U+011F.pgm",
+          "initial_mask_sha256": "b0351401765c2870a542bec089be8498a1b6a065bfdec4bb8308163aa5126ac7",
+          "cp1252_alias": {
+            "codepoint": 166,
+            "byte_hex": "a6",
+            "gid": 100,
+            "roi": [
+              0,
+              1,
+              926
+            ],
+            "source_metric": [
+              3,
+              3,
+              10
+            ],
+            "source_aliases": [
+              166
+            ]
+          }
+        },
+        {
+          "codepoint": 286,
+          "gid": 499,
+          "roi": [
+            4,
+            94,
+            593
+          ],
+          "metrics": [
+            1,
+            19,
+            23
+          ],
+          "source_metric": [
+            1,
+            9,
+            29
+          ],
+          "source_aliases": [
+            12289
+          ],
+          "donor_codepoint": 71,
+          "donor_metric": [
+            1,
+            19,
+            23
+          ],
+          "donor_pixels_sha256": "1b1880b8ea2bbd5e2a6d369c0540887ac22062a7c3ffd4433b17f2410bf547ef",
+          "mask": "U+011E.pgm",
+          "initial_mask_sha256": "63b95ef022a795ad80ac988bd63522d66372b0c4b6410347fd95613e7bf202e3",
+          "cp1252_alias": {
+            "codepoint": 168,
+            "byte_hex": "a8",
+            "gid": 102,
+            "roi": [
+              0,
+              63,
+              926
+            ],
+            "source_metric": [
+              2,
+              9,
+              13
+            ],
+            "source_aliases": [
+              168
+            ]
+          }
+        },
+        {
+          "codepoint": 305,
+          "gid": 500,
+          "roi": [
+            4,
+            1,
+            630
+          ],
+          "metrics": [
+            2,
+            4,
+            8
+          ],
+          "source_metric": [
+            2,
+            8,
+            29
+          ],
+          "source_aliases": [
+            12290
+          ],
+          "donor_codepoint": 105,
+          "donor_metric": [
+            2,
+            4,
+            8
+          ],
+          "donor_pixels_sha256": "545720439ea3f9bf426f80f277fc49d656dfd0ce94ce516b21f2dac989b64212",
+          "mask": "U+0131.pgm",
+          "initial_mask_sha256": "85569983198a3e4a1f30ae56fc0d2d18ea681dad1461c94d908a5d0342f80d98",
+          "cp1252_alias": {
+            "codepoint": 161,
+            "byte_hex": "a1",
+            "gid": 95,
+            "roi": [
+              0,
+              94,
+              852
+            ],
+            "source_metric": [
+              4,
+              4,
+              12
+            ],
+            "source_aliases": [
+              161
+            ]
+          }
+        },
+        {
+          "codepoint": 304,
+          "gid": 501,
+          "roi": [
+            4,
+            32,
+            630
+          ],
+          "metrics": [
+            3,
+            4,
+            9
+          ],
+          "source_metric": [
+            7,
+            15,
+            29
+          ],
+          "source_aliases": [
+            12291
+          ],
+          "donor_codepoint": 73,
+          "donor_metric": [
+            3,
+            4,
+            9
+          ],
+          "donor_pixels_sha256": "9058b4e7271da22bb69d44c4e79274c68017eed1e2d5ba2e01029f2dd4c8ab53",
+          "mask": "U+0130.pgm",
+          "initial_mask_sha256": "74d778a0ffabfd7cfdafeaa44db134c1e9bc5cee122e98088be97251ce94cf74",
+          "cp1252_alias": {
+            "codepoint": 162,
+            "byte_hex": "a2",
+            "gid": 96,
+            "roi": [
+              0,
+              1,
+              889
+            ],
+            "source_metric": [
+              1,
+              14,
+              17
+            ],
+            "source_aliases": [
+              162
+            ]
+          }
+        },
+        {
+          "codepoint": 351,
+          "gid": 502,
+          "roi": [
+            4,
+            63,
+            630
+          ],
+          "metrics": [
+            1,
+            14,
+            16
+          ],
+          "source_metric": [
+            3,
+            21,
+            29
+          ],
+          "source_aliases": [
+            12293
+          ],
+          "donor_codepoint": 115,
+          "donor_metric": [
+            1,
+            14,
+            16
+          ],
+          "donor_pixels_sha256": "aa9d1d937c6f7e29cb0d477c165cb8efcead72af8f8112b8125e419c7a8fa174",
+          "mask": "U+015F.pgm",
+          "initial_mask_sha256": "401acab9c61ee3d3e7dce69ea75cda1305374a1a9cd82a103fff15a940b73f48",
+          "cp1252_alias": {
+            "codepoint": 163,
+            "byte_hex": "a3",
+            "gid": 97,
+            "roi": [
+              0,
+              32,
+              889
+            ],
+            "source_metric": [
+              1,
+              18,
+              21
+            ],
+            "source_aliases": [
+              163
+            ]
+          }
+        },
+        {
+          "codepoint": 350,
+          "gid": 503,
+          "roi": [
+            4,
+            94,
+            630
+          ],
+          "metrics": [
+            1,
+            17,
+            20
+          ],
+          "source_metric": [
+            4,
+            21,
+            29
+          ],
+          "source_aliases": [
+            12294
+          ],
+          "donor_codepoint": 83,
+          "donor_metric": [
+            1,
+            17,
+            20
+          ],
+          "donor_pixels_sha256": "ffde4bad4528c3a959607d5c8f19bb86b16f7eb9690a0fc832546c4003082bd3",
+          "mask": "U+015E.pgm",
+          "initial_mask_sha256": "072b119f2f1797b173461b4bcc5166b94f04f65df01c88f789791d04644d4c61",
+          "cp1252_alias": {
+            "codepoint": 165,
+            "byte_hex": "a5",
+            "gid": 99,
+            "roi": [
+              0,
+              94,
+              889
+            ],
+            "source_metric": [
+              1,
+              18,
+              20
+            ],
+            "source_aliases": [
+              165
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

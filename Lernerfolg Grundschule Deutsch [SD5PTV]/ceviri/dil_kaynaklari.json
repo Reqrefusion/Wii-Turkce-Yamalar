@@ -1,0 +1,84 @@
+{
+  "game_id": "SD5PTV",
+  "official_turkish": {
+    "global_key": "FLAG_TU;Türkçe",
+    "fst_proof": [
+      "DATA/files/global/strings/copyright_tur.txt",
+      "DATA/files/language/images/btn_flag_tu.img",
+      "DATA/files/language/images/btn_flag_tu_down.img",
+      "DATA/files/language/images/btn_flag_tu_over.img"
+    ]
+  },
+  "source_files": {
+    "files/global/strings/strings_deu.txt": {
+      "size": 45054,
+      "sha256": "8627a715af0878672cb7b05569476fef037c5596f9068bf76b07d8bbff661d6a",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 317,
+      "eol": {
+        "CRLF": 317
+      }
+    },
+    "files/global/strings/strings_eng.txt": {
+      "size": 42388,
+      "sha256": "fe11a2233e39cf71d26075f307f0f6ae410f78d72e5cb8cbfa3a0f986c6684d4",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 317,
+      "eol": {
+        "CRLF": 317
+      }
+    },
+    "files/global/strings/strings_fra.txt": {
+      "size": 43760,
+      "sha256": "a05b66736a72c95d488a8736f33af47076a08458f2e8e2efef00178788fb8694",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 317,
+      "eol": {
+        "CRLF": 317
+      }
+    },
+    "files/global/strings/strings_ita.txt": {
+      "size": 44632,
+      "sha256": "c2a0adb66151b0aaba305d203866ce485430b5551a225cf5a576d3f8533610f1",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 317,
+      "eol": {
+        "CRLF": 317
+      }
+    },
+    "files/global/strings/strings_spa.txt": {
+      "size": 43430,
+      "sha256": "cf79a4c5ca120f13c6faa903b2ff1ddcbf365e73ce3517afcfb72d75a5ff3fc6",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 317,
+      "eol": {
+        "CRLF": 317
+      }
+    },
+    "files/global/strings/strings_tur.txt": {
+      "size": 43726,
+      "sha256": "51911529daa95b1bcec09d26ac4a3a7b59d448cb17630ff07767f3581e54366d",
+      "encoding": "UTF-16LE",
+      "bom": "fffe",
+      "lines": 317,
+      "eol": {
+        "CRLF": 317
+      }
+    }
+  },
+  "global_keys": 317,
+  "global_records": 1902,
+  "exercise_banks": {},
+  "exercise_records": 0,
+  "exercise_alignment": {},
+  "physical_records": 1902,
+  "output_sha256": {
+    "dil_karsilastirma.csv": "3d003c7fdc4a65fda7ed5d847dfb2ef337851043a460a13ae369d8a0d6774d83",
+    "dil_kaynak_satirlari.csv": "30b4cc37711a4a6f28381b706e6b43d64abfaa7b5534fa963d065a8846f4581f"
+  }
+}

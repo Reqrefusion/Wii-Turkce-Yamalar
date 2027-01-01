@@ -1,0 +1,3453 @@
+{
+ "hedefler": {
+  "SC8P01": {
+   "/locale_eu/en/strap1.arc.lz": {
+    "kaynak": "64cb52adb8f3f382bff5de31cfd818f37fc3a72b47cdd58a0ba1bd1097397a00",
+    "cikti": "df193bda57e31e26975e52f9431a9aabb2075351792be1acb9e1b8e207d386ad",
+    "dokular": [
+     "3d8c16e236f996e6d8126c7e1426e1e51a047af024e73050d79f8963e91b65e9"
+    ]
+   }
+  },
+  "SUKP01": {
+   "/lyt/strap/Main.EU_ENG.arc.cmp": {
+    "kaynak": "970432605d174effe914e17793e591747875ea20f88e5bb61dcce5898cede838",
+    "cikti": "da0e2bfbe6001250c916fc046af56da1f4d420e45a6b5e664611fbe5224251be",
+    "dokular": [
+     "974775631cedf906ae63b9958c896fe7ad4915e332a0e91e3d078925a6d288f9",
+     "3d8c16e236f996e6d8126c7e1426e1e51a047af024e73050d79f8963e91b65e9"
+    ]
+   }
+  },
+  "SJZP41": {
+   "/system/strap_eu_eng.tpl": {
+    "kaynak": "bd950a4e0bfaaa5e39745af53dfd3f61e793877ce1be7e5bbdcb6c6d5f131aa2",
+    "cikti": "2eff80a8af69e9d800f8c334c790227f1b8b1c2aa7c9e76b0318fc0778795336",
+    "dokular": [
+     "31694d49f78fbb08c437aa84434ffbe861a8a34815ad0dbdda89f8a0807660e3",
+     "d41d1118b378c23a322ced83bd0b095287758fe0a8283699736e4010e8b99ad3"
+    ]
+   }
+  },
+  "SUPP01": {
+   "/locale/en_EU/boot/strap.arc.lz": {
+    "kaynak": "5505ee8e5a791b99045a5abb43dc899a664a68e0a8998aead79e5f554dad569d",
+    "cikti": "469d145c962c4dfe6f8155353e075eb68089fea5c5a92125035420b70a8eb358",
+    "dokular": [
+     "483fb0ed38b2c114b188e9e08ad89d1093d3f04d3a2a85dbc3fad47a9622d8ce"
+    ]
+   }
+  },
+  "S2EP41": {
+   "/logos/strap/noa/strap_en_169_0.tpl": {
+    "kaynak": "2af9d30791de901ce893808e0bfab3142f6029452786a3899687806a3a1c60cd",
+    "cikti": "b690533114a72f27679cdf4bc5a425ca9bdecffd0285623f2ee8666ce6803457",
+    "dokular": [
+     "a1530d904fb0d4289e2a30a6f31d78a9c8d6a86320713211c25d0d6fe2fd28ea"
+    ]
+   },
+   "/logos/strap/noa/strap_en_43_0.tpl": {
+    "kaynak": "790b2db914d52eec30ca0142727dae2c577ebbd1139b7aef22999f114b721572",
+    "cikti": "8a112dd3d31a3c0c2c6c8f07b979dc4dd55be949b298e48adfc506fe8fc652c4",
+    "dokular": [
+     "483fb0ed38b2c114b188e9e08ad89d1093d3f04d3a2a85dbc3fad47a9622d8ce"
+    ]
+   },
+   "/logos/strap/noe/strap_en_169_0.tpl": {
+    "kaynak": "2af9d30791de901ce893808e0bfab3142f6029452786a3899687806a3a1c60cd",
+    "cikti": "b690533114a72f27679cdf4bc5a425ca9bdecffd0285623f2ee8666ce6803457",
+    "dokular": [
+     "a1530d904fb0d4289e2a30a6f31d78a9c8d6a86320713211c25d0d6fe2fd28ea"
+    ]
+   },
+   "/logos/strap/noe/strap_en_43_0.tpl": {
+    "kaynak": "790b2db914d52eec30ca0142727dae2c577ebbd1139b7aef22999f114b721572",
+    "cikti": "8a112dd3d31a3c0c2c6c8f07b979dc4dd55be949b298e48adfc506fe8fc652c4",
+    "dokular": [
+     "483fb0ed38b2c114b188e9e08ad89d1093d3f04d3a2a85dbc3fad47a9622d8ce"
+    ]
+   }
+  },
+  "RTAE41": {
+   "/data/textures/loading_screens/wriststrap/wriststrap1_e.tpl": {
+    "kaynak": "790b2db914d52eec30ca0142727dae2c577ebbd1139b7aef22999f114b721572",
+    "cikti": "8a112dd3d31a3c0c2c6c8f07b979dc4dd55be949b298e48adfc506fe8fc652c4",
+    "dokular": [
+     "483fb0ed38b2c114b188e9e08ad89d1093d3f04d3a2a85dbc3fad47a9622d8ce"
+    ]
+   },
+   "/data/textures/loading_screens/wriststrap/wriststrap1_ew.tpl": {
+    "kaynak": "2af9d30791de901ce893808e0bfab3142f6029452786a3899687806a3a1c60cd",
+    "cikti": "b690533114a72f27679cdf4bc5a425ca9bdecffd0285623f2ee8666ce6803457",
+    "dokular": [
+     "a1530d904fb0d4289e2a30a6f31d78a9c8d6a86320713211c25d0d6fe2fd28ea"
+    ]
+   },
+   "/data/textures/loading_screens/wriststrap/wriststrap_e.tpl": {
+    "kaynak": "339b67231cb3c0bbdbb00d8f131b5a2c83f9b3c878c1e22b5b6e0b7d3ad57f27",
+    "cikti": "1b6f08c171bb075a22558ed35b9657d7a58c54e5b710db5e4ba854ddcc5099cd",
+    "dokular": [
+     "185048b0bcff5bf9111f538405d8fbba1227de23b3fa6bd7ff6f20b267a76619"
+    ]
+   },
+   "/data/textures/loading_screens/wriststrap/wriststrap_ew.tpl": {
+    "kaynak": "45431dbfa01faa68df4b001b910b787befff07ee85a19f6b6fb23d9328c7b953",
+    "cikti": "0e9899ba3e9e85817b94bcff04f01415c6dc8027da717c15dc11baa5c33f0bf4",
+    "dokular": [
+     "c23c923c09de946951b794bcff358fa47db90062be55d22c18ea71031634b31a"
+    ]
+   }
+  },
+  "R2KP54": {
+   "/StrapReminderData/strapA_640x480_English.tpl": {
+    "kaynak": "5b8a16c588454d10f80c3f5bb63f81a0571d5b7beff74a6c5ab4d3f403b9c6a3",
+    "cikti": "d43e04bf8c806466a42655b4e9ba1eb54e2e34f265c814221131e54f6d9ddbda",
+    "dokular": [
+     "8fc13f77deef38be185a0a7ad2ddfaaf61e3e17f47ce6fcd8cbc50f87bbc4c7b"
+    ]
+   },
+   "/StrapReminderData/strapB_640x480_English.tpl": {
+    "kaynak": "bc290debc7f100e1b0b6ef7dc1a40c428db7be0e456ddd7f9da9c843cd33208c",
+    "cikti": "a54a47e86d97fef0e11832d3aa183c7cde084b1075210cc5e00c6c698ec1346a",
+    "dokular": [
+     "444b5a9d911a7aa5222e6c50ad9549d98b49d12125b2f73611e24ee7ca6ae096"
+    ]
+   }
+  },
+  "RZTP01": {
+   "/LayoutEN/StrapScene/local.carc": {
+    "kaynak": "7c70b314f9549738123d7506acd8c1a0dad67c6996d5c568215238d416680cea",
+    "cikti": "503998769eb6b3df7b858ef5989508a1199caffa96eec689e3f8df1a60281904",
+    "dokular": [
+     "822f0aee83aa3944cf29b88f07ec9c74fc56cafef1da1426784421294e416421",
+     "e32d6791c1f432453163bfeede53ac3ab06b179a2bdf6dd18f5c4c40c39b761c"
+    ]
+   }
+  },
+  "SOME01": {
+   "/EN/content2/cellanim/strap/verE/cellanim.szs": {
+    "kaynak": "8f9e5dbe1c8ead423302a8d1df1dd27fa2590335564434b9ea7ebc4ecbb61200",
+    "cikti": "998c123f74c7b1f18e36ae240ceda3115ae3923a82081cf9c12d1b9b03327bbd",
+    "dokular": [
+     "efd6365c22faa909d3eb0b164fd94ea6d25c5f66c4c0650f4b5ecbb8515a3859"
+    ]
+   }
+  },
+  "R49P01": {
+   "/EuEnglish/LayoutData/WiiRemoteStrap.arc": {
+    "kaynak": "fa92d11b26dce386fe797036e624b88c4017ea8d5ebc5058a92faa7e29407a64",
+    "cikti": "358d00cd325e9aeb8b6e58f1945e4ba038415c69d09dfc878964b67a7d9177ca",
+    "dokular": [
+     "ee42734ab0a3ac43481940c1ede4484a2a26863d65a37f8f59ed760313fb103b",
+     "2dc351e0b24f95f587025ceb80159fbcbbd85dd0ab97c6795c8cdcb6877f61f3"
+    ]
+   }
+  },
+  "RMGP01": {
+   "/EuEnglish/LayoutData/WiiRemoteStrapReplace.arc": {
+    "kaynak": "ff0e89448b226b24ef243134d737365c0caf9346c0fb882f145d6dc96057e95b",
+    "cikti": "940fb9a2322ea7eebdf72e8aaad9a40e520a9328b2072b07307dc90a4802fe9e",
+    "dokular": [
+     "ee42734ab0a3ac43481940c1ede4484a2a26863d65a37f8f59ed760313fb103b",
+     "2dc351e0b24f95f587025ceb80159fbcbbd85dd0ab97c6795c8cdcb6877f61f3"
+    ]
+   }
+  },
+  "SB4P01": {
+   "/LocalizeData/EuEnglish/LayoutData/WiiRemoteStrap.arc": {
+    "kaynak": "3642ddbba5a16b5ee10bb15de2416d7381b6f1f1e52f1bf7afb3f2f22225d74e",
+    "cikti": "355b155d1b425259610359ea394bb9306ae45002a09acc2a2dd930cb48ce6a87",
+    "dokular": [
+     "487b03e478652e91eb0d3f44c9eb46dc5e88b96b08b946f436fb6bacaf9ed6d1",
+     "807b15583b3dd7d17bd08080452e1eced7f5de92d06bfd121111ed0f51ea278e"
+    ]
+   }
+  },
+  "RMCP01": {
+   "/Boot/Strap/eu/English.szs": {
+    "kaynak": "3cfa09c56e93c8e6dcf4633ab5492457fb09b36c92d42b0fe2dd7f9dc82858cc",
+    "cikti": "edf925f5d7e8add5b78f3d6aaff562038dadaa87db1daf1e0a536b789de171fd",
+    "dokular": [
+     "42c78b650f004528847178260bf908c8a46f7eb9fbdd66045fc30d10b2915047",
+     "c33df6811d0d4cdcfb0ded96e8f40ca33668f38b71c11cf7c74f4948063acc0d",
+     "108d8b1e02f3b13d2679b7ccd26257716aa4774222742c94c756089b382a63f8",
+     "a85c5bebee64ee604b81a5146618302504183b2e956456d6da39363d8fa1c61c"
+    ]
+   }
+  },
+  "R22P01": {
+   "/strap.arc": {
+    "kaynak": "918bf77767244a1c5281680c95592b31000c275eaea6b2cdbc1d0107bc26fd7c",
+    "cikti": "939e00a42504906d1e83adba60fd485c058a4421f9bbe54c165518f8aa757e5e",
+    "dokular": [
+     "3d8c16e236f996e6d8126c7e1426e1e51a047af024e73050d79f8963e91b65e9",
+     "1110d782008ec42f5a31092118acc2c58d9a4a1976c80d96404531b34ddb17ef",
+     "06ea303a81c5b57abdfeb75aaa876543325f22cbdd9f35be3de8bded0d234e01",
+     "9ea33967fa5559cd7bdfbf93020b4acac01d216baca5e593e4001761c8de2134",
+     "ef537321c79d0e80d17ddf6ca814be13ea9b94a2dc320dcbc991ce0732958016",
+     "8de5cf06e8f0d72c2617a11735c90e8539b52530659447bef8f2d765d6d0e12b",
+     "d18c407dee7d0ff86b1c77550144dc9beab62d98a2c4d93a751536348fdc0871",
+     "3d8c16e236f996e6d8126c7e1426e1e51a047af024e73050d79f8963e91b65e9"
+    ]
+   }
+  },
+  "R92P01": {
+   "/Wii_Strap_Reminder/eu/bti/strapA_608x456_eng.bti": {
+    "kaynak": "3c8ca57e18cfaa4cd156f3f1211b1430c4ef314be752abaa7cfa570e487b0c49",
+    "cikti": "faec4e90dd5525040e5cd2341bd40e55d0ad875f3e57875367736bb21e97d158",
+    "dokular": [
+     "f047991f3304aedbe46711f762c20f0e2ccd52f335cefb09df338570de9ece4a"
+    ]
+   },
+   "/Wii_Strap_Reminder/eu/bti/strapA_16_9_832x456_eng.bti": {
+    "kaynak": "8e581c01857157fb7f122a53d5d06cf7fd5f45a0f2bcc3f8b2b2a278e4c94632",
+    "cikti": "b30e5f5c4263a3bf40bd795e23e586e7104150171806c7d22450b822a5aace97",
+    "dokular": [
+     "153d385cae21ec9dbb4102ba68fb2455207e075353f78f23ee9c5a026a24734a"
+    ]
+   },
+   "/Wii_Strap_Reminder/eu/bti/strapB_608x456_eng.bti": {
+    "kaynak": "1b18adfd5f98f4ee64572fb19345a9f1748552f787006af42eb4a36217bcdddb",
+    "cikti": "0c23eb25057c1005081c9eb556e7062386557f4aedd56c475c65b4b7b7468e05",
+    "dokular": [
+     "d1706f65195101dedd3b733f6ba1f94ba1e50bfaf8533e317447c72e2434906b"
+    ]
+   },
+   "/Wii_Strap_Reminder/eu/bti/strapB_16_9_832x456_eng.bti": {
+    "kaynak": "8dbd025e4fd374cd2b3b17b6ca50e93d5b4e4f67a15d711ee13c678cb94b6bfa",
+    "cikti": "a58c3e4960f6085349d65bac972e97a0d4d42a70f7bb38bcacc2678f91a208f0",
+    "dokular": [
+     "bd313cf6f89c73250372f9501149f41a60a28cf8a55c89e7ec4c03f815a0e39e"
+    ]
+   }
+  },
+  "SGHE41": {
+   "/art/FE/streaming/EU_strapA_English.data": {
+    "kaynak": "82faa178b4147e74401126547523a0bea49b24ae2a21b2f1e0f434bdb375fa39",
+    "cikti": "73a804c51eaf7f5c80a88982a38d32e7b20e7a357ae3cf075e30ce16f9fe19b6",
+    "dokular": [
+     "157347c7bceda7f00288b99e778baaf69c10c8f08eb5f7e213e164fa29bb4923"
+    ]
+   },
+   "/art/FE/streaming/EU_strapB_English.data": {
+    "kaynak": "44264071e8d5462e0dee1943c8aae69e0996ac283601e21710d91bdf8bcd2c00",
+    "cikti": "a44f0673813c62af7f252ba44c779d7c1cc98bcc539197ead0b6840262316478",
+    "dokular": [
+     "b550540d682e2a3567ef3d0cb41d9d858d60b9727a75e46c5ac83db0ba76dfbd"
+    ]
+   },
+   "/art/FE/streaming/US_strapA_English.data": {
+    "kaynak": "0dda2cf57f9dd3c83df1dde88ef80a93c8ae874ae64ec84f08eb75198d6586bd",
+    "cikti": "f4afebde01d2ae66b2c73ed3fa86e658ea3c9613d73dbcf26394690e10572adb",
+    "dokular": [
+     "157347c7bceda7f00288b99e778baaf69c10c8f08eb5f7e213e164fa29bb4923"
+    ]
+   },
+   "/art/FE/streaming/US_strapB_English.data": {
+    "kaynak": "31ea05f30ee47b8f886beefd5bece92f225989623c27ce4bf79bfbc669378183",
+    "cikti": "b85e4353eb33de60d64674c331b62879f0c03d1d743e0672c758c938ee35e4e3",
+    "dokular": [
+     "b550540d682e2a3567ef3d0cb41d9d858d60b9727a75e46c5ac83db0ba76dfbd"
+    ]
+   },
+   "/art/FE/streaming/EU_Zap_bh_English.data": {
+    "kaynak": "dcc22175b7cdfb15cc81b2bf8d0eee35caa2e4cac6a0630a0cd21b1ff17d35dd",
+    "cikti": "e376b887f5aa7f4b4dafa16fbac715ac6637af615389a967eb39b9cb5a020870",
+    "dokular": [
+     "0c5dcdb2ca1d0acbc05f882ea3f07cdd251bbee9142db5eddab9377d697f8699"
+    ]
+   },
+   "/art/FE/streaming/US_Zap_bh_English.data": {
+    "kaynak": "1d0312a5d99c54888a7f42d6b6d21327d678feb220d4e0701844cd3287c4f09e",
+    "cikti": "f4805b4b9e5194a3e8ad7ffbbc0df5deaece5127d87fbe18171ffa377f0cae23",
+    "dokular": [
+     "0c5dcdb2ca1d0acbc05f882ea3f07cdd251bbee9142db5eddab9377d697f8699"
+    ]
+   }
+  },
+  "RFEP01": {
+   "/window/logo_en.cms": {
+    "kaynak": "4ef09008e185fa28fa72c44241d281192495c45de5b37ca71c7ac48960bc40b7",
+    "cikti": "9cdc6c445ca163d59957a0abdf76119d7acae9c4c3930114d6be6471c1f8725b",
+    "dokular": [
+     "7eb14230cbec5704c978aab4e5ec4b5331c956227076d5196039ff1af446fe5c",
+     "06a4167e1679c51ada05a43c1d3f11272717ce2d8a707d9e40922083f517c9ba",
+     "74202f127ddf0878d1bd79ba3d5899a206d1be278bd3877757185f59769e56f6"
+    ]
+   },
+   "/window/logo_en_w.cms": {
+    "kaynak": "718b364d87d41e7d9c9683a920ece9adb4040972c095a2114c3c0e0197cd19b6",
+    "cikti": "e2fa886359782da85a46a20b268f17fb6edd9a34a48354b918b2a64961c4ac20",
+    "dokular": [
+     "f97f40901e72b7fb0a8d1b058b00244234150fd88d0370a4d0dffbe371ea09f8",
+     "58eabbb1cccda580a30fb2e61405f5249a70ab6e77b170ac722deee16bb0609e",
+     "5c66c8a40be691f6e063c5de8ab47b2fba2d25197850cdf8fda19720c2f169c4"
+    ]
+   }
+  },
+  "SX4E01": {
+   "/menu/en/menu.pkb": {
+    "konumlar": [
+     5861376,
+     6477824
+    ],
+    "dokular": [
+     "b5fdb769b556517694be4f86ee4b51b09c203f7073d3fc51b87976a4f5d1859e",
+     "0bf395395874d3abfa0df87fa2c3872d2c6fe185546e0c2c1a6e430ef408ebd9"
+    ]
+   }
+  },
+  "RD2X41": {
+   "/logos/required/noa/required_en_MP_0.tpl": {
+    "kaynak": "9a7a5405c69d50767730360abc09417b94c1728e3bb34d9ca56b3061e2d4d128",
+    "cikti": "a1a85687bc6a4c2bc2dbc381b06ff38488a35389933ee8f1b749769cd0c36223",
+    "dokular": [
+     "5eb8dc05646f5b7c5042cdae105dddd297103b0fa96348e76e42eca570d12f41"
+    ]
+   },
+   "/logos/righthand/noa/righthand_en_MP_0.tpl": {
+    "kaynak": "5c37191695c0cbaa496c1a4d65b224779708766484940625cec3787077bbf62a",
+    "cikti": "b9774c0d4aa2e42562c47878790d16b709794f9d19c8eddbefd87fae566df6d2",
+    "dokular": [
+     "9adc8515de4028dc11d468e20d48ffa0fa06c4a124dc0c6d5a45764c259ed2c1"
+    ]
+   },
+   "/logos/save/noa/save_en_MP_0.tpl": {
+    "kaynak": "503a2cf4aa44b75b7edbadb19ca93a6c44207a2a33372c78618fad98a4ad482f",
+    "cikti": "435d13b6904838e7507798846a1ed52f6193821489e3150f64388dc4d1bb39df",
+    "dokular": [
+     "cd4b1d25749e207287c67e3a262c0cbb78fea67e4b54e3d6604bd5dd8c4152be"
+    ]
+   },
+   "/logos/required/noe/required_en_MP_0.tpl": {
+    "kaynak": "9a7a5405c69d50767730360abc09417b94c1728e3bb34d9ca56b3061e2d4d128",
+    "cikti": "a1a85687bc6a4c2bc2dbc381b06ff38488a35389933ee8f1b749769cd0c36223",
+    "dokular": [
+     "5eb8dc05646f5b7c5042cdae105dddd297103b0fa96348e76e42eca570d12f41"
+    ]
+   },
+   "/logos/righthand/noe/righthand_en_MP_0.tpl": {
+    "kaynak": "5c37191695c0cbaa496c1a4d65b224779708766484940625cec3787077bbf62a",
+    "cikti": "b9774c0d4aa2e42562c47878790d16b709794f9d19c8eddbefd87fae566df6d2",
+    "dokular": [
+     "9adc8515de4028dc11d468e20d48ffa0fa06c4a124dc0c6d5a45764c259ed2c1"
+    ]
+   },
+   "/logos/save/noe/save_en_MP_0.tpl": {
+    "kaynak": "503a2cf4aa44b75b7edbadb19ca93a6c44207a2a33372c78618fad98a4ad482f",
+    "cikti": "435d13b6904838e7507798846a1ed52f6193821489e3150f64388dc4d1bb39df",
+    "dokular": [
+     "cd4b1d25749e207287c67e3a262c0cbb78fea67e4b54e3d6604bd5dd8c4152be"
+    ]
+   }
+  },
+  "SX3P01": {
+   "/window/ENG/wii_strap/wii_strap.aar": {
+    "kaynak": "70f809fc4e6023059fe67f5d5a2f56d87e2a14455b916edf954b7a0ffc560c2a",
+    "cikti": "5d28f90abc64e51d38e6dbb0428b98192350b1ea0de4590e0d68fc1b0df23bf6",
+    "dokular": [
+     "a6c7aabe07a74ef6bfac19e4c1d1f0d64259893f64ac07cf85ade011ba6b9cdd",
+     "c5922cc0c1743a3e67dda99972aaf1686edf0e7eada032d446835007abf86492"
+    ]
+   }
+  },
+  "RK5P01": {
+   "/env/EnglishEU/StandUpTex.gfa": {
+    "kaynak": "b29bb57f62ae22084ba5640b7aaa1dbef951af635d767639800c2d416695a1b3",
+    "cikti": "df7730c4208a7bd159d3a22fc610245d1d1fa9f94d284345c75ba7cf3c7f7c25",
+    "dokular": [
+     "f2d0a78a3a363655a64e36cc572f6d75b217e49f5d38c1a86acfb74123c95d5a",
+     "d45c287ea0685ff749a68687cb5563d9d999107fe1498e340ccea8a386b5817d"
+    ]
+   },
+   "/env/EnglishUS/StandUpTex.gfa": {
+    "kaynak": "0920d9921ba190200ec070d158bbbe73d80c56602e703a9254efdbf00b630899",
+    "cikti": "9d84931fa70422e8d8f5f71263d11d649abf6e038dd234fbaff215fe3fa74506",
+    "dokular": [
+     "b8c6c02ba54d5ba0cb1946504397b1cf5d7b244fa8ab31279b6874d26af4a637",
+     "081b3649e21a69d1b5a2cb56d083cf4129b970028afb42b368f96bb9bf9a9cb9"
+    ]
+   }
+  },
+  "R3MP01": {
+   "/fe/NoARAM.pak": {
+    "kaynak": "81ccbff4d827ee542b6d3ccac11f4e4f60977485dc17f7218fd3ef4597dbbee6",
+    "cikti": "57ba761ecbf8ae7a54f8a2ae90e9c21fa6d046938a5cc86b6bbd53aac09ffd49",
+    "dokular": [
+     "7892e62e26abb35036939dede2da8dbe22d0ff4fb6a46d84ebc35fdf65f4da77",
+     "82ce7f70658c06be6e4402f2054bfd7578c3806e4b32817bd5af05359c89760c",
+     "ef801b91841895c9f0f274dea7e6940fd3ff048f1f7ac8f8ab9b6b499c58669c",
+     "6d3bf277897df3d06c653cafb1e4d8cfcb5be6e72230004c6a6c4e79d2bc87d5"
+    ]
+   }
+  }
+ },
+ "dokular": {
+  "0c8d53583eceb058464bfaf56fe7f23d14d7a83bff6796da0a69e8b7c079888c": {
+   "dosya": "Kirbys Dream Collection Special Edition [S72E01]/yama/riivolution/S72E01/files/lyt/strap/Main.US_ENG.arc.cmp",
+   "ad": "/root/timg/StrapEnglish.tpl",
+   "indis": 0,
+   "yeni": "3d8c16e236f996e6d8126c7e1426e1e51a047af024e73050d79f8963e91b65e9"
+  },
+  "cc8c0782a62d8b700207df5eba8031d5c15ebee33b7913e0da5c1610103f576a": {
+   "dosya": "Kirbys Dream Collection Special Edition [S72E01]/yama/riivolution/S72E01/files/lyt/strap/Main.US_ENG.arc.cmp",
+   "ad": "/root/timg/sidewaysText_US_ENG.tpl",
+   "indis": 0,
+   "yeni": "974775631cedf906ae63b9958c896fe7ad4915e332a0e91e3d078925a6d288f9"
+  },
+  "adca2233c62085d64f2f32cd14aa501cfb18305fff2e4f328b70994402581fdc": {
+   "ciz": [
+    {
+     "kutu": [
+      270,
+      220,
+      620,
+      276
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 241,
+     "aralik": 25,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      36,
+      358,
+      620,
+      446
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 380,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      174,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "d45c287ea0685ff749a68687cb5563d9d999107fe1498e340ccea8a386b5817d"
+  },
+  "004fb458dceac33cec25eada6e12150730ec588b430af8c9cbf9dc8781225053": {
+   "dosya": "Generator Rex [SRXE52]/yama/riivolution/SRXE52/files/StrapReminder/en.tpl",
+   "ad": "",
+   "indis": 1,
+   "yeni": "d41d1118b378c23a322ced83bd0b095287758fe0a8283699736e4010e8b99ad3"
+  },
+  "801b7270f3d9dd7374da04c83152293c4b70f51636a2a259103dbc3b2239aaeb": {
+   "dosya": "MadWorld [RZZP8P]/yama/riivolution/RZZP8P/files/strap/strap_16_9_us.tpl",
+   "ad": "",
+   "indis": 0,
+   "bicim": 4,
+   "yeni": "a1530d904fb0d4289e2a30a6f31d78a9c8d6a86320713211c25d0d6fe2fd28ea"
+  },
+  "06d5971db8439cce4ea8e9574c04184d3d5f1442ed82fc478700ac9ccaca7596": {
+   "dosya": "MadWorld [RZZP8P]/yama/riivolution/RZZP8P/files/strap/strap_16_9_us.tpl",
+   "ad": "",
+   "indis": 1,
+   "bicim": 4,
+   "yeni": "c23c923c09de946951b794bcff358fa47db90062be55d22c18ea71031634b31a"
+  },
+  "f8a52be0a4ead7f1b2cdcb4ad5b3e6d2e8edf960618bb1184cc0157969b9b76c": {
+   "dosya": "MadWorld [RZZP8P]/yama/riivolution/RZZP8P/files/strap/strap_4_3.tpl",
+   "ad": "",
+   "indis": 0,
+   "bicim": 4,
+   "yeni": "8fc13f77deef38be185a0a7ad2ddfaaf61e3e17f47ce6fcd8cbc50f87bbc4c7b"
+  },
+  "e523681c9f926601d96577872cc395d246964a38b1d544d1d4b043b53cf262d3": {
+   "dosya": "MadWorld [RZZP8P]/yama/riivolution/RZZP8P/files/strap/strap_4_3.tpl",
+   "ad": "",
+   "indis": 1,
+   "bicim": 4,
+   "yeni": "444b5a9d911a7aa5222e6c50ad9549d98b49d12125b2f73611e24ee7ca6ae096"
+  },
+  "90ba0ae74d6eff7c01c7c49f1d5a7f0a735daac8c152026778fc535fd8bab528": {
+   "ciz": [
+    {
+     "kutu": [
+      256,
+      210,
+      590,
+      262
+     ],
+     "taban": 229,
+     "aralik": 24,
+     "boyut": 20,
+     "renk": [
+      88,
+      88,
+      88
+     ],
+     "kalin": false,
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boşluk bırakın."
+     ]
+    },
+    {
+     "kutu": [
+      36,
+      336,
+      600,
+      414
+     ],
+     "taban": 357,
+     "aralik": 24,
+     "boyut": 21,
+     "renk": [
+      0,
+      170,
+      226
+     ],
+     "kalin": true,
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Kumandası’nı sıkıca tutun ve bırakmayın.",
+      "Kılıfı kullanın."
+     ]
+    }
+   ],
+   "yeni": "822f0aee83aa3944cf29b88f07ec9c74fc56cafef1da1426784421294e416421"
+  },
+  "213f175f4e2fa6bc3156a6465d85b83df964cd59f1d32bf9d0a411312e73f10b": {
+   "ciz": [
+    {
+     "kutu": [
+      294,
+      210,
+      590,
+      328
+     ],
+     "taban": 228,
+     "aralik": 23,
+     "boyut": 20,
+     "renk": [
+      88,
+      88,
+      88
+     ],
+     "kalin": false,
+     "satirlar": [
+      "Wii MotionPlus aksesuarına",
+      "bir kumanda bağlarken",
+      "bağlantı kapağını",
+      "mutlaka kapatın."
+     ]
+    },
+    {
+     "kutu": [
+      36,
+      336,
+      600,
+      414
+     ],
+     "taban": 357,
+     "aralik": 24,
+     "boyut": 21,
+     "renk": [
+      0,
+      170,
+      226
+     ],
+     "kalin": true,
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Kumandası’nı sıkıca tutun ve bırakmayın.",
+      "Kılıfı kullanın."
+     ]
+    }
+   ],
+   "yeni": "e32d6791c1f432453163bfeede53ac3ab06b179a2bdf6dd18f5c4c40c39b761c"
+  },
+  "8e0fea7fe177dd87ee2ad67884d3b536b15a0b3b39e3ffd534827ef1ff4d73bf": {
+   "ciz": [
+    {
+     "kutu": [
+      272,
+      222,
+      636,
+      276
+     ],
+     "taban": 241,
+     "aralik": 25,
+     "boyut": 21,
+     "renk": [
+      88,
+      88,
+      88
+     ],
+     "kalin": false,
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boşluk bırakın."
+     ]
+    },
+    {
+     "kutu": [
+      38,
+      356,
+      636,
+      442
+     ],
+     "taban": 380,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      170,
+      226
+     ],
+     "kalin": true,
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Kumandası’nı sıkıca tutun ve bırakmayın.",
+      "Wii Kumandası kılıfını kullanın."
+     ]
+    },
+    {
+     "kutu": [
+      294,
+      704,
+      636,
+      800
+     ],
+     "taban": 722,
+     "aralik": 24,
+     "boyut": 20,
+     "renk": [
+      88,
+      88,
+      88
+     ],
+     "kalin": false,
+     "satirlar": [
+      "Wii Kumandası’na bağlı bir",
+      "kontrol aygıtı kullanırken",
+      "bilek kayışını bağlantı",
+      "kancasından geçirin."
+     ]
+    },
+    {
+     "kutu": [
+      38,
+      838,
+      636,
+      922
+     ],
+     "taban": 860,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      170,
+      226
+     ],
+     "kalin": true,
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Kumandası’nı sıkıca tutun ve bırakmayın.",
+      "Wii Kumandası kılıfını kullanın."
+     ]
+    }
+   ],
+   "yeni": "efd6365c22faa909d3eb0b164fd94ea6d25c5f66c4c0650f4b5ecbb8515a3859"
+  },
+  "f1d1d1feeb113f90bd6e42f8c3ada909058c6d3ee9c791ea85bf47046b59d669": {
+   "ciz": [
+    {
+     "kutu": [
+      232,
+      176,
+      560,
+      232
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 197,
+     "aralik": 24,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    },
+    {
+     "kutu": [
+      0,
+      316,
+      568,
+      392
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 336,
+     "aralik": 25,
+     "boyut": 23,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "ee42734ab0a3ac43481940c1ede4484a2a26863d65a37f8f59ed760313fb103b"
+  },
+  "e4edce8237785d6f91ec5145bc8017a56ab8ebca1f51e2a17870be1a4169327e": {
+   "ciz": [
+    {
+     "kutu": [
+      232,
+      176,
+      560,
+      232
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 197,
+     "aralik": 24,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    },
+    {
+     "kutu": [
+      0,
+      316,
+      568,
+      392
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 336,
+     "aralik": 25,
+     "boyut": 23,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "487b03e478652e91eb0d3f44c9eb46dc5e88b96b08b946f436fb6bacaf9ed6d1"
+  },
+  "ed672f2cea5a37ef8b271e3524cbecc333c31e7b167a1218171d047d74909808": {
+   "ciz": [
+    {
+     "kutu": [
+      0,
+      20,
+      608,
+      112
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 41,
+     "aralik": 25,
+     "boyut": 23,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      248,
+      248,
+      248
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "28f1d89e34846d5ad4991253cf8d7737b9d61bbcf6547c9174eef7cf213bb992"
+  },
+  "a1c9084507a07a5796c9af9a87113525405deda6e0dbb6a299dd78e3ff928ea3": {
+   "ciz": [
+    {
+     "kutu": [
+      24,
+      4,
+      360,
+      112
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 27,
+     "aralik": 25,
+     "boyut": 22,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    }
+   ],
+   "yeni": "0aa7f43a93dea94e9d4f628d9a885d3d71245a18d318805efecea79898bdb724"
+  },
+  "087307b8988e20282286e93ee444f581f03894b45445ca1dfa4f5de7715c6b10": {
+   "ciz": [
+    {
+     "kutu": [
+      8,
+      4,
+      360,
+      64
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 27,
+     "aralik": 25,
+     "boyut": 22,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    }
+   ],
+   "yeni": "d1fde35e98015c0226900e7cf166bb838d226c34111a0ddefdfc81ada4cc9e8c"
+  },
+  "1220ac741166ef7ba9ae8a37ba85a495af76c099c1a7e16be36fc8af31cabde0": {
+   "ciz": [
+    {
+     "kutu": [
+      24,
+      128,
+      360,
+      256
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 156,
+     "aralik": 24,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    }
+   ],
+   "yeni": "2dc351e0b24f95f587025ceb80159fbcbbd85dd0ab97c6795c8cdcb6877f61f3"
+  },
+  "9ec5b25cf6fd1066db8df58221bdc16bf17987be56fd42e99f2526ac72be1601": {
+   "ciz": [
+    {
+     "kutu": [
+      24,
+      128,
+      360,
+      256
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 156,
+     "aralik": 24,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    }
+   ],
+   "yeni": "807b15583b3dd7d17bd08080452e1eced7f5de92d06bfd121111ed0f51ea278e"
+  },
+  "0f2aa693fbc9cb54351e639c1e1cd3cf5da39c037331f3e4b86154eb746c43b8": {
+   "ciz": [
+    {
+     "kutu": [
+      366,
+      208,
+      712,
+      268
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 230,
+     "aralik": 25,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    },
+    {
+     "kutu": [
+      0,
+      346,
+      832,
+      436
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 369,
+     "aralik": 26,
+     "boyut": 23,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "42c78b650f004528847178260bf908c8a46f7eb9fbdd66045fc30d10b2915047"
+  },
+  "8db343ae13d4fc5b0f7b7862e4445c976ac8fd7ab22364df7189b9dda1fdcef8": {
+   "ciz": [
+    {
+     "kutu": [
+      254,
+      208,
+      600,
+      268
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 230,
+     "aralik": 25,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    },
+    {
+     "kutu": [
+      0,
+      346,
+      608,
+      436
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 369,
+     "aralik": 26,
+     "boyut": 23,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "c33df6811d0d4cdcfb0ded96e8f40ca33668f38b71c11cf7c74f4948063acc0d"
+  },
+  "087df8a5d1d566319742da013fbfe270701258e03927e2281bd0927ea172b692": {
+   "ciz": [
+    {
+     "kutu": [
+      366,
+      208,
+      712,
+      312
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 230,
+     "aralik": 25,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    },
+    {
+     "kutu": [
+      0,
+      346,
+      832,
+      436
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 369,
+     "aralik": 26,
+     "boyut": 23,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "108d8b1e02f3b13d2679b7ccd26257716aa4774222742c94c756089b382a63f8"
+  },
+  "46ab8e59e5df52efd5fa662b79d953a370262c1864f0873011cceac89d7589c0": {
+   "ciz": [
+    {
+     "kutu": [
+      254,
+      208,
+      600,
+      312
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 230,
+     "aralik": 25,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    },
+    {
+     "kutu": [
+      0,
+      346,
+      608,
+      436
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 369,
+     "aralik": 26,
+     "boyut": 23,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "a85c5bebee64ee604b81a5146618302504183b2e956456d6da39363d8fa1c61c"
+  },
+  "0bd91ca874aa7dff1b5aeb38a407a94061edf835202b60b1d957fe773d821334": {
+   "ciz": [
+    {
+     "kutu": [
+      268,
+      220,
+      600,
+      280
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 243,
+     "aralik": 26,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    },
+    {
+     "kutu": [
+      36,
+      360,
+      640,
+      440
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 383,
+     "aralik": 26,
+     "boyut": 22,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "1110d782008ec42f5a31092118acc2c58d9a4a1976c80d96404531b34ddb17ef"
+  },
+  "8256aeff258b465b5c1ae435d76fe402d1f98737ddaa2b2bb1b20dbbaa63c685": {
+   "ciz": [
+    {
+     "kutu": [
+      268,
+      220,
+      600,
+      280
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 243,
+     "aralik": 26,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    },
+    {
+     "kutu": [
+      36,
+      360,
+      640,
+      440
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 383,
+     "aralik": 26,
+     "boyut": 22,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "06ea303a81c5b57abdfeb75aaa876543325f22cbdd9f35be3de8bded0d234e01"
+  },
+  "98bb134c9f707d45ed692b1e7cac2f2e87570525002f1115ff4938f287cbd25f": {
+   "ciz": [
+    {
+     "kutu": [
+      268,
+      220,
+      600,
+      280
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 243,
+     "aralik": 26,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    },
+    {
+     "kutu": [
+      36,
+      360,
+      640,
+      440
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 383,
+     "aralik": 26,
+     "boyut": 22,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "9ea33967fa5559cd7bdfbf93020b4acac01d216baca5e593e4001761c8de2134"
+  },
+  "3b57acc75cc49cdc483e4b5eb4a0885a465029a6ec348f621e2e6bdb000abdbf": {
+   "ciz": [
+    {
+     "kutu": [
+      268,
+      220,
+      600,
+      280
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 243,
+     "aralik": 26,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    },
+    {
+     "kutu": [
+      36,
+      360,
+      640,
+      440
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 383,
+     "aralik": 26,
+     "boyut": 22,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "ef537321c79d0e80d17ddf6ca814be13ea9b94a2dc320dcbc991ce0732958016"
+  },
+  "58378e751e033d2324593e78152194fc931e19a8e6623c998af402590a6bae0a": {
+   "ciz": [
+    {
+     "kutu": [
+      268,
+      220,
+      600,
+      280
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 243,
+     "aralik": 26,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    },
+    {
+     "kutu": [
+      36,
+      360,
+      640,
+      440
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 383,
+     "aralik": 26,
+     "boyut": 22,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "8de5cf06e8f0d72c2617a11735c90e8539b52530659447bef8f2d765d6d0e12b"
+  },
+  "ad72da4f3bc586e6fe6bcec2b2f1bf44c063e682ea3d5f7d4358ad211bf92e9c": {
+   "ciz": [
+    {
+     "kutu": [
+      268,
+      220,
+      600,
+      280
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 243,
+     "aralik": 26,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ]
+    },
+    {
+     "kutu": [
+      36,
+      360,
+      640,
+      440
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 383,
+     "aralik": 26,
+     "boyut": 22,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      248,
+      252,
+      248
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "d18c407dee7d0ff86b1c77550144dc9beab62d98a2c4d93a751536348fdc0871"
+  },
+  "fce512d8e7851f0e1f40e88e6411b6207b83c102874dd5ef2b201754bd7e6986": {
+   "ciz": [
+    {
+     "kutu": [
+      256,
+      204,
+      600,
+      264
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 229,
+     "aralik": 24,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      36,
+      340,
+      604,
+      424
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 362,
+     "aralik": 25,
+     "boyut": 22,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "f047991f3304aedbe46711f762c20f0e2ccd52f335cefb09df338570de9ece4a"
+  },
+  "a0a7ad96f1bc1a1ebc0857636007e1fb51b033de40d575c1d0cb62a2112a253a": {
+   "ciz": [
+    {
+     "kutu": [
+      368,
+      204,
+      712,
+      264
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 229,
+     "aralik": 24,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      148,
+      340,
+      716,
+      424
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 362,
+     "aralik": 25,
+     "boyut": 22,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "153d385cae21ec9dbb4102ba68fb2455207e075353f78f23ee9c5a026a24734a"
+  },
+  "5d1a5b1e56ecab2cc608f35c6ac512da6dcc5bee7cda8d3158be159c534df0bd": {
+   "ciz": [
+    {
+     "kutu": [
+      256,
+      204,
+      600,
+      308
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 229,
+     "aralik": 24,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      36,
+      340,
+      604,
+      424
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 362,
+     "aralik": 25,
+     "boyut": 22,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "d1706f65195101dedd3b733f6ba1f94ba1e50bfaf8533e317447c72e2434906b"
+  },
+  "4e53a1b0826082331f432e9cf5a82623c58ad869ffc3cc7c034f8cf84b87abb3": {
+   "ciz": [
+    {
+     "kutu": [
+      368,
+      204,
+      712,
+      308
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 229,
+     "aralik": 24,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      148,
+      340,
+      716,
+      424
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 362,
+     "aralik": 25,
+     "boyut": 22,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "bd313cf6f89c73250372f9501149f41a60a28cf8a55c89e7ec4c03f815a0e39e"
+  },
+  "83f9b1d5105c209f808465998e129408b80e035a0967bf935759d03ae884a4c2": {
+   "ciz": [
+    {
+     "kutu": [
+      254,
+      210,
+      580,
+      262
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 231,
+     "aralik": 22,
+     "boyut": 19,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      254,
+      254,
+      254
+     ],
+     "tuval": [
+      608,
+      456
+     ]
+    },
+    {
+     "kutu": [
+      32,
+      338,
+      590,
+      420
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 362,
+     "aralik": 25,
+     "boyut": 21,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      254,
+      254,
+      254
+     ],
+     "kalin": true,
+     "tuval": [
+      608,
+      456
+     ]
+    }
+   ],
+   "yeni": "157347c7bceda7f00288b99e778baaf69c10c8f08eb5f7e213e164fa29bb4923"
+  },
+  "be3093c6cccebb6b41befa7619d770d957e5c10c386df786c1f4f3510103b939": {
+   "ciz": [
+    {
+     "kutu": [
+      254,
+      210,
+      590,
+      320
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 229,
+     "aralik": 21,
+     "boyut": 19,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      254,
+      254,
+      254
+     ],
+     "tuval": [
+      608,
+      456
+     ]
+    },
+    {
+     "kutu": [
+      32,
+      338,
+      590,
+      420
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 362,
+     "aralik": 25,
+     "boyut": 21,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      254,
+      254,
+      254
+     ],
+     "kalin": true,
+     "tuval": [
+      608,
+      456
+     ]
+    }
+   ],
+   "yeni": "b550540d682e2a3567ef3d0cb41d9d858d60b9727a75e46c5ac83db0ba76dfbd"
+  },
+  "065c6b4288071fa88ed38f2d96469c5fb85a913ca944fb0a88d6d7c5e2805e47": {
+   "ciz": [
+    {
+     "kutu": [
+      42,
+      47,
+      207,
+      71
+     ],
+     "satirlar": [
+      "Wii Zapper Kullanımı"
+     ],
+     "taban": 65,
+     "aralik": 20,
+     "boyut": 18,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      254,
+      254,
+      254
+     ],
+     "tuval": [
+      608,
+      456
+     ]
+    },
+    {
+     "kutu": [
+      374,
+      272,
+      572,
+      350
+     ],
+     "satirlar": [
+      "Wii Remote'u Wii",
+      "Zapper'a tam olarak",
+      "yerleştirin."
+     ],
+     "taban": 293,
+     "aralik": 24,
+     "boyut": 21,
+     "renk": [
+      224,
+      0,
+      24
+     ],
+     "zemin": [
+      254,
+      254,
+      254
+     ],
+     "tuval": [
+      608,
+      456
+     ]
+    },
+    {
+     "kutu": [
+      28,
+      380,
+      592,
+      416
+     ],
+     "satirlar": [
+      "Wii Zapper'ı iki elinizle sıkıca tutun."
+     ],
+     "taban": 404,
+     "aralik": 25,
+     "boyut": 23,
+     "renk": [
+      0,
+      164,
+      213
+     ],
+     "zemin": [
+      254,
+      254,
+      254
+     ],
+     "tuval": [
+      608,
+      456
+     ],
+     "orta": true
+    }
+   ],
+   "yeni": "0c5dcdb2ca1d0acbc05f882ea3f07cdd251bbee9142db5eddab9377d697f8699"
+  },
+  "7fae544430239d657cfbb2f4fee281bb420e5580fb712dbd3659e2a9871dd8c5": {
+   "ciz": [
+    {
+     "kutu": [
+      256,
+      206,
+      590,
+      262
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 225,
+     "aralik": 25,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      24,
+      346,
+      596,
+      424
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 364,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      174,
+      219
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "7eb14230cbec5704c978aab4e5ec4b5331c956227076d5196039ff1af446fe5c"
+  },
+  "ba2eca419135e5dbba494991320deae48d0f52a31ba1b12e443309939002b316": {
+   "ciz": [
+    {
+     "kutu": [
+      270,
+      206,
+      590,
+      308
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 225,
+     "aralik": 25,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      24,
+      346,
+      596,
+      424
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 364,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      174,
+      219
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "06a4167e1679c51ada05a43c1d3f11272717ce2d8a707d9e40922083f517c9ba"
+  },
+  "ef5d5913010cad902fd01c6ce0270b95a0984c2f02a425a280eefb9b3d1e9c4d": {
+   "ciz": [
+    {
+     "kutu": [
+      20,
+      72,
+      588,
+      104
+     ],
+     "satirlar": [
+      "Oynarken Wii Remote'u yan tutun."
+     ],
+     "taban": 96,
+     "aralik": 25,
+     "boyut": 24,
+     "renk": [
+      0,
+      174,
+      219
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true,
+     "orta": true
+    },
+    {
+     "kutu": [
+      70,
+      130,
+      570,
+      188
+     ],
+     "satirlar": [
+      "Seçenekler menüsünden kontrol düzeni seçebilirsiniz.",
+      "Ayrıntılar için Kullanım Kılavuzu'na bakın."
+     ],
+     "taban": 150,
+     "aralik": 32,
+     "boyut": 19,
+     "renk": [
+      30,
+      30,
+      30
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "yeni": "74202f127ddf0878d1bd79ba3d5899a206d1be278bd3877757185f59769e56f6"
+  },
+  "fdccebe6dbe3af3b8954fc7cfbe867ec9f4f4be6892882a2f1e78d5c8c823546": {
+   "ciz": [
+    {
+     "kutu": [
+      350,
+      206,
+      684,
+      262
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 225,
+     "aralik": 25,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      118,
+      346,
+      690,
+      424
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 364,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      174,
+      219
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "f97f40901e72b7fb0a8d1b058b00244234150fd88d0370a4d0dffbe371ea09f8"
+  },
+  "e512ba2ec102ecadea2d0f2b41b8455b3c4d7b993adf60dd6db140095f34c7f0": {
+   "ciz": [
+    {
+     "kutu": [
+      364,
+      206,
+      684,
+      308
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 225,
+     "aralik": 25,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      118,
+      346,
+      690,
+      424
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 364,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      174,
+      219
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "58eabbb1cccda580a30fb2e61405f5249a70ab6e77b170ac722deee16bb0609e"
+  },
+  "4c0aa2a07db5b20f96ac9cac7363b66a36049c55b2e6be87834e6eaae268991c": {
+   "ciz": [
+    {
+     "kutu": [
+      114,
+      72,
+      682,
+      104
+     ],
+     "satirlar": [
+      "Oynarken Wii Remote'u yan tutun."
+     ],
+     "taban": 96,
+     "aralik": 25,
+     "boyut": 24,
+     "renk": [
+      0,
+      174,
+      219
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true,
+     "orta": true
+    },
+    {
+     "kutu": [
+      164,
+      130,
+      664,
+      188
+     ],
+     "satirlar": [
+      "Seçenekler menüsünden kontrol düzeni seçebilirsiniz.",
+      "Ayrıntılar için Kullanım Kılavuzu'na bakın."
+     ],
+     "taban": 150,
+     "aralik": 32,
+     "boyut": 19,
+     "renk": [
+      30,
+      30,
+      30
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    }
+   ],
+   "yeni": "5c66c8a40be691f6e063c5de8ab47b2fba2d25197850cdf8fda19720c2f169c4"
+  },
+  "9ad920b33939602cbd531bf92600188d7d174e4aaa954e5da80c297e72e9d3e7": {
+   "ciz": [
+    {
+     "kutu": [
+      272,
+      218,
+      620,
+      272
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 240,
+     "aralik": 26,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      640,
+      480
+     ]
+    },
+    {
+     "kutu": [
+      38,
+      356,
+      620,
+      448
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 380,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      164,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      640,
+      480
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "b5fdb769b556517694be4f86ee4b51b09c203f7073d3fc51b87976a4f5d1859e"
+  },
+  "5878592a4224ec64b158f3f536b9013bf65504a2a318d08e4c5debf153e73021": {
+   "ciz": [
+    {
+     "kutu": [
+      292,
+      218,
+      632,
+      322
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 240,
+     "aralik": 25,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      640,
+      480
+     ]
+    },
+    {
+     "kutu": [
+      38,
+      356,
+      620,
+      448
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 380,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      164,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      640,
+      480
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "0bf395395874d3abfa0df87fa2c3872d2c6fe185546e0c2c1a6e430ef408ebd9"
+  },
+  "b8a11216a05d64220ba5a01a00031d2d209792d53667e28af7b079b565ae5b8b": {
+   "ciz": [
+    {
+     "kutu": [
+      450,
+      140,
+      724,
+      246
+     ],
+     "satirlar": [
+      "Bir Nunchuk ve",
+      "Wii MotionPlus",
+      "gereklidir"
+     ],
+     "taban": 170,
+     "aralik": 31,
+     "boyut": 26,
+     "renk": [
+      20,
+      20,
+      20
+     ],
+     "zemin": "kenar",
+     "tuval": [
+      854,
+      480
+     ]
+    }
+   ],
+   "yeni": "5eb8dc05646f5b7c5042cdae105dddd297103b0fa96348e76e42eca570d12f41"
+  },
+  "43cc8d7f054cef468d6419e5f88a08ded867ff5b5622e24cae22fc78d83b3884": {
+   "ciz": [
+    {
+     "kutu": [
+      140,
+      140,
+      396,
+      304
+     ],
+     "satirlar": [
+      "Wii Remote'u daima",
+      "sağ elinizde tutun.",
+      "Onu kılıç gibi",
+      "sıkıca kavrayın."
+     ],
+     "taban": 170,
+     "aralik": 31,
+     "boyut": 26,
+     "renk": [
+      20,
+      20,
+      20
+     ],
+     "zemin": "kenar",
+     "tuval": [
+      854,
+      480
+     ],
+     "sag": true
+    }
+   ],
+   "yeni": "9adc8515de4028dc11d468e20d48ffa0fa06c4a124dc0c6d5a45764c259ed2c1"
+  },
+  "299850b8e7c0d691c398cd52874399c3c5ba694c8ff196be26e8ac7557e10105": {
+   "ciz": [
+    {
+     "kutu": [
+      450,
+      140,
+      736,
+      304
+     ],
+     "satirlar": [
+      "Otomatik kayıt",
+      "simgesini gördüğünüzde",
+      "POWER veya RESET",
+      "Düğmesine dokunmayın"
+     ],
+     "taban": 170,
+     "aralik": 31,
+     "boyut": 26,
+     "renk": [
+      20,
+      20,
+      20
+     ],
+     "zemin": "kenar",
+     "tuval": [
+      854,
+      480
+     ]
+    }
+   ],
+   "yeni": "cd4b1d25749e207287c67e3a262c0cbb78fea67e4b54e3d6604bd5dd8c4152be"
+  },
+  "6dd5f9dd790e4c1968375f46370224c068dfa5e12d3e0d9874aa72454970f571": {
+   "ciz": [
+    {
+     "kutu": [
+      272,
+      218,
+      620,
+      272
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 240,
+     "aralik": 26,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      38,
+      356,
+      620,
+      448
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 380,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      164,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "a6c7aabe07a74ef6bfac19e4c1d1f0d64259893f64ac07cf85ade011ba6b9cdd"
+  },
+  "3a51be3346c562ac2e097353f5b69ac6e1624a83e4750b3e6f9168da114f7401": {
+   "ciz": [
+    {
+     "kutu": [
+      292,
+      218,
+      632,
+      322
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 240,
+     "aralik": 25,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      38,
+      356,
+      620,
+      448
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 380,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      164,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "c5922cc0c1743a3e67dda99972aaf1686edf0e7eada032d446835007abf86492"
+  },
+  "79eee916157ba43cfb30b9833d578038bbef92daddfdc7c95e8e6e97a24c10db": {
+   "ciz": [
+    {
+     "kutu": [
+      73,
+      52,
+      601,
+      88
+     ],
+     "satirlar": [
+      "UYARI - SAĞLIK VE GÜVENLİK"
+     ],
+     "taban": 79,
+     "aralik": 30,
+     "boyut": 28,
+     "renk": [
+      255,
+      255,
+      255
+     ],
+     "zemin": [
+      0,
+      0,
+      0
+     ],
+     "kalin": true,
+     "orta": true,
+     "tuval": [
+      608,
+      448
+     ]
+    },
+    {
+     "kutu": [
+      24,
+      104,
+      584,
+      250
+     ],
+     "satirlar": [
+      "OYNAMADAN ÖNCE SAĞLIĞINIZ VE",
+      "GÜVENLİĞİNİZLE İLGİLİ ÖNEMLİ BİLGİLER İÇİN",
+      "TÜKETİCİ BİLGİLERİ VE ÖNLEMLER",
+      "KİTAPÇIĞINI OKUYUN."
+     ],
+     "taban": 131,
+     "aralik": 37,
+     "boyut": 22,
+     "renk": [
+      255,
+      255,
+      255
+     ],
+     "zemin": [
+      0,
+      0,
+      0
+     ],
+     "kalin": true,
+     "orta": true,
+     "tuval": [
+      608,
+      448
+     ]
+    },
+    {
+     "kutu": [
+      24,
+      264,
+      584,
+      312
+     ],
+     "satirlar": [
+      "EK KOPYA İÇİN EN YAKIN NINTENDO SERVİS MERKEZİNİ",
+      "ARAYIN VEYA ŞU ADRESİ ZİYARET EDİN:"
+     ],
+     "taban": 282,
+     "aralik": 25,
+     "boyut": 18,
+     "renk": [
+      255,
+      255,
+      255
+     ],
+     "zemin": [
+      0,
+      0,
+      0
+     ],
+     "kalin": true,
+     "orta": true,
+     "tuval": [
+      608,
+      448
+     ]
+    }
+   ],
+   "yeni": "5700014419a4765c72ed90c881c4e315069e1189556753f9d8148a70ddbb2214"
+  },
+  "313036b4edbb0cf06ca4acdf47064f78377d2e2c096dcabedb6d8222d31a77c4": {
+   "ciz": [
+    {
+     "kutu": [
+      148,
+      28,
+      712,
+      92
+     ],
+     "satirlar": [
+      "Hatırlatma:",
+      "Bilek kayışını gösterildiği gibi sıkıca takın."
+     ],
+     "taban": 52,
+     "aralik": 25,
+     "boyut": 25,
+     "renk": [
+      0,
+      164,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      832,
+      456
+     ],
+     "kalin": true
+    },
+    {
+     "kutu": [
+      407,
+      308,
+      708,
+      356
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını"
+     ],
+     "taban": 326,
+     "aralik": 25,
+     "boyut": 19,
+     "renk": [
+      110,
+      111,
+      110
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      832,
+      456
+     ]
+    },
+    {
+     "kutu": [
+      407,
+      356,
+      708,
+      382
+     ],
+     "satirlar": [
+      "bağlantı kancasından"
+     ],
+     "taban": 376,
+     "aralik": 25,
+     "boyut": 19,
+     "renk": [
+      230,
+      30,
+      60
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      832,
+      456
+     ]
+    },
+    {
+     "kutu": [
+      407,
+      382,
+      708,
+      408
+     ],
+     "satirlar": [
+      "geçirin."
+     ],
+     "taban": 401,
+     "aralik": 25,
+     "boyut": 19,
+     "renk": [
+      110,
+      111,
+      110
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      832,
+      456
+     ]
+    }
+   ],
+   "yeni": "eeab379088e5a52be15c36c6a739d432f0eb85de3087c9a24f4a680900297825"
+  },
+  "016e0bded8d09d80d4b20a811977a33e648dff244b75803b35b9b479cefdfc35": {
+   "ciz": [
+    {
+     "kutu": [
+      36,
+      28,
+      600,
+      92
+     ],
+     "satirlar": [
+      "Hatırlatma:",
+      "Bilek kayışını gösterildiği gibi sıkıca takın."
+     ],
+     "taban": 52,
+     "aralik": 25,
+     "boyut": 25,
+     "renk": [
+      0,
+      164,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      608,
+      456
+     ],
+     "kalin": true
+    },
+    {
+     "kutu": [
+      295,
+      308,
+      596,
+      356
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını"
+     ],
+     "taban": 326,
+     "aralik": 25,
+     "boyut": 19,
+     "renk": [
+      110,
+      111,
+      110
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      608,
+      456
+     ]
+    },
+    {
+     "kutu": [
+      295,
+      356,
+      596,
+      382
+     ],
+     "satirlar": [
+      "bağlantı kancasından"
+     ],
+     "taban": 376,
+     "aralik": 25,
+     "boyut": 19,
+     "renk": [
+      230,
+      30,
+      60
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      608,
+      456
+     ]
+    },
+    {
+     "kutu": [
+      295,
+      382,
+      596,
+      408
+     ],
+     "satirlar": [
+      "geçirin."
+     ],
+     "taban": 401,
+     "aralik": 25,
+     "boyut": 19,
+     "renk": [
+      110,
+      111,
+      110
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      608,
+      456
+     ]
+    }
+   ],
+   "yeni": "25f3f3cc9ca2e3a0c70a0fe1335678ca18f9a86c3f722b07bcccbb12ea152fc5"
+  },
+  "9a03e4558e5250807c56a6644020dde5a8c240896fee048c3e6765c410ba8d2e": {
+   "ciz": [
+    {
+     "kutu": [
+      377,
+      220,
+      727,
+      276
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 241,
+     "aralik": 25,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      143,
+      358,
+      727,
+      446
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 380,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      174,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "f2d0a78a3a363655a64e36cc572f6d75b217e49f5d38c1a86acfb74123c95d5a"
+  },
+  "21630dded277f4b830847c096a23ac8b92b000ffcc7f96b9a418c5fb3f6c9874": {
+   "ciz": [
+    {
+     "kutu": [
+      376,
+      220,
+      726,
+      276
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 241,
+     "aralik": 25,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      142,
+      358,
+      726,
+      446
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 380,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      174,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "b8c6c02ba54d5ba0cb1946504397b1cf5d7b244fa8ab31279b6874d26af4a637"
+  },
+  "1ed8ad63cbedac11603d076205c8fec89480f3f0ad8f1d874b3e746a751b06ad": {
+   "ciz": [
+    {
+     "kutu": [
+      270,
+      220,
+      620,
+      276
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 241,
+     "aralik": 25,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ]
+    },
+    {
+     "kutu": [
+      36,
+      358,
+      620,
+      446
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 380,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      174,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "kalin": true
+    }
+   ],
+   "yeni": "081b3649e21a69d1b5a2cb56d083cf4129b970028afb42b368f96bb9bf9a9cb9"
+  },
+  "71e8efae8f0e12c6b82fe5801bca53b2faba1f7ad9bc0cd90d12c51ab4e13dcd": {
+   "ciz": [
+    {
+     "kutu": [
+      366,
+      203,
+      718,
+      274
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 240,
+     "aralik": 26,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      832,
+      456
+     ],
+     "ters": true
+    },
+    {
+     "kutu": [
+      132,
+      342,
+      716,
+      446
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 380,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      174,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      832,
+      456
+     ],
+     "ters": true,
+     "kalin": true
+    }
+   ],
+   "yeni": "7892e62e26abb35036939dede2da8dbe22d0ff4fb6a46d84ebc35fdf65f4da77"
+  },
+  "18a378ecf80e3b231fcf147820d3c3e2ae762d7ca5b5a89c68d70ab28d7409b8": {
+   "ciz": [
+    {
+     "kutu": [
+      386,
+      203,
+      730,
+      322
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 240,
+     "aralik": 25,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      832,
+      456
+     ],
+     "ters": true
+    },
+    {
+     "kutu": [
+      132,
+      342,
+      716,
+      446
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 380,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      174,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      832,
+      456
+     ],
+     "ters": true,
+     "kalin": true
+    }
+   ],
+   "yeni": "82ce7f70658c06be6e4402f2054bfd7578c3806e4b32817bd5af05359c89760c"
+  },
+  "5dafaf1099129e682f290de5f15ac2f214ad76d36fe1a0bbe65a4fc819f639f9": {
+   "ciz": [
+    {
+     "kutu": [
+      290,
+      219,
+      634,
+      322
+     ],
+     "satirlar": [
+      "Wii Remote'a bir kumanda",
+      "bağladığınızda bilek kayışını",
+      "bağlantı kancasından",
+      "geçirin."
+     ],
+     "taban": 240,
+     "aralik": 25,
+     "boyut": 20,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      640,
+      480
+     ],
+     "ters": true
+    },
+    {
+     "kutu": [
+      36,
+      356,
+      620,
+      446
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 380,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      174,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      640,
+      480
+     ],
+     "ters": true,
+     "kalin": true
+    }
+   ],
+   "yeni": "ef801b91841895c9f0f274dea7e6940fd3ff048f1f7ac8f8ab9b6b499c58669c"
+  },
+  "92fd2c4a320825b5383522448c54a06355109c51aecd2b18b95511d07c35157b": {
+   "ciz": [
+    {
+     "kutu": [
+      270,
+      219,
+      622,
+      274
+     ],
+     "satirlar": [
+      "Oyun sırasında çevrenizde",
+      "yeterli boş alan bırakın."
+     ],
+     "taban": 240,
+     "aralik": 26,
+     "boyut": 21,
+     "renk": [
+      86,
+      87,
+      86
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      640,
+      480
+     ],
+     "ters": true
+    },
+    {
+     "kutu": [
+      36,
+      356,
+      620,
+      446
+     ],
+     "satirlar": [
+      "Bilek kayışını takıp sıkın.",
+      "Wii Remote'u sıkıca tutun ve bırakmayın.",
+      "Wii Remote kılıfını kullanın."
+     ],
+     "taban": 380,
+     "aralik": 27,
+     "boyut": 23,
+     "renk": [
+      0,
+      174,
+      224
+     ],
+     "zemin": [
+      255,
+      255,
+      255
+     ],
+     "tuval": [
+      640,
+      480
+     ],
+     "ters": true,
+     "kalin": true
+    }
+   ],
+   "yeni": "6d3bf277897df3d06c653cafb1e4d8cfcb5be6e72230004c6a6c4e79d2bc87d5"
+  }
+ }
+}

@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SOUP" />
+  <options>
+    <section name="SOUP01 Türkçe sistem">
+      <option name="Uyarılar ve görseller" id="SOUP01_sistem" default="1">
+        <choice name="Açık">
+          <patch id="SOUP01_sistem" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="SOUP01_sistem">
+    <memory offset="0x8055290a" original="4552524f5220233030320a416e206572726f7220686173206f636375727265642e0a50726573732074686520456a65637420427574746f6e2c2072656d6f7665207468650a47616d6520446973632c20616e64207475726e206f66662074686520706f77657220746f200a74686520636f6e736f6c652e200a506c6561736520726561642074686520576969204f7065726174696f6e73204d616e75616c200a666f72206675727468657220696e737472756374696f6e732e0a" value="4861746120233030320a4269722068617461206f6c757374752e0a454a45435420696c65206469736b692063696b6172696e2076650a6b6f6e736f6c75206b61706174696e2e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x805620cb" original="416e206572726f7220686173206f636375727265642e0a50726573732074686520456a65637420427574746f6e2c2072656d6f7665207468650a47616d6520446973632c20616e64207475726e206f66662074686520706f77657220746f207468650a636f6e736f6c652e20506c6561736520726561642074686520576969204f7065726174696f6e730a4d616e75616c20666f72206675727468657220696e737472756374696f6e732e" value="4269722068617461206f6c757374752e0a454a45435420696c65206469736b692063696b6172696e2076650a6b6f6e736f6c75206b61706174696e2e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x805624c3" original="416e206572726f7220686173206f636375727265642e0a50726573732074686520454a45435420427574746f6e2c2072656d6f76652074686520446973632c0a616e64207475726e206f66662074686520706f77657220746f2074686520636f6e736f6c652e0a506c6561736520726566657220746f2074686520576969204f7065726174696f6e73204d616e75616c0a666f722064657461696c732e" value="4269722068617461206f6c757374752e0a454a45435420696c65206469736b692063696b6172696e2076650a6b6f6e736f6c75206b61706174696e2e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x8056275a" original="4572726f7220233130342c0a416e206572726f7220686173206f636375727265642e0a50726573732074686520454a45435420427574746f6e2c2072656d6f7665207468650a47616d6520446973632c20616e64207475726e2074686520706f776572206f66662e0a506c6561736520726561642074686520576969204f7065726174696f6e73204d616e75616c0a666f72206d6f726520696e666f726d6174696f6e2e" value="4861746120233130340a4269722068617461206f6c757374752e0a454a45435420696c65206469736b692063696b6172696e2076650a6b6f6e736f6c75206b61706174696e2e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x80563d47" original="5468657265206973206e6f206d6f726520617661696c61626c6520737061636520696e0a5769692073797374656d206d656d6f72792e20526566657220746f20746865205769690a4f7065726174696f6e73204d616e75616c20666f722064657461696c732e" value="5769692073697374656d696e646520626f7320796572206b616c6d6164692e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e00000000000000000000000000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x80564057" original="5468657265206973206e6f206d6f726520617661696c61626c6520737061636520696e0a746865205769692053797374656d204d656d6f72792e20506c6561736520726566657220746f0a74686520576969204f7065726174696f6e73204d616e75616c20666f722064657461696c732e" value="5769692073697374656d696e646520626f7320796572206b616c6d6164692e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x8056425e" original="4572726f7220233430352c0a0a5468657265206973206e6f206d6f726520617661696c61626c6520737061636520696e0a5769692073797374656d206d656d6f72792e20526566657220746f20746865205769690a4f7065726174696f6e73204d616e75616c20666f722064657461696c732e" value="4861746120233430350a5769692073697374656d696e646520626f7320796572206b616c6d6164692e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e00000000000000000000000000000000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x805645e6" original="4572726f7220233430362c0a0a5468657265206973206e6f206d6f726520617661696c61626c6520737061636520696e0a5769692073797374656d206d656d6f72792e20526566657220746f20746865205769690a4f7065726174696f6e73204d616e75616c20666f722064657461696c732e" value="4861746120233430360a5769692073697374656d696e646520626f7320796572206b616c6d6164692e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e00000000000000000000000000000000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x805646b3" original="546865205769692073797374656d206d656d6f727920686173206265656e2064616d616765642e0a526566657220746f2074686520576969204f7065726174696f6e73204d616e75616c20666f720a64657461696c732e" value="5769692073697374656d2062656c6c6567692068617361726c692e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e0000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x80564977" original="546865205769692053797374656d204d656d6f727920686173206265656e2064616d616765642e0a506c6561736520726566657220746f2074686520576969204f7065726174696f6e73204d616e75616c0a666f722064657461696c732e" value="5769692073697374656d2062656c6c6567692068617361726c692e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e000000000000000000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x80564bbe" original="4572726f7220233430382c0a0a546865205769692073797374656d206d656d6f727920686173206265656e2064616d616765642e0a526566657220746f2074686520576969204f7065726174696f6e73204d616e75616c20666f720a64657461696c732e" value="4861746120233430380a5769692073697374656d2062656c6c6567692068617361726c692e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e0000000000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x80564c97" original="436f756c64206e6f7420616363657373205769692073797374656d206d656d6f72792e0a526566657220746f2074686520576969204f7065726174696f6e73204d616e75616c20666f720a64657461696c732e" value="5769692062656c6c6567696e652065726973696c656d69796f722e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e00000000000000000000000000000000000000000000000000" />
+    <memory offset="0x80564f9f" original="436f756c64206e6f742061636365737320746865205769692053797374656d204d656d6f72792e506c6561736520726566657220746f2074686520576969204f7065726174696f6e73204d616e75616c0a666f722064657461696c732e" value="5769692062656c6c6567696e652065726973696c656d69796f722e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e0000000000000000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x80565192" original="4572726f7220233431312c0a0a436f756c64206e6f7420616363657373205769692073797374656d206d656d6f72792e0a526566657220746f2074686520576969204f7065726174696f6e73204d616e75616c20666f720a64657461696c732e" value="4861746120233431310a5769692062656c6c6567696e652065726973696c656d69796f722e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e00000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x8056526b" original="416e206572726f72206f63637572726564207768696c6520616363657373696e67205769690a73797374656d206d656d6f72792e20526566657220746f20746865205769690a4f7065726174696f6e73204d616e75616c20666f722064657461696c732e" value="5769692062656c6c6567696e652065726973696d206861746173692e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e0000000000000000000000000000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x80565627" original="416e206572726f72206f6363757272656420647572696e67207468652070726f63657373206f660a72656164696e672066726f6d206f722077726974696e6720746f20746865205769692053797374656d0a4d656d6f72792e20506c6561736520726566657220746f2074686520576969204f7065726174696f6e730a4d616e75616c20666f722064657461696c732e" value="5769692062656c6c6567696e6465206f6b756d6120766579610a79617a6d61206861746173692e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000" />
+    <memory offset="0x805658a6" original="4572726f7220233431322c0a0a416e206572726f72206f63637572726564207768696c6520616363657373696e67205769690a73797374656d206d656d6f72792e20526566657220746f20746865205769690a4f7065726174696f6e73204d616e75616c20666f722064657461696c732e" value="4861746120233431320a5769692062656c6c6567696e652065726973696d206861746173692e0a576969206b756c6c616e696d206b696c6176757a756e612062616b696e2e0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000" />
+    <file disc="/EU/HomeButton2/homeBtn_ENG.arc" external="SOUP01_sistem/EU/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/HomeButton2/home.csv" external="SOUP01_sistem/HomeButton2/home.csv" />
+    <file disc="/HomeButton2/home_nosave.csv" external="SOUP01_sistem/HomeButton2/home_nosave.csv" />
+    <file disc="/EU/Layout/strapE.arc" external="SOUP01_sistem/EU/Layout/strapE.arc" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-0000.part" offset="0x208" length="0x15cc" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-0001.part" offset="0x17d4" length="0xb991c" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-0090.part" offset="0xbb0f0" length="0x3ed40" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-0115.part" offset="0xf9e30" length="0xeed40" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-0204.part" offset="0x1e8b70" length="0xdcd94" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-0293.part" offset="0x2c5904" length="0xd23d0" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-0497.part" offset="0x4b159c" length="0xdca8c" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-0586.part" offset="0x58e028" length="0xd591c" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-0675.part" offset="0x663944" length="0xdb4a8" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-0764.part" offset="0x73edec" length="0xd7f64" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-0853.part" offset="0x816d50" length="0xdb790" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-0942.part" offset="0x8f24e0" length="0xd9be0" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1031.part" offset="0x9cc0c0" length="0xd7c80" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1120.part" offset="0xaa3d40" length="0x35088" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1141.part" offset="0xad8dc8" length="0xd56f8" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1230.part" offset="0xbae4c0" length="0xdba68" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1319.part" offset="0xc89f28" length="0x9c6e4" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1384.part" offset="0xd2660c" length="0xd5274" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1473.part" offset="0xdfb880" length="0x85e34" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1527.part" offset="0xe816b4" length="0xde4f8" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1616.part" offset="0xf5fbac" length="0xd4b64" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1705.part" offset="0x1034710" length="0x220cc" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1717.part" offset="0x10567dc" length="0xd75c0" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1806.part" offset="0x112dd9c" length="0xd8cfc" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1895.part" offset="0x1206a98" length="0xd6160" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie1_en.dat" external="SOUP01_moc5/1-1984.part" offset="0x12dcbf8" length="0xd6fc8" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie2_en.dat" external="SOUP01_moc5/2-0000.part" offset="0x190" length="0x7a978" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie2_en.dat" external="SOUP01_moc5/2-0089.part" offset="0x7ab08" length="0x352b8" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie2_en.dat" external="SOUP01_moc5/2-0125.part" offset="0xafdc0" length="0xe9b28" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie2_en.dat" external="SOUP01_moc5/2-0214.part" offset="0x1998e8" length="0xacd24" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie2_en.dat" external="SOUP01_moc5/2-0284.part" offset="0x24660c" length="0xd9034" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie2_en.dat" external="SOUP01_moc5/2-0373.part" offset="0x31f640" length="0xd9794" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie2_en.dat" external="SOUP01_moc5/2-0462.part" offset="0x3f8dd4" length="0xd9520" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie2_en.dat" external="SOUP01_moc5/2-0840.part" offset="0x78cd98" length="0x33e88" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie2_en.dat" external="SOUP01_moc5/2-0929.part" offset="0x7c0c20" length="0x32afc" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie2_en.dat" external="SOUP01_moc5/2-1018.part" offset="0x7f371c" length="0x25c70" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-0000.part" offset="0x1a0" length="0x7f3d8" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-0089.part" offset="0x7f578" length="0x1d1dc" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-0105.part" offset="0x9c754" length="0x6fc9c" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-0194.part" offset="0x10c3f0" length="0x7c320" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-0283.part" offset="0x188710" length="0x45e84" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-0326.part" offset="0x1ce594" length="0xe8e6c" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-0415.part" offset="0x2b7400" length="0xb387c" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-0488.part" offset="0x36ac7c" length="0xdabc0" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-0577.part" offset="0x44583c" length="0xdb8f4" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-0666.part" offset="0x521130" length="0xd5894" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-0755.part" offset="0x5f69c4" length="0xda760" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-0844.part" offset="0x6d1124" length="0xc4418" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-0933.part" offset="0x79553c" length="0xe2e80" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie3_en.dat" external="SOUP01_moc5/3-1022.part" offset="0x8783bc" length="0x7aad4" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie4_en.dat" external="SOUP01_moc5/4-0000.part" offset="0x188" length="0x81674" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie4_en.dat" external="SOUP01_moc5/4-0089.part" offset="0x817fc" length="0x7e814" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie4_en.dat" external="SOUP01_moc5/4-0178.part" offset="0x100010" length="0x30008" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie4_en.dat" external="SOUP01_moc5/4-0393.part" offset="0x2c6294" length="0x871f0" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie4_en.dat" external="SOUP01_moc5/4-0482.part" offset="0x34d484" length="0xbaddc" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie4_en.dat" external="SOUP01_moc5/4-0583.part" offset="0x445cd0" length="0x25d98" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie4_en.dat" external="SOUP01_moc5/4-0612.part" offset="0x46ba68" length="0x527b4" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie4_en.dat" external="SOUP01_moc5/4-0701.part" offset="0x4be21c" length="0x3255c" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie4_en.dat" external="SOUP01_moc5/4-0790.part" offset="0x4f0778" length="0x3255c" resize="false" />
+    <file disc="/sys/mpls_movie/dat/movie4_en.dat" external="SOUP01_moc5/4-0879.part" offset="0x522cd4" length="0x1b6b4" resize="false" />
+    <file disc="/sys/mpls_movie/font/en/wbf1_mp.brfnt" external="SOUP01_sistem/sys/mpls_movie/font/en/wbf1_mp.brfnt" />
+    <file disc="/sys/mpls_movie/font/en/wbf2_mp.brfnt" external="SOUP01_sistem/sys/mpls_movie/font/en/wbf2_mp.brfnt" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/0015242d.bin" offset="0x15242d" length="0xfd" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/001537cd.bin" offset="0x1537cd" length="0x180" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/001543ad.bin" offset="0x1543ad" length="0x16c" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/001547ae.bin" offset="0x1547ae" length="0x3a0" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/0015562a.bin" offset="0x15562a" length="0xb3" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/00155bae.bin" offset="0x155bae" length="0x19b" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/00157db3.bin" offset="0x157db3" length="0x57" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/00177627.bin" offset="0x177627" length="0x14af" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/001930ca.bin" offset="0x1930ca" length="0xba" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/001a275b.bin" offset="0x1a275b" length="0xab" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/001a2b53.bin" offset="0x1a2b53" length="0x33b" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/001a42f7.bin" offset="0x1a42f7" length="0x66" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/001a4607.bin" offset="0x1a4607" length="0x27a" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/001a4b96.bin" offset="0x1a4b96" length="0x124" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/001a4f27.bin" offset="0x1a4f27" length="0x373" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/001a554f.bin" offset="0x1a554f" length="0x330" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01_sistem/video/001a5bd7.bin" offset="0x1a5bd7" length="0x2f0" resize="false" />
+  </patch>
+</wiidisc>

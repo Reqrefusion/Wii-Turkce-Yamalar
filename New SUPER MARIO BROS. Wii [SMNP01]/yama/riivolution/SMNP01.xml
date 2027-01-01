@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SMNP" />
+  <options>
+    <section name="New Super Mario Bros. Wii Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- araclar/yama_uret.py tarafından üretildi -->
+    <file disc="/EU/EngEU/Font/mj2d00_MessageFont_32_I4.brfnt" external="SMNP01/files/EU/EngEU/Font/mj2d00_MessageFont_32_I4.brfnt" />
+    <file disc="/EU/EngEU/Font/mj2d01_marioFont_64_IA4.brfnt" external="SMNP01/files/EU/EngEU/Font/mj2d01_marioFont_64_IA4.brfnt" />
+    <file disc="/EU/EngEU/Layout/corseClear/corseClear.arc" external="SMNP01/files/EU/EngEU/Layout/corseClear/corseClear.arc" />
+    <file disc="/EU/EngEU/Layout/gameOver/gameOver.arc" external="SMNP01/files/EU/EngEU/Layout/gameOver/gameOver.arc" />
+    <file disc="/EU/EngEU/Layout/wiiStrap/wiiStrap.arc" external="SMNP01/files/EU/EngEU/Layout/wiiStrap/wiiStrap.arc" />
+    <file disc="/EU/EngEU/Message/Message.arc" external="SMNP01/files/EU/EngEU/Message/Message.arc" />
+    <file disc="/EU/FraEU/Font/mj2d00_MessageFont_32_I4.brfnt" external="SMNP01/files/EU/FraEU/Font/mj2d00_MessageFont_32_I4.brfnt" />
+    <file disc="/EU/FraEU/Font/mj2d01_marioFont_64_IA4.brfnt" external="SMNP01/files/EU/FraEU/Font/mj2d01_marioFont_64_IA4.brfnt" />
+    <file disc="/EU/FraEU/Message/Message.arc" external="SMNP01/files/EU/FraEU/Message/Message.arc" />
+    <file disc="/EU/GerEU/Font/mj2d00_MessageFont_32_I4.brfnt" external="SMNP01/files/EU/GerEU/Font/mj2d00_MessageFont_32_I4.brfnt" />
+    <file disc="/EU/GerEU/Font/mj2d01_marioFont_64_IA4.brfnt" external="SMNP01/files/EU/GerEU/Font/mj2d01_marioFont_64_IA4.brfnt" />
+    <file disc="/EU/GerEU/Message/Message.arc" external="SMNP01/files/EU/GerEU/Message/Message.arc" />
+    <file disc="/EU/HomeButton2/homeBtn_ENG.arc" external="SMNP01/files/EU/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/EU/ItaEU/Font/mj2d00_MessageFont_32_I4.brfnt" external="SMNP01/files/EU/ItaEU/Font/mj2d00_MessageFont_32_I4.brfnt" />
+    <file disc="/EU/ItaEU/Font/mj2d01_marioFont_64_IA4.brfnt" external="SMNP01/files/EU/ItaEU/Font/mj2d01_marioFont_64_IA4.brfnt" />
+    <file disc="/EU/ItaEU/Message/Message.arc" external="SMNP01/files/EU/ItaEU/Message/Message.arc" />
+    <file disc="/EU/SpaEU/Font/mj2d00_MessageFont_32_I4.brfnt" external="SMNP01/files/EU/SpaEU/Font/mj2d00_MessageFont_32_I4.brfnt" />
+    <file disc="/EU/SpaEU/Font/mj2d01_marioFont_64_IA4.brfnt" external="SMNP01/files/EU/SpaEU/Font/mj2d01_marioFont_64_IA4.brfnt" />
+    <file disc="/EU/SpaEU/Message/Message.arc" external="SMNP01/files/EU/SpaEU/Message/Message.arc" />
+    <file disc="/HomeButton2/home.csv" external="SMNP01/files/HomeButton2/home.csv" />
+    <file disc="/HomeButton2/home_nosave.csv" external="SMNP01/files/HomeButton2/home_nosave.csv" />
+    <file disc="/Layout/corseSelectMenu/corseSelectMenu.arc" external="SMNP01/files/Layout/corseSelectMenu/corseSelectMenu.arc" />
+    <file disc="/Layout/corseSelectUIGuide/corseSelectUIGuide.arc" external="SMNP01/files/Layout/corseSelectUIGuide/corseSelectUIGuide.arc" />
+    <file disc="/Layout/dateFile/dateFile.arc" external="SMNP01/files/Layout/dateFile/dateFile.arc" />
+    <file disc="/Layout/draw/draw.arc" external="SMNP01/files/Layout/draw/draw.arc" />
+    <file disc="/Layout/fileSelectBase/fileSelectBase.arc" external="SMNP01/files/Layout/fileSelectBase/fileSelectBase.arc" />
+    <file disc="/Layout/gameScene/gameScene.arc" external="SMNP01/files/Layout/gameScene/gameScene.arc" />
+    <file disc="/Layout/miniGameWire/miniGameWire.arc" external="SMNP01/files/Layout/miniGameWire/miniGameWire.arc" />
+    <file disc="/Layout/modelPlayDate/modelPlayDate.arc" external="SMNP01/files/Layout/modelPlayDate/modelPlayDate.arc" />
+    <file disc="/Layout/MultiCourseSelectContents/MultiCourseSelectContents.arc" external="SMNP01/files/Layout/MultiCourseSelectContents/MultiCourseSelectContents.arc" />
+    <file disc="/Layout/pauseMenu/pauseMenu.arc" external="SMNP01/files/Layout/pauseMenu/pauseMenu.arc" />
+    <file disc="/Layout/pointResultDateFile/pointResultDateFile.arc" external="SMNP01/files/Layout/pointResultDateFile/pointResultDateFile.arc" />
+    <file disc="/Layout/pointResultDateFileFree/pointResultDateFileFree.arc" external="SMNP01/files/Layout/pointResultDateFileFree/pointResultDateFileFree.arc" />
+    <file disc="/Layout/preGame/preGame.arc" external="SMNP01/files/Layout/preGame/preGame.arc" />
+    <file disc="/Layout/TheEnd/TheEnd.arc" external="SMNP01/files/Layout/TheEnd/TheEnd.arc" />
+    <file disc="/Layout/timeUp/timeUp.arc" external="SMNP01/files/Layout/timeUp/timeUp.arc" />
+    <file disc="/Layout/worldCollectionCoin/worldCollectionCoin.arc" external="SMNP01/files/Layout/worldCollectionCoin/worldCollectionCoin.arc" />
+    <file disc="/Layout/worldSelectMapGuide/worldSelectMapGuide.arc" external="SMNP01/files/Layout/worldSelectMapGuide/worldSelectMapGuide.arc" />
+  </patch>
+</wiidisc>

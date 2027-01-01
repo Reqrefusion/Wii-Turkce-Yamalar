@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SNCP" developer="8P" />
+  <options>
+    <section name="Sonic Colours">
+      <option name="Türkçe hikâye ve ipuçları" id="tr" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_index.bin" offset="0x0" length="0x2c000" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_0104.bin" offset="0xff0540" length="0xae0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_0113.bin" offset="0xffeda0" length="0x1dc0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_0119.bin" offset="0x1006e20" length="0xeac" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_0120.bin" offset="0x1007ce0" length="0xe8c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_0127.bin" offset="0x1010c60" length="0x420" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2224.bin" offset="0x3bdc52a0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2225.bin" offset="0x36107be0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2226.bin" offset="0x25d798e0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2227.bin" offset="0x3cbae3c0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2228.bin" offset="0x2bb3dc00" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2229.bin" offset="0x430e9360" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2230.bin" offset="0x32ea39c0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2231.bin" offset="0x23fbb6e0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2232.bin" offset="0x3e6f6040" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2233.bin" offset="0x2ef48540" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2234.bin" offset="0x43c427e0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2235.bin" offset="0x379544e0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2236.bin" offset="0x33dca220" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2237.bin" offset="0x2a18eaa0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2238.bin" offset="0x41e54660" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2239.bin" offset="0x2865a9e0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2240.bin" offset="0x4277d380" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2241.bin" offset="0x401f51a0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2242.bin" offset="0x2774b1c0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2243.bin" offset="0x319758c0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2244.bin" offset="0x4141cbe0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2245.bin" offset="0x3a824360" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2246.bin" offset="0x2c98e380" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2247.bin" offset="0x2dd8bd20" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2248.bin" offset="0x4454cc00" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2249.bin" offset="0x4505b5e0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2250.bin" offset="0x2fd3ce20" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2251.bin" offset="0x38bef6c0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2552.bin" offset="0x2e3e2740" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2553.bin" offset="0x3ee8bb80" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2554.bin" offset="0x321388e0" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2555.bin" offset="0x27ecfa00" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2556.bin" offset="0x38478740" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2557.bin" offset="0x2a7f32a0" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2558.bin" offset="0x30599e20" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2559.bin" offset="0x28ce01c0" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2560.bin" offset="0x2cfc9ec0" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2561.bin" offset="0x3d1f5980" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2562.bin" offset="0x265e0040" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2563.bin" offset="0x3afdefc0" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2564.bin" offset="0x36932c40" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2565.bin" offset="0x33648ce0" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2566.bin" offset="0x45e336a0" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2567.bin" offset="0x39438fe0" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2568.bin" offset="0x2482e880" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2569.bin" offset="0x3c57aaa0" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2570.bin" offset="0x40822e00" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2571.bin" offset="0x2f6979e0" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2572.bin" offset="0x3480d160" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2573.bin" offset="0x2c2b1880" length="0x2df1c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_3161.bin" offset="0x4859e0" length="0x440c" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2392.bin" offset="0x2ef52820" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2393.bin" offset="0x2dd96000" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2394.bin" offset="0x3e700320" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2395.bin" offset="0x3bdcf580" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2396.bin" offset="0x3197fba0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2397.bin" offset="0x401ff480" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2398.bin" offset="0x2c998660" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2399.bin" offset="0x3cbb86a0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2400.bin" offset="0x2fd47100" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2401.bin" offset="0x42787660" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2402.bin" offset="0x277554a0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2403.bin" offset="0x32eadca0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2404.bin" offset="0x44556ee0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2405.bin" offset="0x41e5e940" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2406.bin" offset="0x25d83bc0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2407.bin" offset="0x430f3640" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2408.bin" offset="0x3a82e640" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2409.bin" offset="0x2a198d80" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2410.bin" offset="0x43c4cac0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2411.bin" offset="0x3795e7c0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2412.bin" offset="0x28664cc0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2413.bin" offset="0x23fc59c0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2414.bin" offset="0x33dd4500" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2415.bin" offset="0x450658c0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2416.bin" offset="0x2bb47ee0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2417.bin" offset="0x41426ec0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2418.bin" offset="0x38bf99a0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_2419.bin" offset="0x36111ec0" length="0x1ef0" resize="false" />
+    <file disc="/sonic2010_0.cpk" external="SNCP8P/files/cpk_append.bin" offset="0x46243000" length="0x14c3800" resize="true" />
+  </patch>
+</wiidisc>

@@ -1,0 +1,2572 @@
+ID,FILE,INDEX,EN,TR
+0,/FNTENM.P;1,0,"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!""#$=-~^|()'%&`@{}[]<>,.;:+*?_/ \ÀÂËÈÉ
+ÊÎÏÔÙÛÇàâëèéêîïôùûçÄÖÜäöüßÁÉÍÑÓÚÜ¿¡áéíñóúüÀÈÉÌÒÙàèéìòùÉËÈÁéëèáÁÀÂÄÇáàâäßçÉÈÊËÍÌÎÏéèêëíìîïÑÓÒÔÖñóòôöÚ
+ÙÛÜ¿¡úùûü","ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!""#$=-~^|()'%&`@{}[]<>,.;:+*?_/ \ÀÂËÈÉ
+ÊÎÏÔÙÛÇàâëèéêîïôùûçÄÖÜäöüßÁÉÍÑÓÚÜ¿¡áéíñóúüÀÈÉÌÒÙàèéìòùÉËÈÁéëèáÁĞÂÄŞáğâäßşÉÈÊËİÌÎÏéèêëıìîïÑÓÒÔÖñóòôöÚ
+ÙÛÜ¿¡úùûü"
+1,/FNTPECE.P;1,0,OK,Tamam
+2,/FNTPECE.P;1,3,"Would you like to start a new game without saving?
+(You will not be able to autosave.)","Kaydetmeden yeni bir oyuna başlamak ister misin?
+(Otomatik kayıt yapılamayacak.)"
+3,/FNTPECE.P;1,4,Data not saved. Autosave for [09000003][0100000E] disabled.,Veriler kaydedilmedi. [09000003][0100000E] için otomatik kayıt kapatıldı.
+4,/FNTPECE.P;1,5,"If you start new game data, 
+any unsaved play content will be lost. Is this okay?","Yeni oyun verisi oluşturursan,
+kaydedilmemiş ilerleme kaybolur. Onaylıyor musun?"
+5,/FNTPECE.P;1,6,"If you load game data, 
+any unsaved play content will be lost. Is this okay?","Oyun verisini yüklersen,
+kaydedilmemiş ilerleme kaybolur. Onaylıyor musun?"
+6,/FNTPECE.P;1,7,"Failed to load [09000001][0100000E] [09000003][0100000E].
+Continue without loading game data?
+
+(If you continue without loading, you will not be
+able to autosave.)","[09000001][0100000E] [09000003][0100000E] yüklenemedi.
+Oyun verisi yüklemeden devam edilsin mi?
+
+(Yüklemeden devam edersen
+otomatik kayıt yapamazsın.)"
+7,/FNTPECE.P;1,8,"[09000001][0100000E] [09000003][0100000E] already exists.
+Do you want to overwrite [09000003][0100000E]?","[09000001][0100000E] [09000003][0100000E] zaten var.
+[09000003][0100000E] üzerine yazılsın mı?"
+8,/FNTPECE.P;1,9,Are you sure you want to delete?,Silmek istediğinden emin misin?
+9,/FNTPECE.P;1,10,Retry,Tekrar Dene
+10,/FNTPECE.P;1,11,Continue Without Saving,Kaydetmeden Devam Et
+11,/FNTPECE.P;1,12,-,-
+12,/FNTPECE.P;1,13,Return to the Wii Menu,Wii Menüsüne Dön
+13,/FNTPECE.P;1,14,Overwrite,Üzerine Yaz
+14,/FNTPECE.P;1,15,Delete File,Dosyayı Sil
+15,/FNTPECE.P;1,18,Continue Without Saving/Loading,Kaydetmeden/Yüklemeden Devam Et
+16,/FNTPECE.P;1,19,Continue without loading,Yüklemeden devam et
+17,/FNTPECE.P;1,21,Disconnecting from Nintendo WFC.,Nintendo WFC bağlantısı kesiliyor.
+18,/FNTPECE.P;1,22,"The name you enter here will also be used
+for ranking purposes.
+
+Would you like to create new game data for
+player name ""[09000007][0100000E]""?","Buraya girdiğin ad
+sıralamada da kullanılacak.
+
+Şu oyuncu adıyla yeni oyun verisi oluşturulsun mu:
+""[09000007][0100000E]""?"
+19,/FNTPECE.P;1,23,"Cannot use player name ""[09000007][0100000E]"".
+
+Please enter a new player name.","""[09000007][0100000E]"" oyuncu adı kullanılamaz.
+
+Lütfen yeni bir oyuncu adı gir."
+20,/FNTPECE.P;1,24,"There is not enough available space in the
+Wii system memory. [09000004][0100000E] block of free space
+is required to save [09000003][0100000E].
+Either move data to an SD Card or delete data
+on the Data Management screen.","Wii sistem belleğinde
+yeterli boş alan yok. [09000004][0100000E] blok boş alan
+[09000003][0100000E] kaydı için gerekiyor.
+Verileri SD karta taşı veya Veri Yönetimi
+ekranından veri sil."
+21,/FNTPECE.P;1,25,"There is not enough available space in the
+Wii system memory.
+Either move data to an SD Card or delete data
+on the Data Management screen.","Wii sistem belleğinde
+yeterli boş alan yok.
+Verileri SD karta taşı veya Veri Yönetimi
+ekranından veri sil."
+22,/FNTPECE.P;1,26,Create new [09000001][0100000E] [09000003][0100000E]?,Yeni [09000001][0100000E] [09000003][0100000E] oluşturulsun mu?
+23,/FNTPECE.P;1,27,"If you begin now, you will not be able to
+save [09000003][0100000E]. 
+
+Is this okay?","Şimdi başlarsan
+[09000003][0100000E] kaydedilemeyecek.
+
+Onaylıyor musun?"
+24,/FNTPECE.P;1,28,"If you continue, you will not be able to
+save/load [09000003][0100000E].
+
+Is this okay?","Devam edersen
+[09000003][0100000E] kaydedilemeyecek/yüklenemeyecek.
+
+Onaylıyor musun?"
+25,/FNTPECE.P;1,29,"Are you sure you want to
+continue without saving?","Kaydetmeden devam etmek
+istediğinden emin misin?"
+26,/FNTPECE.P;1,30,"Checking Wii system memory.
+Please do not touch the Power Button or RESET.","Wii sistem belleği kontrol ediliyor.
+Güç veya RESET düğmesine dokunma."
+27,/FNTPECE.P;1,31,"This file cannot be used because the data is
+corrupted.","Verileri bozuk olduğundan bu dosya
+kullanılamaz."
+28,/FNTPECE.P;1,32,Corrupted file deleted.,Bozuk dosya silindi.
+29,/FNTPECE.P;1,33,"Saving in progress.
+Please do not touch the Power Button or RESET.","Kayıt sürüyor.
+Güç veya RESET düğmesine dokunma."
+30,/FNTPECE.P;1,35,"There is no more available space in Wii system memory.
+Refer to the Wii Operations Manual for further information.","Wii sistem belleğinde boş yer kalmadı.
+Daha fazla bilgi için Wii kullanım kılavuzuna bak."
+31,/FNTPECE.P;1,37,"The Wii system memory has been corrupted.
+Refer to the Wii Operations Manual for further
+instructions.","Wii sistem belleği bozulmuş.
+Daha fazla bilgi için Wii kullanım
+kılavuzuna bak."
+32,/FNTPECE.P;1,38,"Saving. 
+Please do not touch the Power Button or RESET.","Kaydediliyor.
+Güç veya RESET düğmesine dokunma."
+33,/FNTPECE.P;1,39,"Please go to the Data Management screen to organize 
+your Wii System Memory.","Wii sistem belleğini düzenlemek için
+Veri Yönetimi ekranına git."
+34,/FNTPECE.P;1,40,"Could not write to/read from Wii system memory.
+For details, please read the Wii Operations Manual.","Wii sistem belleğine yazılamadı/okunamadı.
+Ayrıntılar için Wii kullanım kılavuzuna bak."
+35,/FNTPECE.P;1,41,"There is not enough available space in Wii system memory. 
+Either move data to an SD Card or delete data on the Data 
+Management screen.","Wii sistem belleğinde yeterli boş alan yok.
+Verileri SD karta taşı veya Veri Yönetimi
+ekranından veri sil."
+36,/FNTPECE.P;1,43,Create new [09000001][01000010] [09000005][01000010]?,Yeni [09000001][01000010] [09000005][01000010] oluşturulsun mu?
+37,/FNTPECE.P;1,44,"[09000002][01000010] [09000006][01000010] already exists.
+Overwrite [09000006][01000010]?","[09000002][01000010] [09000006][01000010] zaten var.
+[09000006][01000010] üzerine yazılsın mı?"
+38,/FNTPECE.P;1,45,"Could not read file.
+
+Game data may be
+corrupted.","Dosya okunamadı.
+
+Oyun verisi
+bozulmuş olabilir."
+39,/FNTPECE.P;1,46,Please enter a player name.,Lütfen bir oyuncu adı gir.
+40,/FNTPECE.P;1,47,The battery charge is running low.,Pil seviyesi düşük.
+41,/FNTPECE.P;1,48,"Communications with the Wii Remote
+have been interrupted.","Wii Kumandasıyla iletişim
+kesildi."
+42,/FNTPECE.P;1,49,"Nintendo GameCube controller
+has been disconnected.","Nintendo GameCube kumandasının
+bağlantısı kesildi."
+43,/FNTPECE.P;1,50,"Please insert
+the [09000032][01000010] Game Disc.","Lütfen
+[09000032][01000010] oyun diskini tak."
+44,/FNTPECE.P;1,52,"The Game Disc could not be read.
+Please read the Wii Operations Manual for more information.","Oyun diski okunamadı.
+Daha fazla bilgi için Wii kullanım kılavuzuna bak."
+45,/FNTPECE.P;1,53,"An error has occurred.
+
+Press the Eject Button, remove the Game Disc,
+and turn the power off.
+Please read the Wii Operations Manual
+for more information.","Bir hata oluştu.
+
+EJECT düğmesine bas, oyun diskini çıkar
+ve cihazı kapat.
+Daha fazla bilgi için Wii kullanım
+kılavuzuna bak."
+46,/FNTPECE.P;1,54,No.,Hayır.
+47,/FNTPECE.P;1,71,slot 1,yuva 1
+48,/FNTPECE.P;1,72,slot 1A,yuva 1A
+49,/FNTPECE.P;1,73,Game Data,Oyun Verisi
+50,/FNTPECE.P;1,74,Ghost Data,Hayalet Verisi
+51,/FNTPECE.P;1,75,SONIC RIDERS ZERO GRAVITY,SONIC RIDERS ZERO GRAVITY
+52,/FNTPECE.P;1,76,"Game data [09000001][0100000E] selected. 
+Do you want to play with this data?","[09000001][0100000E] oyun verisi seçildi.
+Bu veriyle oynamak ister misin?"
+53,/FNTPECEUK.P;1,5,"If you start new Game Data, 
+any unsaved play content will be lost. Is this okay?","Yeni oyun verisi oluşturursan,
+kaydedilmemiş ilerleme kaybolur. Onaylıyor musun?"
+54,/FNTPECEUK.P;1,6,"If you load Game Data, 
+any unsaved play content will be lost. Is this okay?","Oyun verisini yüklersen,
+kaydedilmemiş ilerleme kaybolur. Onaylıyor musun?"
+55,/FNTPECEUK.P;1,7,"Failed to load [09000001][0100000E] [09000003][0100000E].
+Continue without loading Game Data?
+
+(If you continue without loading, you will not be
+able to autosave.)","[09000001][0100000E] [09000003][0100000E] yüklenemedi.
+Oyun verisi yüklenmeden devam edilsin mi?
+
+(Yüklemeden devam edersen
+otomatik kayıt yapamazsın.)"
+56,/FNTPECEUK.P;1,24,"There is not enough available space in the
+Wii system memory. [09000004][0100000E] block of available memory
+is required to save [09000003][0100000E]. 
+Either move data to an SD Card or delete data
+on the Data Management screen.","Wii sistem belleğinde
+yeterli boş alan yok. [09000004][0100000E] blok boş alan
+[09000003][0100000E] kaydı için gerekiyor.
+Verileri SD karta taşı veya Veri Yönetimi
+ekranından veri sil."
+57,/FNTPECEUK.P;1,40,"Could not write to/read from Wii System Memory.
+For details, please read the Wii Operations Manual.","Wii sistem belleğine yazılamadı/okunamadı.
+Ayrıntılar için Wii kullanım kılavuzuna bak."
+58,/FNTPECEUK.P;1,53,"An error has occurred.
+
+Press the EJECT Button, remove the Game Disc,
+and turn the power off.
+Please read the Wii Operations Manual for more
+information.","Bir hata oluştu.
+
+EJECT düğmesine bas, oyun diskini çıkar
+ve cihazı kapat.
+Daha fazla bilgi için Wii kullanım
+kılavuzuna bak."
+59,/FNTPECEUK.P;1,76,"Game Data [09000001][0100000E] selected. 
+Do you want to play with this data?","[09000001][0100000E] oyun verisi seçildi.
+Bu veriyle oynamak ister misin?"
+60,/FNT_ME.P;1,0,"I am Dr. Eggman, the most brilliant mastermind
+in the world!
+I aspire for nothing short of world domination!
+Many times I have come close--oh so close!
+But always, at the very last minute, my
+beautiful plans are foiled by that pest, Sonic!
+Hoh ho ho ho! But no longer!
+Behold, my newest creation!
+I call it the ""Sonic Simulator""! With this, I can
+analyze the abilities of Sonic and his friends,
+and find their weak points once and for all!","Ben Dr. Eggman, dünyanın en parlak
+zekâsıyım!
+Tek hedefim dünyayı ele geçirmek!
+Kaç kere bu hedefe çok yaklaştım!
+Ama hep son anda o haşere Sonic
+muhteşem planlarımı bozuyor!
+Ho ho ho ho! Artık yeter!
+İşte en yeni icadım!
+""Sonic Simülatörü"" adını verdim! Bununla
+Sonic ve dostlarının yeteneklerini inceleyip
+zayıf noktalarını kesin olarak bulacağım!"
+61,/FNT_ME.P;1,1,Mission 01-1,Görev 01-1
+62,/FNT_ME.P;1,2,Mission 01-2,Görev 01-2
+63,/FNT_ME.P;1,3,Mission 01-3,Görev 01-3
+64,/FNT_ME.P;1,4,Mission 01-4,Görev 01-4
+65,/FNT_ME.P;1,5,Mission 01-5,Görev 01-5
+66,/FNT_ME.P;1,6,Mission 01-6,Görev 01-6
+67,/FNT_ME.P;1,7,Mission 01-7,Görev 01-7
+68,/FNT_ME.P;1,8,Mission 02-1,Görev 02-1
+69,/FNT_ME.P;1,9,Mission 02-2,Görev 02-2
+70,/FNT_ME.P;1,10,Mission 02-3,Görev 02-3
+71,/FNT_ME.P;1,11,Mission 02-4,Görev 02-4
+72,/FNT_ME.P;1,12,Mission 02-5,Görev 02-5
+73,/FNT_ME.P;1,13,Mission 02-6,Görev 02-6
+74,/FNT_ME.P;1,14,Mission 02-7,Görev 02-7
+75,/FNT_ME.P;1,15,Mission 03-1,Görev 03-1
+76,/FNT_ME.P;1,16,Mission 03-2,Görev 03-2
+77,/FNT_ME.P;1,17,Mission 03-3,Görev 03-3
+78,/FNT_ME.P;1,18,Mission 03-4,Görev 03-4
+79,/FNT_ME.P;1,19,Mission 03-5,Görev 03-5
+80,/FNT_ME.P;1,20,Mission 03-6,Görev 03-6
+81,/FNT_ME.P;1,21,Mission 03-7,Görev 03-7
+82,/FNT_ME.P;1,22,Mission 04-1,Görev 04-1
+83,/FNT_ME.P;1,23,Mission 04-2,Görev 04-2
+84,/FNT_ME.P;1,24,Mission 04-3,Görev 04-3
+85,/FNT_ME.P;1,25,Mission 04-4,Görev 04-4
+86,/FNT_ME.P;1,26,Mission 04-5,Görev 04-5
+87,/FNT_ME.P;1,27,Mission 04-6,Görev 04-6
+88,/FNT_ME.P;1,28,Mission 04-7,Görev 04-7
+89,/FNT_ME.P;1,29,Mission 05-1,Görev 05-1
+90,/FNT_ME.P;1,30,Mission 05-2,Görev 05-2
+91,/FNT_ME.P;1,31,Mission 05-3,Görev 05-3
+92,/FNT_ME.P;1,32,Mission 05-4,Görev 05-4
+93,/FNT_ME.P;1,33,Mission 05-5,Görev 05-5
+94,/FNT_ME.P;1,34,Mission 05-6,Görev 05-6
+95,/FNT_ME.P;1,35,Mission 05-7,Görev 05-7
+96,/FNT_ME.P;1,36,Mission 06-1,Görev 06-1
+97,/FNT_ME.P;1,37,Mission 06-2,Görev 06-2
+98,/FNT_ME.P;1,38,Mission 06-3,Görev 06-3
+99,/FNT_ME.P;1,39,Mission 06-4,Görev 06-4
+100,/FNT_ME.P;1,40,Mission 06-5,Görev 06-5
+101,/FNT_ME.P;1,41,Mission 06-6,Görev 06-6
+102,/FNT_ME.P;1,42,Mission 06-7,Görev 06-7
+103,/FNT_ME.P;1,43,Mission 07-1,Görev 07-1
+104,/FNT_ME.P;1,44,Mission 07-2,Görev 07-2
+105,/FNT_ME.P;1,45,Mission 07-3,Görev 07-3
+106,/FNT_ME.P;1,46,Mission 07-4,Görev 07-4
+107,/FNT_ME.P;1,47,Mission 07-5,Görev 07-5
+108,/FNT_ME.P;1,48,Mission 07-6,Görev 07-6
+109,/FNT_ME.P;1,49,Mission 07-7,Görev 07-7
+110,/FNT_ME.P;1,50,Mission 08-1,Görev 08-1
+111,/FNT_ME.P;1,51,Mission 08-2,Görev 08-2
+112,/FNT_ME.P;1,52,Mission 08-3,Görev 08-3
+113,/FNT_ME.P;1,53,Mission 08-4,Görev 08-4
+114,/FNT_ME.P;1,54,Mission 08-5,Görev 08-5
+115,/FNT_ME.P;1,55,Mission 08-6,Görev 08-6
+116,/FNT_ME.P;1,56,Mission 08-7,Görev 08-7
+117,/FNT_ME.P;1,57,Mission 09-1,Görev 09-1
+118,/FNT_ME.P;1,58,Mission 09-2,Görev 09-2
+119,/FNT_ME.P;1,59,Mission 09-3,Görev 09-3
+120,/FNT_ME.P;1,60,Mission 09-4,Görev 09-4
+121,/FNT_ME.P;1,61,Mission 09-5,Görev 09-5
+122,/FNT_ME.P;1,62,Mission 09-6,Görev 09-6
+123,/FNT_ME.P;1,63,Mission 09-7,Görev 09-7
+124,/FNT_ME.P;1,64,Mission 10-1,Görev 10-1
+125,/FNT_ME.P;1,65,Mission 10-2,Görev 10-2
+126,/FNT_ME.P;1,66,Mission 10-3,Görev 10-3
+127,/FNT_ME.P;1,67,Mission 10-4,Görev 10-4
+128,/FNT_ME.P;1,68,Mission 10-5,Görev 10-5
+129,/FNT_ME.P;1,69,Mission 10-6,Görev 10-6
+130,/FNT_ME.P;1,70,Mission 10-7,Görev 10-7
+131,/FNT_ME.P;1,71,Mission 11-1,Görev 11-1
+132,/FNT_ME.P;1,72,Mission 11-2,Görev 11-2
+133,/FNT_ME.P;1,73,Mission 11-3,Görev 11-3
+134,/FNT_ME.P;1,74,Mission 11-4,Görev 11-4
+135,/FNT_ME.P;1,75,Mission 11-5,Görev 11-5
+136,/FNT_ME.P;1,76,Mission 11-6,Görev 11-6
+137,/FNT_ME.P;1,77,Mission 11-7,Görev 11-7
+138,/FNT_ME.P;1,78,Mission 12-1,Görev 12-1
+139,/FNT_ME.P;1,79,Mission 12-2,Görev 12-2
+140,/FNT_ME.P;1,80,Mission 12-3,Görev 12-3
+141,/FNT_ME.P;1,81,Mission 12-4,Görev 12-4
+142,/FNT_ME.P;1,82,Mission 12-5,Görev 12-5
+143,/FNT_ME.P;1,83,Mission 12-6,Görev 12-6
+144,/FNT_ME.P;1,84,Mission 12-7,Görev 12-7
+145,/FNT_ME.P;1,85,Mission 13-1,Görev 13-1
+146,/FNT_ME.P;1,86,Mission 13-2,Görev 13-2
+147,/FNT_ME.P;1,87,Mission 13-3,Görev 13-3
+148,/FNT_ME.P;1,88,Mission 13-4,Görev 13-4
+149,/FNT_ME.P;1,89,Mission 13-5,Görev 13-5
+150,/FNT_ME.P;1,90,Mission 13-6,Görev 13-6
+151,/FNT_ME.P;1,91,Mission 13-7,Görev 13-7
+152,/FNT_ME.P;1,92,Mission 14-1,Görev 14-1
+153,/FNT_ME.P;1,93,Mission 14-2,Görev 14-2
+154,/FNT_ME.P;1,94,Mission 14-3,Görev 14-3
+155,/FNT_ME.P;1,95,Mission 14-4,Görev 14-4
+156,/FNT_ME.P;1,96,Mission 14-5,Görev 14-5
+157,/FNT_ME.P;1,97,Mission 14-6,Görev 14-6
+158,/FNT_ME.P;1,98,Mission 14-7,Görev 14-7
+159,/FNT_ME.P;1,99,Mission 15-1,Görev 15-1
+160,/FNT_ME.P;1,100,Mission 15-2,Görev 15-2
+161,/FNT_ME.P;1,101,Mission 15-3,Görev 15-3
+162,/FNT_ME.P;1,102,Mission 15-4,Görev 15-4
+163,/FNT_ME.P;1,103,Mission 15-5,Görev 15-5
+164,/FNT_ME.P;1,104,Mission 15-6,Görev 15-6
+165,/FNT_ME.P;1,105,Mission 15-7,Görev 15-7
+166,/FNT_ME.P;1,106,Mission 16-1,Görev 16-1
+167,/FNT_ME.P;1,107,Mission 16-2,Görev 16-2
+168,/FNT_ME.P;1,108,Mission 16-3,Görev 16-3
+169,/FNT_ME.P;1,109,Mission 16-4,Görev 16-4
+170,/FNT_ME.P;1,110,Mission 16-5,Görev 16-5
+171,/FNT_ME.P;1,111,Mission 16-6,Görev 16-6
+172,/FNT_ME.P;1,112,Mission 16-7,Görev 16-7
+173,/FNT_ME.P;1,113,"Find the fastest route to the goal to reach
+it in under [09000001][0100000F] min [09000002][0100000F] sec!","Hedefe giden en hızlı yolu bul ve
+[09000001][0100000F] dk [09000002][0100000F] sn dolmadan ulaş!"
+174,/FNT_ME.P;1,114,Reach the goal with at least [09000003][0100000F] Rings!,En az [09000003][0100000F] Halka ile hedefe ulaş!
+175,/FNT_ME.P;1,115,"Score at least [09000004][0100000F] points by performing
+stunning tricks!","En az [09000004][0100000F] puan kazanmak için
+müthiş hareketler yap!"
+176,/FNT_ME.P;1,116,"Perform at least [09000005][0100000F] grinds before reaching
+the goal!","En az [09000005][0100000F] kez rayda kay ve
+hedefe ulaş!"
+177,/FNT_ME.P;1,117,"Earn [09000006][0100000F] points performing meteor bursts
+before reaching the goal!","Meteor Patlaması yaparak [09000006][0100000F] puan kazan
+ve hedefe ulaş!"
+178,/FNT_ME.P;1,118,Take on [09000007][0100000F] robots and outrace them all!,[09000007][0100000F] robotla yarış ve hepsini geç!
+179,/FNT_ME.P;1,119,"Use gravity control to break at least
+[09000008][0100000F] targets!","Yerçekimi kontrolüyle en az
+[09000008][0100000F] hedefi parçala!"
+180,/FNT_ME.P;1,120,"Find the fastest route to the goal to reach
+it in under [09000009][0100000F] min [0900000A][0100000F] sec!","Hedefe giden en hızlı yolu bul ve
+[09000009][0100000F] dk [0900000A][0100000F] sn dolmadan ulaş!"
+181,/FNT_ME.P;1,121,Reach the goal with at least [0900000B][0100000F] Rings!,En az [0900000B][0100000F] Halka ile hedefe ulaş!
+182,/FNT_ME.P;1,122,"Score at least [0900000C][0100000F] points by performing
+really slick tricks!","En az [0900000C][0100000F] puan kazanmak için
+çok şık hareketler yap!"
+183,/FNT_ME.P;1,123,"Perform at least [0900000D][0100000F] air rides before
+reaching the goal!","En az [0900000D][0100000F] hava sürüşü yap ve
+hedefe ulaş!"
+184,/FNT_ME.P;1,124,"Earn [0900000E][0100000F] points performing meteor bursts
+before reaching the goal!","Meteor Patlaması yaparak [0900000E][0100000F] puan kazan
+ve hedefe ulaş!"
+185,/FNT_ME.P;1,125,"Use gravity action to break at least
+[0900000F][0100000F] planters!","Yerçekimi hareketiyle en az
+[0900000F][0100000F] saksıyı parçala!"
+186,/FNT_ME.P;1,126,"Reach the goal with at least [09000010][0100000F] gravity
+points remaining!","En az [09000010][0100000F] yerçekimi
+puanı kalmışken hedefe ulaş!"
+187,/FNT_ME.P;1,127,"Find the fastest route to the goal to reach
+it in under [09000011][0100000F] min [09000012][0100000F] sec!","Hedefe giden en hızlı yolu bul ve
+[09000011][0100000F] dk [09000012][0100000F] sn dolmadan ulaş!"
+188,/FNT_ME.P;1,128,Reach the goal with at least [09000013][0100000F] Rings!,En az [09000013][0100000F] Halka ile hedefe ulaş!
+189,/FNT_ME.P;1,129,"Score at least [09000014][0100000F] points by performing
+stunning tricks!","En az [09000014][0100000F] puan kazanmak için
+müthiş hareketler yap!"
+190,/FNT_ME.P;1,130,"Perform at least [09000015][0100000F] air rides before
+reaching the goal!","En az [09000015][0100000F] hava sürüşü yap ve
+hedefe ulaş!"
+191,/FNT_ME.P;1,131,"Earn [09000016][0100000F] points performing gravity dives
+as you do one lap around the course!","Yerçekimi dalışı yaparak [09000016][0100000F] puan kazan
+ve parkurda bir tur tamamla!"
+192,/FNT_ME.P;1,132,"Catch up to the fleeing robot and destroy it
+in [09000017][0100000F] min [09000018][0100000F] sec or less!","Kaçan robotu yakala ve
+[09000017][0100000F] dk [09000018][0100000F] sn içinde yok et!"
+193,/FNT_ME.P;1,133,"Use gravity dives to destroy at least
+[09000019][0100000F] of the targets set up on the course!","Yerçekimi dalışlarıyla parkurdaki
+en az [09000019][0100000F] hedefi yok et!"
+194,/FNT_ME.P;1,134,"Find the fastest route to the goal and
+reach it within [0900001A][0100000F] min [0900001B][0100000F] sec!","Hedefe en hızlı yolu bul ve
+[0900001A][0100000F] dk [0900001B][0100000F] sn içinde ulaş!"
+195,/FNT_ME.P;1,135,"Reach the goal with at least
+[0900001C][0100000F] Rings!","Hedefe en az
+[0900001C][0100000F] Halka ile ulaş!"
+196,/FNT_ME.P;1,136,"Score at least [0900001D][0100000F] points by
+performing really slick tricks!","En az [0900001D][0100000F] puan kazanmak için
+çok şık hareketler yap!"
+197,/FNT_ME.P;1,137,"Perform at least [0900001E][0100000F] grinds
+before reaching the goal!","En az [0900001E][0100000F] kez rayda kay
+ve hedefe ulaş!"
+198,/FNT_ME.P;1,138,"Earn [0900001F][0100000F] points performing meteor bursts
+before reaching the goal!","Meteor Patlaması yaparak [0900001F][0100000F] puan kazan
+ve hedefe ulaş!"
+199,/FNT_ME.P;1,139,"Take on Sonic and the gang and
+outrace all [09000020][0100000F] of them!","Sonic ve arkadaşlarıyla yarış
+ve [09000020][0100000F] rakibin hepsini geç!"
+200,/FNT_ME.P;1,140,"Collect time items and reach the goal
+before time runs out!","Zaman nesnelerini topla ve
+süre dolmadan hedefe ulaş!"
+201,/FNT_ME.P;1,141,"Find the fastest route to the goal and
+reach it within [09000022][0100000F] min [09000023][0100000F] sec!","Hedefe en hızlı yolu bul ve
+[09000022][0100000F] dk [09000023][0100000F] sn içinde ulaş!"
+202,/FNT_ME.P;1,142,"Reach the goal with at least
+[09000024][0100000F] Rings!","Hedefe en az
+[09000024][0100000F] Halka ile ulaş!"
+203,/FNT_ME.P;1,143,"Score at least [09000025][0100000F] points by performing
+stunning tricks!","En az [09000025][0100000F] puan kazanmak için
+müthiş hareketler yap!"
+204,/FNT_ME.P;1,144,"Break at least [09000026][0100000F] pots before reaching the
+goal!","En az [09000026][0100000F] çömleği kır ve
+hedefe ulaş!"
+205,/FNT_ME.P;1,145,"Earn [09000027][0100000F] points performing meteor bursts
+before reaching the goal!","Meteor Patlaması yaparak [09000027][0100000F] puan kazan
+ve hedefe ulaş!"
+206,/FNT_ME.P;1,146,"Use gravity dives to destroy at least
+[09000028][0100000F] of the targets set up on the course!","Yerçekimi dalışlarıyla parkurdaki
+en az [09000028][0100000F] hedefi yok et!"
+207,/FNT_ME.P;1,147,"Reach the goal with at least
+[09000029][0100000F] gravity points remaining!","Hedefe en az
+[09000029][0100000F] yerçekimi puanı kalmışken ulaş!"
+208,/FNT_ME.P;1,148,"Perform air rides to reach the
+goal in under [0900002A][0100000F] min [0900002B][0100000F] sec!","Hava sürüşüyle hedefe
+[0900002A][0100000F] dk [0900002B][0100000F] sn dolmadan ulaş!"
+209,/FNT_ME.P;1,149,"Reach the goal with at least
+[0900002C][0100000F] Rings!","Hedefe en az
+[0900002C][0100000F] Halka ile ulaş!"
+210,/FNT_ME.P;1,150,"Score at least [0900002D][0100000F] points by
+performing really slick tricks!","En az [0900002D][0100000F] puan kazanmak için
+çok şık hareketler yap!"
+211,/FNT_ME.P;1,151,"Perform at least [0900002E][0100000F] grinds
+before reaching the goal!","En az [0900002E][0100000F] kez rayda kay
+ve hedefe ulaş!"
+212,/FNT_ME.P;1,152,"Earn [0900002F][0100000F] points performing gravity dives
+as you do one lap around the course!","Yerçekimi dalışı yaparak [0900002F][0100000F] puan kazan
+ve parkurda bir tur tamamla!"
+213,/FNT_ME.P;1,153,"Land attacks on the robots to reach the goal
+in under [09000030][0100000F] min [09000031][0100000F] sec!","Robotlara saldır ve hedefe
+[09000030][0100000F] dk [09000031][0100000F] sn dolmadan ulaş!"
+214,/FNT_ME.P;1,154,"Collect time items and reach the Goal
+before time runs out!","Zaman nesnelerini topla ve
+süre dolmadan hedefe ulaş!"
+215,/FNT_ME.P;1,155,"Uncover the course's hidden switches to reach
+the goal in under [09000034][0100000F] sec!","Parkurdaki gizli düğmeleri bul ve
+[09000034][0100000F] sn dolmadan hedefe ulaş!"
+216,/FNT_ME.P;1,156,"Reach the goal with at least
+[09000035][0100000F] Rings!","Hedefe en az
+[09000035][0100000F] Halka ile ulaş!"
+217,/FNT_ME.P;1,157,"Find the hidden kickers and score at least
+[09000036][0100000F] points!","Gizli rampaları bul ve en az
+[09000036][0100000F] puan kazan!"
+218,/FNT_ME.P;1,158,"Destroy at least [09000037][0100000F] Babylon Statues
+and reach the goal!","En az [09000037][0100000F] Babil Heykeli yok et
+ve hedefe ulaş!"
+219,/FNT_ME.P;1,159,"Hit with at least [09000038][0100000F] meteor
+bursts before reaching the goal!","En az [09000038][0100000F] Meteor
+Patlamasıyla isabet ettir ve hedefe ulaş!"
+220,/FNT_ME.P;1,160,"Reach the goal with at least
+[09000039][0100000F] gravity points remaining!","Hedefe en az
+[09000039][0100000F] yerçekimi puanı kalmışken ulaş!"
+221,/FNT_ME.P;1,161,"Take on the Babylon Rogues and come in at
+least 3rd place!","Babil Haydutlarıyla yarış ve
+en az 3. ol!"
+222,/FNT_ME.P;1,162,"Find the shortest route and
+reach the goal within [0900003A][0100000F] minute!","En kısa yolu bul ve
+[0900003A][0100000F] dakika içinde hedefe ulaş!"
+223,/FNT_ME.P;1,163,"Reach the goal with at least
+[0900003C][0100000F] Rings!","Hedefe en az
+[0900003C][0100000F] Halka ile ulaş!"
+224,/FNT_ME.P;1,164,"Score at least [0900003D][0100000F] points by
+performing cool tricks!","En az [0900003D][0100000F] puan kazanmak için
+havalı hareketler yap!"
+225,/FNT_ME.P;1,165,"Perform at least [0900003E][0100000F] grinds
+before reaching the goal!","En az [0900003E][0100000F] kez rayda kay
+ve hedefe ulaş!"
+226,/FNT_ME.P;1,166,"Earn [0900003F][0100000F] points performing gravity dives
+as you do one lap around the course!","Yerçekimi dalışı yaparak [0900003F][0100000F] puan kazan
+ve parkurda bir tur tamamla!"
+227,/FNT_ME.P;1,167,"Chase the runaway car and destroy it
+within [09000041][0100000F] seconds!","Kaçan arabayı kovala ve
+[09000041][0100000F] saniye içinde yok et!"
+228,/FNT_ME.P;1,168,"Use gravity action to smash at
+least [09000042][0100000F] cars!","Yerçekimi hareketiyle en az
+[09000042][0100000F] arabayı parçala!"
+229,/FNT_ME.P;1,169,"Find the fastest route and reach the goal in
+under [09000043][0100000F] min [09000044][0100000F] sec!","En hızlı yolu bul ve hedefe
+[09000043][0100000F] dk [09000044][0100000F] sn dolmadan ulaş!"
+230,/FNT_ME.P;1,170,Reach the goal with at least [09000045][0100000F] Rings!,En az [09000045][0100000F] Halka ile hedefe ulaş!
+231,/FNT_ME.P;1,171,"Score at least [09000046][0100000F] points by
+performing really slick tricks!","En az [09000046][0100000F] puan kazanmak için
+çok şık hareketler yap!"
+232,/FNT_ME.P;1,172,"Perform at least [09000047][0100000F] air rides
+before reaching the goal!","En az [09000047][0100000F] hava sürüşü yap
+ve hedefe ulaş!"
+233,/FNT_ME.P;1,173,"Earn [09000048][0100000F] points performing meteor bursts
+before reaching the goal!","Meteor Patlaması yaparak [09000048][0100000F] puan kazan
+ve hedefe ulaş!"
+234,/FNT_ME.P;1,174,"Catch up to the fleeing robot and destroy it
+in [09000049][0100000F] min [0900004A][0100000F] sec or less!","Kaçan robotu yakala ve
+[09000049][0100000F] dk [0900004A][0100000F] sn içinde yok et!"
+235,/FNT_ME.P;1,175,"Use gravity action to smash at
+least [0900004B][0100000F] cars!","Yerçekimi hareketiyle en az
+[0900004B][0100000F] arabayı parçala!"
+236,/FNT_ME.P;1,176,"Find the fastest route and reach the goal in
+under [0900004C][0100000F] min [0900004D][0100000F] sec!","En hızlı yolu bul ve hedefe
+[0900004C][0100000F] dk [0900004D][0100000F] sn dolmadan ulaş!"
+237,/FNT_ME.P;1,177,"Reach the goal with at least
+[0900004E][0100000F] Rings!","Hedefe en az
+[0900004E][0100000F] Halka ile ulaş!"
+238,/FNT_ME.P;1,178,"Score at least [0900004F][0100000F] points by
+performing cool tricks!","En az [0900004F][0100000F] puan kazanmak için
+havalı hareketler yap!"
+239,/FNT_ME.P;1,179,"Smash at least [09000050][0100000F] snowballs
+before reaching the goal!","En az [09000050][0100000F] kartopunu parçala
+ve hedefe ulaş!"
+240,/FNT_ME.P;1,180,"Earn [09000051][0100000F] points performing meteor bursts
+before reaching the goal!","Meteor Patlaması yaparak [09000051][0100000F] puan kazan
+ve hedefe ulaş!"
+241,/FNT_ME.P;1,181,"Use gravity control to break at
+least [09000052][0100000F] targets!","Yerçekimi kontrolüyle en az
+[09000052][0100000F] hedefi kır!"
+242,/FNT_ME.P;1,183,"Find the fastest route and reach the goal in
+under [09000054][0100000F] min [09000055][0100000F] sec!","En hızlı yolu bul ve hedefe
+[09000054][0100000F] dk [09000055][0100000F] sn dolmadan ulaş!"
+243,/FNT_ME.P;1,184,"Reach the goal with at least
+[09000056][0100000F] Rings!","Hedefe en az
+[09000056][0100000F] Halka ile ulaş!"
+244,/FNT_ME.P;1,185,"Score at least [09000057][0100000F] points by
+performing really slick tricks!","En az [09000057][0100000F] puan kazanmak için
+çok şık hareketler yap!"
+245,/FNT_ME.P;1,186,"Perform at least [09000058][0100000F] grinds
+before reaching the goal!","En az [09000058][0100000F] kez rayda kay
+ve hedefe ulaş!"
+246,/FNT_ME.P;1,187,"Earn [09000059][0100000F] points performing gravity dives
+as you do one lap around the course!","Yerçekimi dalışı yaparak [09000059][0100000F] puan kazan
+ve parkurda bir tur tamamla!"
+247,/FNT_ME.P;1,188,"Take on [0900005A][0100000F] robots and come in at least 3rd
+place!","[0900005A][0100000F] robotla yarış ve en az 3.
+ol!"
+248,/FNT_ME.P;1,189,"Land attacks on Sonic and his friends to reach
+the goal in under [0900005B][0100000F] min [0900005C][0100000F] sec!","Sonic ve arkadaşlarına saldır, hedefe
+[0900005B][0100000F] dk [0900005C][0100000F] sn dolmadan ulaş!"
+249,/FNT_ME.P;1,190,"Find the fastest route and reach the goal in
+under [0900005D][0100000F] min [0900005E][0100000F] sec!","En hızlı yolu bul ve hedefe
+[0900005D][0100000F] dk [0900005E][0100000F] sn dolmadan ulaş!"
+250,/FNT_ME.P;1,191,"Reach the goal with at least
+[0900005F][0100000F] Rings!","Hedefe en az
+[0900005F][0100000F] Halka ile ulaş!"
+251,/FNT_ME.P;1,192,"Score at least [09000060][0100000F] points by performing
+stunning tricks!","En az [09000060][0100000F] puan kazanmak için
+müthiş hareketler yap!"
+252,/FNT_ME.P;1,193,"Smash at least [09000061][0100000F] canoes
+before reaching the goal!","En az [09000061][0100000F] kanoyu parçala
+ve hedefe ulaş!"
+253,/FNT_ME.P;1,194,"Earn [09000062][0100000F] points performing gravity dives
+as you do one lap around the course!","Yerçekimi dalışı yaparak [09000062][0100000F] puan kazan
+ve parkurda bir tur tamamla!"
+254,/FNT_ME.P;1,196,"Use gravity dives to destroy at least
+[09000064][0100000F] of the targets set up on the course!","Yerçekimi dalışlarıyla parkurdaki
+en az [09000064][0100000F] hedefi yok et!"
+255,/FNT_ME.P;1,197,"Find the fastest route and reach the goal in
+under [09000065][0100000F] min [09000066][0100000F] sec!","En hızlı yolu bul ve hedefe
+[09000065][0100000F] dk [09000066][0100000F] sn dolmadan ulaş!"
+256,/FNT_ME.P;1,198,"Reach the goal with at least
+[09000067][0100000F] Rings!","Hedefe en az
+[09000067][0100000F] Halka ile ulaş!"
+257,/FNT_ME.P;1,199,"Score at least [09000068][0100000F] points by performing
+stunning tricks!","En az [09000068][0100000F] puan kazanmak için
+müthiş hareketler yap!"
+258,/FNT_ME.P;1,200,"Perform at least [09000069][0100000F] grinds
+before reaching the goal!","En az [09000069][0100000F] kez rayda kay
+ve hedefe ulaş!"
+259,/FNT_ME.P;1,201,"Earn [0900006A][0100000F] points performing gravity dives
+as you do one lap around the course!","Yerçekimi dalışı yaparak [0900006A][0100000F] puan kazan
+ve parkurda bir tur tamamla!"
+260,/FNT_ME.P;1,202,"Take on [0900006B][0100000F] robots and come in at least 3rd
+place!","[0900006B][0100000F] robotla yarış ve en az 3.
+ol!"
+261,/FNT_ME.P;1,203,"Use gravity control to break at
+least [0900006C][0100000F] targets!","Yerçekimi kontrolüyle en az
+[0900006C][0100000F] hedefi kır!"
+262,/FNT_ME.P;1,204,"Find the fastest route and reach the goal in
+under [0900006D][0100000F] min [0900006E][0100000F] sec!","En hızlı yolu bul ve hedefe
+[0900006D][0100000F] dk [0900006E][0100000F] sn dolmadan ulaş!"
+263,/FNT_ME.P;1,205,"Reach the goal with at least
+[0900006F][0100000F] Rings!","Hedefe en az
+[0900006F][0100000F] Halka ile ulaş!"
+264,/FNT_ME.P;1,206,"Score at least [09000070][0100000F] points by
+performing cool tricks!","En az [09000070][0100000F] puan kazanmak için
+havalı hareketler yap!"
+265,/FNT_ME.P;1,207,"Perform at least [09000071][0100000F] air rides
+before reaching the goal!","En az [09000071][0100000F] hava sürüşü yap
+ve hedefe ulaş!"
+266,/FNT_ME.P;1,208,"Earn [09000072][0100000F] points performing gravity dives
+as you do one lap around the course!","Yerçekimi dalışı yaparak [09000072][0100000F] puan kazan
+ve parkurda bir tur tamamla!"
+267,/FNT_ME.P;1,209,"Use gravity action to break at
+least [09000073][0100000F] containers!","Yerçekimi hareketiyle en az
+[09000073][0100000F] konteyneri kır!"
+268,/FNT_ME.P;1,210,"Land attacks on the robots to reach the goal
+in under [09000074][0100000F] min [09000075][0100000F] sec!","Robotlara saldır ve hedefe
+[09000074][0100000F] dk [09000075][0100000F] sn dolmadan ulaş!"
+269,/FNT_ME.P;1,211,"Defeat the Master Core: ABIS and reach the
+goal in under [09000076][0100000F] min [09000077][0100000F] sec!","Master Core: ABIS’i yen ve hedefe
+[09000076][0100000F] dk [09000077][0100000F] sn dolmadan ulaş!"
+270,/FNT_ME.P;1,212,"Avoid the Master Core: ABIS's attacks and snag
+at least [09000078][0100000F] Rings!","Master Core: ABIS’in saldırılarından kaçın
+ve en az [09000078][0100000F] Halka topla!"
+271,/FNT_ME.P;1,213,"Score at least [09000079][0100000F] points by
+performing really slick tricks!","En az [09000079][0100000F] puan kazanmak için
+çok şık hareketler yap!"
+272,/FNT_ME.P;1,214,"Return at least [0900007A][0100000F] of the Master Core: ABIS's
+attacks to sender!","Master Core: ABIS’in en az [0900007A][0100000F] saldırısını
+kendisine geri gönder!"
+273,/FNT_ME.P;1,215,"Earn [0900007B][0100000F] points performing meteor bursts
+before reaching the goal!","Meteor Patlaması yaparak [0900007B][0100000F] puan kazan
+ve hedefe ulaş!"
+274,/FNT_ME.P;1,216,"Use gravity dives to defeat the Master
+Core: ABIS in under [0900007C][0100000F] min [0900007D][0100000F] sec!","Yerçekimi dalışlarıyla Master
+Core: ABIS’i [0900007C][0100000F] dk [0900007D][0100000F] sn içinde yen!"
+275,/FNT_ME.P;1,217,"Reach the goal with at least
+[0900007E][0100000F] gravity points remaining!","Hedefe en az
+[0900007E][0100000F] yerçekimi puanı kalmışken ulaş!"
+276,/FNT_ME.P;1,218,"Find the quickest route and reach the goal in
+under [0900007F][0100000F] min [09000080][0100000F] sec!","En hızlı yolu bul ve hedefe
+[0900007F][0100000F] dk [09000080][0100000F] sn dolmadan ulaş!"
+277,/FNT_ME.P;1,219,"Reach the goal with at least
+[09000081][0100000F] Rings!","Hedefe en az
+[09000081][0100000F] Halka ile ulaş!"
+278,/FNT_ME.P;1,220,"Score at least [09000082][0100000F] points by
+performing cool tricks!","En az [09000082][0100000F] puan kazanmak için
+havalı hareketler yap!"
+279,/FNT_ME.P;1,221,"Perform at least [09000083][0100000F] air rides
+before reaching the goal!","En az [09000083][0100000F] hava sürüşü yap
+ve hedefe ulaş!"
+280,/FNT_ME.P;1,222,"Earn [09000084][0100000F] points performing gravity dives
+as you do one lap around the course!","Yerçekimi dalışı yaparak [09000084][0100000F] puan kazan
+ve parkurda bir tur tamamla!"
+281,/FNT_ME.P;1,224,"Land attacks on Eggman and his crew and reach
+the goal in under [09000086][0100000F] min [09000087][0100000F] sec!","Eggman ve ekibine saldırıp hedefe
+[09000086][0100000F] dk [09000087][0100000F] sn dolmadan ulaş!"
+282,/FNT_ME.P;1,225,"Time to see just how fast Sonic 
+really is!","Sonic'in gerçekten ne kadar
+hızlı olduğunu görme vakti!"
+283,/FNT_ME.P;1,226,"How many Rings can you get, 
+Sonic? Let's see, shall we?","Kaç halka toplayabilirsin,
+Sonic? Hadi görelim!"
+284,/FNT_ME.P;1,227,"Has Tails made any progress as 
+a mechanic? Let's see his gear 
+put to the test!","Tails teknisyen
+olarak ilerlemiş mi?
+Ekipmanını sınayalım!"
+285,/FNT_ME.P;1,228,"Let's see what you're made of, 
+Sonic. Can you grind your way 
+through THIS railway?","Neler yapabildiğini görelim,
+Sonic. BU ray hattını
+kayarak aşabilecek misin?"
+286,/FNT_ME.P;1,229,"What are these ""meteor bursts"" 
+capable of? Ho ho! I'll use Sonic 
+to test their limits.","Bu ""meteor patlamaları"" ne
+yapabilir? Ho ho! Sınırlarını
+Sonic'le deneyeceğim."
+287,/FNT_ME.P;1,230,"I have upgraded my robots! 
+Time to pit them against 
+Knuckles for a real test.","Robotlarımı geliştirdim!
+Gerçek bir sınav için onları
+Knuckles'ın karşısına çıkaracağım."
+288,/FNT_ME.P;1,231,"My targets are all in position.
+Let's see how many of them 
+Amy can break.","Hedeflerim yerli
+yerinde. Amy kaç tanesini
+kırabilecek, görelim."
+289,/FNT_ME.P;1,232,"I have yet to ascertain Tails' 
+abilities. Now's my chance to 
+measure them firsthand!","Tails'in yeteneklerini
+henüz tam ölçemedim.
+Şimdi bizzat ölçme vakti!"
+290,/FNT_ME.P;1,233,"You won't enjoy grabbing Rings 
+in a course this twisted... 
+but I'll enjoy watching you try!","Bu dolambaçlı parkurda halka
+toplamak hoşuna gitmeyecek... Ama
+seni izlemek benim hoşuma gidecek!"
+291,/FNT_ME.P;1,234,"Now, to study Knuckles' tricks 
+and use them to develop the 
+ultimate robot!","Şimdi Knuckles'ın hareketlerini
+inceleyip mükemmel
+robotu geliştireceğim!"
+292,/FNT_ME.P;1,235,"How your gear flies may be a 
+secret... but only until I lay its 
+inner workings bare!","Ekipmanının nasıl uçtuğu
+sır olabilir... İçini
+açıp inceleyene dek!"
+293,/FNT_ME.P;1,236,"So, meteor bursts make one 
+faster... But how much faster?
+I must find out!","Demek meteor patlamaları
+hızlandırıyor... Ama
+ne kadar? Öğrenmeliyim!"
+294,/FNT_ME.P;1,237,"I must witness the destructive 
+power of gravity! Perhaps I will 
+refer to Tails' techniques!","Yerçekiminin yıkıcı gücünü
+görmeliyim! Belki Tails'in
+tekniklerinden yararlanırım!"
+295,/FNT_ME.P;1,238,"How does one save up
+gravity points?
+I'll use Tails to investigate.","Yerçekimi puanları nasıl
+biriktirilir? Tails
+sayesinde araştıracağım."
+296,/FNT_ME.P;1,239,"Let's see if Knuckles has the
+hang of riding that gear!","Knuckles ekipmanına
+alışmış mı, görelim!"
+297,/FNT_ME.P;1,240,"I'd like to see you snag Rings
+this ingeniously placed!","Böylesine ustaca yerleştirdiğim halkaları
+toplayabildiğini görmek isterim!"
+298,/FNT_ME.P;1,241,"Watch me steal Sonic's
+ultimate trick!","Sonic'in en iyi numarasını
+nasıl çaldığımı izle!"
+299,/FNT_ME.P;1,242,"Has Tails really mastered handling 
+flying gear? Well, I'll just have to 
+observe his technique!","Tails uçan ekipmana
+gerçekten hâkim mi?
+Tekniğini gözlemlemem gerek!"
+300,/FNT_ME.P;1,243,"Gravity dives could be the key
+to foiling Sonic! Amy's dives will
+teach me what I need to know.","Yerçekimi dalışları Sonic'i alt
+etmenin anahtarı olabilir! Amy'nin
+dalışları bana yol gösterecek."
+301,/FNT_ME.P;1,244,"I will measure Knuckles' power!
+Let's see if he can destroy 
+my robot...","Knuckles'ın gücünü
+ölçeceğim! Robotumu
+yok edebilecek mi..."
+302,/FNT_ME.P;1,245,"I must investigate the destructive 
+power of gravity dives. 
+This should be a blast!","Yerçekimi dalışlarının
+yıkıcı gücünü araştırmalıyım.
+Çok eğlenceli olacak!"
+303,/FNT_ME.P;1,246,"Let's just see if Sonic can
+maintain that speed of his
+over a surface of water!","Sonic suyun üzerinde
+de hızını koruyabilecek
+mi, görelim!"
+304,/FNT_ME.P;1,247,"I've scattered Rings all over 
+the course. I can't wait to see 
+how Tails does!","Parkurun her yanına halkalar
+serptim. Tails'i izlemek
+için sabırsızlanıyorum!"
+305,/FNT_ME.P;1,248,"I must examine Knuckles' tricks
+carefully for shortcomings of
+any kind!","Knuckles'ın hareketlerindeki
+eksikleri dikkatlice
+incelemeliyim!"
+306,/FNT_ME.P;1,249,"Amy must have grinding skills 
+unique to her! And it falls upon 
+me to investigate...","Amy'nin kendine has rayda kayma
+teknikleri olmalı! Bunları
+araştırmak bana düşer..."
+307,/FNT_ME.P;1,250,"You claim to be all about power, 
+Knuckles. But how well can you 
+use meteor bursts?","Kendini güçlü sanıyorsun,
+Knuckles. Peki meteor patlamalarını
+ne kadar iyi kullanıyorsun?"
+308,/FNT_ME.P;1,251,"So, Amy is racing with the
+others... Now I can observe 
+firsthand what she's made of!","Demek Amy de diğerleriyle
+yarışıyor... Şimdi neler yapabildiğini
+kendi gözlerimle göreceğim!"
+309,/FNT_ME.P;1,252,"How far can Tails make it within 
+my time limit? 
+This'll be a true test of his skill!","Tails verdiğim sürede
+ne kadar ilerleyebilir?
+Gerçek bir yetenek sınavı!"
+310,/FNT_ME.P;1,253,"Up and down, down and up! 
+Can Sonic really handle my 
+confounding new course?","Bir yukarı, bir aşağı! Sonic
+bu şaşırtıcı yeni parkurumun
+üstesinden gelebilecek mi?"
+311,/FNT_ME.P;1,254,"I have hidden Rings in the ruins.
+Hee hee! I can't wait to see 
+how many you find!","Harabelere halkalar sakladım.
+Hihi! Kaç tanesini bulacağını
+görmek için sabırsızlanıyorum!"
+312,/FNT_ME.P;1,255,"This deep ravine may as well be 
+bottomless! A test of courage 
+as well as of skill.","Bu derin uçurum sanki
+dipsiz! Becerinin yanı
+sıra cesareti de sınayacak."
+313,/FNT_ME.P;1,256,"Now, let me investigate just how 
+much of his so-called skill isn't 
+just bragging.","Şimdi bakalım sözde
+yeteneğinin ne kadarı
+boş övünmeden ibaret!"
+314,/FNT_ME.P;1,257,"Meteor bursts let you hit top 
+speed instantly! 
+But mastering it can't be easy.","Meteor patlamaları anında
+son hıza çıkarıyor! Ama
+ustalaşmak kolay olmasa gerek."
+315,/FNT_ME.P;1,258,"These targets I've constructed 
+will let me see the destructive 
+power of gravity dive!","Yaptığım hedeflerle
+yerçekimi dalışının
+yıkıcı gücünü göreceğim!"
+316,/FNT_ME.P;1,259,"I don't expect much potential 
+from Amy, but I may as well get 
+the data for reference.","Amy'den pek bir şey beklemiyorum
+ama karşılaştırma için
+verilerini alayım bari."
+317,/FNT_ME.P;1,260,"I wonder if Tails can get
+through my own special
+MeteorTech-brand course!","Tails özel MeteorTech
+parkurumun sonuna kadar
+gidebilecek mi acaba?"
+318,/FNT_ME.P;1,261,"I've made this course myself, 
+extra-nasty! You won't get 
+through it that easily.","Bu parkuru bizzat hazırladım,
+hem de epey zorlu!
+Öyle kolay geçemezsin."
+319,/FNT_ME.P;1,262,"I've got to investigate the 
+phenomenal tricks that 
+Knuckles' power is capable of!","Knuckles'ın gücüyle
+yapabildiği olağanüstü
+hareketleri araştırmalıyım!"
+320,/FNT_ME.P;1,263,"Now to see how many sections 
+of my special railway you can 
+grind upon.","Bakalım özel ray
+hattımın kaç bölümünde
+kayabileceksin?"
+321,/FNT_ME.P;1,264,"Only true skill with gravity dive 
+can keep your whole world from 
+going topsy-turvy!","Dünyan altüst olmasın
+istiyorsan yerçekimi dalışında
+gerçekten usta olmalısın!"
+322,/FNT_ME.P;1,265,"Time to send my specially-retuned 
+robots after that pest Amy.","Özel ayarladığım robotları şu baş
+belası Amy'nin üzerine salma vakti!"
+323,/FNT_ME.P;1,266,"Time is ticking away, my little 
+friend! Think you can stand the 
+pressure?","Zaman akıp gidiyor,
+küçük dostum! Baskıya
+dayanabilir misin?"
+324,/FNT_ME.P;1,267,"I've linked the mechanism to a 
+switch. I wonder if Knuckles will 
+notice...","Mekanizmayı bir düğmeye
+bağladım. Knuckles
+fark edecek mi acaba..."
+325,/FNT_ME.P;1,268,"There's more to this course than 
+meets the eye. Rushing ahead 
+won't get you anywhere.","Bu parkur göründüğünden
+daha karmaşık. Acele
+ederek bir yere varamazsın."
+326,/FNT_ME.P;1,269,"I've linked the mechanism to a 
+switch. How many tricks can 
+Amy pull off?","Mekanizmayı bir düğmeye
+bağladım. Amy kaç
+hareket yapabilecek?"
+327,/FNT_ME.P;1,270,"There must be a secret to 
+Knuckles' power. If I analyze it, 
+that secret will be mine!","Knuckles'ın gücünün bir
+sırrı olmalı. İncelersem
+o sır benim olacak!"
+328,/FNT_ME.P;1,271,"By analyzing Amy's technique, 
+I'll be sure to improve my own!","Amy'nin tekniğini inceleyip
+kendiminkini geliştireceğim!"
+329,/FNT_ME.P;1,272,"No matter how fast you may be, 
+Sonic, you'll see that speed is 
+not enough!","Ne kadar hızlı olursan
+ol, Sonic, hızın
+yetmediğini göreceksin!"
+330,/FNT_ME.P;1,273,"Sonic versus the Babylon Rogues!
+Who really IS the fastest?
+Ooh, I don't want to miss this!","Sonic, Babylon Haydutlarına
+karşı! GERÇEKTEN en hızlı
+kim? Oo, bunu kaçırmam!"
+331,/FNT_ME.P;1,274,"Let's see how fast you really
+are, Amy!","Gerçekten ne kadar
+hızlısın, Amy, görelim!"
+332,/FNT_ME.P;1,275,"How many Rings can a wild rider
+like Knuckles grab? I'll be
+watching very closely.","Knuckles gibi çılgın bir
+yarışçı kaç halka toplayabilir?
+Dikkatle izleyeceğim."
+333,/FNT_ME.P;1,276,"I lack sufficient research into
+Sonic's trick techniques. Time
+to complete my data!","Sonic'in numaralarına
+dair araştırmam yetersiz.
+Verilerimi tamamlama vakti!"
+334,/FNT_ME.P;1,277,"I've turned the whole city into 
+an athletic course! 
+Can you find all of the grind rails?","Bütün şehri bir parkura
+dönüştürdüm! Tüm kayma
+raylarını bulabilecek misin?"
+335,/FNT_ME.P;1,278,"I will unlock the secrets of the 
+meteorite! And Sonic is going to 
+help me, hee hee!","Göktaşının sırlarını
+çözeceğim! Sonic de bana
+yardım edecek, hihi!"
+336,/FNT_ME.P;1,279,"I need additional data to make 
+my robots more powerful.
+Knuckles' data should do nicely.","Robotlarımı güçlendirmek
+için ek veriye ihtiyacım var.
+Knuckles'ın verileri işime yarar."
+337,/FNT_ME.P;1,280,"So, that strange meteorite has 
+power of gravity, does it? 
+Let's just see what it can do, then!","Demek o tuhaf göktaşı
+yerçekimi gücüne sahip?
+Bakalım neler yapabiliyor!"
+338,/FNT_ME.P;1,281,"Let's see how fast the leader of 
+the Babylon Rogues really is.","Babylon Haydutlarının lideri
+ne kadar hızlıymış, görelim."
+339,/FNT_ME.P;1,282,"Thanks to the weather, I can 
+see whether Wave's tuning can 
+handle slippery rain conditions!","Yağmur sayesinde Wave'in
+ayarlarının kaygan zemine dayanıp
+dayanmadığını görebilirim!"
+340,/FNT_ME.P;1,283,"You've only got four chances
+to pull off tricks!
+How fancy can you make them?","Hareket yapmak için yalnız
+dört şansın var! Ne kadar
+gösterişli yapabileceksin?"
+341,/FNT_ME.P;1,284,"Flying through the night city
+isn't so simple, is it? 
+Just how good are you, Wave?","Geceleyin şehirde uçmak kolay
+değil, değil mi? Bakalım
+ne kadar iyisin, Wave?"
+342,/FNT_ME.P;1,285,"Show me what you can do with 
+those meteor bursts, Jet!","Meteor patlamalarıyla neler
+yapabildiğini göster, Jet!"
+343,/FNT_ME.P;1,286,"Who will come out on top: 
+My robot, or the mighty
+Storm?","Kim galip gelecek:
+Robotum mu, yoksa
+kudretli Storm mu?"
+344,/FNT_ME.P;1,287,"Put some flash in your smash!
+I want to see some spectacular
+data!","Vuruşlarına biraz
+gösteriş kat! Muhteşem
+veriler istiyorum!"
+345,/FNT_ME.P;1,288,"Storm takes pride in his power.
+What about speed, though? 
+This merits further study!","Storm gücüyle övünüyor.
+Peki ya hızı? Bunu daha
+yakından incelemeliyim!"
+346,/FNT_ME.P;1,289,"It'll take real skill to maneuver on
+these snowy roads.
+How good of a mechanic are you?","Karlı yollarda manevra yapmak
+gerçek beceri ister. Bakalım
+ne kadar iyi bir teknisyensin?"
+347,/FNT_ME.P;1,290,"After examining Jet's gear 
+techniques, his secrets to 
+success will be mine!","Jet'in ekipmanla ilgili
+tekniklerini inceleyince
+başarısının sırrı benim olacak!"
+348,/FNT_ME.P;1,291,"Storm sure is strong, but let's 
+see if he can handle snowy 
+conditions like these.","Storm çok güçlü ama
+bakalım bu karlı koşullarla
+başa çıkabilecek mi?"
+349,/FNT_ME.P;1,292,"Think you've got meteor bursts 
+down pat? Then show me, Jet!","Meteor patlamalarında ustalaştığını
+mı sanıyorsun? Göster öyleyse, Jet!"
+350,/FNT_ME.P;1,293,"Can you still hit targets while 
+slipping and sliding all over 
+the place, Wave, my dear?","Sağa sola kayıp dururken
+hedeflere vurabilecek
+misin, sevgili Wave?"
+351,/FNT_ME.P;1,294,"You won't be able to keep from 
+slipping on THIS course! 
+Think you can keep your cool?","BU parkurda kaymamayı
+başaramazsın! Sakin
+kalabilecek misin?"
+352,/FNT_ME.P;1,295,"Time to study how well Wave's
+gear performs. I can't wait to
+see her push it to the limit!","Wave'in ekipmanının performansını
+inceleme vakti. Sınırlarını zorlayışını
+görmek için sabırsızlanıyorum!"
+353,/FNT_ME.P;1,296,"A bandit like him ought to be 
+good at snatching Rings. Now 
+to reveal his secret techniques!","Onun gibi bir haydut halka
+kapmakta iyi olmalı. Şimdi gizli
+tekniklerini açığa çıkarma vakti!"
+354,/FNT_ME.P;1,297,"You may be the Babylon Rogues'
+strongest, but how well can you
+pull off tricks?","Babylon Haydutlarının en
+güçlüsü olabilirsin ama hareket
+yapmada ne kadar iyisin?"
+355,/FNT_ME.P;1,298,"I will examine Jet's grinding 
+techniques and steal them 
+for myself!","Jet'in rayda kayma
+tekniklerini inceleyip
+kendime alacağım!"
+356,/FNT_ME.P;1,299,"I must study Wave's gravity dives.
+Let's see if she has them down 
+pat or not.","Wave'in yerçekimi
+dalışlarını incelemeliyim.
+Bakalım ustalaşmış mı?"
+357,/FNT_ME.P;1,300,"Now, to pit my newly-designed 
+robots against Storm for their 
+first performance test!","Yeni tasarladığım robotları
+ilk performans sınavında
+Storm'un karşısına çıkaracağım!"
+358,/FNT_ME.P;1,301,"When in attack posture, one's
+power seems to increase. I
+should check to see how much.","Saldırı pozisyonunda güç
+artıyor gibi. Ne kadar
+arttığını ölçmeliyim."
+359,/FNT_ME.P;1,302,"Does Jet's speed stand up
+to Sonic's? I shall get to the
+bottom of this personally!","Jet'in hızı Sonic'inkine
+yetişiyor mu? Bunu
+şahsen araştıracağım!"
+360,/FNT_ME.P;1,303,"Your gathering skills will be put
+to the test! Show me what a
+Babylon Rogue can do!","Toplama becerin sınanacak!
+Bir Babylon Haydudunun
+neler yapabileceğini göster!"
+361,/FNT_ME.P;1,304,"You seem to have some
+competency as a mechanic,
+but how are you at tricks?","Teknisyen olarak fena
+değilsin gibi görünüyor.
+Peki numaralarda nasılsın?"
+362,/FNT_ME.P;1,305,"So, he has the strength to
+shatter boulders? Hah! Let's
+see what he's really made of.","Demek kayaları parçalayacak
+kadar güçlü? Hah! Asıl
+neler yapabildiğini görelim!"
+363,/FNT_ME.P;1,306,"Storm boasts tremendous power,
+so why don't we see if he has
+diving techniques to match?","Storm muazzam gücüyle
+övünüyor. Dalış teknikleri
+de buna denk mi, bakalım."
+364,/FNT_ME.P;1,307,"It's a battle against the clock!
+Where's your legendary status
+now, Jet?","Zamana karşı bir
+yarış! Efsanevi ünün
+şimdi nerede, Jet?"
+365,/FNT_ME.P;1,308,"Surely you want to break these
+new targets I've developed? Yes,
+break them! Give me your data!","Geliştirdiğim bu yeni hedefleri
+kırmak istiyorsundur! Evet, kır
+onları! Verilerini bana ver!"
+366,/FNT_ME.P;1,309,"Let's see how smart a
+super-mechanic like
+Wave really is.","Wave gibi bir süper
+teknisyen gerçekten ne
+kadar zeki, görelim!"
+367,/FNT_ME.P;1,310,"Power alone won't help you when 
+it comes to navigating the 
+labyrinth of these ruins!","Bu harabelerin labirentinde
+yol bulmak için güç tek
+başına yeterli değil!"
+368,/FNT_ME.P;1,311,"Go on, Wave. Perform a perfect
+trick right where I can see
+it... and steal it! Ho ho!","Hadi, Wave. Görebileceğim
+yerde kusursuz bir hareket
+yap... Ben de çalayım! Ho ho!"
+369,/FNT_ME.P;1,312,"I'll judge your grinding, Jet,
+and see if you live up to that
+lofty reputation!","Rayda kayışını değerlendirip
+o büyük ününe yakışıp
+yakışmadığını göreceğim, Jet!"
+370,/FNT_ME.P;1,313,"I must study Wave's gravity dives
+and use the data to develop
+my robots!","Wave'in yerçekimi dalışlarını
+inceleyip verileri robotlarımı
+geliştirmek için kullanmalıyım!"
+371,/FNT_ME.P;1,314,"Prepare to see what my robots
+can really do, Jet!","Robotlarımın gerçekten neler
+yapabildiğini görmeye hazırlan, Jet!"
+372,/FNT_ME.P;1,315,"Break these targets... if you can
+find them within these maze-like
+ruins, that is! Mwahaha!","Bu hedefleri kır... Tabii
+labirent gibi harabelerde
+onları bulabilirsen! Muhahaha!"
+373,/FNT_ME.P;1,316,"Can you break the course record,
+Storm? Ho ho, this will be fun!","Parkur rekorunu kırabilir misin,
+Storm? Ho ho, eğlenceli olacak!"
+374,/FNT_ME.P;1,317,"I'm going to steal the Rogues'
+techniques by studying them as
+they do what they do best.","Haydutları en iyi yaptıkları
+işi yaparken inceleyip
+tekniklerini çalacağım."
+375,/FNT_ME.P;1,318,"Now, to study Jet and steal the
+legendary tricks passed down to
+him through Babylon generations!","Şimdi Jet'i inceleyip nesiller
+boyu aktarılan efsanevi Babylon
+hareketlerini çalacağım!"
+376,/FNT_ME.P;1,319,"This course is perfect! 
+I engineered it myself. Can you 
+air ride all the way to the end?","Bu parkur kusursuz! Bizzat
+tasarladım. Sonuna dek
+havada süzülebilecek misin?"
+377,/FNT_ME.P;1,320,"Reveal to me all your diving 
+secrets, so I can give them the 
+close scrutiny they deserve!","Tüm dalış sırlarını
+açıkla da onları hakkını
+vererek inceleyeyim!"
+378,/FNT_ME.P;1,321,"Time for a thorough study of
+the Babylon leader's gravity
+actions...","Babylon liderinin
+yerçekimi hareketlerini
+ayrıntılı inceleme vakti..."
+379,/FNT_ME.P;1,322,"My anti-Sonic robots certainly
+won't have any trouble with the
+likes of Storm.","Sonic'e karşı tasarladığım
+robotlar Storm
+gibilerle hiç zorlanmaz."
+380,/FNT_ME.P;1,323,"So, Jet wants to get through
+the Master Core: ABIS?
+Time to witness his true skill.","Demek Jet Master Core:
+ABIS'i geçmek istiyor? Gerçek
+becerisine tanık olma vakti."
+381,/FNT_ME.P;1,324,"Let's see if you can collect
+Rings while the Master Core:
+ABIS attacks you, Wave!","Master Core: ABIS
+saldırırken halka
+toplayabilecek misin, Wave?"
+382,/FNT_ME.P;1,325,"Storm only has four chances
+to perform tricks. How well can
+he pull this one off?","Storm'un hareket yapmak
+için yalnız dört şansı
+var. Bakalım neler yapacak?"
+383,/FNT_ME.P;1,326,"Ho ho ho! I will use Storm as a
+decoy so I can study the Master
+Core: ABIS's attacks.","Ho ho ho! Master Core: ABIS'in
+saldırılarını incelemek için
+Storm'u yem olarak kullanacağım."
+384,/FNT_ME.P;1,327,"It's a long way to the goal!
+You'd better hope your meteor
+bursts are timed just right!","Hedefe daha çok yol var!
+Umarım meteor patlamalarını
+doğru zamanda kullanırsın!"
+385,/FNT_ME.P;1,328,"No handicaps! No holds barred!
+Let's see what you're really
+made of, Jet!","Engel yok, kısıtlama
+yok! Gerçekte neler
+yapabildiğini görelim, Jet!"
+386,/FNT_ME.P;1,329,"This course isn't easy! Just
+how much can you charge up
+within the time limit?","Bu parkur kolay değil!
+Süre dolmadan ne kadar
+güç biriktirebileceksin?"
+387,/FNT_ME.P;1,330,"The world needs only one
+super-mechanic, Wave! I will show
+them where you really stand!","Dünyaya tek bir süper
+teknisyen yeter, Wave! Herkese
+gerçek yerini göstereceğim!"
+388,/FNT_ME.P;1,331,"I've studied Jet enough.
+He'll never be able to pass
+THIS challenge!","Jet'i yeterince
+inceledim. BU sınavı
+asla geçemeyecek!"
+389,/FNT_ME.P;1,332,"I'll make Jet perform the best
+tricks that he can, and then
+I'll copy his expert technique!","Jet'e en iyi hareketlerini
+yaptırıp ustalık
+tekniğini kopyalayacağım!"
+390,/FNT_ME.P;1,333,"Time for another study of Wave's
+air riding. Hope the nighttime
+skyline doesn't distract her!","Wave'in havada sürüşünü yeniden
+araştırma vakti. Umarım gece
+manzarası dikkatini dağıtmaz!"
+391,/FNT_ME.P;1,334,"Don't just waste your gravity
+points, my friend! Deciding on
+when to use your powers is key.","Yerçekimi puanlarını boşa
+harcama dostum! Güçlerini ne
+zaman kullanacağın çok önemli."
+392,/FNT_ME.P;1,335,"I've got time items placed 
+masterfully. Take it lightly, and 
+you'll never reach the finish!","Zaman nesnelerini ustaca
+yerleştirdim. Hafife alırsan
+bitişe asla ulaşamazsın!"
+393,/FNT_ME.P;1,336,"At last, the stage is set for
+yours truly. My conquest of 
+the world is at hand!","Nihayet sahne şahsıma
+hazır. Dünyayı
+fethetmem an meselesi!"
+394,/FNT_ME.P;1,337,"Now that's the Sonic I know! They don't call
+you fastest in the land for nothing.","İşte tanıdığım Sonic! Sana boşuna
+dünyanın en hızlısı demiyorlar."
+395,/FNT_ME.P;1,338,"A pretty good time!
+But not good enough to be called ""fastest"".","İyi bir süre! Ama ""en hızlı""
+denecek kadar iyi değil."
+396,/FNT_ME.P;1,339,"What was ""fastest"" about that?
+I know that's not your best time!","Bunun neresi ""en hızlı""? En iyi
+sürenin bu olmadığını biliyorum!"
+397,/FNT_ME.P;1,340,"Astounding... You've actually improved?!
+I might have known, Sonic.","İnanılmaz... Gerçekten gelişmişsin?!
+Bunu tahmin etmeliydim, Sonic."
+398,/FNT_ME.P;1,341,"You haven't lost your touch.
+But that's not good enough to beat me!","Formunu kaybetmemişsin.
+Ama beni yenmeye yetmez!"
+399,/FNT_ME.P;1,342,"Ho ho ho! At this rate, I'll put you out of your
+misery long before you get back into shape.","Ho ho ho! Bu gidişle formuna
+kavuşmadan önce işini bitiririm."
+400,/FNT_ME.P;1,343,"Now those were some fancy tricks!
+Chalk that one up to flawless tuning.","İşte gösterişli hareketler!
+Kusursuz ekipman ayarının eseri."
+401,/FNT_ME.P;1,344,"Not bad. But with a proper tune-up
+you could do so much more...","Fena değil. Ama iyi bir ayarla
+çok daha fazlasını yapabilirsin..."
+402,/FNT_ME.P;1,345,"That's it? Only second-rate mechanics
+rely on invention alone.","Hepsi bu mu? Ancak ikinci sınıf
+teknisyenler sadece icatlarına güvenir."
+403,/FNT_ME.P;1,346,"Just what I'd expect from you, Sonic!
+Once again, you force me to take the gloves off.","Tam da senden beklediğim gibi, Sonic!
+Yine beni işi ciddiye almaya zorluyorsun."
+404,/FNT_ME.P;1,347,"Such splendid techinque!
+I'll have to get practicing myself.","Ne muhteşem bir teknik! Benim
+de alıştırma yapmam gerek."
+405,/FNT_ME.P;1,348,"It appears you haven't got the hang of grinding
+yet. I can't judge its true worth from this.","Rayda kaymaya henüz alışamamışsın.
+Bununla gerçek değerini ölçemem."
+406,/FNT_ME.P;1,349,"Impressive! Leave it to Sonic to
+exhibit such extreme power!","Etkileyici! Böyle olağanüstü
+güç göstermek Sonic'e yakışır!"
+407,/FNT_ME.P;1,350,"It looks like Sonic has a few things to learn.
+I can't formulate useful data from this!","Görünüşe göre Sonic'in öğreneceği birkaç
+şey var. Bundan işe yarar veri çıkaramam!"
+408,/FNT_ME.P;1,351,"That's all?
+This is hardly worth looking into.","Bu kadar mı? Bunu
+incelemeye bile değmez."
+409,/FNT_ME.P;1,352,"Astonishing! When did Knuckles get so fast?
+This could be a serious problem...","İnanılmaz! Knuckles ne zaman bu kadar
+hızlandı? Bu ciddi bir sorun olabilir..."
+410,/FNT_ME.P;1,353,"So he's about evenly matched in terms of power.
+I'll just have to proceed extra-carefully!","Güç açısından aşağı yukarı başa
+başız. Çok dikkatli ilerlemem gerek!"
+411,/FNT_ME.P;1,354,"What? That's all?
+Why did I bother upgrading my robots?","Ne? Bu kadar mı? Robotlarımı
+niye geliştirdim ki?"
+412,/FNT_ME.P;1,355,"She broke that many of them?!
+She's fully mastered gravity control!","Bu kadarını mı kırdı?! Yerçekimini
+kontrol etmede tamamen ustalaşmış!"
+413,/FNT_ME.P;1,356,"Hohoho, not bad, not bad.
+I've got nothing to fear from her, though.","Ho ho ho, fena değil. Ama
+ondan korkmama gerek yok."
+414,/FNT_ME.P;1,357,"That's all she can do? Bah! She poses
+no threat to my masterful schemes.","Yapabildiği bu mu? Hah! Muhteşem
+planlarım için tehdit oluşturmuyor."
+415,/FNT_ME.P;1,358,"Such power! I'm amazed!
+Tails certainly lived up to my expectations!","Ne büyük güç! Şaşkınım! Tails
+beklentilerimi kesinlikle karşıladı!"
+416,/FNT_ME.P;1,359,"This data should prove useful,
+but Tails is capable of more, I'm sure of it.","Bu veriler işe yarayacaktır. Ama Tails
+daha fazlasını yapabilir, eminim."
+417,/FNT_ME.P;1,360,"That can't be all he's capable of.
+I'll have to conduct the test again.","Yapabilecekleri bununla sınırlı
+olamaz. Deneyi tekrarlamalıyım."
+418,/FNT_ME.P;1,361,"You snagged them without batting an eye!
+Chasing Sonic must be a good workout...","Gözünü kırpmadan topladın! Sonic'in
+peşinden koşmak iyi idman oluyor demek..."
+419,/FNT_ME.P;1,362,"I saw those Rings you left on the course. You'll
+have to do better if you want to catch Sonic.","Parkurda bıraktığın halkaları gördüm. Sonic'i
+yakalamak istiyorsan daha iyisini yapmalısın."
+420,/FNT_ME.P;1,363,"That's all you were able to get, Amy?
+Perhaps this course was out of your league.","Toplayabildiğin bu kadar mı, Amy? Belki
+bu parkur senin seviyeni aşıyordur."
+421,/FNT_ME.P;1,364,"What magnificent data!
+I must program it into my robots at once!","Ne muhteşem veriler! Bunları hemen
+robotlarıma programlamalıyım!"
+422,/FNT_ME.P;1,365,"Those were some good tricks... but not of the
+caliber I'd hoped to program into my robots.","İyi hareketlerdi... Ama robotlarıma
+aktarmayı umduğum seviyede değildi."
+423,/FNT_ME.P;1,366,"A performance like that does my robot
+development absolutely no good at all!","Böyle bir performans robot
+geliştirmeme hiç fayda sağlamaz!"
+424,/FNT_ME.P;1,367,"Aha, a perfect data sample!
+This will doubtlessly further my research.","Aha, kusursuz bir veri örneği!
+Araştırmamı mutlaka ilerletecek."
+425,/FNT_ME.P;1,368,"I suppose this data sample will be adequate.
+Still, I'd hoped for something better...","Sanırım bu veri örneği yeterli olur.
+Yine de daha iyisini ummuştum..."
+426,/FNT_ME.P;1,369,"Bah! Terrible.
+This data tells me nothing.","Hah! Berbat. Bu veriler
+bana hiçbir şey söylemiyor."
+427,/FNT_ME.P;1,370,"The difference is astounding!
+I must master these meteor bursts at once.","Fark inanılmaz! Meteor
+patlamalarında hemen ustalaşmalıyım."
+428,/FNT_ME.P;1,371,"Well, they did seem to make him a little faster,
+but not fast enough to warrant the research.","Onu biraz hızlandırmış gibiler, ama
+araştırmaya değecek kadar değil."
+429,/FNT_ME.P;1,372,"Eh?
+That didn't look any faster to me.","Ha? Bana hiç daha
+hızlı görünmedi."
+430,/FNT_ME.P;1,373,"Such destructive power!
+Soon, those secrets will be mine!","Ne yıkıcı bir güç! Yakında
+o sırlar benim olacak."
+431,/FNT_ME.P;1,374,"He's no better at this than I am!
+I hardly learned a thing.","Bu işte benden iyi değil!
+Neredeyse hiçbir şey öğrenmedim."
+432,/FNT_ME.P;1,375,"What a disappointment. These manuevers
+bear no further investigation.","Ne hayal kırıklığı. Bu manevraları
+daha fazla incelemeye değmez."
+433,/FNT_ME.P;1,376,"Aha! Now I see how it's done. And lo, my
+technique draws ever nearer to perfection!","Aha! Şimdi nasıl yapıldığını anladım.
+Tekniğim kusursuzluğa biraz daha yaklaştı!"
+434,/FNT_ME.P;1,377,"I see! That's how it's done...
+This calls for further study.","Anlıyorum! Demek böyle yapılıyor...
+Bunu daha fazla incelemeliyim."
+435,/FNT_ME.P;1,378,"I didn't learn a blasted thing!
+Tails has certainly let me down.","Lanet olsun, hiçbir şey öğrenemedim!
+Tails beni hayal kırıklığına uğrattı."
+436,/FNT_ME.P;1,379,"Hmm, such flawless gear skills!
+I can see he is not to be trifled with.","Hmm, kusursuz ekipman hâkimiyeti!
+Hafife alınacak biri olmadığı belli."
+437,/FNT_ME.P;1,380,"Good, but not what I'd call perfect.
+I will whip you into shape!","İyi, ama kusursuz dedirtmez.
+Seni yola getireceğim!"
+438,/FNT_ME.P;1,381,"That's all? Are you riding the gear,
+or is it riding you?","Bu kadar mı? Ekipmanı sen mi
+sürüyorsun, yoksa o mu seni?"
+439,/FNT_ME.P;1,382,"That should have been perfect...
+Blast! Now I have to think up something new!","Kusursuz olmalıydı... Lanet olsun!
+Şimdi yeni bir şey düşünmeliyim."
+440,/FNT_ME.P;1,383,"What's wrong? Was the ring placement too
+INGENIOUS for you? Next time I'll make it easy.","Ne oldu? Halkaları fazla USTACA mı
+yerleştirdim? Bir dahaki sefere kolaylaştırırım."
+441,/FNT_ME.P;1,384,"Oh ho ho! You are powerless
+in the face of my genius!","Oh ho ho! Deham
+karşısında çaresizsin!"
+442,/FNT_ME.P;1,385,"What marvelous tricks!
+I loathe him... and yet I could not look away.","Ne harika hareketler! Ondan nefret
+ederim... Ama gözlerimi alamadım."
+443,/FNT_ME.P;1,386,"Not bad at all, but you should have seen
+what I could do when I was younger!","Hiç fena değil ama gençken
+benim yaptıklarımı görmeliydin!"
+444,/FNT_ME.P;1,387,"That was nothing special. I am several
+degrees more ""hip,"" if I do say so myself.","Pek özel değildi. Mütevazı olmak
+istemem ama ben daha havalıyım."
+445,/FNT_ME.P;1,388,"Leave it to Tails! He truly is a master
+among mechanics AND riders.","İşte Tails! Gerçekten hem teknisyenler
+hem de yarışçılar arasında bir usta."
+446,/FNT_ME.P;1,389,"Not a bad display of flying ability. Still,
+I wouldn't say it couldn't be any better.","Uçuş yeteneği hiç fena değil. Yine
+de daha iyi olamayacağını söyleyemem."
+447,/FNT_ME.P;1,390,"Such juvenile ambition! If I were him, I would
+not rest at simply floating through the sky.","Ne çocukça bir heves! Yerinde olsam
+yalnızca gökyüzünde süzülmekle yetinmezdim."
+448,/FNT_ME.P;1,391,"If she's got gravity dives down this well, not
+even Sonic can hope to outrun her forever.","Yerçekimi dalışında bu kadar iyiyse
+Sonic bile ondan sonsuza dek kaçamaz."
+449,/FNT_ME.P;1,392,"Poor Sonic. I'd hate to be chased
+by a lady who moves that fast.","Zavallı Sonic. Böyle hızlı hareket eden
+bir hanım tarafından kovalanmak istemezdim."
+450,/FNT_ME.P;1,393,"She hasn't mastered them yet.
+It's not worth my observing this.","Henüz ustalaşmamış.
+Bunu izlemeye değmez."
+451,/FNT_ME.P;1,394,"How did he destroy my robot so easily?
+It seems I underestimated him.","Robotumu nasıl bu kadar kolay
+yok etti? Onu hafife almışım."
+452,/FNT_ME.P;1,395,"Indeed he has power, but it does him
+little good without speed to match.","Güçlü olduğu doğru ama buna denk
+bir hızı yoksa pek işe yaramaz."
+453,/FNT_ME.P;1,396,"If power is his one saving grace, I'll have
+no trouble dealing with him down the line.","Tek kurtuluşu gücüyse ileride
+onunla uğraşmakta zorlanmam."
+454,/FNT_ME.P;1,397,"What astonishing power... If I master gravity
+dives, the world will be mine in no time flat!","Ne şaşırtıcı güç! Yerçekimi dalışında
+ustalaşırsam dünya anında benim olur!"
+455,/FNT_ME.P;1,398,"Hmm... Not as powerful as I thought,
+but it never hurts to be wary.","Hmm... Sandığım kadar güçlü değil.
+Yine de tedbirli olmanın zararı yok."
+456,/FNT_ME.P;1,399,"Gravity dives won't be a problem at all.
+Why did I even bother investigating?","Yerçekimi dalışları hiç sorun
+olmayacak. Niye araştırdım ki?"
+457,/FNT_ME.P;1,400,"Grr... Not even water slips him up!
+No wonder they call him the world's fastest.","Grr... Su bile onu yavaşlatamıyor!
+Boşuna dünyanın en hızlısı demiyorlar."
+458,/FNT_ME.P;1,401,"Hmph! Sonic may be fastest on land,
+but not on water!","Hıh! Sonic karada en hızlı
+olabilir, ama suda değil!"
+459,/FNT_ME.P;1,402,"Ho ho ho ho! Is that all he's got, then?
+I guess water really does slip him up!","Ho ho ho ho! Yapabildiği bu kadar mı?
+Demek su gerçekten onu yavaşlatıyor!"
+460,/FNT_ME.P;1,403,"What? He collected THAT many?!
+Tails' technique is incredible!","Ne? BU KADAR çok mu topladı?!
+Tails'in tekniği inanılmaz!"
+461,/FNT_ME.P;1,404,"Well, he did collect a fair number,
+but there are still a lot that he missed.","Epeyce topladı ama hâlâ
+kaçırdığı bir sürü var."
+462,/FNT_ME.P;1,405,"For being Sonic's partner, I'm a bit
+surprised that he couldn't get more...","Sonic'in ortağıyken daha fazlasını
+toplayamamasına biraz şaşırdım..."
+463,/FNT_ME.P;1,406,"My! That was an eye-popping display!
+It was silly of me to expect any less.","Aman! Göz kamaştırıcı bir gösteriydi!
+Daha azını beklemek aptallığımdı."
+464,/FNT_ME.P;1,407,"Oh! Those were rather nice tricks...
+But far from perfect, mind you.","Oo! Epey güzel hareketlerdi... Ama
+kusursuzluktan çok uzak, unutma."
+465,/FNT_ME.P;1,408,"That's really the best he can do, huh?
+Looks like tricks are Knuckles' weak point.","Gerçekten en iyi yapabildiği bu mu?
+Hareketler Knuckles'ın zayıf noktası demek."
+466,/FNT_ME.P;1,409,"Oho! Splendid, splendid!
+Now that's what I call skill!","Oho! Muhteşem, muhteşem!
+İşte buna yetenek derim!"
+467,/FNT_ME.P;1,410,"That's some pretty nice grinding, I must say,
+but not the best I've ever seen.","Gayet güzel rayda kaydın doğrusu,
+ama gördüğüm en iyisi değildi."
+468,/FNT_ME.P;1,411,"So much for being a master of grinding.
+This won't help my research at all.","Sözde rayda kayma ustası! Bu
+araştırmama hiç yardımcı olmayacak."
+469,/FNT_ME.P;1,412,"What? How did you do that?! So, you have
+more than just raw power going for you...","Ne? Nasıl yaptın bunu?! Demek
+ham güçten fazlasına sahipsin..."
+470,/FNT_ME.P;1,413,"You do have a fair amount of skill, but it
+seems you haven't perfected your technique.","Oldukça yeteneklisin ama tekniğini
+kusursuzlaştırmamışsın gibi görünüyor."
+471,/FNT_ME.P;1,414,"It looks like you're struggling with meteor
+bursts. Their potential is wasted on you!","Meteor patlamalarında zorlanıyorsun
+gibi. Potansiyelleri sende boşa gidiyor!"
+472,/FNT_ME.P;1,415,"Astounding! She trounced all [09000088][0100000F] of them?
+I had better not get on her bad side...","İnanılmaz! [09000088][0100000F] tanesinin hepsini mi
+yendi? Onu kızdırmasam iyi olur..."
+473,/FNT_ME.P;1,416,"I'll admit, she's quick. I'd say she's evenly 
+matched with those other [09000089][0100000F].","Hızlı olduğunu kabul ediyorum.
+Diğer [09000089][0100000F] ile aşağı yukarı başa baş."
+474,/FNT_ME.P;1,417,"Sonic and the others should have let her win
+for a change. Have they no sense of chivalry?","Sonic ve diğerleri bir kereliğine kazanmasına
+izin verebilirdi. Hiç centilmenlikleri yok mu?"
+475,/FNT_ME.P;1,418,"Not only did he fetch a lot of items, 
+but he really knew that course, too.","Yalnızca çok eşya toplamadı,
+parkuru da çok iyi biliyormuş."
+476,/FNT_ME.P;1,419,"You got to the goal rather quickly, 
+but I know how to score a better time!","Hedefe epey hızlı ulaştın ama daha
+iyi süre nasıl yapılır, ben bilirim!"
+477,/FNT_ME.P;1,420,"That's not an impressive time at all.
+You need to get more items than that!","Bu hiç etkileyici bir süre değil.
+Daha fazla eşya toplamalısın!"
+478,/FNT_ME.P;1,421,"Such unbelievable speed! I see why they
+call him the fastest in the land!","Ne inanılmaz bir hız! Ona niye
+en hızlı dediklerini anlıyorum!"
+479,/FNT_ME.P;1,422,"I think I'm still a bit faster than you.
+Which makes ME fastest in the land, I believe.","Sanırım hâlâ senden biraz daha hızlıyım.
+O hâlde en hızlı BEN'im, değil mi?"
+480,/FNT_ME.P;1,423,"Ho ho ho... Fastest in the land?
+Don't make me laugh!","Ho ho ho... Dünyanın en
+hızlısı mı? Güldürme beni!"
+481,/FNT_ME.P;1,424,"You found nearly all of them!
+You really are a top-notch treasure hunter!","Neredeyse hepsini buldun! Gerçekten
+birinci sınıf bir hazine avcısısın!"
+482,/FNT_ME.P;1,425,"Pretty good,
+but it appears I outdid you.","Fena değil,
+ama görünüşe göre seni ben geçtim."
+483,/FNT_ME.P;1,426,"That's all you were able to find? You may
+as well just give up on treasure hunting!","Bulabildiğin bu kadar mı? Bence
+hazine avını bırak gitsin!"
+484,/FNT_ME.P;1,427,"Splendid tricks! I'm surprised you didn't
+bat an eye at that height.","Müthiş hareketler! O yükseklikte
+gözünü bile kırpmamana şaşırdım."
+485,/FNT_ME.P;1,428,"Not bad at all. But the height 
+clearly threw you off.","Hiç fena değil. Ama yükseklik
+belli ki dengeni bozdu."
+486,/FNT_ME.P;1,429,"If you can't handle heights like this,
+you'll never be a match for me.","Bu yükseklikle baş edemiyorsan
+benimle asla boy ölçüşemezsin."
+487,/FNT_ME.P;1,430,"If Knuckles' is really this powerful,
+then I must keep an even closer eye on him.","Knuckles gerçekten bu kadar güçlüyse
+onu daha yakından izlemeliyim."
+488,/FNT_ME.P;1,431,"He's pretty powerful, all right.
+Not QUITE as powerful as me, though.","Gerçekten güçlü, buna sözüm yok.
+Ama BENİM kadar güçlü değil."
+489,/FNT_ME.P;1,432,"Apparently even calling you a 
+""powerhouse"" was off the mark.","Sana ""güç abidesi"" demek bile
+yanlışmış anlaşılan."
+490,/FNT_ME.P;1,433,"But... but that was just about perfect!
+He's like a ninja!","Ama... ama bu neredeyse kusursuzdu!
+Ninja gibi!"
+491,/FNT_ME.P;1,434,"Well, not perfect, but still quite good.
+But I've got no need to worry.","Kusursuz değildi ama çok iyiydi.
+Yine de endişelenmeme gerek yok."
+492,/FNT_ME.P;1,435,"So much for his being able to master THAT
+skill. I'll end up mastering it before him.","Demek O beceride ustalaşamamış.
+Ondan önce ben ustalaşacağım!"
+493,/FNT_ME.P;1,436,"Knuckles' skill is even more impressive than
+the destructive power of gravity dives.","Knuckles'ın becerisi, yerçekimi dalışlarının
+yıkıcı gücünden bile daha etkileyici."
+494,/FNT_ME.P;1,437,"This will not do at all.
+I need more data. More, I say!","Bu hiç yeterli değil.
+Daha fazla veri. Daha fazla!"
+495,/FNT_ME.P;1,438,"I can't collect data if he misses the targets!
+What a letdown Knuckles turned out to be.","Hedefleri ıskalarken veri toplayamam!
+Knuckles beni düş kırıklığına uğrattı."
+496,/FNT_ME.P;1,439,"Oho! Now there's a surprise!
+And here I just took her for a little girl...","Oho! Bu bir sürpriz oldu!
+Ben de onu küçük bir kız sanmıştım..."
+497,/FNT_ME.P;1,440,"Mm-hmm! Better than I'd anticipated.
+Still no match for me, though.","Hmm! Beklediğimden iyi.
+Ama bana rakip olamaz."
+498,/FNT_ME.P;1,441,"Not even close.
+Shall I teach you how it's done?","Yaklaşamadın bile.
+Nasıl yapıldığını öğreteyim mi?"
+499,/FNT_ME.P;1,442,"What?! I might have known you would
+analyze the course in advance, Tails.","Ne?! Parkuru önceden inceleyeceğini
+tahmin etmeliydim, Tails."
+500,/FNT_ME.P;1,443,"Heh heh, you started out well enough,
+but you weren't quite able to see it through.","He he, iyi başladın,
+ama sonunu getiremedin."
+501,/FNT_ME.P;1,444,"That's no good at all! You didn't analyze
+the course at all, did you?","Bu hiç olmadı! Parkuru
+hiç incelememişsin, değil mi?"
+502,/FNT_ME.P;1,445,"How did he collect so many? I had better
+watch my step around that hedgehog!","Bu kadarını nasıl topladı? O kirpiye
+karşı daha temkinli olmalıyım!"
+503,/FNT_ME.P;1,446,"Sonic collected quite a few Rings, but left
+a fair share of them out on the course, too.","Sonic çok Halka topladı ama
+parkurda epey Halka bıraktı."
+504,/FNT_ME.P;1,447,"What a dissatisfying Ring count...
+When did Sonic get so sloppy?","Ne yetersiz Halka sayısı...
+Sonic ne zaman bu kadar dikkatsiz oldu?"
+505,/FNT_ME.P;1,448,"One splendid trick after another...
+Knuckles truly is a force to be reckoned with.","Birbirinden güzel hareketler...
+Knuckles hafife alınacak biri değil."
+506,/FNT_ME.P;1,449,"There were some good tricks in there, but
+on the whole, I'm not too worried about that.","Birkaç güzel hareket vardı ama
+genel olarak kaygılanacak bir şey yok."
+507,/FNT_ME.P;1,450,"I guess Knuckles isn't up on his tricks.
+There's no need to investigate him further.","Demek Knuckles hareketlerde iyi değil.
+Onu daha çok incelemeye gerek yok."
+508,/FNT_ME.P;1,451,"But I worked so hard designing those!
+Sonic, you really are the fastest.","Oysa bunları tasarlamak için çok uğraştım!
+Sonic, gerçekten en hızlı sensin."
+509,/FNT_ME.P;1,452,"Your grinding skills aren't half-bad,
+but they still hold no real interest for me.","Rayda kayma becerin fena değil,
+ama beni hiç ilgilendirmiyor."
+510,/FNT_ME.P;1,453,"Th-That's your best record?
+Are you sure you're not better than that?","E-en iyi rekorun bu mu?
+Daha iyisini yapamadığından emin misin?"
+511,/FNT_ME.P;1,454,"You managed to do that well on this course?!
+You're a master of teamwork AND technique!","Bu parkurda bu kadar iyi mi gittin?!
+Hem ekip çalışmasında hem teknikte ustasın!"
+512,/FNT_ME.P;1,455,"There's some degree of talent to you,
+but your moves lack a certain... something.","Biraz yeteneğin var,
+ama hareketlerinde bir şeyler eksik..."
+513,/FNT_ME.P;1,456,"You're just trying the same thing over and
+over. That's not what I call mastery.","Aynı şeyi tekrar tekrar deniyorsun.
+Ben buna ustalık demem."
+514,/FNT_ME.P;1,457,"What?! You... you caught my robot?
+Blast! Back to the drawing board!","Ne?! Sen... robotumu yakaladın mı?
+Lanet! Baştan tasarlamalıyım!"
+515,/FNT_ME.P;1,458,"Hmm, I see room for improvement.
+Next time you won't be so lucky.","Hmm, geliştirmem gereken şeyler var.
+Bir dahaki sefere bu kadar şanslı olmayacaksın."
+516,/FNT_ME.P;1,459,"I knew it! You didn't stand a chance.
+Just wait! Sonic will be the next to go!","Biliyordum! Hiç şansın yoktu.
+Bekle gör! Sırada Sonic var!"
+517,/FNT_ME.P;1,460,"Splendid, Sonic!
+Such an efficient run! I should've known...","Harika, Sonic!
+Ne verimli bir yarış! Bilmeliydim..."
+518,/FNT_ME.P;1,461,"Oh, so you made it through.
+Well, you certainly took your time about it!","Demek geçebildin.
+Ama epey vaktini aldı doğrusu!"
+519,/FNT_ME.P;1,462,"You barely made it.
+I have no use for such pedestrian data.","Kıl payı başardın.
+Böyle sıradan veriler işime yaramaz."
+520,/FNT_ME.P;1,463,"What a time! He certainly made
+the most of those switches.","Ne süre ama! Düğmeleri
+sonuna kadar değerlendirmiş."
+521,/FNT_ME.P;1,464,"A pretty good time! He would have done better
+if he'd used the switches to their full potential.","Fena olmayan bir süre! Düğmelerden
+tam yararlansaydı daha iyisini yapardı."
+522,/FNT_ME.P;1,465,"He didn't notice the switches at all.
+Someone needs to be more attentive.","Düğmeleri hiç fark etmedi.
+Birinin daha dikkatli olması gerekiyor."
+523,/FNT_ME.P;1,466,"Hmph. You certainly raked in enough Rings.
+Next time I won't put so many out.","Hıh. Epey Halka toplamışsın.
+Bir dahaki sefere bu kadar koymam."
+524,/FNT_ME.P;1,467,"Ohh, you were so close.
+But I still see some Rings out there.","Ah, çok yaklaşmıştın.
+Ama hâlâ parkurda Halkalar görüyorum."
+525,/FNT_ME.P;1,468,"Not even close.
+Really, how careless can you be?","Yaklaşamadın bile.
+Nasıl bu kadar dikkatsiz olabiliyorsun?"
+526,/FNT_ME.P;1,469,"Whoa! Even I didn't notice all of those.
+A woman's sixth sense must be very sharp!","Vay! Hepsini ben bile fark etmemiştim.
+Kadınların altıncı hissi çok güçlü olmalı!"
+527,/FNT_ME.P;1,470,"She found about half of them.
+But there are still more hidden.","Yaklaşık yarısını buldu.
+Ama daha saklı olanlar var."
+528,/FNT_ME.P;1,471,"You can't pull off tricks at all, can you?
+That's what you get for fixating on Sonic!","Hiç hareket yapamıyorsun, değil mi?
+Aklını Sonic'e takmanın sonucu bu!"
+529,/FNT_ME.P;1,472,"I don't believe it! Does Knuckles power come
+from his people guarding the Master Emerald?","İnanamıyorum! Knuckles'ın gücü halkının
+Ana Zümrüt'ü korumasından mı geliyor?"
+530,/FNT_ME.P;1,473,"Hmph! Strong, but not all that strong.
+Maybe it's just normal martial arts?","Hıh! Güçlü ama o kadar da değil.
+Belki sıradan dövüş sanatlarıdır?"
+531,/FNT_ME.P;1,474,"I guess there's really no secret at all.
+He's just a big dumb brute.","Demek ortada hiçbir sır yok.
+Sadece kocaman, kaba bir ahmak."
+532,/FNT_ME.P;1,475,"My, that was educational.
+This is sure to improve my own technique.","Vay, bu öğretici oldu.
+Kendi tekniğimi kesinlikle geliştirecek."
+533,/FNT_ME.P;1,476,"That performance had its flaws, 
+but she certainly has a grasp of how to do it.","Performansında kusurlar vardı ama
+nasıl yapıldığını biliyor."
+534,/FNT_ME.P;1,477,"Hmph! I won't learn anything if she's still
+learning herself.","Hıh! O hâlâ öğreniyorsa
+ben ondan hiçbir şey öğrenemem."
+535,/FNT_ME.P;1,478,"That's the Sonic I know!
+Always defying my expectations.","İşte tanıdığım Sonic!
+Her zaman beklentilerimi aşıyor."
+536,/FNT_ME.P;1,479,"As much as I'd love to say ""outstanding,""
+that didn't really meet my expectations.","""Olağanüstü"" demeyi isterdim ama
+bu, beklentilerimi karşılamadı."
+537,/FNT_ME.P;1,480,"I really expected more from Sonic.
+I guess I gave him too much credit.","Sonic'ten gerçekten daha fazlasını beklerdim.
+Galiba onu fazla abartmışım."
+538,/FNT_ME.P;1,481,"Now that's the Sonic I love to hate.
+Still the fastest in the land.","İşte nefret etmeyi sevdiğim Sonic.
+Hâlâ dünyanın en hızlısı."
+539,/FNT_ME.P;1,482,"They both did pretty well indeed, but... I'd say
+the Babylon Rogues were a bit better.","İkisi de oldukça iyiydi ama... Bence
+Babil Haydutları biraz daha iyiydi."
+540,/FNT_ME.P;1,483,"What kind of halfhearted match was that?
+I demand that you take this seriously!","Bu ne isteksiz yarıştı böyle?
+İşi ciddiye almanızı istiyorum!"
+541,/FNT_ME.P;1,484,"What a time!
+I never dreamed you were so quick.","Ne süre ama!
+Bu kadar hızlı olacağını düşünmemiştim."
+542,/FNT_ME.P;1,485,"Oh ho! Not bad at all.
+Too bad you couldn't exceed my calculations.","Oho! Hiç fena değil.
+Yazık ki hesaplarımı aşamadın."
+543,/FNT_ME.P;1,486,"That's as fast as you can go, huh?
+You've got a long way to go, Amy.","En hızlı hâlin bu mu?
+Daha çok yolun var, Amy."
+544,/FNT_ME.P;1,487,"Wonderful!
+I never imagined he possessed such skill.","Muhteşem!
+Böyle bir becerisi olduğunu düşünmemiştim."
+545,/FNT_ME.P;1,488,"If he wasn't so wild, he wouldn't have left
+so many Rings out on the course...","Bu kadar çılgın olmasaydı parkurda
+o kadar Halka bırakmazdı..."
+546,/FNT_ME.P;1,489,"Is that all he was able to collect? 
+Hmm, this study was a waste of my time.","Toplayabildiği bu kadar mı?
+Hmm, bu araştırma zaman kaybıydı."
+547,/FNT_ME.P;1,490,"Wonderful! Once again Sonic had me
+completely riveted.","Harika! Sonic bir kez daha
+beni hayran bıraktı."
+548,/FNT_ME.P;1,491,"Ooh, not bad!
+But that's Sonic for you.","Oo, fena değil!
+Ama Sonic'ten bu beklenir."
+549,/FNT_ME.P;1,492,"Those were some dull tricks...
+I wasted my time.","Ne sıkıcı hareketler...
+Vaktimi boşa harcadım."
+550,/FNT_ME.P;1,493,"What marvelous technique!
+Sonic really is second-to-none.","Muhteşem teknik!
+Sonic'in eşi benzeri yok."
+551,/FNT_ME.P;1,494,"I suppose his technique isn't bad, but there
+were places he could have done better grinding.","Tekniği fena değil ama rayda
+daha iyi kayabileceği yerler vardı."
+552,/FNT_ME.P;1,495,"With such clumsy skill, there's no way he can
+get by. Is he holding back for some reason?","Bu kadar beceriksizce olmaz.
+Bir sebeple kendini mi tutuyor?"
+553,/FNT_ME.P;1,496,"Ho ho ho! Such excellent data. This will bring
+my research one step closer to perfection.","Ho ho ho! Mükemmel veriler. Araştırmamı
+kusursuzluğa bir adım daha yaklaştıracak."
+554,/FNT_ME.P;1,497,"Hmm, what fascinating data.
+But not what I need to advance my research.","Hmm, ilginç veriler.
+Ama araştırmamı ilerletmek için gerekenler değil."
+555,/FNT_ME.P;1,498,"No, no! This data is all wrong!
+Now I have to do it all over again!","Hayır, hayır! Verilerin hepsi yanlış!
+Her şeyi baştan yapmam gerek!"
+556,/FNT_ME.P;1,499,"Destroyed, in no time flat!
+Knuckles is a regular terror...","Göz açıp kapayıncaya kadar yok etti!
+Knuckles tam bir korkulu rüya..."
+557,/FNT_ME.P;1,500,"This data should do rather nicely.
+Time to begin analyzing it.","Bu veriler işimi gayet iyi görür.
+İncelemeye başlama zamanı."
+558,/FNT_ME.P;1,501,"Ahh... I wasn't able to collect very useful data...
+What a waste of a good car!","Ah... Pek yararlı veri toplayamadım...
+Güzelim arabaya yazık oldu!"
+559,/FNT_ME.P;1,502,"Talk about complete destruction!
+I'm almost afraid to study this any further.","Buna tam bir yıkım denir!
+Daha fazlasını incelemeye neredeyse korkuyorum."
+560,/FNT_ME.P;1,503,"A decent display of destructive power. With more
+research, a new superweapon is within my grasp.","Yıkıcı gücünü iyi sergiledin. Biraz daha
+araştırmayla yeni süper silahım elimde olacak."
+561,/FNT_ME.P;1,504,"That's it? I suppose I overestimated just
+how destructive those forces were.","Bu kadar mı? Bu güçlerin ne kadar
+yıkıcı olduğunu abartmışım galiba."
+562,/FNT_ME.P;1,505,"So fast!
+No wonder Jet is a legend.","Ne hız!
+Jet'in efsane olmasına şaşmamalı."
+563,/FNT_ME.P;1,506,"He's certainly quick, but for a ""legend,""
+Jet isn't all that legendary...","Hızlı tabii ama bir ""efsane"" için
+Jet pek de efsanevi değil..."
+564,/FNT_ME.P;1,507,"Laughable! How does Jet manage to stay
+in the Babylon Rogues if he's that slow?","Gülünç! Jet bu kadar yavaşken
+Babil Haydutlarında nasıl kalıyor?"
+565,/FNT_ME.P;1,508,"Look at that! Perfect handling, even in the
+rain! Even I could learn a thing or two...","Şuna bak! Yağmurda bile kusursuz kontrol!
+Ben bile bir iki şey öğrenebilirim..."
+566,/FNT_ME.P;1,509,"That was some nice Ring-collecting, but the
+gear didn't handle in the rain all that well.","Güzel Halka topladın ama
+aracı yağmurda pek iyi kontrol edemedin."
+567,/FNT_ME.P;1,510,"What a dismal result! How can you look in
+the mirror and still call yourself a mechanic?","Ne berbat sonuç! Aynaya bakıp
+kendine nasıl hâlâ tamirci diyebiliyorsun?"
+568,/FNT_ME.P;1,511,"Hmm, you were able to make the most of every 
+opportunity... I had better keep an eye on you.","Hmm, her fırsatı değerlendirdin...
+Seni gözümün önünden ayırmamalıyım."
+569,/FNT_ME.P;1,512,"Those tricks were decent,
+but I was hoping for a little more impact.","Hareketlerin iyiydi ama
+biraz daha etkileyici olmalarını ummuştum."
+570,/FNT_ME.P;1,513,"All those trick chances, wasted.
+What an eyesore...","Bunca hareket fırsatı boşa gitti.
+Ne çirkin manzara..."
+571,/FNT_ME.P;1,514,"Such superb air-riding technique.
+You Rogues boast some impressive skills.","Muhteşem hava sürüşü tekniği.
+Siz Haydutların becerileri etkileyici."
+572,/FNT_ME.P;1,515,"Not bad. Not bad at all. But I knew the
+night visibility would slow you down.","Fena değil. Hiç fena değil. Ama
+gece görüşünün seni yavaşlatacağını biliyordum."
+573,/FNT_ME.P;1,516,"Lousy technique, plain and simple.
+Did the nightscape put you to sleep?","Açıkçası berbat teknik.
+Gece manzarası uykunu mu getirdi?"
+574,/FNT_ME.P;1,517,"Now that's making the most of meteor bursts!
+You Babylonians really earned your reputation.","İşte Meteor Patlamasını kullanmak budur!
+Babilliler ününüzü gerçekten hak ediyorsunuz."
+575,/FNT_ME.P;1,518,"That's some decent skill.
+You're not half bad, Jet.","Gayet iyi beceri.
+Fena değilsin, Jet."
+576,/FNT_ME.P;1,519,"Is that the best you can do, Babylon?
+Your reputation exceeds you.","En iyi yapabildiğin bu mu, Babilli?
+Ünün senden büyük."
+577,/FNT_ME.P;1,520,"You wrecked my robot without breaking
+a sweat... I hadn't expected such ability!","Robotumu ter bile dökmeden mahvettin...
+Böyle bir beceri beklemiyordum!"
+578,/FNT_ME.P;1,521,"My robot seems to be the underdog,
+but I can fix that easily enough.","Robotum güçsüz kalmış gibi görünüyor
+ama bunu kolayca düzeltebilirim."
+579,/FNT_ME.P;1,522,"How could one little robot cause you so much
+trouble? You're an embarrassment to your clan.","Küçücük bir robot sana nasıl bu kadar
+zorluk çıkardı? Klanını utandırıyorsun."
+580,/FNT_ME.P;1,523,"Such spectacular smashing!
+Leave it to a Babylon Rogue.","Ne olağanüstü yıkım!
+Ancak bir Babil Haydudu yapardı."
+581,/FNT_ME.P;1,524,"You destroyed a fair amount,
+but for a Babylon Rogue that was shameful.","Epey bir şey yok ettin ama
+bir Babil Haydudu için utanç vericiydi."
+582,/FNT_ME.P;1,525,"You didn't smash very many.
+For a big guy, you put in a small performance.","Pek bir şey parçalayamadın.
+İri birine göre ufak bir performans."
+583,/FNT_ME.P;1,526,"Hmm, how does a big guy like him move
+so fast? No wonder he's with the Rogues!","Hmm, onun kadar iri biri nasıl bu kadar
+hızlı hareket ediyor? Boşuna Haydut değil!"
+584,/FNT_ME.P;1,527,"Hmm... He has speed, but not on 
+par with his power, it seems.","Hmm... Hızlı ama görünüşe göre
+gücüyle aynı seviyede değil."
+585,/FNT_ME.P;1,528,"Oh ho ho! So Storm's weakness
+is his lack of speed...","Ho ho ho! Demek Storm'un zayıf yanı
+hızının yetersizliği..."
+586,/FNT_ME.P;1,529,"What?! So many Rings!
+You really are a super mechanic!","Ne?! Bu kadar Halka!
+Gerçekten süper bir tamircisin!"
+587,/FNT_ME.P;1,530,"I expected as much from the Rogue's
+mechanic. But you're still no match for me.","Haydutların tamircisinden bunu beklerdim.
+Ama yine de bana rakip olamazsın."
+588,/FNT_ME.P;1,531,"You only collected that many?
+You're not such a good mechanic after all.","Yalnızca bu kadar mı topladın?
+O kadar da iyi bir tamirci değilmişsin."
+589,/FNT_ME.P;1,532,"Hmm, what splendid technique! What a riveting
+performance! You live up to your reputation.","Hmm, muhteşem teknik! Ne büyüleyici
+performans! Ününü hak ediyorsun."
+590,/FNT_ME.P;1,533,"Hmm... You have rather impressive technique.
+Not what I'd call perfect, though.","Hmm... Tekniğin oldukça etkileyici.
+Ama kusursuz diyemem."
+591,/FNT_ME.P;1,534,"You're the greatest in Babylon history?
+I can hardly believe it.","Babil tarihinin en iyisi sen misin?
+İnanmakta zorlanıyorum."
+592,/FNT_ME.P;1,535,"Egad! How did you blow away so many
+snowballs?! Such tremendous power...","Aman! Nasıl bu kadar çok
+kartopunu dağıttın?! Müthiş güç..."
+593,/FNT_ME.P;1,536,"Your power is impressive, but those rumors about
+being able to smash walls? Utter nonsense.","Gücün etkileyici ama duvarları
+parçalayabildiğin söylentileri tamamen saçma."
+594,/FNT_ME.P;1,537,"That's the extent of your power?
+Appearances certainly can be deceiving.","Gücün bu kadar mı?
+Görünüş gerçekten aldatıcı olabiliyor."
+595,/FNT_ME.P;1,538,"Ohh! With mastery like that, 
+it's no wonder they call you the ""Wind Rider""!","Oo! Böyle bir ustalıkla
+sana ""Rüzgâr Sürücüsü"" demelerine şaşmamalı!"
+596,/FNT_ME.P;1,539,"Hmm, you have the basics down.
+But you don't live up to your reputation.","Hmm, temelleri biliyorsun.
+Ama ününü hak etmiyorsun."
+597,/FNT_ME.P;1,540,"You think skills like that earn you the name
+""Wind Rider""? Please don't kid yourself.","Böyle becerilerle ""Rüzgâr Sürücüsü""
+adını mı hak ediyorsun? Kendini kandırma."
+598,/FNT_ME.P;1,541,"I can't complain about that performance.
+Your knowledge and technique were both perfect.","Bu performansa laf edemem.
+Bilgin de tekniğin de kusursuzdu."
+599,/FNT_ME.P;1,542,"You're on the right track, but it seemed to
+me your gear did more work than you did...","Doğru yoldasın ama bana göre
+aracın senden daha çok çalıştı..."
+600,/FNT_ME.P;1,543,"You may be a superb mechanic, 
+but you're woefully lacking in skill!","Süper bir tamirci olabilirsin
+ama becerin acınacak durumda!"
+601,/FNT_ME.P;1,544,"Incredible! How did you pull of such a fast
+time? Nothing seemed to faze you in the least.","İnanılmaz! Nasıl böyle hızlı bir süre
+yaptın? Hiçbir şey seni sarsmadı."
+602,/FNT_ME.P;1,545,"Hmm, not a bad time at all.
+You've got some decent gear technique.","Hmm, hiç fena bir süre değil.
+Aracı kullanma tekniğin iyi."
+603,/FNT_ME.P;1,546,"You have a lot to learn. Try working on your
+gear technique some more.","Öğreneceğin çok şey var. Aracı
+kullanma tekniğini daha çok geliştir."
+604,/FNT_ME.P;1,547,"Hmm, it performs quite well. I should implement
+this technology in my company's gears.","Hmm, gayet iyi performans gösteriyor.
+Bu teknolojiyi şirketimin araçlarına uyarlamalıyım."
+605,/FNT_ME.P;1,548,"She has quite the high-performance gear. 
+But it's no match for the gears I make.","Performansı oldukça yüksek bir aracı var.
+Ama benim araçlarımın yanına yaklaşamaz."
+606,/FNT_ME.P;1,549,"That won't do at all.
+Wave has some learning to do.","Bu hiç olmaz.
+Wave'in öğreneceği şeyler var."
+607,/FNT_ME.P;1,550,"Leave it to Jet of the Babylon Rogues
+to show off some truly impressive skills.","Babil Haydutlarından Jet'e yakışır
+gerçekten etkileyici beceriler."
+608,/FNT_ME.P;1,551,"He seems pretty good at collecting,
+but I didn't see any special techniques.","Toplamakta gayet iyi gibi görünüyor
+ama özel bir teknik görmedim."
+609,/FNT_ME.P;1,552,"I thought he was better than that!
+Unless I'm just missing something?","Daha iyi olduğunu sanırdım!
+Yoksa gözümden bir şey mi kaçıyor?"
+610,/FNT_ME.P;1,553,"What a sublime balance of power and skill!
+That's what I call the perfect trick.","Güç ve becerinin muhteşem dengesi!
+İşte ben buna kusursuz hareket derim."
+611,/FNT_ME.P;1,554,"You do exhibit some technique, 
+and yet still you rely too much on power.","Tekniğin var ama
+hâlâ güce çok fazla bağımlısın."
+612,/FNT_ME.P;1,555,"No, no. You'll never master tricks
+with power alone.","Hayır, hayır. Yalnızca güçle
+hareketlerde ustalaşamazsın."
+613,/FNT_ME.P;1,556,"What graceful grinding! I was so enchanted
+I forgot I was there to steal your moves.","Ne zarif rayda kayma! Öyle büyülendim ki
+hareketlerini çalmaya geldiğimi unuttum."
+614,/FNT_ME.P;1,557,"I was so close to discovering something...
+I must study him further.","Bir şey keşfetmeye çok yaklaşmıştım...
+Onu daha fazla incelemeliyim."
+615,/FNT_ME.P;1,558,"Jet has no grasp of any secret techniques.
+I'll just have to discover them myself.","Jet hiçbir gizli tekniği bilmiyor.
+Bizzat kendim keşfedeceğim."
+616,/FNT_ME.P;1,559,"Whew, leave it to one of the Babylon Rogues...
+She dives like she really means business.","Vay, Babil Haydutlarından bunu beklerdim...
+Dalışı gerçekten ciddi yaptığını gösteriyor."
+617,/FNT_ME.P;1,560,"Not bad, but I can dive just
+as well as she can.","Fena değil ama onun kadar
+iyi dalabilirim ben de."
+618,/FNT_ME.P;1,561,"She hasn't mastered gravity dives at all!
+Her ancestors must be turning in their graves...","Yerçekimi dalışlarında hiç ustalaşmamış!
+Atalarının kemikleri sızlıyordur..."
+619,/FNT_ME.P;1,562,"I can't believe it... my robots... defeated?
+Blast! Back to the drawing board!","İnanamıyorum... Robotlarım... yenildi mi?
+Lanet! Baştan tasarlamalıyım!"
+620,/FNT_ME.P;1,563,"Hmm, the robots could use some improvements.
+But I will perfect them and defeat Sonic!","Hmm, robotları biraz geliştirmek gerek.
+Ama onları kusursuzlaştırıp Sonic'i yeneceğim!"
+621,/FNT_ME.P;1,564,"Uwee hah hah! Complete victory is mine!
+Sometimes I'm frightened by my own genius.","Ahahah! Kesin zafer benim!
+Bazen kendi deham beni korkutuyor."
+622,/FNT_ME.P;1,565,"A decent match for [0900008A][0100000F] opponents, eh?
+It seems he's gotten stronger.","[0900008A][0100000F] rakibe karşı iyi bir yarış, ha?
+Güçlenmiş gibi görünüyor."
+623,/FNT_ME.P;1,566,"He's gotten stronger, I can tell,
+but not as much as I'd feared.","Güçlendiği belli
+ama korktuğum kadar değil."
+624,/FNT_ME.P;1,567,"He doesn't seem any stronger than he was
+before. That must have all just been rumors.","Eskisinden daha güçlü görünmüyor.
+Hepsi söylentiden ibaretmiş."
+625,/FNT_ME.P;1,568,"Who knew Jet was so quick?
+Soon they'll be calling HIM world's fastest!","Jet'in bu kadar hızlı olduğunu kim bilirdi?
+Yakında dünyanın en hızlısı O olacak!"
+626,/FNT_ME.P;1,569,"He's admittedly very quick,
+but an even match with Sonic at best.","Kuşkusuz çok hızlı
+ama en iyi ihtimalle Sonic'le başa baş."
+627,/FNT_ME.P;1,570,"Why would he take Sonic on if his speed
+pales in comparison? The fool!","Hızı Sonic'inkiyle boy ölçüşemiyorken
+neden onunla yarışır ki? Ahmak!"
+628,/FNT_ME.P;1,571,"How did you get so many Rings?! It appears
+the Babylon Rogues live up to their name.","Bu kadar Halka nasıl topladın?! Görünüşe göre
+Babil Haydutları adlarının hakkını veriyor."
+629,/FNT_ME.P;1,572,"You have talent as a bandit,
+but sadly it seems I came out on top!","Bir haydut olarak yeteneklisin
+ama ne yazık ki üstün gelen benim!"
+630,/FNT_ME.P;1,573,"You hardly grabbed any at all.
+What an embarrassment to the Rogues!","Neredeyse hiçbirini alamadın.
+Haydutların yüz karasısın!"
+631,/FNT_ME.P;1,574,"Excellent, Wave.
+A riveting performance!","Mükemmel, Wave.
+Büyüleyici performans!"
+632,/FNT_ME.P;1,575,"Hmm, you pulled off some fancy tricks,
+but you're still a step behind me.","Hmm, gösterişli hareketler yaptın
+ama hâlâ benden bir adım geridesin."
+633,/FNT_ME.P;1,576,"What dull tricks. I am several degrees more
+""hip,"" if I do say so myself!","Ne sıkıcı hareketler. Bence ben
+birkaç kat daha havalıyım!"
+634,/FNT_ME.P;1,577,"I never imagined he possessed such power!
+He could lay waste to the entire town.","Böylesine güçlü olduğunu düşünmemiştim!
+Bütün şehri yerle bir edebilir."
+635,/FNT_ME.P;1,578,"He's powerful, I'll give him that.
+But not nearly as powerful as my creations!","Güçlü, kabul ediyorum.
+Ama icatlarım kadar güçlü değil!"
+636,/FNT_ME.P;1,579,"He's not unbelievably strong at all!
+He's just big and fat!","Hiç de inanılmaz güçlü değil!
+Sadece iri ve şişman!"
+637,/FNT_ME.P;1,580,"What amazing gravity!
+I thought I would get sucked in for sure...","Ne müthiş yerçekimi!
+Kesinlikle içine çekileceğimi sandım..."
+638,/FNT_ME.P;1,581,"He has a decent grasp of gravity dives,
+but is still far from perfecting them, I see.","Yerçekimi dalışlarını iyi kavramış
+ama kusursuzlaştırmaktan çok uzak."
+639,/FNT_ME.P;1,582,"Good thing he has power going for him,
+because he has no control over gravity at all!","Neyse ki güçlü,
+çünkü yerçekimini hiç kontrol edemiyor!"
+640,/FNT_ME.P;1,583,"Now that's what I call speedy! Jet certainly
+earned his legendary reputation for a reason.","İşte buna hız derim! Jet'in efsanevi
+ününü kazanması boşuna değilmiş."
+641,/FNT_ME.P;1,584,"Hmmm. That time comes within my estimates.
+I had hoped for something faster.","Hmmm. Bu süre hesaplarıma uyuyor.
+Daha hızlı olmasını ummuştum."
+642,/FNT_ME.P;1,585,"There was barely any time left on the clock!
+Who decided that Jet was a legend, again?","Sürede neredeyse hiç zaman kalmamıştı!
+Jet'in efsane olduğuna kim karar vermişti?"
+643,/FNT_ME.P;1,586,"Ho ho ho! This data should prove sufficient.
+I must begin analyzing this power at once.","Ho ho ho! Bu veriler yeterli olmalı.
+Bu gücü hemen incelemeliyim."
+644,/FNT_ME.P;1,587,"More destruction!
+I still don't have enough data to analyze.","Daha fazla yıkım!
+Hâlâ inceleyecek yeterli verim yok."
+645,/FNT_ME.P;1,588,"You hardly broke anything at all...
+Your ancestors must be turning in their graves.","Neredeyse hiçbir şeyi kıramadın...
+Atalarının kemikleri sızlıyordur."
+646,/FNT_ME.P;1,589,"What incredible smarts! I almost wish I could
+scout her as my henchwoman...","Ne inanılmaz zeka! Neredeyse
+onu yardımcım olarak işe almak isterdim..."
+647,/FNT_ME.P;1,590,"I can see why they call her a super-mechanic.
+But her genius falls short of my own.","Ona neden süper tamirci dediklerini anlıyorum.
+Ama dehası benimkinin gerisinde."
+648,/FNT_ME.P;1,591,"If she's a ""super-mechanic"" and this is the
+best she can do, what does that make me?","O bir ""süper tamirci""yse ve en iyi yapabildiği
+buysa, ben neyim öyleyse?"
+649,/FNT_ME.P;1,592,"What skills!
+Leave it to a Babylon Rogue.","Ne beceri ama!
+Ancak bir Babil Haydudu yapardı."
+650,/FNT_ME.P;1,593,"Your technique is nothing to sniff at,
+but not enough to outsmart me.","Tekniğin hafife alınacak gibi değil
+ama beni alt etmeye yetmez."
+651,/FNT_ME.P;1,594,"I knew it. Even a powerhouse like you
+stumbles in the face of my genius!","Biliyordum. Senin gibi bir güç abidesi bile
+deham karşısında tökezliyor!"
+652,/FNT_ME.P;1,595,"It was like she was flying!
+I've never seen tricks like that.","Sanki uçuyordu!
+Böyle hareketler hiç görmemiştim."
+653,/FNT_ME.P;1,596,"Hmm, those tricks were something else.
+But everything else was average.","Hmm, o hareketler başkaydı.
+Ama geri kalan her şey sıradandı."
+654,/FNT_ME.P;1,597,"Those were all basic tricks. I need an AMAZING
+trick, or what's the point of stealing it?","Bunların hepsi basit hareketlerdi. OLAĞANÜSTÜ
+bir hareket gerek, yoksa çalmaya ne gerek var?"
+655,/FNT_ME.P;1,598,"You're even better than they say.
+I'm embarrassed that I even doubted you.","Söylenenden bile iyisin.
+Senden şüphelendiğim için utanıyorum."
+656,/FNT_ME.P;1,599,"You're every bit as good as they say.
+But you're still far from perfect!","Söyledikleri kadar iyisin.
+Ama hâlâ kusursuzluktan uzaksın!"
+657,/FNT_ME.P;1,600,"Your reputation exceeds you, I'm afraid.
+Even I can do better than that.","Korkarım ünün senden büyük.
+Ben bile daha iyisini yapabilirim."
+658,/FNT_ME.P;1,601,"Her command of gravity is astonishing...
+My robots could never perform that well.","Yerçekimi üzerindeki kontrolü şaşırtıcı...
+Robotlarım asla bu kadar iyi yapamazdı."
+659,/FNT_ME.P;1,602,"There were some problems with those
+movements. I can't get stable data.","O hareketlerde bazı sorunlar vardı.
+Tutarlı veri elde edemiyorum."
+660,/FNT_ME.P;1,603,"I already have scads of data THAT boring.
+Was she even trying?","BU kadar sıkıcı veriden zaten bolca var.
+Deniyor muydu ki?"
+661,/FNT_ME.P;1,604,"My robots couldn't touch him!
+There must be some sort of mistake...","Robotlarım ona dokunamadı bile!
+Bir hata olmalı..."
+662,/FNT_ME.P;1,605,"Jet may be good, but I needn't concern
+myself with him just yet.","Jet iyi olabilir ama şimdilik
+onun hakkında endişelenmeme gerek yok."
+663,/FNT_ME.P;1,606,"What a joke. It'll be ages before
+he can ever beat MY robots.","Tam bir şaka. BENİM robotlarımı
+yenmesi çok uzun sürer."
+664,/FNT_ME.P;1,607,"You didn't even blink! Bravo!
+I... I mean CURSES!","Gözünü bile kırpmadın! Bravo!
+Yani... LANET OLSUN!"
+665,/FNT_ME.P;1,608,"You destroyed a good number of them,
+but there are still a few left, here and there.","İyi bir kısmını yok ettin
+ama hâlâ yer yer birkaç tane kaldı."
+666,/FNT_ME.P;1,609,"You barely got any of them at all!
+Once again, my genius prevails!","Neredeyse hiçbirini yok edemedin!
+Deham bir kez daha galip!"
+667,/FNT_ME.P;1,610,"How does a big guy like you move so fast?
+I didn't give you enough credit.","Senin gibi iri biri nasıl böyle hızlı hareket ediyor?
+Seni hafife almışım."
+668,/FNT_ME.P;1,611,"A good time.
+You've got potential, Storm.","İyi bir süre.
+Potansiyelin var, Storm."
+669,/FNT_ME.P;1,612,"At this rate, it might be some 
+time before you break the record...","Bu gidişle rekoru kırman
+biraz zaman alacak..."
+670,/FNT_ME.P;1,613,"That technique was spectacular...
+Truly, worthy of a legend.","O teknik muhteşemdi...
+Gerçekten bir efsaneye yakışır."
+671,/FNT_ME.P;1,614,"Oh ho, your skills do impress.
+Your fellow Rogues would be proud.","Oho, becerilerin gerçekten etkileyici.
+Haydut arkadaşların gurur duyardı."
+672,/FNT_ME.P;1,615,"Is that all you Rogues can do?
+Show me something I don't already know!","Siz Haydutların yapabildiği bu kadar mı?
+Bilmediğim bir şey gösterin!"
+673,/FNT_ME.P;1,616,"What incredible tricks! I could conquer
+the world if I mastered this!","Ne inanılmaz hareketler! Bunlarda ustalaşırsam
+dünyayı ele geçirebilirim!"
+674,/FNT_ME.P;1,617,"Splendid tricks, to be sure,
+but not the stuff of legends.","Muhteşem hareketler, kesinlikle
+ama efsane olacak kadar değil."
+675,/FNT_ME.P;1,618,"That was nothing. I could string together
+a far better trick than that!","Bu hiçbir şeydi. Ben bundan
+çok daha iyi bir hareket yapabilirim!"
+676,/FNT_ME.P;1,619,"Only a perfect air rider could navigate
+that route. Amazing!","O güzergâhtan ancak kusursuz bir hava
+sürücüsü geçebilirdi. Harika!"
+677,/FNT_ME.P;1,620,"So close... Ah, well.
+If only you weren't such a failure...","Çok yaklaştın... Neyse.
+Keşke bu kadar beceriksiz olmasaydın..."
+678,/FNT_ME.P;1,621,"Ho ho ho!
+Too tough for you, Wave?","Ho ho ho!
+Sana çok mu zor geldi, Wave?"
+679,/FNT_ME.P;1,622,"This... this is it! The ultimate power
+I have sought all these long years!","Bu... işte bu! Uzun yıllardır
+aradığım nihai güç!"
+680,/FNT_ME.P;1,623,"Hmm, I sense great potential.
+I must collect more data...","Hmm, büyük potansiyel seziyorum.
+Daha fazla veri toplamalıyım..."
+681,/FNT_ME.P;1,624,"That's it?
+What was the point of studying that?","Bu kadar mı?
+Bunu incelemenin ne anlamı vardı?"
+682,/FNT_ME.P;1,625,"Tremendous! Flawless!
+No wonder they call him Babylon's greatest.","Müthiş! Kusursuz!
+Ona Babil'in en iyisi demeleri boşuna değil."
+683,/FNT_ME.P;1,626,"Oh ho! Not bad at all.
+But not perfect, either.","Oho! Hiç fena değil.
+Ama kusursuz da değil."
+684,/FNT_ME.P;1,627,"Is that all the Babylon Rogues can do?
+Honestly, what is all the fuss about?","Babil Haydutlarının yapabildiği bu mu?
+Gerçekten bu kadar abartılacak ne var?"
+685,/FNT_ME.P;1,628,"You landed attacks with merciless speed.
+Storm, you are a force to be reckoned with.","Acımasız bir hızla saldırdın.
+Storm, hafife alınacak biri değilsin."
+686,/FNT_ME.P;1,629,"What tremendous attacks!
+Not bad, Storm. Not bad at all.","Ne müthiş saldırılar!
+Fena değil, Storm. Hiç fena değil."
+687,/FNT_ME.P;1,630,"That was rather lacking.
+I may as well discard the data.","Oldukça yetersizdi.
+Verileri atsam daha iyi."
+688,/FNT_ME.P;1,631,"He destroyed that robot that easily?
+Jet's legendary status is well-earned!","O robotu bu kadar kolay mı yok etti?
+Jet efsane unvanını hak ediyor!"
+689,/FNT_ME.P;1,632,"He's on par with my robot.
+Not bad, Jet. Not bad at all.","Robotumla başa baş.
+Fena değil, Jet. Hiç fena değil."
+690,/FNT_ME.P;1,633,"He barely got by with his neck intact.
+Perhaps my creation was simply too powerful.","Canını zor kurtardı.
+Belki de icadım fazla güçlüydü."
+691,/FNT_ME.P;1,634,"You win. I can't help but be enchanted
+by such stunning gear skills!","Kazandın. Böylesine muhteşem araç
+kullanma becerilerine hayran kaldım!"
+692,/FNT_ME.P;1,635,"Hmm, very good.
+But I could have done just as well.","Hmm, çok iyi.
+Ama ben de aynı derecede iyi yapabilirdim."
+693,/FNT_ME.P;1,636,"Ho ho ho! What's wrong, Wave?
+Got egg on your face? Mwahaha!","Ho ho ho! Sorun ne, Wave?
+Yüzüne yumurta mı bulaştı? Muhahaha!"
+694,/FNT_ME.P;1,637,"Th-That was perfect! Not a single chance
+wasted in showing such amazing talent!","K-kusursuzdu! Böylesine inanılmaz beceriyi
+göstermek için hiçbir fırsatı kaçırmadın!"
+695,/FNT_ME.P;1,638,"Better than I'd expected.
+But still, far from perfect.","Beklediğimden iyi.
+Ama hâlâ kusursuzluktan çok uzak."
+696,/FNT_ME.P;1,639,"Ho ho ho ho! That's all he's got?
+He's just a big oaf with no skill OR spirit!","Ho ho ho ho! Yapabildiği bu kadar mı?
+Becerisi de ruhu da olmayan iri bir ahmak!"
+697,/FNT_ME.P;1,640,"Gadzooks! I had better put more research
+into studying Storm's attack power!","Aman! Storm'un saldırı gücünü
+daha fazla araştırmam gerekiyor!"
+698,/FNT_ME.P;1,641,"Oho! Storm's better than I thought,
+but he's still no real match for my robots.","Oho! Storm düşündüğümden iyi
+ama hâlâ robotlarıma rakip olamaz."
+699,/FNT_ME.P;1,642,"My robots are as powerful as I'd hoped.
+That poor Storm never stood a chance.","Robotlarım umduğum kadar güçlü.
+Zavallı Storm'un hiç şansı yoktu."
+700,/FNT_ME.P;1,643,"Not a single slip-up with those meteor bursts!
+This is rather... disconcerting...","Meteor Patlamalarında tek hata bile yok!
+Bu oldukça... endişe verici..."
+701,/FNT_ME.P;1,644,"That wasn't a perfect performance, but it was
+enough to get my attention, to say the least.","Kusursuz bir performans değildi ama
+en azından dikkatimi çekmeye yetti."
+702,/FNT_ME.P;1,645,"Bah! You can't even make the grade!
+Where's the effort? I mean, honestly!","Bah! Gerekli seviyeye bile çıkamadın!
+Çaba nerede? Cidden ama!"
+703,/FNT_ME.P;1,646,"Splendid!
+You've earned your legendary status.","Müthiş!
+Efsane unvanını hak ettin."
+704,/FNT_ME.P;1,647,"It appears you had a lot of trouble.
+But it's impressive that you beat it at all.","Çok zorlanmışsın gibi görünüyor.
+Ama başarmış olman bile etkileyici."
+705,/FNT_ME.P;1,648,"Whew! You won by the slimmest of margins.
+That could have gone either way.","Vay! Kıl payı kazandın.
+Her iki taraf da kazanabilirdi."
+706,/FNT_ME.P;1,649,"Wave is incredible! I've never seen
+anyone who could accumulate like that!","Wave inanılmaz! Böyle birikim
+yapabilen kimseyi görmedim!"
+707,/FNT_ME.P;1,650,"You built up about as much as I expected.
+I want to know more about your technique.","Beklediğim kadar biriktirdin.
+Tekniğin hakkında daha fazlasını bilmek istiyorum."
+708,/FNT_ME.P;1,651,"If that's all you could muster, then I'M
+the one who should be teaching YOU!","Elinden gelen bu kadarsa
+sana BEN ders vermeliyim!"
+709,/FNT_ME.P;1,652,"Well... I suppose the world could have
+TWO super-mechanics... Ahem.","Şey... Sanırım dünyada
+İKİ süper tamirci olabilir... Öhöm."
+710,/FNT_ME.P;1,653,"You're no super-mechanic,
+but I will admit you're quite skilled.","Süper tamirci değilsin
+ama oldukça becerikli olduğunu kabul ediyorum."
+711,/FNT_ME.P;1,654,"Ho ho ho!
+You're still just a fledgling, Wave.","Ho ho ho!
+Hâlâ toy bir kuşsun, Wave."
+712,/FNT_ME.P;1,655,"I underestimated you greatly, Jet.
+I must begin my research anew...","Seni çok hafife almışım, Jet.
+Araştırmama yeniden başlamalıyım..."
+713,/FNT_ME.P;1,656,"Humph. You collected more than I predicted...
+but still well within my margin of calculation.","Hıh. Tahminimden fazlasını topladın...
+ama hâlâ hesaplarımın sınırları içinde."
+714,/FNT_ME.P;1,657,"Hmmm.
+Exactly as my calculations predicted.","Hmmm.
+Tam da hesaplarımın öngördüğü gibi."
+715,/FNT_ME.P;1,658,"You defy gravity as if it were second nature.
+Jet the Hawk, you truly are a legend.","Yerçekimine meydan okumak sanki doğanda var.
+Şahin Jet, gerçekten bir efsanesin."
+716,/FNT_ME.P;1,659,"Your tricks aren't bad, but they lack a certain
+something. Your technique isn't worth stealing.","Hareketlerin fena değil ama bir şeyleri
+eksik. Tekniğin çalınmaya değmez."
+717,/FNT_ME.P;1,660,"Is that all you're made of, Jet?
+I overestimated you, didn't I?","Elinden gelen bu kadar mı, Jet?
+Seni fazla abartmışım, değil mi?"
+718,/FNT_ME.P;1,661,"When it comes to air riding, she's the world's
+greatest. The way she flies is just gorgeous.","Hava sürüşüne gelince dünyanın en iyisi o.
+Uçuşu gerçekten göz kamaştırıcı."
+719,/FNT_ME.P;1,662,"There was a little something off in her flying.
+Perhaps the bustle of the city distracted her?","Uçuşunda biraz tuhaflık vardı.
+Belki şehrin koşuşturması dikkatini dağıttı?"
+720,/FNT_ME.P;1,663,"Oh, that was no good at all! The flashy city
+lights must've broken her concentration.","Ah, hiç olmadı! Şehrin parlak
+ışıkları dikkatini dağıtmış olmalı."
+721,/FNT_ME.P;1,664,"What?! Look at these results! Both power
+and skill are completely off the charts!","Ne?! Bu sonuçlara bak! Hem güç
+hem beceri ölçümlerin çok ötesinde!"
+722,/FNT_ME.P;1,665,"You do well, I admit.
+And you use your head at least a bit.","İyisin, kabul ediyorum.
+Biraz da kafanı kullanıyorsun."
+723,/FNT_ME.P;1,666,"That's the best you can do?
+You're all muscle, Storm, and nothing more.","En iyi yapabildiğin bu mu?
+Sen sadece kas yığınısın, Storm."
+724,/FNT_ME.P;1,667,"Look at all that time on the clock!
+When you get serious, Storm... watch out!","Kalan zamana bak!
+Ciddileştiğinde Storm... dikkat etmek gerek!"
+725,/FNT_ME.P;1,668,"You only made a few slip-ups there, but if
+this is your best effort, it won't be enough.","Sadece birkaç hata yaptın ama
+en iyi çaban buysa yetmeyecek."
+726,/FNT_ME.P;1,669,"Aww... You barely made it!
+It's no fun when you don't even try.","Ah... Kıl payı başardın!
+Hiç uğraşmadığında eğlenceli olmuyor."
+727,/FNT_ME.P;1,670,"Curses! Just you wait!
+Next time we meet, I'll dismantle you for good!","Lanet! Bekle sen!
+Bir dahaki sefere seni tamamen dağıtacağım!"
+728,/FNT_ME.P;1,671,"Not bad, Babylon Rogues. But you didn't
+leave an itch, let alone a scratch! Mwahaha!","Fena değil, Babil Haydutları. Ama
+çizik bir yana, kaşındırmadınız bile! Muhahaha!"
+729,/FNT_ME.P;1,672,"Ho ho ho! If this is all the Rogues can do,
+the world will soon be mine!","Ho ho ho! Haydutlar ancak bunu yapabiliyorsa
+dünya yakında benim olacak!"
+730,/FNT_ME.P;1,673,1234567890ABCDEFGHIJKLMNOPQRSTUVWXYZ,1234567890ABCDEFGHIJKLMNOPQRSTUVWXYZ
+731,/FNT_ME.P;1,674,"First, let's practice starting a race!
+Match your timing to the ghost's
+so that you cross the starting
+line the moment the countdown
+hits zero.","Önce yarışa başlamayı çalışalım!
+Hayaletin zamanlamasını yakala
+ve geri sayım tam
+sıfıra ulaştığında
+başlangıç çizgisini geç."
+732,/FNT_ME.P;1,675,"Press [07000102] in the trick zone to perform
+a trick. When you do a trick, you will
+gain Gravity Points based on the rank
+of the trick.
+Try to time your tricks just right!","Hareket bölgesinde [07000102] tuşuna bas
+ve bir hareket yap. Hareketinin
+derecesine göre yerçekimi
+puanı kazanırsın.
+Zamanlamayı iyi ayarla!"
+733,/FNT_ME.P;1,676,"Move the left analog stick
+and hold [07000103] to turn using
+Gravity Control.
+Release [07000103] to dash off
+in the direction you are facing.","Sol analog çubuğu hareket ettir
+ve [07000103] tuşunu basılı tutarak
+yerçekimi kontrolüyle dön.
+[07000103] tuşunu bırakınca
+baktığın yöne hızla atılırsın."
+734,/FNT_ME.P;1,677,"Press and hold [07000105] or [07000106]
+to activate Gravity Dive!
+You'll enter into a super dash
+and pull in all sorts of objects
+around you.","[07000105] veya [07000106] tuşunu basılı tut
+ve yerçekimi dalışını etkinleştir!
+Süper hızlanmaya geçersin
+ve çevrendeki çeşitli
+nesneleri kendine çekersin."
+735,/FNT_ME.P;1,678,"After saving up some Rings,
+you can press [07000104] to GEAR-CHANGE.
+Power up your gear with performance
+boosts, special skills, and more to gain
+an edge in the race!","Biraz Halka biriktirdikten sonra
+[07000104] tuşuyla araç değiştir.
+Aracına performans artışı,
+özel yetenekler ve başka güçler ekleyerek
+yarışta avantaj kazan!"
+736,/FNT_ME.P;1,679,"Connect with floating objects
+during a gravity dive for some
+extra dash.
+Try landing on objects in succession
+to pick up some serious speed!","Yerçekimi dalışı sırasında
+havada süzülen nesnelere çarp
+ve biraz daha hızlan.
+Art arda nesnelere konarak
+müthiş hız kazanmaya çalış!"
+737,/FNT_ME.P;1,680,"With Gravity Control, you can even race
+along walls! Press and hold [07000103] mid-trick
+to activate Gravity Control. Use the left
+analog stick to orient yourself with the wall,
+then release [07000103] to land on it and keep going!","Yerçekimi kontrolüyle duvarlarda
+bile yarışabilirsin! Hareket sırasında [07000103] basılı tut.
+Yerçekimi kontrolü etkinleşince sol
+analog çubukla duvara doğru yönel,
+[07000103] tuşunu bırak ve duvarda ilerle!"
+738,/FNT_ME.P;1,681,"The ""grind"" gear option allows you
+to GRIND on top of rails.
+First, save up some Rings, then use
+[07000104] to select ""Grind."" Once it's selected,
+approach a rail and press [07000102] to grind.","Rayda kayma seçeneğiyle
+rayların üzerinde kayabilirsin.
+Önce Halka biriktir, sonra
+[07000104] ile Rayda Kaymayı seç.
+Raya yaklaş ve [07000102] ile kaymaya başla."
+739,/FNT_ME.P;1,682,"You can send obstacles flying if
+you're riding a BIKE or a WHEEL.
+First, save up some Rings, then use [07000104] to
+select ""Bike"". Once it's selected, you can
+destroy obstacles by running them down.","BİSİKLET ya da TEKERLEK
+kullanırken engelleri savurabilirsin.
+Önce Halka biriktir ve [07000104] ile
+Bisikleti seç. Artık engelleri
+üzerlerinden geçerek yok edebilirsin."
+740,/FNT_ME.P;1,683,"You can take to the skies if you're aboard
+an AIR RIDER. First, save up some Rings, 
+then use [07000104] to select ""Air Ride.""
+Once it's selected, you can use the catapults
+to soar skyward.","Bir HAVA SÜRÜCÜSÜ ile
+gökyüzüne çıkabilirsin. Önce Halka topla,
+sonra [07000104] ile Hava Sürüşünü seç.
+Seçtikten sonra rampaları kullanıp
+havaya fırlayabilirsin."
+741,/FNT_ME.P;1,684,"Perform a start dash
+within [090000C9][0100000F] seconds!","Başlangıç hızlanmasını
+[090000C9][0100000F] saniye içinde yap!"
+742,/FNT_ME.P;1,685,"Perform an A-Rank trick
+within [090000CA][0100000F] seconds!","A dereceli bir hareketi
+[090000CA][0100000F] saniye içinde yap!"
+743,/FNT_ME.P;1,686,"Use Gravity Control to reach
+the Goal within [090000CB][0100000F] seconds!","Yerçekimi kontrolüyle
+[090000CB][0100000F] saniye içinde hedefe ulaş!"
+744,/FNT_ME.P;1,687,"Perform a gravity dive to reach the
+goal in under [090000CC][0100000F] seconds!","Yerçekimi dalışı yap ve hedefe
+[090000CC][0100000F] saniye dolmadan ulaş!"
+745,/FNT_ME.P;1,688,"Gear-change to power up and reach
+the goal in under [090000CD][0100000F] seconds!","Araç değiştirip güçlen ve hedefe
+[090000CD][0100000F] saniye dolmadan ulaş!"
+746,/FNT_ME.P;1,689,"Perform [090000CE][0100000F] or more meteor bursts
+before reaching the goal!","En az [090000CE][0100000F] Meteor Patlaması yap
+ve hedefe ulaş!"
+747,/FNT_ME.P;1,690,"Use Gravity Control to ride along
+the wall and snatch the targets!","Yerçekimi kontrolüyle duvarda ilerle
+ve hedefleri kap!"
+748,/FNT_ME.P;1,691,"Perform at least [090000D0][0100000F] grinds before
+reaching the goal!","En az [090000D0][0100000F] kez rayda kay ve
+hedefe ulaş!"
+749,/FNT_ME.P;1,692,"Smash at least [090000D1][0100000F] cars before
+reaching the goal!","En az [090000D1][0100000F] arabayı parçala ve
+hedefe ulaş!"
+750,/FNT_ME.P;1,693,"Perform at least [090000D2][0100000F] air rides
+before reaching the goal!","En az [090000D2][0100000F] hava sürüşü yap
+ve hedefe ulaş!"
+751,/FNT_ME.P;1,694,"A really close start will get you
+extra GP!","Tam zamanında başlarsan
+fazladan YP kazanırsın!"
+752,/FNT_ME.P;1,695,"Perform a series of impressive
+tricks to build up Gravity Points!","Yerçekimi puanı biriktirmek için
+etkileyici hareketler yap!"
+753,/FNT_ME.P;1,696,"You can use this ability in lots
+of places, so try it as soon as
+you can!","Bu yeteneği pek çok yerde
+kullanabilirsin, bu yüzden
+hemen dene!"
+754,/FNT_ME.P;1,697,"You will stop when your GP
+reaches 0. Watch the gauge
+in the lower left!","YP sıfıra ulaşınca
+durursun. Sol alttaki
+göstergeye dikkat et!"
+755,/FNT_ME.P;1,698,"Some gears transform in addition
+to powering up!","Bazı araçlar güçlenmenin
+yanı sıra dönüşür!"
+756,/FNT_ME.P;1,699,"Gravity dive if you spot something
+you can meteor burst off of!","Meteor Patlaması yapabileceğin nesne
+görürsen yerçekimi dalışına geç!"
+757,/FNT_ME.P;1,700,"In addition to walls, you might
+also be able to access other
+hidden routes...","Duvarların yanı sıra
+başka gizli güzergâhlara da
+ulaşabilirsin..."
+758,/FNT_ME.P;1,701,"If you come across a broken rail,
+press [07000102] to bridge the gap!","Kırık bir rayla karşılaşırsan
+boşluğu aşmak için [07000102] tuşuna bas!"
+759,/FNT_ME.P;1,702,"On this gear, I bet you could
+smash through blocked doorways.","Bu araçla kapalı geçitleri
+parçalayabilirsin."
+760,/FNT_ME.P;1,703,"This gear is my specialty.
+Pass through dash rings
+to pick up speed!","Bu araç benim uzmanlığım.
+Hız kazanmak için
+hızlanma halkalarından geç!"
+761,/FNT_ME.P;1,704,"First, let's practice starting a race!
+Match your timing to the ghost's
+so that you cross the starting 
+line the moment the countdown
+hits zero.","Önce yarışa başlamayı çalışalım!
+Hayaletin zamanlamasını yakala
+ve geri sayım tam
+sıfıra ulaştığında
+başlangıç çizgisini geç."
+762,/FNT_ME.P;1,705,"Press [07000102] in the trick zone to perform
+a trick. When you do a trick, you will
+gain Gravity Points based on the rank
+of the trick. 
+Try to time your tricks just right!","Hareket bölgesinde [07000102] tuşuna bas
+ve bir hareket yap. Hareketinin
+derecesine göre yerçekimi
+puanı kazanırsın.
+Zamanlamayı iyi ayarla!"
+763,/FNT_ME.P;1,706,"Move the Control Stick
+and hold [07000103] to turn using
+Gravity Control.
+Release [07000103] to dash off
+in the direction you are facing.","Kontrol çubuğunu hareket ettir
+ve [07000103] tuşunu basılı tutarak
+yerçekimi kontrolüyle dön.
+[07000103] tuşunu bırakınca
+baktığın yöne hızla atılırsın."
+764,/FNT_ME.P;1,707,"Press [07000105] or [07000106]
+to activate Gravity Dive!
+You'll enter into a super dash
+and pull in all sorts of objects
+around you.","[07000105] veya [07000106] tuşuna bas
+ve yerçekimi dalışını etkinleştir!
+Süper hızlanmaya geçersin
+ve çevrendeki çeşitli
+nesneleri kendine çekersin."
+765,/FNT_ME.P;1,708,"After saving up some rings,
+you can press [07000104] to GEAR-CHANGE.
+Power up your gear with performance
+boosts, special skills, and more to gain
+an edge in the race!","Biraz Halka biriktirdikten sonra
+[07000104] tuşuyla araç değiştir.
+Aracına performans artışı,
+özel yetenekler ve başka güçler ekleyerek
+yarışta avantaj kazan!"
+766,/FNT_ME.P;1,710,"With Gravity Control, you can even race
+along walls! Press and hold [07000103] mid-trick
+to activate Gravity Control. Use the
+Control stick to orient yourself with the wall,
+then release [07000103] to land on it and keep going!","Yerçekimi kontrolüyle duvarlarda
+bile yarışabilirsin! Hareket sırasında [07000103] basılı tut.
+Yerçekimi kontrolü etkinleşince
+kontrol çubuğuyla duvara yönel,
+[07000103] tuşunu bırak ve duvarda ilerle!"
+767,/FNT_ME.P;1,711,"The ""grind"" gear option allows you
+to GRIND on top of rails.
+First, save up some Rings, then use 
+[07000104] to select ""Grind."" Once it's selected,
+approach a rail and press [07000102] to grind.","Rayda kayma seçeneğiyle
+rayların üzerinde kayabilirsin.
+Önce Halka biriktir, sonra
+[07000104] ile Rayda Kaymayı seç.
+Raya yaklaş ve [07000102] ile kaymaya başla."
+768,/FNT_ME.P;1,712,"You can send obstacles flying if you're
+riding a BIKE or a WHEEL.
+First, save up some Rings, then use [07000104] to
+select ""Bike"". Once it's selected, you can
+destroy obstacles by running them down.","BİSİKLET ya da TEKERLEK
+kullanırken engelleri savurabilirsin.
+Önce Halka biriktir ve [07000104] ile
+Bisikleti seç. Artık engelleri
+üzerlerinden geçerek yok edebilirsin."
+769,/FNT_ME.P;1,713,"You can take to the skies if you're aboard
+an AIR RIDER. First, save up some Rings,
+then use [07000104] to select ""Air Ride.""
+Once it's selected, you can use the catapults
+to soar skyward.","Bir HAVA SÜRÜCÜSÜ ile
+gökyüzüne çıkabilirsin. Önce Halka topla,
+sonra [07000104] ile Hava Sürüşünü seç.
+Seçtikten sonra rampaları kullanıp
+havaya fırlayabilirsin."
+770,/FNT_ME.P;1,736,"Tilt the Wii Remote and
+hold [07000103] to turn using
+Gravity Control.
+Release [07000103] to dash off
+in the direction you are facing.","Wii Kumandasını eğ ve
+[07000103] tuşunu basılı tutarak
+yerçekimi kontrolüyle dön.
+[07000103] tuşunu bırakınca
+baktığın yöne hızla atılırsın."
+771,/FNT_ME.P;1,737,"Shake the Wii Remote up and
+down to activate Gravity Dive!
+You'll enter into a super dash
+and pull in all sorts of objects
+around you.","Wii Kumandasını yukarı aşağı
+sallayarak yerçekimi dalışına geç!
+Süper hızlanmaya geçersin
+ve çevrendeki çeşitli
+nesneleri kendine çekersin."
+772,/FNT_ME.P;1,740,"You can use Gravity Control to ride up
+along the walls!
+Press [07000103] while performing a trick to activate
+Gravity Control! Tilt the Wii Remote to face
+the wall, then release [07000103] to run along it!","Yerçekimi kontrolüyle duvarlarda
+bile yarışabilirsin!
+Hareket sırasında [07000103] tuşuna bas ve
+yerçekimi kontrolünü aç! Wii Kumandasını duvara
+çevir, [07000103] tuşunu bırak ve duvarda ilerle!"
+773,/FNT_ME.P;1,742,"You can send obstacles flying if you're
+riding a BIKE or a WHEEL.
+First, save up some Rings, then use [07000104]
+to select ""Bike"". Once it's selected, you can
+destroy obstacles by running them down.","BİSİKLET ya da TEKERLEK
+kullanırken engelleri savurabilirsin.
+Önce Halka biriktir ve [07000104]
+ile Bisikleti seç. Artık engelleri
+üzerlerinden geçerek yok edebilirsin."
+774,/FNT_ME.P;1,766,"Point the Wii Remote while
+holding [07000103] to turn using
+Gravity Control.
+Release [07000103] to dash off in
+the direction you are facing.","Wii Kumandasını yönelt ve
+[07000103] tuşunu basılı tutarak
+yerçekimi kontrolüyle dön.
+[07000103] tuşunu bırakınca
+baktığın yöne hızla atılırsın."
+775,/FNT_ME.P;1,767,"Shake the Wii Remote up
+and down to activate Gravity Dive!
+You'll enter into a super dash
+and pull in all sorts of objects
+around you.","Wii Kumandasını yukarı aşağı
+sallayarak yerçekimi dalışına geç!
+Süper hızlanmaya geçersin
+ve çevrendeki çeşitli
+nesneleri kendine çekersin."
+776,/FNT_ME.P;1,770,"With Gravity Control, you can even race
+along walls! Press and hold [07000103] mid-trick
+to activate Gravity Control. Tilt the Wii
+Remote toward the wall,
+then release [07000103] to land on it and keep going!","Yerçekimi kontrolüyle duvarlarda
+bile yarışabilirsin! Hareket sırasında [07000103] basılı tut.
+Yerçekimi kontrolü etkinleşince Wii
+Kumandasını duvara yönelt,
+[07000103] tuşunu bırak ve duvarda ilerle!"
+777,/FNT_ME.P;1,771,"The ""grind"" gear option allows you
+to GRIND on top of rails.
+First, save up some Rings, then use [07000104]
+to select ""Grind."" Once it's selected,
+approach a rail and press [07000102] to grind.","Rayda kayma seçeneğiyle
+rayların üzerinde kayabilirsin.
+Önce Halka biriktir ve [07000104]
+ile Rayda Kaymayı seç.
+Raya yaklaş ve [07000102] ile kaymaya başla."
+778,/FNT_ME.P;1,772,"You can send obstacles flying if you're
+riding a BIKE or a WHEEL.
+First, save up some Rings, then use [07000104]
+to select ""Bike"". Once it's selected,
+you can destroy obstacles by running them down.","BİSİKLET ya da TEKERLEK
+kullanırken engelleri savurabilirsin.
+Önce Halka biriktir ve [07000104]
+ile Bisikleti seç. Artık engelleri
+üzerlerinden geçerek yok edebilirsin."
+779,/FNT_ME.P;1,773,"You can take to the skies if you're aboard an
+AIR RIDER. First, save up some Rings,
+then use [07000104] to select ""Air Ride.""
+Once it's selected, you can use the catapults
+to soar skyward.","Bir HAVA SÜRÜCÜSÜ ile
+gökyüzüne çıkabilirsin. Önce Halka topla,
+sonra [07000104] ile Hava Sürüşünü seç.
+Seçtikten sonra rampaları kullanıp
+havaya fırlayabilirsin."
+780,/FNT_ME.P;1,794,1,1
+781,/FNT_ME.P;1,795,2,2
+782,/FNT_ME.P;1,796,100,100
+783,/FNT_ME.P;1,797,15,15
+784,/FNT_ME.P;1,799,520,520
+785,/FNT_ME.P;1,803,21,21
+786,/FNT_ME.P;1,804,90,90
+787,/FNT_ME.P;1,805,10,10
+788,/FNT_ME.P;1,806,9,9
+789,/FNT_ME.P;1,808,30,30
+790,/FNT_ME.P;1,811,14,14
+791,/FNT_ME.P;1,813,18,18
+792,/FNT_ME.P;1,814,7,7
+793,/FNT_ME.P;1,815,800,800
+794,/FNT_ME.P;1,817,8,8
+795,/FNT_ME.P;1,818,6,6
+796,/FNT_ME.P;1,821,75,75
+797,/FNT_ME.P;1,822,26,26
+798,/FNT_ME.P;1,826,0,0
+799,/FNT_ME.P;1,828,12,12
+800,/FNT_ME.P;1,829,125,125
+801,/FNT_ME.P;1,831,22,22
+802,/FNT_ME.P;1,834,110,110
+803,/FNT_ME.P;1,836,20,20
+804,/FNT_ME.P;1,837,130,130
+805,/FNT_ME.P;1,838,36,36
+806,/FNT_ME.P;1,845,52,52
+807,/FNT_ME.P;1,846,70,70
+808,/FNT_ME.P;1,848,16,16
+809,/FNT_ME.P;1,856,600,600
+810,/FNT_ME.P;1,858,50,50
+811,/FNT_ME.P;1,859,28,28
+812,/FNT_ME.P;1,862,120,120
+813,/FNT_ME.P;1,871,95,95
+814,/FNT_ME.P;1,872,34,34
+815,/FNT_ME.P;1,878,13,13
+816,/FNT_ME.P;1,882,850,850
+817,/FNT_ME.P;1,887,17,17
+818,/FNT_ME.P;1,889,45,45
+819,/FNT_ME.P;1,890,23,23
+820,/FNT_ME.P;1,891,700,700
+821,/FNT_ME.P;1,913,80,80
+822,/FNT_ME.P;1,932,135,135
+823,/FNT_ME.P;1,933,196,196
+824,/FNT_ME.P;1,934,0.5,0.5

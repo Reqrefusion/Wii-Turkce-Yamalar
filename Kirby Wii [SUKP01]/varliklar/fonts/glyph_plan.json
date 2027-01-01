@@ -1,0 +1,2543 @@
+{
+  "pixel_convention": "I4 grayscale L or IA4 luminance/alpha LA PNG; 8-bit channels quantize to nearest 4-bit native nibble",
+  "fonts": {
+    "CommonEB.brfnt": {
+      "source_sha256": "37bf10da688142e3553dd798fc2dfb2d7ff0bbc5470b4b9f3a9eb6b4b47d32b6",
+      "baseline_generated_sha256": "f8b2e2c7306752f124861e30ad05b5361a001679bc728b2cb864181711dca465",
+      "source_layout": {
+        "cw": 29,
+        "ch": 39,
+        "base": 32,
+        "maxcw": 33,
+        "sheet_size": 2048,
+        "sheets": 60,
+        "fmt": 0,
+        "rows": 1,
+        "cols": 3,
+        "tw": 32,
+        "th": 128,
+        "ptr": 96,
+        "first": 0,
+        "last": 178
+      },
+      "patched_layout": {
+        "cw": 29,
+        "ch": 39,
+        "base": 32,
+        "maxcw": 33,
+        "sheet_size": 2048,
+        "sheets": 60,
+        "fmt": 0,
+        "rows": 1,
+        "cols": 3,
+        "tw": 32,
+        "th": 128,
+        "ptr": 96,
+        "first": 0,
+        "last": 178
+      },
+      "native_cmap_delta": {
+        "removed": {
+          "U+FF15": 173,
+          "U+FF16": 174,
+          "U+FF17": 175,
+          "U+FF18": 176,
+          "U+FF19": 177,
+          "U+FF58": 178
+        },
+        "added": {
+          "U+011E": 169,
+          "U+011F": 168,
+          "U+0130": 171,
+          "U+0131": 170,
+          "U+015E": 173,
+          "U+015F": 172
+        },
+        "remapped": {}
+      },
+      "generator_cmap_changes": [
+        {
+          "eski_glif": 178,
+          "eski_kod": "U+FF58",
+          "yeni_kod": "U+011E",
+          "yeni_glif": 169
+        },
+        {
+          "eski_glif": 177,
+          "eski_kod": "U+FF19",
+          "yeni_kod": "U+011F",
+          "yeni_glif": 168
+        },
+        {
+          "eski_glif": 176,
+          "eski_kod": "U+FF18",
+          "yeni_kod": "U+0130",
+          "yeni_glif": 171
+        },
+        {
+          "eski_glif": 175,
+          "eski_kod": "U+FF17",
+          "yeni_kod": "U+0131",
+          "yeni_glif": 170
+        },
+        {
+          "eski_glif": 174,
+          "eski_kod": "U+FF16",
+          "yeni_kod": "U+015E",
+          "yeni_glif": 173
+        },
+        {
+          "eski_glif": 173,
+          "eski_kod": "U+FF15",
+          "yeni_kod": "U+015F",
+          "yeni_glif": 172
+        }
+      ],
+      "glyphs": {
+        "ğ": {
+          "codepoint": 287,
+          "gid": 168,
+          "sheet_xy": [
+            56,
+            1,
+            1
+          ],
+          "metric": [
+            3,
+            18,
+            24
+          ],
+          "source_base_codepoint": 103,
+          "source_base_gid": 71,
+          "source_base_metric": [
+            3,
+            18,
+            24
+          ],
+          "source_base_pixel_sha256": "2ae75f52ab036fe2d2e945ecd22c5fbc1f1bac27b600ced08c4550f212ee5635",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "f4a727cf78bf9db2a8ca54d370a75f6f8c05c1545a74c05229fbcfc0162e64b0",
+          "png": "U011F.png",
+          "source_slot_metric": [
+            4,
+            19,
+            27
+          ],
+          "source_slot_pixel_sha256": "18cd5546e3109a15103898a7df3916c3a606edd26c3a34a04f3467553df56f86"
+        },
+        "Ğ": {
+          "codepoint": 286,
+          "gid": 169,
+          "sheet_xy": [
+            56,
+            1,
+            41
+          ],
+          "metric": [
+            2,
+            23,
+            28
+          ],
+          "source_base_codepoint": 71,
+          "source_base_gid": 39,
+          "source_base_metric": [
+            2,
+            23,
+            28
+          ],
+          "source_base_pixel_sha256": "b4b6193deca615da1044f663f35d09d2a84782c4faef47a09796f65fa2cd0491",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "d44cbd117d84adc08df92b2f45cc0e112747b14b37412b210eace4ede0e58f48",
+          "png": "U011E.png",
+          "source_slot_metric": [
+            5,
+            11,
+            21
+          ],
+          "source_slot_pixel_sha256": "7a294648525a070819928cef0f3b9f6de45ac71704767515400c549f0f0200dc"
+        },
+        "ı": {
+          "codepoint": 305,
+          "gid": 170,
+          "sheet_xy": [
+            56,
+            1,
+            81
+          ],
+          "metric": [
+            3,
+            8,
+            14
+          ],
+          "source_base_codepoint": 105,
+          "source_base_gid": 73,
+          "source_base_metric": [
+            3,
+            8,
+            14
+          ],
+          "source_base_pixel_sha256": "160b15ebbdd1684120f4d03a165014a3c74a3239b60d201e65e88ebb74f7b34c",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "5f74696dde3965016116bf7167791de752288cbf4e684663e93933dd2a368535",
+          "png": "U0131.png",
+          "source_slot_metric": [
+            4,
+            18,
+            26
+          ],
+          "source_slot_pixel_sha256": "e669ed56368a3ea83d3f94b74494e41a909e37005df9d10915860298e10999d9"
+        },
+        "İ": {
+          "codepoint": 304,
+          "gid": 171,
+          "sheet_xy": [
+            57,
+            1,
+            1
+          ],
+          "metric": [
+            2,
+            7,
+            12
+          ],
+          "source_base_codepoint": 73,
+          "source_base_gid": 41,
+          "source_base_metric": [
+            2,
+            7,
+            12
+          ],
+          "source_base_pixel_sha256": "d0580d7e69f76244ac17bd74e2ac306eb5dfa3bcc7ea980a171877cb65b5b4df",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "c83587e44122fd7f45a14a59b28840ac401366a9e43255d572f7c31e85d93946",
+          "png": "U0130.png",
+          "source_slot_metric": [
+            3,
+            19,
+            26
+          ],
+          "source_slot_pixel_sha256": "90fa9e0c203c31876152fb1c24e57542621e4edea447b56eed13799942722616"
+        },
+        "ş": {
+          "codepoint": 351,
+          "gid": 172,
+          "sheet_xy": [
+            57,
+            1,
+            41
+          ],
+          "metric": [
+            3,
+            16,
+            22
+          ],
+          "source_base_codepoint": 115,
+          "source_base_gid": 83,
+          "source_base_metric": [
+            3,
+            16,
+            22
+          ],
+          "source_base_pixel_sha256": "fd896aae4bac196810fc9c4139a19e0aa49182912e6f5b1f0faa05048c4ee496",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "d94c9f46ce559ae04217458b961c9a573ff82a7d94e30944db730c15263a4de9",
+          "png": "U015F.png",
+          "source_slot_metric": [
+            4,
+            20,
+            28
+          ],
+          "source_slot_pixel_sha256": "35e517819322850c0a5403ff68a5380cb6c62f8a3e281bc2ec160e72c1ebc66c"
+        },
+        "Ş": {
+          "codepoint": 350,
+          "gid": 173,
+          "sheet_xy": [
+            57,
+            1,
+            81
+          ],
+          "metric": [
+            3,
+            19,
+            25
+          ],
+          "source_base_codepoint": 83,
+          "source_base_gid": 51,
+          "source_base_metric": [
+            3,
+            19,
+            25
+          ],
+          "source_base_pixel_sha256": "5dafcafd6c60cf1f790edff3cb5a26a10218c08961b6fbb6d4739d6c275054c8",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "f37b565c8efaf0f488668588f426c1c67590d5c65a1934815e5c9a14abce1c43",
+          "png": "U015E.png",
+          "source_slot_metric": [
+            3,
+            19,
+            26
+          ],
+          "source_slot_pixel_sha256": "626a0bdcb3ef4488bdefe9d3811c144011eacdf78d1cd782d004ea785bad17d1"
+        }
+      },
+      "baseline_without_editable_pixels_sha256": "53a8832ccad8f5756ea9663148ad8d1ff8958693992c6da7f0ba8145126e6774"
+    },
+    "CommonEBOL.brfnt": {
+      "source_sha256": "e8df02d5c31b1c160c97f270bf09d586eabc352628458298accd5fbc4a2ce4d5",
+      "baseline_generated_sha256": "4b9ea58cce213a72b6e07ff5c6b7a00b570c680a5292fae4adfd226bc2024468",
+      "source_layout": {
+        "cw": 32,
+        "ch": 39,
+        "base": 32,
+        "maxcw": 33,
+        "sheet_size": 131072,
+        "sheets": 2,
+        "fmt": 2,
+        "rows": 31,
+        "cols": 3,
+        "tw": 1024,
+        "th": 128,
+        "ptr": 96,
+        "first": 0,
+        "last": 180
+      },
+      "patched_layout": {
+        "cw": 32,
+        "ch": 39,
+        "base": 32,
+        "maxcw": 33,
+        "sheet_size": 131072,
+        "sheets": 2,
+        "fmt": 2,
+        "rows": 31,
+        "cols": 3,
+        "tw": 1024,
+        "th": 128,
+        "ptr": 96,
+        "first": 0,
+        "last": 180
+      },
+      "native_cmap_delta": {
+        "removed": {
+          "U+FF15": 175,
+          "U+FF16": 176,
+          "U+FF17": 177,
+          "U+FF18": 178,
+          "U+FF19": 179,
+          "U+FF58": 180
+        },
+        "added": {
+          "U+011E": 171,
+          "U+011F": 170,
+          "U+0130": 173,
+          "U+0131": 172,
+          "U+015E": 175,
+          "U+015F": 174
+        },
+        "remapped": {}
+      },
+      "generator_cmap_changes": [
+        {
+          "eski_glif": 180,
+          "eski_kod": "U+FF58",
+          "yeni_kod": "U+011E",
+          "yeni_glif": 171
+        },
+        {
+          "eski_glif": 179,
+          "eski_kod": "U+FF19",
+          "yeni_kod": "U+011F",
+          "yeni_glif": 170
+        },
+        {
+          "eski_glif": 178,
+          "eski_kod": "U+FF18",
+          "yeni_kod": "U+0130",
+          "yeni_glif": 173
+        },
+        {
+          "eski_glif": 177,
+          "eski_kod": "U+FF17",
+          "yeni_kod": "U+0131",
+          "yeni_glif": 172
+        },
+        {
+          "eski_glif": 176,
+          "eski_kod": "U+FF16",
+          "yeni_kod": "U+015E",
+          "yeni_glif": 175
+        },
+        {
+          "eski_glif": 175,
+          "eski_kod": "U+FF15",
+          "yeni_kod": "U+015F",
+          "yeni_glif": 174
+        }
+      ],
+      "glyphs": {
+        "ğ": {
+          "codepoint": 287,
+          "gid": 170,
+          "sheet_xy": [
+            1,
+            496,
+            81
+          ],
+          "metric": [
+            1,
+            22,
+            24
+          ],
+          "source_base_codepoint": 103,
+          "source_base_gid": 71,
+          "source_base_metric": [
+            1,
+            22,
+            24
+          ],
+          "source_base_pixel_sha256": "35d2f4e32154ba9177d04ed81c44d917fee0a949f73d0cdc65864bed847aea89",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "e04766972544f80d94729fc5306a36c5e7c67e5a172380a50df942f8c4c68f92",
+          "png": "U011F.png",
+          "source_slot_metric": [
+            2,
+            23,
+            27
+          ],
+          "source_slot_pixel_sha256": "b19009abf6a6c4f2381886e28d84815242678d0ba10ae578c590b718d4080b08"
+        },
+        "Ğ": {
+          "codepoint": 286,
+          "gid": 171,
+          "sheet_xy": [
+            1,
+            529,
+            81
+          ],
+          "metric": [
+            0,
+            27,
+            28
+          ],
+          "source_base_codepoint": 71,
+          "source_base_gid": 39,
+          "source_base_metric": [
+            0,
+            27,
+            28
+          ],
+          "source_base_pixel_sha256": "810a807af689c00f576e812379c874504781753897e6cdeef01377984bcfbbb4",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "5585ee0666beaec1a247d36380ad5d16bf99fb640f24b8ae39d1238f93abaca8",
+          "png": "U011E.png",
+          "source_slot_metric": [
+            3,
+            15,
+            21
+          ],
+          "source_slot_pixel_sha256": "dce6a7d2bd35b85229215233594e0e0997357a2a95c49fda5985f1b0f4210424"
+        },
+        "ı": {
+          "codepoint": 305,
+          "gid": 172,
+          "sheet_xy": [
+            1,
+            562,
+            81
+          ],
+          "metric": [
+            1,
+            12,
+            14
+          ],
+          "source_base_codepoint": 105,
+          "source_base_gid": 73,
+          "source_base_metric": [
+            1,
+            12,
+            14
+          ],
+          "source_base_pixel_sha256": "96090da06b68339252dda68e14c0c0ea356b3a35682cc470c8770b1e2fa49ff0",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "c7339539956f4147b6f165bab3c1378cc83085de8cce702f0dacb39340fceee6",
+          "png": "U0131.png",
+          "source_slot_metric": [
+            2,
+            22,
+            26
+          ],
+          "source_slot_pixel_sha256": "a9808fe0b18ac0b0b6cdcfbfd0ccf3f76819201ccb4f1e53ab75d741b5a89b5a"
+        },
+        "İ": {
+          "codepoint": 304,
+          "gid": 173,
+          "sheet_xy": [
+            1,
+            595,
+            81
+          ],
+          "metric": [
+            0,
+            11,
+            12
+          ],
+          "source_base_codepoint": 73,
+          "source_base_gid": 41,
+          "source_base_metric": [
+            0,
+            11,
+            12
+          ],
+          "source_base_pixel_sha256": "ce36a226c308c11bf8b98fb3bfca1b0490a14c6bdb544af3e284b253a149c357",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "979ca3fcfce76aba3d4f44f1dc85440d2645bbf7b8b24b136635d3e1aab39cd5",
+          "png": "U0130.png",
+          "source_slot_metric": [
+            1,
+            23,
+            26
+          ],
+          "source_slot_pixel_sha256": "906e15b972a029d698e1f7e0956ad070f3257c872a9ac5eed4eb6d248260f419"
+        },
+        "ş": {
+          "codepoint": 351,
+          "gid": 174,
+          "sheet_xy": [
+            1,
+            628,
+            81
+          ],
+          "metric": [
+            1,
+            20,
+            22
+          ],
+          "source_base_codepoint": 115,
+          "source_base_gid": 83,
+          "source_base_metric": [
+            1,
+            20,
+            22
+          ],
+          "source_base_pixel_sha256": "d87c4f4e6e23d90908d5ec6df0a5616df5ff0cbfddd41a53a16f54993f4ed64a",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "4738926999bae3e63cab6961a54800cb81688db69475d536a3c94478176c1e93",
+          "png": "U015F.png",
+          "source_slot_metric": [
+            2,
+            24,
+            28
+          ],
+          "source_slot_pixel_sha256": "e4b1f48d3a61c1ffe784829e6c4b04e9527fdeb0de15abb1bb80f457bfa7fc48"
+        },
+        "Ş": {
+          "codepoint": 350,
+          "gid": 175,
+          "sheet_xy": [
+            1,
+            661,
+            81
+          ],
+          "metric": [
+            1,
+            23,
+            25
+          ],
+          "source_base_codepoint": 83,
+          "source_base_gid": 51,
+          "source_base_metric": [
+            1,
+            23,
+            25
+          ],
+          "source_base_pixel_sha256": "cdac067b068e72892d91181b2a28002964b5348f3fff800677bbbfce38b0ae55",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "6b40e00473b7205944c3677d6994f8e84fb86f87242f61c5a45015778b35cd96",
+          "png": "U015E.png",
+          "source_slot_metric": [
+            1,
+            23,
+            26
+          ],
+          "source_slot_pixel_sha256": "38a036b45485fd7efc03e5626e16d7bc6849ebae0b1f2a91e756e05902de1bef"
+        }
+      },
+      "baseline_without_editable_pixels_sha256": "6d55456e02a589e2c9cf1ae354add1f169289088f072b92ffd8419373418fc4e"
+    },
+    "CommonEBOLP.brfnt": {
+      "source_sha256": "396e37676ca71aae85fc6a0cbc012e2de899a635450dc78a04cb994baf70743e",
+      "baseline_generated_sha256": "72199c8fef3085adeb4adf66d96c60c036edf3a4abc982ca56944b62e7df1b66",
+      "source_layout": {
+        "cw": 33,
+        "ch": 39,
+        "base": 32,
+        "maxcw": 33,
+        "sheet_size": 65536,
+        "sheets": 18,
+        "fmt": 2,
+        "rows": 15,
+        "cols": 3,
+        "tw": 512,
+        "th": 128,
+        "ptr": 96,
+        "first": 0,
+        "last": 776
+      },
+      "patched_layout": {
+        "cw": 33,
+        "ch": 39,
+        "base": 32,
+        "maxcw": 33,
+        "sheet_size": 65536,
+        "sheets": 18,
+        "fmt": 2,
+        "rows": 15,
+        "cols": 3,
+        "tw": 512,
+        "th": 128,
+        "ptr": 96,
+        "first": 0,
+        "last": 776
+      },
+      "native_cmap_delta": {
+        "removed": {
+          "U+FF05": 684,
+          "U+FF06": 685,
+          "U+FFE0": 773,
+          "U+FFE1": 774,
+          "U+FFE3": 775,
+          "U+FFE5": 776
+        },
+        "added": {
+          "U+011E": 208,
+          "U+011F": 207,
+          "U+0130": 210,
+          "U+0131": 209,
+          "U+015E": 212,
+          "U+015F": 211
+        },
+        "remapped": {}
+      },
+      "generator_cmap_changes": [
+        {
+          "eski_glif": 776,
+          "eski_kod": "U+FFE5",
+          "yeni_kod": "U+011E",
+          "yeni_glif": 208
+        },
+        {
+          "eski_glif": 775,
+          "eski_kod": "U+FFE3",
+          "yeni_kod": "U+011F",
+          "yeni_glif": 207
+        },
+        {
+          "eski_glif": 774,
+          "eski_kod": "U+FFE1",
+          "yeni_kod": "U+0130",
+          "yeni_glif": 210
+        },
+        {
+          "eski_glif": 773,
+          "eski_kod": "U+FFE0",
+          "yeni_kod": "U+0131",
+          "yeni_glif": 209
+        },
+        {
+          "eski_glif": 685,
+          "eski_kod": "U+FF06",
+          "yeni_kod": "U+015E",
+          "yeni_glif": 212
+        },
+        {
+          "eski_glif": 684,
+          "eski_kod": "U+FF05",
+          "yeni_kod": "U+015F",
+          "yeni_glif": 211
+        }
+      ],
+      "glyphs": {
+        "ğ": {
+          "codepoint": 287,
+          "gid": 207,
+          "sheet_xy": [
+            4,
+            409,
+            41
+          ],
+          "metric": [
+            1,
+            22,
+            24
+          ],
+          "source_base_codepoint": 103,
+          "source_base_gid": 71,
+          "source_base_metric": [
+            1,
+            22,
+            24
+          ],
+          "source_base_pixel_sha256": "49bd9bc9ffa7c6fd76cbb3e62a4f972c65231901b41edb8653abbb6dc944297c",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "3d8b2b62af24c69870925042a40e782f47369ed6411760e4d0f0fadb64c884cb",
+          "png": "U011F.png",
+          "source_slot_metric": [
+            32,
+            0,
+            32
+          ],
+          "source_slot_pixel_sha256": "6c8c885c6ecf87095c7b15b7f4bb02242c38beba48fe0614488670eb97337eac"
+        },
+        "Ğ": {
+          "codepoint": 286,
+          "gid": 208,
+          "sheet_xy": [
+            4,
+            443,
+            41
+          ],
+          "metric": [
+            0,
+            27,
+            28
+          ],
+          "source_base_codepoint": 71,
+          "source_base_gid": 39,
+          "source_base_metric": [
+            0,
+            27,
+            28
+          ],
+          "source_base_pixel_sha256": "4fecce5431f15aa9053402f652c23acc5ce67fd4c7094edcb1a88192cb7b1768",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "740240a63eee534a1588c3b073aaac0fa82efeea1b6e6d06e882b3c8b50c8841",
+          "png": "U011E.png",
+          "source_slot_metric": [
+            1,
+            15,
+            17
+          ],
+          "source_slot_pixel_sha256": "1b51acaeb7b46b3913b61afb048695baebbf6c258aa8bfd663ebca99b541325d"
+        },
+        "ı": {
+          "codepoint": 305,
+          "gid": 209,
+          "sheet_xy": [
+            4,
+            477,
+            41
+          ],
+          "metric": [
+            1,
+            12,
+            14
+          ],
+          "source_base_codepoint": 105,
+          "source_base_gid": 73,
+          "source_base_metric": [
+            1,
+            12,
+            14
+          ],
+          "source_base_pixel_sha256": "ba129737a603b7c8e997ffcc72a19f91318d1ad69b39c0b7cc3a151b551639d0",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "e22f248b3e2b249e90693e81b09f62c4b5e47ba104b9dd739504155bd4c876dc",
+          "png": "U0131.png",
+          "source_slot_metric": [
+            1,
+            14,
+            16
+          ],
+          "source_slot_pixel_sha256": "fc6b70d844784c0b9861cd310b65c8a1abd9b8e4e99535c6ce19292d993aa51f"
+        },
+        "İ": {
+          "codepoint": 304,
+          "gid": 210,
+          "sheet_xy": [
+            4,
+            1,
+            81
+          ],
+          "metric": [
+            0,
+            11,
+            12
+          ],
+          "source_base_codepoint": 73,
+          "source_base_gid": 41,
+          "source_base_metric": [
+            0,
+            11,
+            12
+          ],
+          "source_base_pixel_sha256": "a3b5ad23e70cbf830ab30be7a5542440654da7651937235565ef802ffeb5a529",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "11ac3fc79d56acda29a0ca209a4d1317ee13c837894f2cc69fd960c6d406fad6",
+          "png": "U0130.png",
+          "source_slot_metric": [
+            6,
+            19,
+            32
+          ],
+          "source_slot_pixel_sha256": "ee3562b2ae72716a0f74094c6c741b311655efdae49e662bb1d7bd9479889900"
+        },
+        "ş": {
+          "codepoint": 351,
+          "gid": 211,
+          "sheet_xy": [
+            4,
+            35,
+            81
+          ],
+          "metric": [
+            1,
+            20,
+            22
+          ],
+          "source_base_codepoint": 115,
+          "source_base_gid": 83,
+          "source_base_metric": [
+            1,
+            20,
+            22
+          ],
+          "source_base_pixel_sha256": "8a33367287cde5ad2092812e7e253eb50d493a8e2e2fa40bed084c8f85696fef",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "9226087ffc68eedabc78c6d9ab97828a0d64b175497cdd6520ae5b176a79a46b",
+          "png": "U015F.png",
+          "source_slot_metric": [
+            1,
+            27,
+            32
+          ],
+          "source_slot_pixel_sha256": "792084b6ac0a1e737be5aca313601e92bb6de998ebeb17f1c9ae6eab45d3bd6d"
+        },
+        "Ş": {
+          "codepoint": 350,
+          "gid": 212,
+          "sheet_xy": [
+            4,
+            69,
+            81
+          ],
+          "metric": [
+            1,
+            23,
+            25
+          ],
+          "source_base_codepoint": 83,
+          "source_base_gid": 51,
+          "source_base_metric": [
+            1,
+            23,
+            25
+          ],
+          "source_base_pixel_sha256": "9109f74af3ac2b588f0c75c1c476c174a6f1a79023f87993de746964ccd93670",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "9b3454c483c530a22f1a34f1c9401e57fd5611d56a1494d1e61969f4799fb718",
+          "png": "U015E.png",
+          "source_slot_metric": [
+            3,
+            25,
+            32
+          ],
+          "source_slot_pixel_sha256": "afc74ea88a1751b25de0a70f2c34e9c406d947c99edb3c6f8fc3f56fba9ce3e9"
+        }
+      },
+      "baseline_without_editable_pixels_sha256": "8be923c22161933775571b060b5f904571d96c6557d32bde8da40cd0fed780e0"
+    },
+    "CommonEBP.brfnt": {
+      "source_sha256": "9e225f6752a26c18926f1a40e462094dbcebcdc0952a50e87695642fbc10c573",
+      "baseline_generated_sha256": "1e1bf72704d0bf793fda11b9a800cfd9542e627ac8ea6b5309ad90db2142ff22",
+      "source_layout": {
+        "cw": 29,
+        "ch": 39,
+        "base": 32,
+        "maxcw": 33,
+        "sheet_size": 4096,
+        "sheets": 259,
+        "fmt": 2,
+        "rows": 1,
+        "cols": 3,
+        "tw": 32,
+        "th": 128,
+        "ptr": 96,
+        "first": 0,
+        "last": 776
+      },
+      "patched_layout": {
+        "cw": 29,
+        "ch": 39,
+        "base": 32,
+        "maxcw": 33,
+        "sheet_size": 4096,
+        "sheets": 259,
+        "fmt": 2,
+        "rows": 1,
+        "cols": 3,
+        "tw": 32,
+        "th": 128,
+        "ptr": 96,
+        "first": 0,
+        "last": 776
+      },
+      "native_cmap_delta": {
+        "removed": {
+          "U+FF05": 684,
+          "U+FF06": 685,
+          "U+FFE0": 773,
+          "U+FFE1": 774,
+          "U+FFE3": 775,
+          "U+FFE5": 776
+        },
+        "added": {
+          "U+011E": 208,
+          "U+011F": 207,
+          "U+0130": 210,
+          "U+0131": 209,
+          "U+015E": 212,
+          "U+015F": 211
+        },
+        "remapped": {}
+      },
+      "generator_cmap_changes": [
+        {
+          "eski_glif": 776,
+          "eski_kod": "U+FFE5",
+          "yeni_kod": "U+011E",
+          "yeni_glif": 208
+        },
+        {
+          "eski_glif": 775,
+          "eski_kod": "U+FFE3",
+          "yeni_kod": "U+011F",
+          "yeni_glif": 207
+        },
+        {
+          "eski_glif": 774,
+          "eski_kod": "U+FFE1",
+          "yeni_kod": "U+0130",
+          "yeni_glif": 210
+        },
+        {
+          "eski_glif": 773,
+          "eski_kod": "U+FFE0",
+          "yeni_kod": "U+0131",
+          "yeni_glif": 209
+        },
+        {
+          "eski_glif": 685,
+          "eski_kod": "U+FF06",
+          "yeni_kod": "U+015E",
+          "yeni_glif": 212
+        },
+        {
+          "eski_glif": 684,
+          "eski_kod": "U+FF05",
+          "yeni_kod": "U+015F",
+          "yeni_glif": 211
+        }
+      ],
+      "glyphs": {
+        "ğ": {
+          "codepoint": 287,
+          "gid": 207,
+          "sheet_xy": [
+            69,
+            1,
+            1
+          ],
+          "metric": [
+            3,
+            18,
+            24
+          ],
+          "source_base_codepoint": 103,
+          "source_base_gid": 71,
+          "source_base_metric": [
+            3,
+            18,
+            24
+          ],
+          "source_base_pixel_sha256": "afba5d69070af56039bca162c4839bf6fd4f57650c020ef03fb1d27ffbcd549b",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "f55329eda17a68008a9e1d24ba6da6e76ada06944a24d40136175aa169a3de9b",
+          "png": "U011F.png",
+          "source_slot_metric": [
+            32,
+            0,
+            32
+          ],
+          "source_slot_pixel_sha256": "bf7956a61a1512efea5b366e00014c4597c514f88a06635a2058e3481eb060d3"
+        },
+        "Ğ": {
+          "codepoint": 286,
+          "gid": 208,
+          "sheet_xy": [
+            69,
+            1,
+            41
+          ],
+          "metric": [
+            2,
+            23,
+            28
+          ],
+          "source_base_codepoint": 71,
+          "source_base_gid": 39,
+          "source_base_metric": [
+            2,
+            23,
+            28
+          ],
+          "source_base_pixel_sha256": "3d84e3104da97efc5d0a9b196ede4822ce4a4ba581955a08a87c835cdd97a8aa",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "ab266f918046d348c52b82031f330089b80278d19ae31f322483eadbd9ee27e8",
+          "png": "U011E.png",
+          "source_slot_metric": [
+            3,
+            11,
+            17
+          ],
+          "source_slot_pixel_sha256": "3a3b82107d628a1c3e5a3880e1b1e6442ba0939c2305ea543bc9c401fb0ae60b"
+        },
+        "ı": {
+          "codepoint": 305,
+          "gid": 209,
+          "sheet_xy": [
+            69,
+            1,
+            81
+          ],
+          "metric": [
+            3,
+            8,
+            14
+          ],
+          "source_base_codepoint": 105,
+          "source_base_gid": 73,
+          "source_base_metric": [
+            3,
+            8,
+            14
+          ],
+          "source_base_pixel_sha256": "d8c02cf0cfdb2185b35069ff6c330ac58900d4c1870e56ff95e276610246896e",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "a194150e399e95c260da0965a33ffd442aa8dac73994335748730f9daa08381e",
+          "png": "U0131.png",
+          "source_slot_metric": [
+            3,
+            10,
+            16
+          ],
+          "source_slot_pixel_sha256": "71d333297c1ed93a1fbf391a0a825ffbfd09c7ec63f4e2669646778414cfdab6"
+        },
+        "İ": {
+          "codepoint": 304,
+          "gid": 210,
+          "sheet_xy": [
+            70,
+            1,
+            1
+          ],
+          "metric": [
+            2,
+            7,
+            12
+          ],
+          "source_base_codepoint": 73,
+          "source_base_gid": 41,
+          "source_base_metric": [
+            2,
+            7,
+            12
+          ],
+          "source_base_pixel_sha256": "02190aa48ef0b809803525e20d7a87869add544f6a462f7c318beac0f7ebc128",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "fbb00f9d6d31f96868efe842333e3972955a0d5f91c96b24f57fbf16ce069137",
+          "png": "U0130.png",
+          "source_slot_metric": [
+            8,
+            15,
+            32
+          ],
+          "source_slot_pixel_sha256": "f74c6a45f312e6ff60d1c18f3c970184af44514edd0c6f852b48b9076847e817"
+        },
+        "ş": {
+          "codepoint": 351,
+          "gid": 211,
+          "sheet_xy": [
+            70,
+            1,
+            41
+          ],
+          "metric": [
+            3,
+            16,
+            22
+          ],
+          "source_base_codepoint": 115,
+          "source_base_gid": 83,
+          "source_base_metric": [
+            3,
+            16,
+            22
+          ],
+          "source_base_pixel_sha256": "a565c36e34beff4c31ff03be862b50ffb9264579718ea06b67e3598d0992cc60",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "bb9f7241ee0824f11aa51dda8bb69a805105207a242dd6893e907841ccff0d63",
+          "png": "U015F.png",
+          "source_slot_metric": [
+            3,
+            23,
+            32
+          ],
+          "source_slot_pixel_sha256": "1a0c09b502bce646e4f4bfd940e1139deda00a9d78df501f58bc30f647e2479b"
+        },
+        "Ş": {
+          "codepoint": 350,
+          "gid": 212,
+          "sheet_xy": [
+            70,
+            1,
+            81
+          ],
+          "metric": [
+            3,
+            19,
+            25
+          ],
+          "source_base_codepoint": 83,
+          "source_base_gid": 51,
+          "source_base_metric": [
+            3,
+            19,
+            25
+          ],
+          "source_base_pixel_sha256": "bdbe20fd2e50900cfa9f76d3a7e4bc1fef966f3b34e2a90248948b5171b19caa",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "92ce7e42f41c01a7f81dfc2d565b9dfb33ff8cc0cafe8abcc56d5b3a6adc2699",
+          "png": "U015E.png",
+          "source_slot_metric": [
+            5,
+            21,
+            32
+          ],
+          "source_slot_pixel_sha256": "93ed12c5437fee9d4d62bf294a4b5df1ff1cc19280338ae1b26928ca3527c528"
+        }
+      },
+      "baseline_without_editable_pixels_sha256": "e4f1fb4a248b34a9534239484a5035da01e76d9880f64e2f1f4057790d5201da"
+    },
+    "GunShooting.brfnt": {
+      "source_sha256": "ad4c7e7c082cfc3a71f300453bd848b13938b97c9ed052d38a4028db03c5314d",
+      "baseline_generated_sha256": "480b62ace2ffb3577179d9c2490fb07b670a0afa40421b858da47649a7df3057",
+      "source_layout": {
+        "cw": 37,
+        "ch": 46,
+        "base": 36,
+        "maxcw": 37,
+        "sheet_size": 131072,
+        "sheets": 7,
+        "fmt": 2,
+        "rows": 3,
+        "cols": 21,
+        "tw": 128,
+        "th": 1024,
+        "ptr": 96,
+        "first": 0,
+        "last": 422
+      },
+      "patched_layout": {
+        "cw": 37,
+        "ch": 46,
+        "base": 36,
+        "maxcw": 37,
+        "sheet_size": 131072,
+        "sheets": 7,
+        "fmt": 2,
+        "rows": 3,
+        "cols": 21,
+        "tw": 128,
+        "th": 1024,
+        "ptr": 96,
+        "first": 0,
+        "last": 422
+      },
+      "native_cmap_delta": {
+        "removed": {
+          "U+FF1A": 417,
+          "U+FF1B": 418,
+          "U+FF1F": 419,
+          "U+FF3B": 420,
+          "U+FF3D": 421,
+          "U+FF5E": 422
+        },
+        "added": {
+          "U+011E": 176,
+          "U+011F": 175,
+          "U+0130": 178,
+          "U+0131": 177,
+          "U+015E": 180,
+          "U+015F": 179
+        },
+        "remapped": {}
+      },
+      "generator_cmap_changes": [
+        {
+          "eski_glif": 422,
+          "eski_kod": "U+FF5E",
+          "yeni_kod": "U+011E",
+          "yeni_glif": 176
+        },
+        {
+          "eski_glif": 421,
+          "eski_kod": "U+FF3D",
+          "yeni_kod": "U+011F",
+          "yeni_glif": 175
+        },
+        {
+          "eski_glif": 420,
+          "eski_kod": "U+FF3B",
+          "yeni_kod": "U+0130",
+          "yeni_glif": 178
+        },
+        {
+          "eski_glif": 419,
+          "eski_kod": "U+FF1F",
+          "yeni_kod": "U+0131",
+          "yeni_glif": 177
+        },
+        {
+          "eski_glif": 418,
+          "eski_kod": "U+FF1B",
+          "yeni_kod": "U+015E",
+          "yeni_glif": 180
+        },
+        {
+          "eski_glif": 417,
+          "eski_kod": "U+FF1A",
+          "yeni_kod": "U+015F",
+          "yeni_glif": 179
+        }
+      ],
+      "glyphs": {
+        "ğ": {
+          "codepoint": 287,
+          "gid": 175,
+          "sheet_xy": [
+            2,
+            39,
+            753
+          ],
+          "metric": [
+            0,
+            26,
+            26
+          ],
+          "source_base_codepoint": 103,
+          "source_base_gid": 71,
+          "source_base_metric": [
+            0,
+            26,
+            26
+          ],
+          "source_base_pixel_sha256": "f801673954fff0cad8bd557ccb3db51762f466de974fbdca7e2fb9be4df3a1e0",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "84284dfa3a97d489684c4eb26a87772951da9a94e9c805675677a710d4dbe9c7",
+          "png": "U011F.png",
+          "source_slot_metric": [
+            36,
+            0,
+            36
+          ],
+          "source_slot_pixel_sha256": "75022da29e2afdddeaa0fe85c198990c10df2bd5bbebb9e9dd44e9ab844b1d29"
+        },
+        "Ğ": {
+          "codepoint": 286,
+          "gid": 176,
+          "sheet_xy": [
+            2,
+            77,
+            753
+          ],
+          "metric": [
+            0,
+            28,
+            28
+          ],
+          "source_base_codepoint": 71,
+          "source_base_gid": 39,
+          "source_base_metric": [
+            0,
+            28,
+            28
+          ],
+          "source_base_pixel_sha256": "554625863039cc7eb36c4f772044495084be36676ac7498048c54344a5230d68",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "a7ccb64f0a15095d547171b0bda6ac15b8bbecae85fecf18bafe34d48559d554",
+          "png": "U011E.png",
+          "source_slot_metric": [
+            0,
+            14,
+            14
+          ],
+          "source_slot_pixel_sha256": "4d2f457051b9491a138690081f3ed6024920016b535f7e3edb5665da93d7906b"
+        },
+        "ı": {
+          "codepoint": 305,
+          "gid": 177,
+          "sheet_xy": [
+            2,
+            1,
+            800
+          ],
+          "metric": [
+            0,
+            9,
+            9
+          ],
+          "source_base_codepoint": 105,
+          "source_base_gid": 73,
+          "source_base_metric": [
+            0,
+            9,
+            9
+          ],
+          "source_base_pixel_sha256": "43c2640544532e93283d8ef5072c9a661c302cb2f049d44904d9416035ef0868",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "853e67d028caf47762abb60604926520bdf2cb0ea4029c99c8dc9317a9c8064b",
+          "png": "U0131.png",
+          "source_slot_metric": [
+            0,
+            14,
+            14
+          ],
+          "source_slot_pixel_sha256": "002bc4126d03517c26a6d6f81162b71b1975028444b6e3f972a43d49d7b424c5"
+        },
+        "İ": {
+          "codepoint": 304,
+          "gid": 178,
+          "sheet_xy": [
+            2,
+            39,
+            800
+          ],
+          "metric": [
+            0,
+            8,
+            8
+          ],
+          "source_base_codepoint": 73,
+          "source_base_gid": 41,
+          "source_base_metric": [
+            0,
+            8,
+            8
+          ],
+          "source_base_pixel_sha256": "4e40dd0a6e2705562424a55990d7445a44354be7de1f39a9c6e57fd7a52d8363",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "587fb999296659f2590ad6ffc0fcddef990a55819c5713b3c1e5d8d202b9879e",
+          "png": "U0130.png",
+          "source_slot_metric": [
+            0,
+            14,
+            14
+          ],
+          "source_slot_pixel_sha256": "4f39e2b9779c0fc80342276195ed0e4aba115360de6dce8212380d0b171cb925"
+        },
+        "ş": {
+          "codepoint": 351,
+          "gid": 179,
+          "sheet_xy": [
+            2,
+            77,
+            800
+          ],
+          "metric": [
+            0,
+            23,
+            23
+          ],
+          "source_base_codepoint": 115,
+          "source_base_gid": 83,
+          "source_base_metric": [
+            0,
+            23,
+            23
+          ],
+          "source_base_pixel_sha256": "bafe6477fcfca1b7f31208b358821e2cd9f7294a381602fbd841eb82fcf56aff",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "03324477c0d5a966d024c87d5877b44ef20069d6518e1d77c758f35438511526",
+          "png": "U015F.png",
+          "source_slot_metric": [
+            0,
+            14,
+            14
+          ],
+          "source_slot_pixel_sha256": "3a3da3ca1a3b085e154b37aaf1a4369212b327abef5c5a34fda7dca2b3b4dd67"
+        },
+        "Ş": {
+          "codepoint": 350,
+          "gid": 180,
+          "sheet_xy": [
+            2,
+            1,
+            847
+          ],
+          "metric": [
+            0,
+            27,
+            27
+          ],
+          "source_base_codepoint": 83,
+          "source_base_gid": 51,
+          "source_base_metric": [
+            0,
+            27,
+            27
+          ],
+          "source_base_pixel_sha256": "cc96710b396ce901570ff4d5d2dea5cbefa2a0616735d5bb9252c3aad92440ab",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "b287d820d1a28f7c72049bd476aef489743b119b7727b7ead431d1c06baba410",
+          "png": "U015E.png",
+          "source_slot_metric": [
+            0,
+            28,
+            28
+          ],
+          "source_slot_pixel_sha256": "89a2578d888ce1bc5e9c3652b9ace6e6c5e521b318f0bee3cf9e0bc436c652c1"
+        }
+      },
+      "baseline_without_editable_pixels_sha256": "ff3be032030f43ac501da3244a6f6a6be3e2075ebe27052acfb600005e66e3ca"
+    },
+    "Movie.brfnt": {
+      "source_sha256": "099228fef29f1f8a8800a3b696f24dcb61a950f398c0bbd4ddfb69d0d8d06106",
+      "baseline_generated_sha256": "866054882c68434abf372b5e434bc054d8d5969fa75476d0d0af269640668fe5",
+      "source_layout": {
+        "cw": 33,
+        "ch": 42,
+        "base": 34,
+        "maxcw": 32,
+        "sheet_size": 131072,
+        "sheets": 5,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 11,
+        "tw": 256,
+        "th": 512,
+        "ptr": 96,
+        "first": 0,
+        "last": 364
+      },
+      "patched_layout": {
+        "cw": 33,
+        "ch": 42,
+        "base": 34,
+        "maxcw": 32,
+        "sheet_size": 131072,
+        "sheets": 5,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 11,
+        "tw": 256,
+        "th": 512,
+        "ptr": 96,
+        "first": 0,
+        "last": 364
+      },
+      "native_cmap_delta": {
+        "removed": {
+          "U+9650": 359,
+          "U+FF01": 360,
+          "U+FF08": 361,
+          "U+FF09": 362,
+          "U+FF1F": 363,
+          "U+FF5E": 364
+        },
+        "added": {
+          "U+011E": 168,
+          "U+011F": 167,
+          "U+0130": 170,
+          "U+0131": 169,
+          "U+015E": 172,
+          "U+015F": 171
+        },
+        "remapped": {}
+      },
+      "generator_cmap_changes": [
+        {
+          "eski_glif": 364,
+          "eski_kod": "U+FF5E",
+          "yeni_kod": "U+011E",
+          "yeni_glif": 168
+        },
+        {
+          "eski_glif": 363,
+          "eski_kod": "U+FF1F",
+          "yeni_kod": "U+011F",
+          "yeni_glif": 167
+        },
+        {
+          "eski_glif": 362,
+          "eski_kod": "U+FF09",
+          "yeni_kod": "U+0130",
+          "yeni_glif": 170
+        },
+        {
+          "eski_glif": 361,
+          "eski_kod": "U+FF08",
+          "yeni_kod": "U+0131",
+          "yeni_glif": 169
+        },
+        {
+          "eski_glif": 360,
+          "eski_kod": "U+FF01",
+          "yeni_kod": "U+015E",
+          "yeni_glif": 172
+        },
+        {
+          "eski_glif": 359,
+          "eski_kod": "U+9650",
+          "yeni_kod": "U+015F",
+          "yeni_glif": 171
+        }
+      ],
+      "glyphs": {
+        "ğ": {
+          "codepoint": 287,
+          "gid": 167,
+          "sheet_xy": [
+            2,
+            205,
+            44
+          ],
+          "metric": [
+            -1,
+            22,
+            21
+          ],
+          "source_base_codepoint": 103,
+          "source_base_gid": 71,
+          "source_base_metric": [
+            -1,
+            22,
+            21
+          ],
+          "source_base_pixel_sha256": "283cbcf329fc7a0e382eb7e71e1bf24c9a59955dc8f2a06e822716a301bacd0a",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "28b6fca755198113ac66b73b066ad99652ed6319151a0f29248cb9ad9fde5d73",
+          "png": "U011F.png",
+          "source_slot_metric": [
+            32,
+            0,
+            32
+          ],
+          "source_slot_pixel_sha256": "7e85cd5db079240c4823d6cf3ffca045000a91ce0a6ddb25637641a948d509dd"
+        },
+        "Ğ": {
+          "codepoint": 286,
+          "gid": 168,
+          "sheet_xy": [
+            2,
+            1,
+            87
+          ],
+          "metric": [
+            -1,
+            26,
+            26
+          ],
+          "source_base_codepoint": 71,
+          "source_base_gid": 39,
+          "source_base_metric": [
+            -1,
+            26,
+            26
+          ],
+          "source_base_pixel_sha256": "941a5a91c7ef467ac002ecddd2b1f0e961cb791bb7982c0aa3ae3c5cbfcef940",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "88cc28c093c45ff97e3919a7f9b9c73c5d0ffc384621ed72fea217bdd8443a83",
+          "png": "U011E.png",
+          "source_slot_metric": [
+            0,
+            14,
+            32
+          ],
+          "source_slot_pixel_sha256": "9c9d7482992af39c2281c42d95610001e2c2ad2f6f78d0ac5488112b8b013738"
+        },
+        "ı": {
+          "codepoint": 305,
+          "gid": 169,
+          "sheet_xy": [
+            2,
+            35,
+            87
+          ],
+          "metric": [
+            -1,
+            12,
+            10
+          ],
+          "source_base_codepoint": 105,
+          "source_base_gid": 73,
+          "source_base_metric": [
+            -1,
+            12,
+            10
+          ],
+          "source_base_pixel_sha256": "e6a81d0a5cb35f3cf2d2c0f835abb469516ca1ac170f457ec0677b42d6bd966f",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "384d35c76004fad5ed4d04143be67bd37b8daadad4515439e8d026307563e9f2",
+          "png": "U0131.png",
+          "source_slot_metric": [
+            0,
+            14,
+            32
+          ],
+          "source_slot_pixel_sha256": "9f96a290e614a98ba0d37f36ea7d81c0f9e14b44675bcb99a03151d5d3744c93"
+        },
+        "İ": {
+          "codepoint": 304,
+          "gid": 170,
+          "sheet_xy": [
+            2,
+            69,
+            87
+          ],
+          "metric": [
+            1,
+            10,
+            12
+          ],
+          "source_base_codepoint": 73,
+          "source_base_gid": 41,
+          "source_base_metric": [
+            1,
+            10,
+            12
+          ],
+          "source_base_pixel_sha256": "0798d3cc29d3686dda8024a499c8a98703772144031a982019d5389d9e52e623",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "a40e89f07995358fbea7f2bb66a1e9b1aad29990b8a585418888a25b26a05cc2",
+          "png": "U0130.png",
+          "source_slot_metric": [
+            18,
+            14,
+            32
+          ],
+          "source_slot_pixel_sha256": "2d7886dfe91441f1883976cc94c4289f911a6d06f9c8127760e9d515618f8e31"
+        },
+        "ş": {
+          "codepoint": 351,
+          "gid": 171,
+          "sheet_xy": [
+            2,
+            103,
+            87
+          ],
+          "metric": [
+            -2,
+            21,
+            19
+          ],
+          "source_base_codepoint": 115,
+          "source_base_gid": 83,
+          "source_base_metric": [
+            -2,
+            21,
+            19
+          ],
+          "source_base_pixel_sha256": "fae6e9acf2b2cdab25b4fae6a1f8753d27981ddf67c00e7715ad3b8f15a5e7f6",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "ae828edcc5a97c9c88c199fde3631cf479a52d297a5357eef5a49bf587ff98e3",
+          "png": "U015F.png",
+          "source_slot_metric": [
+            0,
+            13,
+            32
+          ],
+          "source_slot_pixel_sha256": "a1b8ccb9c72d01c040828b300e88e6b1b0221bdd8f8ec027183c0a8a60c5f102"
+        },
+        "Ş": {
+          "codepoint": 350,
+          "gid": 172,
+          "sheet_xy": [
+            2,
+            137,
+            87
+          ],
+          "metric": [
+            -2,
+            25,
+            23
+          ],
+          "source_base_codepoint": 83,
+          "source_base_gid": 51,
+          "source_base_metric": [
+            -2,
+            25,
+            23
+          ],
+          "source_base_pixel_sha256": "2b88bd7d654206a10b332b44a2205289f1d472d7b13ea80b252eac65ce8c91e4",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "da33855f71368b0d4917165cc62fb79e5216123a7319c8f12d93926b6a028d86",
+          "png": "U015E.png",
+          "source_slot_metric": [
+            3,
+            25,
+            32
+          ],
+          "source_slot_pixel_sha256": "81c215526f23b6ee6a8a94d65b03ada9768d261cbaaa89c80c1541fb2d6c17d6"
+        }
+      },
+      "baseline_without_editable_pixels_sha256": "b7f810752fd702e9531a77639a64595a8b3fff8f98931ecbfcd9a7b6eb45bcf9"
+    },
+    "Setsuna1.brfnt": {
+      "source_sha256": "fad86539a7eee8fa55bb06fb8fface5fffb2ea06e6f0d6f5f8f8510c1acdf9de",
+      "baseline_generated_sha256": "ed977a74d492b93a6e8313fe62f5a20b3ac5822d8c438dc13762cde93d72eb1a",
+      "source_layout": {
+        "cw": 38,
+        "ch": 42,
+        "base": 33,
+        "maxcw": 35,
+        "sheet_size": 65536,
+        "sheets": 12,
+        "fmt": 2,
+        "rows": 3,
+        "cols": 11,
+        "tw": 128,
+        "th": 512,
+        "ptr": 96,
+        "first": 0,
+        "last": 391
+      },
+      "patched_layout": {
+        "cw": 38,
+        "ch": 42,
+        "base": 33,
+        "maxcw": 35,
+        "sheet_size": 65536,
+        "sheets": 12,
+        "fmt": 2,
+        "rows": 3,
+        "cols": 11,
+        "tw": 128,
+        "th": 512,
+        "ptr": 96,
+        "first": 0,
+        "last": 391
+      },
+      "native_cmap_delta": {
+        "removed": {
+          "U+FF1A": 386,
+          "U+FF1B": 387,
+          "U+FF1F": 388,
+          "U+FF3B": 389,
+          "U+FF3D": 390,
+          "U+FF5E": 391
+        },
+        "added": {
+          "U+011E": 176,
+          "U+011F": 175,
+          "U+0130": 178,
+          "U+0131": 177,
+          "U+015E": 180,
+          "U+015F": 179
+        },
+        "remapped": {}
+      },
+      "generator_cmap_changes": [
+        {
+          "eski_glif": 391,
+          "eski_kod": "U+FF5E",
+          "yeni_kod": "U+011E",
+          "yeni_glif": 176
+        },
+        {
+          "eski_glif": 390,
+          "eski_kod": "U+FF3D",
+          "yeni_kod": "U+011F",
+          "yeni_glif": 175
+        },
+        {
+          "eski_glif": 389,
+          "eski_kod": "U+FF3B",
+          "yeni_kod": "U+0130",
+          "yeni_glif": 178
+        },
+        {
+          "eski_glif": 388,
+          "eski_kod": "U+FF1F",
+          "yeni_kod": "U+0131",
+          "yeni_glif": 177
+        },
+        {
+          "eski_glif": 387,
+          "eski_kod": "U+FF1B",
+          "yeni_kod": "U+015E",
+          "yeni_glif": 180
+        },
+        {
+          "eski_glif": 386,
+          "eski_kod": "U+FF1A",
+          "yeni_kod": "U+015F",
+          "yeni_glif": 179
+        }
+      ],
+      "glyphs": {
+        "ğ": {
+          "codepoint": 287,
+          "gid": 175,
+          "sheet_xy": [
+            5,
+            40,
+            130
+          ],
+          "metric": [
+            1,
+            24,
+            26
+          ],
+          "source_base_codepoint": 103,
+          "source_base_gid": 71,
+          "source_base_metric": [
+            1,
+            24,
+            26
+          ],
+          "source_base_pixel_sha256": "c2e255849a244b0e2e086f2a47445e4d02baa6d55a86b893174149e760864fd5",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "4cf89bf68a175dd1ef69910566d813791e29acd8addee1efa300a99915a8e3da",
+          "png": "U011F.png",
+          "source_slot_metric": [
+            34,
+            0,
+            34
+          ],
+          "source_slot_pixel_sha256": "bfd6d535131a45e8a31340082147c4928edd44f2e05fe127081a1900b3cc0edc"
+        },
+        "Ğ": {
+          "codepoint": 286,
+          "gid": 176,
+          "sheet_xy": [
+            5,
+            79,
+            130
+          ],
+          "metric": [
+            0,
+            30,
+            32
+          ],
+          "source_base_codepoint": 71,
+          "source_base_gid": 39,
+          "source_base_metric": [
+            0,
+            30,
+            32
+          ],
+          "source_base_pixel_sha256": "6035c8c072bbbee8d0678d58d5f2aa0ca501bed39b91e087d04496580622fb81",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "62a2d55232e31c1b87ee8521080796d7c464ff218a5157131f547706328ffe34",
+          "png": "U011E.png",
+          "source_slot_metric": [
+            10,
+            14,
+            34
+          ],
+          "source_slot_pixel_sha256": "1834b0e4e51e6b917d7c9f09e753db328351839d7f1ed19b7eb34950b66bc3b1"
+        },
+        "ı": {
+          "codepoint": 305,
+          "gid": 177,
+          "sheet_xy": [
+            5,
+            1,
+            173
+          ],
+          "metric": [
+            1,
+            13,
+            16
+          ],
+          "source_base_codepoint": 105,
+          "source_base_gid": 73,
+          "source_base_metric": [
+            1,
+            13,
+            16
+          ],
+          "source_base_pixel_sha256": "3cba24d9005ea4fc245b76bc1ac247e534e5dfb72d54204e13ee595ad561f114",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "dac6b1e46e42e892e9f4fb346aaca99b4b0e770af63746e064a4ac9cea96a3b3",
+          "png": "U0131.png",
+          "source_slot_metric": [
+            9,
+            15,
+            34
+          ],
+          "source_slot_pixel_sha256": "f6257eaa9be166436c4672cee3a00435ebc52e5de973e0ea76d19d02786a31c0"
+        },
+        "İ": {
+          "codepoint": 304,
+          "gid": 178,
+          "sheet_xy": [
+            5,
+            40,
+            173
+          ],
+          "metric": [
+            2,
+            13,
+            18
+          ],
+          "source_base_codepoint": 73,
+          "source_base_gid": 41,
+          "source_base_metric": [
+            2,
+            13,
+            18
+          ],
+          "source_base_pixel_sha256": "22b6d170d3f08237e2766cc4b21a3059d1d30989658473d2c5280a3772c73ab1",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "2c452f853533354be3f3b6730f88936b6748adb2b9a0484abf31a90c6f2d3a5d",
+          "png": "U0130.png",
+          "source_slot_metric": [
+            9,
+            15,
+            34
+          ],
+          "source_slot_pixel_sha256": "c64609c75b0774374cd7de8aab66e91b8baee5cf1696ab7b2d2db846183881f1"
+        },
+        "ş": {
+          "codepoint": 351,
+          "gid": 179,
+          "sheet_xy": [
+            5,
+            79,
+            173
+          ],
+          "metric": [
+            1,
+            24,
+            26
+          ],
+          "source_base_codepoint": 115,
+          "source_base_gid": 83,
+          "source_base_metric": [
+            1,
+            24,
+            26
+          ],
+          "source_base_pixel_sha256": "5f067ab01b507007d3e43cd7fe80ec0fd00c6ec0e78f00a43150e5634231c8d3",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "ed7664afaa201efdfd101c4a28e4bad352dd2851793e6fd978dccaf5e8966ce1",
+          "png": "U015F.png",
+          "source_slot_metric": [
+            9,
+            15,
+            34
+          ],
+          "source_slot_pixel_sha256": "b868b2584df79bc64fbac6f4ac4234a62e755771290e9e3ec97075789ca4eb78"
+        },
+        "Ş": {
+          "codepoint": 350,
+          "gid": 180,
+          "sheet_xy": [
+            5,
+            1,
+            216
+          ],
+          "metric": [
+            0,
+            29,
+            30
+          ],
+          "source_base_codepoint": 83,
+          "source_base_gid": 51,
+          "source_base_metric": [
+            0,
+            29,
+            30
+          ],
+          "source_base_pixel_sha256": "9bb7e71a7f3a7723f96eb2afe64f350f446ff7c38a827d602bbac279e03c098a",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "6897087d6359e2777da4d52990ba3c4f970b531c977058ffe1ce45aab6498b83",
+          "png": "U015E.png",
+          "source_slot_metric": [
+            2,
+            30,
+            34
+          ],
+          "source_slot_pixel_sha256": "42dc30c3b01d36796382a7f62e528c762a55c1ea18c0f233f54fe529748727e6"
+        }
+      },
+      "baseline_without_editable_pixels_sha256": "f2fbf9679b958a7c1ab2cb0eab075e2eb0c7522e4bb73905d56627fe763bd0f7"
+    },
+    "Setsuna2.brfnt": {
+      "source_sha256": "b7e4d84676eb59e82f2102055500ae14bdf8f6a73270a1d64e87cd7bb0ab31fa",
+      "baseline_generated_sha256": "20bd1b58f7877386981003cd6e0573467bd1af747413f0b2b8555995d326b810",
+      "source_layout": {
+        "cw": 24,
+        "ch": 24,
+        "base": 21,
+        "maxcw": 24,
+        "sheet_size": 16384,
+        "sheets": 16,
+        "fmt": 2,
+        "rows": 5,
+        "cols": 5,
+        "tw": 128,
+        "th": 128,
+        "ptr": 96,
+        "first": 0,
+        "last": 391
+      },
+      "patched_layout": {
+        "cw": 24,
+        "ch": 24,
+        "base": 21,
+        "maxcw": 24,
+        "sheet_size": 16384,
+        "sheets": 16,
+        "fmt": 2,
+        "rows": 5,
+        "cols": 5,
+        "tw": 128,
+        "th": 128,
+        "ptr": 96,
+        "first": 0,
+        "last": 391
+      },
+      "native_cmap_delta": {
+        "removed": {
+          "U+FF1A": 386,
+          "U+FF1B": 387,
+          "U+FF1F": 388,
+          "U+FF3B": 389,
+          "U+FF3D": 390,
+          "U+FF5E": 391
+        },
+        "added": {
+          "U+011E": 176,
+          "U+011F": 175,
+          "U+0130": 178,
+          "U+0131": 177,
+          "U+015E": 180,
+          "U+015F": 179
+        },
+        "remapped": {}
+      },
+      "generator_cmap_changes": [
+        {
+          "eski_glif": 391,
+          "eski_kod": "U+FF5E",
+          "yeni_kod": "U+011E",
+          "yeni_glif": 176
+        },
+        {
+          "eski_glif": 390,
+          "eski_kod": "U+FF3D",
+          "yeni_kod": "U+011F",
+          "yeni_glif": 175
+        },
+        {
+          "eski_glif": 389,
+          "eski_kod": "U+FF3B",
+          "yeni_kod": "U+0130",
+          "yeni_glif": 178
+        },
+        {
+          "eski_glif": 388,
+          "eski_kod": "U+FF1F",
+          "yeni_kod": "U+0131",
+          "yeni_glif": 177
+        },
+        {
+          "eski_glif": 387,
+          "eski_kod": "U+FF1B",
+          "yeni_kod": "U+015E",
+          "yeni_glif": 180
+        },
+        {
+          "eski_glif": 386,
+          "eski_kod": "U+FF1A",
+          "yeni_kod": "U+015F",
+          "yeni_glif": 179
+        }
+      ],
+      "glyphs": {
+        "ğ": {
+          "codepoint": 287,
+          "gid": 175,
+          "sheet_xy": [
+            7,
+            1,
+            1
+          ],
+          "metric": [
+            1,
+            13,
+            15
+          ],
+          "source_base_codepoint": 103,
+          "source_base_gid": 71,
+          "source_base_metric": [
+            1,
+            13,
+            15
+          ],
+          "source_base_pixel_sha256": "5ea69f4bef81d82f885243822c4d09f9a6b589cbd4507eaa21f4eadec5d19aed",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "d3614b7fae2bf39d3a7843b7c2dc771f8f7056eba1ec383a7ccf65e6fb0eb1f6",
+          "png": "U011F.png",
+          "source_slot_metric": [
+            24,
+            0,
+            24
+          ],
+          "source_slot_pixel_sha256": "1a0295f4bf5986c5f74eca9153a6a4cb10b073a01a76ba4a457fd862c78966a4"
+        },
+        "Ğ": {
+          "codepoint": 286,
+          "gid": 176,
+          "sheet_xy": [
+            7,
+            26,
+            1
+          ],
+          "metric": [
+            1,
+            17,
+            19
+          ],
+          "source_base_codepoint": 71,
+          "source_base_gid": 39,
+          "source_base_metric": [
+            1,
+            17,
+            19
+          ],
+          "source_base_pixel_sha256": "afc29e90cd4487330a8afb8b366354145887e84b9f400b5e462661a99956feca",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "6edd95bfed919eb483dd5dcb7e9c00873a6d5f563a82ccd90c4ef85ea88b19cd",
+          "png": "U011E.png",
+          "source_slot_metric": [
+            1,
+            8,
+            24
+          ],
+          "source_slot_pixel_sha256": "0707633c53d97f1065592cd6fd48495a339ef89f489199ed64dae3c4554ee58c"
+        },
+        "ı": {
+          "codepoint": 305,
+          "gid": 177,
+          "sheet_xy": [
+            7,
+            51,
+            1
+          ],
+          "metric": [
+            2,
+            4,
+            8
+          ],
+          "source_base_codepoint": 105,
+          "source_base_gid": 73,
+          "source_base_metric": [
+            2,
+            4,
+            8
+          ],
+          "source_base_pixel_sha256": "b898719451f4064419e47aef0232d4752f18078187b1dacc6f3d13eb7318ce77",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "0c135a5cfb8b6e16eaad25cefa988b8d3b8611d219d73b0c16be4d8ccfe36f70",
+          "png": "U0131.png",
+          "source_slot_metric": [
+            1,
+            7,
+            24
+          ],
+          "source_slot_pixel_sha256": "225c3b1e7ae8f74ed25347a0efb6b3cafedf594b5af4a24d725fd5dc01aa561d"
+        },
+        "İ": {
+          "codepoint": 304,
+          "gid": 178,
+          "sheet_xy": [
+            7,
+            76,
+            1
+          ],
+          "metric": [
+            1,
+            4,
+            7
+          ],
+          "source_base_codepoint": 73,
+          "source_base_gid": 41,
+          "source_base_metric": [
+            1,
+            4,
+            7
+          ],
+          "source_base_pixel_sha256": "8c8bb41e93fc7f6a13314a1d2b47f641d1c1442f314db19795060d0133751d62",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "226a5712884a68f7bea82a711f158fa2a41d44edb455454cfbe267b53ad23c82",
+          "png": "U0130.png",
+          "source_slot_metric": [
+            15,
+            8,
+            24
+          ],
+          "source_slot_pixel_sha256": "903576c9a66c6db9d8f54961384e1231682954546a1da02327ebc700d9dd296c"
+        },
+        "ş": {
+          "codepoint": 351,
+          "gid": 179,
+          "sheet_xy": [
+            7,
+            101,
+            1
+          ],
+          "metric": [
+            1,
+            12,
+            14
+          ],
+          "source_base_codepoint": 115,
+          "source_base_gid": 83,
+          "source_base_metric": [
+            1,
+            12,
+            14
+          ],
+          "source_base_pixel_sha256": "2aa35ae633086d350e8495b5baf7b94d4e34379a777a4dcc49f7633b5d816719",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "cc1c230b70673d1fb89ddfe68d41ef302fb0570cf09bd26cd484adf1fd345f77",
+          "png": "U015F.png",
+          "source_slot_metric": [
+            1,
+            8,
+            24
+          ],
+          "source_slot_pixel_sha256": "aba27e24ec1b8f95ed242289e33f687f429ca0daee791e8fcb32691dbfec4613"
+        },
+        "Ş": {
+          "codepoint": 350,
+          "gid": 180,
+          "sheet_xy": [
+            7,
+            1,
+            26
+          ],
+          "metric": [
+            1,
+            15,
+            16
+          ],
+          "source_base_codepoint": 83,
+          "source_base_gid": 51,
+          "source_base_metric": [
+            1,
+            15,
+            16
+          ],
+          "source_base_pixel_sha256": "aeb436048c58acfbb9a439843df86ff3ebfa2918827d11ff5ea3f151a2b2d4df",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "49916c989bfa6ed374a3e354d945f034ed1fa4b09f6a3effd1ff10b2ccb3f3fd",
+          "png": "U015E.png",
+          "source_slot_metric": [
+            4,
+            16,
+            24
+          ],
+          "source_slot_pixel_sha256": "9bd8893eb2479458d5026f3822d610fac436600839bd4966edb6e85a4e6a2a8f"
+        }
+      },
+      "baseline_without_editable_pixels_sha256": "1c86959f32e1a00350ebd05dab7974b8cdcef87733b61b8db662be5a3fc431c6"
+    },
+    "StaffCredits.brfnt": {
+      "source_sha256": "727372d56f8dfcd4478c995567409b3851878300c5607839ca214c7308982761",
+      "baseline_generated_sha256": "8884eeb954e0090bb1edcc1fb3a93f8411ffd3030af27f690590261764b9169f",
+      "source_layout": {
+        "cw": 34,
+        "ch": 45,
+        "base": 35,
+        "maxcw": 34,
+        "sheet_size": 131072,
+        "sheets": 8,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 11,
+        "tw": 256,
+        "th": 512,
+        "ptr": 96,
+        "first": 0,
+        "last": 592
+      },
+      "patched_layout": {
+        "cw": 34,
+        "ch": 45,
+        "base": 35,
+        "maxcw": 34,
+        "sheet_size": 131072,
+        "sheets": 8,
+        "fmt": 2,
+        "rows": 7,
+        "cols": 11,
+        "tw": 256,
+        "th": 512,
+        "ptr": 96,
+        "first": 0,
+        "last": 592
+      },
+      "native_cmap_delta": {
+        "removed": {
+          "U+FF01": 587,
+          "U+FF08": 588,
+          "U+FF09": 589,
+          "U+FF0F": 590,
+          "U+FF1F": 591,
+          "U+FF5E": 592
+        },
+        "added": {
+          "U+011E": 169,
+          "U+011F": 168,
+          "U+0130": 171,
+          "U+0131": 170,
+          "U+015E": 173,
+          "U+015F": 172
+        },
+        "remapped": {}
+      },
+      "generator_cmap_changes": [
+        {
+          "eski_glif": 592,
+          "eski_kod": "U+FF5E",
+          "yeni_kod": "U+011E",
+          "yeni_glif": 169
+        },
+        {
+          "eski_glif": 591,
+          "eski_kod": "U+FF1F",
+          "yeni_kod": "U+011F",
+          "yeni_glif": 168
+        },
+        {
+          "eski_glif": 590,
+          "eski_kod": "U+FF0F",
+          "yeni_kod": "U+0130",
+          "yeni_glif": 171
+        },
+        {
+          "eski_glif": 589,
+          "eski_kod": "U+FF09",
+          "yeni_kod": "U+0131",
+          "yeni_glif": 170
+        },
+        {
+          "eski_glif": 588,
+          "eski_kod": "U+FF08",
+          "yeni_kod": "U+015E",
+          "yeni_glif": 173
+        },
+        {
+          "eski_glif": 587,
+          "eski_kod": "U+FF01",
+          "yeni_kod": "U+015F",
+          "yeni_glif": 172
+        }
+      ],
+      "glyphs": {
+        "ğ": {
+          "codepoint": 287,
+          "gid": 168,
+          "sheet_xy": [
+            2,
+            1,
+            93
+          ],
+          "metric": [
+            -1,
+            23,
+            20
+          ],
+          "source_base_codepoint": 103,
+          "source_base_gid": 71,
+          "source_base_metric": [
+            -1,
+            23,
+            20
+          ],
+          "source_base_pixel_sha256": "b635e4e6a5ce6acec25d3f679f2b243730c40d899e28f5a3d262bf089da05c66",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "4a51664e28ad41996de2fd425c758a838f00dabeeb17ffce97c20e8ecb3d1760",
+          "png": "U011F.png",
+          "source_slot_metric": [
+            32,
+            0,
+            32
+          ],
+          "source_slot_pixel_sha256": "0dbe3edd6d65c168a81ffcc1751a1c639f1814b9effded769b06ea55a0bec409"
+        },
+        "Ğ": {
+          "codepoint": 286,
+          "gid": 169,
+          "sheet_xy": [
+            2,
+            36,
+            93
+          ],
+          "metric": [
+            -1,
+            28,
+            27
+          ],
+          "source_base_codepoint": 71,
+          "source_base_gid": 39,
+          "source_base_metric": [
+            -1,
+            28,
+            27
+          ],
+          "source_base_pixel_sha256": "0291aecd3a87a80a9fcca3f68cf2cec5afb7c2043295200269907a1955422efa",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "6e0032168c3ec6aa9efcf4257a10191fc04bdca1c8a30446abd7343bc49cb7ce",
+          "png": "U011E.png",
+          "source_slot_metric": [
+            -1,
+            14,
+            32
+          ],
+          "source_slot_pixel_sha256": "eb53672cb56afd4ba543a83036dcb32e7765199a87783ab49ca5fae71af9ea5a"
+        },
+        "ı": {
+          "codepoint": 305,
+          "gid": 170,
+          "sheet_xy": [
+            2,
+            71,
+            93
+          ],
+          "metric": [
+            0,
+            10,
+            9
+          ],
+          "source_base_codepoint": 105,
+          "source_base_gid": 73,
+          "source_base_metric": [
+            0,
+            10,
+            9
+          ],
+          "source_base_pixel_sha256": "736680618b2483c8f919c9b58c076814db14bbcd9371c55757a6b59b662280f7",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "02158105dd0b749392999f68fb7f9298e2dbc7bc1ab89e48b0f5aee335b19a20",
+          "png": "U0131.png",
+          "source_slot_metric": [
+            -1,
+            13,
+            32
+          ],
+          "source_slot_pixel_sha256": "f1c16141a86c16069027d92cf20eeec45851959ab8828f755f99e310498800ca"
+        },
+        "İ": {
+          "codepoint": 304,
+          "gid": 171,
+          "sheet_xy": [
+            2,
+            106,
+            93
+          ],
+          "metric": [
+            0,
+            10,
+            10
+          ],
+          "source_base_codepoint": 73,
+          "source_base_gid": 41,
+          "source_base_metric": [
+            0,
+            10,
+            10
+          ],
+          "source_base_pixel_sha256": "6a6e13ccbc9bad9f19e1bd25ee9598819d7798668905b1c87a0881c92ea1c57a",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "b2bbe3248dfe54e9b52eba86c97fc08925a75b3bfa6c8b6b4537d74dcd6a0c92",
+          "png": "U0130.png",
+          "source_slot_metric": [
+            20,
+            13,
+            32
+          ],
+          "source_slot_pixel_sha256": "fefdd7d342496563f7621d0761dbdf3d891dfcb68943e0af4a31081f9efd35d4"
+        },
+        "ş": {
+          "codepoint": 351,
+          "gid": 172,
+          "sheet_xy": [
+            2,
+            141,
+            93
+          ],
+          "metric": [
+            -1,
+            20,
+            17
+          ],
+          "source_base_codepoint": 115,
+          "source_base_gid": 83,
+          "source_base_metric": [
+            -1,
+            20,
+            17
+          ],
+          "source_base_pixel_sha256": "29ba899a70cfd8b3790ca32241e0a9707ff810eb80efed98567948bb4a58d970",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "3fd9a1d9491cfa76d60440d674747f64c03694f2b869e75a3acf0b4df9c3f45a",
+          "png": "U015F.png",
+          "source_slot_metric": [
+            -1,
+            13,
+            32
+          ],
+          "source_slot_pixel_sha256": "5017a86c6d52c86e2aaaa61fea3ddb7ca5d229d3697a03ec6a8d4a0a8e95065b"
+        },
+        "Ş": {
+          "codepoint": 350,
+          "gid": 173,
+          "sheet_xy": [
+            2,
+            176,
+            93
+          ],
+          "metric": [
+            -1,
+            25,
+            23
+          ],
+          "source_base_codepoint": 83,
+          "source_base_gid": 51,
+          "source_base_metric": [
+            -1,
+            25,
+            23
+          ],
+          "source_base_pixel_sha256": "bd00e1133ce9d61adba090390d7ec8c9eba347e4ac71e7772a5ef636e5cec6bc",
+          "source_slot_exists": true,
+          "baseline_pixel_sha256": "5bef0a84cc6fb482141777f9b7cbab7eed2b0990f4063a450c1b1abf4ee84f1d",
+          "png": "U015E.png",
+          "source_slot_metric": [
+            3,
+            26,
+            32
+          ],
+          "source_slot_pixel_sha256": "99eec051dc61d63eaca000293518ecaec1d62fa387a6482165035a6456dd5204"
+        }
+      },
+      "baseline_without_editable_pixels_sha256": "176ac517093a448de969b15ce4347de1e66a3fdbcca1007b347635fdcda15c4d"
+    }
+  }
+}

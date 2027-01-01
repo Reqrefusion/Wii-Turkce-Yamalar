@@ -1,0 +1,518 @@
+{
+ "labels": {
+  "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea534377b31a9fc4816824bb502e30e5a8d4dc254a50110d875a1ef01c29e587efa4713": {
+   "source_sha": "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437",
+   "translation": "Kapat",
+   "target_sha": "0872024df9cf414b0cadec9bd1fbce5d6f978fd2358fbf3a556e47e5e42670be",
+   "dimensions": [
+    136,
+    40
+   ],
+   "native_sha": "69ed38b5c32800a0f652acf61a7fdc77185cd1a5ab813d88283f6921e6827398",
+   "png": "4ce8f1c4e8e707edfd226c380c027e318355f0de958043cb4fb7e6a1cc9b6b79.png"
+  },
+  "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70153f95cd1b5acfaa4d58771f367490e52c048b42cdcdea3712f1ff7b6c116fd6": {
+   "source_sha": "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70",
+   "translation": "Wii Menüsü",
+   "target_sha": "344d7b19403b60dc17003e92cef2ae379736fe721cf7b2fc32c0335943ed85fe",
+   "dimensions": [
+    240,
+    64
+   ],
+   "native_sha": "7d44b2e211aa7581280b955e4b577fb670bbbc802b9bdcbf2c0fac7b431030ba",
+   "png": "d8a37a60f6ad30f88ebf94349082f1a5c350bac8f9744b4cf159bcd2090da27e.png"
+  },
+  "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c82c50a2e9fd774608afdf29095733a58c829174c1568035b7040f03250dea233": {
+   "source_sha": "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c",
+   "translation": "Sıfırla",
+   "target_sha": "8de529bacd0aaf06035211fa916e23c28883440f79b51ed9174b35beef18dcc0",
+   "dimensions": [
+    240,
+    64
+   ],
+   "native_sha": "81db3a285d05047648aea27ab45290fa665a0d8e8ec033fa2c23e4630cca3e93",
+   "png": "890a516b27d82ef11bdce176fb63b83ebbdc9797c0b8607ab037fe82b36816ce.png"
+  },
+  "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb864e531c066222636054c307b142486ba99527240a6e4479e0ce081ac586773161": {
+   "source_sha": "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86",
+   "translation": "Wii Remote Ayarları",
+   "target_sha": "3436ee85ff30baeab427596bb4a2f1b30fcafa567ddf483720fdeb21d7a28848",
+   "dimensions": [
+    424,
+    32
+   ],
+   "native_sha": "da39b496945b9228024faea743fddae70e574c17475faaea4978e8a9841a1465",
+   "png": "6bb7ff9ada4d9a96aff916745e4a64dcdc989f25f430c751416bbadd5d326e97.png"
+  },
+  "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfcedfc51cd7e23cf629a404371761bb00c8baf14e5359300f50503b2792270c1f025": {
+   "source_sha": "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced",
+   "translation": "Wii Remote Ayarlarını Kapat",
+   "target_sha": "37a3e84853de58a28d7da42e87e7afe5055d391c1f29d544502d653978414715",
+   "dimensions": [
+    424,
+    32
+   ],
+   "native_sha": "e6f64388eeae2b669e4bcb5622c0834698b169ffda6594a7eb129741d9a48a18",
+   "png": "9d1d3f05d3fa9c3ac5d709ec3b21b028fb5ed9fa5598c96bccc5d07c8b042276.png"
+  },
+  "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d00e9738b77c7e524111035d65b286911365a8e3a37eec7d893c8c57e4ffe7c08": {
+   "source_sha": "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d",
+   "translation": "Evet",
+   "target_sha": "9031127ed829d033286c9f2d35ebe40baff2643a3968d2a56472f957d4ce6d94",
+   "dimensions": [
+    200,
+    32
+   ],
+   "native_sha": "d1dee8438fa05c7bcf452d6b4e287180c6954a25edbde86f4e7c38266e7e9490",
+   "png": "b0d77f0e0b0a671b738c426a76efce746fea98099b49c57a78f2f7f369a75e1b.png"
+  },
+  "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dffcac400c7ec078379dac1f907e7b69400ef352ca582601d054fe4268bd31be021": {
+   "source_sha": "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff",
+   "translation": "Hayır",
+   "target_sha": "e60a1ccbf3191d45614187daeac6e57fc4991644d1cab97d0e7efc9065aacf05",
+   "dimensions": [
+    200,
+    32
+   ],
+   "native_sha": "77650c6c25c860818cb2f4f04c06aa29f66bd61b4d787a897226b1480a788956",
+   "png": "03ae73b761f7911fcea8bb657166bee33f8b20e7aa377112bc1ee5520b7521d1.png"
+  },
+  "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42bbb1132f30f1770ba6e163d49aa4f3475125647a802bb0fb1f3de23c6e64abf6": {
+   "source_sha": "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42",
+   "translation": "Açık",
+   "target_sha": "feaaadfd46697161cce3c54796c307bde09bd63218eaa6b6a29914394d8405ac",
+   "dimensions": [
+    128,
+    64
+   ],
+   "native_sha": "6ef11c996b4108cd8a970459304083ea052840408ed6b2eb34da87b5f62d221f",
+   "png": "abd2ec40e6e0948d56eb536aec5e5cb9cd4719d661a81d90c612a8e59d1598f6.png"
+  },
+  "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b1139ce8f3878187699a4bb6a5d5390f805f515afb303a7670e838a0ca5cff32f5c": {
+   "source_sha": "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11",
+   "translation": "Kapalı",
+   "target_sha": "7c10193644628cf863417e88905f0bf8521df8a43bc437d93629fb0ecbe6e300",
+   "dimensions": [
+    128,
+    64
+   ],
+   "native_sha": "24494da037cb5c399c2184e10cb6a16291d4cd0e6d0091b08fd06381e2b36294",
+   "png": "9a29ebc9e35a3c95ec4e823aa44742bde0f2adc766caea98b8c29a908d7dd0ce.png"
+  },
+  "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e8551a66d0a70a79ea2089e5ea76b20a2e8f5cee578c0c492fcd540bef4ad5ae1": {
+   "source_sha": "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e",
+   "translation": "Yeniden Bağlan",
+   "target_sha": "89a4dfc9b13e4b4e3b032bfac6b1fb2bb1ea2a17a5fa1c8e527e3ff8d5080fb3",
+   "dimensions": [
+    320,
+    64
+   ],
+   "native_sha": "43e3d9eea8c9543bb3846d9894539e2ae3c98c2ffc3f34ba9e35dbef0654bbec",
+   "png": "966c009a11cf21e7e7266723f90adee63304ca2e95f1718f53053d384990b236.png"
+  },
+  "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f05049ab936ba64af46c86e46140c2f8f72a64fa558765e0246bcf1642b56cd37d475": {
+   "source_sha": "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504",
+   "translation": "Ses",
+   "target_sha": "d1406fe0fe8f53c419e1a62703adb0cecb23b822ffaa5bfa56c064c14a05a023",
+   "dimensions": [
+    112,
+    64
+   ],
+   "native_sha": "db3801156241587783b8dc6b0079b4a4ba1b28a03864612b15bb0425edf7b75d",
+   "png": "9697fdee091697005d416ce577ab5cf60accaba222013cb2ddf119b92f9f819f.png"
+  },
+  "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce9836219983a3bf34975c85a663f9946ed03294bd03d8e6d70cbb63fe40863e29427b9": {
+   "source_sha": "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362",
+   "translation": "Titreşim",
+   "target_sha": "d3fef5048b6c3a35097677832edfd52cf698c5c459238845d6e32b71cf76d2eb",
+   "dimensions": [
+    112,
+    64
+   ],
+   "native_sha": "4a1ca6f93cd61a8e6078ea751c966c998cb5b720ed27fa955beecc390632066e",
+   "png": "2d566a8e08855fa5b66c9337903d4db09fcc5cffbd7b2575d1f6ee15e9a5427d.png"
+  },
+  "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f7916c8f0474be4f032029de287743618cb65be591333d1d7d95b4a1ec3ff7c0d": {
+   "source_sha": "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f",
+   "translation": "Bağlantı",
+   "target_sha": "bab3715fe81d58f149063275bfd3afb94c91d27d0c2b3afb90193a8da60bd302",
+   "dimensions": [
+    112,
+    64
+   ],
+   "native_sha": "e01dc387713c8bf67bf00db6ae9b8daefe2045f55f5d91865d71c7080a49d743",
+   "png": "17276090254ebef874e2057e68c5072628998e63bfb40d8bb43af4a4e7c04f31.png"
+  },
+  "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3534a9f5df0e73247cd8f2b5cc62f52e6c59cbf02bb9a1f1531d85798566570ac": {
+   "source_sha": "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3",
+   "translation": "HOME Menüsü",
+   "target_sha": "3e1ed306072abea94bbbec5e0b0ed250c6ef53cd487996519d82b85605262b37",
+   "dimensions": [
+    368,
+    40
+   ],
+   "native_sha": "68d8e2cead923d614da7eb37ffbc02607d00ce873418de76fab5dfc43050c20a",
+   "png": "7b12ada1d2941b7be85645b638b20b59625bdead4f14544abca057e639cf71ac.png"
+  },
+  "c3ba4c715f56c75b82215fdda34c942a1b345c86eb006b02d95de2d1ebd67f42c831137337e2f399fa0d90ff116c9c23311598a27a5d492e6132bb8afb86c80c": {
+   "source_sha": "c3ba4c715f56c75b82215fdda34c942a1b345c86eb006b02d95de2d1ebd67f42",
+   "translation": "Kullanım Kılavuzu",
+   "target_sha": "dad99113570bf8db18c225a5db6a01f4d62b3e2ec4e9900119a6e546837ca87b",
+   "dimensions": [
+    240,
+    64
+   ],
+   "native_sha": "0ca7e58c437fb260bf7d8a94da373dda49919875c4663eb5b11dd84055844214",
+   "png": "4980be3f38d81de50b3fcefba81766affc740a4c8738e3721df3449dbda0aae7.png"
+  }
+ },
+ "fonts": {
+  "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb": {
+   "source_font_sha": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+   "target_font_sha": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+   "glyphs": {
+    "75": {
+     "gid": 108,
+     "metric": [
+      0,
+      18,
+      17
+     ],
+     "native_sha": "3cdeed672fa78a7fce1362fa4f8e2099d9be5623cc996b5913c66c836f5de27c",
+     "png": "87c2a7dabaaef25ffff433c9a2ff01f6e48939c47c330f7fa91befb79826cd7b.png",
+     "dimensions": [
+      29,
+      31
+     ]
+    },
+    "89": {
+     "gid": 109,
+     "metric": [
+      0,
+      18,
+      17
+     ],
+     "native_sha": "136c193c77ad7786622da57d9ed3450afc0a0da54a73eb97fec3c9b6af85a4bc",
+     "png": "348ef7d2b99006d6bb563cc4941ef3c0ab541f80a0cbeb760d87facdcc321f79.png",
+     "dimensions": [
+      29,
+      31
+     ]
+    },
+    "199": {
+     "gid": 110,
+     "metric": [
+      0,
+      19,
+      19
+     ],
+     "native_sha": "850fb09c33216edf0dedd7b2f824e966ffa85c1350b17a71de70e60e5a2d7551",
+     "png": "b4531bae504ca59f8ced4c4f824def647e298991a4800e5155957f62e8c31e2b.png",
+     "dimensions": [
+      29,
+      31
+     ]
+    },
+    "214": {
+     "gid": 111,
+     "metric": [
+      0,
+      20,
+      20
+     ],
+     "native_sha": "bc0b66522f072ac4c86ab5d12de218b8528a0632cbb23fe4896f55a9e8b34b5f",
+     "png": "d04f5780081ec5c4cdd053b4eca1420d4ceb51969cc86239e664fa412ccc5950.png",
+     "dimensions": [
+      29,
+      31
+     ]
+    },
+    "220": {
+     "gid": 112,
+     "metric": [
+      0,
+      19,
+      19
+     ],
+     "native_sha": "e475d92e167b42ed856b5b0db378980890b35bfe1056e59a8f4d171c05b4d5db",
+     "png": "43c4cfb2eb97edb1fbb37aefbfff1dd084bb352246a684859e10a5b107cac0c3.png",
+     "dimensions": [
+      29,
+      31
+     ]
+    },
+    "231": {
+     "gid": 113,
+     "metric": [
+      0,
+      13,
+      13
+     ],
+     "native_sha": "b3e9362036ef0ac0a8607dc723a9112d665226346417143d2f74ede6dbbcf67f",
+     "png": "c5e53767eeca7cabfe3a7d2b8d02bf7bb2a93ed63a0dbceb848970d1726dd4e4.png",
+     "dimensions": [
+      29,
+      31
+     ]
+    },
+    "246": {
+     "gid": 114,
+     "metric": [
+      0,
+      14,
+      14
+     ],
+     "native_sha": "d796d0fc37d3a549e32f14c8d4cd76a57bbaa796e504dc0453ecf2f75c9126b4",
+     "png": "45b35d749dea7c73202e18b2a86ec61b56184423d246a1f966e84213d419c9a6.png",
+     "dimensions": [
+      29,
+      31
+     ]
+    },
+    "286": {
+     "gid": 115,
+     "metric": [
+      0,
+      20,
+      20
+     ],
+     "native_sha": "382e8c55a13a284d1cc9c8e50fe40c5a84178e408dc34f2f66197bce63b5d964",
+     "png": "2e39cf21fbdf0619273f88d0a302d9bfc9443bb17e0b1f57abde76d34457bc39.png",
+     "dimensions": [
+      29,
+      31
+     ]
+    },
+    "287": {
+     "gid": 116,
+     "metric": [
+      0,
+      14,
+      14
+     ],
+     "native_sha": "1b8dbe016b9485fe0bca4cd0d0f0affc0d93df7682e74a0f22dcd3a85e6966a1",
+     "png": "119d24bf2054bdfd59af43761d25cd853b72e35f5f48fb23300c1ce715dc1caf.png",
+     "dimensions": [
+      29,
+      31
+     ]
+    },
+    "304": {
+     "gid": 117,
+     "metric": [
+      0,
+      7,
+      7
+     ],
+     "native_sha": "cc47e1f25cac3fd496703599ec2456b4cde54a1fedb46532d041750c98fbf48e",
+     "png": "8a9bbba61386ea6ac8d53d5cdeebcd4f271bd8b67a015e4ed495f6dde0d61278.png",
+     "dimensions": [
+      29,
+      31
+     ]
+    },
+    "305": {
+     "gid": 118,
+     "metric": [
+      0,
+      7,
+      7
+     ],
+     "native_sha": "662c6584b8ba8d871f043b988ad7ea1aeb3933e1e6faebc845db8a4fb669ceb8",
+     "png": "b4870b0c94d21e3e04c8c09b971ae14f9965f53b9e8ae3d416e990c871e402b8.png",
+     "dimensions": [
+      29,
+      31
+     ]
+    },
+    "350": {
+     "gid": 119,
+     "metric": [
+      0,
+      17,
+      17
+     ],
+     "native_sha": "90b6d320831629b5871cbe09a5a60fe178960ae081f3116a650e6a89ecdba5a5",
+     "png": "4b299b56efccdc4fcd53a4a30dc4b58868d90522200f36af3d351b0f624fb4c1.png",
+     "dimensions": [
+      29,
+      31
+     ]
+    },
+    "351": {
+     "gid": 120,
+     "metric": [
+      0,
+      13,
+      13
+     ],
+     "native_sha": "3204d2ac51c440ddda56b9591fd368eebd9b474615e985daae9dd19caf3f781c",
+     "png": "ba82e25f77093f5be3c035eb68258b819e3678618e14bb985a8bcd8486afcea3.png",
+     "dimensions": [
+      29,
+      31
+     ]
+    }
+   }
+  }
+ },
+ "physical_labels": [
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_btn_00.tpl",
+   "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea534377b31a9fc4816824bb502e30e5a8d4dc254a50110d875a1ef01c29e587efa4713"
+  ],
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_btn_L_00.tpl",
+   "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70153f95cd1b5acfaa4d58771f367490e52c048b42cdcdea3712f1ff7b6c116fd6"
+  ],
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_btn_L_11.tpl",
+   "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c82c50a2e9fd774608afdf29095733a58c829174c1568035b7040f03250dea233"
+  ],
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_cntrl_00.tpl",
+   "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb864e531c066222636054c307b142486ba99527240a6e4479e0ce081ac586773161"
+  ],
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_cntrl_01.tpl",
+   "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfcedfc51cd7e23cf629a404371761bb00c8baf14e5359300f50503b2792270c1f025"
+  ],
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_msgBtn_00.tpl",
+   "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d00e9738b77c7e524111035d65b286911365a8e3a37eec7d893c8c57e4ffe7c08"
+  ],
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_msgBtn_01.tpl",
+   "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dffcac400c7ec078379dac1f907e7b69400ef352ca582601d054fe4268bd31be021"
+  ],
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_optnBtn_10.tpl",
+   "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42bbb1132f30f1770ba6e163d49aa4f3475125647a802bb0fb1f3de23c6e64abf6"
+  ],
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_optnBtn_11.tpl",
+   "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b1139ce8f3878187699a4bb6a5d5390f805f515afb303a7670e838a0ca5cff32f5c"
+  ],
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_optnBtn_20.tpl",
+   "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e8551a66d0a70a79ea2089e5ea76b20a2e8f5cee578c0c492fcd540bef4ad5ae1"
+  ],
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_optn_00.tpl",
+   "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f05049ab936ba64af46c86e46140c2f8f72a64fa558765e0246bcf1642b56cd37d475"
+  ],
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_optn_10.tpl",
+   "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce9836219983a3bf34975c85a663f9946ed03294bd03d8e6d70cbb63fe40863e29427b9"
+  ],
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_optn_20.tpl",
+   "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f7916c8f0474be4f032029de287743618cb65be591333d1d7d95b4a1ec3ff7c0d"
+  ],
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/timg/tx_ttl_wrd_a.tpl",
+   "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3534a9f5df0e73247cd8f2b5cc62f52e6c59cbf02bb9a1f1531d85798566570ac"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_btn_00.tpl",
+   "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea534377b31a9fc4816824bb502e30e5a8d4dc254a50110d875a1ef01c29e587efa4713"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_btn_L_00.tpl",
+   "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70153f95cd1b5acfaa4d58771f367490e52c048b42cdcdea3712f1ff7b6c116fd6"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_btn_L_11.tpl",
+   "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c82c50a2e9fd774608afdf29095733a58c829174c1568035b7040f03250dea233"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_btn_L_12.tpl",
+   "c3ba4c715f56c75b82215fdda34c942a1b345c86eb006b02d95de2d1ebd67f42c831137337e2f399fa0d90ff116c9c23311598a27a5d492e6132bb8afb86c80c"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_cntrl_00.tpl",
+   "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb864e531c066222636054c307b142486ba99527240a6e4479e0ce081ac586773161"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_cntrl_01.tpl",
+   "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfcedfc51cd7e23cf629a404371761bb00c8baf14e5359300f50503b2792270c1f025"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_msgBtn_00.tpl",
+   "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d00e9738b77c7e524111035d65b286911365a8e3a37eec7d893c8c57e4ffe7c08"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_msgBtn_01.tpl",
+   "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dffcac400c7ec078379dac1f907e7b69400ef352ca582601d054fe4268bd31be021"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_optnBtn_10.tpl",
+   "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42bbb1132f30f1770ba6e163d49aa4f3475125647a802bb0fb1f3de23c6e64abf6"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_optnBtn_11.tpl",
+   "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b1139ce8f3878187699a4bb6a5d5390f805f515afb303a7670e838a0ca5cff32f5c"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_optnBtn_20.tpl",
+   "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e8551a66d0a70a79ea2089e5ea76b20a2e8f5cee578c0c492fcd540bef4ad5ae1"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_optn_00.tpl",
+   "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f05049ab936ba64af46c86e46140c2f8f72a64fa558765e0246bcf1642b56cd37d475"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_optn_10.tpl",
+   "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce9836219983a3bf34975c85a663f9946ed03294bd03d8e6d70cbb63fe40863e29427b9"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_optn_20.tpl",
+   "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f7916c8f0474be4f032029de287743618cb65be591333d1d7d95b4a1ec3ff7c0d"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/timg/tx_ttl_wrd_a.tpl",
+   "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3534a9f5df0e73247cd8f2b5cc62f52e6c59cbf02bb9a1f1531d85798566570ac"
+  ]
+ ],
+ "physical_fonts": [
+  [
+   "HomeButton2/homeBtn_ENG.arc",
+   "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+   "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb"
+  ],
+  [
+   "HomeButton3/homeBtn_ENG.arc",
+   "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+   "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb"
+  ]
+ ]
+}

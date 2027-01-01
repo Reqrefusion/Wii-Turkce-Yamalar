@@ -1,0 +1,56 @@
+﻿bank,texture,x0,y0,x1,y1,style,EN,TR,source_sha256,donor_y0,donor_y1,mask_pixels,donor_split,donor2_y0,donor2_y1,other_x0,other_x1,other2_x0,other2_x1
+grp_noeeng/panel/caution.0.stpl,0,54,100,370,150,bubble,The serve may only,Servis ancak top,3421168f3b290b83fc26f42768ae8cf016b995291a82f712809ff1b375684ec5,,,,,,,,,,
+grp_noeeng/panel/caution.0.stpl,0,56,149,344,198,bubble,be returned after,bir kez sektikten sonra,3421168f3b290b83fc26f42768ae8cf016b995291a82f712809ff1b375684ec5,,,,,,,,,,
+grp_noeeng/panel/caution.0.stpl,0,66,197,378,243,bubble,it has bounced once.,karşılanabilir.,3421168f3b290b83fc26f42768ae8cf016b995291a82f712809ff1b375684ec5,,,,,,,,,,
+grp_noeeng/panel/caution.1.stpl,0,84,106,365,156,bubble,Only the player,Servisi yalnızca,e47ae81bd50cc1297e74e12a72112ecb5ea8e3dd9a0a684c0724467eaeb15da3,,,,,,,,,,
+grp_noeeng/panel/caution.1.stpl,0,84,155,373,208,bubble,being served to,servisin yöneldiği,e47ae81bd50cc1297e74e12a72112ecb5ea8e3dd9a0a684c0724467eaeb15da3,,,,,,,,,,
+grp_noeeng/panel/caution.1.stpl,0,85,207,346,262,bubble,may return it.,oyuncu karşılayabilir.,e47ae81bd50cc1297e74e12a72112ecb5ea8e3dd9a0a684c0724467eaeb15da3,,,,,,,,,,
+textures_l10n/noeeng/court/tutorial.stpl,0,0,0,224,48,title,Shot Lesson,Vuruş Dersi,f494406922975d6de27c7ff24104a3bb29c63848a24bc31603ba8b2049346e38,,,,,,,,,,
+textures_l10n/noeeng/court/tutorial.stpl,2,97,47,350,159,gradient,Swing the Wii Remote diagonally upwards to make a burning orange high topspin shot!,"Wii Remote'u çapraz yukarı
+savur. Turuncu, yüksek,
+üstten falsolu vuruş yap!",46e94e72781eedd1f20c551c6a3deda2c45b113ce06821fb2da669a50f3ae840,160,168,14470,,,,,,,
+textures_l10n/noeeng/court/tutorial.stpl,3,126,47,370,159,gradient,Swing the Wii Remote diagonally downwards to make a cool blue low backspin slice!,"Wii Remote'u çapraz aşağı
+savur. Mavi, alçak bir
+kesme vuruşu yap!",93680a474083c15933f16a8d0b91ea74bb10eaca82f53524deae27dfc775d9cd,161,168,12746,,,,,,,
+textures_l10n/noeeng/court/tutorial.stpl,6,111,47,340,166,gradient,Swing the Wii Remote straight up to hit a sailing lob that will fly high towards the other end of the court!,"Wii Remote'u yukarı doğru
+savur. Topu rakip kortun
+arkasına yüksekten gönder!",a2a07787f9657f4c64cc99b575aa43000173c4adc6254838a28e15b03025feb2,167,172,15946,,,,,,,
+textures_l10n/noeeng/court/tutorial.stpl,8,45,52,337,161,gradient,"While your character holds their racket at the ready, the Power Gauge will slowly fill up!","Karakterin raketini hazır
+tuttuğunda güç göstergesi
+yavaşça dolar!",776307f60b10484b842324bfdbb88893ee7b55e023960122382d311f8c221ce5,162,169,14111,,,,,,,
+textures_l10n/noeeng/court/tutorial.stpl,9,118,58,412,173,gradient,"When the Power Gauge above is full, you can fire off a Power Shot! Every character has their own offensive and defensive shots, so try them out!","Güç göstergesi dolduğunda
+güç vuruşu yap. Her karakterin
+saldırı ve savunma vuruşları
+farklıdır. Hepsini dene!",af19ec81c197f40023710213c2bef0526cea2afaab0f9ff27948bcd2232d919e,174,180,18398,,,,,,,
+textures_l10n/noeeng/court/tutorial.stpl,4,96,47,343,158,gradient,Swing the Wii Remote straight across to make a natural green straight flat shot!,"Wii Remote'u yatay savur.
+Yeşil, düz ve direkt
+bir vuruş yap!",ceb163856ad0bc57b6dc99cf2b9374de9038f074a5f967140e891dd5004c6d80,158,161,12564,0,0,0,,,,
+textures_l10n/noeeng/court/tutorial.stpl,5,119,47,380,163,gradient,"When you see a star on the ground, swing the Wii Remote straight down for a brilliant violet smash!","Yerde bir yıldız gördüğünde
+Wii Remote'u aşağı savur.
+Parlak mor bir smaç vur!",2f67b6ec45cbf8f34aecde6a97fd6fece6ba5aa94cfeba6081dffc9e71f95d04,164,167,15588,370,74,78,,,,
+textures_l10n/noeeng/court/tutorial.stpl,7,117,47,375,159,gradient,Swing the Wii Remote straight down to hit a drop shot that will just pass over the net!,"Wii Remote'u aşağı savur.
+Topu fileyi kıl payı aşacak
+kısa bir vuruşla gönder!",372689ee068c6003dde88bd813286a959df9167cad7f857cac2370c307ae0523,159,162,14681,0,0,0,,,,
+textures_l10n/noeeng/court/tutorial_window.stpl,0,116,129,310,220,gradient_row,Let's see what types of shots we can make!,"Hangi vuruşları
+yapabileceğimize
+bir bakalım!",0f5d677857527ba88b520370ffcd6f812f093284b730cc97573567e4810dedb7,114,115,10178,0,0,0,310,312,0,0
+textures_l10n/noeeng/court/tutorial_window.stpl,2,25,38,359,180,gradient_row,"You can switch between forehand and backhand shots. Alter the timing of your shot to influence its direction! Remember, the faster you swing, the harder you hit the ball!","Forehand ve backhand
+vuruşlar arasında geçiş yap.
+Yönü, vuruş zamanını
+değiştirerek belirle.
+Ne kadar hızlı savurursan,
+topa o kadar sert vurursun!",f6512aa7eabb7fd143752da59df0c3c52d16dce371df0eaeec2f93da85c41c08,18,24,28057,0,0,0,359,359,0,0
+textures_l10n/noeeng/court/tutorial_window.stpl,3,78,139,362,205,gradient_row,"If you want to see this tutorial again, turn Shot Lesson ON in the pre-match menu!","Bu dersi tekrar görmek için
+maç öncesi menüde
+Vuruş Dersi'ni AÇ!",f1f29a3aa94b61608a93d6fa7869c329ae9ae767d2f63dd318c42934136b1338,76,77,13165,199,100,105,360,360,340,345
+textures_l10n/noeeng/court/tutorial.stpl,1,32,0,160,32,transparent_green,Start the match,Maçı başlat,79a9a5ab7edcc43b5de77f724c94a1459bcb794ba2227f9cdb1c43797e2e9675,,,,,,,,,,
+textures_l10n/noeeng/court/tutorial.stpl,10,33,0,128,32,transparent_blue,Pause,Duraklat,e80a5b2c7a91349b25b251dbe4ea5a75c0b496891627009b5af2f85b644ee381,,,,,,,,,,
+textures_l10n/noeeng/court/tutorial.stpl,11,0,0,90,32,transparent_mirror,Next,İleri,bfe2f5ab986cdbf28ff8a6687a25dd15ba555d8ab42f9b474ac78ec381963182,,,,,,,,,,
+textures_l10n/noeeng/court/mini_advertise_wii.stpl,8,0,0,288,32,atlas_orange,Artist on the Court,Kortta Sanat,570b6d8cc038fb6f5cb4da5dcf6f8118b4be46a1395429d8067ebd69d3357ff9,,,,,,,,,,
+textures_l10n/noeeng/court/mini_advertise_wii.stpl,8,0,32,288,64,atlas_green,Balloon Panic,Balon Paniği,570b6d8cc038fb6f5cb4da5dcf6f8118b4be46a1395429d8067ebd69d3357ff9,,,,,,,,,,
+textures_l10n/noeeng/court/mini_advertise_wii.stpl,8,0,64,288,96,atlas_red,Mecha-Bowser Mayhem,Mecha-Bowser Kargaşası,570b6d8cc038fb6f5cb4da5dcf6f8118b4be46a1395429d8067ebd69d3357ff9,,,,,,,,,,
+textures_l10n/noeeng/court/mini_advertise_wii.stpl,8,0,96,288,128,atlas_teal,Terror Tennis,Korku Tenisi,570b6d8cc038fb6f5cb4da5dcf6f8118b4be46a1395429d8067ebd69d3357ff9,,,,,,,,,,
+textures_l10n/noeeng/court/mini_advertise_wii.stpl,8,0,128,288,160,atlas_violet,Gooper Blooper Volley,Gooper Blooper Volesi,570b6d8cc038fb6f5cb4da5dcf6f8118b4be46a1395429d8067ebd69d3357ff9,,,,,,,,,,
+textures_l10n/noeeng/court/mini_advertise_wii.stpl,8,0,160,288,192,atlas_orange,Chain-Chomp Challenge,Chain-Chomp Mücadelesi,570b6d8cc038fb6f5cb4da5dcf6f8118b4be46a1395429d8067ebd69d3357ff9,,,,,,,,,,
+textures_l10n/noeeng/court/mini_advertise_wii.stpl,8,0,192,288,224,atlas_green,Coin Collectors,Para Toplama,570b6d8cc038fb6f5cb4da5dcf6f8118b4be46a1395429d8067ebd69d3357ff9,,,,,,,,,,
+textures_l10n/noeeng/court/mini_advertise_wii.stpl,8,0,224,288,256,atlas_blue,Tic-Tac-Glow,Parlayan Üçtaş,570b6d8cc038fb6f5cb4da5dcf6f8118b4be46a1395429d8067ebd69d3357ff9,,,,,,,,,,

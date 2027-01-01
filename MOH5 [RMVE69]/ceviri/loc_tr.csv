@@ -1,0 +1,278 @@
+﻿file,index,EN,TR,status
+SaveGame/SaveGame.loc,0,2.02.02,2.02.02,source_preserved
+SaveGame/SaveGame.loc,1,2.02.02,2.02.02,source_preserved
+SaveGame/SaveGame.loc,2,There is not enough available space to save all file types.,Tüm dosya türlerini kaydetmek için yeterli boş alan yok.,translated
+SaveGame/SaveGame.loc,3,"""Either move files to an SD Card or delete files on the Data Management Screen.\nTo edit the contents of Wii system memory, use the Data Management Screen on the Wii console.""","""Dosyaları bir SD karta taşıyın ya da Veri Yönetimi ekranından silin.\nWii sistem belleğinin içeriğini düzenlemek için Wii konsolundaki Veri Yönetimi ekranını kullanın.""",translated
+SaveGame/SaveGame.loc,4,%1 requires %2 file and %3 free block(s).,%1 için %2 dosya ve %3 boş blok gerekir.,translated
+SaveGame/SaveGame.loc,5,"""There is not enough free space on the Wii system memory to save. %1 requires %2 file and %3 free blocks to save. Existing files may be loaded and overwritten. To manage the contents of your Wii system memory, use the Data Management Screen.""","""Wii sistem belleğinde kaydetmek için yeterli boş alan yok. %1 kaydetmek için %2 dosya ve %3 boş blok gerekir. Mevcut dosyalar yüklenebilir ve üzerlerine yazılabilir. Wii sistem belleğinin içeriğini yönetmek için Veri Yönetimi ekranını kullanın.""",translated
+SaveGame/SaveGame.loc,6,"""To create a %1, %2 free block(s) are required.""","""Bir %1 oluşturmak için %2 boş blok gerekir.""",translated
+SaveGame/SaveGame.loc,7,There is not enough available space in Wii system memory.,Wii sistem belleğinde yeterli boş alan yok.,translated
+SaveGame/SaveGame.loc,8,Cancel,İptal,translated
+SaveGame/SaveGame.loc,9,Memory Card Slot %1,Bellek Kartı Yuvası %1,translated
+SaveGame/SaveGame.loc,10,Continue,Devam et,translated
+SaveGame/SaveGame.loc,11,Continue without deleting,Silmeden devam et,translated
+SaveGame/SaveGame.loc,12,Continue without loading,Yüklemeden devam et,translated
+SaveGame/SaveGame.loc,13,Continue without saving,Kaydetmeden devam et,translated
+SaveGame/SaveGame.loc,14,The Memory Card in Slot %1 is corrupt and needs to be formatted. You will not be able to save game data if you continue.,%1 numaralı yuvadaki bellek kartı bozuk ve biçimlendirilmesi gerekiyor. Devam ederseniz oyun verilerini kaydedemezsiniz.,translated
+SaveGame/SaveGame.loc,15,Use the Delete option on the %1 to free up space. Existing files may be loaded and overwritten.,Alan açmak için %1 ekranındaki Sil seçeneğini kullanın. Mevcut dosyalar yüklenebilir ve üzerlerine yazılabilir.,translated
+SaveGame/SaveGame.loc,16,The Wii system memory has been damaged. Refer to the Wii operations manual for further instructions.,Wii sistem belleği hasar görmüş. Ayrıntılı bilgi için Wii kullanım kılavuzuna bakın.,translated
+SaveGame/SaveGame.loc,17,Deleting this file means you will lose any game related information stored in it.,Bu dosyayı silerseniz içinde saklanan tüm oyun bilgileri kaybolur.,translated
+SaveGame/SaveGame.loc,18,Delete failed. An error occurred while deleting game data from the Wii system memory.,Silme başarısız. Wii sistem belleğindeki oyun verileri silinirken bir hata oluştu.,translated
+SaveGame/SaveGame.loc,19,Delete File,Dosyayı Sil,translated
+SaveGame/SaveGame.loc,20,Deleting. Do not turn off the power.,Siliniyor. Gücü kapatmayın.,translated
+SaveGame/SaveGame.loc,21,This file cannot be used because the data is corrupted.,Verileri bozuk olduğundan bu dosya kullanılamaz.,translated
+SaveGame/SaveGame.loc,22,A save by this name already exists. Saving again with this name will overwrite the previously saved game. Are you sure you wish to proceed?,Bu adla bir kayıt zaten var. Aynı adla kaydetmek önceki kaydın üzerine yazar. Devam etmek istediğinizden emin misiniz?,translated
+SaveGame/SaveGame.loc,23,Formatting will erase all previously saved data.,Biçimlendirme daha önce kaydedilmiş tüm verileri siler.,translated
+SaveGame/SaveGame.loc,24,Format failed. An error occurred while formatting the Memory Card in Slot %1.,Biçimlendirme başarısız. %1 numaralı yuvadaki bellek kartı biçimlendirilirken bir hata oluştu.,translated
+SaveGame/SaveGame.loc,25,Format,Biçimlendir,translated
+SaveGame/SaveGame.loc,26,Formatting. Do not touch the Memory Card in Slot %1 or the POWER Button.,Biçimlendiriliyor. %1 numaralı yuvadaki bellek kartına veya POWER düğmesine dokunmayın.,translated
+SaveGame/SaveGame.loc,27,There is not enough free space to save this %1.\nUse the Delete option on the %2 to free up %3 file(s) and %4 block(s) of space. Existing files may be loaded and overwritten.,Bu %1 kaydedilirken yeterli boş alan yok.\n%2 ekranındaki Sil seçeneğiyle %3 dosyalık ve %4 blokluk alan açın. Mevcut dosyalar yüklenebilir ve üzerlerine yazılabilir.,translated
+SaveGame/SaveGame.loc,28,An error has occurred while loading from the Wii system memory.,Wii sistem belleğinden yükleme yapılırken bir hata oluştu.,translated
+SaveGame/SaveGame.loc,29,No %1 %2 file found.,%1 %2 dosyası bulunamadı.,translated
+SaveGame/SaveGame.loc,30,Ready to load. Do not turn off the power.,Yüklemeye hazır. Gücü kapatmayın.,translated
+SaveGame/SaveGame.loc,31,Loading. Do not turn off the power.,Yükleniyor. Gücü kapatmayın.,translated
+SaveGame/SaveGame.loc,32,There is no more available space in Wii system memory.\nRefer to the Wii operations manual for further information.,Wii sistem belleğinde boş alan kalmadı.\nAyrıntılı bilgi için Wii kullanım kılavuzuna bakın.,translated
+SaveGame/SaveGame.loc,33,There is no more available space in Wii system memory. Refer to the Wii operations manual for further information.,Wii sistem belleğinde boş alan kalmadı. Ayrıntılı bilgi için Wii kullanım kılavuzuna bakın.,translated
+SaveGame/SaveGame.loc,34,No,Hayır,translated
+SaveGame/SaveGame.loc,35,No Memory Card found in Slot %1.,%1 numaralı yuvada bellek kartı bulunamadı.,translated
+SaveGame/SaveGame.loc,36,Overwrite,Üzerine Yaz,translated
+SaveGame/SaveGame.loc,37,Press the A Button to continue.,Devam etmek için A düğmesine basın.,translated
+SaveGame/SaveGame.loc,38,Retry,Yeniden Dene,translated
+SaveGame/SaveGame.loc,39,An error has occurred while saving to the Wii system memory.,Wii sistem belleğine kaydedilirken bir hata oluştu.,translated
+SaveGame/SaveGame.loc,40,"""There is not enough available space in Wii system memory to save a new Profile. Create 1 block of free space by either moving files to an SD Card or deleting files on the Data Management Screen. Existing Profiles can be loaded, overwritten and deleted in the Profile Select Screen.""","""Wii sistem belleğinde yeni bir profil kaydetmek için yeterli boş alan yok. Dosyaları bir SD karta taşıyarak veya Veri Yönetimi ekranından silerek 1 blok boş alan açın. Profil Seçme ekranından mevcut profiller yüklenebilir, üzerlerine yazılabilir veya silinebilir.""",translated
+SaveGame/SaveGame.loc,41,"""You have reached the maximum number of Profiles. Existing Profiles can be deleted, loaded and overwritten in the Profile Select Screen.""","""En fazla profil sayısına ulaştınız. Profil Seçme ekranından mevcut profiller silinebilir, yüklenebilir ve üzerlerine yazılabilir.""",translated
+SaveGame/SaveGame.loc,42,"""There is not enough available space in Wii system memory to save a new Profile. Either move files to an SD Card or delete files on the Data Management Screen.  Existing Profiles can be loaded, overwritten, and deleted in the Profile Select Screen.""","""Wii sistem belleğinde yeni bir profil kaydetmek için yeterli boş alan yok. Dosyaları bir SD karta taşıyın veya Veri Yönetimi ekranından silin.  Profil Seçme ekranından mevcut profiller yüklenebilir, üzerlerine yazılabilir ve silinebilir.""",translated
+SaveGame/SaveGame.loc,43,Overwrite the existing %1 %2 %3 on the Wii system memory? Previously saved data will be lost.,Wii sistem belleğindeki mevcut %1 %2 %3 üzerine yazılsın mı? Önceden kaydedilmiş veriler kaybolacak.,translated
+SaveGame/SaveGame.loc,44,Ready to save. Do not turn off the power.,Kaydetmeye hazır. Gücü kapatmayın.,translated
+SaveGame/SaveGame.loc,45,Saving. Do not turn off the power.,Kaydediliyor. Gücü kapatmayın.,translated
+SaveGame/SaveGame.loc,46,There is not enough available space in Wii system memory.,Wii sistem belleğinde yeterli boş alan yok.,translated
+SaveGame/SaveGame.loc,47,Wrong device in Slot %1. Please insert a Memory Card.,%1 numaralı yuvada yanlış aygıt var. Lütfen bir bellek kartı takın.,translated
+SaveGame/SaveGame.loc,48,Yes,Evet,translated
+SaveGame/SaveGame.loc,49,Return to the Wii Menu Screen,Wii Menü Ekranına Dön,translated
+SaveGame/sg_misc.loc,0,Medal of Honor Vanguard™,Medal of Honor Vanguard™,source_preserved
+SaveGame/sg_misc.loc,1,profile,profil,translated
+SaveGame/sg_misc.loc,2,data,veri,translated
+SaveGame/sg_misc.loc,3,MOH Vanguard,MOH Vanguard,source_preserved
+Shared/Movies/LOC/husIntro.loc,0,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,1,ELECTRONIC ARTS PRESENTS,ELECTRONIC ARTS PRESENTS,source_preserved
+Shared/Movies/LOC/husIntro.loc,2,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,3,AN EA LOS ANGELES GAME,AN EA LOS ANGELES GAME,source_preserved
+Shared/Movies/LOC/husIntro.loc,4,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,5,MEDAL OF HONOR VANGUARD™,MEDAL OF HONOR VANGUARD™,source_preserved
+Shared/Movies/LOC/husIntro.loc,6,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,7,They call us the All Americans.,Bize All Americans derler.,translated
+Shared/Movies/LOC/husIntro.loc,8,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,9,The 82nd division had been around since World War I.,"82. Tümen, Birinci Dünya Savaşı'ndan beri vardı.",translated
+Shared/Movies/LOC/husIntro.loc,10,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,11,"That was the first time we went to Europe
+and kicked the Hun back across the Rhine.","That was the first time we went to Europe
+and kicked the Hun back across the Rhine.",source_preserved
+Shared/Movies/LOC/husIntro.loc,12,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,13,"But it wasn't until the bombs dropped on Pearl Harbor,","Ama Pearl Harbor bombalanana,",translated
+Shared/Movies/LOC/husIntro.loc,14,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,15,and Hitler and the Nazis declared war on the United States,Hitler ve Naziler Amerika Birleşik Devletleri'ne savaş ilan edene kadar,translated
+Shared/Movies/LOC/husIntro.loc,16,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,17,"that this new conflict got big enough
+to be thought of as a second World War.","bu yeni çatışma ikinci bir dünya savaşı
+sayılacak kadar büyümemişti.",translated
+Shared/Movies/LOC/husIntro.loc,18,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,19,"That's the first time someone mentioned
+the 82nd division might become Airborne.","82. Tümenin hava indirme birliğine dönüşebileceği
+ilk kez o zaman konuşuldu.",translated
+Shared/Movies/LOC/husIntro.loc,20,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,21,"They lined us up, asked for volunteers...",Bizi sıraya dizip gönüllü aradılar...,translated
+Shared/Movies/LOC/husIntro.loc,22,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,23,"For an extra 50 bucks a month, we'd be a part
+of a great American experiment in warfare.","Ayda 50 dolar fazlasına, büyük bir Amerikan
+deneyinin parçası olacaktık.",translated
+Shared/Movies/LOC/husIntro.loc,24,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,25,We'd jump out of airplanes into combat.,We'd jump out of airplanes into combat.,source_preserved
+Shared/Movies/LOC/husIntro.loc,26,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,27,We'd be the first.  The Vanguard.,İlk biz olacaktık.  Öncüler.,translated
+Shared/Movies/LOC/husIntro.loc,28,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,29,We shipped off to Georgia for training.  Then England.,"Eğitim için Georgia'ya, ardından İngiltere'ye gönderildik.",translated
+Shared/Movies/LOC/husIntro.loc,30,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,31,"Then Operation Torch, in Africa,","Sonra Afrika'da Meşale Harekatı başladı,",translated
+Shared/Movies/LOC/husIntro.loc,32,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,33,"where we got shot at by a bunch of French who
+seemed to think working with Hitler was a good idea.","orada Hitler'le çalışmanın iyi fikir olduğunu düşünen
+bir grup Fransız ateş açtı.",translated
+Shared/Movies/LOC/husIntro.loc,34,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,35,"Then, one day, the brass came out of the
+briefing tent, and gathered their leaders.","Derken bir gün üst rütbeliler brifing çadırından
+çıktı ve birlik komutanlarını topladı.",translated
+Shared/Movies/LOC/husIntro.loc,36,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,37,Then the captains and sergeants got their guys.,Yüzbaşılar ve çavuşlar da adamlarını topladı.,translated
+Shared/Movies/LOC/husIntro.loc,38,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,39,"Within 15 minutes, word had reached every soldier in camp.",15 dakika içinde kamptaki her asker haberi almıştı.,translated
+Shared/Movies/LOC/husIntro.loc,40,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,41,This was it.  Operation Husky.,İşte o an gelmişti.  Husky Harekatı.,translated
+Shared/Movies/LOC/husIntro.loc,42,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,43,The Americans were fighting Hitler's own.,"Amerikalılar, Hitler'in kendi askerleriyle karşı karşıyaydı.",translated
+Shared/Movies/LOC/husIntro.loc,44,,,timing_blank
+Shared/Movies/LOC/husIntro.loc,45,And we were going in first.,Ve ilk gidenler biz olacaktık.,translated
+Shared/Movies/LOC/husIntro.loc,46,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,0,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,1,We got a short leave in July.,Temmuzda kısa bir izin aldık.,translated
+Shared/Movies/LOC/mgIntro.loc,2,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,3,"Most nights in a tent outside the
+same manor house north of London.","Gecelerin çoğunu Londra'nın kuzeyindeki
+aynı malikanenin dışında, çadırda geçirdik.",translated
+Shared/Movies/LOC/mgIntro.loc,4,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,5,A bunch of new recruits came in.,Bir sürü yeni asker geldi.,translated
+Shared/Movies/LOC/mgIntro.loc,6,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,7,Officers were building us up fast.,Subaylar birliğimizi hızla takviye ediyordu.,translated
+Shared/Movies/LOC/mgIntro.loc,8,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,9,Almost no time passed before we were in lockdown again.,Çok geçmeden yeniden kampa kapatıldık.,translated
+Shared/Movies/LOC/mgIntro.loc,10,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,11,Our lines were stalled at the border of Holland.,Hollanda sınırında ilerleyemiyorduk.,translated
+Shared/Movies/LOC/mgIntro.loc,12,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,13,Monty had a scheme to break us through.,Monty bu tıkanıklığı aşmak için bir plan hazırlamıştı.,translated
+Shared/Movies/LOC/mgIntro.loc,14,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,15,Another Brit plan.,Yine bir İngiliz planı.,translated
+Shared/Movies/LOC/mgIntro.loc,16,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,17,At least the Brits were taking the heat this time --,En azından bu sefer yük İngilizlerin omuzlarındaydı --,translated
+Shared/Movies/LOC/mgIntro.loc,18,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,19,dropping 60 miles into enemy territory.,dropping 60 miles into enemy territory.,source_preserved
+Shared/Movies/LOC/mgIntro.loc,20,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,21,We were 35 klicks in.,We were 35 klicks in.,source_preserved
+Shared/Movies/LOC/mgIntro.loc,22,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,23,We can do this.  That's what we thought.,Bunu başarabiliriz.  Öyle sanıyorduk.,translated
+Shared/Movies/LOC/mgIntro.loc,24,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,25,Felt good to be back on the jump roster.,Yeniden atlayış listesinde olmak güzel hissettirdi.,translated
+Shared/Movies/LOC/mgIntro.loc,26,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,27,This was the big one.,"Bu, asıl büyük olaydı.",translated
+Shared/Movies/LOC/mgIntro.loc,28,,,timing_blank
+Shared/Movies/LOC/mgIntro.loc,29,Just might be home by Christmas...,Belki Noel'e kadar evde olurduk...,translated
+Shared/Movies/LOC/mgIntro.loc,30,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,0,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,1,"Husky had gone bad, and the brass knew it.","Husky kötü gitmişti, üst rütbeliler de bunu biliyordu.",translated
+Shared/Movies/LOC/nepIntro.loc,2,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,3,Half the troops were lost before they hit the ground.,Askerlerin yarısı daha yere inemeden kaybedilmişti.,translated
+Shared/Movies/LOC/nepIntro.loc,4,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,5,"When we got to England, they'd pile
+16 of us into a truck every day...","When we got to England, they'd pile
+16 of us into a truck every day...",source_preserved
+Shared/Movies/LOC/nepIntro.loc,6,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,7,"drive away from the manor where
+we had our camp, and dump us.","drive away from the manor where
+we had our camp, and dump us.",source_preserved
+Shared/Movies/LOC/nepIntro.loc,8,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,9,We got pretty good at finding our way back.,Kampa dönüş yolunu bulmakta epey ustalaştık.,translated
+Shared/Movies/LOC/nepIntro.loc,10,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,11,Same truck.  Every day.  Don't get lost.,Same truck.  Every day.  Don't get lost.,source_preserved
+Shared/Movies/LOC/nepIntro.loc,12,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,13,I'd broken my hand in some unit training.,Birlik eğitiminde elimi kırmıştım.,translated
+Shared/Movies/LOC/nepIntro.loc,14,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,15,I was off the jump roster.,Artık atlayış listesinde değildim.,translated
+Shared/Movies/LOC/nepIntro.loc,16,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,17,Few guys got assigned to the beach landings.,Birkaç kişi sahil çıkarmasına görevlendirildi.,translated
+Shared/Movies/LOC/nepIntro.loc,18,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,19,I drew the triple-A AW.,I drew the triple-A AW.,source_preserved
+Shared/Movies/LOC/nepIntro.loc,20,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,21,Anti-Aircraft Artillery.  Glider drop.,Anti-Aircraft Artillery.  Glider drop.,source_preserved
+Shared/Movies/LOC/nepIntro.loc,22,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,23,"In Anzio, they'd found a diary from some German officer.",Anzio'da bir Alman subayının günlüğünü bulmuşlardı.,translated
+Shared/Movies/LOC/nepIntro.loc,24,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,25,He called the Airborne devils...  Devils in baggy pants.,Hava indirme askerlerine şeytan demiş...  Bol pantolonlu şeytanlar.,translated
+Shared/Movies/LOC/nepIntro.loc,26,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,27,"Well, we're coming to France now.",Şimdi de Fransa'ya geliyoruz.,translated
+Shared/Movies/LOC/nepIntro.loc,28,,,timing_blank
+Shared/Movies/LOC/nepIntro.loc,29,And the devils... are gonna have their due.,Ve şeytanlar... hak ettiklerini alacak.,translated
+Shared/Movies/LOC/nepIntro.loc,30,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,0,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,1,"At the start of March, a bunch of us
+were folded into the 17th Airborne...","Mart başında bir kısmımız
+17. Hava İndirme Tümenine katıldı...",translated
+Shared/Movies/LOC/varIntro.loc,2,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,3,"with some men who'd fought in the
+Bulge, but who'd never jumped.","Ardenler'de savaşmış ama daha önce hiç
+paraşütle atlamamış bazı askerlerle birlikte.",translated
+Shared/Movies/LOC/varIntro.loc,4,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,5,They had us based at an airfield in France.,Fransa'da bir havaalanına yerleştirilmiştik.,translated
+Shared/Movies/LOC/varIntro.loc,6,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,7,It felt like we were gearing up again.,Yine hazırlık yapıyor gibiydik.,translated
+Shared/Movies/LOC/varIntro.loc,8,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,9,"Couple fellas were betting we'd jump across
+the Rhine and that would be the end of it.","Birkaç arkadaş Ren'i aşacağımıza
+ve her şeyin biteceğine bahse giriyordu.",translated
+Shared/Movies/LOC/varIntro.loc,10,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,11,"But then the 9th Armored captured Remagen,","Ama sonra 9. Zırhlı Tümen Remagen'i ele geçirdi,",translated
+Shared/Movies/LOC/varIntro.loc,12,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,13,and the allies started pouring into Germany.,ve Müttefikler Almanya'ya akın etmeye başladı.,translated
+Shared/Movies/LOC/varIntro.loc,14,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,15,"From where we stood, it looked like the war was over.",Bize kalırsa savaş bitmiş gibiydi.,translated
+Shared/Movies/LOC/varIntro.loc,16,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,17,"The charge into the Fatherland
+would not be led by the Airborne.","Almanya'ya doğru ilerleyişe
+hava indirme birlikleri öncülük etmeyecekti.",translated
+Shared/Movies/LOC/varIntro.loc,18,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,19,"Eisenhower said the Ludendorff bridge
+was worth its weight in gold.","Eisenhower, Ludendorff Köprüsü'nün
+ağırlığınca altın değerinde olduğunu söyledi.",translated
+Shared/Movies/LOC/varIntro.loc,20,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,21,"If that's true, a hell of a lot of dough sank into
+the Rhine when it collapsed two weeks later.","Öyleyse iki hafta sonra köprü çöktüğünde
+Ren'e epey büyük servet gömülmüş demekti.",translated
+Shared/Movies/LOC/varIntro.loc,22,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,23,"Men too.  Twenty-eight guys died
+trying to keep it standing.","İnsanlar da.  Köprüyü ayakta tutmaya çalışırken
+yirmi sekiz kişi hayatını kaybetti.",translated
+Shared/Movies/LOC/varIntro.loc,24,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,25,Now it looked like those fellas won their bet.,Şimdi o arkadaşlar bahsi kazanmış görünüyordu.,translated
+Shared/Movies/LOC/varIntro.loc,26,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,27,The airborne was jumping into Germany.,Hava indirme birlikleri Almanya'ya gidiyordu.,translated
+Shared/Movies/LOC/varIntro.loc,28,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,29,And there was no hiding it from Hitler.,Bunu Hitler'den saklamanın yolu yoktu.,translated
+Shared/Movies/LOC/varIntro.loc,30,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,31,The Nazis knew we were coming.,Naziler geldiğimizi biliyordu.,translated
+Shared/Movies/LOC/varIntro.loc,32,,,timing_blank
+Shared/Movies/LOC/varIntro.loc,33,And every gun in Germany was pointed at the sky...,And every gun in Germany was pointed at the sky...,source_preserved
+Shared/Movies/LOC/varIntro.loc,34,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,0,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,1,"When the war ended, the 17th
+Airborne was disbanded...","Savaş sona erince 17. Hava İndirme
+Tümeni dağıtıldı...",translated
+Shared/Movies/LOC/varOutro.loc,2,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,3,"After seeing the fall of the Third Reich,
+the 82nd returned to the states,","Üçüncü Reich'ın çöküşünü gören
+82. Tümen ise Amerika'ya döndü,",translated
+Shared/Movies/LOC/varOutro.loc,4,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,5,where they remained an active division.,ve faal bir tümen olarak kaldı.,translated
+Shared/Movies/LOC/varOutro.loc,6,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,7,"Over the years, they have answered the
+call for service throughout the world,","Yıllar boyunca dünyanın dört bir yanında
+görev çağrılarına yanıt verdiler,",translated
+Shared/Movies/LOC/varOutro.loc,8,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,9,"in Panama, Vietnam, Grenada, Kuwait,
+the Balkans... and many more.","Panama, Vietnam, Grenada, Kuveyt,
+Balkanlar... ve daha pek çok yerde.",translated
+Shared/Movies/LOC/varOutro.loc,10,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,11,"The 82nd supported disaster relief when
+Hurricane Katrina hit New Orleans,","Katrina Kasırgası New Orleans'ı vurduğunda
+82. Tümen afet yardımına destek verdi,",translated
+Shared/Movies/LOC/varOutro.loc,12,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,13,and were deployed in conflicts in Iraq beginning in 2004.,ve 2004'ten itibaren Irak'taki çatışmalara gönderildi.,translated
+Shared/Movies/LOC/varOutro.loc,14,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,15,They are deployed there still.,Halen orada görev yapıyorlar.,translated
+Shared/Movies/LOC/varOutro.loc,16,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,17,They call us the All Americans.,Bize All Americans derler.,translated
+Shared/Movies/LOC/varOutro.loc,18,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,19,"But we didn't fight for America,
+for freedom, or for democracy.","Ama Amerika, özgürlük ya da demokrasi
+için savaşmadık.",translated
+Shared/Movies/LOC/varOutro.loc,20,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,21,"Together, the allies didn't fight for anything.","Birlikte, Müttefikler bir şey uğruna savaşmadılar.",translated
+Shared/Movies/LOC/varOutro.loc,22,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,23,What we fought against defined us.,"Bizi tanımlayan, neye karşı savaştığımızdı.",translated
+Shared/Movies/LOC/varOutro.loc,24,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,25,"We fought against tyranny, cruelty and oppression.","Zorbalığa, zulme ve baskıya karşı savaştık.",translated
+Shared/Movies/LOC/varOutro.loc,26,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,27,"The governments, principals, and
+institutions that rose in their place","Onların yerine kurulan yönetimleri, ilkeleri
+ve kurumları seçmek",translated
+Shared/Movies/LOC/varOutro.loc,28,,,timing_blank
+Shared/Movies/LOC/varOutro.loc,29,"were for free people to choose
+long after we were gone...","biz gittikten çok sonra bile
+özgür insanların hakkıydı...",translated
+Shared/Movies/LOC/varOutro.loc,30,,,timing_blank

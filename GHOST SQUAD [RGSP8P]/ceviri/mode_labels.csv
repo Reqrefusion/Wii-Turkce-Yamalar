@@ -1,0 +1,61 @@
+sprite,texture,x,y,X,Y,style,EN,TR
+5,14,377,333,507,366,black,Config.,Ayarlar
+6,14,1,377,487,427,red,Adjust settings for in-game subtitles.,Oyun içi altyazıları ayarla.
+7,14,1,429,487,479,red,Adjust sound volume/listen to music.,Müzik sesini ayarla ve dinle.
+17,15,489,253,969,303,red,Arcade mode: 1P or 2P only,Arcade modu: Yalnızca 1-2 oyuncu
+22,15,817,669,917,702,black,Aim Reticle,Nişangâh
+23,15,1,305,461,355,red,Adjust aiming reticle display.,Nişangâh görünümünü ayarla.
+24,15,525,885,745,935,warm,Shot select,Atış seçimi
+25,15,793,565,1023,615,warm,Action,Eylem
+26,15,837,513,1015,563,warm,Trigger,Tetik
+27,15,293,885,523,935,header,KEY ASSIGN,TUŞ AYARLARI
+28,15,505,617,835,667,red,Select control configuration type.,Kontrol düzenini seç.
+29,15,253,205,433,240,green,Party,Parti
+30,15,1,885,291,935,header,SOUND CONFIG,SES AYARLARI
+31,15,465,305,915,355,red,Adjust volume/listen to sound effects.,Ses efektlerinin düzeyini ayarla.
+32,15,1,357,451,407,red,Adjust volume/listen to voices.,Konuşma seslerini ayarla.
+33,15,625,721,925,771,red,Return to default settings.,Varsayılan ayarlara dön.
+34,15,1,781,301,831,red,Stop playback.,Çalmayı durdur.
+35,15,305,781,605,831,red,Play the music track.,Müziği çal.
+36,15,609,781,909,831,red,Pause playback.,Çalmayı duraklat.
+37,15,1,833,301,883,red,Select the previous song.,Önceki parçayı seç.
+38,15,505,669,815,719,red,Raise the volume by one level.,Sesi bir kademe artır.
+39,15,1,729,311,779,red,Lower the volume by one level.,Sesi bir kademe azalt.
+40,15,305,833,605,883,red,Select the next song.,Sonraki parçayı seç.
+41,15,453,357,903,407,red,Adjust volume/listen to music.,Müzik sesini ayarla ve dinle.
+42,15,609,833,909,883,red,Adjust the sound volume.,Ses düzeyini ayarla.
+48,15,905,357,1015,393,gold,DEFAULTS,VARSAYILAN
+49,15,885,409,983,445,gold,VOICE,KONUŞMA
+53,15,313,729,623,779,red,Return to the previous screen.,Önceki ekrana dön.
+54,15,921,653,1021,686,black,Subtitles,Altyazı
+55,15,913,833,1013,866,black,Difficulty,Zorluk
+56,15,749,885,849,918,black,Sound,Ses
+57,15,853,885,953,918,black,Adjust Aim,Nişan ayarı
+58,15,861,461,1021,511,header,OPTION,AYARLAR
+60,15,409,565,789,615,red,Adjust the Wii Remote's pointer.,Wii Remote işaretçisini ayarla.
+61,15,453,409,883,459,red,Update control configuration.,Kontrol ayarlarını değiştir.
+62,15,1,461,431,511,red,Adjust game difficulty.,Oyun zorluğunu ayarla.
+77,15,437,205,617,240,green,Training,Eğitim
+78,15,865,181,926,202,white_flip,TRAINING,EĞİTİM
+79,15,929,181,990,202,green_small_flip,TRAINING,EĞİTİM
+80,15,861,1001,922,1022,white,TRAINING,EĞİTİM
+81,15,925,997,986,1018,green_small,TRAINING,EĞİTİM
+83,15,429,513,835,563,red,View current rankings.,Güncel sıralamaları göster.
+84,15,1,565,407,615,red,Adjust game settings.,Oyun ayarlarını değiştir.
+85,15,433,461,859,511,red,Train to hone your game skills.,Oyun becerilerini geliştirmek için eğitim yap.
+86,15,1,513,427,563,red,A game mode for multiple players.,Çok oyunculu oyun modu.
+87,15,1,253,487,303,red,A faithful port of the arcade game.,Arcade oyununun özgün uyarlaması.
+88,15,1,409,451,459,red,Point to select with the Wii Remote.,Wii Remote ile işaretleyerek seç.
+89,16,389,157,469,196,type,TYPE 3,TİP 3
+95,16,65,377,145,416,type,TYPE 1,TİP 1
+96,16,149,373,229,412,type,TYPE 2,TİP 2
+97,16,233,365,313,404,type,TYPE 1,TİP 1
+100,16,1,489,51,509,white_flip,PARTY,PARTİ
+101,16,53,489,103,509,green_small_flip,PARTY,PARTİ
+102,16,105,489,155,509,white,PARTY,PARTİ
+103,16,277,445,327,465,green_small,PARTY,PARTİ
+132,16,237,409,299,442,black,Back,Geri
+144,16,273,93,393,153,black,Options,Ayarlar
+145,16,1,169,121,229,black,Rankings,Sıralama
+153,18,1,41,126,76,difficulty,Hard,Zor
+154,18,1,81,126,116,difficulty,Easy,Kolay

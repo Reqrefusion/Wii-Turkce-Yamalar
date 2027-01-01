@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="R49P" />
+  <options>
+    <section name="Donkey Kong: Jungle Beat Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- Türkçe message.bmg + MessageFont28/Simple28/MenuFont48 Türkçe glifleri -->
+    <file disc="/EuDutch/LayoutData/Font.arc" external="R49P01/files/EuDutch/LayoutData/Font.arc" />
+    <file disc="/EuDutch/MessageData/Message.arc" external="R49P01/files/EuDutch/MessageData/Message.arc" />
+    <file disc="/EuEnglish/LayoutData/Font.arc" external="R49P01/files/EuEnglish/LayoutData/Font.arc" />
+    <file disc="/EuEnglish/MessageData/Message.arc" external="R49P01/files/EuEnglish/MessageData/Message.arc" />
+    <file disc="/EuFrench/LayoutData/Font.arc" external="R49P01/files/EuFrench/LayoutData/Font.arc" />
+    <file disc="/EuFrench/MessageData/Message.arc" external="R49P01/files/EuFrench/MessageData/Message.arc" />
+    <file disc="/EuGerman/LayoutData/Font.arc" external="R49P01/files/EuGerman/LayoutData/Font.arc" />
+    <file disc="/EuGerman/MessageData/Message.arc" external="R49P01/files/EuGerman/MessageData/Message.arc" />
+    <file disc="/EuItalian/LayoutData/Font.arc" external="R49P01/files/EuItalian/LayoutData/Font.arc" />
+    <file disc="/EuItalian/MessageData/Message.arc" external="R49P01/files/EuItalian/MessageData/Message.arc" />
+    <file disc="/EuSpanish/LayoutData/Font.arc" external="R49P01/files/EuSpanish/LayoutData/Font.arc" />
+    <file disc="/EuSpanish/MessageData/Message.arc" external="R49P01/files/EuSpanish/MessageData/Message.arc" />
+    <file disc="/EuEnglish/LayoutData/WiiRemoteStrap.arc" external="R49P01/files/EuEnglish/LayoutData/WiiRemoteStrap.arc" />
+    <file disc="/EuEnglish/LayoutData/HomeButton.arc" external="R49P01/files/EuEnglish/LayoutData/HomeButton.arc" />
+  </patch>
+</wiidisc>

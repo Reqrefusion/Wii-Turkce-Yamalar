@@ -1,0 +1,269 @@
+{
+  "fst_sha": "6008c355d0b59e04fb9a4e6b6c832574e1fcca4e0a0ef10678c4eab50b7e6a4d",
+  "archives": {
+    "EN": {
+      "disc": "/EN/SportsStatic/local.carc",
+      "source_sha": "36733e35a8e44ce9f665b02fda7c257f883f909b1f97d224be8b453c04755051",
+      "source_size": 2223901,
+      "patch_sha": "d03218bccc51696a5f48ec3b35ae171b2f4fb7ae7b3f3e6c2e0b15f9a8ff4d3b",
+      "patch_size": 9562048
+    },
+    "FR": {
+      "disc": "/FR/SportsStatic/local.carc",
+      "source_sha": "9de0dc8176ebe0b3c93292643a812dbae6ca492e162e3724e3d2f2081f1fdddb",
+      "source_size": 2271465,
+      "patch_sha": "cae6ac1320df91894693436209bce286a51e7cf3cbc6f4a75bedb415e190cad8",
+      "patch_size": 8982700
+    },
+    "GE": {
+      "disc": "/GE/SportsStatic/local.carc",
+      "source_sha": "9dd5bda0c9a495ad1c9c04296a8d37a1606c338d0912d527e39d18e3367183d3",
+      "source_size": 2267672,
+      "patch_sha": "d8e129d2284f4042a68e83bff418c1d0960f485c033d922ed4b0a1b1bc8caafa",
+      "patch_size": 8737828
+    },
+    "IT": {
+      "disc": "/IT/SportsStatic/local.carc",
+      "source_sha": "eab0b920be3697169190775cde63550c4a6482b237bbf6b33173cd36bbc39198",
+      "source_size": 2347164,
+      "patch_sha": "4da843066ebe11dc5f027cba5f97da52f611c57685b08c3d12d30aa3ae7ddd38",
+      "patch_size": 9051352
+    },
+    "SP": {
+      "disc": "/SP/SportsStatic/local.carc",
+      "source_sha": "1093d4516b9db55a738a850e15767a59fb56971ab9ef6a14fae2a5d23f92658f",
+      "source_size": 2324553,
+      "patch_sha": "4995e8b8658cc0774cb476b8f69632a45978b0ba9753007351f2c4f58f99d4fb",
+      "patch_size": 9116008
+    }
+  },
+  "banks": {
+    "EN:/common_message.bmg": {
+      "sha256": "5850c2d11db8956bb97663fe34507ef6a8796981125614de12eb34ececa67b37",
+      "size": 9792,
+      "rows": 133,
+      "header_hex": "4d455347626d6731000026400000000302000000000000000000000000000000",
+      "inf_header_hex": "494e4631000006600085000c00000000",
+      "inf_tail_hex": "0000000000000000000000000000000000000000",
+      "dat_header_hex": "4441543100001d80",
+      "dat_pool_len": 7544,
+      "dat_gaps": [
+        {
+          "offset": 7542,
+          "hex": "0000"
+        }
+      ],
+      "mid_header_hex": "4d494431000002400085100100000000",
+      "mid_tail_hex": "00000000000000000000000000000000000000000000000000000000",
+      "locale": "EN",
+      "archive": "/EN/SportsStatic/local.carc",
+      "member": "/common_message.bmg",
+      "patch_sha": "0b0acc793838a2acee53bd4e7a3ff59aa13d3c1cb9405b12e028db44ba1e1729"
+    },
+    "EN:/sports_message.bmg": {
+      "sha256": "e8603c0e8680152cba209020a12896c1c7c0c1e0001da925915d3b915f9561b8",
+      "size": 68032,
+      "rows": 1200,
+      "header_hex": "4d455347626d6731000109c00000000302000000000000000000000000000000",
+      "inf_header_hex": "494e46310000386004b0000c00000000",
+      "inf_tail_hex": "00000000000000000000000000000000",
+      "dat_header_hex": "444154310000be60",
+      "dat_pool_len": 48728,
+      "dat_gaps": [],
+      "mid_header_hex": "4d494431000012e004b0100100000000",
+      "mid_tail_hex": "00000000000000000000000000000000",
+      "locale": "EN",
+      "archive": "/EN/SportsStatic/local.carc",
+      "member": "/sports_message.bmg",
+      "patch_sha": "6605e2d53d318a7d187a1751f27e3e1e70824b886ff84c43bf0aeabadc6f581e"
+    },
+    "FR:/common_message.bmg": {
+      "sha256": "a550a12283c2998b09debf39cdff899c3130fabe02a03e1f781ffeafee15eac4",
+      "size": 10976,
+      "rows": 133,
+      "header_hex": "4d455347626d673100002ae00000000302000000000000000000000000000000",
+      "inf_header_hex": "494e4631000006600085000c00000000",
+      "inf_tail_hex": "0000000000000000000000000000000000000000",
+      "dat_header_hex": "4441543100002220",
+      "dat_pool_len": 8728,
+      "dat_gaps": [
+        {
+          "offset": 8712,
+          "hex": "00000000000000000000000000000000"
+        }
+      ],
+      "mid_header_hex": "4d494431000002400085100100000000",
+      "mid_tail_hex": "00000000000000000000000000000000000000000000000000000000",
+      "locale": "FR",
+      "archive": "/FR/SportsStatic/local.carc",
+      "member": "/common_message.bmg",
+      "patch_sha": "22a72176fa551100921b64638d52aa0e19054ba857368df1b0001fac85a765b1"
+    },
+    "FR:/sports_message.bmg": {
+      "sha256": "53fea0f2afb4b11ff572fe63eccbce4fddc00597aa363da0fb483bdcb3360c9d",
+      "size": 65984,
+      "rows": 1200,
+      "header_hex": "4d455347626d6731000101c00000000302000000000000000000000000000000",
+      "inf_header_hex": "494e46310000386004b0000c00000000",
+      "inf_tail_hex": "00000000000000000000000000000000",
+      "dat_header_hex": "444154310000b660",
+      "dat_pool_len": 46680,
+      "dat_gaps": [
+        {
+          "offset": 46668,
+          "hex": "000000000000000000000000"
+        }
+      ],
+      "mid_header_hex": "4d494431000012e004b0100100000000",
+      "mid_tail_hex": "00000000000000000000000000000000",
+      "locale": "FR",
+      "archive": "/FR/SportsStatic/local.carc",
+      "member": "/sports_message.bmg",
+      "patch_sha": "bd624d76d4da3a4602f37158f6b8561b849e233725bcf7d5f4d34d5fab25fa64"
+    },
+    "GE:/common_message.bmg": {
+      "sha256": "391ebd71651bf0537c8171e85a45fbf79b40efa35cee627899bce59761c0a4c9",
+      "size": 10912,
+      "rows": 133,
+      "header_hex": "4d455347626d673100002aa00000000302000000000000000000000000000000",
+      "inf_header_hex": "494e4631000006600085000c00000000",
+      "inf_tail_hex": "0000000000000000000000000000000000000000",
+      "dat_header_hex": "44415431000021e0",
+      "dat_pool_len": 8664,
+      "dat_gaps": [
+        {
+          "offset": 8634,
+          "hex": "000000000000000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "mid_header_hex": "4d494431000002400085100100000000",
+      "mid_tail_hex": "00000000000000000000000000000000000000000000000000000000",
+      "locale": "GE",
+      "archive": "/GE/SportsStatic/local.carc",
+      "member": "/common_message.bmg",
+      "patch_sha": "68bb73957f048ddfab8cc6ddfa0724f4aaffe80ae7aa759b39ddcda6ef3934b2"
+    },
+    "GE:/sports_message.bmg": {
+      "sha256": "811bdd746b35139e2f080aaf9202aecde92786cd64ebf94f52fc1bde27e55895",
+      "size": 65152,
+      "rows": 1200,
+      "header_hex": "4d455347626d67310000fe800000000302000000000000000000000000000000",
+      "inf_header_hex": "494e46310000386004b0000c00000000",
+      "inf_tail_hex": "00000000000000000000000000000000",
+      "dat_header_hex": "444154310000b320",
+      "dat_pool_len": 45848,
+      "dat_gaps": [
+        {
+          "offset": 45844,
+          "hex": "00000000"
+        }
+      ],
+      "mid_header_hex": "4d494431000012e004b0100100000000",
+      "mid_tail_hex": "00000000000000000000000000000000",
+      "locale": "GE",
+      "archive": "/GE/SportsStatic/local.carc",
+      "member": "/sports_message.bmg",
+      "patch_sha": "1fa6ddf5acba9ac03e573d269afbd911397c83dae3c758caf21eebdf4c14a3ae"
+    },
+    "IT:/common_message.bmg": {
+      "sha256": "d3dd692a0d0bee2dc4e9216e5813e81eb4b806673c87466f7d5baaab36d4565f",
+      "size": 10496,
+      "rows": 133,
+      "header_hex": "4d455347626d6731000029000000000302000000000000000000000000000000",
+      "inf_header_hex": "494e4631000006600085000c00000000",
+      "inf_tail_hex": "0000000000000000000000000000000000000000",
+      "dat_header_hex": "4441543100002040",
+      "dat_pool_len": 8248,
+      "dat_gaps": [
+        {
+          "offset": 8228,
+          "hex": "0000000000000000000000000000000000000000"
+        }
+      ],
+      "mid_header_hex": "4d494431000002400085100100000000",
+      "mid_tail_hex": "00000000000000000000000000000000000000000000000000000000",
+      "locale": "IT",
+      "archive": "/IT/SportsStatic/local.carc",
+      "member": "/common_message.bmg",
+      "patch_sha": "a048062976aec5b16564a2c48470206f42a8aeb388338c51e94eb22a5c4c58ec"
+    },
+    "IT:/sports_message.bmg": {
+      "sha256": "7c6b1903bacf5022d8dcbe8eb113497ee76cd99ee499b495b21f0511ad757e29",
+      "size": 69344,
+      "rows": 1200,
+      "header_hex": "4d455347626d673100010ee00000000302000000000000000000000000000000",
+      "inf_header_hex": "494e46310000386004b0000c00000000",
+      "inf_tail_hex": "00000000000000000000000000000000",
+      "dat_header_hex": "444154310000c380",
+      "dat_pool_len": 50040,
+      "dat_gaps": [
+        {
+          "offset": 50028,
+          "hex": "000000000000000000000000"
+        }
+      ],
+      "mid_header_hex": "4d494431000012e004b0100100000000",
+      "mid_tail_hex": "00000000000000000000000000000000",
+      "locale": "IT",
+      "archive": "/IT/SportsStatic/local.carc",
+      "member": "/sports_message.bmg",
+      "patch_sha": "f3c48eefca6cf88fbb4ed6ebfc03a8b0f6d423006128db729f5ea8a2a9593988"
+    },
+    "SP:/common_message.bmg": {
+      "sha256": "9c661a7f3dd0e3f1f3ed1d844ffb9601a2f306082179f91ae7417e6815b54d00",
+      "size": 10528,
+      "rows": 133,
+      "header_hex": "4d455347626d6731000029200000000302000000000000000000000000000000",
+      "inf_header_hex": "494e4631000006600085000c00000000",
+      "inf_tail_hex": "0000000000000000000000000000000000000000",
+      "dat_header_hex": "4441543100002060",
+      "dat_pool_len": 8280,
+      "dat_gaps": [
+        {
+          "offset": 8258,
+          "hex": "00000000000000000000000000000000000000000000"
+        }
+      ],
+      "mid_header_hex": "4d494431000002400085100100000000",
+      "mid_tail_hex": "00000000000000000000000000000000000000000000000000000000",
+      "locale": "SP",
+      "archive": "/SP/SportsStatic/local.carc",
+      "member": "/common_message.bmg",
+      "patch_sha": "161001b134e009bb633dfaaca63e7a9c75b9c01e4771005aa53af8dd50913324"
+    },
+    "SP:/sports_message.bmg": {
+      "sha256": "585436f892cd12a764babd392ebe7cb19e945e5db120a6606723166fdd8cdf72",
+      "size": 64288,
+      "rows": 1200,
+      "header_hex": "4d455347626d67310000fb200000000302000000000000000000000000000000",
+      "inf_header_hex": "494e46310000386004b0000c00000000",
+      "inf_tail_hex": "00000000000000000000000000000000",
+      "dat_header_hex": "444154310000afc0",
+      "dat_pool_len": 44984,
+      "dat_gaps": [
+        {
+          "offset": 44982,
+          "hex": "0000"
+        }
+      ],
+      "mid_header_hex": "4d494431000012e004b0100100000000",
+      "mid_tail_hex": "00000000000000000000000000000000",
+      "locale": "SP",
+      "archive": "/SP/SportsStatic/local.carc",
+      "member": "/sports_message.bmg",
+      "patch_sha": "9f65a2fde363354a90caf6ce6a9831c943d4649b2f33b3adc27dcfeb58a589d4"
+    }
+  },
+  "stats": {
+    "physical_rows": 6665,
+    "native_unique_ids": 1333,
+    "banks": 10,
+    "archives": 5,
+    "source_blank": 1346,
+    "source_nonempty": 5319,
+    "source_controls": 2533,
+    "source_only_nonempty_vs_EN": 1,
+    "missing_locale_records": 0,
+    "locale_overrides": 81
+  }
+}

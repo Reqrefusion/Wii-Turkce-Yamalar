@@ -1,0 +1,480 @@
+{
+  "source_tplp_sha256": "7799e94a1082b8256a1341dee0a2856a9b71de418d4015a0ab4e97f0b00991b7",
+  "source_decoded_sha256": "fe7c2475361c7f2acbbf916acf1645bd5e330d18776a3bd01763803c4ee4fbd0",
+  "previous_tplp_sha256": "ed3585a3e88369b5eb0609d9900b89e732b8eb890dd35f5e1334fbd9305444b3",
+  "previous_decoded_sha256": "142b45511bcca54ee06e2e6917959b7645f0c1eabd5b785fe64782be87d5fdcb",
+  "geometry": [
+    {
+      "image": 0,
+      "header_offset": 76,
+      "height": 384,
+      "width": 1024,
+      "format": 0,
+      "texture_offset": 384,
+      "texture_bytes": 196608
+    },
+    {
+      "image": 1,
+      "header_offset": 112,
+      "height": 384,
+      "width": 1024,
+      "format": 0,
+      "texture_offset": 196992,
+      "texture_bytes": 196608
+    },
+    {
+      "image": 2,
+      "header_offset": 148,
+      "height": 560,
+      "width": 1000,
+      "format": 0,
+      "texture_offset": 393600,
+      "texture_bytes": 280000
+    },
+    {
+      "image": 3,
+      "header_offset": 184,
+      "height": 560,
+      "width": 1000,
+      "format": 0,
+      "texture_offset": 673600,
+      "texture_bytes": 280000
+    },
+    {
+      "image": 4,
+      "header_offset": 220,
+      "height": 512,
+      "width": 1024,
+      "format": 0,
+      "texture_offset": 953600,
+      "texture_bytes": 262144
+    },
+    {
+      "image": 5,
+      "header_offset": 256,
+      "height": 96,
+      "width": 1024,
+      "format": 0,
+      "texture_offset": 1215744,
+      "texture_bytes": 49152
+    },
+    {
+      "image": 6,
+      "header_offset": 292,
+      "height": 48,
+      "width": 512,
+      "format": 0,
+      "texture_offset": 1264896,
+      "texture_bytes": 12288
+    },
+    {
+      "image": 7,
+      "header_offset": 328,
+      "height": 320,
+      "width": 1024,
+      "format": 0,
+      "texture_offset": 1277184,
+      "texture_bytes": 163840
+    }
+  ],
+  "glyphs": [
+    {
+      "codepoint": 199,
+      "code": 192,
+      "cell": 247,
+      "roi": [
+        736,
+        224,
+        768,
+        256
+      ],
+      "fixed_metrics": [
+        32,
+        32
+      ],
+      "source_cell_sha256": "2b15f91a0299502b1d84195a16f8628e479c4a102f9a8df0451b02777df0fce7",
+      "source_donors": [
+        {
+          "cell": 229,
+          "source_mask_sha256": "c58d687469e21e985984163d063d6e27b018aaec4b12c6fc34abc67ddebc1f6d",
+          "source_ink_bbox": [
+            6,
+            8,
+            24,
+            27
+          ]
+        }
+      ],
+      "original_ink_bbox": [
+        8,
+        7,
+        24,
+        27
+      ],
+      "initial_ink_bbox": [
+        6,
+        8,
+        24,
+        27
+      ],
+      "mask": "U+00C7.pgm",
+      "initial_mask_sha256": "c58d687469e21e985984163d063d6e27b018aaec4b12c6fc34abc67ddebc1f6d"
+    },
+    {
+      "codepoint": 214,
+      "code": 193,
+      "cell": 248,
+      "roi": [
+        768,
+        224,
+        800,
+        256
+      ],
+      "fixed_metrics": [
+        32,
+        32
+      ],
+      "source_cell_sha256": "2fde6b5dbeff9c11950f645d1074663032637295a1adbc4b20de3cb52f858cef",
+      "source_donors": [
+        {
+          "cell": 242,
+          "source_mask_sha256": "7a85c4b6e3839dbacdffe895439986376a260f8afc017469f452da79516f5308",
+          "source_ink_bbox": [
+            6,
+            7,
+            26,
+            27
+          ]
+        }
+      ],
+      "original_ink_bbox": [
+        8,
+        6,
+        24,
+        27
+      ],
+      "initial_ink_bbox": [
+        6,
+        7,
+        26,
+        27
+      ],
+      "mask": "U+00D6.pgm",
+      "initial_mask_sha256": "7a85c4b6e3839dbacdffe895439986376a260f8afc017469f452da79516f5308"
+    },
+    {
+      "codepoint": 220,
+      "code": 194,
+      "cell": 249,
+      "roi": [
+        800,
+        224,
+        832,
+        256
+      ],
+      "fixed_metrics": [
+        32,
+        32
+      ],
+      "source_cell_sha256": "91bc9b51af8182b39ddc27790053f01f3a59a89928542f4ab75534adc96b2fe1",
+      "source_donors": [
+        {
+          "cell": 246,
+          "source_mask_sha256": "7a99ae21145887f4eab68961a661c92f861fd579f0ac7c69fcc52bcb5b2d6350",
+          "source_ink_bbox": [
+            8,
+            6,
+            24,
+            27
+          ]
+        }
+      ],
+      "original_ink_bbox": [
+        8,
+        6,
+        24,
+        27
+      ],
+      "initial_ink_bbox": [
+        8,
+        6,
+        24,
+        27
+      ],
+      "mask": "U+00DC.pgm",
+      "initial_mask_sha256": "7a99ae21145887f4eab68961a661c92f861fd579f0ac7c69fcc52bcb5b2d6350"
+    },
+    {
+      "codepoint": 287,
+      "code": 195,
+      "cell": 250,
+      "roi": [
+        832,
+        224,
+        864,
+        256
+      ],
+      "fixed_metrics": [
+        32,
+        32
+      ],
+      "source_cell_sha256": "b04c1f664d56d79f4f714586d6d8c084033ebb9c0fb7452d0451ade09ba0ce41",
+      "source_donors": [
+        {
+          "cell": 194,
+          "source_mask_sha256": "4f5c4ea77ab2966bcbb8cd475ce86f2f795998202f9f5a1ca551c8887ba9add3",
+          "source_ink_bbox": [
+            8,
+            10,
+            24,
+            27
+          ]
+        }
+      ],
+      "original_ink_bbox": [
+        8,
+        7,
+        24,
+        27
+      ],
+      "initial_ink_bbox": [
+        8,
+        3,
+        24,
+        27
+      ],
+      "mask": "U+011F.pgm",
+      "initial_mask_sha256": "7334284e9fa24a7cbf6a5089676e0309818ae64b540afb20958542d83195b7a8"
+    },
+    {
+      "codepoint": 286,
+      "code": 197,
+      "cell": 252,
+      "roi": [
+        896,
+        224,
+        928,
+        256
+      ],
+      "fixed_metrics": [
+        32,
+        32
+      ],
+      "source_cell_sha256": "1f9fef63138cb5fef046817f5449933ed92f583ef9f22d7962b7f3d764faf1f0",
+      "source_donors": [
+        {
+          "cell": 168,
+          "source_mask_sha256": "03d9ced6e34e59b86063e1b17a388c4da8217833f9b00afa68c7bc09247821ef",
+          "source_ink_bbox": [
+            8,
+            8,
+            26,
+            27
+          ]
+        }
+      ],
+      "original_ink_bbox": [
+        8,
+        8,
+        22,
+        27
+      ],
+      "initial_ink_bbox": [
+        8,
+        6,
+        26,
+        27
+      ],
+      "mask": "U+011E.pgm",
+      "initial_mask_sha256": "9a17cf183812fc3538f7bead4b3c0f689f4ac31804502897e10a6b9e4c2f07a9"
+    },
+    {
+      "codepoint": 305,
+      "code": 198,
+      "cell": 253,
+      "roi": [
+        928,
+        224,
+        960,
+        256
+      ],
+      "fixed_metrics": [
+        32,
+        32
+      ],
+      "source_cell_sha256": "e682983ff02140d7924cb96c1ef1e019e1dcdaf438f0108eaafa3e8cad811049",
+      "source_donors": [
+        {
+          "cell": 196,
+          "source_mask_sha256": "c60f095a7dc10f84f06dd0a78a4f8f6a64a3cc36021acbf0f2e64553f9d74043",
+          "source_ink_bbox": [
+            14,
+            9,
+            20,
+            26
+          ]
+        }
+      ],
+      "original_ink_bbox": [
+        8,
+        7,
+        22,
+        27
+      ],
+      "initial_ink_bbox": [
+        14,
+        13,
+        20,
+        26
+      ],
+      "mask": "U+0131.pgm",
+      "initial_mask_sha256": "b3211c988c3f90b8047db2d26f1adfa89b3cb58d182df396de8f910313c6ab2e"
+    },
+    {
+      "codepoint": 304,
+      "code": 199,
+      "cell": 254,
+      "roi": [
+        960,
+        224,
+        992,
+        256
+      ],
+      "fixed_metrics": [
+        32,
+        32
+      ],
+      "source_cell_sha256": "019b27f7bb9f4b3c6f39838be50663e84ad21124c89c6006e4b3d4360116a8a7",
+      "source_donors": [
+        {
+          "cell": 237,
+          "source_mask_sha256": "1b5facc247adc57e8d40febb3080a395504da5a1814f88ebf5f4525c7da1436f",
+          "source_ink_bbox": [
+            10,
+            5,
+            20,
+            26
+          ]
+        }
+      ],
+      "original_ink_bbox": [
+        8,
+        7,
+        22,
+        27
+      ],
+      "initial_ink_bbox": [
+        12,
+        5,
+        18,
+        26
+      ],
+      "mask": "U+0130.pgm",
+      "initial_mask_sha256": "b1f00c63045dc839db8f2dd261e2c06be0bed9c251965e4f07ce05c8e2b86755"
+    },
+    {
+      "codepoint": 351,
+      "code": 200,
+      "cell": 255,
+      "roi": [
+        992,
+        224,
+        1024,
+        256
+      ],
+      "fixed_metrics": [
+        32,
+        32
+      ],
+      "source_cell_sha256": "3d26118c36d7baf70793c0202cbcacd992acf5df83f70aea066bf932df07a257",
+      "source_donors": [
+        {
+          "cell": 206,
+          "source_mask_sha256": "5f3edc43e1d9e3a2a80e2edce76f99466ea0a63c08b2944b906e818a5048c1c8",
+          "source_ink_bbox": [
+            10,
+            13,
+            22,
+            27
+          ]
+        },
+        {
+          "cell": 251,
+          "source_mask_sha256": "6e0b0962306bf6f83e7f3df62cea1fa87469397f0a4a654d7658773b18152036",
+          "source_ink_bbox": [
+            10,
+            9,
+            22,
+            27
+          ]
+        }
+      ],
+      "original_ink_bbox": [
+        8,
+        8,
+        22,
+        27
+      ],
+      "initial_ink_bbox": [
+        10,
+        9,
+        22,
+        27
+      ],
+      "mask": "U+015F.pgm",
+      "initial_mask_sha256": "2dadc4eaa537ed819a4cb8fe6ee9efc354393421d42e8ac1d7d9b7f5af6e9b1e"
+    },
+    {
+      "codepoint": 350,
+      "code": 201,
+      "cell": 256,
+      "roi": [
+        0,
+        256,
+        32,
+        288
+      ],
+      "fixed_metrics": [
+        32,
+        32
+      ],
+      "source_cell_sha256": "852427cae3502fef001849e68977241ca88b2e6d68f297c2d1433cd343ea489f",
+      "source_donors": [
+        {
+          "cell": 180,
+          "source_mask_sha256": "4614fc69025826c50877fe406f60ea6c4c7af577d1062a092df09d9a90ef5957",
+          "source_ink_bbox": [
+            8,
+            8,
+            24,
+            27
+          ]
+        },
+        {
+          "cell": 229,
+          "source_mask_sha256": "c58d687469e21e985984163d063d6e27b018aaec4b12c6fc34abc67ddebc1f6d",
+          "source_ink_bbox": [
+            6,
+            8,
+            24,
+            27
+          ]
+        }
+      ],
+      "original_ink_bbox": [
+        8,
+        8,
+        22,
+        26
+      ],
+      "initial_ink_bbox": [
+        8,
+        8,
+        24,
+        27
+      ],
+      "mask": "U+015E.pgm",
+      "initial_mask_sha256": "7b0805469f013a8ac7ea0239fc5d3676257ce554f5104fefac92625814281a26"
+    }
+  ]
+}

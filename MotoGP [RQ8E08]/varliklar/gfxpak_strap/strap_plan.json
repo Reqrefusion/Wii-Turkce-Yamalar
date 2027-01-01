@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "source_gfxpak_sha256": "e9229fc74fd82f117d37d6114b11b0ed8a6754acb2ec971bc550816180e667e3",
+  "regions": {
+    "space": {
+      "row": {
+        "group": "space",
+        "targets": "3;31",
+        "bbox": "272,223,601,274",
+        "EN": "Allow adequate room around you\nduring game play.",
+        "TR": "Oyun sırasında etrafınızda\nyeterli boş alan bırakın.",
+        "font": "arial.ttf",
+        "size": "21",
+        "line_height": "25",
+        "color": "95,95,95",
+        "left": "274",
+        "top": "226"
+      },
+      "size": [
+        329,
+        51
+      ],
+      "inputs": [
+        {
+          "id": 3,
+          "member_sha256": "d09c1a7d87e34b35e858052750663faa0d530ab9aef7f33681cff81d507f051e",
+          "member_offset": 512,
+          "member_size": 1228908,
+          "sparse_offset": 563820,
+          "sparse_length": 143360,
+          "source_roi_sha256": "86830b58939b1014a2df1abb4f6ccb45e0960b287c701bceebba57e6270b967a"
+        },
+        {
+          "id": 31,
+          "member_sha256": "d09c1a7d87e34b35e858052750663faa0d530ab9aef7f33681cff81d507f051e",
+          "member_offset": 8606368,
+          "member_size": 1228908,
+          "sparse_offset": 9169676,
+          "sparse_length": 143360,
+          "source_roi_sha256": "86830b58939b1014a2df1abb4f6ccb45e0960b287c701bceebba57e6270b967a"
+        }
+      ],
+      "mask": "space.png",
+      "baseline_rgba_sha256": "3586c6d12e43fb5988718d87a3fae2cebd39620f2aa4f1ac0aa6f597240cd8a9",
+      "baseline_sparse_sha256": "a89a2992ba2276f500dd41dda1139bd5e93445e6a20de05aae2cae563bc938e6"
+    },
+    "connector": {
+      "row": {
+        "group": "connector",
+        "targets": "15;55",
+        "bbox": "294,223,601,323",
+        "EN": "When using a controller\nconnected to the Wii Remote,\nput the wrist strap\nthrough the connector hook.",
+        "TR": "Wii Kumandasına bağlı bir\nkumanda kullanırken bilek\nkayışını bağlantı kancasından\ngeçirin.",
+        "font": "arial.ttf",
+        "size": "21",
+        "line_height": "25",
+        "color": "95,95,95",
+        "left": "297",
+        "top": "226"
+      },
+      "size": [
+        307,
+        100
+      ],
+      "inputs": [
+        {
+          "id": 15,
+          "member_sha256": "bd21779eb6220447ab720caba0470da23d507ea6420172cdc4175960f6450a3c",
+          "member_offset": 3688736,
+          "member_size": 1228908,
+          "sparse_offset": 4252044,
+          "sparse_length": 266240,
+          "source_roi_sha256": "46d3337495e978ec5ce6886b723f6f050adbfc97e1ecf22a8ddcd6b90ad47f4b"
+        },
+        {
+          "id": 55,
+          "member_sha256": "bd21779eb6220447ab720caba0470da23d507ea6420172cdc4175960f6450a3c",
+          "member_offset": 15982816,
+          "member_size": 1228908,
+          "sparse_offset": 16546124,
+          "sparse_length": 266240,
+          "source_roi_sha256": "46d3337495e978ec5ce6886b723f6f050adbfc97e1ecf22a8ddcd6b90ad47f4b"
+        }
+      ],
+      "mask": "connector.png",
+      "baseline_rgba_sha256": "9e3c9313d3cf80f24eb3c39f76bf5bbd6b8a3f62070e09b976c5aad5e5ad1ffd",
+      "baseline_sparse_sha256": "f33cad9b30366b355db89a154966bd841a5468c4488e04a8d2482bd1f07db067"
+    },
+    "bottom": {
+      "row": {
+        "group": "bottom",
+        "targets": "3;15;31;55",
+        "bbox": "40,362,603,438",
+        "EN": "Put on and tighten the wrist strap.\nHold the Wii Remote securely and do not let go of it.\nUse the Wii Remote Jacket.",
+        "TR": "Bilek kayışını takıp sıkın.\nWii Kumandasını sıkıca tutun ve elinizden bırakmayın.\nWii Kumandası kılıfını kullanın.",
+        "font": "arialbd.ttf",
+        "size": "22",
+        "line_height": "26",
+        "color": "0,171,218",
+        "left": "42",
+        "top": "364"
+      },
+      "size": [
+        563,
+        76
+      ],
+      "inputs": [
+        {
+          "id": 3,
+          "member_sha256": "d09c1a7d87e34b35e858052750663faa0d530ab9aef7f33681cff81d507f051e",
+          "member_offset": 512,
+          "member_size": 1228908,
+          "sparse_offset": 922220,
+          "sparse_length": 204800,
+          "source_roi_sha256": "bc4cf4d1b37ffb499be0d53e7f6e2607ff7c9242668db4e19ac4e5abac8333d3"
+        },
+        {
+          "id": 15,
+          "member_sha256": "bd21779eb6220447ab720caba0470da23d507ea6420172cdc4175960f6450a3c",
+          "member_offset": 3688736,
+          "member_size": 1228908,
+          "sparse_offset": 4610444,
+          "sparse_length": 204800,
+          "source_roi_sha256": "bc4cf4d1b37ffb499be0d53e7f6e2607ff7c9242668db4e19ac4e5abac8333d3"
+        },
+        {
+          "id": 31,
+          "member_sha256": "d09c1a7d87e34b35e858052750663faa0d530ab9aef7f33681cff81d507f051e",
+          "member_offset": 8606368,
+          "member_size": 1228908,
+          "sparse_offset": 9528076,
+          "sparse_length": 204800,
+          "source_roi_sha256": "bc4cf4d1b37ffb499be0d53e7f6e2607ff7c9242668db4e19ac4e5abac8333d3"
+        },
+        {
+          "id": 55,
+          "member_sha256": "bd21779eb6220447ab720caba0470da23d507ea6420172cdc4175960f6450a3c",
+          "member_offset": 15982816,
+          "member_size": 1228908,
+          "sparse_offset": 16904524,
+          "sparse_length": 204800,
+          "source_roi_sha256": "bc4cf4d1b37ffb499be0d53e7f6e2607ff7c9242668db4e19ac4e5abac8333d3"
+        }
+      ],
+      "mask": "bottom.png",
+      "baseline_rgba_sha256": "6c0a3f7c0089af0e851c2849eb74eded34172ebc738e85713dbbba96bc12d6d1",
+      "baseline_sparse_sha256": "e4c774fbb36bdb7a75fc35498287968e1122d53a8578c84444c24a89732cd906"
+    }
+  },
+  "format": "GX RGBA8 split-plane; cropped opaque text region RGBA PNG"
+}

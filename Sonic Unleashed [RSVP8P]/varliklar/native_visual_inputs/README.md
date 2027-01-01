@@ -1,0 +1,9 @@
+# RSVP8P native görsel/font çalışma girdileri
+
+94 gerçek CI4/CI8 GVR saf metin ROI (75 benzersiz P PNG). Native RGB5A3 palet/alpha, kaynak ONE/GVR ve ROI SHA, native format/tile/offset/koordinat, hedef SHA ve TR metni kayıtlı. Asıl özgün atlasların tamamı, logo, sanat, ses/müzik/video kopyalanmadı. Normal GVR üreticisi kayıtlı native palet indekslerini kullanır; değişen TR yeniden rasterize edilir. Transparent kaynak renk indeksleri ve dış nibble'lar korunur.
+
+Story/Extra: 419 yeni FCO/FTE sayfasındaki 19.151 nonblank glif hücresi, 409 space (sıfır yükseklik, FTE advance). 402 benzersiz gerçek native size/Unicode IA4 maskesi L PNG, 0..15*17. Başlangıç kaynak FCO/FTE ve arşiv SHA, native GID, 20-byte FTE float UV kaydı, sayfa adı/metric ve target SHA manifestte. Her fiziksel kaynak output maskesi aynı size/karakter PNG ile birebir; ROI overlap ve dış nonzero piksel yok. Normal story/extra üreticisi maskeyi ve önceki native geometry'yi kullanır, yeniden font rasterize etmek gerekmez.
+
+Core: 8 yalnız yeni üretilmiş 256×256 IA4 alpha sayfası, 152 appended glyph record. Native FTE/texture/UV ve orijinal FCO/FTE SHA, actual page SHA, bütün glyph ROI dışındaki alfa hash ve 65 önceden taşmış piksel koordinatı korunur. Bu eski legacy geometrinin görsel kusur kaydıdır: 6 sayfada 65 piksel (49 alpha>51) UV dışında; bazı üst aksanlar row 0 sınırına dayanır. Eski sayfalar aynen saklandığından bu arşiv kapsamı bunları onarmaz; cihaz testi yoktur. Story/extra Ğ/ğ/İ sekiz native ölçüde iki ayrık gerçek ink bandına sahiptir. Core yerleşim anahtarları değişirse açık RSVP8P_ASSET_MODE=generated eski raster yolunu seçer; mevcut native kaynaklar değişmez.
+
+Normal tam üretim oyunun önceki araç zincirinde kayıtlı girdileri kullanır. Ayrı staged rebuild 415 dosya (414 gerçek disk hedefi + XML) ve 3 glyph map report SHA birebir. Eski OCR index ve HOME maskeleri aynen. Bağımsız dogrula.py FCO/FTE native source/ROI ve palette/byte kanıtı üzerinden kontrol eder.

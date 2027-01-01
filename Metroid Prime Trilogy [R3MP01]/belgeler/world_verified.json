@@ -1,0 +1,216 @@
+{
+  "catalog_sha256": "f80c86636116f659cd1135b225bcab11c3aab38e0898671a90a41b9a9cd55b2c",
+  "validation": "WORLD HATA 0; COMBINED HATA 0",
+  "targets": {
+    "MP2/SlideShow.PAK": {
+      "mode": "inplace",
+      "members": 1,
+      "patch_bytes": 9184,
+      "glyphs": 0,
+      "english_uses": 13,
+      "changed_uses": 13
+    },
+    "fe/NoARAM.pak": {
+      "mode": "localfull",
+      "members": 30,
+      "size": 1273536,
+      "glyphs": 144,
+      "english_uses": 0,
+      "changed_uses": 0
+    },
+    "fe/RS5FE.PAK": {
+      "mode": "localfull",
+      "members": 6,
+      "size": 59177152,
+      "glyphs": 21,
+      "english_uses": 2,
+      "changed_uses": 2
+    },
+    "fe/UniverseArea.pak": {
+      "mode": "localfull",
+      "members": 101,
+      "size": 15072384,
+      "glyphs": 0,
+      "english_uses": 309,
+      "changed_uses": 251
+    },
+    "MP1/Metroid1.pak": {
+      "mode": "localfull",
+      "members": 283,
+      "size": 56809440,
+      "glyphs": 21,
+      "english_uses": 389,
+      "changed_uses": 360
+    },
+    "MP1/Metroid2.pak": {
+      "mode": "localfull",
+      "members": 549,
+      "size": 154512992,
+      "glyphs": 99,
+      "english_uses": 941,
+      "changed_uses": 878
+    },
+    "MP1/Metroid3.pak": {
+      "mode": "localfull",
+      "members": 493,
+      "size": 132297056,
+      "glyphs": 87,
+      "english_uses": 898,
+      "changed_uses": 814
+    },
+    "MP1/Metroid4.pak": {
+      "mode": "localfull",
+      "members": 263,
+      "size": 80472768,
+      "glyphs": 39,
+      "english_uses": 491,
+      "changed_uses": 444
+    },
+    "MP1/metroid5.pak": {
+      "mode": "localfull",
+      "members": 409,
+      "size": 98844864,
+      "glyphs": 57,
+      "english_uses": 772,
+      "changed_uses": 709
+    },
+    "MP1/Metroid6.pak": {
+      "mode": "localfull",
+      "members": 138,
+      "size": 52963296,
+      "glyphs": 27,
+      "english_uses": 230,
+      "changed_uses": 215
+    },
+    "MP1/Metroid7.pak": {
+      "mode": "localfull",
+      "members": 44,
+      "size": 24730272,
+      "glyphs": 21,
+      "english_uses": 81,
+      "changed_uses": 70
+    },
+    "MP2/Metroid1.pak": {
+      "mode": "localfull",
+      "members": 672,
+      "size": 183897952,
+      "glyphs": 69,
+      "english_uses": 1723,
+      "changed_uses": 1280
+    },
+    "MP2/Metroid2.pak": {
+      "mode": "localfull",
+      "members": 111,
+      "size": 42320480,
+      "glyphs": 39,
+      "english_uses": 285,
+      "changed_uses": 234
+    },
+    "MP2/Metroid3.pak": {
+      "mode": "localfull",
+      "members": 595,
+      "size": 173686560,
+      "glyphs": 33,
+      "english_uses": 1555,
+      "changed_uses": 1217
+    },
+    "MP2/Metroid4.pak": {
+      "mode": "localfull",
+      "members": 346,
+      "size": 140925056,
+      "glyphs": 33,
+      "english_uses": 836,
+      "changed_uses": 684
+    },
+    "MP2/Metroid5.pak": {
+      "mode": "localfull",
+      "members": 321,
+      "size": 133973920,
+      "glyphs": 33,
+      "english_uses": 770,
+      "changed_uses": 626
+    },
+    "MP2/Metroid6.pak": {
+      "mode": "localfull",
+      "members": 54,
+      "size": 22141664,
+      "glyphs": 27,
+      "english_uses": 52,
+      "changed_uses": 51
+    },
+    "MP3/Metroid1.pak": {
+      "mode": "localfull",
+      "members": 1181,
+      "size": 743776192,
+      "glyphs": 357,
+      "english_uses": 2767,
+      "changed_uses": 1562
+    },
+    "MP3/Metroid3.pak": {
+      "mode": "localfull",
+      "members": 965,
+      "size": 698460352,
+      "glyphs": 174,
+      "english_uses": 2420,
+      "changed_uses": 1275
+    },
+    "MP3/Metroid4.pak": {
+      "mode": "localfull",
+      "members": 840,
+      "size": 738321792,
+      "glyphs": 201,
+      "english_uses": 2071,
+      "changed_uses": 1119
+    },
+    "MP3/Metroid5.pak": {
+      "mode": "localfull",
+      "members": 847,
+      "size": 578043392,
+      "glyphs": 270,
+      "english_uses": 2025,
+      "changed_uses": 1059
+    },
+    "MP3/Metroid6.pak": {
+      "mode": "localfull",
+      "members": 85,
+      "size": 126927552,
+      "glyphs": 33,
+      "english_uses": 218,
+      "changed_uses": 116
+    },
+    "MP3/Metroid7.pak": {
+      "mode": "localfull",
+      "members": 197,
+      "size": 158497472,
+      "glyphs": 75,
+      "english_uses": 419,
+      "changed_uses": 248
+    },
+    "MP3/Metroid8.pak": {
+      "mode": "localfull",
+      "members": 45,
+      "size": 33193664,
+      "glyphs": 27,
+      "english_uses": 113,
+      "changed_uses": 73
+    },
+    "MP3/NoARAM.pak": {
+      "mode": "localfull",
+      "members": 51,
+      "size": 16964608,
+      "glyphs": 144,
+      "english_uses": 233,
+      "changed_uses": 131
+    },
+    "MP3/UniverseArea.pak": {
+      "mode": "localfull",
+      "members": 101,
+      "size": 15072896,
+      "glyphs": 0,
+      "english_uses": 309,
+      "changed_uses": 251
+    }
+  },
+  "hardware_test": false,
+  "generated_full_paks_retained": false
+}

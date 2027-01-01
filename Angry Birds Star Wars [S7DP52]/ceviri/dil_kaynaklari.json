@@ -1,0 +1,258 @@
+{
+  "game": "S7DP52",
+  "format": "XGSL/native UTF16LE",
+  "identity": "unique native key column + exact native language ID, no orthography normalization (Arabic presentation forms retained)",
+  "language_ids": {
+    "EN": 0,
+    "FR": 1,
+    "DE": 2,
+    "IT": 3,
+    "ES": 4,
+    "PT": 13,
+    "AR": 11,
+    "RU": 10
+  },
+  "missing_game_languages": [
+    "NL",
+    "JP"
+  ],
+  "files": {
+    "/Data/localization/text_game.xlc": {
+      "sha256": "b67aaac51f50fce525428c149b6fc7dfca1fe4db69a780407841ab21b2fad01c",
+      "bytes": 404008,
+      "header_metadata_SHA256": "608264147278aab95dcd6ae1ff2e971da2e9744aa03ecba14d8bd85c445d25db",
+      "source_rows": 505,
+      "language_ids": {
+        "EN": 0,
+        "FR": 1,
+        "DE": 2,
+        "IT": 3,
+        "ES": 4,
+        "PT": 13,
+        "AR": 11,
+        "RU": 10
+      },
+      "states": {
+        "EN": {
+          "active": 504,
+          "active_empty": 0,
+          "missing_marker": 1
+        },
+        "FR": {
+          "active": 504,
+          "active_empty": 0,
+          "missing_marker": 1
+        },
+        "DE": {
+          "active": 504,
+          "active_empty": 0,
+          "missing_marker": 1
+        },
+        "IT": {
+          "active": 504,
+          "active_empty": 0,
+          "missing_marker": 1
+        },
+        "ES": {
+          "active": 504,
+          "active_empty": 0,
+          "missing_marker": 1
+        },
+        "PT": {
+          "active": 504,
+          "active_empty": 0,
+          "missing_marker": 1
+        },
+        "AR": {
+          "active": 456,
+          "active_empty": 0,
+          "missing_marker": 49
+        },
+        "RU": {
+          "active": 456,
+          "active_empty": 0,
+          "missing_marker": 49
+        }
+      }
+    },
+    "/Data/localization/text_embedded.xlc": {
+      "sha256": "ab6fe9a2401ebbf94e65953b2fb4c04ccd79c9b0aa066252f132ecb182dd3422",
+      "bytes": 21588,
+      "header_metadata_SHA256": "36c0cac44161618e995df282d5b5369a9916e38576db2c6bf58bea09da874136",
+      "source_rows": 30,
+      "language_ids": {
+        "EN": 0,
+        "FR": 1,
+        "DE": 2,
+        "IT": 3,
+        "ES": 4,
+        "PT": 13,
+        "AR": 11,
+        "RU": 10
+      },
+      "states": {
+        "EN": {
+          "active": 30,
+          "active_empty": 0,
+          "missing_marker": 0
+        },
+        "FR": {
+          "active": 30,
+          "active_empty": 0,
+          "missing_marker": 0
+        },
+        "DE": {
+          "active": 30,
+          "active_empty": 0,
+          "missing_marker": 0
+        },
+        "IT": {
+          "active": 30,
+          "active_empty": 0,
+          "missing_marker": 0
+        },
+        "ES": {
+          "active": 30,
+          "active_empty": 0,
+          "missing_marker": 0
+        },
+        "PT": {
+          "active": 30,
+          "active_empty": 0,
+          "missing_marker": 0
+        },
+        "AR": {
+          "active": 0,
+          "active_empty": 0,
+          "missing_marker": 30
+        },
+        "RU": {
+          "active": 0,
+          "active_empty": 0,
+          "missing_marker": 30
+        }
+      }
+    },
+    "/Data/localization/eula_wii_en.txt": {
+      "sha256": "9a59adb413dd91c992bd76d4907d6e4d9f0f5f6114aada983c9f4dd72324342c",
+      "bytes": 66747,
+      "codec": "utf-8-sig",
+      "source_only": true
+    },
+    "/Data/localization/eula_wii_fr.txt": {
+      "sha256": "9f15903a416045ed80bc0714fbacf022fca762ae1df1f2430b09542886ed3311",
+      "bytes": 75461,
+      "codec": "utf-8-sig",
+      "source_only": true
+    },
+    "/Data/localization/eula_wii_ge.txt": {
+      "sha256": "bdc3dbc2c57fc6164cfbe58e7b9e1a091feb836acc42b3c3e180c72463989fd1",
+      "bytes": 79021,
+      "codec": "utf-8-sig",
+      "source_only": true
+    },
+    "/Data/localization/eula_wii_it.txt": {
+      "sha256": "1ab5911ab7b93c49671b4aae474d4b8eef070867bb3e3f70c5150470d1a5ee99",
+      "bytes": 74408,
+      "codec": "utf-8-sig",
+      "source_only": true
+    },
+    "/Data/localization/eula_wii_sp.txt": {
+      "sha256": "5693a8d5c9c9bd400f69240c2833436f84f6d8decfa94bbf614332d8ecb01138",
+      "bytes": 75411,
+      "codec": "utf-8-sig",
+      "source_only": true
+    }
+  },
+  "counts": {
+    "native_keys": 535,
+    "physical_game_cells": 4280,
+    "eula_sources": 5,
+    "states": {
+      "text_game": {
+        "EN": {
+          "active": 504,
+          "active_empty": 0,
+          "missing_marker": 1
+        },
+        "FR": {
+          "active": 504,
+          "active_empty": 0,
+          "missing_marker": 1
+        },
+        "DE": {
+          "active": 504,
+          "active_empty": 0,
+          "missing_marker": 1
+        },
+        "IT": {
+          "active": 504,
+          "active_empty": 0,
+          "missing_marker": 1
+        },
+        "ES": {
+          "active": 504,
+          "active_empty": 0,
+          "missing_marker": 1
+        },
+        "PT": {
+          "active": 504,
+          "active_empty": 0,
+          "missing_marker": 1
+        },
+        "AR": {
+          "active": 456,
+          "active_empty": 0,
+          "missing_marker": 49
+        },
+        "RU": {
+          "active": 456,
+          "active_empty": 0,
+          "missing_marker": 49
+        }
+      },
+      "text_embedded": {
+        "EN": {
+          "active": 30,
+          "active_empty": 0,
+          "missing_marker": 0
+        },
+        "FR": {
+          "active": 30,
+          "active_empty": 0,
+          "missing_marker": 0
+        },
+        "DE": {
+          "active": 30,
+          "active_empty": 0,
+          "missing_marker": 0
+        },
+        "IT": {
+          "active": 30,
+          "active_empty": 0,
+          "missing_marker": 0
+        },
+        "ES": {
+          "active": 30,
+          "active_empty": 0,
+          "missing_marker": 0
+        },
+        "PT": {
+          "active": 30,
+          "active_empty": 0,
+          "missing_marker": 0
+        },
+        "AR": {
+          "active": 0,
+          "active_empty": 0,
+          "missing_marker": 30
+        },
+        "RU": {
+          "active": 0,
+          "active_empty": 0,
+          "missing_marker": 30
+        }
+      }
+    }
+  }
+}

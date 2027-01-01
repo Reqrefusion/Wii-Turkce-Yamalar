@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RVYP" />
+  <options>
+    <section name="Call of Duty: World at War Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- RVYP52 — İngilizce metinler + Türkçe font glifleri -->
+    <file disc="/english/ber1.ff" external="RVYP52/files/english/ber1.ff" />
+    <file disc="/english/ber2.ff" external="RVYP52/files/english/ber2.ff" />
+    <file disc="/english/ber3.ff" external="RVYP52/files/english/ber3.ff" />
+    <file disc="/english/ber3b.ff" external="RVYP52/files/english/ber3b.ff" />
+    <file disc="/english/code_post_gfx.ff" external="RVYP52/files/english/code_post_gfx.ff" />
+    <file disc="/english/code_post_gfx_mp.ff" external="RVYP52/files/english/code_post_gfx_mp.ff" />
+    <file disc="/english/common.ff" external="RVYP52/files/english/common.ff" />
+    <file disc="/english/common_mp.ff" external="RVYP52/files/english/common_mp.ff" />
+    <file disc="/english/credits.ff" external="RVYP52/files/english/credits.ff" />
+    <file disc="/english/mak.ff" external="RVYP52/files/english/mak.ff" />
+    <file disc="/english/oki2.ff" external="RVYP52/files/english/oki2.ff" />
+    <file disc="/english/oki3.ff" external="RVYP52/files/english/oki3.ff" />
+    <file disc="/english/pel1.ff" external="RVYP52/files/english/pel1.ff" />
+    <file disc="/english/pel1a.ff" external="RVYP52/files/english/pel1a.ff" />
+    <file disc="/english/pel1b.ff" external="RVYP52/files/english/pel1b.ff" />
+    <file disc="/english/pel2a.ff" external="RVYP52/files/english/pel2a.ff" />
+    <file disc="/english/pel2b.ff" external="RVYP52/files/english/pel2b.ff" />
+    <file disc="/english/see1.ff" external="RVYP52/files/english/see1.ff" />
+    <file disc="/english/see2.ff" external="RVYP52/files/english/see2.ff" />
+    <file disc="/english/sniper.ff" external="RVYP52/files/english/sniper.ff" />
+    <file disc="/hbm/HomeButton2/homeBtn_ENG.arc" external="RVYP52/files/hbm/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/hbm/HomeButton3/homeBtn_ENG.arc" external="RVYP52/files/hbm/HomeButton3/homeBtn_ENG.arc" />
+    <file disc="/hbm/HomeButton3/homeBtn_nwm_eng.arc" external="RVYP52/files/hbm/HomeButton3/homeBtn_nwm_eng.arc" />
+  </patch>
+</wiidisc>

@@ -1,0 +1,7 @@
+# RJ2E52 native font calisma girdileri
+
+18 adet gercek degistirilmis DDS alfa ROI (3 font x 6 glif) PNG/L formatinda; manifest native cell/FTI GID, rectangle/origin, source/base outline ve source/target SHA-256, exact native DefineFont3 outline byte + editable line/quadratic commands, metric ve Unicode alias bilgilerini icerir. Eski atlas disindaki pikseller, RGB kanallari, DDS header/tail degismez. cm_ig_font1.gfx icin 6 native byte/Unicode kod takasi: orijinal outline/metric/atlas aynen kalir. Bu aralikta eski yamanin grafik font disi yeni degisikligi yoktur.
+
+Varsayilan normal uretici kayitli maskeleri/outline komutlarini okur; artik kullanilmayan orijinal atlas sayfalarinin gecici dizinde bulunmasina gerek yoktur. RJ2E52_FONT_MODE=generated eski kompozisyon yolunu acikca secer; o yol orijinal tum DDS sayfalarini gerektirir. Kaynak/target hash, native geometriler, maskeler ve takaslar dogrula.py ile kontrol edilir.
+
+Eski gorsel kusur kaydi: Uc subset fontta vektorler unaccented g/G/i/I/s/S kopyasidir; atlas yolu ayri. Mevcut atlaslar breve/cedilla ve dotless i icerir, ancak U+0130/byte C4 (noktalı I) uc fontta da ayrik nokta icermeyen tek uzun govdedir; eski algoritma I'nin govdesini nokta kaynagi kullanmis. Tam fontta gercek TR codepoint glifleri byte yoluna takas edilmis, Unicode alias eski Latin kodlu glife bakar. Vektor fallback'in oyun tarafinda kullanimi ve tam Unicode yolunun runtime gereksinimi kanitlanmadi. Bu arsiv eskisini tam saklar; gorsel duzeltme ayri is. Cihaz testi yoktur.

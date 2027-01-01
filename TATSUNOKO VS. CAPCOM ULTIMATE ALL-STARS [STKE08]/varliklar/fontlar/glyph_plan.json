@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "home": {
+    "source_font_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+    "source_archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+    "source_member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+    "baseline_font_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+    "source_info": [
+      29,
+      31,
+      25,
+      30,
+      4096,
+      14,
+      0,
+      1,
+      8,
+      32,
+      256,
+      96
+    ],
+    "source_count": 108,
+    "required": [
+      32,
+      39,
+      40,
+      41,
+      46,
+      63,
+      66,
+      75,
+      77,
+      82,
+      87,
+      89,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      107,
+      108,
+      109,
+      110,
+      111,
+      114,
+      115,
+      116,
+      117,
+      118,
+      121,
+      122,
+      199,
+      214,
+      220,
+      231,
+      246,
+      252,
+      286,
+      287,
+      304,
+      305,
+      350,
+      351,
+      9312,
+      9313
+    ],
+    "records": [
+      {
+        "codepoint": 75,
+        "glyph_id": 108,
+        "metric": [
+          0,
+          18,
+          17
+        ],
+        "sheet": 13,
+        "native_rect": [
+          1,
+          129,
+          30,
+          160
+        ],
+        "png_rect": [
+          0,
+          0,
+          29,
+          31
+        ]
+      },
+      {
+        "codepoint": 89,
+        "glyph_id": 109,
+        "metric": [
+          0,
+          18,
+          17
+        ],
+        "sheet": 13,
+        "native_rect": [
+          1,
+          161,
+          30,
+          192
+        ],
+        "png_rect": [
+          29,
+          0,
+          58,
+          31
+        ]
+      },
+      {
+        "codepoint": 199,
+        "glyph_id": 110,
+        "metric": [
+          0,
+          19,
+          19
+        ],
+        "sheet": 13,
+        "native_rect": [
+          1,
+          193,
+          30,
+          224
+        ],
+        "png_rect": [
+          58,
+          0,
+          87,
+          31
+        ]
+      },
+      {
+        "codepoint": 214,
+        "glyph_id": 111,
+        "metric": [
+          0,
+          20,
+          20
+        ],
+        "sheet": 13,
+        "native_rect": [
+          1,
+          225,
+          30,
+          256
+        ],
+        "png_rect": [
+          87,
+          0,
+          116,
+          31
+        ]
+      },
+      {
+        "codepoint": 220,
+        "glyph_id": 112,
+        "metric": [
+          0,
+          19,
+          19
+        ],
+        "sheet": 14,
+        "native_rect": [
+          1,
+          1,
+          30,
+          32
+        ],
+        "png_rect": [
+          116,
+          0,
+          145,
+          31
+        ]
+      },
+      {
+        "codepoint": 231,
+        "glyph_id": 113,
+        "metric": [
+          0,
+          13,
+          13
+        ],
+        "sheet": 14,
+        "native_rect": [
+          1,
+          33,
+          30,
+          64
+        ],
+        "png_rect": [
+          145,
+          0,
+          174,
+          31
+        ]
+      },
+      {
+        "codepoint": 246,
+        "glyph_id": 114,
+        "metric": [
+          0,
+          14,
+          14
+        ],
+        "sheet": 14,
+        "native_rect": [
+          1,
+          65,
+          30,
+          96
+        ],
+        "png_rect": [
+          174,
+          0,
+          203,
+          31
+        ]
+      },
+      {
+        "codepoint": 286,
+        "glyph_id": 115,
+        "metric": [
+          0,
+          20,
+          20
+        ],
+        "sheet": 14,
+        "native_rect": [
+          1,
+          97,
+          30,
+          128
+        ],
+        "png_rect": [
+          203,
+          0,
+          232,
+          31
+        ]
+      },
+      {
+        "codepoint": 287,
+        "glyph_id": 116,
+        "metric": [
+          0,
+          14,
+          14
+        ],
+        "sheet": 14,
+        "native_rect": [
+          1,
+          129,
+          30,
+          160
+        ],
+        "png_rect": [
+          232,
+          0,
+          261,
+          31
+        ]
+      },
+      {
+        "codepoint": 304,
+        "glyph_id": 117,
+        "metric": [
+          0,
+          7,
+          7
+        ],
+        "sheet": 14,
+        "native_rect": [
+          1,
+          161,
+          30,
+          192
+        ],
+        "png_rect": [
+          261,
+          0,
+          290,
+          31
+        ]
+      },
+      {
+        "codepoint": 305,
+        "glyph_id": 118,
+        "metric": [
+          0,
+          7,
+          7
+        ],
+        "sheet": 14,
+        "native_rect": [
+          1,
+          193,
+          30,
+          224
+        ],
+        "png_rect": [
+          290,
+          0,
+          319,
+          31
+        ]
+      },
+      {
+        "codepoint": 350,
+        "glyph_id": 119,
+        "metric": [
+          0,
+          17,
+          17
+        ],
+        "sheet": 14,
+        "native_rect": [
+          1,
+          225,
+          30,
+          256
+        ],
+        "png_rect": [
+          319,
+          0,
+          348,
+          31
+        ]
+      },
+      {
+        "codepoint": 351,
+        "glyph_id": 120,
+        "metric": [
+          0,
+          13,
+          13
+        ],
+        "sheet": 15,
+        "native_rect": [
+          1,
+          1,
+          30,
+          32
+        ],
+        "png_rect": [
+          348,
+          0,
+          377,
+          31
+        ]
+      }
+    ],
+    "png": "home_rfnt_glyphs.png",
+    "size": [
+      377,
+      31
+    ]
+  },
+  "seq": {
+    "source_dol_sha256": "22037ab6adf56610e97715206821521487d0992350751a5eebba1473c417ed5c",
+    "source_guard_sha256": "bf766b7cbffe0100509756ed565ca8f47b6aaab33a4df958d8400435828da291",
+    "baseline_guard_sha256": "83b15b21aac72734db9ce4de1fc758e0a642c5b92aa685af6c8a781d4966302e",
+    "guard_start_offset": 3484144,
+    "atlas_offset": 3484928,
+    "native_size": [
+      256,
+      80
+    ],
+    "records": [
+      {
+        "codepoint": 128,
+        "donor": "C",
+        "donor_native_rect": [
+          32,
+          34,
+          46,
+          48
+        ],
+        "native_rect": [
+          225,
+          2,
+          239,
+          16
+        ],
+        "png_rect": [
+          0,
+          0,
+          14,
+          14
+        ]
+      },
+      {
+        "codepoint": 129,
+        "donor": "O",
+        "donor_native_rect": [
+          224,
+          34,
+          238,
+          48
+        ],
+        "native_rect": [
+          225,
+          18,
+          239,
+          32
+        ],
+        "png_rect": [
+          14,
+          0,
+          28,
+          14
+        ]
+      },
+      {
+        "codepoint": 130,
+        "donor": "U",
+        "donor_native_rect": [
+          64,
+          50,
+          78,
+          64
+        ],
+        "native_rect": [
+          225,
+          34,
+          239,
+          48
+        ],
+        "png_rect": [
+          28,
+          0,
+          42,
+          14
+        ]
+      }
+    ],
+    "png": "seq_ia4_glyphs.png",
+    "size": [
+      42,
+      14
+    ]
+  }
+}

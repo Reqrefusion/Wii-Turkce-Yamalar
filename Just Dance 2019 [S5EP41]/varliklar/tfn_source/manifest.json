@@ -1,0 +1,65 @@
+{
+  "game": "S5EP41",
+  "source_archive": "bundlelogic_wii.ipk",
+  "source_archive_sha256": "bf3d26431701cc661d7c1d4b82bef77520838bd52a494ef3b7dd2b5807396511",
+  "note": "Unmodified native TFN records; no synthetic mask or generated font. Original IPK retained outside repository.",
+  "fonts": {
+    "ui_font_regular.tfn.ckd": {
+      "path": "cache/itf_cooked/wii/world/ui/fonts/ui_font_regular.tfn.ckd",
+      "member_offset": 1188790,
+      "source_member_sha256": "d25dd403a6f2aa70393355122d383edb0dd404d05f74fec996e48203847517a6",
+      "physical_member_sha256": "d25dd403a6f2aa70393355122d383edb0dd404d05f74fec996e48203847517a6",
+      "source_member_size": 14407,
+      "physical_size": 14407,
+      "source_crc_field": 1315424271,
+      "table_offset": 236,
+      "record_bytes": 44,
+      "record_count": 322,
+      "header_hex": "00000001000033b4433a0c96000000ec00000050000000174a7573745f44616e63655f466f6e745f526567756c617200000059000000000000000000000000000000010000006400000001000000010000000400000004000000040000000400000002000000020000000000000010000000590000004900000800000002000000000100000020000000000000001575695f666f6e745f726567756c61725f302e7467610000000f776f726c642f75692f666f6e74732f9e8c4d5c00000000000001430000002800000020000007f5000000500000000900000009fffffffc00000045000000140000000000",
+      "tail_hex": "00000f",
+      "turkish_codepoints": [
+        "U+011F",
+        "U+011E",
+        "U+0131",
+        "U+0130",
+        "U+015F",
+        "U+015E",
+        "U+00E7",
+        "U+00C7",
+        "U+00F6",
+        "U+00D6",
+        "U+00FC",
+        "U+00DC"
+      ]
+    },
+    "fat.tfn.ckd": {
+      "path": "cache/itf_cooked/wii/world/ui/fonts/fat.tfn.ckd",
+      "member_offset": 1168083,
+      "source_member_sha256": "119d55150f619ea1e32c0b46651e51c295516d30959a69fe6920b73aff5ecbed",
+      "physical_member_sha256": "119d55150f619ea1e32c0b46651e51c295516d30959a69fe6920b73aff5ecbed",
+      "source_member_size": 19759,
+      "physical_size": 19759,
+      "source_crc_field": 2252430938,
+      "table_offset": 264,
+      "record_bytes": 44,
+      "record_count": 443,
+      "header_hex": "00000001000046b0433a0c96000000ec000000500000000f4a7573742044616e636520426f6c640000016000000000000000000000000000000001000000640000000100000001000000050000000500000005000000050000000200000002000000000000001000000160000001180000100000000800000000020000002000000000000000096661745f302e7467610000000f776f726c642f75692f666f6e74732f0311f618000000000000002000000001000000096661745f312e7467610000000f776f726c642f75692f666f6e74732feb85eed500000000000001bc000000280000002000000fe2000003c20000000b0000000bfffffffb00000113000000260000000000",
+      "tail_hex": "00000f",
+      "turkish_codepoints": [
+        "U+011F",
+        "U+011E",
+        "U+0131",
+        "U+0130",
+        "U+015F",
+        "U+015E",
+        "U+00E7",
+        "U+00C7",
+        "U+00F6",
+        "U+00D6",
+        "U+00FC",
+        "U+00DC"
+      ]
+    }
+  },
+  "unchanged_in_patch": true
+}

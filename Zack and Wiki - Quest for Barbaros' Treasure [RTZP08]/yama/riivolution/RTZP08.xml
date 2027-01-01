@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RTZP" />
+  <options>
+    <section name="Zack &amp; Wiki: Quest for Barbaros' Treasure Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- TRES mesaj çevirisi + UNBlew fontuna Türkçe glifler -->
+    <file disc="/Message/Font/UNBlew.brfnt" external="RTZP08/files/Message/Font/UNBlew.brfnt" />
+    <file disc="/Message/msgBRI.dat" external="RTZP08/files/Message/msgBRI.dat" />
+    <file disc="/Message/msgENG.dat" external="RTZP08/files/Message/msgENG.dat" />
+    <file disc="/System/HBM/B2/homeBtn_ENG.arc" external="RTZP08/files/System/HBM/B2/homeBtn_ENG.arc" />
+    <file disc="/System/HBM/B3/homeBtn_ENG.arc" external="RTZP08/files/System/HBM/B3/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

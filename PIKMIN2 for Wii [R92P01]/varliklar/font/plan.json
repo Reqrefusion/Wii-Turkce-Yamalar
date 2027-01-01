@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "source": "/files/pikmin12/EngEU/font/pikmin12.brfnt",
+  "source_sha256": "66ed256173fe479bf5956f2baa3263fa5d6a0b8c028fb7c9a859e243540fc1cb",
+  "original_patch_sha256": "aaf365384acdbdb04eed05e997ff42139698562289cc81a1f9b227501e03ebcf",
+  "geometry": {
+    "cw": 30,
+    "ch": 38,
+    "fmt": 0,
+    "rows": 1,
+    "cols": 13,
+    "tw": 32,
+    "th": 512,
+    "sheets": 45,
+    "sheet_size": 8192,
+    "ptr": 96
+  },
+  "glyphs": [
+    {
+      "codepoint": 287,
+      "gid": 575,
+      "alias_codepoint": 166,
+      "alias_gid": 99,
+      "mask": "U+011F.pgm",
+      "metrics": [
+        1,
+        16,
+        19
+      ],
+      "roi": [
+        44,
+        1,
+        118
+      ],
+      "alias_roi": [
+        7,
+        1,
+        313
+      ],
+      "original_mask_sha256": "4610d709b7ef5e4c4a99f6def87379af22fcb0dac37a927781bb5c1ee76df51f"
+    },
+    {
+      "codepoint": 286,
+      "gid": 576,
+      "alias_codepoint": 168,
+      "alias_gid": 101,
+      "mask": "U+011E.pgm",
+      "metrics": [
+        1,
+        20,
+        24
+      ],
+      "roi": [
+        44,
+        1,
+        157
+      ],
+      "alias_roi": [
+        7,
+        1,
+        391
+      ],
+      "original_mask_sha256": "6abe0c8ee62501ebff3927b0e08676fa0ead5897b4a23bdfa945dcd2f8a0fc10"
+    },
+    {
+      "codepoint": 305,
+      "gid": 577,
+      "alias_codepoint": 161,
+      "alias_gid": 95,
+      "mask": "U+0131.pgm",
+      "metrics": [
+        2,
+        4,
+        8
+      ],
+      "roi": [
+        44,
+        1,
+        196
+      ],
+      "alias_roi": [
+        7,
+        1,
+        157
+      ],
+      "original_mask_sha256": "51bed484781be0fd1363dbc5bd5b13d44646ac9d498d2062c7c53182e7fb1dd7"
+    },
+    {
+      "codepoint": 304,
+      "gid": 578,
+      "alias_codepoint": 162,
+      "alias_gid": 96,
+      "mask": "U+0130.pgm",
+      "metrics": [
+        3,
+        4,
+        10
+      ],
+      "roi": [
+        44,
+        1,
+        235
+      ],
+      "alias_roi": [
+        7,
+        1,
+        196
+      ],
+      "original_mask_sha256": "5537216efbaac4cec09e7508a91ebf9f95cfde17f6dc2947c5247f70e0e8511f"
+    },
+    {
+      "codepoint": 351,
+      "gid": 579,
+      "alias_codepoint": 163,
+      "alias_gid": 97,
+      "mask": "U+015F.pgm",
+      "metrics": [
+        1,
+        14,
+        16
+      ],
+      "roi": [
+        44,
+        1,
+        274
+      ],
+      "alias_roi": [
+        7,
+        1,
+        235
+      ],
+      "original_mask_sha256": "04642f2c7941510d54b0efe4a540d1d1c376824d318e6fb161278367d2b99fd6"
+    },
+    {
+      "codepoint": 350,
+      "gid": 580,
+      "alias_codepoint": 165,
+      "alias_gid": 98,
+      "mask": "U+015E.pgm",
+      "metrics": [
+        1,
+        17,
+        21
+      ],
+      "roi": [
+        44,
+        1,
+        313
+      ],
+      "alias_roi": [
+        7,
+        1,
+        274
+      ],
+      "original_mask_sha256": "e7c3528366fb6f0cce3adcc03e1c57cad5e6d3944ce97bab7f33aea0522ae6bd"
+    }
+  ]
+}

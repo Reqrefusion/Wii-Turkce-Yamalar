@@ -1,0 +1,5 @@
+# Just Dance 2014 editable Turkish glyphs
+
+Six native 26x36 I4 P2 PGM masks, 0..15, only the actual Turkish glyphs. `plan.json` stores source/initial output SHA256, GID, actual retained source alias code point, CWDH metric and ROI. Existing six donor aliases U+00A1/00A2/00A3/00A5/00A6/00A8 are unused in canonical TR. No new alias, original font atlas or media included. Initial mask SHA is provenance, not an editing lock.
+
+`python -X utf8 araclar/yama_uret.py --validate-only` assembles in memory; standard generation consumes masks. `python -X utf8 araclar/dogrula.py` verifies their actual pixels and metrics, exact complete CMAP chain and original atlas nibbles/metrics outside six ROIs. The inherited RFNT header count was repaired separately: byte 0x0F changed from 05 to 06, matching six physical/linked blocks. Old published SHA256 0d1a3d6363f492f4847d0d5adb6f55cedcf84e449f10f106f9af39e9015bac8a; corrected SHA256 91adf4371cc6e859b9f39a7691758c003a94be3db1618c261278649b9735d663. Every other font byte and patch file remains identical. Runtime test pending.

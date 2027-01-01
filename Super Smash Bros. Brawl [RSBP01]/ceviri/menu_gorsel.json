@@ -1,0 +1,1539 @@
+{
+ "8fb9bb97b611ff5be9b8451753646041d0e51152b456947aff821ec3a55c612d": {
+  "doku": "InfSedit00",
+  "tr": "Geri:|Yakınlaş:"
+ },
+ "129aa2862f2fffdb65180df14856f4c908951f31f3ec8b52ac986770602fa8f6": {
+  "doku": "MenSelchrWifi03",
+  "tr": "Aranıyor"
+ },
+ "1047356ecf6cb5a17bfd0ef6ab95bf7330f267e5d32a286bb1246c7a8e40fe03": {
+  "doku": "WifiInfWait02",
+  "tr": "KATIL!"
+ },
+ "8e0f275eee63dd76d3b0c8b145be808a53fc25eaf491d83caaa6b31c65782678": {
+  "doku": "WifiInfWait05_0",
+  "tr": "Karakter/Seçiliyor..."
+ },
+ "8145f08e3e492922caaa16e6e905503c5db0da9cc74b14eea9d01cf8cef977e2": {
+  "doku": "WifiInfWait05_1",
+  "tr": "Sahne/Seçiliyor..."
+ },
+ "54a23f9ac64762488e85fc5f05c3c54df380a287892e31fcea3ca78715b53a55": {
+  "doku": "WifiInfWait05_2",
+  "tr": "Alıştırma/Sahnesi..."
+ },
+ "d57527cce345d71c739580c66da776586b6b162cc65abe3b612c7eabb9b1b541": {
+  "doku": "WifiInfWait07_0",
+  "tr": "Dövüşülüyor..."
+ },
+ "f165bc44bb7142cfac4de5029b22b397ae7071b830bff810d1519784454a78c4": {
+  "doku": "WifiInfWait08",
+  "tr": "DÖVÜŞE HAZIR!"
+ },
+ "4bb0b64ad4e7e0058e3ea862948c01c89aa0a808863f191705fff875b1ecec53": {
+  "doku": "InfPauseOnline00",
+  "tr": "Ayrılma:"
+ },
+ "80edf755011e12bb7ba4a850b75388e8ccaf07dcf362153dc862bfd3e6c5a867": {
+  "doku": "InfButtonRetry",
+  "tr": "Tekrar:"
+ },
+ "46a616fd275c481414a2a5da44389d782491edfee97c0a3a110459f25a0a9d04": {
+  "doku": "InfPause03Info3",
+  "tr": "Geri:|Çık: +"
+ },
+ "d0e020c92da010eb9539cfd868cdd4df4ccd12ab7b58879bfe4839ba277c384b": {
+  "doku": "InfPause04Info",
+  "tr": "Çek|Yakınlaş|uzaklaş|Kaydır Döndür Açı Yardım: AÇIK∕KAPALI"
+ },
+ "4771338223b42b9d299b8f6b1c8743fe54269e8da65d5499c6b04e40a52fa45b": {
+  "doku": "InfReplay00",
+  "tr": "Tekrar:"
+ },
+ "0079de625b1784d7c13b2aec25974323f701a68fe47726d5caa0aea19206fc3a": {
+  "doku": "AdvInfPressStart",
+  "tr": "2P KATILIM"
+ },
+ "c6de79137e5e520d89f74c11ed23b9dcee7b1f66a983125780968777321bd7c4": {
+  "doku": "InfMgHmrn03NR",
+  "tr": "Yeni Rekor!"
+ },
+ "ead6a30a0e309a192331b2078b4537dabc5dd37c8a0b297a9a2d43c79bc05361": {
+  "doku": "InfMgHmrn05Start",
+  "tr": "12. Raunt"
+ },
+ "e86cb65dcde993f7949d0cc9bd741cb06e19e2fbbfa871ce84023e867c81f4e0": {
+  "doku": "InfMgKumite02",
+  "tr": "Toplam:"
+ },
+ "1d370394503832d0232e07fbe7337b5ec5db671d84bcf84a8a051313e215c331": {
+  "doku": "InfTrainingTtl01Sp",
+  "tr": "Hız:"
+ },
+ "c1555dce4d8819fa934e4a35a14cd31db5b7cc12acba000aa85483e1e8eaee32": {
+  "doku": "InfTrainingTtl02It",
+  "tr": "Eşyalar:"
+ },
+ "13942bbee880fc2644726b03f9a02f358f6c9c5734e7fea00b1c261ff744714c": {
+  "doku": "InfTrainingTtl03Cp",
+  "tr": "CPU Sayısı:"
+ },
+ "03a66a137dbc0547b7459955741edb09d150a1dc26d9f1f850b4670279a54f17": {
+  "doku": "InfTrainingTtl05Cd",
+  "tr": "CPU Hasarı:"
+ },
+ "3205f82f5bb02d74731db695361408e151db4bb4268163e5d053f9619999cbb0": {
+  "doku": "InfTrainingTtl06Cam",
+  "tr": "Kamera:"
+ },
+ "959e6d23d1423ea37ac83b23560ef081b6024a6da0f6f21b8e0290eedd3ff31f": {
+  "doku": "InfTrainingTtl07En",
+  "tr": "Düşman:"
+ },
+ "7e615e8a4c743a2be0c2e6c4c20dd330d221ed435c6b05e54a3c75985949bffb": {
+  "doku": "InfTrainingTtl08Dm",
+  "tr": "Hasar:"
+ },
+ "605b00438c2aeb4746a7be09ffa24b5555e78317fb4f15e94608ab702eeda202": {
+  "doku": "InfTrainingTtl09Cn",
+  "tr": "Art Arda Vuruş:"
+ },
+ "33c7948a61f4899417a35ef91d063d576eb899498d9a4b77a3231b50096ba9a5": {
+  "doku": "InfTrainingTtl10All",
+  "tr": "Toplam Hasar:"
+ },
+ "cb649175eb0a17265381372891a5359ac68e4a70d5d81019bcd79607b3b74abd": {
+  "doku": "InfTrainingTtl11Fn",
+  "tr": "Bitir"
+ },
+ "10caea38509bb28b25013efee9a1a0c2ffb4d0feef106f8b592cfe7e4bf2a528": {
+  "doku": "AdvPause04",
+  "tr": "Geri|Çek|Haritaya Dön|Çık"
+ },
+ "1704c9253207abb55094fd1673f3069f6953ed47227bd041c010259ab4774d8c": {
+  "doku": "InfPause03Info",
+  "tr": "Çek|Yakınlaş|uzaklaş|Kaydırma Yardımı: AÇIK∕KAPALI"
+ },
+ "5427c1abd22ae0ff416442795a10cb769c780acd43ea0b9230fb921a07fe921e": {
+  "doku": "InfShooter00",
+  "tr": "Kaptın!"
+ },
+ "fedc477fd00e5308ab211cdf1fe0435493de4a2001b5f47518674d13e850829b": {
+  "doku": "InfShooter02",
+  "tr": "Yeni!"
+ },
+ "a7d6647e7ef2ad211418dc413e6e69ceba472e85690f01bc0c110b83b16b67b9": {
+  "doku": "InfShooter05",
+  "tr": "=|UYARI!"
+ },
+ "e9125472d29f8c0ae272d026413b6ffe30453e1c2c3af5eccc5e726dbbba584b": {
+  "doku": "InfShooter07",
+  "tr": "Çıkartma Bonusu"
+ },
+ "3f71ee146f6187ffd49ba8e9eadc262b4c687a3d4be496a3c81f7ce35ae4e1fb": {
+  "doku": "InfShooter08",
+  "tr": "Jeton Bonusu"
+ },
+ "0c19618d0047fa803c8d6b513cd7815c9e40ee78be365610ce3cdacf2b862b29": {
+  "doku": "InfShooter11",
+  "tr": "Fırlat gitsin!"
+ },
+ "0b29db2c8938a41b2f120a4f188ba4d100c46e46d49f2bff117eeec0180eeed8": {
+  "doku": "MenSelmapFrontStname.01",
+  "tr": "Savaş Alanı"
+ },
+ "863bdff254ec9228e4f8e19fbdf1c9aa17b40f5b93a91fb736f97a75650b5ebc": {
+  "doku": "MenSelmapFrontStname.02",
+  "tr": "Son Durak"
+ },
+ "36291a3eb56005d16a4c642fb7148fdc68c41438262f7bb0e64a6654909bbedd": {
+  "doku": "MenSelmapFrontStname.03",
+  "tr": "Delfino Meydanı"
+ },
+ "aac4124122c9891c9e026239e9b88007bbd1dbad9195c9172738b62987def09b": {
+  "doku": "MenSelmapFrontStname.04",
+  "tr": "Luigi’nin Köşkü"
+ },
+ "30340b877d1304327cdc54a0f7f43a4c84cfd77dc4ae14279571ac8e839f2a23": {
+  "doku": "MenSelmapFrontStname.05",
+  "tr": "Mantarlı/Krallık"
+ },
+ "283264c0301e2d3e27877b53e808fe089f7bf3e46e8b44e6119f3bb94abdb71b": {
+  "doku": "MenSelmapFrontStname.06",
+  "tr": "Mario Pisti"
+ },
+ "965539aa8979bb3a4dfb06294def7032e74c39c56707dc43c008a441812d100d": {
+  "doku": "MenSelmapFrontStname.08",
+  "tr": "Gürleyen Şelale"
+ },
+ "34f277081892a8de71c03af7ec19cc72648081e086e991ea50a7c3249909774d": {
+  "doku": "MenSelmapFrontStname.09",
+  "tr": "Korsan Gemisi"
+ },
+ "96738e5e3ce17993a70143d4e3ca3948b00a4ecc65b9759cadd0c67dea087655": {
+  "doku": "MenSelmapFrontStname.10",
+  "tr": "Eldin Köprüsü"
+ },
+ "65f48e95913f659642c8c45545d5a24f7b9d5179d0136379fbca0d2c9f045b19": {
+  "doku": "MenSelmapFrontStname.100",
+  "tr": "MENÜ"
+ },
+ "845e10da5782ff8c90b56c0d17685bd4172b00479f772d019caa433551263a58": {
+  "doku": "MenSelmapFrontStname.12",
+  "tr": "Orpheon Firkateyni"
+ },
+ "5b6323c99c6e32df014baac34846b2dba6c4ad11a1a83ccba74d3f52c89d2dc5": {
+  "doku": "MenSelmapFrontStname.13",
+  "tr": "Yoshi’nin Adası"
+ },
+ "c8d34f115cf741cd02397df051633a854c2bfe3b27389de7fa8534e7321088d3": {
+  "doku": "MenSelmapFrontStname.15",
+  "tr": "Lylat Seferi"
+ },
+ "f7068077747921d5f4b53c5d476ac242dd077e2ab16a808cf634219d075f3317": {
+  "doku": "MenSelmapFrontStname.16",
+  "tr": "Pokémon Stadyumu 2"
+ },
+ "434d1d178c5c2b85f70bbc773486b61a3670531ad29e1acdf8398d3c7529daa8": {
+  "doku": "MenSelmapFrontStname.17",
+  "tr": "Mızrak Sütunu"
+ },
+ "74a6ee9c186dc980519d1bb9c61103a29aeddb0b3db3f8bf7105e4acbf6f16b3": {
+  "doku": "MenSelmapFrontStname.18",
+  "tr": "Port Town Hava Turu"
+ },
+ "7c944b3a0f7cd4e9fdc86890e59b4995416b9f0af9c9efb70ff9a012648a34ce": {
+  "doku": "MenSelmapFrontStname.19",
+  "tr": "Zirve"
+ },
+ "e8c93f99a7f5e1a28b8da05fbade967c1f81e076a306b024ade76cb3e61bbeb3": {
+  "doku": "MenSelmapFrontStname.21",
+  "tr": "Kale Kuşatması"
+ },
+ "5bbd5df770111ae9389d8c55d37788ad245b9c79c371087ffc633192f4689da7": {
+  "doku": "MenSelmapFrontStname.23",
+  "tr": "Uzak Gezegen"
+ },
+ "082e0b0c9f44af39c369a92ff6df1dae9cf8e83310f41a846b6f53cc670cd942": {
+  "doku": "MenSelmapFrontStname.24",
+  "tr": "Gök Dünyası"
+ },
+ "c4c0ffa322fb100b46b75818b37adcf8fd94c1d7527cff95d5481f1aba9759be": {
+  "doku": "MenSelmapFrontStname.26",
+  "tr": "Yeni Pork Şehri"
+ },
+ "826890d1756fbf1a4b021cea31a8b293ed014492ec62af39c59c0da79a8bedfb": {
+  "doku": "MenSelmapFrontStname.28",
+  "tr": "Shadow Moses/Adası"
+ },
+ "636fbcce5f80bbeb09876208e7f77a4230715ff1f00b0235fca6bfe6ace3d4d7": {
+  "doku": "MenSelmapFrontStname.29",
+  "tr": "Green Hill Bölgesi"
+ },
+ "3fcc0dbb48dca3aec2e652f3621af61b3d517fb3c16854e1e2d5d41866069707": {
+  "doku": "MenSelmapFrontStname.50",
+  "tr": "Tapınak"
+ },
+ "51ecb5e51a9fca354674523082604c43b9b5907e41e0c724350ac781982c0bab": {
+  "doku": "MenSelmapFrontStname.52",
+  "tr": "Orman Şelalesi"
+ },
+ "6fb11768d01c94f4131dc706c2fe56df3623ca4481898e0c094afc1f417a66aa": {
+  "doku": "MenSelmapFrontStname.54",
+  "tr": "Yeşil Çayırlar"
+ },
+ "3028a42cf0fe16716d933d0dc8692830e2c2a1f34f97278ca33cdb362d9b2c26": {
+  "doku": "MenSelmapFrontStname.55",
+  "tr": "Gökkuşağı Turu"
+ },
+ "97dc3b61dfafbab010cd439e8cb657793eba6d4e0c3f989c5cc5a4192b770977": {
+  "doku": "MenSelmapFrontStname.59",
+  "tr": "Pokémon Stadyumu"
+ },
+ "8eeb45e940b612860e3ec84a2a78f495cb63cae4f7974856b9c2f9d1e8186fe7": {
+  "doku": "MenSelchrEntryZrandam",
+  "tr": "RASTGELE"
+ },
+ "5e24b1983c38972f4e2a8583d06366f24e363755e38683c854b536d4e6d487cf": {
+  "doku": "MenMainTtlJ.00",
+  "tr": "MOD SEÇ"
+ },
+ "f664333c696a95e41bdffd68885d3e26f6d8db4cc7e78dcc6d71ede54d1636d9": {
+  "doku": "MenMainTtlJ.01",
+  "tr": "GRUP"
+ },
+ "606aca072b1cf4c5c14213c2a5aecebc8d396a8e82f699d1b458db9d95080557": {
+  "doku": "MenMainTtlJ.02",
+  "tr": "TEKLİ"
+ },
+ "97d8b844614a3aab97758de5f3b45fd98118a99712be396bc4b9e050035c1ab3": {
+  "doku": "MenMainTtlJ.04",
+  "tr": "KASA"
+ },
+ "92559ee20df127de43182a685258b4fe5aaf32228e4cc24069c54f8701d523f0": {
+  "doku": "MenMainTtlJ.05",
+  "tr": "AYARLAR"
+ },
+ "d9c341b25a90849c017247dac52ef636ded3462a01306446ae600f0d4fd56124": {
+  "doku": "MenMainTtlJ.06",
+  "tr": "VERİ"
+ },
+ "20f89f875b4826774d8d61dc0bda9652ad57fdef50b8a97e87e49fdbe7f96cd1": {
+  "doku": "MenMainTtlJ.08",
+  "tr": "KURALLAR"
+ },
+ "02ffe5d4de29dd52dc0213f22d31adbe169a9ed9296da6c3772d18a2f863f7f0": {
+  "doku": "MenMainTtlJ.09",
+  "tr": "EK KURALLAR"
+ },
+ "d338759c1bb8c4c5c0180d063d7b8ba52870dc7ca1f1de937aed1460ab90ee92": {
+  "doku": "MenMainTtlJ.10",
+  "tr": "İSİMLER"
+ },
+ "b7a37deb24a2bfc1bef4b40f400c0f554f4dcb440de65a57025924ee403cabbd": {
+  "doku": "MenMainTtlJ.11",
+  "tr": "ARKADAŞLARLA"
+ },
+ "2ca6a55f7531c0abfa4b7a2c7e82764e890b910bba6922aa28d19feb2e7a629a": {
+  "doku": "MenMainTtlJ.12",
+  "tr": "HERKESLE"
+ },
+ "9b384fa1b5260919442413e49d48742ebc7d212fc7eb4f7d28bb26b98b40142b": {
+  "doku": "MenMainTtlJ.13",
+  "tr": "KUPA VE ÇIKARTMA"
+ },
+ "069bb4ea420e7f32628e7c6deacf0cb3cb90e4b9f8393fa3a5374f73d3c3cf9e": {
+  "doku": "MenMainTtlJ.14",
+  "tr": "EKRAN"
+ },
+ "7f8635c138ca7585ead81eb1c2368a1d814b191c1ac3d908538275f3fccf249d": {
+  "doku": "MenMainTtlJ.15",
+  "tr": "TİTREŞİM"
+ },
+ "a908e3e329cc29f4dafa80df5149bc6efb7581ba5181a9739a25307ecee5901b": {
+  "doku": "MenMainTtlJ.16",
+  "tr": "KONTROLLER"
+ },
+ "7ccf9f413b1d14dd126f660491a98fba46bd8341ddcf930aa64c2485aed523dc": {
+  "doku": "MenMainTtlJ.17",
+  "tr": "SES"
+ },
+ "f0a64697126bacf52bba81abee5ebfe7f746b7ecc50059b87f1f331fd08c301d": {
+  "doku": "MenMainTtlJ.18",
+  "tr": "MÜZİKLERİM"
+ },
+ "a616d95c1e3821bd8f416d3566fb385d8d921eb178adf72a7bccce1bd9c52cc0": {
+  "doku": "MenMainTtlJ.20",
+  "tr": "VERİ SİL"
+ },
+ "1283eed9674ed122a421153e5021faed868097b84f429be5f600c4c2d90d18af": {
+  "doku": "MenMainTtlJ.21",
+  "tr": "REKORLAR"
+ },
+ "3fcadd853286e383c273cfb94901abe0877c70457fc2aead41e271821d16b666": {
+  "doku": "MenMainTtlJ.23",
+  "tr": "FİLMLER"
+ },
+ "f2fc64d21ec390f7e59c2162e17f876384c9bc1009bc112bd8a220cb4ee8974c": {
+  "doku": "MenMainTtlJ.24",
+  "tr": "TİTREME ÖNLEME"
+ },
+ "f47d905ff666d1d63e472cc655c163388cd1341c64c821ff1d1a90b86fe78e44": {
+  "doku": "MenMainFrTop10",
+  "tr": "Grup"
+ },
+ "cfb9d4c277234109e97a81a716ac48238542c87f6f25309ef55224f05e383609": {
+  "doku": "MenMainFrTop11",
+  "tr": "Tekli"
+ },
+ "ad536a113717e37e1919af1aedd93a7371bbbd3e3fdb97cb52278e6c8c32bc23": {
+  "doku": "MenMainFrTop12",
+  "tr": "Kasa"
+ },
+ "7b5a3bc36e4b05366f5bad749e98b1dae28e9e2fd3076aa5bf5dcb424e990157": {
+  "doku": "MenMainFrTop13",
+  "tr": "Ayarlar"
+ },
+ "5547249ea06deeb7faa4fc1740e9e6d8eb743239bdd41467bd82b1eede7690df": {
+  "doku": "MenMainFrTop14",
+  "tr": "Veri"
+ },
+ "b31946720222d8ad54fddff810cee4bffd1be395322012b176acd525ab11a4c0": {
+  "doku": "MenMainFrMul03",
+  "tr": "Kurallar"
+ },
+ "305931922ba5bd366c75a793326758e1b59f09cf17319d18aadb54b0f4cf9b6d": {
+  "doku": "MenMainFrMul04",
+  "tr": "Sıralama"
+ },
+ "9ed3f05a964c016eedf8c228b7b4ad8f61e4aef043d886e3dd8e1948ebeb1b95": {
+  "doku": "MenMainFrMul05",
+  "tr": "Turnuva"
+ },
+ "04f0c3d0e07b8a91b97229c429d637d2f9272ac40817db6d0906e35507f31289": {
+  "doku": "MenMainFrMul06",
+  "tr": "İsimler"
+ },
+ "45039d219825deec4afc7ca343e7725a622b792edb5854e3e4b20a56c0bd6fc3": {
+  "doku": "MenMainSg00",
+  "tr": "Klasik"
+ },
+ "af2eb5d68f03865e1814e6c5c9cfcd1c9a29019945408ebb1421a825c99ea1a7": {
+  "doku": "MenMainSg02",
+  "tr": "All-Star"
+ },
+ "48dc6798cb8f790ad3658d23ad37cb2303e80bb65def5501c50f681191635e03": {
+  "doku": "MenMainSg04",
+  "tr": "Etkinlikler"
+ },
+ "5315b2f2f28717c7cbb9602bd29a1add2a8e92a7fe7db7a4ed1ca184b047550f": {
+  "doku": "MenMainSg05",
+  "tr": "Stadyum"
+ },
+ "4b86ad2f035f063b07731bea85cdd0c3beb7baba4808b353ee2194b343c0a80a": {
+  "doku": "MenMainSg06",
+  "tr": "Antrenman"
+ },
+ "ba0d1c4944b402c900aaca94632e040cca27170f230689505f2cd7406b877eec": {
+  "doku": "MenMainSg10",
+  "tr": "Macera Modu"
+ },
+ "4a16f4288a0877662cd946ecf7f1087600d213958724f2fbcb114078353efc21": {
+  "doku": "MenMainWifi03",
+  "tr": "Arkadaş/larla"
+ },
+ "e984dac408b902c6988659b9cd291b428a919cb7530bb2588ea8fec44d556dea": {
+  "doku": "MenMainWifi04",
+  "tr": "Herkes/le"
+ },
+ "f6a6438c9ad87c5335064801550c10eaadb737030189516836aaf66c672d6dc3": {
+  "doku": "MenMainWifi05",
+  "tr": "Ayarlar"
+ },
+ "f7a38eea2dc7d56c189e377f3fe58dd2a6d66bb98099a960afcc5f9727a7a2f2": {
+  "doku": "MenMainColl01_3",
+  "tr": "Albüm"
+ },
+ "16e9cc8cbe347edeb22ceeae621f404ee20870b4b51f8dd5cb724600cabe49c4": {
+  "doku": "MenMainColl01_4",
+  "tr": "Görevler"
+ },
+ "92ec09da927bdd72060f393f981f4c526248a300d8fa7e9c7cfb7e1fcad5306c": {
+  "doku": "MenMainColl01_5",
+  "tr": "Tekrarlar"
+ },
+ "6eeed7087c648214352c6e7b05cc232dc6d46fb71a9adf5f20aea77b0ae80daa": {
+  "doku": "MenMainColl01_7",
+  "tr": "Tarihçe"
+ },
+ "f0a36263165f99bc406feca83d38e6a646bedb03f50738708b47e61e34cc9019": {
+  "doku": "MenMainOp00",
+  "tr": "Ekran"
+ },
+ "0117b24a1042fdf7e06ed82fa7c9a4fd73416e2e62f577ca451845e02e997503": {
+  "doku": "MenMainOp01",
+  "tr": "Titreme Önleme"
+ },
+ "834a1361dc75ce2e0860054b021feac4b5d4b84abc9820c41670c49fe3c3200c": {
+  "doku": "MenMainOp02",
+  "tr": "Titreşim"
+ },
+ "54f8510de43acbff5691f77527d136f678e1d078ff1fec02c10ecaf119e1ad9a": {
+  "doku": "MenMainOp03",
+  "tr": "Kontroller"
+ },
+ "9ec3703d84fc30aec9496d507c2bbc26eb75c652a02d38fb6e5bc9a59a27cc6e": {
+  "doku": "MenMainOp04",
+  "tr": "Ses"
+ },
+ "c82c6a5056961a3ac8281fe2525494f0aa4e07909ec3e90ceccd8374e20855ff": {
+  "doku": "MenMainOp05",
+  "tr": "Müziklerim"
+ },
+ "cb97af71eb6752d6c4e25dc601560baafd5cd851e9d1b166685edd39ee889341": {
+  "doku": "MenMainOp07",
+  "tr": "Veri Sil"
+ },
+ "8f71024e6700af7a227d1336f121655abf26ef5bf9de6b44c17b9c581d750c4d": {
+  "doku": "MenMainData06",
+  "tr": "Filmler"
+ },
+ "d17bc61831886229bde3263067d27a68063745e89dcff6106e4e2d76b73eb766": {
+  "doku": "MenMainData07",
+  "tr": "Rekorlar"
+ },
+ "1affb712acc8dc23c06ba933a939156428eca3d6fb5dfc2252a9eccce69c5845": {
+  "doku": "MenMainDelete03Font01",
+  "tr": "En Yüksek Puan"
+ },
+ "2466e776d8e5a7d96216a590bbfcaa5fb6077d2f21d4562a6ac13d44fe0d8754": {
+  "doku": "MenMainDelete03Font02",
+  "tr": "Dövüş Rekorları"
+ },
+ "e95035e113b6793bcf17f18471174e6adf88e1a1e0a0bc26084aa8bacd8affc4": {
+  "doku": "MenMainDelete03Font03",
+  "tr": "Macera"
+ },
+ "69904c4b0b5df79f0b09a15b4c4e964b390bf8bdd5b0ac71fed0c9ab357434ad": {
+  "doku": "MenMainDelete03Font04",
+  "tr": "Kasa Verisi"
+ },
+ "7de5bc7b2445227b365dc00cc82818301c849aa2251767faba4afe6617d62801": {
+  "doku": "MenMainDelete03Font05",
+  "tr": "Hepsini Sil"
+ },
+ "6cb9f1be7fd9720cd38fa669e43e529832c954334cb4380dc80ceb986185e16e": {
+  "doku": "MenMainDelete05",
+  "tr": "Veriler silindi."
+ },
+ "523be17e244f0cb8aa6fda0b205592a788cab12dee9653707f93f49b01448f84": {
+  "doku": "MenMainName01",
+  "tr": "İsim Aktar"
+ },
+ "8cb05cd57ea3732085c03cb3e0ef329fed01b44093ed744791b2fac674c9cc80": {
+  "doku": "MenMainOre04",
+  "tr": "DAHA AZ ◄►|DAHA ÇOK"
+ },
+ "1f09227ca0ea96a2f20126eec0243e0283e7c2f5669d5e8fc5d3074e432b8a0c": {
+  "doku": "MenMainSound04SoundJ",
+  "tr": "SES/EFEKTLERİ"
+ },
+ "8faa2cff7094e1cf171f693eef24c6915be45564ac5a19cff59371b4e18492c9": {
+  "doku": "MenMainSound08ST",
+  "tr": "SES TESTİ"
+ },
+ "0b45a4851ce6fe02f33cb767e2573d0b4aa5e081b222f863671a2bb2819d8134": {
+  "doku": "MenMainWave00font01",
+  "tr": "KUMANDA"
+ },
+ "6bfc3125f4894b8f49d74759ab1561c5a55bb1cd39cd77f697f0a196f8787f6d": {
+  "doku": "MenMainWave00font02",
+  "tr": "İSİMLER"
+ },
+ "7e0490c1b351219b98e4fd88e55432e11459b769f44695c94c724b0d165d96ae": {
+  "doku": "MenMainWave05.0",
+  "tr": "KAPALI"
+ },
+ "b63360cc47f8a123ea0e387596e4eacf1316cafb98257f12242d7fbf1d1d27ed": {
+  "doku": "MenMainWave05.1",
+  "tr": "AÇIK"
+ },
+ "0d25ba88a34a00913c6bfbdee4b67138f496598b5bfef7c004e500d8b8fecacb": {
+  "doku": "MenStageEditSave.0",
+  "tr": "OYNAT ►"
+ },
+ "b86afd993e93a56baaa8bb6c27285f7cdbbb6dbce1a0a663b29c52e5d3edf55f": {
+  "doku": "MenStageEditSave.1",
+  "tr": "DURDUR ■"
+ },
+ "32cc3f22281611a7a387ff69c281dac845c04d0a03e1185482b73df01d37086b": {
+  "doku": "MenMainButton02Yes",
+  "tr": "EVET"
+ },
+ "f8679681f1048d4f3f6cc560d04d19a535e165f4c5a582c9af8bee4572887b75": {
+  "doku": "MenMainButton03No",
+  "tr": "HAYIR"
+ },
+ "14fa7e5283334da2315e983455badd9ef3765c81803a4b5e82bee43060075120": {
+  "doku": "MenMainButton05Att",
+  "tr": "Liste Dolu"
+ },
+ "ee54099dfe6e717252a3f6f30ec738590bc85df849bb2149f6da4f193a688861": {
+  "doku": "MenMainData15",
+  "tr": "Grup/Rekorları"
+ },
+ "119e4907073c6d2cd72cd665df865cccc2b87b0bb7c5f5bec14ea3b92cac87de": {
+  "doku": "MenMainData16",
+  "tr": "Dövüş/Rekorları"
+ },
+ "ed24e16fcb9c758f9744ea407590b6f49ebaf8254203a9fc88e0ad39d7d2a7b5": {
+  "doku": "MenMainData17",
+  "tr": "Duyurular"
+ },
+ "af3a0ae6180b32e3e6d03d62900cea9d6d23b2ccfafaae8f95b7def05beba45c": {
+  "doku": "MenMainDataCmnTitle.02",
+  "tr": "Dövüş Rekorları"
+ },
+ "c0bc91625677b7a3c158bd16b4ce214e7cd42ecfe0e972ffcecdc8293d331447": {
+  "doku": "MenMainDataCmnTitle.03",
+  "tr": "Grup Rekorları"
+ },
+ "40b3d4cf1e6e1db24ef3814f49ae72e5224534022fcc889fb7bd960479ff1e16": {
+  "doku": "MenMainDataCmnTitle.04",
+  "tr": "~2. Sayfa~"
+ },
+ "1822f9f8ab08db8275ebab2cf094872653307340c4f2c78093f31727544f0fc4": {
+  "doku": "MenMainDataCmnTitle.05",
+  "tr": "~3. Sayfa~"
+ },
+ "594686e018ccd8ee957d1f2b3e0e712edcaed97782f34e2741ef703e74fd290d": {
+  "doku": "MenMainDataCmnTitle.06",
+  "tr": "~4. Sayfa~"
+ },
+ "e38458abdc11822ac8e1c1b5ad653f8d3256f1e066c84401afcad3daa3217178": {
+  "doku": "MenMainDataCmnTitle.08",
+  "tr": "Duyurular"
+ },
+ "486bdbb249522a930111b5be1a9e5a90bae22097e93985be4299c119282f3ae8": {
+  "doku": "MenMainDataCmnTitle.09",
+  "tr": "~1. Sayfa~"
+ },
+ "38cdb9ad35201dc8b4b16df45a4a38fd57391419862a283363bdafea666b6f6d": {
+  "doku": "MenSoundtest03",
+  "tr": "MÜZİK"
+ },
+ "728d4d4c42b9c34827504236a9080ee67ae3987b35e4d303f3218d6f0c044488": {
+  "doku": "MenSoundtest04",
+  "tr": "SES/EFEKTLERİ"
+ },
+ "4067d6fe7358b4d2f3cc1e67f8614e8b2270d916ec82d84afdf2fe2f580c4ed8": {
+  "doku": "MenSoundtest06",
+  "tr": "SES TESTİ"
+ },
+ "a3f6df73aaed236cc0ec1f4ef67b2d4da251e1f935ad5ee53d252b6fe0a73268": {
+  "doku": "MenSoundtest08",
+  "tr": "SESİ KIS"
+ },
+ "c6c1aa923c0e325704bff0d6619c6174a97485b3721a16a0e156310d47563604": {
+  "doku": "MenSoundtest12",
+  "tr": "Kategori"
+ },
+ "834a4be3d6988cdfd4ee260f95a20095d04429223a99ba80e2a85015693beb74": {
+  "doku": "MenSoundtest14",
+  "tr": "Orijinal"
+ },
+ "e16e4b5f650adaa12ae9b21857f6b6a59ac089f5ca65853eafea18237e33c7cf": {
+  "doku": "MenMainColl02_10",
+  "tr": "Çıkartma/Merkezi"
+ },
+ "f51c354050b75a26b3fcfb5bf92670b08f803159cc9a5f989621050d151c7813": {
+  "doku": "MenMainColl02_6",
+  "tr": "Kupa/Galerisi"
+ },
+ "d7064746282fb3800025ead0bbc273fba05d5ab6aa1df9f59ce42a17df20be54": {
+  "doku": "MenMainColl02_7",
+  "tr": "Kupa/Yığını"
+ },
+ "b01e1d2ae55a14ebae551a294c312786c2f0eb32970626ba2628237fe031c78c": {
+  "doku": "MenMainColl02_8",
+  "tr": "Çıkartma/Albümü"
+ },
+ "bd496196e19dbe74e80998fa85619bf51aa6fd730ef87511feab84f0e2bf5c1f": {
+  "doku": "MenMainColl02_9",
+  "tr": "Jeton/Fırlatıcı"
+ },
+ "a6609c65d43b387f7ae57a342d768fe55efcf3fbbc229e4d786a51f6907751e4": {
+  "doku": "MenKumiteTtl01",
+  "tr": "10 Kişilik Dövüş",
+  "serif": true
+ },
+ "e58b2fadffa5a300198c210796b932283df4bc23532872b137efe665c1627a61": {
+  "doku": "MenKumiteTtl02",
+  "tr": "100 Kişilik Dövüş",
+  "serif": true
+ },
+ "714f8af7d4283386dc2de3ddc76cf6c14638e32b4d658bc648462187aa5c7022": {
+  "doku": "MenKumiteTtl03",
+  "tr": "3 Dakikalık Dövüş",
+  "serif": true
+ },
+ "134f649e0b260e59693b1dcd69791d4ca160899e36fe8d61c5b005216958dbea": {
+  "doku": "MenKumiteTtl04",
+  "tr": "15 Dakikalık Dövüş",
+  "serif": true
+ },
+ "34801deaf368bb1bc94939a126ce7dd4d5f48999691b41bedb863e5c304151e4": {
+  "doku": "MenKumiteTtl05",
+  "tr": "Sonsuz Dövüş",
+  "serif": true
+ },
+ "0a16543c5ecb086f6abf3397f81abecaa9cbda920ef8997ea1bbbbd06027bffa": {
+  "doku": "MenKumiteTtl06",
+  "tr": "Acımasız Dövüş",
+  "serif": true
+ },
+ "56219cf1d19e1a6c1900db272ed8d64c59aa8966daddb545acffe1da786511b1": {
+  "doku": "MenStadiumIcon01_3",
+  "tr": "HEDEF/KIRMA!!"
+ },
+ "9dbb99b9ed1e0ad5bf16715229ab3bb8f3ebaa7881f54fefba0e1f39a5c42eb1": {
+  "doku": "MenStadiumIcon02_3",
+  "tr": "SAYI VURUŞU/YARIŞI"
+ },
+ "dc1d04ddaaf52d4eefa8c311a32455bf808c43b44fff75e130dba430ad6f3e77": {
+  "doku": "MenStadiumIcon03_3",
+  "tr": "ÇOKLU/DÖVÜŞ"
+ },
+ "72135841af4a691ecdfbcd841520aa0e1df7710fb66aeeea781a1e6efa34c90a": {
+  "doku": "MenStadiumIcon05_3",
+  "tr": "Patron Savaşları"
+ },
+ "f559a11ca56b707ff4d069b4e0f3980a3a201927f1d980c0c6321b8418c2d861": {
+  "doku": "MenStadiumPanel05Title",
+  "tr": "STADYUM"
+ },
+ "79198b1e7fb3aa34ba9e668c131ec4b19ddcbcea8d16f963f19c029a761a0b0f": {
+  "doku": "MenMainWifi13",
+  "tr": "Sayı Vuruşu/Yarışı"
+ },
+ "2987a9365188aa1ff3819849610a5c77388eaa9ecf77a98f13463d3d0b95afba": {
+  "doku": "MenMainWifi21",
+  "tr": "Seyirci"
+ },
+ "8643728886e0ba3af9ba93331986fe505802c51ab30f51f7fd277f5828c9532e": {
+  "doku": "MenMainWifi23",
+  "tr": "Takım/Savaşı"
+ },
+ "0f18ca35dce09402591b271f9cc74c00535a46f66f9a39b39bd61e737576698d": {
+  "doku": "MenMainAddRuleSel02",
+  "tr": "KAPALI|AÇIK"
+ },
+ "cd4a8070e51d7b8899587057d77e2d07c0b1883ffac325b77bb8f0a75c3546aa": {
+  "doku": "MenMainAddRulefont01",
+  "tr": "CAN MODU SÜRE SINIRI"
+ },
+ "227cb6d1b7f2bfaf23d2c761ddc5028c354779897c6320a41415db489e7c0654": {
+  "doku": "MenMainAddRulefont02",
+  "tr": "DOST ATEŞİ"
+ },
+ "8a50f14350de1035364a4b9a5af35397d4835d8fc38619843f384cc4ab642f9e": {
+  "doku": "MenMainAddRulefont03",
+  "tr": "DURAKLATMA"
+ },
+ "854a78e0e48a8fb308fa1d1dc08cd3b6ffb333553942d8df254c9487fab71a7b": {
+  "doku": "MenMainAddRulefont04",
+  "tr": "PUAN GÖSTERGESİ"
+ },
+ "745aec3d70178554a48648de2a0e1a598b288759e4613d0fa6f8b289c3bf931f": {
+  "doku": "MenMainAddRulefont05",
+  "tr": "RASTGELE SAHNE DEĞİŞİMİ"
+ },
+ "cbf15539dee8d50729a834733966e6fd87cea3df870ea3930513081d3399d044": {
+  "doku": "MenMainAddRulefont06",
+  "tr": "HASAR GÖSTERGESİ"
+ },
+ "f611d91bae94d1f4220be085c96d7a677db435cef0f25767cda4af769282ba91": {
+  "doku": "MenMainRule00font.01",
+  "tr": "KURALLAR"
+ },
+ "6a43e75985126c3c13ac7ab451958e5267ca94d252bb8793831a70123814b3f1": {
+  "doku": "MenMainRule00font.02",
+  "tr": "SÜRE SINIRI"
+ },
+ "6ef705ac0b021a5018aee979007190acb4ca9c1b978044ebe355afc7f3ef51a8": {
+  "doku": "MenMainRule00font.03",
+  "tr": "CAN"
+ },
+ "9d76f57fd0e8d1f00eb6517a436d98f67650ebec24cc1b02dd8547b7dc072d5f": {
+  "doku": "MenMainRule00font.04",
+  "tr": "HANDİKAP"
+ },
+ "399a54a629214ed64e01d67f3a7add516afae699fdad3b57679add8f87abfc71": {
+  "doku": "MenMainRule00font.05",
+  "tr": "HASAR ORANI"
+ },
+ "3137153913f14a003eaa005759e4b4fc23922d4c2b66bd7a90bf895373ed7f84": {
+  "doku": "MenMainRule00font.06",
+  "tr": "SAHNE SEÇİMİ"
+ },
+ "795cb2e849b1b68c2603052bf732150c5cac9a5cb8619c34ea7a5873ef778ef5": {
+  "doku": "MenMainRule00font.07",
+  "tr": "EŞYA AYARI"
+ },
+ "e1b3de70e7b21b4702820dbcbaf7d3e7c60f55480b01d37e7eb2f4ca50a30d41": {
+  "doku": "MenMainRule00font.08",
+  "tr": "EK KURALLAR"
+ },
+ "9db8a8e7e88b87d6a86b3947966b0ae5ec92d522976bb1a6e9e073192e6f575a": {
+  "doku": "MenMainRule03Sel01",
+  "tr": "^SÜRE|^CAN|^JETON"
+ },
+ "fec36ed2fdf90c06b0b51469343e11b244a32737fcf1a9262621239b062cae6f": {
+  "doku": "MenMainRule03Sel02",
+  "tr": "KAPALI|AÇIK|OTOMATİK"
+ },
+ "f44281106b3aa83a6c2661aeb670d76474cb76faab990126c9bf18de8991efcf": {
+  "doku": "MenMainRule03Sel03",
+  "tr": "SEÇ|RASTGELE|SIRAYLA|DİZİLİ|KAYBEDEN SEÇER"
+ },
+ "cf3317c02689d365d5916b7908aea98fcc1f9329a754403dfb70f4f5a25568cf": {
+  "doku": "MenMainSwitch04Per01",
+  "tr": "YOK"
+ },
+ "8ca8f75afabfdfac96121415472a7810a68ed42764be023d0045ec34fb72c558": {
+  "doku": "MenMainSwitch04Per02",
+  "tr": "AZ"
+ },
+ "66af5918bbda839ea7a4404f6a8b66c7e1a0290935c6a998a8fc1933344003cb": {
+  "doku": "MenMainSwitch04Per03",
+  "tr": "ORTA"
+ },
+ "a9ec8df56bb1ff4635205044db9a2596bc3f7dcba02c52e4c0ab85b078d4dabc": {
+  "doku": "MenMainSwitch04Per04",
+  "tr": "ÇOK"
+ },
+ "d9abce76156bc08b1efa22a0ae179aac69af7578c95b156b5643781a71ad52f6": {
+  "doku": "MenMainSwitch06Title",
+  "tr": "EŞYA AYARI"
+ },
+ "16d0fca834028d6c4bf09101143dc281ded3a024e26de740ba33bd09ab774343": {
+  "doku": "MenMainSwitch08All",
+  "tr": "TÜMÜNÜ AÇ"
+ },
+ "36ad8af39682e54b863c14005703f5db816342a7d4feb143b8d2f72d3a8faad8": {
+  "doku": "MenMainSwitch10Panel",
+  "tr": "RASTGELE SAHNE AYARI"
+ },
+ "e2e8a97ac82785e65d5e9e9d6ebd08301f572c8804f68be62ac36f8a9dbc43b3": {
+  "doku": "MenMainSwitch11Panel",
+  "tr": "MELEE NORMAL SAHNELERİ"
+ },
+ "0b023df2a06111852a9c33c7058d8faeda57a88f88c63eff9327998e31cf018d": {
+  "doku": "MenMainSwitch12Panel",
+  "tr": "ÖZEL SAHNELER"
+ },
+ "2d61f41c5360287509f29aca7103ccd0bc164368656a66b92ef219c1baebb98e": {
+  "doku": "AdvOver02GO",
+  "tr": "OYUN BİTTİ"
+ },
+ "f9c677da5a37ce336301d327bb9d09e9272d4a7ba1c7b81f3464bd33d88edabe": {
+  "doku": "AdvOver05Sel00",
+  "tr": "Ayağa Kalk"
+ },
+ "ba1d1a47298c1ae512ccd25aff7151ed20d68cc0459ef88ab3e108c7d0373f88": {
+  "doku": "AdvOver05Sel01",
+  "tr": "Haritaya Dön"
+ },
+ "a5c089139d17857a6577c62188122cce442530644b874ec2a2ee60af7cd2001c": {
+  "doku": "AdvMenuSelYes",
+  "tr": "EVET"
+ },
+ "b56f232e7a04263a0865b5a2bbf8b0c30cbba09502fea70731cac192701b75e2": {
+  "doku": "AdvMenuSelfile00",
+  "tr": "Yeni"
+ },
+ "e96daca9346da6410eb9e6a6a1fa389035ae5c861c2db7414cd071d4b9db4fe5": {
+  "doku": "AdvMenuSelfile01",
+  "tr": "Devam Et"
+ },
+ "4ac9ce63997fbe165929185ab344b100fb9983bab8e294740f3bc94e97cd81ce": {
+  "doku": "MenAdvSave02",
+  "tr": "~BOŞ~"
+ },
+ "d9ce34269747ba2ceadecf3a500e18c85d9aabc73f01e5c761f1e6089374fb8e": {
+  "doku": "MenAdvSaveNm.11",
+  "tr": "Önceki/Veri"
+ },
+ "426040c1e043c7511d326869615d48d0b270d15e7d16f29a9564b9fb9375c143": {
+  "doku": "MenSelchrSngl11P2.1",
+  "tr": "2P KATILIM:"
+ },
+ "b430d471494f8bbbbfc04368c0b7511aa369ab75203ce11460295147e916b92e": {
+  "doku": "AdvSeal02List.00",
+  "tr": "Çıkartma Listesi"
+ },
+ "03502638a71d886d70430eacd89ff4dde67bafd76c1f5c1d64b594559e0c0dfa": {
+  "doku": "AdvSeal02List.01",
+  "tr": "Sırala"
+ },
+ "657b4cb6a645e41043376e2e390178a4f3228b78fbe14f3c8b406193bfb6f2d1": {
+  "doku": "AdvSeal02List.02",
+  "tr": "Daralt"
+ },
+ "c6a3de4b3f34313bd276c60de37af1d7cc06111360df90f3cebb2d28df415ba6": {
+  "doku": "AdvSeal02List.03",
+  "tr": "Rastgele"
+ },
+ "e6fb79f909bffb024738385effdb5ce2f65c3e49072f186ea7180688bb31fb19": {
+  "doku": "AdvSeal06Font2",
+  "tr": "Bir daha"
+ },
+ "e4e20b7809f7d56d8682ed62f07a4f580793875b83e94463abfc37b363c14e8a": {
+  "doku": "AdvSeal06Font3",
+  "tr": "Uygula"
+ },
+ "ed330f09d96142f1fb61ae3d1cfc1c89c269754d45800b983c7dd055809b20af": {
+  "doku": "AdvSeal06Font4",
+  "tr": "Uygulama"
+ },
+ "76da352ced1d1705c822411f820777bd83534245df7f6aca51d919c876ffdec3": {
+  "doku": "AdvSealButtonInf.2",
+  "tr": "Kaldır"
+ },
+ "0ac2483d52de7ced2ebffd9aebf99369b8f69ff5140a7762473bd9d8774e5edc": {
+  "doku": "AdvSealButtonInf.3",
+  "tr": "Çıkar"
+ },
+ "a050c3216f5f7dcba6507a1382d6064ebf2ee882df7fc0d126a4847eb23578ec": {
+  "doku": "AdvSealButtonInf0",
+  "tr": "Yerleştir"
+ },
+ "b9565834897430bde6796966fac81d363a6d38978fa545c2297c15090ccdb62b": {
+  "doku": "AdvSealButtonInf1",
+  "tr": "Yerleştirme"
+ },
+ "23038461fbbad12bb20614336b095b4a79e0714caa866d6cec7591a2b5570873": {
+  "doku": "AdvSealButtonInf32",
+  "tr": "Geri"
+ },
+ "7e60cff142641a509f89973a485c4eb277cfcfdf622118bd030a03c3a95c99ce": {
+  "doku": "AdvSealButtonInf5",
+  "tr": "Taşı"
+ },
+ "b5e78dbb0540969bee14970147d70faf5d0efbef1bb0fe09016f7cb26921dd1d": {
+  "doku": "MenSelmapBack03",
+  "tr": "GERİ"
+ },
+ "c6bbfeb63c1d21c00a61c3ee5e1dbb72a2d589d030bf358666cff94a60d76021": {
+  "doku": "AdvSelchrXSeal",
+  "tr": "=|Çıkartmalar"
+ },
+ "f54720a79b6e4f219290098af83857f7748335153766609d0f3e1fe8f1cbe51a": {
+  "doku": "AdvSeal02List.04",
+  "tr": "Arka Plan"
+ },
+ "4bfa426d2a82f6c56603d060a0e4b4290692de8b76ffbcd71aaf6df7f6696ba3": {
+  "doku": "MenSealdisplaySnap02",
+  "tr": "Çek"
+ },
+ "5dfcdea2677597ed8d8df8fdd89d8fa01af0cdb14f86b1b7917d30795cbcf40c": {
+  "doku": "AdvMovie03Replay",
+  "tr": "TEKRAR OYNAT"
+ },
+ "5ffeb2ff210aa33b6cf1f4e5b89f4eae667cb344b4aef33e8200455127a41875": {
+  "doku": "AdvSelmap11Ttl01",
+  "tr": "Çıkartma"
+ },
+ "42b52c4a7ac9eb0d5aa5eacee3c375f22ed0ba0f5a3334ee2e906563eaf8b3ef": {
+  "doku": "AdvSelmap11Ttl02",
+  "tr": "Kaydet"
+ },
+ "7d0fd03814d7de82dd972f4c3f08e4719afa78e56513ab73675531858ac8e4a6": {
+  "doku": "AdvSelmap11Ttl04",
+  "tr": "Haritaya Dön"
+ },
+ "21cbb19160511d6dafde69c0260c0d0e58f959e00f22f27304c523607ebee350": {
+  "doku": "AdvSelmap12Ts",
+  "tr": "Toplam Puan"
+ },
+ "1ae01eabb9672602ef8a5d6506efad82263f1f1c34737a002767ac8fee3c9228": {
+  "doku": "AdvMovie03Skip",
+  "tr": "FİLMİ GEÇ"
+ },
+ "39368c5e2d9c435dbd4347358ce13819e8baead04d306b473d73c9bdfe6d505d": {
+  "doku": "MenCharenger00",
+  "tr": "Yeni bir rakip!"
+ },
+ "42202e022fe50016cf53fa165cbf4c426066cf8ea3543127d1142a305a1223ab": {
+  "doku": "MenCharenger01",
+  "tr": "RAKİP GELİYOR"
+ },
+ "a3172e38b6c943615b86b8a33264f78becc24101224435326d7f506226bf0031": {
+  "doku": "MenCollClear10.1",
+  "tr": "ÇIKARTMA"
+ },
+ "c1ad44a84e5e745b2600c045821acc71cffe4759e810b15cb1eb39f2385780db": {
+  "doku": "MenCollClear10.2",
+  "tr": "KUPA"
+ },
+ "2b1041b1360a5c7ddc465557234bce75b4dd24769f96fffebcd4a8db47bc4708": {
+  "doku": "MenCollClear10.6",
+  "tr": "SAHNE/PARÇASI"
+ },
+ "278e2065895a0d8610b508cd954f2f3b2a5e76d3d9b802ace56e76b9427ee2ef": {
+  "doku": "MenCont05",
+  "tr": "4 OYUN ŞEKLİ!"
+ },
+ "d3f44218fd6ee465164e9a4bd410713fbcd8fed35c7b669e04ce9902663e2012": {
+  "doku": "AdvSealButtonInf0",
+  "tr": "Yerleştir"
+ },
+ "b0279e02775ebacef17f1064afabe4978897d7828c15424d8b208064ed9f7a30": {
+  "doku": "AdvSealButtonInf2",
+  "tr": "Kaldır"
+ },
+ "77d15f95ecbe2ed6be6a6657f637df4d90e0f9e63b8cc6f09188dc2c9e386ac6": {
+  "doku": "AdvSealButtonInf5",
+  "tr": "Taşı"
+ },
+ "29d78fa4cb8ba4ef81f93d39770a1ad8a4190d7852b21fb79713217b96334a19": {
+  "doku": "MenSedit07Font01",
+  "tr": "Yakınlaş"
+ },
+ "98f2cebeaa7f956c2fb2ce12a8a68a9c1ccd7124d8fa10ca29f2dcb593ce91c2": {
+  "doku": "MenSedit07Font02",
+  "tr": "Uzaklaş"
+ },
+ "8b2f35ef857539f855e5ad56df75cc2416d163844f264cb147259267d7c59f35": {
+  "doku": "MenSedit07Font04",
+  "tr": "Zeminler"
+ },
+ "8477110cd659e0242136eba10d03f64e8aeca5ac030b33eda2239a47d4c57318": {
+  "doku": "MenSedit07Font05",
+  "tr": "Yapılar"
+ },
+ "f753027178aa4ee022a32bb6a3455922f7fab57b5b3ff615b070e57a46eced5a": {
+  "doku": "MenSedit07Font06",
+  "tr": "Özellikler"
+ },
+ "be3b7337a65142f0a139d3314cb8b82f8802af61f04f2dc36c5e52b3d27da45d": {
+  "doku": "MenSedit07Font07",
+  "tr": "Süslemeler"
+ },
+ "0aeb87974dc82afc9cbb6e15dda43fb3efd7bbaf7e5f7d682ece6b63865b5407": {
+  "doku": "MenSedit07Font08",
+  "tr": "Kalan Parçalar"
+ },
+ "bfd183a410b3ca6e828d6e94075d1a113395392b665626161206523e073af422": {
+  "doku": "MenSedit07Font13",
+  "tr": "Art Arda"
+ },
+ "6356b79c21af25698e7c83dc2731705eae807bf5acbba4961f94e0b70aa829e2": {
+  "doku": "MenCollCmSend00comm",
+  "tr": "Yorum"
+ },
+ "13e616348e86d94ef725dc9863fe097c7fc8a44a328953f9dd3a9a1751a80822": {
+  "doku": "MenCollCmSend00music",
+  "tr": "Müzik"
+ },
+ "7e5395c11dcd6693ae95d1a6f54581208e14891af4911a53173c7b55884c6f8e": {
+  "doku": "MenCollCmSend00name2",
+  "tr": "İsimler"
+ },
+ "5afda6099e15946e1415e7534842d76344d5996d7c043c192bdf38934445d6ac": {
+  "doku": "MenCollCmSend00name4",
+  "tr": "Arka Plan"
+ },
+ "1a8d7938e4d785caa74aa0097ec7ef9f3c075f7265eefe5238ea00709f497dbe": {
+  "doku": "MenCollEdit01Title",
+  "tr": "SAHNE KURUCU"
+ },
+ "54c4d3d390cad2c46d5f3e55a4e7d0dea2aa93d91e82c236381258f1cc96e86a": {
+  "doku": "MenCollSnap11Fwii",
+  "tr": "Wii Konsolu"
+ },
+ "436c904ef119e15be55715225673672b3997a291b5ec11e6f04f87037ee0fac9": {
+  "doku": "MenCollSnap12All",
+  "tr": "SD Kart"
+ },
+ "4e8693a7b3161af2f8e7754194a595bf871e382641e6ed4bdf9e502530b26b31": {
+  "doku": "MenCollSnap13Mark2",
+  "tr": "Gönder"
+ },
+ "c0e944a7f135b3c64c4e667b3892af2fa2a4d3986733f2135852bb5855c1e58e": {
+  "doku": "MenCollSnap13Mark3",
+  "tr": "Kopyala"
+ },
+ "aa5862aa0b8777928580a4e46002747c24c0b662e3cd3cf1edda866a06fcd62b": {
+  "doku": "MenCollSnap13Mark4",
+  "tr": "İçeriği Gör"
+ },
+ "c235a80def33d736a62bb5def67117e2eabe0c64596b310255533b79213e38c8": {
+  "doku": "MenCollSnap13Mark5",
+  "tr": "Sil"
+ },
+ "04f45229513eebad9da23d0e60a21aef934cb5c98648d9d5737c0f777b6e23d2": {
+  "doku": "MenCollSnap13Mark6",
+  "tr": "Taşı"
+ },
+ "f521176239c30102ead7f69d022af57113111fd3dbf9b9faaf311acbce961390": {
+  "doku": "MenCollSnap14Mark2",
+  "tr": "Gönder"
+ },
+ "d5fc8a30619f308c878b2e4a1549f5ed4f0e5ea02bf395a828d8d11241874e36": {
+  "doku": "MenCollSnapNoData",
+  "tr": "Veri Yok"
+ },
+ "4ae163d36dcd2a9ef47efc72defe4f977c2e142f5498da27b393a9991117f93b": {
+  "doku": "MenCollCmSend00name",
+  "tr": "İsim"
+ },
+ "0257ad331772cbb1350a98e0fcfb5f5f9059cf543855f45a15efa91b88b7f9c8": {
+  "doku": "GmSimpleOverGameover",
+  "tr": "OYUN BİTTİ"
+ },
+ "a250aaadb35f141879b8a6544531cfbabc85abd08e00c8550e803df7a1634204": {
+  "doku": "GmSimpleOverTtl",
+  "tr": "DEVAM?"
+ },
+ "ae56a58e24aaf7e880e65f37eb88d0fd5f02437a8733a126297780f30e856b0d": {
+  "doku": "GmSimpleOverYes",
+  "tr": "EVET"
+ },
+ "407e7d5377507d13eaeeaff4221b2267c7f11b86cfc47592c06db2ee0c1b7d94": {
+  "doku": "Howto_02_01",
+  "tr": "EKRAN DIŞI"
+ },
+ "6708cf4076f308587bdb41f979ce40b055e76b2c04f81ee3ff28e3137224c69b": {
+  "doku": "Howto_04_01",
+  "tr": "HAREKET: ! VE !!"
+ },
+ "f7152710e665e318e3cba91d52595e07cec18611caeaa84e2801850f5bf07137": {
+  "doku": "Howto_06_02",
+  "tr": "YANA"
+ },
+ "c33343108b8eefa0eb802ec9e3b0d7bbd45f3a909650df42023c272cd868eeb8": {
+  "doku": "Howto_08_02",
+  "tr": "AŞAĞI"
+ },
+ "c2f2a50f67228a431a86ab11586bf75ea6eddd8ae9bd4dccb08e8062a1de0131": {
+  "doku": "Howto_09_01",
+  "tr": "RAKİBİNİN HASARI/BİRİKİNCE..."
+ },
+ "30c5a12d9ba5a43a80f3c6bea40287849eb4d112035e539666e5cf08efffbe0c": {
+  "doku": "Howto_10_05",
+  "tr": "SMASH SALDIRISIYLA FIRLAT!"
+ },
+ "570e29154ff366867e269448aef0ea6e5db25181fe9d21fd1307816a4eb4d1e6": {
+  "doku": "Howto_11_01",
+  "tr": "HASAR GÖSTERGESİ YÜKSELDİKÇE/RAKİP O KADAR UZAĞA UÇAR."
+ },
+ "4b614de5ba877bf2df564a1d2352d84cf3c33f29ed60b04b02cd455ea7b5ded1": {
+  "doku": "Howto_12_01",
+  "tr": "SMASH SALDIRILARINI DOLDUR/VE FIRLAT!"
+ },
+ "0dd77b3ee0cf0d3b77957fb6b21f00e6710775721585adb5ae7e9b858183b357": {
+  "doku": "Howto_13_01",
+  "tr": "FIRLATILIRSAN/SAKIN PES ETME!"
+ },
+ "4753307c8188468168b1a9d628d8d3d6961492caf09b5164eced0d576f43d02c": {
+  "doku": "Howto_14_01",
+  "tr": "4 ÇEŞİT ÖZEL HAREKET VAR."
+ },
+ "c4f3bb73d16e3a8dc40c501bde53648fa87e67a38acf8a63234f3ed1ce75ea4e": {
+  "doku": "Howto_14_02",
+  "tr": "= 4 SALDIRI!"
+ },
+ "16fdb7e462917dd4634fe13d1daaed06d7154182797d28109dee84a1627ca8ba": {
+  "doku": "Howto_15_02",
+  "tr": "SAVUNMAK İÇİN!"
+ },
+ "a3d3d554577195bd31f36cbf0232bbd906fb6efbd5f96e154aa41778d2b4b3f9": {
+  "doku": "Howto_16_01",
+  "tr": "KAÇMAK İÇİN!"
+ },
+ "5cd14235b61c1db98750670720ab2e2677801635c25f796557ae3f2fd9180001": {
+  "doku": "Howto_16_03",
+  "tr": "İLERİ"
+ },
+ "d720d35b3d5d8e5d70b3401a2ce94edda85e49ef630c4cd7717321f4ef2e665b": {
+  "doku": "Howto_16_04",
+  "tr": "GERİ"
+ },
+ "6a225aac42fc5f896e289156016518bb4657efbb8794db9434dde17c5f79a6c0": {
+  "doku": "Howto_17_01",
+  "tr": "SMASH TOPUNA KIRILANA KADAR/SALDIRIRSAN..."
+ },
+ "861741d2bef9ea90f0c670d305b7ccfb253c7141ed42fec1d8748c6a7b38c042": {
+  "doku": "Howto_18_01",
+  "tr": "ŞUNA BAS:|VE/SON SMASH’İNİ KULLAN!"
+ },
+ "e63ab0d57e07fa8b2f63ca15318e2b94cbedb9353c792b87b10d86ff252ab232": {
+  "doku": "Howto_19_01",
+  "tr": "EZİCİ GÜÇ!!"
+ },
+ "2561b2be55d0cfb1f7c14b1677b2a48896b930acabc29e8450c27a96bb5bfcfc": {
+  "doku": "GmSimpleNum.11",
+  "tr": "Sahne"
+ },
+ "8d7aa5646a5cf8d0f8b9b3e5e4c6813f8d6e06c1db13b1a96fcebe4d49f7babc": {
+  "doku": "GmSimpleTarget_nm1",
+  "tr": "HEDEF KIRMA!!"
+ },
+ "0ed15c8f1a7b08dbe6769878dc7439b0b1201bc062b0498f6daec7143291442f": {
+  "doku": "GmSimpleTarget_nm2",
+  "tr": "BONUS BÖLÜMÜ"
+ },
+ "cb01c066223ef519a544afa4fde5b4ce761ba29aaf737f0581202011efdccce9": {
+  "doku": "AdvSealButtonInf7",
+  "tr": "Seç"
+ },
+ "83b4ce361070f10b1b43dbd83ae2d550f9d80ba02b4596acd21c0264ef38400a": {
+  "doku": "MenWifiFsel00",
+  "tr": "Geri"
+ },
+ "3fdd522f122532302622cb88a34b051ac08a5073bc3da290aaf2a21ee1d7e54f": {
+  "doku": "MenWifiFsel01",
+  "tr": "Oyuna Katıl"
+ },
+ "df892de5f69ec433286f7359422a3c9fefe6cef40a5c2f30c29514e7c9cc75a7": {
+  "doku": "MenWifiFsel02",
+  "tr": "Listeden sil"
+ },
+ "5443c4e593f741048a3e1e460ca2eabb5b5bc477848de75a12f27bfceef71c52": {
+  "doku": "MenWifiJointitle",
+  "tr": "Arkadaşın Oyununa Katıl"
+ },
+ "a3a423ae25e8fe7b5687c0c9297303397429ca5a1ac0c0f9904757cdbdfc8fbe": {
+  "doku": "MenWifiJointitle2",
+  "tr": "Dövüş Başlat"
+ },
+ "4f6e4e3de2affcef6c95bde737ff92c6c1d79a2f7b4175b47a4425306b57e9da": {
+  "doku": "MenWifiJointitle3",
+  "tr": "Sayı Vuruşu Yarışı Başlat"
+ },
+ "6887033fa8cd8f2027768c492169554ade4f0e5de9692217174acb59ac56c4f1": {
+  "doku": "MenWifiJointitle5",
+  "tr": "Takımlı Çoklu Dövüş Başlat"
+ },
+ "6b72890309de44c2f0be243cdec24548ec6f7771e4a27979bce69e57e411fb45": {
+  "doku": "MenWifiListIcn01Code",
+  "tr": "ARKADAŞ KODU GİR"
+ },
+ "b5af6116c31c1105e224af8f6c22cca5a72741513b45d7cf440a8d6fac5feebc": {
+  "doku": "MenWifiListPnl06",
+  "tr": "Arkadaş Ben"
+ },
+ "52afa8845eda4428c17980680fefa4c2cc155e4c468998c81ceb041a3bffc6f9": {
+  "doku": "MenWifiListPnl10",
+  "tr": "Sataşma Sözü"
+ },
+ "abb3192432e7f8a87231bf6d51c9d74c824f8ded9336a59c1aa34270074a5a89": {
+  "doku": "MenWifiListPnl11",
+  "tr": "Profil Adı"
+ },
+ "cfe2dccfa56a88d078162a48ab194e67a36ef38d8c9f4aa586d396fc4095dd53": {
+  "doku": "MenWifiListtitle",
+  "tr": "ARKADAŞ LİSTESİ PROFİLİ"
+ },
+ "2e381fc964114829ad4ccee16a969f48614c5b1d735f083de31fae87a4d0d328": {
+  "doku": "MenWifiNewroom",
+  "tr": "Oda Kur"
+ },
+ "71ea57db1101fb7acb11793f200245db933d8c4c94bb2f7717688c01ba83ad76": {
+  "doku": "MenWifiWatch15",
+  "tr": "SONRAKİ/DÖVÜŞ"
+ },
+ "e08098ca7ad266ca2f90a25d2357a1e86b5519400e083ba7c247b05abf9064c8": {
+  "doku": "MenSelchrChrNm.271",
+  "tr": "Pokémon/Eğitmeni",
+  "serif": true
+ },
+ "5ea17fb167007a6e45feca865c49c653db85dda00e880c786da56342edf5a807": {
+  "doku": "MenSelchrChrNm.501",
+  "tr": "Rastgele",
+  "serif": true
+ },
+ "6ac58c1129ba7d62bc1f1faf7fe1e35ed48c43f50b8243afa6fc8d5d75e724fc": {
+  "doku": "TrnChg04Back",
+  "tr": "İptal Düğmesini/Basılı Tut"
+ },
+ "f18df288a053b216e43c53b933c9a3336a096b52f35d1e5c201eaa5ba99f80da": {
+  "doku": "TrnChg08Next2",
+  "tr": "Sonraki Maç"
+ },
+ "4b741f67e5e5c82364152aa1727f415bdaf6868adbfe804290979f842d118ced": {
+  "doku": "MenCollReplay01Title",
+  "tr": "TEKRARLAR"
+ },
+ "f528e46dbc6fe9f8d67daf61d7eaedcea20e769fcbfb8f784e2241ec05843db3": {
+  "doku": "nowloading",
+  "tr": "YÜKLENİYOR."
+ },
+ "44f27873f6fdcee162c5da3a5e31dfba25d1d3b972b6984632af3cfb13b40b73": {
+  "doku": "MenEvent00Ttl",
+  "tr": "ETKİNLİKLER"
+ },
+ "c5fa76ef55bbb1f388af7e48ed5abd1b241db9dc8dd2d78264f88bb444add714": {
+  "doku": "MenEvent05Name",
+  "tr": "=|İSİMLER"
+ },
+ "9dc34c0408ad65d8918ae04e929d99a43f854ddf2f0b48bfa859556fb85edbab": {
+  "doku": "MenEvent07Lvsel02",
+  "tr": "KOLAY|NORMAL|ZOR"
+ },
+ "133f15cdf146bb16507ebccce209453638082027879c32edbcabf3d55da77892": {
+  "doku": "MenEvent08Hutariicon",
+  "tr": "Ortak"
+ },
+ "8574de7c83a40fc9ef974ff73abfd01da15ba4890543cac028f1ee8dd23df846": {
+  "doku": "MenEvent09P2",
+  "tr": "2P KATILIM:"
+ },
+ "d68a4c2c6f1e5777d93efcf849c971a6212ebe49846c717d6e7e3d21538e7a06": {
+  "doku": "MenMainButton05Att",
+  "tr": "Liste Dolu"
+ },
+ "77d0591d99334b3e86c872c31a10ebe49c7e453e9af6581b71f3cc7a7b2d7e1d": {
+  "doku": "MenMainTtlJ.08",
+  "tr": "KURALLAR"
+ },
+ "3327a6dbb6072785c23a41f4e55986394ee9be5aa5ee176961ebd144aef2ce0e": {
+  "doku": "MenSelchrCardHandicap",
+  "tr": "HANDİKAP"
+ },
+ "8785027ad42e19a44af1ff77759bf1da36dd1480d15b24be926727baa319ba73": {
+  "doku": "MenSelchrCardHp",
+  "tr": "DAYANIKLILIK"
+ },
+ "b7f1fb22b98a8aca7b42e51a3db750eb4e7d2dff8285cda6fb383c555562e9df": {
+  "doku": "MenSelchrWarning1",
+  "tr": "Liste Dolu"
+ },
+ "749690a0b16b09676542265a9af7b38da01b633b8c1a269c22f1061a09ed92df": {
+  "doku": "dammyn",
+  "tr": "Yeni kayıt"
+ },
+ "6f524ce6e819fd4406025333908c6d050f092771e8b33dc23932f40dae5e9199": {
+  "doku": "MenSelchrRtitle.01",
+  "tr": "KLASİK",
+  "serif": true
+ },
+ "2c7a8dfbb4fce473649de845336220cd5e155276b7c70c216ba83d4d872acc4c": {
+  "doku": "MenSelchrRtitle.02",
+  "tr": "ALL-STAR",
+  "serif": true
+ },
+ "936c2b969003c0967a76155f8336e51106c1faba549adbab1decd6474deb27f9": {
+  "doku": "MenSelchrRtitle.03",
+  "tr": "ETKİNLİKLER",
+  "serif": true
+ },
+ "22510aef8de34997accd922d041ecda25e817fc5eb0617592afbd20fc251c606": {
+  "doku": "MenSelchrRtitle.04",
+  "tr": "ANTRENMAN",
+  "serif": true
+ },
+ "2c25fb6f01a01190cf307ca84e98bc976a2868bfde4ca039b6cff9cbb7705d3a": {
+  "doku": "MenSelchrRtitle.05",
+  "tr": "Hedef Kırma!!",
+  "serif": true
+ },
+ "ec42dc4a77c361cbe8fda9da11e5bc0ef4bee47db4356e6fcebc8272f3981e92": {
+  "doku": "MenSelchrRtitle.06",
+  "tr": "Sayı Vuruşu Yarışı",
+  "serif": true
+ },
+ "b2ffe2dd067ea19714cc61324d82d8f8b4df009926790208473e11b1208eefc0": {
+  "doku": "MenSelchrRtitle.07",
+  "tr": "Çoklu Dövüş",
+  "serif": true
+ },
+ "e3862d20402d236e805316738ee7146542a0dd214e582233773a454d4c877a18": {
+  "doku": "MenSelchrRtitle.08",
+  "tr": "Patron Savaşları",
+  "serif": true
+ },
+ "b3bedc9373a70bb9210d9718fbc6387160ba8af3a0a60251d61d11afec098053": {
+  "doku": "MenSelchrSngl04.1",
+  "tr": "ÇOK KOLAY|KOLAY|NORMAL|ZOR|AŞIRI"
+ },
+ "22ebdf2528d40dea010f52a7060d00387c5c3f7a9008458dd1f961d279c659ab": {
+  "doku": "MenSelchrSngl04.2",
+  "tr": "SEVİYE 1 2 3 4 5"
+ },
+ "f8a628b16c74b72a7f7dec761ed97e68271047fd13342bd9a0b79e458931947a": {
+  "doku": "MenSelchrSngl08hs",
+  "tr": "En Yüksek Toplam Puan"
+ },
+ "dcbfd0c4f2e161ede95337a0762cece0748bd2be1106e21c5be071d3acff3794": {
+  "doku": "MenSelchrSngl1002",
+  "tr": "Sırayla",
+  "serif": true
+ },
+ "efb1748b0506b657e5b5ac13459bbbfba9b06c73166ae81b8c42d55a2f7e02a5": {
+  "doku": "MenSelchrSngl1003",
+  "tr": "Birlikte",
+  "serif": true
+ },
+ "143c9983fe4df1b7ca14f6b2fd40e8b31509035fdaf1c8db06aff4e1fcfa1139": {
+  "doku": "MenSelchrSngl10hs",
+  "tr": "En Çok Kombo",
+  "serif": true
+ },
+ "d32a21b1a815a6df86fbba7cfbcd13801fad3092e36b45ea8f028665f1fb6fa2": {
+  "doku": "MenSelchrRtitle.21",
+  "tr": "TEMEL DÖVÜŞ",
+  "serif": true
+ },
+ "8e2128e44598ea4d97ae1d1e957f08ec8df8c4fd461752b086660651956e81bf": {
+  "doku": "MenSelchrRtitle.22",
+  "tr": "TAKIM SAVAŞI",
+  "serif": true
+ },
+ "fa54240e9cee5c45c513d2ee1c638af20d2a145bd665a8e297e97e53a5a57fdc": {
+  "doku": "MenSelchrRtitle.24",
+  "tr": "TURNUVA",
+  "serif": true
+ },
+ "eb507a63c4d5f1b6dd57c10c627b142b2fdb986fad2ba45910ec37325dbd94e5": {
+  "doku": "MenSelchrWifi01Press",
+  "tr": "2P∕3P KATILIM: + DÜĞMESİ∕START’A BAS",
+  "serif": true
+ },
+ "d4d6f5431c5c8699fa40a44d28b1b80f21e6afe2c56752971695fa8b3e38804a": {
+  "doku": "MenSelmapBack07",
+  "tr": "SAHNE SEÇİMİ",
+  "serif": true
+ },
+ "ffe5a509bc970714ce621fa41248326832736f801b44222e71223fc46403ec48": {
+  "doku": "MenSelmapFrontRandam2",
+  "tr": "RASTGELE",
+  "serif": true
+ },
+ "7a789c2f78443d57664728ed840be1c6367bf6a0dd14e0574686b54fc4da6ef1": {
+  "doku": "MenSelchrRtitle.30",
+  "tr": "DÖVÜŞ",
+  "serif": true
+ },
+ "69a09ccd22adbc044caac113a0f4892c3bf6c428aec353ebd999e165f65b0aad": {
+  "doku": "MenSelchrRtitle.32",
+  "tr": "ÖZEL DÖVÜŞ",
+  "serif": true
+ },
+ "abac50e005fd60487daadaa4e527dea427da60ba004324fc458edba443fd0b48": {
+  "doku": "MenSelchrRtitle.33",
+  "tr": "KAZANAN ÇIKAR",
+  "serif": true
+ },
+ "0550347d034350fb823c1bff15cd7038d328ebaf3efec2314f1e2a4a3206576d": {
+  "doku": "MenSelchrRtitle.34",
+  "tr": "KAYBEDEN ÇIKAR",
+  "serif": true
+ },
+ "9d7f417ad7912877f2793ae4410e49f5e80f3b53237ee3d0a4c532b11cf696c8": {
+  "doku": "GmSimpleSClea02_Db",
+  "tr": "Kalan Süre"
+ },
+ "96ad60288dc3fa77b9b6411e80024b93f2bc59ca34c814b6571fb50175ffe918": {
+  "doku": "GmSimpleSClea02_Sc",
+  "tr": "PUAN"
+ },
+ "129346e638e7ef2db160adec1e76d28a182d38c9ef05553ab3ca50427e69a8d0": {
+  "doku": "GmSimpleSClea02_Tb",
+  "tr": "Hasar"
+ },
+ "e288af9535e38bca2a91d1ae0296160b14e53ec3ccb819b340b77e41272df215": {
+  "doku": "GmSimpleSClea05_Total",
+  "tr": "Toplam"
+ },
+ "18a7049ddb8763eb20019051c386e7b2bfec896ddd4f83004c496c6e9228f147": {
+  "doku": "MenCollSnap01Title",
+  "tr": "ALBÜM"
+ },
+ "3118d2689416fe869f0616607128f57e3d3ced4e030da6f07489bd56b8e9e950": {
+  "doku": "MenCollSoft01",
+  "tr": "=|TARİHÇE"
+ },
+ "7849ee7144b6aae79c6f4685548826834a1d75c8debf1e918fab17d57678ca45": {
+  "doku": "press_any_button",
+  "tr": "BİR TUŞA BAS"
+ },
+ "6e8547039fbb7eda5f68a14d1fa6e3dffb91b8bb707e9bec0753e45eba5b465d": {
+  "doku": "TrnGame00Press",
+  "tr": "OYUNU BAŞLAT"
+ },
+ "e45e3b4bf49fe23d24889e4d38271c2af3c9376e977a0a97ca49a5427797f2ec": {
+  "doku": "TrnGame01Ttl",
+  "tr": "TURNUVA"
+ },
+ "a51fd6998ab66a10904bb192ed5b83931c7ef574d05107d91fd7175d455f6cd2": {
+  "doku": "TrnGameFnt01_Start",
+  "tr": "Maça Başla"
+ },
+ "8f72f1cb7b11d444c18d9a2df3e730e562a99400cc45c618ae95e17dcb775745": {
+  "doku": "TrnGameFnt02.10",
+  "tr": "Yarı Final"
+ },
+ "b0b2b281d6faa2bace821688b664395ab281c6bdd0f68779eedb32ab7b1589b4": {
+  "doku": "TrnGameFnt02.5",
+  "tr": "Karar"
+ },
+ "4dedbfd4ece7939c3b5677170b49990f029983eea9e4031d58dedfad0ba4ea98": {
+  "doku": "TrnGameFnt02.6",
+  "tr": "Dövüş"
+ },
+ "59f0f0eb9c8f3f94b8f81c189eb513efb727bae02610d7933ff791c23866fb88": {
+  "doku": "TrnGameFnt02.7",
+  "tr": "Hak Edilmemiş Zafer"
+ },
+ "6091160f53de639f8fc21e4f0bca6cb8846d8875b4faf153f39adec54c9d161c": {
+  "doku": "TrnGameFnt02.8",
+  "tr": "Zafer"
+ },
+ "cd9359d30ad2e52a495f1de09da0b7e01ed814d6dd9deed6aef0d060a6fe9451": {
+  "doku": "TrnGameFnt02.9",
+  "tr": "Raunt"
+ },
+ "212b522b2edcd7788ad6b69d3daca1332d6168d73c64603d72c84208d856ad05": {
+  "doku": "TrnGameWrn01",
+  "tr": "Çekilmek istediğine/emin misin?"
+ },
+ "a04a84a4cd67eefb4427af837cb3d4db9563d3c110d94a4ad231fad9e44996cc": {
+  "doku": "TrnGameWrn02",
+  "tr": "EVET|HAYIR"
+ },
+ "52d43aa9762cc5d6c285a494dfb5495af273fb47cacd15663106f4779763817f": {
+  "doku": "TrnName11Start01",
+  "tr": "Başla"
+ },
+ "e4ce6cb17d675ac31b30460fe28a527713ff488e44eedf85b17a1245ba012e72": {
+  "doku": "TrnName11Start02",
+  "tr": "Henüz değil"
+ },
+ "edf8771984807dde457fe37a8efef5915872b0b604ccadd2ef0ca9eaaff91c19": {
+  "doku": "TrnPnl02Ttl02",
+  "tr": "Sıralama kuralını seç."
+ },
+ "8abbf4f22f1e9bc0e019312f0b399aabe7be4aa26104f8c031c9bbf1451cafcd": {
+  "doku": "TrnPnl02Ttl03",
+  "tr": "Turnuva kurallarını seç."
+ },
+ "15150211ff5a42ea5b39c4c3db9a9678ef65352820ab7d129345130058c1a2f0": {
+  "doku": "TrnPnl02Ttl05",
+  "tr": "Katılımcıların isimlerini gir."
+ },
+ "e5885d61b90974b1ec9f40ad23b7a8cbf292937c55be9e465cd48053bbd41d88": {
+  "doku": "TrnPnl02Ttl06",
+  "tr": "Her katılımcı için ayrıntılı veri oluştur."
+ },
+ "5bca8f9dc9913fd44641cab7e29f285cb3543dcbfc5a632190e2e8934545a130": {
+  "doku": "TrnPnl02Ttl12",
+  "tr": "Sahne seçme yöntemini belirle."
+ },
+ "259fd3d1c6795d9dcd25124a65b3a287f38bb0d7d7c6699acbbd36a6a9dfe343": {
+  "doku": "TrnPnl03NmAdd",
+  "tr": "Karar 2 4"
+ },
+ "e1db9c859cd459981e30f110d98fea33fc853e51c30f0cf4af1e6f3183181196": {
+  "doku": "TrnRule01Moji1",
+  "tr": "Oyuncular"
+ },
+ "13edf2e6e28ad56b0c24c2f19a971db8d15ad87fbf95fe4e4a324964e0078c39": {
+  "doku": "TrnRule01Moji2",
+  "tr": "Seyirciler"
+ },
+ "a09f9617fc760f73cfcdc8125100fd221e648f55acb16c8b634c5042b2b1c163": {
+  "doku": "TrnRule02Moji1",
+  "tr": "oyuncular/yer değişsin"
+ },
+ "b31dbd6900850f0bd888e98e3d003d08b8847e7a81743b6b9582bf4f9da302e1": {
+  "doku": "MenMainName01",
+  "tr": "İsmi Wii Remote’tan al."
+ },
+ "716f326924fc9b28b4dc0cf6c44cb5a2a6b2309994a717a87556b2c48dfdb493": {
+  "doku": "MenCollDisplyListtitle",
+  "tr": "Arka Plan"
+ },
+ "5c8b0e403226159bc3f4b1a29b08f8854cbb45fc63d6e7b79ee706bd56390143": {
+  "doku": "MenFigureList03",
+  "tr": "Tür"
+ },
+ "5cb9375bffdf50c2a77cbe38c615044537bf0dca45fe7b4ee16dc47dd183198d": {
+  "doku": "MenFigureList04",
+  "tr": "Seri"
+ },
+ "12982ca4e68ffc2ea439cbd1894ad3e87b49fee22b0666d5cdd0c1712ad8ce3f": {
+  "doku": "MenFigureList11",
+  "tr": "Yakınlaş|uzaklaş|Kaydır Döndür Yardım: AÇIK∕KAPALI Geri Işığı Değiştir"
+ },
+ "a0eb2be2b9d8ada5fabf46daf65642c653be0ea76d711ceee3304ecb6ec258ad": {
+  "doku": "MenCollDisplyInfoFont",
+  "tr": "Diorama Modu"
+ },
+ "714bc6cbe55082c5d2e9cb5382688c72787f5c87261e8603a566c62a15496348": {
+  "doku": "MenTrial02Ttl",
+  "tr": "BAŞYAPITLAR"
+ }
+}

@@ -1,0 +1,1 @@
+3 özgün BRFNT için 18 gerçek native glif hücresi, I4 PNG ve kaynak/bağış metrikleri, kaldırılmış eski eşleme kanıtı. S2EP41_FONT_MODE=generated eski üretim; font_work.py --capture doğrulanmış kaynakları yeniden çıkarır. Büyük BF kaynakları arşivlenmedi.

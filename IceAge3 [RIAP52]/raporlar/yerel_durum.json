@@ -1,0 +1,42 @@
+{
+  "status": {
+    "translated": 1300,
+    "reviewed_original": 75
+  },
+  "physical_changed": 2714,
+  "glyphs": 24,
+  "bytes": 3659968,
+  "csv_sha": {
+    "metin.csv": "8551a8de58a6996319bf15db03cb14651695ff2b0fa64c72d8dc938ed7c6f329"
+  },
+  "patch_sha": {
+    "Filelist.000.font": "3c812fe3f59256c4a56820e2018d17b0fede09c1ede56f57f1e46f57ddf32d90",
+    "Filelist.000.strap": "6266f144f39f6458efd64bf75338326ccbe9a6e1d6f4af48129d9da7b66dd6a9",
+    "Filelist.000.text": "f5e1a24d6928708bd09d50f7a728a9eb7922a6b2da3b33f47321dee248aa380d",
+    "Filelist.bin": "4cea277d7d98c272948d7b78c36a7ea07598eafad123d2bb0b14ead6ecd0e857",
+    "HomeButton2/home.csv": "13378e07c5f7f0534156bb018db665c4aa73dbece5b46c0c91e29a6dddcd98ae",
+    "HomeButton2/homeBtn_ENG.arc": "49b5b13c9d2b515124466720175bc7272162ec9fadc202b5c79856aeb132f0c7",
+    "HomeButton2/home_nosave.csv": "429379b390634659a5a571d406e263a6e0b93493d7e5a8dee16a350632d896d4"
+  },
+  "home": {
+    "prompts": 8,
+    "labels": 14,
+    "paths": [
+      "HomeButton2/home.csv",
+      "HomeButton2/homeBtn_ENG.arc",
+      "HomeButton2/home_nosave.csv"
+    ]
+  },
+  "strap": {
+    "screens": 2,
+    "tiles": 4,
+    "csv_sha": "723d0f433d399abe2d90e2ebfe8ec57382776dfff280ded595286c2b413d98ce",
+    "blocks_by_mip": {
+      "0": 4753,
+      "1": 2115,
+      "2": 553,
+      "3": 113,
+      "4": 25
+    }
+  }
+}

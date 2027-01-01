@@ -1,0 +1,1 @@
+13 gerçek HOME RFNT native I4 hücresi, 14 I4 etiket ve iki CMPR pre-encode RGB yazı ROI. Kaynak/metric/descriptor SHA planı; eski Arial üretim referansı. RPGE5D_SYSTEM_MODE=generated önceki render; system_work.py --capture doğrulanmış çıktıdan yeni ölçüler alır.

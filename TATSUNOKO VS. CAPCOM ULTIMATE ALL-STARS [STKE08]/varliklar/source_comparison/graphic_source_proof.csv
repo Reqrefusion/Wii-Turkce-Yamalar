@@ -1,0 +1,341 @@
+canonical_row,locale,group,native_path,fpk,member,source_sha256,text
+0,en-graphic-label,battle,/arc/timg/2_ready.tpl,fpack/game/0000.fpk,7,5468d67d1c7110721daf951ee846fe48ad5eafb57ff2e9b21a14e0242f335167,READY
+0,en-graphic-label,battle,/arc/timg/2_ready.tpl,fpack/menu/007/0000.fpk,14,5468d67d1c7110721daf951ee846fe48ad5eafb57ff2e9b21a14e0242f335167,READY
+0,en-graphic-label,battle,/arc/timg/2_ready.tpl,fpack/menu/015/0000.fpk,14,5468d67d1c7110721daf951ee846fe48ad5eafb57ff2e9b21a14e0242f335167,READY
+0,en-graphic-label,battle,/arc/timg/2_ready.tpl,fpack/menu/020/0000.fpk,14,5468d67d1c7110721daf951ee846fe48ad5eafb57ff2e9b21a14e0242f335167,READY
+1,en-graphic-label,battle,/arc/timg/3_fight.tpl,fpack/game/0000.fpk,7,8692a7c96305db0f6aed09a1de0187e0f4ea7c30c7b948a82bcd6a241ac42b65,FIGHT
+1,en-graphic-label,battle,/arc/timg/3_fight.tpl,fpack/menu/007/0000.fpk,14,8692a7c96305db0f6aed09a1de0187e0f4ea7c30c7b948a82bcd6a241ac42b65,FIGHT
+1,en-graphic-label,battle,/arc/timg/3_fight.tpl,fpack/menu/015/0000.fpk,14,8692a7c96305db0f6aed09a1de0187e0f4ea7c30c7b948a82bcd6a241ac42b65,FIGHT
+1,en-graphic-label,battle,/arc/timg/3_fight.tpl,fpack/menu/020/0000.fpk,14,8692a7c96305db0f6aed09a1de0187e0f4ea7c30c7b948a82bcd6a241ac42b65,FIGHT
+2,en-graphic-label,battle,/arc/timg/4_draw.tpl,fpack/game/0000.fpk,7,fd3b4211070255498ff9870ae69c3f60a0fe072da0ff5d1ea2813121c033258e,DRAW
+2,en-graphic-label,battle,/arc/timg/4_draw.tpl,fpack/menu/007/0000.fpk,14,fd3b4211070255498ff9870ae69c3f60a0fe072da0ff5d1ea2813121c033258e,DRAW
+2,en-graphic-label,battle,/arc/timg/4_draw.tpl,fpack/menu/015/0000.fpk,14,fd3b4211070255498ff9870ae69c3f60a0fe072da0ff5d1ea2813121c033258e,DRAW
+2,en-graphic-label,battle,/arc/timg/4_draw.tpl,fpack/menu/020/0000.fpk,14,fd3b4211070255498ff9870ae69c3f60a0fe072da0ff5d1ea2813121c033258e,DRAW
+3,en-graphic-label,battle,/arc/timg/4_ko.tpl,fpack/game/0000.fpk,7,dff47d25fc6d433bd9191b97d8e6dfbc2b54bea56f8b4df64be881603d6a2ef4,K.O.
+3,en-graphic-label,battle,/arc/timg/4_ko.tpl,fpack/menu/007/0000.fpk,14,dff47d25fc6d433bd9191b97d8e6dfbc2b54bea56f8b4df64be881603d6a2ef4,K.O.
+3,en-graphic-label,battle,/arc/timg/4_ko.tpl,fpack/menu/015/0000.fpk,14,dff47d25fc6d433bd9191b97d8e6dfbc2b54bea56f8b4df64be881603d6a2ef4,K.O.
+3,en-graphic-label,battle,/arc/timg/4_ko.tpl,fpack/menu/020/0000.fpk,14,dff47d25fc6d433bd9191b97d8e6dfbc2b54bea56f8b4df64be881603d6a2ef4,K.O.
+4,en-graphic-label,battle,/arc/timg/4_perfect.tpl,fpack/game/0000.fpk,7,d9e82d1dc5823a98e84a05fdcee92afb320b5ecd6d1491f9d08f38f44610de2b,PERFECT
+4,en-graphic-label,battle,/arc/timg/4_perfect.tpl,fpack/menu/007/0000.fpk,14,d9e82d1dc5823a98e84a05fdcee92afb320b5ecd6d1491f9d08f38f44610de2b,PERFECT
+4,en-graphic-label,battle,/arc/timg/4_perfect.tpl,fpack/menu/015/0000.fpk,14,d9e82d1dc5823a98e84a05fdcee92afb320b5ecd6d1491f9d08f38f44610de2b,PERFECT
+4,en-graphic-label,battle,/arc/timg/4_perfect.tpl,fpack/menu/020/0000.fpk,14,d9e82d1dc5823a98e84a05fdcee92afb320b5ecd6d1491f9d08f38f44610de2b,PERFECT
+5,en-graphic-label,battle,/arc/timg/4_time_up.tpl,fpack/game/0000.fpk,7,60a9b48ecb86190a4b4c208554bdb9726ae216bb289f6741a08d8b03069b5cca,TIME OVER
+5,en-graphic-label,battle,/arc/timg/4_time_up.tpl,fpack/menu/007/0000.fpk,14,60a9b48ecb86190a4b4c208554bdb9726ae216bb289f6741a08d8b03069b5cca,TIME OVER
+5,en-graphic-label,battle,/arc/timg/4_time_up.tpl,fpack/menu/015/0000.fpk,14,60a9b48ecb86190a4b4c208554bdb9726ae216bb289f6741a08d8b03069b5cca,TIME OVER
+5,en-graphic-label,battle,/arc/timg/4_time_up.tpl,fpack/menu/020/0000.fpk,14,60a9b48ecb86190a4b4c208554bdb9726ae216bb289f6741a08d8b03069b5cca,TIME OVER
+6,en-graphic-label,battle,/arc/timg/5_1pwin.tpl,fpack/game/0000.fpk,7,5c1547e5b87b891eaf5d03c4c4f618f47264a377a9bbadaeb205cee243a7a725,1P WIN
+6,en-graphic-label,battle,/arc/timg/5_1pwin.tpl,fpack/menu/007/0000.fpk,14,5c1547e5b87b891eaf5d03c4c4f618f47264a377a9bbadaeb205cee243a7a725,1P WIN
+6,en-graphic-label,battle,/arc/timg/5_1pwin.tpl,fpack/menu/015/0000.fpk,14,5c1547e5b87b891eaf5d03c4c4f618f47264a377a9bbadaeb205cee243a7a725,1P WIN
+6,en-graphic-label,battle,/arc/timg/5_1pwin.tpl,fpack/menu/020/0000.fpk,14,5c1547e5b87b891eaf5d03c4c4f618f47264a377a9bbadaeb205cee243a7a725,1P WIN
+7,en-graphic-label,battle,/arc/timg/5_2pwin.tpl,fpack/game/0000.fpk,7,95a66e87172e9efc0fd4545175943287e6cbdd890120ba7fd75a40855b75b7a0,2P WIN
+7,en-graphic-label,battle,/arc/timg/5_2pwin.tpl,fpack/menu/007/0000.fpk,14,95a66e87172e9efc0fd4545175943287e6cbdd890120ba7fd75a40855b75b7a0,2P WIN
+7,en-graphic-label,battle,/arc/timg/5_2pwin.tpl,fpack/menu/015/0000.fpk,14,95a66e87172e9efc0fd4545175943287e6cbdd890120ba7fd75a40855b75b7a0,2P WIN
+7,en-graphic-label,battle,/arc/timg/5_2pwin.tpl,fpack/menu/020/0000.fpk,14,95a66e87172e9efc0fd4545175943287e6cbdd890120ba7fd75a40855b75b7a0,2P WIN
+8,en-graphic-label,battle,/arc/timg/5_youlose.tpl,fpack/game/0000.fpk,7,9f60fe733883842547ed5b0c4fdce82b05401a569c1d50c8e8e04d732deac99a,YOU LOSE
+8,en-graphic-label,battle,/arc/timg/5_youlose.tpl,fpack/menu/007/0000.fpk,14,9f60fe733883842547ed5b0c4fdce82b05401a569c1d50c8e8e04d732deac99a,YOU LOSE
+8,en-graphic-label,battle,/arc/timg/5_youlose.tpl,fpack/menu/015/0000.fpk,14,9f60fe733883842547ed5b0c4fdce82b05401a569c1d50c8e8e04d732deac99a,YOU LOSE
+8,en-graphic-label,battle,/arc/timg/5_youlose.tpl,fpack/menu/020/0000.fpk,14,9f60fe733883842547ed5b0c4fdce82b05401a569c1d50c8e8e04d732deac99a,YOU LOSE
+9,en-graphic-label,battle,/arc/timg/5_youwin.tpl,fpack/game/0000.fpk,7,0c5c3bbc68e345aafa3e1cb584feaf7937af9155b8c1378f2022aa4fa289dc24,YOU WIN
+9,en-graphic-label,battle,/arc/timg/5_youwin.tpl,fpack/menu/007/0000.fpk,14,0c5c3bbc68e345aafa3e1cb584feaf7937af9155b8c1378f2022aa4fa289dc24,YOU WIN
+9,en-graphic-label,battle,/arc/timg/5_youwin.tpl,fpack/menu/015/0000.fpk,14,0c5c3bbc68e345aafa3e1cb584feaf7937af9155b8c1378f2022aa4fa289dc24,YOU WIN
+9,en-graphic-label,battle,/arc/timg/5_youwin.tpl,fpack/menu/020/0000.fpk,14,0c5c3bbc68e345aafa3e1cb584feaf7937af9155b8c1378f2022aa4fa289dc24,YOU WIN
+10,en-graphic-label,battle,/arc/timg/double_ko.tpl,fpack/game/0000.fpk,7,7a74f47192d04f7ab53d596e16b84c2356d466e409ff68bb38e39877e25dd022,DOUBLE K.O.
+10,en-graphic-label,battle,/arc/timg/double_ko.tpl,fpack/menu/007/0000.fpk,14,7a74f47192d04f7ab53d596e16b84c2356d466e409ff68bb38e39877e25dd022,DOUBLE K.O.
+10,en-graphic-label,battle,/arc/timg/double_ko.tpl,fpack/menu/015/0000.fpk,14,7a74f47192d04f7ab53d596e16b84c2356d466e409ff68bb38e39877e25dd022,DOUBLE K.O.
+10,en-graphic-label,battle,/arc/timg/double_ko.tpl,fpack/menu/020/0000.fpk,14,7a74f47192d04f7ab53d596e16b84c2356d466e409ff68bb38e39877e25dd022,DOUBLE K.O.
+11,en-graphic-label,battle,/arc/timg/herecomest.tpl,fpack/game/0000.fpk,7,785d01fbc65ec29de643fb8441d522c839d9d2a54ee4b26566db392d5748543c,HERE COMES
+11,en-graphic-label,battle,/arc/timg/herecomest.tpl,fpack/menu/007/0000.fpk,14,785d01fbc65ec29de643fb8441d522c839d9d2a54ee4b26566db392d5748543c,HERE COMES
+11,en-graphic-label,battle,/arc/timg/herecomest.tpl,fpack/menu/015/0000.fpk,14,785d01fbc65ec29de643fb8441d522c839d9d2a54ee4b26566db392d5748543c,HERE COMES
+11,en-graphic-label,battle,/arc/timg/herecomest.tpl,fpack/menu/020/0000.fpk,14,785d01fbc65ec29de643fb8441d522c839d9d2a54ee4b26566db392d5748543c,HERE COMES
+12,en-graphic-label,battle,/arc/timg/newhero.tpl,fpack/game/0000.fpk,7,db77d67cf7a705412483f0ea9c85fb6e81c6d3db36bef47c63eb20edd3e947e4,A NEW HERO
+12,en-graphic-label,battle,/arc/timg/newhero.tpl,fpack/menu/007/0000.fpk,14,db77d67cf7a705412483f0ea9c85fb6e81c6d3db36bef47c63eb20edd3e947e4,A NEW HERO
+12,en-graphic-label,battle,/arc/timg/newhero.tpl,fpack/menu/015/0000.fpk,14,db77d67cf7a705412483f0ea9c85fb6e81c6d3db36bef47c63eb20edd3e947e4,A NEW HERO
+12,en-graphic-label,battle,/arc/timg/newhero.tpl,fpack/menu/020/0000.fpk,14,db77d67cf7a705412483f0ea9c85fb6e81c6d3db36bef47c63eb20edd3e947e4,A NEW HERO
+13,en-graphic-label,battle,/arc/timg/warning.tpl,fpack/game/0000.fpk,7,cca573ab83dd140233fac1bf456a457bc43189cfecbbabee76fcea18569455c8,WARNING!
+13,en-graphic-label,battle,/arc/timg/warning.tpl,fpack/menu/007/0000.fpk,14,cca573ab83dd140233fac1bf456a457bc43189cfecbbabee76fcea18569455c8,WARNING!
+13,en-graphic-label,battle,/arc/timg/warning.tpl,fpack/menu/015/0000.fpk,14,cca573ab83dd140233fac1bf456a457bc43189cfecbbabee76fcea18569455c8,WARNING!
+13,en-graphic-label,battle,/arc/timg/warning.tpl,fpack/menu/020/0000.fpk,14,cca573ab83dd140233fac1bf456a457bc43189cfecbbabee76fcea18569455c8,WARNING!
+14,en-graphic-label,play,/arc/timg/play_data00.tpl,fpack/menu/005/0000.fpk,1,4d4e1799c7095a437b2843e2220c1373e3e8fb89c7c0b339cb2e0f44d58b7834,PLAY TIME
+14,en-graphic-label,play,/arc/timg/play_data00.tpl,fpack/menu/005/0000.fpk,2,4d4e1799c7095a437b2843e2220c1373e3e8fb89c7c0b339cb2e0f44d58b7834,PLAY TIME
+15,en-graphic-label,play,/arc/timg/play_data01.tpl,fpack/menu/005/0000.fpk,1,820b603705ca78d02e06235ab39e92eab9a5abd8ba5ce37043958b3cb196275b,COMPLETE RATE
+15,en-graphic-label,play,/arc/timg/play_data01.tpl,fpack/menu/005/0000.fpk,2,820b603705ca78d02e06235ab39e92eab9a5abd8ba5ce37043958b3cb196275b,COMPLETE RATE
+16,en-graphic-label,play,/arc/timg/play_data02.tpl,fpack/menu/005/0000.fpk,1,a512440173bc93ad1837cb1dd17125454e5c4df25e41a495b54ad3bbe427870c,NUMB OF CLEARS
+16,en-graphic-label,play,/arc/timg/play_data02.tpl,fpack/menu/005/0000.fpk,2,a512440173bc93ad1837cb1dd17125454e5c4df25e41a495b54ad3bbe427870c,NUMB OF CLEARS
+17,en-graphic-label,play,/arc/timg/play_data03.tpl,fpack/menu/005/0000.fpk,1,c208ec54b925118d0fc43fbae017d654b7dedd66ce897ff8427e8197fddda7a6,CURRENT ZENNY
+17,en-graphic-label,play,/arc/timg/play_data03.tpl,fpack/menu/005/0000.fpk,2,c208ec54b925118d0fc43fbae017d654b7dedd66ce897ff8427e8197fddda7a6,CURRENT ZENNY
+18,en-graphic-label,play,/arc/timg/play_data04.tpl,fpack/menu/005/0000.fpk,1,4ad786b780941ffadc0959c11da80481ff811b9634bff23121b49a9342833654,TOTAL ZENNY EARNED
+18,en-graphic-label,play,/arc/timg/play_data04.tpl,fpack/menu/005/0000.fpk,2,4ad786b780941ffadc0959c11da80481ff811b9634bff23121b49a9342833654,TOTAL ZENNY EARNED
+19,en-graphic-label,play,/arc/timg/play_kai.tpl,fpack/menu/005/0000.fpk,1,f5c7bfe4fbfdcbd3e3c245ae9ce44af3a7d14ac3e3c469cd5a129847d9b8310e,Round
+19,en-graphic-label,play,/arc/timg/play_kai.tpl,fpack/menu/005/0000.fpk,2,f5c7bfe4fbfdcbd3e3c245ae9ce44af3a7d14ac3e3c469cd5a129847d9b8310e,Round
+20,en-graphic-label,play,/arc/timg/play_man.tpl,fpack/menu/005/0000.fpk,1,9a620f53e965e05840bfb518889c857d61009e5196d5cf7b0f85304e9a844c6c,TH
+20,en-graphic-label,play,/arc/timg/play_man.tpl,fpack/menu/005/0000.fpk,2,9a620f53e965e05840bfb518889c857d61009e5196d5cf7b0f85304e9a844c6c,TH
+21,en-graphic-label,play,/arc/timg/play_title1.tpl,fpack/menu/005/0000.fpk,1,00bf90ca1e8eb06d4e122445a557b79a109556d186dfaf7d85039619ae35859e,SCORE RANKINGS
+21,en-graphic-label,play,/arc/timg/play_title1.tpl,fpack/menu/005/0000.fpk,2,00bf90ca1e8eb06d4e122445a557b79a109556d186dfaf7d85039619ae35859e,SCORE RANKINGS
+22,en-graphic-label,play,/arc/timg/play_title2.tpl,fpack/menu/005/0000.fpk,1,23689042f1a245bdf6bd38cb1b69969c3ba9984e128072347d1e7fabf674a135,WINNER RANKINGS
+22,en-graphic-label,play,/arc/timg/play_title2.tpl,fpack/menu/005/0000.fpk,2,23689042f1a245bdf6bd38cb1b69969c3ba9984e128072347d1e7fabf674a135,WINNER RANKINGS
+23,en-graphic-label,play,/arc/timg/play_title3.tpl,fpack/menu/005/0000.fpk,1,0c94ad272562b1036c0c06a5a386a5c0c662b06a6209d6cd152889f342ffc63b,TIME ATTACK RANKINGS
+23,en-graphic-label,play,/arc/timg/play_title3.tpl,fpack/menu/005/0000.fpk,2,0c94ad272562b1036c0c06a5a386a5c0c662b06a6209d6cd152889f342ffc63b,TIME ATTACK RANKINGS
+24,en-graphic-label,play,/arc/timg/play_title4.tpl,fpack/menu/005/0000.fpk,1,84ef9e5e680546c03e32b8e1bac16ea1ca623ec9b2e8123b5e6f758aee889d6c,SURVIVAL RANKINGS
+24,en-graphic-label,play,/arc/timg/play_title4.tpl,fpack/menu/005/0000.fpk,2,84ef9e5e680546c03e32b8e1bac16ea1ca623ec9b2e8123b5e6f758aee889d6c,SURVIVAL RANKINGS
+25,en-graphic-label,play,/arc/timg/play_title5.tpl,fpack/menu/005/0000.fpk,1,63bd0af1365277b85e975cd2fe2326616f180f02116d8250db58a1c3038abc71,CHARACTER RANKINGS
+25,en-graphic-label,play,/arc/timg/play_title5.tpl,fpack/menu/005/0000.fpk,2,63bd0af1365277b85e975cd2fe2326616f180f02116d8250db58a1c3038abc71,CHARACTER RANKINGS
+26,en-graphic-label,play,/arc/timg/play_title6.tpl,fpack/menu/005/0000.fpk,1,1fca45ea471fe6167647e1268bece990ae8f2d2258ff2b4206abfd79a6b4bb85,PLAY DATA
+26,en-graphic-label,play,/arc/timg/play_title6.tpl,fpack/menu/005/0000.fpk,2,1fca45ea471fe6167647e1268bece990ae8f2d2258ff2b4206abfd79a6b4bb85,PLAY DATA
+27,en-graphic-label,play,/arc/timg/play_zeni.tpl,fpack/menu/005/0000.fpk,1,c4aaf6c90a249843180e31a1ce976b042e6eb1ce0df30c585a7cd7cb7a791ef0,Zenny
+27,en-graphic-label,play,/arc/timg/play_zeni.tpl,fpack/menu/005/0000.fpk,2,c4aaf6c90a249843180e31a1ce976b042e6eb1ce0df30c585a7cd7cb7a791ef0,Zenny
+28,en-graphic-label,stage,/arc/timg/kettei.tpl,fpack/menu/007/0000.fpk,13,227d750b1a542f9ce559cceb0c13409cfb1583ab075bd0e1793cfedc61dea5b1,OK
+28,en-graphic-label,stage,/arc/timg/kettei.tpl,fpack/menu/015/0000.fpk,13,227d750b1a542f9ce559cceb0c13409cfb1583ab075bd0e1793cfedc61dea5b1,OK
+28,en-graphic-label,stage,/arc/timg/kettei.tpl,fpack/menu/020/0000.fpk,13,227d750b1a542f9ce559cceb0c13409cfb1583ab075bd0e1793cfedc61dea5b1,OK
+29,en-graphic-label,stage,/arc/timg/modoru.tpl,fpack/menu/007/0000.fpk,13,cf76d0878922798fc1599066b2ae3229d5cba82ff2fd6347d3cb92b7cc6de7af,Back
+29,en-graphic-label,stage,/arc/timg/modoru.tpl,fpack/menu/015/0000.fpk,13,cf76d0878922798fc1599066b2ae3229d5cba82ff2fd6347d3cb92b7cc6de7af,Back
+29,en-graphic-label,stage,/arc/timg/modoru.tpl,fpack/menu/020/0000.fpk,13,cf76d0878922798fc1599066b2ae3229d5cba82ff2fd6347d3cb92b7cc6de7af,Back
+30,en-graphic-label,stage,/arc/timg/sentaku.tpl,fpack/menu/007/0000.fpk,13,6c3e04bbd40087fa1becf1c4bf1179b96aa7472a05d31d63af0616060d2da5db,Select
+30,en-graphic-label,stage,/arc/timg/sentaku.tpl,fpack/menu/015/0000.fpk,13,6c3e04bbd40087fa1becf1c4bf1179b96aa7472a05d31d63af0616060d2da5db,Select
+30,en-graphic-label,stage,/arc/timg/sentaku.tpl,fpack/menu/020/0000.fpk,13,6c3e04bbd40087fa1becf1c4bf1179b96aa7472a05d31d63af0616060d2da5db,Select
+31,en-graphic-label,gallery,/arc/timg/3dmodel.tpl,fpack/menu/013/0000.fpk,1,aa9fd7ff696c6efda1602a8af02edf5cd75f6b826f241e8f2ed515d6d9400e7a,VIEW 3D MODEL
+31,en-graphic-label,gallery,/arc/timg/3dmodel.tpl,fpack/menu/013/0000.fpk,2,aa9fd7ff696c6efda1602a8af02edf5cd75f6b826f241e8f2ed515d6d9400e7a,VIEW 3D MODEL
+32,en-graphic-label,gallery,/arc/timg/chracter.tpl,fpack/menu/013/0000.fpk,1,d28a958abb9aa3a9da699b789bec2dd70d1379920c7370134963313ade3eff69,CHARACTERS
+32,en-graphic-label,gallery,/arc/timg/chracter.tpl,fpack/menu/013/0000.fpk,2,d28a958abb9aa3a9da699b789bec2dd70d1379920c7370134963313ade3eff69,CHARACTERS
+33,en-graphic-label,gallery,/arc/timg/gallery.tpl,fpack/menu/013/0000.fpk,1,02e08317e6b8b0e6de7676ea681e713cf478a49e8ed2c628ceb7399417506ecf,GALLERY
+33,en-graphic-label,gallery,/arc/timg/gallery.tpl,fpack/menu/013/0000.fpk,2,02e08317e6b8b0e6de7676ea681e713cf478a49e8ed2c628ceb7399417506ecf,GALLERY
+34,en-graphic-label,gallery,/arc/timg/illust.tpl,fpack/menu/013/0000.fpk,1,c5234d140e4b15168492027d60953bd81483e263171d5313d0038a1e11bca4e7,ILLUSTRATIONS
+34,en-graphic-label,gallery,/arc/timg/illust.tpl,fpack/menu/013/0000.fpk,2,d06753d97448d0afe31bd60fc0a44f5284677203da7c44aa9f527f87e754ca73,ILLUSTRATIONS
+35,en-graphic-label,gallery,/arc/timg/kettei.tpl,fpack/menu/013/0000.fpk,1,227d750b1a542f9ce559cceb0c13409cfb1583ab075bd0e1793cfedc61dea5b1,OK
+35,en-graphic-label,gallery,/arc/timg/kettei.tpl,fpack/menu/013/0000.fpk,2,227d750b1a542f9ce559cceb0c13409cfb1583ab075bd0e1793cfedc61dea5b1,OK
+36,en-graphic-label,gallery,/arc/timg/modoru.tpl,fpack/menu/013/0000.fpk,1,cf76d0878922798fc1599066b2ae3229d5cba82ff2fd6347d3cb92b7cc6de7af,Back
+36,en-graphic-label,gallery,/arc/timg/modoru.tpl,fpack/menu/013/0000.fpk,2,cf76d0878922798fc1599066b2ae3229d5cba82ff2fd6347d3cb92b7cc6de7af,Back
+37,en-graphic-label,gallery,/arc/timg/movie.tpl,fpack/menu/013/0000.fpk,1,f9b82c2ea179c7d2770401344b4eaba0073e9df05bbd8fd01f8df452eb5efb49,MOVIES
+37,en-graphic-label,gallery,/arc/timg/movie.tpl,fpack/menu/013/0000.fpk,2,f9b82c2ea179c7d2770401344b4eaba0073e9df05bbd8fd01f8df452eb5efb49,MOVIES
+38,en-graphic-label,gallery,/arc/timg/movie01.tpl,fpack/menu/013/0000.fpk,1,6295a92580e24e6d9a9777b332a84c4516dc4d6f9998c87ed42301b32c429320,MOVIES
+38,en-graphic-label,gallery,/arc/timg/movie01.tpl,fpack/menu/013/0000.fpk,2,6295a92580e24e6d9a9777b332a84c4516dc4d6f9998c87ed42301b32c429320,MOVIES
+39,en-graphic-label,gallery,/arc/timg/specialillust.tpl,fpack/menu/013/0000.fpk,1,41dbb5269cef201243f22fb8ccf9bfda8117e6ca4b49ea04c89e637b83f5a406,SPECIAL ILLUSTRATIONS
+39,en-graphic-label,gallery,/arc/timg/specialillust.tpl,fpack/menu/013/0000.fpk,2,41dbb5269cef201243f22fb8ccf9bfda8117e6ca4b49ea04c89e637b83f5a406,SPECIAL ILLUSTRATIONS
+40,en-graphic-label,gallery,/arc/timg/stage.tpl,fpack/menu/013/0000.fpk,1,25a67947c56fc2a39c36ca36ff062200eade7d7a6bb8d4a186a64bb28071bc84,STAGES
+40,en-graphic-label,gallery,/arc/timg/stage.tpl,fpack/menu/013/0000.fpk,2,25a67947c56fc2a39c36ca36ff062200eade7d7a6bb8d4a186a64bb28071bc84,STAGES
+41,en-graphic-label,gallery,/arc/timg/stage01.tpl,fpack/menu/013/0000.fpk,1,5518535962b66a5b06c81f018d20c42f9400be8d4419942a9a39de58dd0e1c6a,STAGES
+41,en-graphic-label,gallery,/arc/timg/stage01.tpl,fpack/menu/013/0000.fpk,2,5518535962b66a5b06c81f018d20c42f9400be8d4419942a9a39de58dd0e1c6a,STAGES
+42,en-graphic-label,main,/arc/timg/gallery.tpl,fpack/menu/021/0000.fpk,15,02e08317e6b8b0e6de7676ea681e713cf478a49e8ed2c628ceb7399417506ecf,GALLERY
+42,en-graphic-label,main,/arc/timg/gallery.tpl,fpack/menu/021/0000.fpk,16,02e08317e6b8b0e6de7676ea681e713cf478a49e8ed2c628ceb7399417506ecf,GALLERY
+43,en-graphic-label,main,/arc/timg/title.tpl,fpack/menu/021/0000.fpk,15,6f0b12eec3a531fdf519e1dda258095d156e1e5468050c456cb98a565756030f,MAIN MENU
+43,en-graphic-label,main,/arc/timg/title.tpl,fpack/menu/021/0000.fpk,16,6f0b12eec3a531fdf519e1dda258095d156e1e5468050c456cb98a565756030f,MAIN MENU
+44,en-graphic-label,stage,/arc/timg/stg01_hok.tpl,fpack/menu/007/0000.fpk,13,dd6b30e482e144a4255f21cdfd540dc126af35ead95001857d5b683a6b1d5937,Wasteland
+44,en-graphic-label,stage,/arc/timg/stg01_hok.tpl,fpack/menu/015/0000.fpk,13,dd6b30e482e144a4255f21cdfd540dc126af35ead95001857d5b683a6b1d5937,Wasteland
+44,en-graphic-label,stage,/arc/timg/stg01_hok.tpl,fpack/menu/020/0000.fpk,13,dd6b30e482e144a4255f21cdfd540dc126af35ead95001857d5b683a6b1d5937,Wasteland
+45,en-graphic-label,gallery,/arc/timg/stgname01.tpl,fpack/menu/013/0000.fpk,1,dd6b30e482e144a4255f21cdfd540dc126af35ead95001857d5b683a6b1d5937,Wasteland
+45,en-graphic-label,gallery,/arc/timg/stgname01.tpl,fpack/menu/013/0000.fpk,2,dd6b30e482e144a4255f21cdfd540dc126af35ead95001857d5b683a6b1d5937,Wasteland
+46,en-graphic-label,stage,/arc/timg/stg02_yat.tpl,fpack/menu/007/0000.fpk,13,a862a8dda27a5d84eda8fcf5b4bf3d0cb8b2fc5cec32923454b45b26d91392b9,Yatterman's Workshop
+46,en-graphic-label,stage,/arc/timg/stg02_yat.tpl,fpack/menu/015/0000.fpk,13,a862a8dda27a5d84eda8fcf5b4bf3d0cb8b2fc5cec32923454b45b26d91392b9,Yatterman's Workshop
+46,en-graphic-label,stage,/arc/timg/stg02_yat.tpl,fpack/menu/020/0000.fpk,13,a862a8dda27a5d84eda8fcf5b4bf3d0cb8b2fc5cec32923454b45b26d91392b9,Yatterman's Workshop
+47,en-graphic-label,gallery,/arc/timg/stgname02.tpl,fpack/menu/013/0000.fpk,1,a862a8dda27a5d84eda8fcf5b4bf3d0cb8b2fc5cec32923454b45b26d91392b9,Yatterman's Workshop
+47,en-graphic-label,gallery,/arc/timg/stgname02.tpl,fpack/menu/013/0000.fpk,2,a862a8dda27a5d84eda8fcf5b4bf3d0cb8b2fc5cec32923454b45b26d91392b9,Yatterman's Workshop
+48,en-graphic-label,stage,/arc/timg/stg03_was.tpl,fpack/menu/007/0000.fpk,13,1c750c93a512dcf0aabd90a4f59c5bae74e3f609cbc3ef57b05b0bb12c92432a,"Washinkyo, Amehon"
+48,en-graphic-label,stage,/arc/timg/stg03_was.tpl,fpack/menu/015/0000.fpk,13,1c750c93a512dcf0aabd90a4f59c5bae74e3f609cbc3ef57b05b0bb12c92432a,"Washinkyo, Amehon"
+48,en-graphic-label,stage,/arc/timg/stg03_was.tpl,fpack/menu/020/0000.fpk,13,1c750c93a512dcf0aabd90a4f59c5bae74e3f609cbc3ef57b05b0bb12c92432a,"Washinkyo, Amehon"
+49,en-graphic-label,gallery,/arc/timg/stgname03.tpl,fpack/menu/013/0000.fpk,1,1c750c93a512dcf0aabd90a4f59c5bae74e3f609cbc3ef57b05b0bb12c92432a,"Washinkyo, Amehon"
+49,en-graphic-label,gallery,/arc/timg/stgname03.tpl,fpack/menu/013/0000.fpk,2,1c750c93a512dcf0aabd90a4f59c5bae74e3f609cbc3ef57b05b0bb12c92432a,"Washinkyo, Amehon"
+50,en-graphic-label,stage,/arc/timg/stg04_gya.tpl,fpack/menu/007/0000.fpk,13,1eaa3874c5ef8208695f18850d21b0a3fab2bc064e38f7832bb7b84554a0714b,Galactor Base
+50,en-graphic-label,stage,/arc/timg/stg04_gya.tpl,fpack/menu/015/0000.fpk,13,1eaa3874c5ef8208695f18850d21b0a3fab2bc064e38f7832bb7b84554a0714b,Galactor Base
+50,en-graphic-label,stage,/arc/timg/stg04_gya.tpl,fpack/menu/020/0000.fpk,13,1eaa3874c5ef8208695f18850d21b0a3fab2bc064e38f7832bb7b84554a0714b,Galactor Base
+51,en-graphic-label,gallery,/arc/timg/stgname04.tpl,fpack/menu/013/0000.fpk,1,1eaa3874c5ef8208695f18850d21b0a3fab2bc064e38f7832bb7b84554a0714b,Galactor Base
+51,en-graphic-label,gallery,/arc/timg/stgname04.tpl,fpack/menu/013/0000.fpk,2,1eaa3874c5ef8208695f18850d21b0a3fab2bc064e38f7832bb7b84554a0714b,Galactor Base
+52,en-graphic-label,stage,/arc/timg/stg05_enj.tpl,fpack/menu/007/0000.fpk,13,1946f182ec6500890fd385d281fe369fa701039e4a882bf5b26a5bf0ddbc803f,Burning Wasteland
+52,en-graphic-label,stage,/arc/timg/stg05_enj.tpl,fpack/menu/015/0000.fpk,13,1946f182ec6500890fd385d281fe369fa701039e4a882bf5b26a5bf0ddbc803f,Burning Wasteland
+52,en-graphic-label,stage,/arc/timg/stg05_enj.tpl,fpack/menu/020/0000.fpk,13,1946f182ec6500890fd385d281fe369fa701039e4a882bf5b26a5bf0ddbc803f,Burning Wasteland
+53,en-graphic-label,gallery,/arc/timg/stgname05.tpl,fpack/menu/013/0000.fpk,1,1946f182ec6500890fd385d281fe369fa701039e4a882bf5b26a5bf0ddbc803f,Burning Wasteland
+53,en-graphic-label,gallery,/arc/timg/stgname05.tpl,fpack/menu/013/0000.fpk,2,1946f182ec6500890fd385d281fe369fa701039e4a882bf5b26a5bf0ddbc803f,Burning Wasteland
+54,en-graphic-label,stage,/arc/timg/stg06_res.tpl,fpack/menu/007/0000.fpk,13,c65981b158fbba88b69e7716e29dee8b2144b8dbc8bea253fa78524dce3a1a2b,Les Vagas
+54,en-graphic-label,stage,/arc/timg/stg06_res.tpl,fpack/menu/015/0000.fpk,13,c65981b158fbba88b69e7716e29dee8b2144b8dbc8bea253fa78524dce3a1a2b,Les Vagas
+54,en-graphic-label,stage,/arc/timg/stg06_res.tpl,fpack/menu/020/0000.fpk,13,c65981b158fbba88b69e7716e29dee8b2144b8dbc8bea253fa78524dce3a1a2b,Les Vagas
+55,en-graphic-label,gallery,/arc/timg/stgname06.tpl,fpack/menu/013/0000.fpk,1,c65981b158fbba88b69e7716e29dee8b2144b8dbc8bea253fa78524dce3a1a2b,Les Vagas
+55,en-graphic-label,gallery,/arc/timg/stgname06.tpl,fpack/menu/013/0000.fpk,2,c65981b158fbba88b69e7716e29dee8b2144b8dbc8bea253fa78524dce3a1a2b,Les Vagas
+56,en-graphic-label,stage,/arc/timg/stg07_sak.tpl,fpack/menu/007/0000.fpk,13,aad10741ea69dcac13b8e99eb50af208008fbbdbf8aee20eb3c06bd76c06569f,Daigo Temple (Cherry Blossoms)
+56,en-graphic-label,stage,/arc/timg/stg07_sak.tpl,fpack/menu/015/0000.fpk,13,aad10741ea69dcac13b8e99eb50af208008fbbdbf8aee20eb3c06bd76c06569f,Daigo Temple (Cherry Blossoms)
+56,en-graphic-label,stage,/arc/timg/stg07_sak.tpl,fpack/menu/020/0000.fpk,13,aad10741ea69dcac13b8e99eb50af208008fbbdbf8aee20eb3c06bd76c06569f,Daigo Temple (Cherry Blossoms)
+57,en-graphic-label,gallery,/arc/timg/stgname07.tpl,fpack/menu/013/0000.fpk,1,aad10741ea69dcac13b8e99eb50af208008fbbdbf8aee20eb3c06bd76c06569f,Daigo Temple (Cherry Blossoms)
+57,en-graphic-label,gallery,/arc/timg/stgname07.tpl,fpack/menu/013/0000.fpk,2,aad10741ea69dcac13b8e99eb50af208008fbbdbf8aee20eb3c06bd76c06569f,Daigo Temple (Cherry Blossoms)
+58,en-graphic-label,stage,/arc/timg/stg08_gez.tpl,fpack/menu/007/0000.fpk,13,28ad6bef5771c6416d8228c3468bada4b8d080e577a6f86b426f17d380632182,Gesellschaft (Clear Skies)
+58,en-graphic-label,stage,/arc/timg/stg08_gez.tpl,fpack/menu/015/0000.fpk,13,28ad6bef5771c6416d8228c3468bada4b8d080e577a6f86b426f17d380632182,Gesellschaft (Clear Skies)
+58,en-graphic-label,stage,/arc/timg/stg08_gez.tpl,fpack/menu/020/0000.fpk,13,28ad6bef5771c6416d8228c3468bada4b8d080e577a6f86b426f17d380632182,Gesellschaft (Clear Skies)
+59,en-graphic-label,gallery,/arc/timg/stgname08.tpl,fpack/menu/013/0000.fpk,1,28ad6bef5771c6416d8228c3468bada4b8d080e577a6f86b426f17d380632182,Gesellschaft (Clear Skies)
+59,en-graphic-label,gallery,/arc/timg/stgname08.tpl,fpack/menu/013/0000.fpk,2,28ad6bef5771c6416d8228c3468bada4b8d080e577a6f86b426f17d380632182,Gesellschaft (Clear Skies)
+60,en-graphic-label,stage,/arc/timg/stg09_ans.tpl,fpack/menu/007/0000.fpk,13,09ee0bfa5a550dd38ed5c9b0d6f054348c759b94be18943f46242bad2ad59cb6,Aensland Castle
+60,en-graphic-label,stage,/arc/timg/stg09_ans.tpl,fpack/menu/015/0000.fpk,13,09ee0bfa5a550dd38ed5c9b0d6f054348c759b94be18943f46242bad2ad59cb6,Aensland Castle
+60,en-graphic-label,stage,/arc/timg/stg09_ans.tpl,fpack/menu/020/0000.fpk,13,09ee0bfa5a550dd38ed5c9b0d6f054348c759b94be18943f46242bad2ad59cb6,Aensland Castle
+61,en-graphic-label,gallery,/arc/timg/stgname09.tpl,fpack/menu/013/0000.fpk,1,9a0d09f6edbbaf650a0f732aafbf065253f576a0c84f6316c9041d30f1de85e2,Aensland Castle
+61,en-graphic-label,gallery,/arc/timg/stgname09.tpl,fpack/menu/013/0000.fpk,2,9a0d09f6edbbaf650a0f732aafbf065253f576a0c84f6316c9041d30f1de85e2,Aensland Castle
+62,en-graphic-label,stage,/arc/timg/stg10_chu.tpl,fpack/menu/007/0000.fpk,13,c5e82d8779ad67796cc417a9d3f29f5076ea87418ca6824648e819f4805fbd76,Uncharted Region of China
+62,en-graphic-label,stage,/arc/timg/stg10_chu.tpl,fpack/menu/015/0000.fpk,13,c5e82d8779ad67796cc417a9d3f29f5076ea87418ca6824648e819f4805fbd76,Uncharted Region of China
+62,en-graphic-label,stage,/arc/timg/stg10_chu.tpl,fpack/menu/020/0000.fpk,13,c5e82d8779ad67796cc417a9d3f29f5076ea87418ca6824648e819f4805fbd76,Uncharted Region of China
+63,en-graphic-label,gallery,/arc/timg/stgname10.tpl,fpack/menu/013/0000.fpk,1,c5e82d8779ad67796cc417a9d3f29f5076ea87418ca6824648e819f4805fbd76,Uncharted Region of China
+63,en-graphic-label,gallery,/arc/timg/stgname10.tpl,fpack/menu/013/0000.fpk,2,c5e82d8779ad67796cc417a9d3f29f5076ea87418ca6824648e819f4805fbd76,Uncharted Region of China
+64,en-graphic-label,stage,/arc/timg/stg11_tuk.tpl,fpack/menu/007/0000.fpk,13,4691116f69ae54876d0304849850a039b8679b0eea19a75071f5d971b0dca826,Daigo Temple (Moonlight)
+64,en-graphic-label,stage,/arc/timg/stg11_tuk.tpl,fpack/menu/015/0000.fpk,13,4691116f69ae54876d0304849850a039b8679b0eea19a75071f5d971b0dca826,Daigo Temple (Moonlight)
+64,en-graphic-label,stage,/arc/timg/stg11_tuk.tpl,fpack/menu/020/0000.fpk,13,4691116f69ae54876d0304849850a039b8679b0eea19a75071f5d971b0dca826,Daigo Temple (Moonlight)
+65,en-graphic-label,gallery,/arc/timg/stgname11.tpl,fpack/menu/013/0000.fpk,1,4691116f69ae54876d0304849850a039b8679b0eea19a75071f5d971b0dca826,Daigo Temple (Moonlight)
+65,en-graphic-label,gallery,/arc/timg/stgname11.tpl,fpack/menu/013/0000.fpk,2,4691116f69ae54876d0304849850a039b8679b0eea19a75071f5d971b0dca826,Daigo Temple (Moonlight)
+66,en-graphic-label,stage,/arc/timg/stg12_rai.tpl,fpack/menu/007/0000.fpk,13,500c8b7383a7c1db10447ef9b5ef5a169e6eeec6061908ca8af5230ab6eafa39,Gesellschaft (Storm)
+66,en-graphic-label,stage,/arc/timg/stg12_rai.tpl,fpack/menu/015/0000.fpk,13,500c8b7383a7c1db10447ef9b5ef5a169e6eeec6061908ca8af5230ab6eafa39,Gesellschaft (Storm)
+66,en-graphic-label,stage,/arc/timg/stg12_rai.tpl,fpack/menu/020/0000.fpk,13,500c8b7383a7c1db10447ef9b5ef5a169e6eeec6061908ca8af5230ab6eafa39,Gesellschaft (Storm)
+67,en-graphic-label,gallery,/arc/timg/stgname12.tpl,fpack/menu/013/0000.fpk,1,500c8b7383a7c1db10447ef9b5ef5a169e6eeec6061908ca8af5230ab6eafa39,Gesellschaft (Storm)
+67,en-graphic-label,gallery,/arc/timg/stgname12.tpl,fpack/menu/013/0000.fpk,2,500c8b7383a7c1db10447ef9b5ef5a169e6eeec6061908ca8af5230ab6eafa39,Gesellschaft (Storm)
+68,en-graphic-label,stage,/arc/timg/stg13_rin.tpl,fpack/menu/007/0000.fpk,13,a7816140c650c7c7e5ee61e2f8133f33eb475df83d2e694203c7432cfbd6e0a3,Orbital Ring Systems Cargo Bay
+68,en-graphic-label,stage,/arc/timg/stg13_rin.tpl,fpack/menu/015/0000.fpk,13,a7816140c650c7c7e5ee61e2f8133f33eb475df83d2e694203c7432cfbd6e0a3,Orbital Ring Systems Cargo Bay
+68,en-graphic-label,stage,/arc/timg/stg13_rin.tpl,fpack/menu/020/0000.fpk,13,a7816140c650c7c7e5ee61e2f8133f33eb475df83d2e694203c7432cfbd6e0a3,Orbital Ring Systems Cargo Bay
+69,en-graphic-label,gallery,/arc/timg/stgname13.tpl,fpack/menu/013/0000.fpk,1,a7816140c650c7c7e5ee61e2f8133f33eb475df83d2e694203c7432cfbd6e0a3,Orbital Ring Systems Cargo Bay
+69,en-graphic-label,gallery,/arc/timg/stgname13.tpl,fpack/menu/013/0000.fpk,2,a7816140c650c7c7e5ee61e2f8133f33eb475df83d2e694203c7432cfbd6e0a3,Orbital Ring Systems Cargo Bay
+70,en-graphic-label,stage,/arc/timg/stg14_sho.tpl,fpack/menu/007/0000.fpk,13,d1042edea76b28253704926096eb2da723ef279654178315aa39bd0c3adcde54,Willamette Parkview Mall
+70,en-graphic-label,stage,/arc/timg/stg14_sho.tpl,fpack/menu/015/0000.fpk,13,d1042edea76b28253704926096eb2da723ef279654178315aa39bd0c3adcde54,Willamette Parkview Mall
+70,en-graphic-label,stage,/arc/timg/stg14_sho.tpl,fpack/menu/020/0000.fpk,13,d1042edea76b28253704926096eb2da723ef279654178315aa39bd0c3adcde54,Willamette Parkview Mall
+71,en-graphic-label,gallery,/arc/timg/stgname14.tpl,fpack/menu/013/0000.fpk,1,d1042edea76b28253704926096eb2da723ef279654178315aa39bd0c3adcde54,Willamette Parkview Mall
+71,en-graphic-label,gallery,/arc/timg/stgname14.tpl,fpack/menu/013/0000.fpk,2,d1042edea76b28253704926096eb2da723ef279654178315aa39bd0c3adcde54,Willamette Parkview Mall
+72,en-graphic-label,stage,/arc/timg/stg15_tok.tpl,fpack/menu/007/0000.fpk,13,4eed74c61e596be75fa4540b08a6ea653bf3ab7144e404d8037ee55130f14ca0,Ark of Yamato
+72,en-graphic-label,stage,/arc/timg/stg15_tok.tpl,fpack/menu/015/0000.fpk,13,4eed74c61e596be75fa4540b08a6ea653bf3ab7144e404d8037ee55130f14ca0,Ark of Yamato
+72,en-graphic-label,stage,/arc/timg/stg15_tok.tpl,fpack/menu/020/0000.fpk,13,4eed74c61e596be75fa4540b08a6ea653bf3ab7144e404d8037ee55130f14ca0,Ark of Yamato
+73,en-graphic-label,gallery,/arc/timg/stgname15.tpl,fpack/menu/013/0000.fpk,1,4eed74c61e596be75fa4540b08a6ea653bf3ab7144e404d8037ee55130f14ca0,Ark of Yamato
+73,en-graphic-label,gallery,/arc/timg/stgname15.tpl,fpack/menu/013/0000.fpk,2,4eed74c61e596be75fa4540b08a6ea653bf3ab7144e404d8037ee55130f14ca0,Ark of Yamato
+74,en-graphic-label,play,/arc/timg/rank_r01p.tpl,fpack/menu/005/0000.fpk,1,e868ec6819abb9a555f1d8381cb388ceb258d4efbcfd14f9019d96be48ec1deb,1ST
+74,en-graphic-label,play,/arc/timg/rank_r01p.tpl,fpack/menu/005/0000.fpk,2,e868ec6819abb9a555f1d8381cb388ceb258d4efbcfd14f9019d96be48ec1deb,1ST
+75,en-graphic-label,play,/arc/timg/rank_r02.tpl,fpack/menu/005/0000.fpk,1,339356479c619d7afe919942abf59dd6059adcf7642d43279bbafab58085c741,2ND
+75,en-graphic-label,play,/arc/timg/rank_r02.tpl,fpack/menu/005/0000.fpk,2,339356479c619d7afe919942abf59dd6059adcf7642d43279bbafab58085c741,2ND
+76,en-graphic-label,play,/arc/timg/rank_r03.tpl,fpack/menu/005/0000.fpk,1,1d93f16706a2ce5358d3869d9a720373e23de4be5dc7bf128e1a45f06e6789fe,3RD
+76,en-graphic-label,play,/arc/timg/rank_r03.tpl,fpack/menu/005/0000.fpk,2,1d93f16706a2ce5358d3869d9a720373e23de4be5dc7bf128e1a45f06e6789fe,3RD
+77,en-graphic-label,play,/arc/timg/rank_r04.tpl,fpack/menu/005/0000.fpk,1,ec9ff3685f126ea89b37df51b2f8d9f5a95f9f277975a86f4704dc5c9b9c9904,4TH
+77,en-graphic-label,play,/arc/timg/rank_r04.tpl,fpack/menu/005/0000.fpk,2,ec9ff3685f126ea89b37df51b2f8d9f5a95f9f277975a86f4704dc5c9b9c9904,4TH
+78,en-graphic-label,play,/arc/timg/rank_r05.tpl,fpack/menu/005/0000.fpk,1,f9da10513ce1963c809cf51eecf7d9cc0c7e7f37eff7d752c152a52f940c7672,5TH
+78,en-graphic-label,play,/arc/timg/rank_r05.tpl,fpack/menu/005/0000.fpk,2,f9da10513ce1963c809cf51eecf7d9cc0c7e7f37eff7d752c152a52f940c7672,5TH
+79,en-graphic-label,play,/arc/timg/rank_r06.tpl,fpack/menu/005/0000.fpk,1,8122c28d2247c10200009d462f055b7da9a20da5784b26429df5f2edad45a899,6TH
+79,en-graphic-label,play,/arc/timg/rank_r06.tpl,fpack/menu/005/0000.fpk,2,8122c28d2247c10200009d462f055b7da9a20da5784b26429df5f2edad45a899,6TH
+80,en-graphic-label,play,/arc/timg/rank_r07.tpl,fpack/menu/005/0000.fpk,1,139b7aa86f1ed1f87dad0a2cf0143e4c58444705df26c10404a1142193496078,7TH
+80,en-graphic-label,play,/arc/timg/rank_r07.tpl,fpack/menu/005/0000.fpk,2,139b7aa86f1ed1f87dad0a2cf0143e4c58444705df26c10404a1142193496078,7TH
+81,en-graphic-label,play,/arc/timg/rank_r08.tpl,fpack/menu/005/0000.fpk,1,10e4c63ab7b229ea7b87300c5f2f4ef3ab5a81e3936112fb3a050aa4ef9f9819,8TH
+81,en-graphic-label,play,/arc/timg/rank_r08.tpl,fpack/menu/005/0000.fpk,2,10e4c63ab7b229ea7b87300c5f2f4ef3ab5a81e3936112fb3a050aa4ef9f9819,8TH
+82,en-graphic-label,play,/arc/timg/rank_r09.tpl,fpack/menu/005/0000.fpk,1,bcb1708db54b1d3d55d1f72fd2de898c6f2cf8f3be44442f6db1573bddb034e2,9TH
+82,en-graphic-label,play,/arc/timg/rank_r09.tpl,fpack/menu/005/0000.fpk,2,bcb1708db54b1d3d55d1f72fd2de898c6f2cf8f3be44442f6db1573bddb034e2,9TH
+83,en-graphic-label,play,/arc/timg/rank_r10.tpl,fpack/menu/005/0000.fpk,1,6aa260411a1586579948f0a9a03d02332852a6f1225dec5cf20134b3cf19ce60,10TH
+83,en-graphic-label,play,/arc/timg/rank_r10.tpl,fpack/menu/005/0000.fpk,2,6aa260411a1586579948f0a9a03d02332852a6f1225dec5cf20134b3cf19ce60,10TH
+84,en-graphic-label,play,/arc/timg/rank_r11.tpl,fpack/menu/005/0000.fpk,1,f6262528b3048436f9fc9da9b9dd35453126728c00cae702c46cc94f1c74854c,11TH
+84,en-graphic-label,play,/arc/timg/rank_r11.tpl,fpack/menu/005/0000.fpk,2,f6262528b3048436f9fc9da9b9dd35453126728c00cae702c46cc94f1c74854c,11TH
+85,en-graphic-label,play,/arc/timg/rank_r12.tpl,fpack/menu/005/0000.fpk,1,674f089b73990db47ba6e3f2b930be94e4b79808dac97cc4d56eead8aa0ef4e1,12TH
+85,en-graphic-label,play,/arc/timg/rank_r12.tpl,fpack/menu/005/0000.fpk,2,674f089b73990db47ba6e3f2b930be94e4b79808dac97cc4d56eead8aa0ef4e1,12TH
+86,en-graphic-label,play,/arc/timg/rank_r13.tpl,fpack/menu/005/0000.fpk,1,63eaaeb09724c46957c7fcd9c062790b1618cdcbdde16cefb2310bb075387eb8,13TH
+86,en-graphic-label,play,/arc/timg/rank_r13.tpl,fpack/menu/005/0000.fpk,2,63eaaeb09724c46957c7fcd9c062790b1618cdcbdde16cefb2310bb075387eb8,13TH
+87,en-graphic-label,play,/arc/timg/rank_r14.tpl,fpack/menu/005/0000.fpk,1,0ce1a2dfb75178b4b716cfaefc6a4530d44c02516b75e37ecab94c2b933dd59b,14TH
+87,en-graphic-label,play,/arc/timg/rank_r14.tpl,fpack/menu/005/0000.fpk,2,0ce1a2dfb75178b4b716cfaefc6a4530d44c02516b75e37ecab94c2b933dd59b,14TH
+88,en-graphic-label,play,/arc/timg/rank_r15.tpl,fpack/menu/005/0000.fpk,1,c92bd6a321c5fee144e3f2707dfe0fe36d1cfe0936e6daff531b97f15ccf47c4,15TH
+88,en-graphic-label,play,/arc/timg/rank_r15.tpl,fpack/menu/005/0000.fpk,2,c92bd6a321c5fee144e3f2707dfe0fe36d1cfe0936e6daff531b97f15ccf47c4,15TH
+89,en-graphic-label,play,/arc/timg/rank_r16.tpl,fpack/menu/005/0000.fpk,1,930acf8aa32f9e00839ecd29bb6eaaae1b5c1f156e0bef2180a3bbbe60069ddc,16TH
+89,en-graphic-label,play,/arc/timg/rank_r16.tpl,fpack/menu/005/0000.fpk,2,930acf8aa32f9e00839ecd29bb6eaaae1b5c1f156e0bef2180a3bbbe60069ddc,16TH
+90,en-graphic-label,play,/arc/timg/rank_r17.tpl,fpack/menu/005/0000.fpk,1,a1494fb18bff7fb0742fb9276e2b7f551389eef0fcf2b5ea2d2e4a2bcf337d75,17TH
+90,en-graphic-label,play,/arc/timg/rank_r17.tpl,fpack/menu/005/0000.fpk,2,a1494fb18bff7fb0742fb9276e2b7f551389eef0fcf2b5ea2d2e4a2bcf337d75,17TH
+91,en-graphic-label,play,/arc/timg/rank_r18.tpl,fpack/menu/005/0000.fpk,1,0147142c520fea104fddf733c9142fd8d0f3be7315b31487db8cbf14a1e98d4d,18TH
+91,en-graphic-label,play,/arc/timg/rank_r18.tpl,fpack/menu/005/0000.fpk,2,0147142c520fea104fddf733c9142fd8d0f3be7315b31487db8cbf14a1e98d4d,18TH
+92,en-graphic-label,play,/arc/timg/rank_r19.tpl,fpack/menu/005/0000.fpk,1,de3803efc612ee27dd054955544c79b07c0d31b92705e8fced885d5e00d143de,19TH
+92,en-graphic-label,play,/arc/timg/rank_r19.tpl,fpack/menu/005/0000.fpk,2,de3803efc612ee27dd054955544c79b07c0d31b92705e8fced885d5e00d143de,19TH
+93,en-graphic-label,play,/arc/timg/rank_r20.tpl,fpack/menu/005/0000.fpk,1,4d6aac1a657525ddd3a9d006446fb330e4002391d969bbd79f7db6bc3b1c3c0b,20TH
+93,en-graphic-label,play,/arc/timg/rank_r20.tpl,fpack/menu/005/0000.fpk,2,4d6aac1a657525ddd3a9d006446fb330e4002391d969bbd79f7db6bc3b1c3c0b,20TH
+94,en-graphic-label,play,/arc/timg/rank_r21.tpl,fpack/menu/005/0000.fpk,1,68838011d634d3457fd275d1a6150b53dd251058b64542f92a522e2792e2c1e3,21ST
+94,en-graphic-label,play,/arc/timg/rank_r21.tpl,fpack/menu/005/0000.fpk,2,68838011d634d3457fd275d1a6150b53dd251058b64542f92a522e2792e2c1e3,21ST
+95,en-graphic-label,play,/arc/timg/rank_r22.tpl,fpack/menu/005/0000.fpk,1,f1ced619b8364f1ccc3a17159b6b0c7b6b96323b8d67f4f9086932a3fa659a70,22ND
+95,en-graphic-label,play,/arc/timg/rank_r22.tpl,fpack/menu/005/0000.fpk,2,f1ced619b8364f1ccc3a17159b6b0c7b6b96323b8d67f4f9086932a3fa659a70,22ND
+96,en-graphic-label,play,/arc/timg/rank_r23.tpl,fpack/menu/005/0000.fpk,1,91666ab7494f50088fb877f0b1915fd424c31c0d0eff0a8103143689292466ef,23RD
+96,en-graphic-label,play,/arc/timg/rank_r23.tpl,fpack/menu/005/0000.fpk,2,91666ab7494f50088fb877f0b1915fd424c31c0d0eff0a8103143689292466ef,23RD
+97,en-graphic-label,play,/arc/timg/rank_r24.tpl,fpack/menu/005/0000.fpk,1,878dc22877b3bc8c056fef95456e3f14e31ceb3c442221ab8cf392bc42f7d699,24TH
+97,en-graphic-label,play,/arc/timg/rank_r24.tpl,fpack/menu/005/0000.fpk,2,878dc22877b3bc8c056fef95456e3f14e31ceb3c442221ab8cf392bc42f7d699,24TH
+98,en-graphic-label,play,/arc/timg/rank_r25.tpl,fpack/menu/005/0000.fpk,1,6ff68ae1b19fd90c0a27d6600385f7c7aca0ceaf7297082df1de1c410a83cd2c,25TH
+98,en-graphic-label,play,/arc/timg/rank_r25.tpl,fpack/menu/005/0000.fpk,2,6ff68ae1b19fd90c0a27d6600385f7c7aca0ceaf7297082df1de1c410a83cd2c,25TH
+99,en-graphic-label,play,/arc/timg/rank_r26.tpl,fpack/menu/005/0000.fpk,1,6c8ba4b0ddd0632c3ba25d2c0b78fb687e2e17bcd64aa023260650123ad28b8d,26TH
+99,en-graphic-label,play,/arc/timg/rank_r26.tpl,fpack/menu/005/0000.fpk,2,6c8ba4b0ddd0632c3ba25d2c0b78fb687e2e17bcd64aa023260650123ad28b8d,26TH
+100,en-graphic-label,brres,TEX0/arcade00,fpack/menu/021/0000.fpk,1,16bee8d81a42c4bb6450e12052ff52d5f7827be644cf4f40cf0550367ed73399,ARCADE
+100,en-graphic-label,brres,TEX0/arcade00,fpack/menu/021/0000.fpk,4,602801d73e3a3859fa155c5965fa059120a6b0993bc6cf3d692480f767d3b60d,ARCADE
+101,en-graphic-label,brres,TEX0/character00,fpack/menu/021/0000.fpk,4,2e2d62785043f920a0f7bbf1085520a5fe8ca8b47e54b2718f64f293b28c8250,CHARACTERS
+102,en-graphic-label,brres,TEX0/gallery00,fpack/menu/021/0000.fpk,4,6239ba258565e7c34fea8b114c3905fe0bc75976ad8365745cd61c2695bd45af,GALLERY
+103,en-graphic-label,brres,TEX0/illust00,fpack/menu/021/0000.fpk,4,e14feb17ebb4a1a2dbd340d168037802e0780e353138533924130b1eb2b679f7,SPECIAL ILLUSTRATIONS
+104,en-graphic-label,brres,TEX0/library00,fpack/menu/021/0000.fpk,4,0a53ae76057739c09950f74e105d6d7838c98f8e8d223ca747dcea40665a29f8,LIBRARY
+105,en-graphic-label,brres,TEX0/library01,fpack/menu/021/0000.fpk,4,181ae8d6b104d707f985279237c186e854c760295e19c7f6056a01555ea926fc,LIBRARY
+106,en-graphic-label,brres,TEX0/mainmenu00,fpack/menu/021/0000.fpk,4,eb7eb6324ee5f39f5c0fa4e16ab89ebe6d8b70a789d206432deaa5e8019457f3,MAIN MENU
+107,en-graphic-label,brres,TEX0/mainmenu01,fpack/menu/021/0000.fpk,4,fba70b77dfc7b492d464b155b121435033c5ee7fa9eab36a7dd45d7e7f7da190,MAIN MENU
+107,en-graphic-label,brres,TEX0/mainmenu01,fpack/menu/021/0000.fpk,6,a48537f9d9d78e7d31d7692f8c63a060494b87a52e57ace3ee558d65f53c7881,MAIN MENU
+108,en-graphic-label,brres,TEX0/mainmenu00,fpack/menu/021/0000.fpk,6,c44f0698cfbb1b570a501df5650046adea7de619d0717690a126af99b11d4e73,MAIN MENU
+109,en-graphic-label,brres,TEX0/minigame00,fpack/menu/021/0000.fpk,4,8ab832083114ad7c9bcffe89be16b9e408f16030e1a38a6669e0646831bae113,EXTRA GAME
+110,en-graphic-label,brres,TEX0/movie00,fpack/menu/021/0000.fpk,4,7f236b7420ce9305646846a27dbb414e9653847228a278e28216aee7f457b526,MOVIES
+111,en-graphic-label,brres,TEX0/option00,fpack/menu/021/0000.fpk,4,09d39a076b64298b53f5b330bb8475f1dbc222043585a4389e2d695f9e6735b8,OPTIONS
+112,en-graphic-label,brres,TEX0/playdata00,fpack/menu/021/0000.fpk,4,df21963fa269882ba0d9e2f4ca91c33707e01597c655c30caa85ac7e3e1f283f,PLAY DATA
+113,en-graphic-label,brres,TEX0/shop00,fpack/menu/021/0000.fpk,4,cc01e2704ebb1ad8704ca62353766a7c6b2308918401462b288b76b1554d280d,SHOP
+114,en-graphic-label,brres,TEX0/sound00,fpack/menu/021/0000.fpk,4,e53bc09c1f0052f93be1ee336656de759510f0052520b12322ef33c3a5c456e6,BGM
+115,en-graphic-label,brres,TEX0/stage00,fpack/menu/021/0000.fpk,4,5f5e52816e33ba59ca0b5fc639bbce707ca0c5c454935daf0fee6d3bc24bc10c,STAGES
+116,en-graphic-label,brres,TEX0/survival00,fpack/menu/021/0000.fpk,4,7dc9511c58dd49fac80f53beb73affe6ccf0b1f9286e1d1e5050843ffad211cd,SURVIVAL
+117,en-graphic-label,brres,TEX0/timeattack00,fpack/menu/021/0000.fpk,4,833b21eac2a01ecc90237fe3a6f95a0ea4d5bb4f52df059c6123b46fc58f17a0,TIME ATTACK
+118,en-graphic-label,brres,TEX0/training00,fpack/menu/021/0000.fpk,4,181ef6fc9f6656c6e205bb4dbcb8f61406e985fc375a956ad006ae4c1b82c460,TRAINING
+119,en-graphic-label,brres,TEX0/vs00,fpack/menu/021/0000.fpk,4,85ce7bc143ccae25b82fa17d7c5a63b5cd095b82a971e12abf03a13b885426a5,VERSUS
+120,en-graphic-label,brres,TEX0/characterselect00,fpack/menu/001/0000.fpk,17,eefdc0036a017cbcb275ef988edb1a4c458038f4dfa3e09c880f208dc6e8924f,CHARACTER SELECT ×2
+121,en-graphic-label,brres,TEX0/characterselect00b,fpack/menu/001/0000.fpk,17,8e8d93f9bb4aa58646da45d2bdc5c39b8ff263ffd72ebd611d3f66a3ca4dd9ad,CHARACTER SELECT ×2
+122,en-graphic-label,brres,TEX0/characterselect00c,fpack/menu/001/0000.fpk,18,8fb29691dfb4ca69a52a9055a66eecfa00b11cdf959b7b6846060bc9295c3de0,CHARACTER SELECT ×2
+123,en-graphic-label,brres,TEX0/characterselect01,fpack/menu/001/0000.fpk,17,1c683028654856a1774449cb9256dfc24bd6cd0f10991d680f01d8b950ded3a1,CHARACTER SELECT ×2
+124,en-graphic-label,brres,TEX0/characterselect01b,fpack/menu/001/0000.fpk,17,22a64537ad1f7329704f0e28ccbcbbf68fb35398ec9a03c3111349ca0b09cab9,CHARACTER SELECT ×2
+125,en-graphic-label,brres,TEX0/characterselect01c,fpack/menu/001/0000.fpk,18,ff3377b666d6c4163508900af61e4f64c941e5e42311cd9f02e1c62779d6081e,CHARACTER SELECT ×2
+126,en-graphic-label,brres,TEX0/stageselect00,fpack/menu/001/0000.fpk,17,a7bc5918fd64ae92ae33a3781fdec17701d597f43203b55a00778cc9424f8afc,STAGE SELECT ×2
+126,en-graphic-label,brres,TEX0/stageselect00,fpack/menu/001/0000.fpk,18,7e69761deb1fba854d268cf9bf7ecbeff91bd4886600ea640be0f319cc88fbc0,STAGE SELECT ×2
+127,en-graphic-label,brres,TEX0/stageselect00b,fpack/menu/001/0000.fpk,17,6eec1924a01e30d818d25cbff00321a240cfa217a239fd7b91f96aa9652cbd20,STAGE SELECT ×2
+128,en-graphic-label,brres,TEX0/stageselect01,fpack/menu/001/0000.fpk,17,3802aeb6ad4985dc72f5a5d61dbd91920df5d6f27bfe529d2fab764aca4982fb,STAGE SELECT ×2
+128,en-graphic-label,brres,TEX0/stageselect01,fpack/menu/001/0000.fpk,18,85d0f97a7c03f70a513cbc9b9295a1c096711084f8cf5a0cca78dc97895638ae,STAGE SELECT ×2
+129,en-graphic-label,brres,TEX0/stageselect01b,fpack/menu/001/0000.fpk,17,689ed7ae68ecc5ef2af1646e78879e768bdc6cdbe656b254a208ded2f23a3a0b,STAGE SELECT ×2
+130,en-graphic-label,home,/arc/timg/tx_btn_00.tpl,fpack/cmn/0000.fpk,5,5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437,Close
+131,en-graphic-label,home,/arc/timg/tx_btn_L_00.tpl,fpack/cmn/0000.fpk,5,27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70,Wii Menu
+132,en-graphic-label,home,/arc/timg/tx_btn_L_11.tpl,fpack/cmn/0000.fpk,5,216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c,Reset
+133,en-graphic-label,home,/arc/timg/tx_cntrl_00.tpl,fpack/cmn/0000.fpk,5,4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86,Wii Remote Settings
+134,en-graphic-label,home,/arc/timg/tx_cntrl_01.tpl,fpack/cmn/0000.fpk,5,3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced,Close Wii Remote Settings
+135,en-graphic-label,home,/arc/timg/tx_msgBtn_00.tpl,fpack/cmn/0000.fpk,5,583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d,Yes
+136,en-graphic-label,home,/arc/timg/tx_msgBtn_01.tpl,fpack/cmn/0000.fpk,5,ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff,No
+137,en-graphic-label,home,/arc/timg/tx_optnBtn_10.tpl,fpack/cmn/0000.fpk,5,a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42,On
+138,en-graphic-label,home,/arc/timg/tx_optnBtn_11.tpl,fpack/cmn/0000.fpk,5,7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11,Off
+139,en-graphic-label,home,/arc/timg/tx_optnBtn_20.tpl,fpack/cmn/0000.fpk,5,7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e,Reconnect
+140,en-graphic-label,home,/arc/timg/tx_optn_00.tpl,fpack/cmn/0000.fpk,5,58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504,Volume
+141,en-graphic-label,home,/arc/timg/tx_optn_10.tpl,fpack/cmn/0000.fpk,5,534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362,Rumble
+142,en-graphic-label,home,/arc/timg/tx_optn_20.tpl,fpack/cmn/0000.fpk,5,9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f,Connection
+143,en-graphic-label,home,/arc/timg/tx_plyr_00.tpl,fpack/cmn/0000.fpk,5,a911f38d4360f83d055c228f3de74187df1f5f27c40a4f7bd1638ad21059541d,P1
+144,en-graphic-label,home,/arc/timg/tx_plyr_01.tpl,fpack/cmn/0000.fpk,5,f0c76fc76611d59e1d73ce3a95491252e50cb0e1448833195585037bdd5e45c2,P2
+145,en-graphic-label,home,/arc/timg/tx_plyr_02.tpl,fpack/cmn/0000.fpk,5,14995e545f28a62d00a03f69b15c79568f1e647bccca9be5f494f9dfdb543fdb,P3
+146,en-graphic-label,home,/arc/timg/tx_plyr_03.tpl,fpack/cmn/0000.fpk,5,bb5abad8d9c2394136b57c328c01a994866e820fd24347f2e911bebcdc88be33,P4
+147,en-graphic-label,home,/arc/timg/tx_ttl_wrd_a.tpl,fpack/cmn/0000.fpk,5,88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3,HOME Menu
+148,en-graphic-label,battle_hud,/arc/timg/Assist_ok.tpl,fpack/game/0000.fpk,3,5f4245ea4bada927b59958c5df3e3df3f009c4ab98292bd51f73a6ae33a7a2c1,ASSIST OK!
+148,en-graphic-label,battle_hud,/arc/timg/Assist_ok.tpl,fpack/game/0000.fpk,4,5f4245ea4bada927b59958c5df3e3df3f009c4ab98292bd51f73a6ae33a7a2c1,ASSIST OK!
+149,en-graphic-label,battle_hud,/arc/timg/combo_hit.tpl,fpack/game/0000.fpk,3,b39d8cc59944b3b04d6cecc50895a552e0e387d6efa05e7ef7a58c0d10698884,HIT
+149,en-graphic-label,battle_hud,/arc/timg/combo_hit.tpl,fpack/game/0000.fpk,4,b39d8cc59944b3b04d6cecc50895a552e0e387d6efa05e7ef7a58c0d10698884,HIT
+150,en-graphic-label,battle_hud,/arc/timg/Damage_dmg.tpl,fpack/game/0000.fpk,3,ac5ba9beeca95dc7a4524acb229ea73311dd7f605d3ae80f4ea099b9878fb7b1,DAMAGE!
+150,en-graphic-label,battle_hud,/arc/timg/Damage_dmg.tpl,fpack/game/0000.fpk,4,ac5ba9beeca95dc7a4524acb229ea73311dd7f605d3ae80f4ea099b9878fb7b1,DAMAGE!
+151,en-graphic-label,battle_hud,/arc/timg/damage_man.tpl,fpack/game/0000.fpk,3,9ba9e26110abecff2acd13c0331c3886895e184956b10344de23abb7ee865bbe,BILLION
+151,en-graphic-label,battle_hud,/arc/timg/damage_man.tpl,fpack/game/0000.fpk,4,9ba9e26110abecff2acd13c0331c3886895e184956b10344de23abb7ee865bbe,BILLION
+152,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_amazing.tpl,fpack/game/0000.fpk,3,98df882ce6657322d71edf40498473f802f56690ca6d6c7c99703bd3f0bd2a76,AMAZING
+152,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_amazing.tpl,fpack/game/0000.fpk,4,98df882ce6657322d71edf40498473f802f56690ca6d6c7c99703bd3f0bd2a76,AMAZING
+153,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_cosmic.tpl,fpack/game/0000.fpk,3,2b92b2e85c16727b1fefc1744c45798ab131431426bc62572285e0be09ea4041,COSMIC
+153,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_cosmic.tpl,fpack/game/0000.fpk,4,2b92b2e85c16727b1fefc1744c45798ab131431426bc62572285e0be09ea4041,COSMIC
+154,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_fantastic.tpl,fpack/game/0000.fpk,3,98a0ddaf8e30778e5f74395d6b91734f69c99e92475cd1c08ffca0f4786bdb27,FANTASTIC
+154,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_fantastic.tpl,fpack/game/0000.fpk,4,98a0ddaf8e30778e5f74395d6b91734f69c99e92475cd1c08ffca0f4786bdb27,FANTASTIC
+155,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_galactic.tpl,fpack/game/0000.fpk,3,f3d85662ff77ce39ff2c84908e593a94717b48c4919191125817add675449167,GALACTIC
+155,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_galactic.tpl,fpack/game/0000.fpk,4,f3d85662ff77ce39ff2c84908e593a94717b48c4919191125817add675449167,GALACTIC
+156,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_good.tpl,fpack/game/0000.fpk,3,b882b100c066007a9c2f12aaa3cc6e02092c609ae3ef0a01ac7e914c45ab2928,GOOD
+156,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_good.tpl,fpack/game/0000.fpk,4,b882b100c066007a9c2f12aaa3cc6e02092c609ae3ef0a01ac7e914c45ab2928,GOOD
+157,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_monster.tpl,fpack/game/0000.fpk,3,6f45050f190105a82a8a5e168fd0408c3235c933c531f064f83137ce0909cf5a,MONSTER
+157,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_monster.tpl,fpack/game/0000.fpk,4,6f45050f190105a82a8a5e168fd0408c3235c933c531f064f83137ce0909cf5a,MONSTER
+158,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_verygood.tpl,fpack/game/0000.fpk,3,f0f68e164a78b689a7e7192ca3a5a2693c316e795cf74a866382bb4b63eb6c82,VERY GOOD
+158,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_verygood.tpl,fpack/game/0000.fpk,4,f0f68e164a78b689a7e7192ca3a5a2693c316e795cf74a866382bb4b63eb6c82,VERY GOOD
+159,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_wonderful.tpl,fpack/game/0000.fpk,3,2f5b04ba863d0a7e7a41ad465b7f13fae4e793f7e21b9e727619c25059663f9a,WONDERFUL
+159,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_wonderful.tpl,fpack/game/0000.fpk,4,2f5b04ba863d0a7e7a41ad465b7f13fae4e793f7e21b9e727619c25059663f9a,WONDERFUL
+160,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_yes.tpl,fpack/game/0000.fpk,3,50050f3864d50f04a5a74a47962b97bbd0d55ab0f7c94f375ea713fe811da439,YES
+160,en-graphic-label,battle_hud,/arc/timg/Mes_cmb_yes.tpl,fpack/game/0000.fpk,4,50050f3864d50f04a5a74a47962b97bbd0d55ab0f7c94f375ea713fe811da439,YES
+161,en-graphic-label,battle_hud,/arc/timg/Nar_Aerialrave.tpl,fpack/game/0000.fpk,3,d8a29dea3d7253222f2fe04573019dfc08869b29762a05c8f6c966d433b74f28,AIR COMBO!!
+161,en-graphic-label,battle_hud,/arc/timg/Nar_Aerialrave.tpl,fpack/game/0000.fpk,4,d8a29dea3d7253222f2fe04573019dfc08869b29762a05c8f6c966d433b74f28,AIR COMBO!!
+162,en-graphic-label,battle_hud,/arc/timg/Nar_Assult.tpl,fpack/game/0000.fpk,3,9497dcd268f35072034793979ccd72c29fc740769fdd451204cd7969572829de,ASSAULT!!
+162,en-graphic-label,battle_hud,/arc/timg/Nar_Assult.tpl,fpack/game/0000.fpk,4,9497dcd268f35072034793979ccd72c29fc740769fdd451204cd7969572829de,ASSAULT!!
+163,en-graphic-label,battle_hud,/arc/timg/Nar_Danger.tpl,fpack/game/0000.fpk,3,561df229ec494cf9079654f041fd239bad16b3a1582d0505291d9df4cefc2c06,DANGER
+163,en-graphic-label,battle_hud,/arc/timg/Nar_Danger.tpl,fpack/game/0000.fpk,4,561df229ec494cf9079654f041fd239bad16b3a1582d0505291d9df4cefc2c06,DANGER
+164,en-graphic-label,battle_hud,/arc/timg/Nar_FirstAttack.tpl,fpack/game/0000.fpk,3,5cf72c96d0b37bc55d95bdc09e5dd6531a6a9740ed57d9e8f3e8536c2e92b3db,FIRST ATTACK
+164,en-graphic-label,battle_hud,/arc/timg/Nar_FirstAttack.tpl,fpack/game/0000.fpk,4,5cf72c96d0b37bc55d95bdc09e5dd6531a6a9740ed57d9e8f3e8536c2e92b3db,FIRST ATTACK
+165,en-graphic-label,battle_hud,/arc/timg/Nar_TechHit.tpl,fpack/game/0000.fpk,3,6de020345c3c4718dccf7ac3950d4ebdfef111bd752fbd1763973957eb18d396,BREAK AWAY!!
+165,en-graphic-label,battle_hud,/arc/timg/Nar_TechHit.tpl,fpack/game/0000.fpk,4,6de020345c3c4718dccf7ac3950d4ebdfef111bd752fbd1763973957eb18d396,BREAK AWAY!!
+166,en-graphic-label,battle_hud,/arc/timg/NEW_HERO.tpl,fpack/game/0000.fpk,3,ac8bb08e91fb57e8ffa469a9039fc1e3cd61d4e06f9927255575478770652006,NEW HERO
+166,en-graphic-label,battle_hud,/arc/timg/NEW_HERO.tpl,fpack/game/0000.fpk,4,ac8bb08e91fb57e8ffa469a9039fc1e3cd61d4e06f9927255575478770652006,NEW HERO
+167,en-graphic-label,battle_hud,/arc/timg/STAGE.tpl,fpack/game/0000.fpk,3,d1b52e24239d8e5f6e662cfff736b7916c712b76f8c6b031564f4db11a73db74,STAGE
+167,en-graphic-label,battle_hud,/arc/timg/STAGE.tpl,fpack/game/0000.fpk,4,d1b52e24239d8e5f6e662cfff736b7916c712b76f8c6b031564f4db11a73db74,STAGE
+168,en-graphic-label,battle_hud,/arc/timg/STAGE_FINAL.tpl,fpack/game/0000.fpk,3,ed85b25e218145bdabd5d13ee06b53a83ef7c97c31591a7ef0900be42552d47e,FINAL STAGE
+168,en-graphic-label,battle_hud,/arc/timg/STAGE_FINAL.tpl,fpack/game/0000.fpk,4,ed85b25e218145bdabd5d13ee06b53a83ef7c97c31591a7ef0900be42552d47e,FINAL STAGE

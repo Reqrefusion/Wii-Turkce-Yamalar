@@ -1,0 +1,6669 @@
+<BANK>
+	<id>pausemenu</id>
+	<LINE>
+		<id>1</id>
+		<contents>DURAKLATILDI</contents>
+	</LINE>
+	<LINE>
+		<id>2</id>
+		<contents>SEÇENEKLER</contents>
+	</LINE>
+	<LINE>
+		<id>3</id>
+		<contents>TEKRAR OYNAT</contents>
+	</LINE>
+	<LINE>
+		<id>4</id>
+		<contents>ÇIK</contents>
+	</LINE>
+	<LINE>
+		<id>5</id>
+		<contents>DEVAM ET</contents>
+	</LINE>
+	<LINE>
+		<id>6</id>
+		<contents>OYNANI¥ SEÇENEKLER¢</contents>
+	</LINE>
+	<LINE>
+		<id>7</id>
+		<contents>SES SEÇENEKLER¢</contents>
+	</LINE>
+	<LINE>
+		<id>8</id>
+		<contents>KONTROLÖR SEÇENEKLER¢</contents>
+	</LINE>
+	<LINE>
+		<id>9</id>
+		<contents>tamam</contents>
+	</LINE>
+	<LINE>
+		<id>10</id>
+		<contents>Efekt</contents>
+	</LINE>
+	<LINE>
+		<id>11</id>
+		<contents>MÜZ¢K</contents>
+	</LINE>
+	<LINE>
+		<id>12</id>
+		<contents>Kalabal¡k</contents>
+	</LINE>
+	<LINE>
+		<id>13</id>
+		<contents>YORUM</contents>
+	</LINE>
+	<LINE>
+		<id>14</id>
+		<contents>ALTYAZILAR</contents>
+	</LINE>
+	<LINE>
+		<id>15</id>
+		<contents>AÇIK</contents>
+	</LINE>
+	<LINE>
+		<id>16</id>
+		<contents>KAPALI</contents>
+	</LINE>
+	<LINE>
+		<id>17</id>
+		<contents>3 nakavt kural¡</contents>
+	</LINE>
+	<LINE>
+		<id>18</id>
+		<contents>Z¢LLE KAYDET</contents>
+	</LINE>
+	<LINE>
+		<id>19</id>
+		<contents>YUVARLAK UZUNLUK</contents>
+	</LINE>
+	<LINE>
+		<id>20</id>
+		<contents>AKS¢YON TEKRARLARI</contents>
+	</LINE>
+	<LINE>
+		<id>21</id>
+		<contents>1 dakika</contents>
+	</LINE>
+	<LINE>
+		<id>22</id>
+		<contents>90 SAN¢YE</contents>
+	</LINE>
+	<LINE>
+		<id>23</id>
+		<contents>2 dakika</contents>
+	</LINE>
+	<LINE>
+		<id>24</id>
+		<contents>3 dakika</contents>
+	</LINE>
+	<LINE>
+		<id>25</id>
+		<contents>EVET</contents>
+	</LINE>
+	<LINE>
+		<id>26</id>
+		<contents>HAYIR</contents>
+	</LINE>
+	<LINE>
+		<id>27</id>
+		<contents>ANA MENÜYE DÖNÜN MÜ?</contents>
+	</LINE>
+	<LINE>
+		<id>28</id>
+		<contents>YORUM</contents>
+	</LINE>
+	<LINE>
+		<id>29</id>
+		<contents>Kalabal¡k</contents>
+	</LINE>
+	<LINE>
+		<id>30</id>
+		<contents>SEÇ</contents>
+	</LINE>
+	<LINE>
+		<id>31</id>
+		<contents>GER¢</contents>
+	</LINE>
+</BANK>
+<BANK>
+	<id>hud</id>
+	<LINE>
+		<id>1</id>
+		<contents>YUVARLAK %02d</contents>
+	</LINE>
+	<LINE>
+		<id>2</id>
+		<contents>RAK¢B¢ BEKL¢YORUZ</contents>
+	</LINE>
+	<LINE>
+		<id>3</id>
+		<contents>RAK¢PLE BA¨LANTI KAYBI</contents>
+	</LINE>
+</BANK>
+<BANK>
+	<id>fightresults</id>
+	<LINE>
+		<id>1</id>
+		<contents>OYUNCU YORUMUNU GÖNDER¢N</contents>
+	</LINE>
+	<LINE>
+		<id>2</id>
+		<contents>SONRAK¢</contents>
+	</LINE>
+	<LINE>
+		<id>3</id>
+		<contents>GER¢</contents>
+	</LINE>
+</BANK>
+<BANK>
+	<id>SUBTITLES</id>
+	<LINE>
+		<id>147</id>
+		<contents>Ve turnuva kemeri için mücadele ediyoruz...</contents>
+	</LINE>
+	<LINE>
+		<id>148</id>
+		<contents>Yar¡ final maç¡nda...</contents>
+	</LINE>
+	<LINE>
+		<id>149</id>
+		<contents>Çeyrek final maç¡nda...</contents>
+	</LINE>
+	<LINE>
+		<id>150</id>
+		<contents>Turnuvan¡n ilk turunda...</contents>
+	</LINE>
+	<LINE>
+		<id>151</id>
+		<contents>K¡rm¡z¡ kö£ede mücadele...</contents>
+	</LINE>
+	<LINE>
+		<id>152</id>
+		<contents>ve mavi kö£ede... ayr¡ca</contents>
+	</LINE>
+	<LINE>
+		<id>153</id>
+		<contents>Ve mavi kö£eden sava£mak...</contents>
+	</LINE>
+	<LINE>
+		<id>154</id>
+		<contents>Nakavtla kazanan</contents>
+	</LINE>
+	<LINE>
+		<id>155</id>
+		<contents>Teknik nakavtla kazanan...</contents>
+	</LINE>
+	<LINE>
+		<id>156</id>
+		<contents>Bölünmü£ kararla kazanan...</contents>
+	</LINE>
+	<LINE>
+		<id>157</id>
+		<contents>Ço¦unluk karar¡yla kazanan...</contents>
+	</LINE>
+	<LINE>
+		<id>158</id>
+		<contents>Oybirli¦iyle al¡nan kararla kazanan...</contents>
+	</LINE>
+	<LINE>
+		<id>159</id>
+		<contents>Bu mücadele berabere ilan edildi...</contents>
+	</LINE>
+	<LINE>
+		<id>160</id>
+		<contents>Dövü£ün durdurulmas¡yla kazanan...</contents>
+	</LINE>
+	<LINE>
+		<id>161</id>
+		<contents>Haz¡r olun arkada£lar.\nBakal¡m bu iki adam bu gece ringde neler ya£ayacak!</contents>
+	</LINE>
+	<LINE>
+		<id>162</id>
+		<contents>Tamam arkada£lar.\nBakal¡m bu iki adam¡n ringde neleri var!</contents>
+	</LINE>
+	<LINE>
+		<id>163</id>
+		<contents>Pekala millet,\ns¡rada iki sert vurucu aras¡nda bir kavga var.</contents>
+	</LINE>
+	<LINE>
+		<id>164</id>
+		<contents>Millet, The Firehouse'a ho£ geldiniz!\nS¡rada iki harika dövü£çü aras¡nda gerçek bir Battle Royale var!</contents>
+	</LINE>
+	<LINE>
+		<id>165</id>
+		<contents>Ho£ geldiniz bayanlar ve baylar,\nBu gece The Touchdown'da sizin için gerçek bir anla£mam¡z var!</contents>
+	</LINE>
+	<LINE>
+		<id>166</id>
+		<contents>¢yi ak£amlar Bayanlar ve Baylar!\nBu gecenin önemli etkinli¦ine ho£ geldiniz.</contents>
+	</LINE>
+	<LINE>
+		<id>1929</id>
+		<contents>Umar¡m yüksek uçan bir boks aksiyonuna haz¡rs¡n¡zd¡r!</contents>
+	</LINE>
+	<LINE>
+		<id>167</id>
+		<contents>Bayanlar ve baylar, bu gecenin ana etkinli¦i için\nSkyscraper Fitness Club'a ho£ geldiniz!</contents>
+	</LINE>
+	<LINE>
+		<id>168</id>
+		<contents>Skyscraper Fitness Club'da bu ö¦leden sonra düzenlenen\nözel kar£¡la£maya ho£ geldiniz!</contents>
+	</LINE>
+	<LINE>
+		<id>169</id>
+		<contents>Han¡mlar beyler, Skyscraper Fitness Club'daki\nbu ö¦leden sonran¡n ana kar£¡la£mas¡na ho£ geldiniz!</contents>
+	</LINE>
+	<LINE>
+		<id>170</id>
+		<contents>Haz¡r olun millet!\nBakal¡m bu iki adam bu gece ringde neler ya£ayacak!</contents>
+	</LINE>
+	<LINE>
+		<id>171</id>
+		<contents>Tamam, sakin olun, dövü£ tutkunlar¡!\nBakal¡m bu iki dövü£çünün ringde neleri var!</contents>
+	</LINE>
+	<LINE>
+		<id>172</id>
+		<contents>Ho£ geldiniz, dövü£ hayranlar¡!\nThe Docklands'teki bir sonraki maç bir alt kart yar¡£mas¡ olacak!</contents>
+	</LINE>
+	<LINE>
+		<id>173</id>
+		<contents>Ana etkinli¦e ho£ geldiniz.\nSonraki maç¡m¡z iki harika dövü£çünün kar£¡la£mas¡!</contents>
+	</LINE>
+	<LINE>
+		<id>174</id>
+		<contents>Hadi ba£layal¡m!</contents>
+	</LINE>
+	<LINE>
+		<id>1930</id>
+		<contents>Bu ak£am ringde\nmücadeleye haz¡r iki nakavt sanatç¡ya haz¡r olun!</contents>
+	</LINE>
+	<LINE>
+		<id>175</id>
+		<contents>Dünyaya neler yapabileceklerini göstermek için sab¡rs¡zlanan\niki muhte£em boksöre haz¡r olun!</contents>
+	</LINE>
+	<LINE>
+		<id>176</id>
+		<contents>¢£te ba£l¡yoruz millet! Bu geceki özel kar£¡la£mada\nkozlar¡n¡ payla£maya can atan iki müthi£ boksörümüz var!</contents>
+	</LINE>
+	<LINE>
+		<id>177</id>
+		<contents>Han¡mlar beyler, New Jersey Buz Arenas¡'nda\nbirinci s¡n¡f nakavt mücadelesine haz¡r olun!</contents>
+	</LINE>
+	<LINE>
+		<id>178</id>
+		<contents>Rodeo Drive bu gecenin muhte£em ana etkinli¦ine ev sahipli¦i yapmaktan gurur duyuyor!</contents>
+	</LINE>
+	<LINE>
+		<id>179</id>
+		<contents>Bayanlar ve baylar, Los Angeles'taki Rodeo Drive'da düzenlenen\nana etkinli¦e ho£ geldiniz!</contents>
+	</LINE>
+	<LINE>
+		<id>180</id>
+		<contents>Ho£ geldiniz bayanlar ve baylar.\nUmar¡z aksiyon dolu bir geceye haz¡rs¡n¡zd¡r!</contents>
+	</LINE>
+	<LINE>
+		<id>181</id>
+		<contents>Han¡mlar beyler, New York'un en iyi boks arenas¡ Madison Square Garden'a,\nbu ak£am¡n ana kar£¡la£mas¡na ho£ geldiniz! </contents>
+	</LINE>
+	<LINE>
+		<id>182</id>
+		<contents>Las Vegas'¡n en büyük dövü£ mekan¡ Emperor's Resort'a hepiniz ho£ geldiniz!\nBu gecenin devasa man£et yar¡£mas¡n¡n zaman¡ geldi!</contents>
+	</LINE>
+	<LINE>
+		<id>183</id>
+		<contents>The Emperor's Resort ana etkinli¦i sunmaktan gurur duyuyor!</contents>
+	</LINE>
+	<LINE>
+		<id>184</id>
+		<contents>Pekala dövü£ hayranlar¡, bu gecenin man£et yar¡£mas¡n¡n zaman¡ geldi!</contents>
+	</LINE>
+	<LINE>
+		<id>185</id>
+		<contents>¢yi ak£amlar, umar¡z bu ak£am £u ana kadarki kar£¡la£malardan memnun kalm¡£s¡n¡zd¡r.\n¥imdi size ana gösteri maç¡n¡ sunuyoruz.</contents>
+	</LINE>
+	<LINE>
+		<id>186</id>
+		<contents>Bu gece hepiniz için harika bir man£et mücadelemiz var.</contents>
+	</LINE>
+	<LINE>
+		<id>187</id>
+		<contents>Han¡mlar beyler, bu ak£am büyük bir mücadeleye\ntan¡kl¡k edecek olmak hepimiz için bir ayr¡cal¡k!</contents>
+	</LINE>
+	<LINE>
+		<id>188</id>
+		<contents>¢yi ak£amlar Bayanlar ve Baylar!\n¥imdi size bu gecenin önemli etkinli¦ini sunuyoruz</contents>
+	</LINE>
+	<LINE>
+		<id>189</id>
+		<contents>Han¡mlar beyler, Rodeo Drive'a ho£ geldiniz!\nBurada, Los Angeles'ta iki büyük boksörün müthi£ kar£¡la£mas¡n¡ izleyece¦iz!</contents>
+	</LINE>
+	<LINE>
+		<id>190</id>
+		<contents>Bayanlar ve baylar,\nhepimiz bu ak£am büyük bir kavgaya tan¡kl¡k etme ayr¡cal¡¦¡n¡ hissetmeliyiz!</contents>
+	</LINE>
+	<LINE>
+		<id>191</id>
+		<contents>Merhaba ve Trump Taj Mahal Casino Resort'a ho£ geldiniz</contents>
+	</LINE>
+	<LINE>
+		<id>192</id>
+		<contents>Sizin için harika bir mücadele haz¡rlad¡¦¡m¡z Atlantic City'deki Trump Tac Mahal'e\nho£ geldiniz.</contents>
+	</LINE>
+	<LINE>
+		<id>193</id>
+		<contents>Bayanlar ve baylar, Jordan Markas¡ size özel etkinli¦imizi sunmaktan gurur duyuyor</contents>
+	</LINE>
+	<LINE>
+		<id>194</id>
+		<contents>Bayanlar ve Baylar, 2K Sports size bir ba£ka harika e£le£meyi sunmaktan gurur duyuyor</contents>
+	</LINE>
+	<LINE>
+		<id>195</id>
+		<contents>DKTV taraf¡ndan\ndünya çap¡nda yay¡nlanacak olan uzun metrajl¡ filmimize herkesi ho£ geldiniz</contents>
+	</LINE>
+	<LINE>
+		<id>196</id>
+		<contents>Kingvision taraf¡ndan dünya çap¡nda\nyay¡nlanacak olan uzun metrajl¡ filmimize herkesi ho£ geldiniz</contents>
+	</LINE>
+	<LINE>
+		<id>197</id>
+		<contents>Don King.com taraf¡ndan\ndünya çap¡nda yay¡nlanacak olan uzun metrajl¡ filmimize herkesi ho£ geldiniz</contents>
+	</LINE>
+	<LINE>
+		<id>198</id>
+		<contents>Bayanlar ve Baylar,\nDon King öne ç¡kan dövü£ümüzü sunmaktan gurur duyuyor</contents>
+	</LINE>
+	<LINE>
+		<id>199</id>
+		<contents>Bayanlar ve Baylar,\nDon King Productions öne ç¡kan dövü£ümüzü sunmaktan gurur duyuyor</contents>
+	</LINE>
+	<LINE>
+		<id>200</id>
+		<contents>Alamos, Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>201</id>
+		<contents>Cezayir, Cezayir'den</contents>
+	</LINE>
+	<LINE>
+		<id>202</id>
+		<contents>Atlanta, Georgia'dan</contents>
+	</LINE>
+	<LINE>
+		<id>203</id>
+		<contents>Atlantic City, New Jersey'den</contents>
+	</LINE>
+	<LINE>
+		<id>204</id>
+		<contents>Atmore, Alabama'dan</contents>
+	</LINE>
+	<LINE>
+		<id>205</id>
+		<contents>Austin, Teksas'tan</contents>
+	</LINE>
+	<LINE>
+		<id>206</id>
+		<contents>Baltimore, Maryland'den</contents>
+	</LINE>
+	<LINE>
+		<id>207</id>
+		<contents>Bangkok, Tayland'dan</contents>
+	</LINE>
+	<LINE>
+		<id>208</id>
+		<contents>Pekin, Çin'den</contents>
+	</LINE>
+	<LINE>
+		<id>209</id>
+		<contents>Belfast, Kuzey ¢rlanda'dan</contents>
+	</LINE>
+	<LINE>
+		<id>210</id>
+		<contents>Berlin, Almanya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>211</id>
+		<contents>Beverly Hills, Kaliforniya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>212</id>
+		<contents>Birmingham, ¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>213</id>
+		<contents>Boston, Massachusetts'ten</contents>
+	</LINE>
+	<LINE>
+		<id>214</id>
+		<contents>Boulder, Colorado'dan</contents>
+	</LINE>
+	<LINE>
+		<id>215</id>
+		<contents>Brighton, ¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>216</id>
+		<contents>Brooklyn, New York'tan</contents>
+	</LINE>
+	<LINE>
+		<id>217</id>
+		<contents>Buenos Aires, Arjantin'den</contents>
+	</LINE>
+	<LINE>
+		<id>218</id>
+		<contents>Cape Town, Güney Afrika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>219</id>
+		<contents>Cardiff, Galler'den</contents>
+	</LINE>
+	<LINE>
+		<id>220</id>
+		<contents>Chicago, Illinois'den</contents>
+	</LINE>
+	<LINE>
+		<id>221</id>
+		<contents>Columbus, Mississippi'den</contents>
+	</LINE>
+	<LINE>
+		<id>222</id>
+		<contents>Dakar, Senegal'den</contents>
+	</LINE>
+	<LINE>
+		<id>223</id>
+		<contents>Detroit, Michigan'dan</contents>
+	</LINE>
+	<LINE>
+		<id>224</id>
+		<contents>Dublin, ¢rlanda'dan</contents>
+	</LINE>
+	<LINE>
+		<id>225</id>
+		<contents>Edinburgh, ¢skoçya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>226</id>
+		<contents>¢sveç'in Göteborg £ehrinden</contents>
+	</LINE>
+	<LINE>
+		<id>227</id>
+		<contents>Grand Rapids, Michigan'dan</contents>
+	</LINE>
+	<LINE>
+		<id>228</id>
+		<contents>Indianapolis, Indiana'dan</contents>
+	</LINE>
+	<LINE>
+		<id>229</id>
+		<contents>Jefferson, Kentucky'den</contents>
+	</LINE>
+	<LINE>
+		<id>230</id>
+		<contents>Jersey City, New Jersey'den</contents>
+	</LINE>
+	<LINE>
+		<id>231</id>
+		<contents>Johannesburg, Güney Afrika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>232</id>
+		<contents>Kingston, Jamaika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>233</id>
+		<contents>La Paz, Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>234</id>
+		<contents>Lagos, Nijerya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>235</id>
+		<contents>Las Vegas, Nevada'dan</contents>
+	</LINE>
+	<LINE>
+		<id>236</id>
+		<contents>Londra, ¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>237</id>
+		<contents>Los Angeles, Kaliforniya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>238</id>
+		<contents>Louisville, Kentucky'den</contents>
+	</LINE>
+	<LINE>
+		<id>239</id>
+		<contents>Macon, Georgia'dan</contents>
+	</LINE>
+	<LINE>
+		<id>240</id>
+		<contents>Madrid, ¢spanya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>241</id>
+		<contents>Managua, Nikaragua'dan</contents>
+	</LINE>
+	<LINE>
+		<id>242</id>
+		<contents>Manchester, ¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>243</id>
+		<contents>Marshall, Teksas'tan</contents>
+	</LINE>
+	<LINE>
+		<id>244</id>
+		<contents>Memphis, Tennessee'den</contents>
+	</LINE>
+	<LINE>
+		<id>245</id>
+		<contents>Mexico City, Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>246</id>
+		<contents>Miami Florida'dan</contents>
+	</LINE>
+	<LINE>
+		<id>247</id>
+		<contents>Mombasa, Kenya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>248</id>
+		<contents>Moskova, Rusya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>249</id>
+		<contents>New Orleans, Louisiana'dan</contents>
+	</LINE>
+	<LINE>
+		<id>250</id>
+		<contents>New York City'den</contents>
+	</LINE>
+	<LINE>
+		<id>251</id>
+		<contents>Newark, New Jersey'den</contents>
+	</LINE>
+	<LINE>
+		<id>252</id>
+		<contents>Newcastle, ¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>253</id>
+		<contents>Oklahoma City'den</contents>
+	</LINE>
+	<LINE>
+		<id>254</id>
+		<contents>Omaha, Nebraska'dan</contents>
+	</LINE>
+	<LINE>
+		<id>255</id>
+		<contents>Osaka, Japonya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>256</id>
+		<contents>Panama ¥ehri, Panama'dan</contents>
+	</LINE>
+	<LINE>
+		<id>257</id>
+		<contents>Fransa Pantin'den</contents>
+	</LINE>
+	<LINE>
+		<id>258</id>
+		<contents>Paris, Fransa'dan</contents>
+	</LINE>
+	<LINE>
+		<id>259</id>
+		<contents>Perth, Avustralya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>260</id>
+		<contents>Philadelphia, Pensilvanya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>261</id>
+		<contents>Phoenix, Arizona'dan</contents>
+	</LINE>
+	<LINE>
+		<id>262</id>
+		<contents>Pittsburgh, Pensilvanya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>263</id>
+		<contents>Pontiac, Michigan'dan</contents>
+	</LINE>
+	<LINE>
+		<id>264</id>
+		<contents>Porto Riko'dan</contents>
+	</LINE>
+	<LINE>
+		<id>265</id>
+		<contents>Roma, ¢talya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>266</id>
+		<contents>Rusya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>267</id>
+		<contents>Saint Louis, Missouri'den</contents>
+	</LINE>
+	<LINE>
+		<id>268</id>
+		<contents>¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>269</id>
+		<contents>Rusya'n¡n Saint Petersburg £ehrinden</contents>
+	</LINE>
+	<LINE>
+		<id>270</id>
+		<contents>San Diego, Kaliforniya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>271</id>
+		<contents>San Francisco, Kaliforniya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>272</id>
+		<contents>San Luis, Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>273</id>
+		<contents>Meksika, San Pablo'dan</contents>
+	</LINE>
+	<LINE>
+		<id>274</id>
+		<contents>Brezilya'n¡n Sao Paulo kentinden</contents>
+	</LINE>
+	<LINE>
+		<id>275</id>
+		<contents>Santiago, Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>276</id>
+		<contents>Seattle, Washington'dan</contents>
+	</LINE>
+	<LINE>
+		<id>277</id>
+		<contents>Sheffield, ¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>278</id>
+		<contents>Güney Carolina'dan</contents>
+	</LINE>
+	<LINE>
+		<id>279</id>
+		<contents>Stockholm, ¢sveç'ten</contents>
+	</LINE>
+	<LINE>
+		<id>280</id>
+		<contents>Swansea Galler'den</contents>
+	</LINE>
+	<LINE>
+		<id>281</id>
+		<contents>Sidney, Avustralya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>282</id>
+		<contents>Tampa, Florida'dan</contents>
+	</LINE>
+	<LINE>
+		<id>283</id>
+		<contents>Massachusetts'ten</contents>
+	</LINE>
+	<LINE>
+		<id>284</id>
+		<contents>Bronx, New York'tan</contents>
+	</LINE>
+	<LINE>
+		<id>285</id>
+		<contents>S¡rbistan Cumhuriyeti'nden</contents>
+	</LINE>
+	<LINE>
+		<id>286</id>
+		<contents>Tijuana, Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>287</id>
+		<contents>Tokyo, Japonya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>288</id>
+		<contents>Washington, D.C.'den</contents>
+	</LINE>
+	<LINE>
+		<id>289</id>
+		<contents>Wellington, Yeni Zelanda'dan</contents>
+	</LINE>
+	<LINE>
+		<id>290</id>
+		<contents>Wilmington, Güney Karolina'dan</contents>
+	</LINE>
+	<LINE>
+		<id>291</id>
+		<contents>Hampton, Virginia'dan</contents>
+	</LINE>
+	<LINE>
+		<id>292</id>
+		<contents>Scottsdale, Arizona'dan</contents>
+	</LINE>
+	<LINE>
+		<id>293</id>
+		<contents>Beyaz Rusya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>294</id>
+		<contents>West Palm Beach, Florida'dan</contents>
+	</LINE>
+	<LINE>
+		<id>295</id>
+		<contents>Cincinnati, Ohio'dan</contents>
+	</LINE>
+	<LINE>
+		<id>296</id>
+		<contents>Chelsea, Massachusetts'ten</contents>
+	</LINE>
+	<LINE>
+		<id>297</id>
+		<contents>Galler'den</contents>
+	</LINE>
+	<LINE>
+		<id>298</id>
+		<contents>Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>299</id>
+		<contents>Teksas'tan</contents>
+	</LINE>
+	<LINE>
+		<id>300</id>
+		<contents>Kaliforniya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>301</id>
+		<contents>Ohio'dan</contents>
+	</LINE>
+	<LINE>
+		<id>302</id>
+		<contents>Illinois'den</contents>
+	</LINE>
+	<LINE>
+		<id>303</id>
+		<contents>Pensilvanya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>304</id>
+		<contents>Malavi Cumhuriyeti'nden</contents>
+	</LINE>
+	<LINE>
+		<id>305</id>
+		<contents>Mississippi'den</contents>
+	</LINE>
+	<LINE>
+		<id>306</id>
+		<contents>Bayanlar ve baylar -</contents>
+	</LINE>
+	<LINE>
+		<id>1931</id>
+		<contents>benzeri görülmemi£ bir durum olsa da,\nmeydan okuyan ki£i ilk önce ortaya ç¡kmay¡ reddediyor.</contents>
+	</LINE>
+	<LINE>
+		<id>1932</id>
+		<contents>Zaten unvan¡ elinde tuttu¦unu iddia ediyor.</contents>
+	</LINE>
+	<LINE>
+		<id>307</id>
+		<contents>Daha fazla gecikmeyi önlemek için £ampiyon, habersiz\n ringe yürümeyi kabul etti -</contents>
+	</LINE>
+	<LINE>
+		<id>1933</id>
+		<contents>...rakip ona kat¡ld¡¦¡nda\ntan¡t¡mlar¡n takip edece¦i yer.</contents>
+	</LINE>
+	<LINE>
+		<id>308</id>
+		<contents>Mavi kö£eden boks yapmak,</contents>
+	</LINE>
+	<LINE>
+		<id>309</id>
+		<contents>K¡rm¡z¡ kö£eden boks yap¡yor,</contents>
+	</LINE>
+	<LINE>
+		<id>310</id>
+		<contents>K¡rm¡z¡ kö£eden boks yap¡yor,</contents>
+	</LINE>
+	<LINE>
+		<id>1934</id>
+		<contents>Afrika'dan Malavi Cumhuriyeti'ni temsilen..</contents>
+	</LINE>
+	<LINE>
+		<id>1935</id>
+		<contents>Meydan okuyan - BO-MA-NI!</contents>
+	</LINE>
+	<LINE>
+		<id>311</id>
+		<contents>Mavi kö£eden boks yapmak,</contents>
+	</LINE>
+	<LINE>
+		<id>1936</id>
+		<contents>Afrika'dan Malavi Cumhuriyeti'ni temsilen...</contents>
+	</LINE>
+	<LINE>
+		<id>1937</id>
+		<contents>Meydan okuyan: BO-MA-NI!</contents>
+	</LINE>
+	<LINE>
+		<id>312</id>
+		<contents>Drifter</contents>
+	</LINE>
+	<LINE>
+		<id>313</id>
+		<contents>Titan</contents>
+	</LINE>
+	<LINE>
+		<id>314</id>
+		<contents>Canavar</contents>
+	</LINE>
+	<LINE>
+		<id>315</id>
+		<contents>Profesör</contents>
+	</LINE>
+	<LINE>
+		<id>316</id>
+		<contents>Ejderha</contents>
+	</LINE>
+	<LINE>
+		<id>317</id>
+		<contents>Mojo Adam</contents>
+	</LINE>
+	<LINE>
+		<id>318</id>
+		<contents>Dinamit</contents>
+	</LINE>
+	<LINE>
+		<id>319</id>
+		<contents>Prens</contents>
+	</LINE>
+	<LINE>
+		<id>320</id>
+		<contents>Teksas Meksika</contents>
+	</LINE>
+	<LINE>
+		<id>321</id>
+		<contents>T-Rex</contents>
+	</LINE>
+	<LINE>
+		<id>322</id>
+		<contents>Bask¡n</contents>
+	</LINE>
+	<LINE>
+		<id>323</id>
+		<contents>Korkunç</contents>
+	</LINE>
+	<LINE>
+		<id>324</id>
+		<contents>Maestro</contents>
+	</LINE>
+	<LINE>
+		<id>325</id>
+		<contents>Bebek Yüzlü Suikastç¡</contents>
+	</LINE>
+	<LINE>
+		<id>326</id>
+		<contents>Boogieman</contents>
+	</LINE>
+	<LINE>
+		<id>327</id>
+		<contents>Bombac¡</contents>
+	</LINE>
+	<LINE>
+		<id>328</id>
+		<contents>El Ba£kan</contents>
+	</LINE>
+	<LINE>
+		<id>329</id>
+		<contents>Deprem</contents>
+	</LINE>
+	<LINE>
+		<id>330</id>
+		<contents>Oyuncu</contents>
+	</LINE>
+	<LINE>
+		<id>331</id>
+		<contents>¥erif</contents>
+	</LINE>
+	<LINE>
+		<id>332</id>
+		<contents>A¦r¡ Profesörü</contents>
+	</LINE>
+	<LINE>
+		<id>333</id>
+		<contents>eklemler</contents>
+	</LINE>
+	<LINE>
+		<id>334</id>
+		<contents>Köpekbal¡¦¡</contents>
+	</LINE>
+	<LINE>
+		<id>335</id>
+		<contents>gök gürültüsü</contents>
+	</LINE>
+	<LINE>
+		<id>336</id>
+		<contents>Kurt</contents>
+	</LINE>
+	<LINE>
+		<id>337</id>
+		<contents>Canavar</contents>
+	</LINE>
+	<LINE>
+		<id>338</id>
+		<contents>Koç</contents>
+	</LINE>
+	<LINE>
+		<id>339</id>
+		<contents>Duman</contents>
+	</LINE>
+	<LINE>
+		<id>340</id>
+		<contents>Gladyatör</contents>
+	</LINE>
+	<LINE>
+		<id>341</id>
+		<contents>Slasher</contents>
+	</LINE>
+	<LINE>
+		<id>342</id>
+		<contents>K¡zg¡n Ejderha</contents>
+	</LINE>
+	<LINE>
+		<id>343</id>
+		<contents>Doland¡r¡c¡</contents>
+	</LINE>
+	<LINE>
+		<id>344</id>
+		<contents>¥ok edici</contents>
+	</LINE>
+	<LINE>
+		<id>345</id>
+		<contents>Beyefendi</contents>
+	</LINE>
+	<LINE>
+		<id>346</id>
+		<contents>Çene K¡r¡c¡</contents>
+	</LINE>
+	<LINE>
+		<id>347</id>
+		<contents>Zehirli</contents>
+	</LINE>
+	<LINE>
+		<id>348</id>
+		<contents>Y¡k¡m Dükü</contents>
+	</LINE>
+	<LINE>
+		<id>349</id>
+		<contents>Avc¡</contents>
+	</LINE>
+	<LINE>
+		<id>350</id>
+		<contents>Rahip</contents>
+	</LINE>
+	<LINE>
+		<id>351</id>
+		<contents>Timsah</contents>
+	</LINE>
+	<LINE>
+		<id>352</id>
+		<contents>Kas¡rga</contents>
+	</LINE>
+	<LINE>
+		<id>353</id>
+		<contents>Gizem</contents>
+	</LINE>
+	<LINE>
+		<id>354</id>
+		<contents>Genel</contents>
+	</LINE>
+	<LINE>
+		<id>355</id>
+		<contents>Vampir</contents>
+	</LINE>
+	<LINE>
+		<id>356</id>
+		<contents>Suikastç¡</contents>
+	</LINE>
+	<LINE>
+		<id>357</id>
+		<contents>Kraken</contents>
+	</LINE>
+	<LINE>
+		<id>358</id>
+		<contents>El Corso</contents>
+	</LINE>
+	<LINE>
+		<id>359</id>
+		<contents>El Jaco</contents>
+	</LINE>
+	<LINE>
+		<id>360</id>
+		<contents>El Bestia</contents>
+	</LINE>
+	<LINE>
+		<id>361</id>
+		<contents>El Pantera</contents>
+	</LINE>
+	<LINE>
+		<id>362</id>
+		<contents>El Barracuda</contents>
+	</LINE>
+	<LINE>
+		<id>363</id>
+		<contents>El Rompehuesos</contents>
+	</LINE>
+	<LINE>
+		<id>364</id>
+		<contents>H''</contents>
+	</LINE>
+	<LINE>
+		<id>365</id>
+		<contents>Chuck Pender</contents>
+	</LINE>
+	<LINE>
+		<id>366</id>
+		<contents>Rudy La Starza</contents>
+	</LINE>
+	<LINE>
+		<id>367</id>
+		<contents>K¡rm¡z¡ Musto</contents>
+	</LINE>
+	<LINE>
+		<id>368</id>
+		<contents>Grant Harris</contents>
+	</LINE>
+	<LINE>
+		<id>369</id>
+		<contents>Phil Turner</contents>
+	</LINE>
+	<LINE>
+		<id>370</id>
+		<contents>James Moore</contents>
+	</LINE>
+	<LINE>
+		<id>371</id>
+		<contents>Tom ''Kombo'' Collins</contents>
+	</LINE>
+	<LINE>
+		<id>372</id>
+		<contents>Danny ''Sessiz Suikastç¡'' Troy</contents>
+	</LINE>
+	<LINE>
+		<id>373</id>
+		<contents>Nino ''Nano-Sec'' Basilio</contents>
+	</LINE>
+	<LINE>
+		<id>374</id>
+		<contents>Nigel ''Bigg Market'' Olson</contents>
+	</LINE>
+	<LINE>
+		<id>375</id>
+		<contents>Jeremiah ''Gurur'' McBride</contents>
+	</LINE>
+	<LINE>
+		<id>376</id>
+		<contents>Dave ''Pittsburgh'dan Pitbull'' Saraç</contents>
+	</LINE>
+	<LINE>
+		<id>377</id>
+		<contents>Azumah ''Bazuka'' Griffiths</contents>
+	</LINE>
+	<LINE>
+		<id>378</id>
+		<contents>Terry ''Sakson'' Saxton</contents>
+	</LINE>
+	<LINE>
+		<id>379</id>
+		<contents>Dell ''Geçit Töreni'' Slade</contents>
+	</LINE>
+	<LINE>
+		<id>380</id>
+		<contents>Aaron ''Y¡lan Bal¡¦¡'' Miller</contents>
+	</LINE>
+	<LINE>
+		<id>381</id>
+		<contents>Marco ''Çelik Çene'' Rossi</contents>
+	</LINE>
+	<LINE>
+		<id>382</id>
+		<contents>Sven ''ZZ'' Zurilo</contents>
+	</LINE>
+	<LINE>
+		<id>383</id>
+		<contents>Montell ''Cehenneme Ho£ Geldiniz'' Bennett</contents>
+	</LINE>
+	<LINE>
+		<id>384</id>
+		<contents>Fernando ''Tehlike'' Perez</contents>
+	</LINE>
+	<LINE>
+		<id>385</id>
+		<contents>Ezzard ''Büyücü'' Layne</contents>
+	</LINE>
+	<LINE>
+		<id>386</id>
+		<contents>Vassily ''Ka-boom'' Kablov</contents>
+	</LINE>
+	<LINE>
+		<id>387</id>
+		<contents>Tyrone ''Zorba'' Norris</contents>
+	</LINE>
+	<LINE>
+		<id>388</id>
+		<contents>Mick ''Grynch'' Lynch</contents>
+	</LINE>
+	<LINE>
+		<id>389</id>
+		<contents>Ramone ''Capone'' Sanchez</contents>
+	</LINE>
+	<LINE>
+		<id>390</id>
+		<contents>Babo ''Jab-o'' Bratton</contents>
+	</LINE>
+	<LINE>
+		<id>391</id>
+		<contents>¢sa ''Silva Kur£unu'' Silva</contents>
+	</LINE>
+	<LINE>
+		<id>392</id>
+		<contents>Nyack ''Sald¡r¡'' Dörtlüsü</contents>
+	</LINE>
+	<LINE>
+		<id>393</id>
+		<contents>Tyler ''Kas¡rga'' Genç</contents>
+	</LINE>
+	<LINE>
+		<id>394</id>
+		<contents>Milton ''Erime'' Forrest</contents>
+	</LINE>
+	<LINE>
+		<id>395</id>
+		<contents>O'Neil ''Süpernova'' Çan¡</contents>
+	</LINE>
+	<LINE>
+		<id>396</id>
+		<contents>Eugene ''F¡r¡nc¡'' F¡r¡nc¡</contents>
+	</LINE>
+	<LINE>
+		<id>397</id>
+		<contents>Enzo ''Big Mac'' Maccarinelli</contents>
+	</LINE>
+	<LINE>
+		<id>398</id>
+		<contents>Shane ''Ac¡y¡ Hisset'' Mandell</contents>
+	</LINE>
+	<LINE>
+		<id>399</id>
+		<contents>Hector ''Meksikal¡-Kim-Yapabilir'' Gomez</contents>
+	</LINE>
+	<LINE>
+		<id>400</id>
+		<contents>Karl ''Buz Adam'' Svenson</contents>
+	</LINE>
+	<LINE>
+		<id>401</id>
+		<contents>Samuel ''Nijerya Kabusu'' Peter</contents>
+	</LINE>
+	<LINE>
+		<id>402</id>
+		<contents>Shannon ''Top'' Briggs</contents>
+	</LINE>
+	<LINE>
+		<id>403</id>
+		<contents>Wladimir ''Çelik Çekiç'' Klitschko</contents>
+	</LINE>
+	<LINE>
+		<id>404</id>
+		<contents>Nikolai ''Rus Devi'' Valuev</contents>
+	</LINE>
+	<LINE>
+		<id>405</id>
+		<contents>Terry ''Korkunç Terry'' Parkhurst</contents>
+	</LINE>
+	<LINE>
+		<id>406</id>
+		<contents>Çad ''Kötü'' Dawson</contents>
+	</LINE>
+	<LINE>
+		<id>407</id>
+		<contents>Steve ''¢ki Sol'' Cunningham</contents>
+	</LINE>
+	<LINE>
+		<id>408</id>
+		<contents>Bomani</contents>
+	</LINE>
+	<LINE>
+		<id>409</id>
+		<contents>Andrew ''Güçlü Kutup'' Golota</contents>
+	</LINE>
+	<LINE>
+		<id>410</id>
+		<contents>Jean-Marc ''Ni£anc¡'' Mormeck</contents>
+	</LINE>
+	<LINE>
+		<id>411</id>
+		<contents>Daniele ''El Pillin'' Santos</contents>
+	</LINE>
+	<LINE>
+		<id>412</id>
+		<contents>Cory ''Yeni Nesil'' Spinks</contents>
+	</LINE>
+	<LINE>
+		<id>413</id>
+		<contents>Roman ''Cehennemde Yap¡lm¡£'' Karmazin</contents>
+	</LINE>
+	<LINE>
+		<id>414</id>
+		<contents>Ricardo ''El Matador'' Mayorga</contents>
+	</LINE>
+	<LINE>
+		<id>415</id>
+		<contents>Devon ''Büyük ¢skender'' ¢skender</contents>
+	</LINE>
+	<LINE>
+		<id>416</id>
+		<contents>Ivan ''Korkunç'' Kirpa</contents>
+	</LINE>
+	<LINE>
+		<id>417</id>
+		<contents>Luis ''¢nsan Dövmesi'' Collazo</contents>
+	</LINE>
+	<LINE>
+		<id>418</id>
+		<contents>Nate ''Galaxxy Sava£ç¡s¡'' Campbell</contents>
+	</LINE>
+	<LINE>
+		<id>419</id>
+		<contents>Elio ''Çocuk'' Rojas</contents>
+	</LINE>
+	<LINE>
+		<id>420</id>
+		<contents>Howard ''H'' Beyaz</contents>
+	</LINE>
+	<LINE>
+		<id>421</id>
+		<contents>Sergei ''Beyaz Kurt'' Liakhovich</contents>
+	</LINE>
+	<LINE>
+		<id>422</id>
+		<contents>John ''Sessiz Adam'' Ruiz</contents>
+	</LINE>
+	<LINE>
+		<id>423</id>
+		<contents>Larry ''Efsane'' Donald</contents>
+	</LINE>
+	<LINE>
+		<id>424</id>
+		<contents>Jameel ''Büyük Zaman'' McCline</contents>
+	</LINE>
+	<LINE>
+		<id>425</id>
+		<contents>Oleg ''Büyük O'' Maskaev</contents>
+	</LINE>
+	<LINE>
+		<id>426</id>
+		<contents>Edison ''Pantera'' Miranda</contents>
+	</LINE>
+	<LINE>
+		<id>427</id>
+		<contents>Kelly ''Hayalet'' Pavlik</contents>
+	</LINE>
+	<LINE>
+		<id>428</id>
+		<contents>Arthur ''Kral Arthur'' ¢brahim</contents>
+	</LINE>
+	<LINE>
+		<id>429</id>
+		<contents>Joe ''Galler'in Gururu'' Calzaghe</contents>
+	</LINE>
+	<LINE>
+		<id>430</id>
+		<contents>André ''Mike'' Berto</contents>
+	</LINE>
+	<LINE>
+		<id>431</id>
+		<contents>Ricky ''Tetikçi'' Hatton</contents>
+	</LINE>
+	<LINE>
+		<id>432</id>
+		<contents>Julio César ''J.C.'' Chávez Jr.</contents>
+	</LINE>
+	<LINE>
+		<id>433</id>
+		<contents>José Luis ''El Temible'' Castillo</contents>
+	</LINE>
+	<LINE>
+		<id>434</id>
+		<contents>Juan ''Bebek Bo¦a'' Díaz</contents>
+	</LINE>
+	<LINE>
+		<id>435</id>
+		<contents>Joan ''El Pequeño Tyson'' Guzmán</contents>
+	</LINE>
+	<LINE>
+		<id>436</id>
+		<contents>Joel ''El Cepillo'' Cassamayor</contents>
+	</LINE>
+	<LINE>
+		<id>437</id>
+		<contents>Julio ''The Kidd'' Díaz</contents>
+	</LINE>
+	<LINE>
+		<id>438</id>
+		<contents>Juan Manuel ''Dinamita'' Márquez</contents>
+	</LINE>
+	<LINE>
+		<id>439</id>
+		<contents>Vic ''Öfkeli Bo¦a'' Darchinyan</contents>
+	</LINE>
+	<LINE>
+		<id>440</id>
+		<contents>Chris ''Ejderha'' John</contents>
+	</LINE>
+	<LINE>
+		<id>441</id>
+		<contents>Daniel ''Aslan León'' Ponce de León</contents>
+	</LINE>
+	<LINE>
+		<id>442</id>
+		<contents>Rocky ''Brockton Gi£e Rekortmeni'' Marciano</contents>
+	</LINE>
+	<LINE>
+		<id>443</id>
+		<contents>Joe ''Kahverengi Bombac¡'' Louis</contents>
+	</LINE>
+	<LINE>
+		<id>444</id>
+		<contents>James ''Külkedisi Adam'' Braddock</contents>
+	</LINE>
+	<LINE>
+		<id>445</id>
+		<contents>Floyd ''Boksun Beyefendisi'' Patterson</contents>
+	</LINE>
+	<LINE>
+		<id>446</id>
+		<contents>Max ''Livermore Larupper'' Baer</contents>
+	</LINE>
+	<LINE>
+		<id>447</id>
+		<contents>Archie ''Eski Firavun Faresi'' Moore</contents>
+	</LINE>
+	<LINE>
+		<id>448</id>
+		<contents>Larry ''Do¦u Suikastç¡s¡'' Holmes</contents>
+	</LINE>
+	<LINE>
+		<id>449</id>
+		<contents>Nigel ''Karanl¡k Yok Edici'' Benn</contents>
+	</LINE>
+	<LINE>
+		<id>450</id>
+		<contents>Chris ''Tek Kelimeyle En ¢yisi'' Eubank</contents>
+	</LINE>
+	<LINE>
+		<id>451</id>
+		<contents>Ken ''Çene K¡r¡c¡'' Norton</contents>
+	</LINE>
+	<LINE>
+		<id>452</id>
+		<contents>Drifter</contents>
+	</LINE>
+	<LINE>
+		<id>453</id>
+		<contents>Titan</contents>
+	</LINE>
+	<LINE>
+		<id>454</id>
+		<contents>Canavar</contents>
+	</LINE>
+	<LINE>
+		<id>455</id>
+		<contents>Profesör</contents>
+	</LINE>
+	<LINE>
+		<id>456</id>
+		<contents>Ejderha</contents>
+	</LINE>
+	<LINE>
+		<id>457</id>
+		<contents>Mojo Adam</contents>
+	</LINE>
+	<LINE>
+		<id>458</id>
+		<contents>Dinamit</contents>
+	</LINE>
+	<LINE>
+		<id>459</id>
+		<contents>Prens</contents>
+	</LINE>
+	<LINE>
+		<id>460</id>
+		<contents>Teksas Meksika</contents>
+	</LINE>
+	<LINE>
+		<id>461</id>
+		<contents>T-Rex</contents>
+	</LINE>
+	<LINE>
+		<id>462</id>
+		<contents>Bask¡n</contents>
+	</LINE>
+	<LINE>
+		<id>463</id>
+		<contents>Korkunç</contents>
+	</LINE>
+	<LINE>
+		<id>464</id>
+		<contents>Maestro</contents>
+	</LINE>
+	<LINE>
+		<id>465</id>
+		<contents>Bebek Yüzlü Suikastç¡</contents>
+	</LINE>
+	<LINE>
+		<id>466</id>
+		<contents>Boogieman</contents>
+	</LINE>
+	<LINE>
+		<id>467</id>
+		<contents>Bombac¡</contents>
+	</LINE>
+	<LINE>
+		<id>468</id>
+		<contents>El Ba£kan</contents>
+	</LINE>
+	<LINE>
+		<id>469</id>
+		<contents>Deprem</contents>
+	</LINE>
+	<LINE>
+		<id>470</id>
+		<contents>Oyuncu</contents>
+	</LINE>
+	<LINE>
+		<id>471</id>
+		<contents>¥erif</contents>
+	</LINE>
+	<LINE>
+		<id>472</id>
+		<contents>A¦r¡ Profesörü</contents>
+	</LINE>
+	<LINE>
+		<id>473</id>
+		<contents>eklemler</contents>
+	</LINE>
+	<LINE>
+		<id>474</id>
+		<contents>Köpekbal¡¦¡</contents>
+	</LINE>
+	<LINE>
+		<id>475</id>
+		<contents>gök gürültüsü</contents>
+	</LINE>
+	<LINE>
+		<id>476</id>
+		<contents>Kurt</contents>
+	</LINE>
+	<LINE>
+		<id>477</id>
+		<contents>Canavar</contents>
+	</LINE>
+	<LINE>
+		<id>478</id>
+		<contents>Koç</contents>
+	</LINE>
+	<LINE>
+		<id>479</id>
+		<contents>Duman</contents>
+	</LINE>
+	<LINE>
+		<id>480</id>
+		<contents>Gladyatör</contents>
+	</LINE>
+	<LINE>
+		<id>481</id>
+		<contents>Slasher</contents>
+	</LINE>
+	<LINE>
+		<id>482</id>
+		<contents>K¡zg¡n Ejderha</contents>
+	</LINE>
+	<LINE>
+		<id>483</id>
+		<contents>Doland¡r¡c¡</contents>
+	</LINE>
+	<LINE>
+		<id>484</id>
+		<contents>¥ok edici</contents>
+	</LINE>
+	<LINE>
+		<id>485</id>
+		<contents>Beyefendi</contents>
+	</LINE>
+	<LINE>
+		<id>486</id>
+		<contents>Çene K¡r¡c¡</contents>
+	</LINE>
+	<LINE>
+		<id>487</id>
+		<contents>Zehirli</contents>
+	</LINE>
+	<LINE>
+		<id>488</id>
+		<contents>Y¡k¡m Dükü</contents>
+	</LINE>
+	<LINE>
+		<id>489</id>
+		<contents>Avc¡</contents>
+	</LINE>
+	<LINE>
+		<id>490</id>
+		<contents>Rahip</contents>
+	</LINE>
+	<LINE>
+		<id>491</id>
+		<contents>Timsah</contents>
+	</LINE>
+	<LINE>
+		<id>492</id>
+		<contents>Kas¡rga</contents>
+	</LINE>
+	<LINE>
+		<id>493</id>
+		<contents>Gizem</contents>
+	</LINE>
+	<LINE>
+		<id>494</id>
+		<contents>Genel</contents>
+	</LINE>
+	<LINE>
+		<id>495</id>
+		<contents>Vampir</contents>
+	</LINE>
+	<LINE>
+		<id>496</id>
+		<contents>Suikastç¡</contents>
+	</LINE>
+	<LINE>
+		<id>497</id>
+		<contents>Kraken</contents>
+	</LINE>
+	<LINE>
+		<id>498</id>
+		<contents>El Corso</contents>
+	</LINE>
+	<LINE>
+		<id>499</id>
+		<contents>El Jaco</contents>
+	</LINE>
+	<LINE>
+		<id>500</id>
+		<contents>El Bestia</contents>
+	</LINE>
+	<LINE>
+		<id>501</id>
+		<contents>El Pantera</contents>
+	</LINE>
+	<LINE>
+		<id>502</id>
+		<contents>El Barracuda</contents>
+	</LINE>
+	<LINE>
+		<id>503</id>
+		<contents>El Rompehuesos</contents>
+	</LINE>
+	<LINE>
+		<id>504</id>
+		<contents>H''</contents>
+	</LINE>
+	<LINE>
+		<id>505</id>
+		<contents>Chuck Pender</contents>
+	</LINE>
+	<LINE>
+		<id>506</id>
+		<contents>Rudy La Starza</contents>
+	</LINE>
+	<LINE>
+		<id>507</id>
+		<contents>K¡rm¡z¡ Musto</contents>
+	</LINE>
+	<LINE>
+		<id>508</id>
+		<contents>Grant Harris</contents>
+	</LINE>
+	<LINE>
+		<id>509</id>
+		<contents>Phil Turner</contents>
+	</LINE>
+	<LINE>
+		<id>510</id>
+		<contents>James Moore</contents>
+	</LINE>
+	<LINE>
+		<id>511</id>
+		<contents>Tom ''Kombo'' Collins</contents>
+	</LINE>
+	<LINE>
+		<id>512</id>
+		<contents>Danny ''Sessiz Suikastç¡'' Troy</contents>
+	</LINE>
+	<LINE>
+		<id>513</id>
+		<contents>Nino ''Nano-Sec'' Basilio</contents>
+	</LINE>
+	<LINE>
+		<id>514</id>
+		<contents>Nigel ''Bigg Market'' Olson</contents>
+	</LINE>
+	<LINE>
+		<id>515</id>
+		<contents>Jeremiah ''Gurur'' McBride</contents>
+	</LINE>
+	<LINE>
+		<id>516</id>
+		<contents>Dave ''Pittsburgh'dan Pitbull'' Saraç</contents>
+	</LINE>
+	<LINE>
+		<id>517</id>
+		<contents>Azumah ''Bazuka'' Griffiths</contents>
+	</LINE>
+	<LINE>
+		<id>518</id>
+		<contents>Terry ''Sakson'' Saxton</contents>
+	</LINE>
+	<LINE>
+		<id>519</id>
+		<contents>Dell ''Geçit Töreni'' Slade</contents>
+	</LINE>
+	<LINE>
+		<id>520</id>
+		<contents>Aaron ''Y¡lan Bal¡¦¡'' Miller</contents>
+	</LINE>
+	<LINE>
+		<id>521</id>
+		<contents>Marco ''Çelik Çene'' Rossi</contents>
+	</LINE>
+	<LINE>
+		<id>522</id>
+		<contents>Sven ''ZZ'' Zurilo</contents>
+	</LINE>
+	<LINE>
+		<id>523</id>
+		<contents>Montell ''Cehenneme Ho£ Geldiniz'' Bennett</contents>
+	</LINE>
+	<LINE>
+		<id>524</id>
+		<contents>Fernando ''Tehlike'' Perez</contents>
+	</LINE>
+	<LINE>
+		<id>525</id>
+		<contents>Ezzard ''Büyücü'' Layne</contents>
+	</LINE>
+	<LINE>
+		<id>526</id>
+		<contents>Vassily ''Ka-boom'' Kablov</contents>
+	</LINE>
+	<LINE>
+		<id>527</id>
+		<contents>Tyrone ''Zorba'' Norris</contents>
+	</LINE>
+	<LINE>
+		<id>528</id>
+		<contents>Mick ''Grynch'' Lynch</contents>
+	</LINE>
+	<LINE>
+		<id>529</id>
+		<contents>Ramone ''Capone'' Sanchez</contents>
+	</LINE>
+	<LINE>
+		<id>530</id>
+		<contents>Babo ''Jab-o'' Bratton</contents>
+	</LINE>
+	<LINE>
+		<id>531</id>
+		<contents>¢sa ''Silva Kur£unu'' Silva</contents>
+	</LINE>
+	<LINE>
+		<id>532</id>
+		<contents>Nyack ''Sald¡r¡'' Dörtlüsü</contents>
+	</LINE>
+	<LINE>
+		<id>533</id>
+		<contents>Tyler ''Kas¡rga'' Genç</contents>
+	</LINE>
+	<LINE>
+		<id>534</id>
+		<contents>Milton ''Erime'' Forrest</contents>
+	</LINE>
+	<LINE>
+		<id>535</id>
+		<contents>O'Neil ''Süpernova'' Çan¡</contents>
+	</LINE>
+	<LINE>
+		<id>536</id>
+		<contents>Eugene ''F¡r¡nc¡'' F¡r¡nc¡</contents>
+	</LINE>
+	<LINE>
+		<id>537</id>
+		<contents>Enzo ''Big Mac'' Maccarinelli</contents>
+	</LINE>
+	<LINE>
+		<id>538</id>
+		<contents>Shane ''Ac¡y¡ Hisset'' Mandell</contents>
+	</LINE>
+	<LINE>
+		<id>539</id>
+		<contents>Hector ''Meksikal¡-Kim-Yapabilir'' Gomez</contents>
+	</LINE>
+	<LINE>
+		<id>540</id>
+		<contents>Karl ''Buz Adam'' Svenson</contents>
+	</LINE>
+	<LINE>
+		<id>541</id>
+		<contents>Samuel ''Nijerya Kabusu'' Peter</contents>
+	</LINE>
+	<LINE>
+		<id>542</id>
+		<contents>Shannon ''Top'' Briggs</contents>
+	</LINE>
+	<LINE>
+		<id>543</id>
+		<contents>Wladimir ''Çelik Çekiç'' Klitschko</contents>
+	</LINE>
+	<LINE>
+		<id>544</id>
+		<contents>Nikolai ''Rus Devi'' Valuev</contents>
+	</LINE>
+	<LINE>
+		<id>545</id>
+		<contents>Terry ''Korkunç Terry'' Parkhurst</contents>
+	</LINE>
+	<LINE>
+		<id>546</id>
+		<contents>Çad ''Kötü'' Dawson</contents>
+	</LINE>
+	<LINE>
+		<id>547</id>
+		<contents>Steve ''¢ki Sol'' Cunningham</contents>
+	</LINE>
+	<LINE>
+		<id>548</id>
+		<contents>Bomani</contents>
+	</LINE>
+	<LINE>
+		<id>549</id>
+		<contents>Andrew ''Güçlü Kutup'' Golota</contents>
+	</LINE>
+	<LINE>
+		<id>550</id>
+		<contents>Jean-Marc ''Ni£anc¡'' Mormeck</contents>
+	</LINE>
+	<LINE>
+		<id>551</id>
+		<contents>Daniele ''El Pillin'' Santos</contents>
+	</LINE>
+	<LINE>
+		<id>552</id>
+		<contents>Cory ''Yeni Nesil'' Spinks</contents>
+	</LINE>
+	<LINE>
+		<id>553</id>
+		<contents>Roman ''Cehennemde Yap¡lm¡£'' Karmazin</contents>
+	</LINE>
+	<LINE>
+		<id>554</id>
+		<contents>Ricardo ''El Matador'' Mayorga</contents>
+	</LINE>
+	<LINE>
+		<id>555</id>
+		<contents>Devon ''Büyük ¢skender'' ¢skender</contents>
+	</LINE>
+	<LINE>
+		<id>556</id>
+		<contents>Ivan ''Korkunç'' Kirpa</contents>
+	</LINE>
+	<LINE>
+		<id>557</id>
+		<contents>Luis ''¢nsan Dövmesi'' Collazo</contents>
+	</LINE>
+	<LINE>
+		<id>558</id>
+		<contents>Nate ''Galaxxy Sava£ç¡s¡'' Campbell</contents>
+	</LINE>
+	<LINE>
+		<id>559</id>
+		<contents>Elio ''Çocuk'' Rojas</contents>
+	</LINE>
+	<LINE>
+		<id>560</id>
+		<contents>Howard ''H'' Beyaz</contents>
+	</LINE>
+	<LINE>
+		<id>561</id>
+		<contents>Sergei ''Beyaz Kurt'' Liakhovich</contents>
+	</LINE>
+	<LINE>
+		<id>562</id>
+		<contents>John ''Sessiz Adam'' Ruiz</contents>
+	</LINE>
+	<LINE>
+		<id>563</id>
+		<contents>Larry ''Efsane'' Donald</contents>
+	</LINE>
+	<LINE>
+		<id>564</id>
+		<contents>Jameel ''Büyük Zaman'' McCline</contents>
+	</LINE>
+	<LINE>
+		<id>565</id>
+		<contents>Oleg ''Büyük O'' Maskaev</contents>
+	</LINE>
+	<LINE>
+		<id>566</id>
+		<contents>Edison ''Pantera'' Miranda</contents>
+	</LINE>
+	<LINE>
+		<id>567</id>
+		<contents>Kelly ''Hayalet'' Pavlik</contents>
+	</LINE>
+	<LINE>
+		<id>568</id>
+		<contents>Arthur ''Kral Arthur'' ¢brahim</contents>
+	</LINE>
+	<LINE>
+		<id>569</id>
+		<contents>Joe ''Galler'in Gururu'' Calzaghe</contents>
+	</LINE>
+	<LINE>
+		<id>570</id>
+		<contents>André ''Mike'' Berto</contents>
+	</LINE>
+	<LINE>
+		<id>571</id>
+		<contents>Ricky ''Tetikçi'' Hatton</contents>
+	</LINE>
+	<LINE>
+		<id>572</id>
+		<contents>Julio César ''J.C.'' Chávez Jr.</contents>
+	</LINE>
+	<LINE>
+		<id>573</id>
+		<contents>José Luis ''El Temible'' Castillo</contents>
+	</LINE>
+	<LINE>
+		<id>574</id>
+		<contents>Juan ''Bebek Bo¦a'' Díaz</contents>
+	</LINE>
+	<LINE>
+		<id>575</id>
+		<contents>Joan ''El Pequeño Tyson'' Guzmán</contents>
+	</LINE>
+	<LINE>
+		<id>576</id>
+		<contents>Joel ''El Cepillo'' Cassamayor</contents>
+	</LINE>
+	<LINE>
+		<id>577</id>
+		<contents>Julio ''The Kidd'' Díaz</contents>
+	</LINE>
+	<LINE>
+		<id>578</id>
+		<contents>Juan Manuel ''Dinamita'' Márquez</contents>
+	</LINE>
+	<LINE>
+		<id>579</id>
+		<contents>Vic ''Öfkeli Bo¦a'' Darchinyan</contents>
+	</LINE>
+	<LINE>
+		<id>580</id>
+		<contents>Chris ''Ejderha'' John</contents>
+	</LINE>
+	<LINE>
+		<id>581</id>
+		<contents>Daniel ''Aslan León'' Ponce de León</contents>
+	</LINE>
+	<LINE>
+		<id>582</id>
+		<contents>Rocky ''Brockton Gi£e Rekortmeni'' Marciano</contents>
+	</LINE>
+	<LINE>
+		<id>583</id>
+		<contents>Joe ''Kahverengi Bombac¡'' Louis</contents>
+	</LINE>
+	<LINE>
+		<id>584</id>
+		<contents>James ''Külkedisi Adam'' Braddock</contents>
+	</LINE>
+	<LINE>
+		<id>585</id>
+		<contents>Floyd ''Boksun Beyefendisi'' Patterson</contents>
+	</LINE>
+	<LINE>
+		<id>586</id>
+		<contents>Max ''Livermore Larupper'' Baer</contents>
+	</LINE>
+	<LINE>
+		<id>587</id>
+		<contents>Archie ''Eski Firavun Faresi'' Moore</contents>
+	</LINE>
+	<LINE>
+		<id>588</id>
+		<contents>Larry ''Do¦u Suikastç¡s¡'' Holmes</contents>
+	</LINE>
+	<LINE>
+		<id>589</id>
+		<contents>Nigel ''Karanl¡k Yok Edici'' Benn</contents>
+	</LINE>
+	<LINE>
+		<id>590</id>
+		<contents>Chris ''Tek Kelimeyle En ¢yisi'' Eubank</contents>
+	</LINE>
+	<LINE>
+		<id>591</id>
+		<contents>Ken ''Çene K¡r¡c¡'' Norton</contents>
+	</LINE>
+	<LINE>
+		<id>592</id>
+		<contents>Alamos, Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>593</id>
+		<contents>Cezayir, Cezayir'den</contents>
+	</LINE>
+	<LINE>
+		<id>594</id>
+		<contents>Atlanta, Georgia'dan</contents>
+	</LINE>
+	<LINE>
+		<id>595</id>
+		<contents>Atlantic City, New Jersey'den</contents>
+	</LINE>
+	<LINE>
+		<id>596</id>
+		<contents>Atmore, Alabama'dan</contents>
+	</LINE>
+	<LINE>
+		<id>597</id>
+		<contents>Austin, Teksas'tan</contents>
+	</LINE>
+	<LINE>
+		<id>598</id>
+		<contents>Baltimore, Maryland'den</contents>
+	</LINE>
+	<LINE>
+		<id>599</id>
+		<contents>Bangkok, Tayland'dan</contents>
+	</LINE>
+	<LINE>
+		<id>600</id>
+		<contents>Pekin, Çin'den</contents>
+	</LINE>
+	<LINE>
+		<id>601</id>
+		<contents>Belfast, Kuzey ¢rlanda'dan</contents>
+	</LINE>
+	<LINE>
+		<id>602</id>
+		<contents>Berlin, Almanya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>603</id>
+		<contents>Beverly Hills, Kaliforniya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>604</id>
+		<contents>Birmingham, ¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>605</id>
+		<contents>Boston, Massachusetts'ten</contents>
+	</LINE>
+	<LINE>
+		<id>606</id>
+		<contents>Boulder, Colorado'dan</contents>
+	</LINE>
+	<LINE>
+		<id>607</id>
+		<contents>Brighton, ¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>608</id>
+		<contents>Brooklyn, New York'tan</contents>
+	</LINE>
+	<LINE>
+		<id>609</id>
+		<contents>Buenos Aires, Arjantin'den</contents>
+	</LINE>
+	<LINE>
+		<id>610</id>
+		<contents>Cape Town, Güney Afrika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>611</id>
+		<contents>Cardiff, Galler'den</contents>
+	</LINE>
+	<LINE>
+		<id>612</id>
+		<contents>Chicago, Illinois'den</contents>
+	</LINE>
+	<LINE>
+		<id>613</id>
+		<contents>Columbus, Mississippi'den</contents>
+	</LINE>
+	<LINE>
+		<id>614</id>
+		<contents>Dakar, Senegal'den</contents>
+	</LINE>
+	<LINE>
+		<id>615</id>
+		<contents>Detroit, Michigan'dan</contents>
+	</LINE>
+	<LINE>
+		<id>616</id>
+		<contents>Dublin, ¢rlanda'dan</contents>
+	</LINE>
+	<LINE>
+		<id>617</id>
+		<contents>Edinburgh, ¢skoçya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>618</id>
+		<contents>¢sveç'in Göteborg £ehrinden</contents>
+	</LINE>
+	<LINE>
+		<id>619</id>
+		<contents>Grand Rapids, Michigan'dan</contents>
+	</LINE>
+	<LINE>
+		<id>620</id>
+		<contents>Indianapolis, Indiana'dan</contents>
+	</LINE>
+	<LINE>
+		<id>621</id>
+		<contents>Jefferson, Kentucky'den</contents>
+	</LINE>
+	<LINE>
+		<id>622</id>
+		<contents>Jersey City, New Jersey'den</contents>
+	</LINE>
+	<LINE>
+		<id>623</id>
+		<contents>Johannesburg, Güney Afrika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>624</id>
+		<contents>Kingston, Jamaika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>625</id>
+		<contents>La Paz, Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>626</id>
+		<contents>Lagos, Nijerya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>627</id>
+		<contents>Las Vegas, Nevada'dan</contents>
+	</LINE>
+	<LINE>
+		<id>628</id>
+		<contents>Londra, ¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>629</id>
+		<contents>Los Angeles, Kaliforniya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>630</id>
+		<contents>Louisville, Kentucky'den</contents>
+	</LINE>
+	<LINE>
+		<id>631</id>
+		<contents>Macon, Georgia'dan</contents>
+	</LINE>
+	<LINE>
+		<id>632</id>
+		<contents>Madrid, ¢spanya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>633</id>
+		<contents>Managua, Nikaragua'dan</contents>
+	</LINE>
+	<LINE>
+		<id>634</id>
+		<contents>Manchester, ¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>635</id>
+		<contents>Marshall, Teksas'tan</contents>
+	</LINE>
+	<LINE>
+		<id>636</id>
+		<contents>Memphis, Tennessee'den</contents>
+	</LINE>
+	<LINE>
+		<id>637</id>
+		<contents>Mexico City, Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>638</id>
+		<contents>Miami Florida'dan</contents>
+	</LINE>
+	<LINE>
+		<id>639</id>
+		<contents>Mombasa, Kenya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>640</id>
+		<contents>Moskova, Rusya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>641</id>
+		<contents>New Orleans, Louisiana'dan</contents>
+	</LINE>
+	<LINE>
+		<id>642</id>
+		<contents>New York City'den</contents>
+	</LINE>
+	<LINE>
+		<id>643</id>
+		<contents>Newark, New Jersey'den</contents>
+	</LINE>
+	<LINE>
+		<id>644</id>
+		<contents>Newcastle, ¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>645</id>
+		<contents>Oklahoma City'den</contents>
+	</LINE>
+	<LINE>
+		<id>646</id>
+		<contents>Omaha, Nebraska'dan</contents>
+	</LINE>
+	<LINE>
+		<id>647</id>
+		<contents>Osaka, Japonya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>648</id>
+		<contents>Panama ¥ehri, Panama'dan</contents>
+	</LINE>
+	<LINE>
+		<id>649</id>
+		<contents>Fransa Pantin'den</contents>
+	</LINE>
+	<LINE>
+		<id>650</id>
+		<contents>Paris, Fransa'dan</contents>
+	</LINE>
+	<LINE>
+		<id>651</id>
+		<contents>Perth, Avustralya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>652</id>
+		<contents>Philadelphia, Pensilvanya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>653</id>
+		<contents>Phoenix, Arizona'dan</contents>
+	</LINE>
+	<LINE>
+		<id>654</id>
+		<contents>Pittsburgh, Pensilvanya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>655</id>
+		<contents>Pontiac, Michigan'dan</contents>
+	</LINE>
+	<LINE>
+		<id>656</id>
+		<contents>Porto Riko'dan</contents>
+	</LINE>
+	<LINE>
+		<id>657</id>
+		<contents>Roma, ¢talya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>658</id>
+		<contents>Rusya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>659</id>
+		<contents>Saint Louis, Missouri'den</contents>
+	</LINE>
+	<LINE>
+		<id>660</id>
+		<contents>¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>661</id>
+		<contents>Rusya'n¡n Saint Petersburg £ehrinden</contents>
+	</LINE>
+	<LINE>
+		<id>662</id>
+		<contents>San Diego, Kaliforniya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>663</id>
+		<contents>San Francisco, Kaliforniya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>664</id>
+		<contents>San Luis, Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>665</id>
+		<contents>Meksika, San Pablo'dan</contents>
+	</LINE>
+	<LINE>
+		<id>666</id>
+		<contents>Brezilya'n¡n Sao Paulo kentinden</contents>
+	</LINE>
+	<LINE>
+		<id>667</id>
+		<contents>Santiago, Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>668</id>
+		<contents>Seattle, Washington'dan</contents>
+	</LINE>
+	<LINE>
+		<id>669</id>
+		<contents>Sheffield, ¢ngiltere'den</contents>
+	</LINE>
+	<LINE>
+		<id>670</id>
+		<contents>Güney Carolina'dan</contents>
+	</LINE>
+	<LINE>
+		<id>671</id>
+		<contents>Stockholm, ¢sveç'ten</contents>
+	</LINE>
+	<LINE>
+		<id>672</id>
+		<contents>Swansea Galler'den</contents>
+	</LINE>
+	<LINE>
+		<id>673</id>
+		<contents>Sidney, Avustralya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>674</id>
+		<contents>Tampa, Florida'dan</contents>
+	</LINE>
+	<LINE>
+		<id>675</id>
+		<contents>Massachusetts'ten</contents>
+	</LINE>
+	<LINE>
+		<id>676</id>
+		<contents>Bronx, New York'tan</contents>
+	</LINE>
+	<LINE>
+		<id>677</id>
+		<contents>S¡rbistan Cumhuriyeti'nden</contents>
+	</LINE>
+	<LINE>
+		<id>678</id>
+		<contents>Tijuana, Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>679</id>
+		<contents>Tokyo, Japonya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>680</id>
+		<contents>Washington, D.C.'den</contents>
+	</LINE>
+	<LINE>
+		<id>681</id>
+		<contents>Wellington, Yeni Zelanda'dan</contents>
+	</LINE>
+	<LINE>
+		<id>682</id>
+		<contents>Wilmington, Güney Karolina'dan</contents>
+	</LINE>
+	<LINE>
+		<id>683</id>
+		<contents>Hampton, Virginia'dan</contents>
+	</LINE>
+	<LINE>
+		<id>684</id>
+		<contents>Scottsdale, Arizona'dan</contents>
+	</LINE>
+	<LINE>
+		<id>685</id>
+		<contents>Beyaz Rusya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>686</id>
+		<contents>West Palm Beach, Florida'dan</contents>
+	</LINE>
+	<LINE>
+		<id>687</id>
+		<contents>Cincinnati, Ohio'dan</contents>
+	</LINE>
+	<LINE>
+		<id>688</id>
+		<contents>Chelsea, Massachusetts'ten</contents>
+	</LINE>
+	<LINE>
+		<id>689</id>
+		<contents>Galler'den</contents>
+	</LINE>
+	<LINE>
+		<id>690</id>
+		<contents>Meksika'dan</contents>
+	</LINE>
+	<LINE>
+		<id>691</id>
+		<contents>Teksas'tan</contents>
+	</LINE>
+	<LINE>
+		<id>692</id>
+		<contents>Kaliforniya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>693</id>
+		<contents>Ohio'dan</contents>
+	</LINE>
+	<LINE>
+		<id>694</id>
+		<contents>Illinois'den</contents>
+	</LINE>
+	<LINE>
+		<id>695</id>
+		<contents>Pensilvanya'dan</contents>
+	</LINE>
+	<LINE>
+		<id>696</id>
+		<contents>Malavi Cumhuriyeti'nden</contents>
+	</LINE>
+	<LINE>
+		<id>697</id>
+		<contents>Mississippi'den</contents>
+	</LINE>
+	<LINE>
+		<id>711</id>
+		<contents>Mazlum olman¡n iyi yanlar¡ vard¡r, evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1948</id>
+		<contents>Rakibinizin sizi hafife almas¡\nço¦u zaman gard¡n¡ dü£ürmesine yol açabilir.</contents>
+	</LINE>
+	<LINE>
+		<id>1949</id>
+		<contents>Braddock ve Baer'e bak¡n,\n35'te Madison'da tan¡£t¡klar¡nda...</contents>
+	</LINE>
+	<LINE>
+		<id>716</id>
+		<contents>Orada ne yap¡yorsun? Sa¦ taraf¡n¡ çal¡£t¡r!</contents>
+	</LINE>
+	<LINE>
+		<id>717</id>
+		<contents>¥u kaburgalar¡ çal¡£t¡r, kahretsin!</contents>
+	</LINE>
+	<LINE>
+		<id>718</id>
+		<contents>Vücut vuru£lar¡, evlat! Onu vücuduna götür!</contents>
+	</LINE>
+	<LINE>
+		<id>719</id>
+		<contents>Bu adam¡ hemen yere indirin!</contents>
+	</LINE>
+	<LINE>
+		<id>720</id>
+		<contents>Bum! Ben de bundan bahsediyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>721</id>
+		<contents>Evet! Bölge buras¡ evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>755</id>
+		<contents>Ac¡y¡ em, evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>756</id>
+		<contents>Solunu kullan, onu uzak tut!</contents>
+	</LINE>
+	<LINE>
+		<id>771</id>
+		<contents>¢lk nakavt¡n¡ ya£amak gerçek bir uyanma ça¦r¡s¡ olabilir evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1988</id>
+		<contents>Louis, 35'te dördüncü rauntta Baer'i yere serdi¦inde\nBaer büyük bir £ok ya£am¡£t¡.</contents>
+	</LINE>
+	<LINE>
+		<id>1989</id>
+		<contents>Ve ASLA gerçekten iyile£medi...</contents>
+	</LINE>
+	<LINE>
+		<id>776</id>
+		<contents>Görünü£e göre elin hâlâ çok ac¡yor.</contents>
+	</LINE>
+	<LINE>
+		<id>1990</id>
+		<contents>ama her zaman en iyi durumdayken kavgaya giremezsin evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1991</id>
+		<contents>Bana 1937'de Braddock ile Louis aras¡ndaki çat¡£may¡ hat¡rlat¡yor...</contents>
+	</LINE>
+	<LINE>
+		<id>777</id>
+		<contents>Orada neler oluyor?</contents>
+	</LINE>
+	<LINE>
+		<id>778</id>
+		<contents>Ondan uzak dur!</contents>
+	</LINE>
+	<LINE>
+		<id>779</id>
+		<contents>Em £unu! Savunman¡z¡ yap¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>803</id>
+		<contents>Önemli olan vurmak de¦il.</contents>
+	</LINE>
+	<LINE>
+		<id>1999</id>
+		<contents>Bazen zor durumlardan kurtulmak için\nzekâna ve savunmana güvenmen gerekir.</contents>
+	</LINE>
+	<LINE>
+		<id>2000</id>
+		<contents>T¡pk¡ 51'de Louis ile Marciano aras¡ndaki klasik gibi...</contents>
+	</LINE>
+	<LINE>
+		<id>804</id>
+		<contents>Ref! Bunu izliyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>805</id>
+		<contents>Kirli dövü£üyor, ona dikkat et!</contents>
+	</LINE>
+	<LINE>
+		<id>806</id>
+		<contents>¥ahin gibi, evlat! Onu £ahin gibi izle!</contents>
+	</LINE>
+	<LINE>
+		<id>807</id>
+		<contents>¥u pis orospu çocu¦una dikkat edin!</contents>
+	</LINE>
+	<LINE>
+		<id>830</id>
+		<contents>Bana neredeyse her sald¡r¡dan sonra aya¦a kalkabilen\nArchie Moore'u hat¡rlat¡yorsun, evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2021</id>
+		<contents>Marciano'ya kar£¡ kaybetmi£ olabilir,\nama o gece pek çok hayran edindi, inan¡n bana...</contents>
+	</LINE>
+	<LINE>
+		<id>831</id>
+		<contents>Onu a£¡nd¡r¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>832</id>
+		<contents>Onun sana gelmesini sa¦la!</contents>
+	</LINE>
+	<LINE>
+		<id>833</id>
+		<contents>Bir arada tutun!</contents>
+	</LINE>
+	<LINE>
+		<id>852</id>
+		<contents>Genç bir £ampiyon olmak korkulacak bir £ey de¦il evlat</contents>
+	</LINE>
+	<LINE>
+		<id>2032</id>
+		<contents>Patterson'un yapt¡¦¡ gibi tarihteki o an¡ yakalamal¡s¡n¡z!</contents>
+	</LINE>
+	<LINE>
+		<id>859</id>
+		<contents>Bunlar¡ say, evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>860</id>
+		<contents>Güzel ve kolay,\nmecbur kalmad¡kça a£¡r¡ya kaçmay¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>861</id>
+		<contents>Hepsi sizsiniz; odaklan¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>862</id>
+		<contents>¢sabet say¡s¡ evlat! ¢sabet say¡n¡z¡ izleyin!</contents>
+	</LINE>
+	<LINE>
+		<id>863</id>
+		<contents>Lanet at¡£ numaralar¡n¡ dü£ük tut!</contents>
+	</LINE>
+	<LINE>
+		<id>876</id>
+		<contents>Adamlar¡ma her zaman £unu söylerim: Ba£¡n¡z¡ yan yana hareket ettirin,\n içeri girin ve vücudunuzu çal¡£t¡r¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>2049</id>
+		<contents>Hareketsiz kal¡rsan çivilenirsin...</contents>
+	</LINE>
+	<LINE>
+		<id>2050</id>
+		<contents>Her zaman!..</contents>
+	</LINE>
+	<LINE>
+		<id>877</id>
+		<contents>¢£te bu, kal¡n ve hareket edin!</contents>
+	</LINE>
+	<LINE>
+		<id>878</id>
+		<contents>Odaklan¡n, ne yapman¡z gerekti¦ini biliyorsunuz!</contents>
+	</LINE>
+	<LINE>
+		<id>879</id>
+		<contents>O bacakl¡ bir çantadan ba£ka bir £ey de¦il!</contents>
+	</LINE>
+	<LINE>
+		<id>901</id>
+		<contents>Final turunda antrenörün kula¦¡na ba¦¡r¡p\n'KO'YA ¢HT¢YACIN VAR!' dedi¦inde, Nakavt ya da fiyasko!</contents>
+	</LINE>
+	<LINE>
+		<id>2065</id>
+		<contents>Ba£¡n¡n belada oldu¦unu biliyorsun. Kaybedecek hiçbir £eyin yok.</contents>
+	</LINE>
+	<LINE>
+		<id>2066</id>
+		<contents>Benn ve Eubank da 93'teki hesapla£mada\nayn¡ duruma dü£mü£tü...</contents>
+	</LINE>
+	<LINE>
+		<id>1060</id>
+		<contents>Bir</contents>
+	</LINE>
+	<LINE>
+		<id>1061</id>
+		<contents>On</contents>
+	</LINE>
+	<LINE>
+		<id>1062</id>
+		<contents>Üç</contents>
+	</LINE>
+	<LINE>
+		<id>1063</id>
+		<contents>Dört</contents>
+	</LINE>
+	<LINE>
+		<id>1064</id>
+		<contents>be£</contents>
+	</LINE>
+	<LINE>
+		<id>1065</id>
+		<contents>Alt¡</contents>
+	</LINE>
+	<LINE>
+		<id>1066</id>
+		<contents>Yedi</contents>
+	</LINE>
+	<LINE>
+		<id>1067</id>
+		<contents>sekiz</contents>
+	</LINE>
+	<LINE>
+		<id>1068</id>
+		<contents>Dokuz</contents>
+	</LINE>
+	<LINE>
+		<id>1069</id>
+		<contents>Kendinizi her zaman koruyun.</contents>
+	</LINE>
+	<LINE>
+		<id>1070</id>
+		<contents>Kendinizi her zaman korudu¦unuzdan emin olun.</contents>
+	</LINE>
+	<LINE>
+		<id>1071</id>
+		<contents>Kendinizi koruyun.</contents>
+	</LINE>
+	<LINE>
+		<id>1072</id>
+		<contents>Alçak yumruklar, tav£an yumruklar¡, böbrek yumruklar¡ yok.</contents>
+	</LINE>
+	<LINE>
+		<id>1073</id>
+		<contents>Dü£ük vuru£lara dikkat edin.</contents>
+	</LINE>
+	<LINE>
+		<id>1074</id>
+		<contents>¢kiniz de kurallar¡ biliyorsunuz. ¢yi bir mücadele edelim.</contents>
+	</LINE>
+	<LINE>
+		<id>1075</id>
+		<contents>Siz kurallar¡ biliyorsunuz, hadi temiz tutal¡m.</contents>
+	</LINE>
+	<LINE>
+		<id>1076</id>
+		<contents>Güzel, temiz bir dövü£ yapal¡m.</contents>
+	</LINE>
+	<LINE>
+		<id>1077</id>
+		<contents>Buray¡ temiz tutal¡m çocuklar.</contents>
+	</LINE>
+	<LINE>
+		<id>1078</id>
+		<contents>Tamam, eldivenlere dokun ve ikinize de iyi £anslar.</contents>
+	</LINE>
+	<LINE>
+		<id>1079</id>
+		<contents>Eldivenlere dokunun ve bunu yapal¡m.</contents>
+	</LINE>
+	<LINE>
+		<id>1080</id>
+		<contents>Tamam arkada£lar, eldivenlere dokunun.</contents>
+	</LINE>
+	<LINE>
+		<id>1081</id>
+		<contents>Vuru£lar¡ yüksek tutal¡m.</contents>
+	</LINE>
+	<LINE>
+		<id>1082</id>
+		<contents>Bunu temiz bir hale getirelim arkada£lar.</contents>
+	</LINE>
+	<LINE>
+		<id>1083</id>
+		<contents>Ellerinizi yukar¡da tutun.</contents>
+	</LINE>
+	<LINE>
+		<id>1084</id>
+		<contents>El s¡k¡£¡n, iyi bir kavga edelim.</contents>
+	</LINE>
+	<LINE>
+		<id>1085</id>
+		<contents>Saniyeler bitti</contents>
+	</LINE>
+	<LINE>
+		<id>1086</id>
+		<contents>Saniyeler bitti</contents>
+	</LINE>
+	<LINE>
+		<id>1087</id>
+		<contents>¢£te bu. ¢£te bu</contents>
+	</LINE>
+	<LINE>
+		<id>1088</id>
+		<contents>Bittik!</contents>
+	</LINE>
+	<LINE>
+		<id>1089</id>
+		<contents>Hay¡r hay¡r! ¢£te bu!</contents>
+	</LINE>
+	<LINE>
+		<id>1090</id>
+		<contents>Hay¡r! ¢£te bu!</contents>
+	</LINE>
+	<LINE>
+		<id>1091</id>
+		<contents>Bitti!</contents>
+	</LINE>
+	<LINE>
+		<id>1092</id>
+		<contents>¢£te bu!</contents>
+	</LINE>
+	<LINE>
+		<id>1093</id>
+		<contents>Burada i£imiz bitti!</contents>
+	</LINE>
+	<LINE>
+		<id>1094</id>
+		<contents>Bitirdin!</contents>
+	</LINE>
+	<LINE>
+		<id>1095</id>
+		<contents>Kö£ene git</contents>
+	</LINE>
+	<LINE>
+		<id>1096</id>
+		<contents>Hemen kö£ene!</contents>
+	</LINE>
+	<LINE>
+		<id>1097</id>
+		<contents>Kö£enize çekilin.</contents>
+	</LINE>
+	<LINE>
+		<id>1098</id>
+		<contents>Kö£eye git dedim</contents>
+	</LINE>
+	<LINE>
+		<id>1099</id>
+		<contents>iki</contents>
+	</LINE>
+	<LINE>
+		<id>1100</id>
+		<contents>Bir</contents>
+	</LINE>
+	<LINE>
+		<id>1101</id>
+		<contents>On</contents>
+	</LINE>
+	<LINE>
+		<id>1102</id>
+		<contents>Üç</contents>
+	</LINE>
+	<LINE>
+		<id>1103</id>
+		<contents>Dört</contents>
+	</LINE>
+	<LINE>
+		<id>1104</id>
+		<contents>be£</contents>
+	</LINE>
+	<LINE>
+		<id>1105</id>
+		<contents>Alt¡</contents>
+	</LINE>
+	<LINE>
+		<id>1106</id>
+		<contents>Yedi</contents>
+	</LINE>
+	<LINE>
+		<id>1107</id>
+		<contents>sekiz</contents>
+	</LINE>
+	<LINE>
+		<id>1108</id>
+		<contents>Dokuz</contents>
+	</LINE>
+	<LINE>
+		<id>1109</id>
+		<contents>Kendinizi her zaman koruyun.</contents>
+	</LINE>
+	<LINE>
+		<id>1110</id>
+		<contents>Kendinizi koruyun.</contents>
+	</LINE>
+	<LINE>
+		<id>1111</id>
+		<contents>Alçak yumruklar, tav£an yumruklar¡, böbrek yumruklar¡ yok.</contents>
+	</LINE>
+	<LINE>
+		<id>1112</id>
+		<contents>Dü£ük vuru£lara dikkat edin.</contents>
+	</LINE>
+	<LINE>
+		<id>1113</id>
+		<contents>¢kiniz de kurallar¡ biliyorsunuz. ¢yi bir mücadele edelim.</contents>
+	</LINE>
+	<LINE>
+		<id>1114</id>
+		<contents>Siz kurallar¡ biliyorsunuz, hadi temiz tutal¡m.</contents>
+	</LINE>
+	<LINE>
+		<id>1115</id>
+		<contents>Kendinizi her zaman korudu¦unuzdan emin olun.</contents>
+	</LINE>
+	<LINE>
+		<id>1116</id>
+		<contents>Güzel, temiz bir dövü£ yapal¡m.</contents>
+	</LINE>
+	<LINE>
+		<id>1117</id>
+		<contents>Vuru£lar¡ yüksek tutal¡m.</contents>
+	</LINE>
+	<LINE>
+		<id>1118</id>
+		<contents>Bunu temiz bir hale getirelim arkada£lar.</contents>
+	</LINE>
+	<LINE>
+		<id>1119</id>
+		<contents>Ellerinizi yukar¡da tutun.</contents>
+	</LINE>
+	<LINE>
+		<id>1120</id>
+		<contents>El s¡k¡£¡n, iyi bir kavga edelim.</contents>
+	</LINE>
+	<LINE>
+		<id>1121</id>
+		<contents>Buray¡ temiz tutal¡m çocuklar.</contents>
+	</LINE>
+	<LINE>
+		<id>1122</id>
+		<contents>Tamam, eldivenlere dokun ve ikinize de iyi £anslar.</contents>
+	</LINE>
+	<LINE>
+		<id>1123</id>
+		<contents>Eldivenlere dokunun ve bunu yapal¡m.</contents>
+	</LINE>
+	<LINE>
+		<id>1124</id>
+		<contents>Tamam arkada£lar, eldivenlere dokunun.</contents>
+	</LINE>
+	<LINE>
+		<id>1125</id>
+		<contents>On</contents>
+	</LINE>
+	<LINE>
+		<id>1126</id>
+		<contents>Saniyeler bitti</contents>
+	</LINE>
+	<LINE>
+		<id>1127</id>
+		<contents>Saniyeler bitti</contents>
+	</LINE>
+	<LINE>
+		<id>1128</id>
+		<contents>¢£te bu. ¢£te bu</contents>
+	</LINE>
+	<LINE>
+		<id>1129</id>
+		<contents>Hay¡r! ¢£te bu!</contents>
+	</LINE>
+	<LINE>
+		<id>1130</id>
+		<contents>Bitti!</contents>
+	</LINE>
+	<LINE>
+		<id>1131</id>
+		<contents>¢£te bu!</contents>
+	</LINE>
+	<LINE>
+		<id>1132</id>
+		<contents>Burada i£imiz bitti!</contents>
+	</LINE>
+	<LINE>
+		<id>1133</id>
+		<contents>Bitirdin!</contents>
+	</LINE>
+	<LINE>
+		<id>1134</id>
+		<contents>Bittik!</contents>
+	</LINE>
+	<LINE>
+		<id>1135</id>
+		<contents>Hay¡r hay¡r! ¢£te bu!</contents>
+	</LINE>
+	<LINE>
+		<id>1136</id>
+		<contents>Kö£ene git</contents>
+	</LINE>
+	<LINE>
+		<id>1137</id>
+		<contents>Kö£eye git dedim</contents>
+	</LINE>
+	<LINE>
+		<id>1138</id>
+		<contents>Hemen kö£ene!</contents>
+	</LINE>
+	<LINE>
+		<id>1139</id>
+		<contents>Kö£enize çekilin.</contents>
+	</LINE>
+	<LINE>
+		<id>1140</id>
+		<contents>iki</contents>
+	</LINE>
+	<LINE>
+		<id>1141</id>
+		<contents>Ç¡kmaz çocuk, ba£¡na bunun gelece¦ini söyledi.\nBu adam¡ bay¡ltmal¡s¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1142</id>
+		<contents>Gelecekte a¦z¡n¡ kapal¡ tutacak m¡s¡n evlat?\nYoksa söylediklerinde ciddi misin?</contents>
+	</LINE>
+	<LINE>
+		<id>1143</id>
+		<contents>Solunla onu yokla, biraz y¡prat\nsonra BAM! O sert yumru¦u görmek istiyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1144</id>
+		<contents>Bir arada tutun, üzerindeki bask¡y¡ sürdürün.</contents>
+	</LINE>
+	<LINE>
+		<id>1145</id>
+		<contents>Ne yapaca¦¡n¡ biliyorsun,\nodaklan ve bu dövü£ senin olsun!</contents>
+	</LINE>
+	<LINE>
+		<id>1146</id>
+		<contents>Kaburgalar nas¡l? Henüz yorgun hissediyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>1147</id>
+		<contents>Bu turu büyük kazanman¡z gerekiyor. Nakavta ¢HT¢YACIN VAR!\nNe yapt¡¦¡n umurumda de¦il, sadece at¡£lardan kaç ve onu bombayla yere ser.</contents>
+	</LINE>
+	<LINE>
+		<id>1148</id>
+		<contents>Bu turda ellerinizi yukar¡da tutun,\no amc¡k at¡£lar¡n¡n sizi etkilemesine izin vermeyin.</contents>
+	</LINE>
+	<LINE>
+		<id>1149</id>
+		<contents>Nefes alacak bir adama ihtiyac¡n var.\nArka planda kal ve s¡k¡ bir savunma yap.</contents>
+	</LINE>
+	<LINE>
+		<id>1150</id>
+		<contents>Dostum, onu her türlü kötü gösterdin -\nHarika i£ ç¡kard¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1151</id>
+		<contents>¢£ini seviyorum evlat, seviyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1152</id>
+		<contents>Evet, evet. O turda onun k¡ç¡na sahip oldun.\nAk¡ll¡ ol, her £ey sana ait!</contents>
+	</LINE>
+	<LINE>
+		<id>1153</id>
+		<contents>O turda sadece sen vard¡n bebe¦im,\ndonuk kal ve bu mücadeleyi bitireceksin!</contents>
+	</LINE>
+	<LINE>
+		<id>1154</id>
+		<contents>BOM!</contents>
+	</LINE>
+	<LINE>
+		<id>1155</id>
+		<contents>Hepsi sensin bebe¦im!</contents>
+	</LINE>
+	<LINE>
+		<id>1156</id>
+		<contents>Ah evet!</contents>
+	</LINE>
+	<LINE>
+		<id>1157</id>
+		<contents>¢£te at¡£ bu!</contents>
+	</LINE>
+	<LINE>
+		<id>1158</id>
+		<contents>Onu yakalad¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1159</id>
+		<contents>Art¡k seni duyuyor!</contents>
+	</LINE>
+	<LINE>
+		<id>1160</id>
+		<contents>BÜYÜK vuru£ dostum! BÜYÜK vuru£!</contents>
+	</LINE>
+	<LINE>
+		<id>1161</id>
+		<contents>Böyle devam et, o rauntta müthi£tin!</contents>
+	</LINE>
+	<LINE>
+		<id>1162</id>
+		<contents>Ha! O turda ba£¡na ne geldi¦ini bilmiyordu -\nHarika i£ ç¡kard¡n evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1163</id>
+		<contents>Sadece ne yap¡yorsan onu yap ve bu çok iyi olur dostum!</contents>
+	</LINE>
+	<LINE>
+		<id>1164</id>
+		<contents>Bu raundu berabere gördüm, evlat.\n¢çindeki boks canavar¡n¡ ortaya ç¡karma zaman¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1165</id>
+		<contents>Her £ey yolunda evlat -\nhaydi, bu adam¡n her yerinde olmal¡s¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1166</id>
+		<contents>Yava£ ve istikrarl¡ bir £ekilde bu oyunu kazanamazs¡n evlat -\nbir sonraki turda ona hakim ol!</contents>
+	</LINE>
+	<LINE>
+		<id>1167</id>
+		<contents>Orada sadece ayakta kalmaya çal¡£ma;\nbana neler yapabildi¦ini göster!</contents>
+	</LINE>
+	<LINE>
+		<id>1168</id>
+		<contents>Oldukça dengeli bir turdu ama bu yeterince iyi de¦il -\nGözlerimin kama£mas¡n¡ istiyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1169</id>
+		<contents>Aramak zor, ki bu da yeterince iyi de¦il.\nHadi, biraz daha öne ç¡k¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1170</id>
+		<contents>Orada dalga geçmeyi b¡rak! Mücadelenizi ona ta£¡y¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1171</id>
+		<contents>Hadi, e£it turdan daha iyisini yapabilirsin.\nKuvvetini art¡r!</contents>
+	</LINE>
+	<LINE>
+		<id>1172</id>
+		<contents>E£it bir turdu, bundan memnun musun?\nSilahlar¡ çek bebe¦im - hadi öfkeyle ate£ etmelerini görelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1173</id>
+		<contents>Hadi dostum, bundan daha fazlas¡ var.\nHadi biraz gösteri£ göstersin görelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1174</id>
+		<contents>O neydi?\nHaydi! Bana birkaç yumruk göster, tek istedi¦im bu!</contents>
+	</LINE>
+	<LINE>
+		<id>1175</id>
+		<contents>Elbette\nama yine de onun üzerine basabilirsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1176</id>
+		<contents>O raundu kaybettin, bu sefer güçlü bir £ekilde ortaya ç¡k\ntamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1177</id>
+		<contents>Bu onun turuydu dostum - o yüzden hemen ona kar£¡l¡k vermelisin...\nOrada beni duyabiliyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>1178</id>
+		<contents>O turu torbaya koydu -\ngeri dönüp bunu kapman¡ istiyorum demek istiyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1179</id>
+		<contents>O rauntta sana ikiye bir üstünlük kurdu.\nHadi ç¡k¡p durumu tersine çevirelim, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1180</id>
+		<contents>Hadi dostum, bu adam¡n üzerinden geçmelisin!\nSonraki turda öyle mi?!</contents>
+	</LINE>
+	<LINE>
+		<id>1181</id>
+		<contents>O turu o yapt¡.\nBiraz ate£ gücü ç¡kar bakal¡m, ha?</contents>
+	</LINE>
+	<LINE>
+		<id>1182</id>
+		<contents>O raundu kaybettik.\nDü¦meye basal¡m ve bu adam¡ çözmeye ba£layal¡m, olur mu?</contents>
+	</LINE>
+	<LINE>
+		<id>1183</id>
+		<contents>Hadi onu buradan geri getirelim!\nEllerini yukar¡da tut evlat ve bir aç¡kl¡k ara!</contents>
+	</LINE>
+	<LINE>
+		<id>1184</id>
+		<contents>Size kar£¡ bire ikiden fazla say¡ atacaklar.\nDaha kötüsü olabilirdi. ¥imdi i£leri tersine çevirelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1185</id>
+		<contents>Bunu kazanmak istiyor musun?!\n¢£leri h¡zland¡rmaya ba£lamal¡s¡n bebe¦im!</contents>
+	</LINE>
+	<LINE>
+		<id>1186</id>
+		<contents>Silkelen £unu! Ba£lang¡çta pek güzel de¦ildin.\nEllerini yukar¡da tut, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1187</id>
+		<contents>Dostum, bu çok çirkindi!\nHadi burada i£leri tersine çevirelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1188</id>
+		<contents>Bu onun için BÜYÜK bir turdu dostum.\nO halde hadi bu mücadeleyi tersine çevirelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1189</id>
+		<contents>Yüzündeki o bak¡£¡ kald¡r! Daha önce hiç dayak yemedin mi?\nHaydi dostum, buraya gelmelisin!</contents>
+	</LINE>
+	<LINE>
+		<id>1190</id>
+	</LINE>
+	<LINE>
+		<id>1191</id>
+		<contents>Tamams¡n? Bu büyük bir ba£ar¡yd¡!\nOdaklanmal¡s¡n¡z!</contents>
+	</LINE>
+	<LINE>
+		<id>1192</id>
+		<contents>Bu yüzden? Sana vurdu! Daha önce de vurulmu£tun!\nKendini toparla dostum!</contents>
+	</LINE>
+	<LINE>
+		<id>1193</id>
+		<contents>Tamam, odaklan¡n ve\ndövü£ü ona geri götürün!</contents>
+	</LINE>
+	<LINE>
+		<id>1194</id>
+		<contents>Çok fazla ki£inin üzerinize yüklenmesini istemeyeceksiniz.\nGev£ek kal¡n! Hareket etmeye devam edin!</contents>
+	</LINE>
+	<LINE>
+		<id>1195</id>
+		<contents>Evlat, bunun can¡n¡ yakt¡¦¡n¡ biliyorum - em, içeri gir -\nona bu konuda ne hissetti¦ini göster!</contents>
+	</LINE>
+	<LINE>
+		<id>1196</id>
+		<contents>O raundu ald¡n ama s¡k¡ tut!</contents>
+	</LINE>
+	<LINE>
+		<id>1197</id>
+		<contents>Senin turun ama yak¡nd¡. Keskin kal¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1198</id>
+		<contents>Bunu sen ald¡n ama o çok geride de¦il.\nYüzü¦ü kullan, hareket etmeye devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1199</id>
+		<contents>O raunt senindi -\nama f¡rsat verirsen üstüne çullan¡r!</contents>
+	</LINE>
+	<LINE>
+		<id>1200</id>
+		<contents>Güzel, güzel-\nama raunt ba£a ba£ geçti, daha iyisini yapabilirsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1201</id>
+		<contents>O turda gördüklerim ho£uma gitti,\nama okul için pek ho£ de¦ilsin.</contents>
+	</LINE>
+	<LINE>
+		<id>1202</id>
+		<contents>¢yi i£ ç¡kard¡n, o turu ba£ard¡n -\nbir dahaki sefere gaza basmaya ne dersin, ha?</contents>
+	</LINE>
+	<LINE>
+		<id>1203</id>
+		<contents>Tamam, o raunt senindi ama daha çok gayret etmeni istiyorum,\nbeni duyuyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>1204</id>
+		<contents>Sorun de¦il, bu senin, 2'ye 1.</contents>
+	</LINE>
+	<LINE>
+		<id>1205</id>
+		<contents>Neredeyse o raundu çald¡n,\nyine de hâlâ geli£tirilecek yer var!</contents>
+	</LINE>
+	<LINE>
+		<id>1206</id>
+		<contents>Biraz hava al¡n ve odaklan¡n...\nBunu ondan daha çok sen istiyorsun, tamam m¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1207</id>
+		<contents>Tamam, bak. Solun pop'unu kaybetti.\nOna bir yumrukla\nflapdoodle vermen ve sa¦ taraf¡na yüklemen gerekecek.</contents>
+	</LINE>
+	<LINE>
+		<id>1208</id>
+		<contents>Bu adam her zamanki gibi kurnaz.\nDarbeli bir £ekilde içeri giriyorsun, yumruktan kaç¡yorsun\nsonra vücuduna ate£ ediyorsun.</contents>
+	</LINE>
+	<LINE>
+		<id>1209</id>
+		<contents>Bu adamla u¦ra£may¡n,\nsadece içeri girin ve i£i yap¡n......</contents>
+	</LINE>
+	<LINE>
+		<id>1210</id>
+		<contents>Güzel, bu adam¡n tostu -\nHepsi sensin dostum!</contents>
+	</LINE>
+	<LINE>
+		<id>1211</id>
+		<contents>POW! Harika i£, can¡m¡ ac¡tt¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1212</id>
+		<contents>Harika i£ ç¡kard¡n evlat.\nDikkatli ol; bu dövü£ senin!</contents>
+	</LINE>
+	<LINE>
+		<id>1213</id>
+		<contents>Ding! O adam¡n zilini çald¡n.\nHarika i£ ç¡kard¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1214</id>
+		<contents>Ben de bundan bahsediyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1215</id>
+		<contents>Bu adam¡n her yerinde sen vars¡n, böyle devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1216</id>
+		<contents>Büyük vuru£, dostum!</contents>
+	</LINE>
+	<LINE>
+		<id>1217</id>
+		<contents>Her yerinde sen vars¡n!\nBu adam¡n üzerinde dur, her £ey senin olsun!</contents>
+	</LINE>
+	<LINE>
+		<id>1218</id>
+		<contents>Ne yaparsan yap, o bunu kald¡ramaz!</contents>
+	</LINE>
+	<LINE>
+		<id>1219</id>
+		<contents>Hepsi sensin! Devam etmek!</contents>
+	</LINE>
+	<LINE>
+		<id>1220</id>
+		<contents>Harika i£ ç¡kard¡n evlat! Onu eziyorsun!</contents>
+	</LINE>
+	<LINE>
+		<id>1221</id>
+		<contents>Harika raunt, evlat!\nDikkatini da¦¡tma, bu maç senin!</contents>
+	</LINE>
+	<LINE>
+		<id>1222</id>
+		<contents>Bu adam bir hiç! Ona devam edin!</contents>
+	</LINE>
+	<LINE>
+		<id>1223</id>
+		<contents>Orada iyi görünüyorsun!</contents>
+	</LINE>
+	<LINE>
+		<id>1224</id>
+		<contents>O raunt berabereydi, evlat -\nhadi kendine gel, beni duyuyor musun?!</contents>
+	</LINE>
+	<LINE>
+		<id>1225</id>
+		<contents>Tamam, sonraki rauntta biraz daha zorlaman¡ istiyorum.\nAnlad¡n m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1226</id>
+		<contents>Dürüst olay¡m, o raunt ba£a ba£ geçti -\nakl¡n¡ kullanmaya devam et, evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1227</id>
+		<contents>Fena de¦il, fena de¦il ama her at¡£ta sana uydu.\nBir ad¡m daha yükselt!</contents>
+	</LINE>
+	<LINE>
+		<id>1228</id>
+		<contents>Bu turda kazanan yok.\nGev£ek kal¡n ve ayaklar¡n¡z¡ hareket ettirmeye devam edin, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1229</id>
+		<contents>Oyun plan¡na sad¡k kal evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1230</id>
+		<contents>O raunt berabereydi -\nBiraz daha aç¡k vermesini sa¦lamay¡ denesene?</contents>
+	</LINE>
+	<LINE>
+		<id>1231</id>
+		<contents>Çok s¡k¡ bir raunttu, korumay¡ izle, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1232</id>
+		<contents>Sonraki turda ak¡ll¡ca kutulay¡n.\nKarttan biraz daha puan kazan¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>1233</id>
+		<contents>Bir arada tutun! Bu adam¡ çal¡£t¡rmaya devam edin!</contents>
+	</LINE>
+	<LINE>
+		<id>1234</id>
+		<contents>Tamam, tamam, o raundu unut,\nbir sonrakine odaklanal¡m, olur mu?</contents>
+	</LINE>
+	<LINE>
+		<id>1235</id>
+		<contents>O turu o yapt¡.\nHareket etmeye devam et evlat, seni etiketlemesine izin verme!</contents>
+	</LINE>
+	<LINE>
+		<id>1236</id>
+		<contents>Neredeyse evlat, neredeyse -\nYap ve hareket et ve bir sonraki tura ç¡k!</contents>
+	</LINE>
+	<LINE>
+		<id>1237</id>
+		<contents>Dostum, o turu o yapt¡.\nBu konuyu kafandan ç¡kar ve bir sonrakine bak.</contents>
+	</LINE>
+	<LINE>
+		<id>1238</id>
+		<contents>Son raundu unut,\nbunu hâlâ yapabilirsin evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1239</id>
+		<contents>Son dakika haberi, o tura ç¡kt¡.\nArka arkaya iki tane almas¡na izin vermeyin!</contents>
+	</LINE>
+	<LINE>
+		<id>1240</id>
+		<contents>Hadi evlat! Sen bundan daha iyisin!</contents>
+	</LINE>
+	<LINE>
+		<id>1241</id>
+		<contents>Onun turu.\nPartiye bundan daha fazlas¡n¡ getirmelisin evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1242</id>
+		<contents>Bu onun turuydu -\nbu sefer aç¡¦¡ azaltal¡m, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1243</id>
+		<contents>Hadi, kafan¡ oyuna ver evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1244</id>
+		<contents>O turu yapt¡ ama pek bir £ey yoktu.\nBunu senin yap!</contents>
+	</LINE>
+	<LINE>
+		<id>1245</id>
+		<contents>Sorun nedir evlat? O senin her yerindeydi!</contents>
+	</LINE>
+	<LINE>
+		<id>1246</id>
+		<contents>Haydi, harekete geçin!\nGörünü£ünüz konusunda duygusalla£mak için art¡k çok geç!</contents>
+	</LINE>
+	<LINE>
+		<id>1247</id>
+		<contents>Sorun nedir? Gard¡n¡ yukar¡da tut evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1248</id>
+		<contents>Onun turu! Senin olmal¡yd¡!\nKafan¡ orada kullanmaya ba£la!</contents>
+	</LINE>
+	<LINE>
+		<id>1249</id>
+		<contents>Bu durumu tersine çevirmelisiniz!\nBu adam¡n yüzüne girin ve onu incitmeye ba£lay¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1250</id>
+		<contents>Nas¡ls¡n? Harika bir at¡£t¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1251</id>
+		<contents>¢yi misin?\nOdaklan, akl¡n¡ ba£¡na topla ve boks yapmaya ba£la, kahretsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1252</id>
+		<contents>Bu ac¡tm¡£ olmal¡.\nHadi, onu içeri alma! Bunu tersine çevir!</contents>
+	</LINE>
+	<LINE>
+		<id>1253</id>
+		<contents>Tamams¡n? Sana büyük bir ödül kazand¡rd¡.\nEllerini yukar¡da tut!</contents>
+	</LINE>
+	<LINE>
+		<id>1254</id>
+		<contents>Seni etiketledi tamam.\nEllerini dü£ürme, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1255</id>
+		<contents>Harika, o raundu ba£ar¡yla tamamlad¡n;\nodaklanmaya devam et ve boksu ak¡ll¡ca yap.</contents>
+	</LINE>
+	<LINE>
+		<id>1256</id>
+		<contents>Bu senin turun ama kendini be¦enmi£ olma!</contents>
+	</LINE>
+	<LINE>
+		<id>1257</id>
+		<contents>San¡r¡m o turu sen geçtin.\nOnu zorlamaya devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1258</id>
+		<contents>Senin yuvarlak çocu¦un, senin yuvarlak,\nbuna devam et.</contents>
+	</LINE>
+	<LINE>
+		<id>1259</id>
+		<contents>Turunuz tamam!\nO gardiyan¡ izleyin ve sizi yakalamas¡na izin vermeyin!</contents>
+	</LINE>
+	<LINE>
+		<id>1260</id>
+		<contents>Güzel, güzel...bu sefer öndeydin.\nAma daha da iyi dövü£ebilirsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1261</id>
+		<contents>Turunuz! Bu adam yeti£emiyor.\nDemirlere bas evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1262</id>
+		<contents>Bu senin dövü£ün, senin turun.\nKap¡ya ad¡m atmas¡na izin verme!</contents>
+	</LINE>
+	<LINE>
+		<id>1263</id>
+		<contents>¢yi boks yapt¡n evlat. O rauntta\nolman gereken yerdeydin.</contents>
+	</LINE>
+	<LINE>
+		<id>1264</id>
+		<contents>Bu sizin raundunuzdu -\nama s¡k¡ tutun!</contents>
+	</LINE>
+	<LINE>
+		<id>1265</id>
+		<contents>Moore o gece tuvale be£ kez resmedildi.</contents>
+	</LINE>
+	<LINE>
+		<id>2086</id>
+		<contents>O sadece aya¦a kalkmaya devam etti!</contents>
+	</LINE>
+	<LINE>
+		<id>2087</id>
+		<contents>Bu, bir çocuk için e¦itemeyece¦iniz türden bir kalptir...</contents>
+	</LINE>
+	<LINE>
+		<id>1266</id>
+		<contents>Bana neredeyse her sald¡r¡dan sonra aya¦a kalkabilen\nArchie Moore'u hat¡rlat¡yorsun, evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2088</id>
+		<contents>Marciano'ya kar£¡ kaybetmi£ olabilir,\nama o gece pek çok hayran edindi, inan¡n bana...</contents>
+	</LINE>
+	<LINE>
+		<id>1267</id>
+		<contents>...o noktada oldu¦unda,</contents>
+	</LINE>
+	<LINE>
+		<id>2089</id>
+		<contents>tek yapman¡z gereken di£li¦i ¡s¡rmak,\nkö£eden ç¡k¡p bombalar¡ bo£altmak!</contents>
+	</LINE>
+	<LINE>
+		<id>2090</id>
+		<contents>Hiçbir zaman güzel olmayacak.</contents>
+	</LINE>
+	<LINE>
+		<id>1268</id>
+		<contents>Final turunda antrenörün kula¦¡na ba¦¡r¡p\n'KO'YA ¢HT¢YACIN VAR!' dedi¦inde, Nakavt ya da fiyasko!</contents>
+	</LINE>
+	<LINE>
+		<id>2091</id>
+		<contents>Ba£¡n¡n belada oldu¦unu biliyorsun. Kaybedecek hiçbir £eyin yok.</contents>
+	</LINE>
+	<LINE>
+		<id>2092</id>
+		<contents>Benn ve Eubank da 93'teki hesapla£mada\nayn¡ duruma dü£mü£tü...</contents>
+	</LINE>
+	<LINE>
+		<id>1269</id>
+		<contents>Floyd o kemeri ilk kez\nba£¡na kald¡rd¡¦¡nda yaln¡zca yirmi bir ya£¡ndayd¡</contents>
+	</LINE>
+	<LINE>
+		<id>2093</id>
+		<contents>¢£in zor k¡sm¡ evlat, onu ald¡¦¡nda elinde tutmak!</contents>
+	</LINE>
+	<LINE>
+		<id>1270</id>
+		<contents>Genç bir £ampiyon olmak korkulacak bir £ey de¦il evlat</contents>
+	</LINE>
+	<LINE>
+		<id>2094</id>
+		<contents>Patterson'un yapt¡¦¡ gibi tarihteki o an¡ yakalamal¡s¡n¡z!</contents>
+	</LINE>
+	<LINE>
+		<id>1271</id>
+		<contents>Braddock, kar£¡l¡kl¡ yumrukla£t¡klar¡ son raunta kadar\nBaer'e direnmeyi ba£ard¡.</contents>
+	</LINE>
+	<LINE>
+		<id>2095</id>
+		<contents>Baer'in Braddock'un\nne kadar dayak yemeye dayanabilece¦i hakk¡nda H¢ÇB¢R fikri oldu¦unu sanm¡yorum...</contents>
+	</LINE>
+	<LINE>
+		<id>2096</id>
+		<contents>...ve yeme¦ini haz¡rla!</contents>
+	</LINE>
+	<LINE>
+		<id>1272</id>
+		<contents>Mazlum olman¡n iyi yanlar¡ vard¡r, evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2097</id>
+		<contents>Rakibinizin sizi hafife almas¡\nço¦u zaman gard¡n¡ dü£ürmesine yol açabilir.</contents>
+	</LINE>
+	<LINE>
+		<id>2098</id>
+		<contents>Braddock ve Baer'e bak¡n,\n35'te Madison'da tan¡£t¡klar¡nda...</contents>
+	</LINE>
+	<LINE>
+		<id>1273</id>
+		<contents>Braddock, romatizmal¡ sol elinin a¦r¡s¡n¡ hafifleten\nilac¡n etkisiyle ringe yava£ ad¡mlarla girdi.</contents>
+	</LINE>
+	<LINE>
+		<id>2099</id>
+		<contents>Yumru¦u vuruldu!\n¢yi ki sa¦ taraf¡ hala çal¡£¡yordu.</contents>
+	</LINE>
+	<LINE>
+		<id>1274</id>
+		<contents>Görünü£e göre elin hâlâ çok ac¡yor.</contents>
+	</LINE>
+	<LINE>
+		<id>2100</id>
+		<contents>ama her zaman en iyi durumdayken kavgaya giremezsin evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2101</id>
+		<contents>Bana 1937'de Braddock ile Louis aras¡ndaki çat¡£may¡ hat¡rlat¡yor...</contents>
+	</LINE>
+	<LINE>
+		<id>1275</id>
+		<contents>...37 ya£¡ndayken Louis elinden gelenin en iyisini yapm¡£t¡ ve bunu biliyordu!</contents>
+	</LINE>
+	<LINE>
+		<id>2102</id>
+		<contents>Fazla kilolar¡ onu yava£lat¡yordu;\nyeniden kondisyon kazanmas¡ gerekiyordu.</contents>
+	</LINE>
+	<LINE>
+		<id>1276</id>
+		<contents>Önemli olan vurmak de¦il.</contents>
+	</LINE>
+	<LINE>
+		<id>2103</id>
+		<contents>Bazen zor durumlardan kurtulmak için\nzekâna ve savunmana güvenmen gerekir.</contents>
+	</LINE>
+	<LINE>
+		<id>2104</id>
+		<contents>T¡pk¡ 51'de Louis ile Marciano aras¡ndaki klasik gibi...</contents>
+	</LINE>
+	<LINE>
+		<id>1277</id>
+		<contents>...78'de Ken Norton ve Larry Holmes aras¡ndaki a¦¡r s¡klet kar£¡la£mas¡.</contents>
+	</LINE>
+	<LINE>
+		<id>2105</id>
+		<contents>Son raunt, Holmes'un Norton'a nas¡l ¡skalatt¡¦¡n¡n\nve her hatas¡n¡n bedelini nas¡l ödetti¦inin kusursuz örne¦i!</contents>
+	</LINE>
+	<LINE>
+		<id>1278</id>
+		<contents>Adamlar¡ma her zaman £unu söylerim: Ba£¡n¡z¡ yan yana hareket ettirin,\n içeri girin ve vücudunuzu çal¡£t¡r¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>2106</id>
+		<contents>Hareketsiz kal¡rsan çivilenirsin...</contents>
+	</LINE>
+	<LINE>
+		<id>2107</id>
+		<contents>Her zaman!..</contents>
+	</LINE>
+	<LINE>
+		<id>1279</id>
+		<contents>Demek istedi¦im £u ki, büyük olaylara dikkat etmelisin.</contents>
+	</LINE>
+	<LINE>
+		<id>2108</id>
+		<contents>ve e¦er bir tane al¡rsan¡z, hemen geri\ngönderdi¦inizden emin olun!\nCapisce?</contents>
+	</LINE>
+	<LINE>
+		<id>1280</id>
+		<contents>¢lk nakavt¡n¡ ya£amak gerçek bir uyanma ça¦r¡s¡ olabilir evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2109</id>
+		<contents>Louis, 35'te dördüncü rauntta Baer'i yere serdi¦inde\nBaer büyük bir £ok ya£am¡£t¡.</contents>
+	</LINE>
+	<LINE>
+		<id>2110</id>
+		<contents>Ve ASLA gerçekten iyile£medi...</contents>
+	</LINE>
+	<LINE>
+		<id>1281</id>
+		<contents>Ellerin harika evlat!\nOnu ait oldu¦u yere b¡rak!</contents>
+	</LINE>
+	<LINE>
+		<id>1282</id>
+		<contents>Art¡k seni hissediyor!\nBask¡y¡ sürdür</contents>
+	</LINE>
+	<LINE>
+		<id>1283</id>
+		<contents>BAM!\nO nakavt yumru¦unu hâlâ hissedecek</contents>
+	</LINE>
+	<LINE>
+		<id>1284</id>
+		<contents>Sibirya k¡£¡ndan daha serin evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1285</id>
+		<contents>Bunu bir y¡l boyunca hissedecek!</contents>
+	</LINE>
+	<LINE>
+		<id>1286</id>
+		<contents>Sahip oldu¦un £ey bu evlat,\nve o da bunu art¡k biliyor!</contents>
+	</LINE>
+	<LINE>
+		<id>1287</id>
+		<contents>Bir sonraki turda devam etsin.\nOnu kaçt¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1288</id>
+		<contents>¢yi görünüyorsun evlat! Onu bu £ekilde yaralad¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1289</id>
+		<contents>Ate£lisin evlat, ate£i yakmaya devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1290</id>
+		<contents>Hepsi bu! Orada kal! Beni duyuyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>1291</id>
+		<contents>Harika raunt, evlat - h¡z kesme!</contents>
+	</LINE>
+	<LINE>
+		<id>1292</id>
+		<contents>Bilet bu evlat; her £eyi bu adam¡n üzerinde tut!</contents>
+	</LINE>
+	<LINE>
+		<id>1293</id>
+		<contents>Harika raunt, tamamen senindi - bask¡y¡ sürdür!</contents>
+	</LINE>
+	<LINE>
+		<id>1294</id>
+		<contents>Orada suyun üzerinde yürüyorsun evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1295</id>
+		<contents>Yak¡nla£ evlat -\nHaydi, bundan daha fazlas¡n¡n oldu¦unu biliyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1296</id>
+		<contents>O araman¡n çok yak¡n¡ndayd¡.\nOyun plan¡na sad¡k kal evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1297</id>
+		<contents>Bu turu e£it yap¡yorum.\nSen bundan daha iyisin!</contents>
+	</LINE>
+	<LINE>
+		<id>1298</id>
+		<contents>Bunda aran¡zda hiçbir £ey yok. Odaklan, evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1299</id>
+		<contents>Çok yak¡n bir turdu.\nBundan daha iyisini yapabilirsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1300</id>
+		<contents>Gev£e ve hareket etmeye devam et evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1301</id>
+		<contents>Bu turu aran¡zda payla£t¡racaklar.\nEllerinizi yukar¡da tutun!</contents>
+	</LINE>
+	<LINE>
+		<id>1302</id>
+		<contents>Bu adam seninle e£le£iyor\nDü£ünmeye devam etmelisin.</contents>
+	</LINE>
+	<LINE>
+		<id>1303</id>
+		<contents>Burada aran¡zda hiçbir £ey yok;\no yüzden ondan daha iyi dü£ünmelisiniz!</contents>
+	</LINE>
+	<LINE>
+		<id>1304</id>
+		<contents>Çok eski püskü de¦il.\nBu adama sald¡rmaya devam edin!</contents>
+	</LINE>
+	<LINE>
+		<id>1305</id>
+		<contents>Bütün bunlar neyle ilgiliydi? Hadi, odaklan!</contents>
+	</LINE>
+	<LINE>
+		<id>1306</id>
+		<contents>Hadi evlat, bu adam¡n sana böyle patronluk yapmas¡na izin vermeyecek kadar iyisin!</contents>
+	</LINE>
+	<LINE>
+		<id>1307</id>
+		<contents>Evlat, bundan daha iyisini yapabilece¦ini biliyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1308</id>
+		<contents>Bana göre bunu 2'ye 1 kaybettiniz.\nHadi ba£layal¡m!</contents>
+	</LINE>
+	<LINE>
+		<id>1309</id>
+		<contents>Haydi, gard¡n¡z¡ al¡n,\nyüzü¦ü kullan¡n ve at¡£lar¡n¡z¡ seçin!</contents>
+	</LINE>
+	<LINE>
+		<id>1310</id>
+		<contents>Hadi, gev£ek kal.\nHadi biraz vites yükseltelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1311</id>
+		<contents>Tamam, o raundu kaybettin,\nancak oyuna geri dön.</contents>
+	</LINE>
+	<LINE>
+		<id>1312</id>
+		<contents>Bunu ba£ard¡ ama çok fazla de¦il.\nDövü£ünüzü ona ta£¡mal¡s¡n¡z!</contents>
+	</LINE>
+	<LINE>
+		<id>1313</id>
+		<contents>O raundu kaybettin,\nama kafan¡ topla ve buradan devam edebilirsin.</contents>
+	</LINE>
+	<LINE>
+		<id>1314</id>
+		<contents>Bunu gölgeledi,\nburadan yan¡t verdi¦inizi görelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1315</id>
+		<contents>Bunu ona verecekler,\nbu yüzden bu turda ona kar£¡l¡k vermelisin.</contents>
+	</LINE>
+	<LINE>
+		<id>1316</id>
+		<contents>Bu onun için büyük bir turdu.\nÖyleyse nefesinizi verin ve sallay¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>1317</id>
+		<contents>Art¡k kavga etti¦inizi biliyorsunuz, öyle mi?\nOdaklanman¡z gerekiyor!</contents>
+	</LINE>
+	<LINE>
+		<id>1318</id>
+		<contents>Bu raunt onun için çok iyi geçti.\n¥u lanet gard¡n¡ indirme, tamam m¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1319</id>
+		<contents>Böyle bir turdan sonra geri dönebilirsin-\nHadi, göster bana!</contents>
+	</LINE>
+	<LINE>
+		<id>1320</id>
+		<contents>Sana bu £ekilde patronluk taslamas¡na izin vermeyeceksin, de¦il mi?\nHay¡r, tabii ki vermeyeceksin!</contents>
+	</LINE>
+	<LINE>
+		<id>1321</id>
+		<contents>Kötü adam¡n bu yan¡na kalmas¡na izin vermeyeceksin, de¦il mi?\nBakal¡m i£in alt¡nda ne varm¡£ evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1322</id>
+		<contents>Tamams¡n? Bu tam bir yumruktu!\nSeni korkuttu¦unu dü£ünmesine izin verme!</contents>
+	</LINE>
+	<LINE>
+		<id>1323</id>
+		<contents>Seni iyi yakalad¡ evlat.\nKafan¡ temizle, oraya geri dön ve bu ilginin kar£¡l¡¦¡n¡ ver!</contents>
+	</LINE>
+	<LINE>
+		<id>1324</id>
+		<contents>Kafan nas¡l, evlat? Silkelen £unu!</contents>
+	</LINE>
+	<LINE>
+		<id>1325</id>
+		<contents>Koruman hakk¡nda sana ne söyledi¦imi £imdi anlad¡n m¡?\nHaydi evlat, tad¡n¡ ç¡kar!</contents>
+	</LINE>
+	<LINE>
+		<id>1326</id>
+		<contents>¢yi misin evlat?\nBir saniye bekle. Ellerinizi yukar¡da tutun!</contents>
+	</LINE>
+	<LINE>
+		<id>1327</id>
+		<contents>Fena de¦il -\nO turu ba£ard¡n ama o senden çok da geride de¦ildi!</contents>
+	</LINE>
+	<LINE>
+		<id>1328</id>
+		<contents>¢kiye bir senin yoluna gitti.</contents>
+	</LINE>
+	<LINE>
+		<id>1329</id>
+		<contents>Evet, turu yeni bitirdiniz\nama burada kaymaya ba£lamay¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>1330</id>
+		<contents>¢yi i£ ç¡kard¡n, o turu tamamlad¡n - sadece!\nOna devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1331</id>
+		<contents>Fena de¦il evlat -\nYine de rahatlama, hâlâ yapacak i£lerin var.</contents>
+	</LINE>
+	<LINE>
+		<id>1332</id>
+		<contents>Senin turun evlat, ama içinde pek bir £ey yoktu!</contents>
+	</LINE>
+	<LINE>
+		<id>1333</id>
+		<contents>Turu tamamlad¡n,\nfakat vites yükseltti¦ini görmek istiyorum.</contents>
+	</LINE>
+	<LINE>
+		<id>1334</id>
+		<contents>Bu küçük bir galibiyetti, ba£ka bir £ey de¦il.\nKendini be¦enmi£lik yapma, tamam m¡?!</contents>
+	</LINE>
+	<LINE>
+		<id>1335</id>
+		<contents>O i£i ba£ard¡n evlat.\nÖrdeklerini s¡raya koy!</contents>
+	</LINE>
+	<LINE>
+		<id>1336</id>
+		<contents>Bu iyi evlat.\nAma geri durdu¦unu biliyorum.</contents>
+	</LINE>
+	<LINE>
+		<id>1337</id>
+		<contents>Basiliio kendi taraf¡n¡ oldukça iyi koruyor.</contents>
+	</LINE>
+	<LINE>
+		<id>2111</id>
+		<contents>Kafan¡n üzerine birkaç kombinasyon yerle£tir ki sa¦ kolunu korumak için\nkald¡rs¡n. O halde kaburgalar¡n üzerinde çal¡£maya ba£la! Anlad¡m?</contents>
+	</LINE>
+	<LINE>
+		<id>1338</id>
+		<contents>Kafas¡na kar£¡ koymay¡n.\nVücuduna kar£¡ koyun!</contents>
+	</LINE>
+	<LINE>
+		<id>1339</id>
+		<contents>Sa¦ yumru¦u! Sa¦¡na odaklan evlat.\nO taraftaki gard¡n¡ a£arsan i£ini bitirirsin.</contents>
+	</LINE>
+	<LINE>
+		<id>1340</id>
+		<contents>Oyun plan¡na sad¡k kal evlat.\nKaburgalar¡na vur ve bu dövü£ü kontrol et.</contents>
+	</LINE>
+	<LINE>
+		<id>1341</id>
+		<contents>Yere dü£ürmeyi veya puan toplamay¡ bekle evlat.\nE¦er karar al¡namayacak kadar yak¡nsa,\nyarg¡çlardan biri bunu nas¡l puanlayaca¦¡n¡ zaten biliyor.</contents>
+	</LINE>
+	<LINE>
+		<id>1342</id>
+		<contents>¢yi gidiyorsun ama buna devam et.\nBüyük bir ba£ar¡ kazanmad¡¦¡n sürece bunu kazanamazs¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1343</id>
+		<contents>E¦ilimli bir yarg¡c¡m¡z var evlat, elinden geleni\nseni i£aretliyor, bu adam¡ nakavt\nve hadi buradan ç¡kal¡m.</contents>
+	</LINE>
+	<LINE>
+		<id>1344</id>
+		<contents>Devam et evlat! Bu haliyle bir yarg¡ç geridesin.</contents>
+	</LINE>
+	<LINE>
+		<id>1345</id>
+		<contents>Yarg¡ç, evlat. Hakimi unutmay¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1346</id>
+		<contents>Tamam evlat, can¡n¡n yand¡¦¡n¡ biliyorum\nama ac¡n¡n seni yenmesine izin verme!</contents>
+	</LINE>
+	<LINE>
+		<id>1347</id>
+		<contents>Dayanmal¡,\nsolu kullanmal¡ ve yaln¡zca i£e yarayaca¦¡n¡ bildi¦in zaman\nbombalar¡ b¡rakmal¡s¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1348</id>
+		<contents>Hadi, bunu yapabilece¦ini biliyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1349</id>
+		<contents>Onunla kal evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1350</id>
+		<contents>Mecbur kald¡¦¡nda sa¦¡ sopa gibi kullan,\nfakat i£i solun yapmas¡na izin ver.</contents>
+	</LINE>
+	<LINE>
+		<id>1351</id>
+		<contents>Ac¡y¡ arkada£¡n¡z yapmay¡n, onunla evlenin.\nBir süre daha buralarda olacak!</contents>
+	</LINE>
+	<LINE>
+		<id>1352</id>
+		<contents>Gev£etin, rahatlay¡n, biraz hareket etmekten\nkorkmay¡n. B¡rak¡n o size gelsin\nsonra BAM! Bunu say¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1353</id>
+		<contents>Hala bu i£in içindesin, bunu unutma.\nOnu incitebilirsin ama bu seni de incitecek!</contents>
+	</LINE>
+	<LINE>
+		<id>1354</id>
+		<contents>Tamam evlat, bu çok zor olacak.\nJürilerin gözü önünde kal, tamam!</contents>
+	</LINE>
+	<LINE>
+		<id>1355</id>
+		<contents>Onu s¡k¡£t¡rmay¡n!\nYak¡nla£mas¡na izin verin, bir çanta dolusu numaray¡ ortaya ç¡karacakt¡r.</contents>
+	</LINE>
+	<LINE>
+		<id>1356</id>
+		<contents>Kal ve sadece d¡£ar¡da sava£ -\nBeni duydun mu?</contents>
+	</LINE>
+	<LINE>
+		<id>1357</id>
+		<contents>Bunu kazanabilirsin, yeter ki bir arada kal!</contents>
+	</LINE>
+	<LINE>
+		<id>1358</id>
+		<contents>Hakemle sonra ilgileniriz evlat.\n¥imdi sen Sanchez'le ilgilen.\nGözlerini ona dik.</contents>
+	</LINE>
+	<LINE>
+		<id>1359</id>
+		<contents>Onunla kal! Onu a£¡nd¡r¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1360</id>
+		<contents>B¡rak kendini yumruklas¡n evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1361</id>
+		<contents>Gücünün azald¡¦¡n¡ görüyor musun?\nBu i£i ba£ard¡k.</contents>
+	</LINE>
+	<LINE>
+		<id>1362</id>
+		<contents>Onu £imdi yakalad¡n evlat,\nayaklar¡ zar zor hareket ediyor.</contents>
+	</LINE>
+	<LINE>
+		<id>1363</id>
+		<contents>Ne hakk¡nda konu£tu¦umuzu hat¡rla.\nBunu yapabilirsin! Enerjinizi koruyun.</contents>
+	</LINE>
+	<LINE>
+		<id>1364</id>
+		<contents>Sana söyledim, her vuru£u de¦erlendir.</contents>
+	</LINE>
+	<LINE>
+		<id>1365</id>
+		<contents>Bu gece sen kahrolas¡ bir keskin ni£anc¡s¡n -\nTek yumruk. Tek vuru£!</contents>
+	</LINE>
+	<LINE>
+		<id>1366</id>
+		<contents>Hadi dayan evlat.\nBa£¡n belaya girdi¦inde sar¡l.</contents>
+	</LINE>
+	<LINE>
+		<id>1367</id>
+		<contents>Hala bizimle misin? Güzel\nGerginle£meyin, rahatlay¡n ve an¡n¡z¡ seçin.\nBu aptal¡ hâlâ kald¡rabilirsiniz!</contents>
+	</LINE>
+	<LINE>
+		<id>1368</id>
+		<contents>Yorgun oldu¦unu biliyorum.\nNe kadar derine kazabilece¦ini burada ö¦renece¦iz!\nK¡ç¡ndan o lanet küre¦i ç¡kar!</contents>
+	</LINE>
+	<LINE>
+		<id>1369</id>
+		<contents>Elbette formda de¦ilsin ama yine de bunu kazanabilirsin.\nVuru£lar¡n¡ bo£a harcama, enerjini koru evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1370</id>
+		<contents>Ç¡kmaz çocuk, ba£¡na bunun gelece¦ini söyledi.\nBu adam¡ bay¡ltmal¡s¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1371</id>
+		<contents>Gelecekte a¦z¡n¡ kapal¡ tutacak m¡s¡n evlat?\nYoksa söylediklerinde ciddi misin?</contents>
+	</LINE>
+	<LINE>
+		<id>1372</id>
+		<contents>Solunla onu yokla, biraz y¡prat\nsonra BAM! O sert yumru¦u görmek istiyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1373</id>
+		<contents>Bir arada tutun, üzerindeki bask¡y¡ sürdürün.</contents>
+	</LINE>
+	<LINE>
+		<id>1374</id>
+		<contents>Ne yapaca¦¡n¡ biliyorsun,\nodaklan ve bu dövü£ senin olsun!</contents>
+	</LINE>
+	<LINE>
+		<id>1375</id>
+		<contents>Kaburgalar nas¡l? Henüz yorgun hissediyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>1376</id>
+		<contents>Bu turu büyük kazanman¡z gerekiyor. Nakavta ¢HT¢YACIN VAR!\nNe yapt¡¦¡n umurumda de¦il, sadece at¡£lardan kaç ve onu bombayla yere ser.</contents>
+	</LINE>
+	<LINE>
+		<id>1377</id>
+		<contents>Bu turda ellerinizi yukar¡da tutun,\no amc¡k at¡£lar¡n¡n sizi etkilemesine izin vermeyin.</contents>
+	</LINE>
+	<LINE>
+		<id>1378</id>
+		<contents>Nefes alacak bir adama ihtiyac¡n var.\nArka planda kal ve s¡k¡ bir savunma yap.</contents>
+	</LINE>
+	<LINE>
+		<id>1379</id>
+		<contents>Dostum, onu her türlü kötü gösterdin -\nHarika i£ ç¡kard¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1380</id>
+		<contents>¢£ini seviyorum evlat, seviyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1381</id>
+		<contents>Evet, evet. O turda onun k¡ç¡na sahip oldun.\nAk¡ll¡ ol, her £ey sana ait!</contents>
+	</LINE>
+	<LINE>
+		<id>1382</id>
+		<contents>O turda sadece sen vard¡n bebe¦im,\ndonuk kal ve bu mücadeleyi bitireceksin!</contents>
+	</LINE>
+	<LINE>
+		<id>1383</id>
+		<contents>BOM!</contents>
+	</LINE>
+	<LINE>
+		<id>1384</id>
+		<contents>Hepsi sensin bebe¦im!</contents>
+	</LINE>
+	<LINE>
+		<id>1385</id>
+		<contents>Ah evet!</contents>
+	</LINE>
+	<LINE>
+		<id>1386</id>
+		<contents>¢£te at¡£ bu!</contents>
+	</LINE>
+	<LINE>
+		<id>1387</id>
+		<contents>Onu yakalad¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1388</id>
+		<contents>Art¡k seni duyuyor!</contents>
+	</LINE>
+	<LINE>
+		<id>1389</id>
+		<contents>BÜYÜK vuru£ dostum! BÜYÜK vuru£!</contents>
+	</LINE>
+	<LINE>
+		<id>1390</id>
+		<contents>Böyle devam et, o rauntta müthi£tin!</contents>
+	</LINE>
+	<LINE>
+		<id>1391</id>
+		<contents>Ha! O turda ba£¡na ne geldi¦ini bilmiyordu -\nHarika i£ ç¡kard¡n evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1392</id>
+		<contents>Sadece ne yap¡yorsan onu yap ve bu çok iyi olur dostum!</contents>
+	</LINE>
+	<LINE>
+		<id>1393</id>
+		<contents>Bu raundu berabere gördüm, evlat.\n¢çindeki boks canavar¡n¡ ortaya ç¡karma zaman¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1394</id>
+		<contents>Her £ey yolunda evlat -\nhaydi, bu adam¡n her yerinde olmal¡s¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1395</id>
+		<contents>Yava£ ve istikrarl¡ bir £ekilde bu oyunu kazanamazs¡n evlat -\nbir sonraki turda ona hakim ol!</contents>
+	</LINE>
+	<LINE>
+		<id>1396</id>
+		<contents>Orada sadece ayakta kalmaya çal¡£ma;\nbana neler yapabildi¦ini göster!</contents>
+	</LINE>
+	<LINE>
+		<id>1397</id>
+		<contents>Oldukça dengeli bir turdu ama bu yeterince iyi de¦il -\nGözlerimin kama£mas¡n¡ istiyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1398</id>
+		<contents>Aramak zor, ki bu da yeterince iyi de¦il.\nHadi, biraz daha öne ç¡k¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1399</id>
+		<contents>Orada dalga geçmeyi b¡rak! Mücadelenizi ona ta£¡y¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1400</id>
+		<contents>Hadi, e£it turdan daha iyisini yapabilirsin.\nKuvvetini art¡r!</contents>
+	</LINE>
+	<LINE>
+		<id>1401</id>
+		<contents>E£it bir turdu, bundan memnun musun?\nSilahlar¡ çek bebe¦im - hadi öfkeyle ate£ etmelerini görelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1402</id>
+		<contents>Hadi dostum, bundan daha fazlas¡ var.\nHadi biraz gösteri£ göstersin görelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1403</id>
+		<contents>O neydi?\nHaydi! Bana birkaç yumruk göster, tek istedi¦im bu!</contents>
+	</LINE>
+	<LINE>
+		<id>1404</id>
+		<contents>Elbette\nama yine de onun üzerine basabilirsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1405</id>
+		<contents>O raundu kaybettin, bu sefer güçlü bir £ekilde ortaya ç¡k\ntamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1406</id>
+		<contents>Bu onun turuydu dostum - o yüzden hemen ona kar£¡l¡k vermelisin...\nOrada beni duyabiliyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>1407</id>
+		<contents>O turu torbaya koydu -\ngeri dönüp bunu kapman¡ istiyorum demek istiyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1408</id>
+		<contents>O rauntta sana ikiye bir üstünlük kurdu.\nHadi ç¡k¡p durumu tersine çevirelim, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1409</id>
+		<contents>Hadi dostum, bu adam¡n üzerinden geçmelisin!\nSonraki turda öyle mi?!</contents>
+	</LINE>
+	<LINE>
+		<id>1410</id>
+		<contents>O turu o yapt¡.\nBiraz ate£ gücü ç¡kar bakal¡m, ha?</contents>
+	</LINE>
+	<LINE>
+		<id>1411</id>
+		<contents>O raundu kaybettik.\nDü¦meye basal¡m ve bu adam¡ çözmeye ba£layal¡m, olur mu?</contents>
+	</LINE>
+	<LINE>
+		<id>1412</id>
+		<contents>Hadi onu buradan geri getirelim!\nEllerini yukar¡da tut evlat ve bir aç¡kl¡k ara!</contents>
+	</LINE>
+	<LINE>
+		<id>1413</id>
+		<contents>Size kar£¡ bire ikiden fazla say¡ atacaklar.\nDaha kötüsü olabilirdi. ¥imdi i£leri tersine çevirelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1414</id>
+		<contents>Bunu kazanmak istiyor musun?!\n¢£leri h¡zland¡rmaya ba£lamal¡s¡n bebe¦im!</contents>
+	</LINE>
+	<LINE>
+		<id>1415</id>
+		<contents>Silkelen £unu! Ba£lang¡çta pek güzel de¦ildin.\nEllerini yukar¡da tut, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1416</id>
+		<contents>Dostum, bu çok çirkindi!\nHadi burada i£leri tersine çevirelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1417</id>
+		<contents>Bu onun için BÜYÜK bir turdu dostum.\nO halde hadi bu mücadeleyi tersine çevirelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1418</id>
+		<contents>Yüzündeki o bak¡£¡ kald¡r! Daha önce hiç dayak yemedin mi?\nHaydi dostum, buraya gelmelisin!</contents>
+	</LINE>
+	<LINE>
+		<id>1419</id>
+	</LINE>
+	<LINE>
+		<id>1420</id>
+		<contents>Tamams¡n? Bu büyük bir ba£ar¡yd¡!\nOdaklanmal¡s¡n¡z!</contents>
+	</LINE>
+	<LINE>
+		<id>1421</id>
+		<contents>Bu yüzden? Sana vurdu! Daha önce de vurulmu£tun!\nKendini toparla dostum!</contents>
+	</LINE>
+	<LINE>
+		<id>1422</id>
+		<contents>Tamam, odaklan¡n ve\ndövü£ü ona geri götürün!</contents>
+	</LINE>
+	<LINE>
+		<id>1423</id>
+		<contents>Çok fazla ki£inin üzerinize yüklenmesini istemeyeceksiniz.\nGev£ek kal¡n! Hareket etmeye devam edin!</contents>
+	</LINE>
+	<LINE>
+		<id>1424</id>
+		<contents>Evlat, bunun can¡n¡ yakt¡¦¡n¡ biliyorum - em, içeri gir -\nona bu konuda ne hissetti¦ini göster!</contents>
+	</LINE>
+	<LINE>
+		<id>1425</id>
+		<contents>O raundu ald¡n ama s¡k¡ tut!</contents>
+	</LINE>
+	<LINE>
+		<id>1426</id>
+		<contents>Senin turun ama yak¡nd¡. Keskin kal¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1427</id>
+		<contents>Bunu sen ald¡n ama o çok geride de¦il.\nYüzü¦ü kullan, hareket etmeye devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1428</id>
+		<contents>O raunt senindi -\nama f¡rsat verirsen üstüne çullan¡r!</contents>
+	</LINE>
+	<LINE>
+		<id>1429</id>
+		<contents>Güzel, güzel-\nama raunt ba£a ba£ geçti, daha iyisini yapabilirsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1430</id>
+		<contents>O turda gördüklerim ho£uma gitti,\nama okul için pek ho£ de¦ilsin.</contents>
+	</LINE>
+	<LINE>
+		<id>1431</id>
+		<contents>¢yi i£ ç¡kard¡n, o turu ba£ard¡n -\nbir dahaki sefere gaza basmaya ne dersin, ha?</contents>
+	</LINE>
+	<LINE>
+		<id>1432</id>
+		<contents>Tamam, o raunt senindi ama daha çok gayret etmeni istiyorum,\nbeni duyuyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>1433</id>
+		<contents>Sorun de¦il, bu senin, 2'ye 1.</contents>
+	</LINE>
+	<LINE>
+		<id>1434</id>
+		<contents>Neredeyse o raundu çald¡n,\nyine de hâlâ geli£tirilecek yer var!</contents>
+	</LINE>
+	<LINE>
+		<id>1435</id>
+		<contents>Biraz hava al¡n ve odaklan¡n...\nBunu ondan daha çok sen istiyorsun, tamam m¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1436</id>
+		<contents>Tamam, bak. Solun pop'unu kaybetti.\nOna bir yumrukla\nflapdoodle vermen ve sa¦ taraf¡na yüklemen gerekecek.</contents>
+	</LINE>
+	<LINE>
+		<id>1437</id>
+		<contents>Bu adam her zamanki gibi kurnaz.\nDarbeli bir £ekilde içeri giriyorsun, yumruktan kaç¡yorsun\nsonra vücuduna ate£ ediyorsun.</contents>
+	</LINE>
+	<LINE>
+		<id>1438</id>
+		<contents>Bu adamla u¦ra£may¡n,\nsadece içeri girin ve i£i yap¡n......</contents>
+	</LINE>
+	<LINE>
+		<id>1439</id>
+		<contents>Güzel, bu adam¡n tostu -\nHepsi sensin dostum!</contents>
+	</LINE>
+	<LINE>
+		<id>1440</id>
+		<contents>POW! Harika i£, can¡m¡ ac¡tt¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1441</id>
+		<contents>Harika i£ ç¡kard¡n evlat.\nDikkatli ol; bu dövü£ senin!</contents>
+	</LINE>
+	<LINE>
+		<id>1442</id>
+		<contents>Ding! O adam¡n zilini çald¡n.\nHarika i£ ç¡kard¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1443</id>
+		<contents>Ben de bundan bahsediyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1444</id>
+		<contents>Bu adam¡n her yerinde sen vars¡n, böyle devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1445</id>
+		<contents>Büyük vuru£, dostum!</contents>
+	</LINE>
+	<LINE>
+		<id>1446</id>
+		<contents>Her yerinde sen vars¡n!\nBu adam¡n üzerinde dur, her £ey senin olsun!</contents>
+	</LINE>
+	<LINE>
+		<id>1447</id>
+		<contents>Ne yaparsan yap, o bunu kald¡ramaz!</contents>
+	</LINE>
+	<LINE>
+		<id>1448</id>
+		<contents>Hepsi sensin! Devam etmek!</contents>
+	</LINE>
+	<LINE>
+		<id>1449</id>
+		<contents>Harika i£ ç¡kard¡n evlat! Onu eziyorsun!</contents>
+	</LINE>
+	<LINE>
+		<id>1450</id>
+		<contents>Harika raunt, evlat!\nDikkatini da¦¡tma, bu maç senin!</contents>
+	</LINE>
+	<LINE>
+		<id>1451</id>
+		<contents>Bu adam bir hiç! Ona devam edin!</contents>
+	</LINE>
+	<LINE>
+		<id>1452</id>
+		<contents>Orada iyi görünüyorsun!</contents>
+	</LINE>
+	<LINE>
+		<id>1453</id>
+		<contents>O raunt berabereydi, evlat -\nhadi kendine gel, beni duyuyor musun?!</contents>
+	</LINE>
+	<LINE>
+		<id>1454</id>
+		<contents>Tamam, sonraki rauntta biraz daha zorlaman¡ istiyorum.\nAnlad¡n m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1455</id>
+		<contents>Dürüst olay¡m, o raunt ba£a ba£ geçti -\nakl¡n¡ kullanmaya devam et, evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1456</id>
+		<contents>Fena de¦il, fena de¦il ama her at¡£ta sana uydu.\nBir ad¡m daha yükselt!</contents>
+	</LINE>
+	<LINE>
+		<id>1457</id>
+		<contents>Bu turda kazanan yok.\nGev£ek kal¡n ve ayaklar¡n¡z¡ hareket ettirmeye devam edin, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1458</id>
+		<contents>Oyun plan¡na sad¡k kal evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1459</id>
+		<contents>O raunt berabereydi -\nBiraz daha aç¡k vermesini sa¦lamay¡ denesene?</contents>
+	</LINE>
+	<LINE>
+		<id>1460</id>
+		<contents>Çok s¡k¡ bir raunttu, korumay¡ izle, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1461</id>
+		<contents>Sonraki turda ak¡ll¡ca kutulay¡n.\nKarttan biraz daha puan kazan¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>1462</id>
+		<contents>Bir arada tutun! Bu adam¡ çal¡£t¡rmaya devam edin!</contents>
+	</LINE>
+	<LINE>
+		<id>1463</id>
+		<contents>Tamam, tamam, o raundu unut,\nbir sonrakine odaklanal¡m, olur mu?</contents>
+	</LINE>
+	<LINE>
+		<id>1464</id>
+		<contents>O turu o yapt¡.\nHareket etmeye devam et evlat, seni etiketlemesine izin verme!</contents>
+	</LINE>
+	<LINE>
+		<id>1465</id>
+		<contents>Neredeyse evlat, neredeyse -\nYap ve hareket et ve bir sonraki tura ç¡k!</contents>
+	</LINE>
+	<LINE>
+		<id>1466</id>
+		<contents>Dostum, o turu o yapt¡.\nBu konuyu kafandan ç¡kar ve bir sonrakine bak.</contents>
+	</LINE>
+	<LINE>
+		<id>1467</id>
+		<contents>Son raundu unut,\nbunu hâlâ yapabilirsin evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1468</id>
+		<contents>Son dakika haberi, o tura ç¡kt¡.\nArka arkaya iki tane almas¡na izin vermeyin!</contents>
+	</LINE>
+	<LINE>
+		<id>1469</id>
+		<contents>Hadi evlat! Sen bundan daha iyisin!</contents>
+	</LINE>
+	<LINE>
+		<id>1470</id>
+		<contents>Onun turu.\nPartiye bundan daha fazlas¡n¡ getirmelisin evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1471</id>
+		<contents>Bu onun turuydu -\nbu sefer aç¡¦¡ azaltal¡m, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1472</id>
+		<contents>Hadi, kafan¡ oyuna ver evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1473</id>
+		<contents>O turu yapt¡ ama pek bir £ey yoktu.\nBunu senin yap!</contents>
+	</LINE>
+	<LINE>
+		<id>1474</id>
+		<contents>Sorun nedir evlat? O senin her yerindeydi!</contents>
+	</LINE>
+	<LINE>
+		<id>1475</id>
+		<contents>Haydi, harekete geçin!\nGörünü£ünüz konusunda duygusalla£mak için art¡k çok geç!</contents>
+	</LINE>
+	<LINE>
+		<id>1476</id>
+		<contents>Sorun nedir? Gard¡n¡ yukar¡da tut evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1477</id>
+		<contents>Onun turu! Senin olmal¡yd¡!\nKafan¡ orada kullanmaya ba£la!</contents>
+	</LINE>
+	<LINE>
+		<id>1478</id>
+		<contents>Bu durumu tersine çevirmelisiniz!\nBu adam¡n yüzüne girin ve onu incitmeye ba£lay¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1479</id>
+		<contents>Nas¡ls¡n? Harika bir at¡£t¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1480</id>
+		<contents>¢yi misin?\nOdaklan, akl¡n¡ ba£¡na topla ve boks yapmaya ba£la, kahretsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1481</id>
+		<contents>Bu ac¡tm¡£ olmal¡.\nHadi, onu içeri alma! Bunu tersine çevir!</contents>
+	</LINE>
+	<LINE>
+		<id>1482</id>
+		<contents>Tamams¡n? Sana büyük bir ödül kazand¡rd¡.\nEllerini yukar¡da tut!</contents>
+	</LINE>
+	<LINE>
+		<id>1483</id>
+		<contents>Seni etiketledi tamam.\nEllerini dü£ürme, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1484</id>
+		<contents>Harika, o raundu ba£ar¡yla tamamlad¡n;\nodaklanmaya devam et ve boksu ak¡ll¡ca yap.</contents>
+	</LINE>
+	<LINE>
+		<id>1485</id>
+		<contents>Bu senin turun ama kendini be¦enmi£ olma!</contents>
+	</LINE>
+	<LINE>
+		<id>1486</id>
+		<contents>San¡r¡m o turu sen geçtin.\nOnu zorlamaya devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1487</id>
+		<contents>Senin yuvarlak çocu¦un, senin yuvarlak,\nbuna devam et.</contents>
+	</LINE>
+	<LINE>
+		<id>1488</id>
+		<contents>Turunuz tamam!\nO gardiyan¡ izleyin ve sizi yakalamas¡na izin vermeyin!</contents>
+	</LINE>
+	<LINE>
+		<id>1489</id>
+		<contents>Güzel, güzel...bu sefer öndeydin.\nAma daha da iyi dövü£ebilirsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1490</id>
+		<contents>Turunuz! Bu adam yeti£emiyor.\nDemirlere bas evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1491</id>
+		<contents>Bu senin dövü£ün, senin turun.\nKap¡ya ad¡m atmas¡na izin verme!</contents>
+	</LINE>
+	<LINE>
+		<id>1492</id>
+		<contents>¢yi boks yapt¡n evlat. O rauntta\nolman gereken yerdeydin.</contents>
+	</LINE>
+	<LINE>
+		<id>1493</id>
+		<contents>Bu sizin raundunuzdu -\nama s¡k¡ tutun!</contents>
+	</LINE>
+	<LINE>
+		<id>1494</id>
+		<contents>Moore o gece tuvale be£ kez resmedildi.</contents>
+	</LINE>
+	<LINE>
+		<id>2112</id>
+		<contents>O sadece aya¦a kalkmaya devam etti!</contents>
+	</LINE>
+	<LINE>
+		<id>2113</id>
+		<contents>Bu, bir çocuk için e¦itemeyece¦iniz türden bir kalptir...</contents>
+	</LINE>
+	<LINE>
+		<id>1495</id>
+		<contents>Bana neredeyse her sald¡r¡dan sonra aya¦a kalkabilen\nArchie Moore'u hat¡rlat¡yorsun, evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2114</id>
+		<contents>Marciano'ya kar£¡ kaybetmi£ olabilir,\nama o gece pek çok hayran edindi, inan¡n bana...</contents>
+	</LINE>
+	<LINE>
+		<id>1496</id>
+		<contents>...o noktada oldu¦unda,</contents>
+	</LINE>
+	<LINE>
+		<id>2115</id>
+		<contents>tek yapman¡z gereken di£li¦i ¡s¡rmak,\nkö£eden ç¡k¡p bombalar¡ bo£altmak!</contents>
+	</LINE>
+	<LINE>
+		<id>2116</id>
+		<contents>Hiçbir zaman güzel olmayacak.</contents>
+	</LINE>
+	<LINE>
+		<id>1497</id>
+		<contents>Final turunda antrenörün kula¦¡na ba¦¡r¡p\n'KO'YA ¢HT¢YACIN VAR!' dedi¦inde, Nakavt ya da fiyasko!</contents>
+	</LINE>
+	<LINE>
+		<id>2117</id>
+		<contents>Ba£¡n¡n belada oldu¦unu biliyorsun. Kaybedecek hiçbir £eyin yok.</contents>
+	</LINE>
+	<LINE>
+		<id>2118</id>
+		<contents>Benn ve Eubank da 93'teki hesapla£mada\nayn¡ duruma dü£mü£tü...</contents>
+	</LINE>
+	<LINE>
+		<id>1498</id>
+		<contents>Floyd o kemeri ilk kez\nba£¡na kald¡rd¡¦¡nda yaln¡zca yirmi bir ya£¡ndayd¡</contents>
+	</LINE>
+	<LINE>
+		<id>2119</id>
+		<contents>¢£in zor k¡sm¡ evlat, onu ald¡¦¡nda elinde tutmak!</contents>
+	</LINE>
+	<LINE>
+		<id>1499</id>
+		<contents>Genç bir £ampiyon olmak korkulacak bir £ey de¦il evlat</contents>
+	</LINE>
+	<LINE>
+		<id>2120</id>
+		<contents>Patterson'un yapt¡¦¡ gibi tarihteki o an¡ yakalamal¡s¡n¡z!</contents>
+	</LINE>
+	<LINE>
+		<id>1500</id>
+		<contents>Braddock, kar£¡l¡kl¡ yumrukla£t¡klar¡ son raunta kadar\nBaer'e direnmeyi ba£ard¡.</contents>
+	</LINE>
+	<LINE>
+		<id>2121</id>
+		<contents>Baer'in Braddock'un\nne kadar dayak yemeye dayanabilece¦i hakk¡nda H¢ÇB¢R fikri oldu¦unu sanm¡yorum...</contents>
+	</LINE>
+	<LINE>
+		<id>2122</id>
+		<contents>...ve yeme¦ini haz¡rla!</contents>
+	</LINE>
+	<LINE>
+		<id>1501</id>
+		<contents>Mazlum olman¡n iyi yanlar¡ vard¡r, evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2123</id>
+		<contents>Rakibinizin sizi hafife almas¡\nço¦u zaman gard¡n¡ dü£ürmesine yol açabilir.</contents>
+	</LINE>
+	<LINE>
+		<id>2124</id>
+		<contents>Braddock ve Baer'e bak¡n,\n35'te Madison'da tan¡£t¡klar¡nda...</contents>
+	</LINE>
+	<LINE>
+		<id>1502</id>
+		<contents>Braddock, romatizmal¡ sol elinin a¦r¡s¡n¡ hafifleten\nilac¡n etkisiyle ringe yava£ ad¡mlarla girdi.</contents>
+	</LINE>
+	<LINE>
+		<id>2125</id>
+		<contents>Yumru¦u vuruldu!\n¢yi ki sa¦ taraf¡ hala çal¡£¡yordu.</contents>
+	</LINE>
+	<LINE>
+		<id>1503</id>
+		<contents>Görünü£e göre elin hâlâ çok ac¡yor.</contents>
+	</LINE>
+	<LINE>
+		<id>2126</id>
+		<contents>ama her zaman en iyi durumdayken kavgaya giremezsin evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2127</id>
+		<contents>Bana 1937'de Braddock ile Louis aras¡ndaki çat¡£may¡ hat¡rlat¡yor...</contents>
+	</LINE>
+	<LINE>
+		<id>1504</id>
+		<contents>...37 ya£¡ndayken Louis elinden gelenin en iyisini yapm¡£t¡ ve bunu biliyordu!</contents>
+	</LINE>
+	<LINE>
+		<id>2128</id>
+		<contents>Fazla kilolar¡ onu yava£lat¡yordu;\nyeniden kondisyon kazanmas¡ gerekiyordu.</contents>
+	</LINE>
+	<LINE>
+		<id>1505</id>
+		<contents>Önemli olan vurmak de¦il.</contents>
+	</LINE>
+	<LINE>
+		<id>2129</id>
+		<contents>Bazen zor durumlardan kurtulmak için\nzekâna ve savunmana güvenmen gerekir.</contents>
+	</LINE>
+	<LINE>
+		<id>2130</id>
+		<contents>T¡pk¡ 51'de Louis ile Marciano aras¡ndaki klasik gibi...</contents>
+	</LINE>
+	<LINE>
+		<id>1506</id>
+		<contents>...78'de Ken Norton ve Larry Holmes aras¡ndaki a¦¡r s¡klet kar£¡la£mas¡.</contents>
+	</LINE>
+	<LINE>
+		<id>2131</id>
+		<contents>Son raunt, Holmes'un Norton'a nas¡l ¡skalatt¡¦¡n¡n\nve her hatas¡n¡n bedelini nas¡l ödetti¦inin kusursuz örne¦i!</contents>
+	</LINE>
+	<LINE>
+		<id>1507</id>
+		<contents>Adamlar¡ma her zaman £unu söylerim: Ba£¡n¡z¡ yan yana hareket ettirin,\n içeri girin ve vücudunuzu çal¡£t¡r¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>2132</id>
+		<contents>Hareketsiz kal¡rsan çivilenirsin...</contents>
+	</LINE>
+	<LINE>
+		<id>2133</id>
+		<contents>Her zaman!..</contents>
+	</LINE>
+	<LINE>
+		<id>1508</id>
+		<contents>Demek istedi¦im £u ki, büyük olaylara dikkat etmelisin.</contents>
+	</LINE>
+	<LINE>
+		<id>2134</id>
+		<contents>ve e¦er bir tane al¡rsan¡z, hemen geri\ngönderdi¦inizden emin olun!\nCapisce?</contents>
+	</LINE>
+	<LINE>
+		<id>1509</id>
+		<contents>¢lk nakavt¡n¡ ya£amak gerçek bir uyanma ça¦r¡s¡ olabilir evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2135</id>
+		<contents>Louis, 35'te dördüncü rauntta Baer'i yere serdi¦inde\nBaer büyük bir £ok ya£am¡£t¡.</contents>
+	</LINE>
+	<LINE>
+		<id>2136</id>
+		<contents>Ve ASLA gerçekten iyile£medi...</contents>
+	</LINE>
+	<LINE>
+		<id>1510</id>
+		<contents>Ellerin harika evlat!\nOnu ait oldu¦u yere b¡rak!</contents>
+	</LINE>
+	<LINE>
+		<id>1511</id>
+		<contents>Art¡k seni hissediyor!\nBask¡y¡ sürdür</contents>
+	</LINE>
+	<LINE>
+		<id>1512</id>
+		<contents>BAM!\nO nakavt yumru¦unu hâlâ hissedecek</contents>
+	</LINE>
+	<LINE>
+		<id>1513</id>
+		<contents>Sibirya k¡£¡ndan daha serin evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1514</id>
+		<contents>Bunu bir y¡l boyunca hissedecek!</contents>
+	</LINE>
+	<LINE>
+		<id>1515</id>
+		<contents>Sahip oldu¦un £ey bu evlat,\nve o da bunu art¡k biliyor!</contents>
+	</LINE>
+	<LINE>
+		<id>1516</id>
+		<contents>Bir sonraki turda devam etsin.\nOnu kaçt¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1517</id>
+		<contents>¢yi görünüyorsun evlat! Onu bu £ekilde yaralad¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1518</id>
+		<contents>Ate£lisin evlat, ate£i yakmaya devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1519</id>
+		<contents>Hepsi bu! Orada kal! Beni duyuyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>1520</id>
+		<contents>Harika raunt, evlat - h¡z kesme!</contents>
+	</LINE>
+	<LINE>
+		<id>1521</id>
+		<contents>Bilet bu evlat; her £eyi bu adam¡n üzerinde tut!</contents>
+	</LINE>
+	<LINE>
+		<id>1522</id>
+		<contents>Harika raunt, tamamen senindi - bask¡y¡ sürdür!</contents>
+	</LINE>
+	<LINE>
+		<id>1523</id>
+		<contents>Orada suyun üzerinde yürüyorsun evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1524</id>
+		<contents>Yak¡nla£ evlat -\nHaydi, bundan daha fazlas¡n¡n oldu¦unu biliyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1525</id>
+		<contents>O araman¡n çok yak¡n¡ndayd¡.\nOyun plan¡na sad¡k kal evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1526</id>
+		<contents>Bu turu e£it yap¡yorum.\nSen bundan daha iyisin!</contents>
+	</LINE>
+	<LINE>
+		<id>1527</id>
+		<contents>Bunda aran¡zda hiçbir £ey yok. Odaklan, evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1528</id>
+		<contents>Çok yak¡n bir turdu.\nBundan daha iyisini yapabilirsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1529</id>
+		<contents>Gev£e ve hareket etmeye devam et evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1530</id>
+		<contents>Bu turu aran¡zda payla£t¡racaklar.\nEllerinizi yukar¡da tutun!</contents>
+	</LINE>
+	<LINE>
+		<id>1531</id>
+		<contents>Bu adam seninle e£le£iyor\nDü£ünmeye devam etmelisin.</contents>
+	</LINE>
+	<LINE>
+		<id>1532</id>
+		<contents>Burada aran¡zda hiçbir £ey yok;\no yüzden ondan daha iyi dü£ünmelisiniz!</contents>
+	</LINE>
+	<LINE>
+		<id>1533</id>
+		<contents>Çok eski püskü de¦il.\nBu adama sald¡rmaya devam edin!</contents>
+	</LINE>
+	<LINE>
+		<id>1534</id>
+		<contents>Bütün bunlar neyle ilgiliydi? Hadi, odaklan!</contents>
+	</LINE>
+	<LINE>
+		<id>1535</id>
+		<contents>Hadi evlat, bu adam¡n sana böyle patronluk yapmas¡na izin vermeyecek kadar iyisin!</contents>
+	</LINE>
+	<LINE>
+		<id>1536</id>
+		<contents>Evlat, bundan daha iyisini yapabilece¦ini biliyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1537</id>
+		<contents>Bana göre bunu 2'ye 1 kaybettiniz.\nHadi ba£layal¡m!</contents>
+	</LINE>
+	<LINE>
+		<id>1538</id>
+		<contents>Haydi, gard¡n¡z¡ al¡n,\nyüzü¦ü kullan¡n ve at¡£lar¡n¡z¡ seçin!</contents>
+	</LINE>
+	<LINE>
+		<id>1539</id>
+		<contents>Hadi, gev£ek kal.\nHadi biraz vites yükseltelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1540</id>
+		<contents>Tamam, o raundu kaybettin,\nancak oyuna geri dön.</contents>
+	</LINE>
+	<LINE>
+		<id>1541</id>
+		<contents>Bunu ba£ard¡ ama çok fazla de¦il.\nDövü£ünüzü ona ta£¡mal¡s¡n¡z!</contents>
+	</LINE>
+	<LINE>
+		<id>1542</id>
+		<contents>O raundu kaybettin,\nama kafan¡ topla ve buradan devam edebilirsin.</contents>
+	</LINE>
+	<LINE>
+		<id>1543</id>
+		<contents>Bunu gölgeledi,\nburadan yan¡t verdi¦inizi görelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1544</id>
+		<contents>Bunu ona verecekler,\nbu yüzden bu turda ona kar£¡l¡k vermelisin.</contents>
+	</LINE>
+	<LINE>
+		<id>1545</id>
+		<contents>Bu onun için büyük bir turdu.\nÖyleyse nefesinizi verin ve sallay¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>1546</id>
+		<contents>Art¡k kavga etti¦inizi biliyorsunuz, öyle mi?\nOdaklanman¡z gerekiyor!</contents>
+	</LINE>
+	<LINE>
+		<id>1547</id>
+		<contents>Bu raunt onun için çok iyi geçti.\n¥u lanet gard¡n¡ indirme, tamam m¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1548</id>
+		<contents>Böyle bir turdan sonra geri dönebilirsin-\nHadi, göster bana!</contents>
+	</LINE>
+	<LINE>
+		<id>1549</id>
+		<contents>Sana bu £ekilde patronluk taslamas¡na izin vermeyeceksin, de¦il mi?\nHay¡r, tabii ki vermeyeceksin!</contents>
+	</LINE>
+	<LINE>
+		<id>1550</id>
+		<contents>Kötü adam¡n bu yan¡na kalmas¡na izin vermeyeceksin, de¦il mi?\nBakal¡m i£in alt¡nda ne varm¡£ evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1551</id>
+		<contents>Tamams¡n? Bu tam bir yumruktu!\nSeni korkuttu¦unu dü£ünmesine izin verme!</contents>
+	</LINE>
+	<LINE>
+		<id>1552</id>
+		<contents>Seni iyi yakalad¡ evlat.\nKafan¡ temizle, oraya geri dön ve bu ilginin kar£¡l¡¦¡n¡ ver!</contents>
+	</LINE>
+	<LINE>
+		<id>1553</id>
+		<contents>Kafan nas¡l, evlat? Silkelen £unu!</contents>
+	</LINE>
+	<LINE>
+		<id>1554</id>
+		<contents>Koruman hakk¡nda sana ne söyledi¦imi £imdi anlad¡n m¡?\nHaydi evlat, tad¡n¡ ç¡kar!</contents>
+	</LINE>
+	<LINE>
+		<id>1555</id>
+		<contents>¢yi misin evlat?\nBir saniye bekle. Ellerinizi yukar¡da tutun!</contents>
+	</LINE>
+	<LINE>
+		<id>1556</id>
+		<contents>Fena de¦il -\nO turu ba£ard¡n ama o senden çok da geride de¦ildi!</contents>
+	</LINE>
+	<LINE>
+		<id>1557</id>
+		<contents>¢kiye bir senin yoluna gitti.</contents>
+	</LINE>
+	<LINE>
+		<id>1558</id>
+		<contents>Evet, turu yeni bitirdiniz\nama burada kaymaya ba£lamay¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>1559</id>
+		<contents>¢yi i£ ç¡kard¡n, o turu tamamlad¡n - sadece!\nOna devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1560</id>
+		<contents>Fena de¦il evlat -\nYine de rahatlama, hâlâ yapacak i£lerin var.</contents>
+	</LINE>
+	<LINE>
+		<id>1561</id>
+		<contents>Senin turun evlat, ama içinde pek bir £ey yoktu!</contents>
+	</LINE>
+	<LINE>
+		<id>1562</id>
+		<contents>Turu tamamlad¡n,\nfakat vites yükseltti¦ini görmek istiyorum.</contents>
+	</LINE>
+	<LINE>
+		<id>1563</id>
+		<contents>Bu küçük bir galibiyetti, ba£ka bir £ey de¦il.\nKendini be¦enmi£lik yapma, tamam m¡?!</contents>
+	</LINE>
+	<LINE>
+		<id>1564</id>
+		<contents>O i£i ba£ard¡n evlat.\nÖrdeklerini s¡raya koy!</contents>
+	</LINE>
+	<LINE>
+		<id>1565</id>
+		<contents>Bu iyi evlat.\nAma geri durdu¦unu biliyorum.</contents>
+	</LINE>
+	<LINE>
+		<id>1566</id>
+		<contents>Basiliio kendi taraf¡n¡ oldukça iyi koruyor.</contents>
+	</LINE>
+	<LINE>
+		<id>2137</id>
+		<contents>Kafan¡n üzerine birkaç kombinasyon yerle£tir ki sa¦ kolunu korumak için\nkald¡rs¡n. O halde kaburgalar¡n üzerinde çal¡£maya ba£la! Anlad¡m?</contents>
+	</LINE>
+	<LINE>
+		<id>1567</id>
+		<contents>Kafas¡na kar£¡ koymay¡n.\nVücuduna kar£¡ koyun!</contents>
+	</LINE>
+	<LINE>
+		<id>1568</id>
+		<contents>Sa¦ yumru¦u! Sa¦¡na odaklan evlat.\nO taraftaki gard¡n¡ a£arsan i£ini bitirirsin.</contents>
+	</LINE>
+	<LINE>
+		<id>1569</id>
+		<contents>Oyun plan¡na sad¡k kal evlat.\nKaburgalar¡na vur ve bu dövü£ü kontrol et.</contents>
+	</LINE>
+	<LINE>
+		<id>1570</id>
+		<contents>Yere dü£ürmeyi veya puan toplamay¡ bekle evlat.\nE¦er karar al¡namayacak kadar yak¡nsa,\nyarg¡çlardan biri bunu nas¡l puanlayaca¦¡n¡ zaten biliyor.</contents>
+	</LINE>
+	<LINE>
+		<id>1571</id>
+		<contents>¢yi gidiyorsun ama buna devam et.\nBüyük bir ba£ar¡ kazanmad¡¦¡n sürece bunu kazanamazs¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1572</id>
+		<contents>E¦ilimli bir yarg¡c¡m¡z var evlat, elinden geleni\nseni i£aretliyor, bu adam¡ nakavt\nve hadi buradan ç¡kal¡m.</contents>
+	</LINE>
+	<LINE>
+		<id>1573</id>
+		<contents>Devam et evlat! Bu haliyle bir yarg¡ç geridesin.</contents>
+	</LINE>
+	<LINE>
+		<id>1574</id>
+		<contents>Yarg¡ç, evlat. Hakimi unutmay¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1575</id>
+		<contents>Tamam evlat, can¡n¡n yand¡¦¡n¡ biliyorum\nama ac¡n¡n seni yenmesine izin verme!</contents>
+	</LINE>
+	<LINE>
+		<id>1576</id>
+		<contents>Dayanmal¡,\nsolu kullanmal¡ ve yaln¡zca i£e yarayaca¦¡n¡ bildi¦in zaman\nbombalar¡ b¡rakmal¡s¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1577</id>
+		<contents>Hadi, bunu yapabilece¦ini biliyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1578</id>
+		<contents>Onunla kal evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1579</id>
+		<contents>Mecbur kald¡¦¡nda sa¦¡ sopa gibi kullan,\nfakat i£i solun yapmas¡na izin ver.</contents>
+	</LINE>
+	<LINE>
+		<id>1580</id>
+		<contents>Ac¡y¡ arkada£¡n¡z yapmay¡n, onunla evlenin.\nBir süre daha buralarda olacak!</contents>
+	</LINE>
+	<LINE>
+		<id>1581</id>
+		<contents>Gev£etin, rahatlay¡n, biraz hareket etmekten\nkorkmay¡n. B¡rak¡n o size gelsin\nsonra BAM! Bunu say¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1582</id>
+		<contents>Hala bu i£in içindesin, bunu unutma.\nOnu incitebilirsin ama bu seni de incitecek!</contents>
+	</LINE>
+	<LINE>
+		<id>1583</id>
+		<contents>Tamam evlat, bu çok zor olacak.\nJürilerin gözü önünde kal, tamam!</contents>
+	</LINE>
+	<LINE>
+		<id>1584</id>
+		<contents>Onu s¡k¡£t¡rmay¡n!\nYak¡nla£mas¡na izin verin, bir çanta dolusu numaray¡ ortaya ç¡karacakt¡r.</contents>
+	</LINE>
+	<LINE>
+		<id>1585</id>
+		<contents>Kal ve sadece d¡£ar¡da sava£ -\nBeni duydun mu?</contents>
+	</LINE>
+	<LINE>
+		<id>1586</id>
+		<contents>Bunu kazanabilirsin, yeter ki bir arada kal!</contents>
+	</LINE>
+	<LINE>
+		<id>1587</id>
+		<contents>Hakemle sonra ilgileniriz evlat.\n¥imdi sen Sanchez'le ilgilen.\nGözlerini ona dik.</contents>
+	</LINE>
+	<LINE>
+		<id>1588</id>
+		<contents>Onunla kal! Onu a£¡nd¡r¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1589</id>
+		<contents>B¡rak kendini yumruklas¡n evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1590</id>
+		<contents>Gücünün azald¡¦¡n¡ görüyor musun?\nBu i£i ba£ard¡k.</contents>
+	</LINE>
+	<LINE>
+		<id>1591</id>
+		<contents>Onu £imdi yakalad¡n evlat,\nayaklar¡ zar zor hareket ediyor.</contents>
+	</LINE>
+	<LINE>
+		<id>1592</id>
+		<contents>Ne hakk¡nda konu£tu¦umuzu hat¡rla.\nBunu yapabilirsin! Enerjinizi koruyun.</contents>
+	</LINE>
+	<LINE>
+		<id>1593</id>
+		<contents>Sana söyledim, her vuru£u de¦erlendir.</contents>
+	</LINE>
+	<LINE>
+		<id>1594</id>
+		<contents>Bu gece sen kahrolas¡ bir keskin ni£anc¡s¡n -\nTek yumruk. Tek vuru£!</contents>
+	</LINE>
+	<LINE>
+		<id>1595</id>
+		<contents>Hadi dayan evlat.\nBa£¡n belaya girdi¦inde sar¡l.</contents>
+	</LINE>
+	<LINE>
+		<id>1596</id>
+		<contents>Hala bizimle misin? Güzel\nGerginle£meyin, rahatlay¡n ve an¡n¡z¡ seçin.\nBu aptal¡ hâlâ kald¡rabilirsiniz!</contents>
+	</LINE>
+	<LINE>
+		<id>1597</id>
+		<contents>Yorgun oldu¦unu biliyorum.\nNe kadar derine kazabilece¦ini burada ö¦renece¦iz!\nK¡ç¡ndan o lanet küre¦i ç¡kar!</contents>
+	</LINE>
+	<LINE>
+		<id>1598</id>
+		<contents>Elbette formda de¦ilsin ama yine de bunu kazanabilirsin.\nVuru£lar¡n¡ bo£a harcama, enerjini koru evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1599</id>
+		<contents>Ç¡kmaz çocuk, ba£¡na bunun gelece¦ini söyledi.\nBu adam¡ bay¡ltmal¡s¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1600</id>
+		<contents>Gelecekte a¦z¡n¡ kapal¡ tutacak m¡s¡n evlat?\nYoksa söylediklerinde ciddi misin?</contents>
+	</LINE>
+	<LINE>
+		<id>1601</id>
+		<contents>Solunla onu yokla, biraz y¡prat\nsonra BAM! O sert yumru¦u görmek istiyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1602</id>
+		<contents>Bir arada tutun, üzerindeki bask¡y¡ sürdürün.</contents>
+	</LINE>
+	<LINE>
+		<id>1603</id>
+		<contents>Ne yapaca¦¡n¡ biliyorsun,\nodaklan ve bu dövü£ senin olsun!</contents>
+	</LINE>
+	<LINE>
+		<id>1604</id>
+		<contents>Kaburgalar nas¡l? Henüz yorgun hissediyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>1605</id>
+		<contents>Bu turu büyük kazanman¡z gerekiyor. Nakavta ¢HT¢YACIN VAR!\nNe yapt¡¦¡n umurumda de¦il, sadece at¡£lardan kaç ve onu bombayla yere ser.</contents>
+	</LINE>
+	<LINE>
+		<id>1606</id>
+		<contents>Bu turda ellerinizi yukar¡da tutun,\no amc¡k at¡£lar¡n¡n sizi etkilemesine izin vermeyin.</contents>
+	</LINE>
+	<LINE>
+		<id>1607</id>
+		<contents>Nefes alacak bir adama ihtiyac¡n var.\nArka planda kal ve s¡k¡ bir savunma yap.</contents>
+	</LINE>
+	<LINE>
+		<id>1608</id>
+		<contents>Dostum, onu her türlü kötü gösterdin -\nHarika i£ ç¡kard¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1609</id>
+		<contents>¢£ini seviyorum evlat, seviyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1610</id>
+		<contents>Evet, evet. O turda onun k¡ç¡na sahip oldun.\nAk¡ll¡ ol, her £ey sana ait!</contents>
+	</LINE>
+	<LINE>
+		<id>1611</id>
+		<contents>O turda sadece sen vard¡n bebe¦im,\ndonuk kal ve bu mücadeleyi bitireceksin!</contents>
+	</LINE>
+	<LINE>
+		<id>1612</id>
+		<contents>BOM!</contents>
+	</LINE>
+	<LINE>
+		<id>1613</id>
+		<contents>Hepsi sensin bebe¦im!</contents>
+	</LINE>
+	<LINE>
+		<id>1614</id>
+		<contents>Ah evet!</contents>
+	</LINE>
+	<LINE>
+		<id>1615</id>
+		<contents>¢£te at¡£ bu!</contents>
+	</LINE>
+	<LINE>
+		<id>1616</id>
+		<contents>Onu yakalad¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1617</id>
+		<contents>Art¡k seni duyuyor!</contents>
+	</LINE>
+	<LINE>
+		<id>1618</id>
+		<contents>BÜYÜK vuru£ dostum! BÜYÜK vuru£!</contents>
+	</LINE>
+	<LINE>
+		<id>1619</id>
+		<contents>Böyle devam et, o rauntta müthi£tin!</contents>
+	</LINE>
+	<LINE>
+		<id>1620</id>
+		<contents>Ha! O turda ba£¡na ne geldi¦ini bilmiyordu -\nHarika i£ ç¡kard¡n evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1621</id>
+		<contents>Sadece ne yap¡yorsan onu yap ve bu çok iyi olur dostum!</contents>
+	</LINE>
+	<LINE>
+		<id>1622</id>
+		<contents>Bu raundu berabere gördüm, evlat.\n¢çindeki boks canavar¡n¡ ortaya ç¡karma zaman¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1623</id>
+		<contents>Her £ey yolunda evlat -\nhaydi, bu adam¡n her yerinde olmal¡s¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1624</id>
+		<contents>Yava£ ve istikrarl¡ bir £ekilde bu oyunu kazanamazs¡n evlat -\nbir sonraki turda ona hakim ol!</contents>
+	</LINE>
+	<LINE>
+		<id>1625</id>
+		<contents>Orada sadece ayakta kalmaya çal¡£ma;\nbana neler yapabildi¦ini göster!</contents>
+	</LINE>
+	<LINE>
+		<id>1626</id>
+		<contents>Oldukça dengeli bir turdu ama bu yeterince iyi de¦il -\nGözlerimin kama£mas¡n¡ istiyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1627</id>
+		<contents>Aramak zor, ki bu da yeterince iyi de¦il.\nHadi, biraz daha öne ç¡k¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1628</id>
+		<contents>Orada dalga geçmeyi b¡rak! Mücadelenizi ona ta£¡y¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1629</id>
+		<contents>Hadi, e£it turdan daha iyisini yapabilirsin.\nKuvvetini art¡r!</contents>
+	</LINE>
+	<LINE>
+		<id>1630</id>
+		<contents>E£it bir turdu, bundan memnun musun?\nSilahlar¡ çek bebe¦im - hadi öfkeyle ate£ etmelerini görelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1631</id>
+		<contents>Hadi dostum, bundan daha fazlas¡ var.\nHadi biraz gösteri£ göstersin görelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1632</id>
+		<contents>O neydi?\nHaydi! Bana birkaç yumruk göster, tek istedi¦im bu!</contents>
+	</LINE>
+	<LINE>
+		<id>1633</id>
+		<contents>Elbette\nama yine de onun üzerine basabilirsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1634</id>
+		<contents>O raundu kaybettin, bu sefer güçlü bir £ekilde ortaya ç¡k\ntamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1635</id>
+		<contents>Bu onun turuydu dostum - o yüzden hemen ona kar£¡l¡k vermelisin...\nOrada beni duyabiliyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>1636</id>
+		<contents>O turu torbaya koydu -\ngeri dönüp bunu kapman¡ istiyorum demek istiyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1637</id>
+		<contents>O rauntta sana ikiye bir üstünlük kurdu.\nHadi ç¡k¡p durumu tersine çevirelim, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1638</id>
+		<contents>Hadi dostum, bu adam¡n üzerinden geçmelisin!\nSonraki turda öyle mi?!</contents>
+	</LINE>
+	<LINE>
+		<id>1639</id>
+		<contents>O turu o yapt¡.\nBiraz ate£ gücü ç¡kar bakal¡m, ha?</contents>
+	</LINE>
+	<LINE>
+		<id>1640</id>
+		<contents>O raundu kaybettik.\nDü¦meye basal¡m ve bu adam¡ çözmeye ba£layal¡m, olur mu?</contents>
+	</LINE>
+	<LINE>
+		<id>1641</id>
+		<contents>Hadi onu buradan geri getirelim!\nEllerini yukar¡da tut evlat ve bir aç¡kl¡k ara!</contents>
+	</LINE>
+	<LINE>
+		<id>1642</id>
+		<contents>Size kar£¡ bire ikiden fazla say¡ atacaklar.\nDaha kötüsü olabilirdi. ¥imdi i£leri tersine çevirelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1643</id>
+		<contents>Bunu kazanmak istiyor musun?!\n¢£leri h¡zland¡rmaya ba£lamal¡s¡n bebe¦im!</contents>
+	</LINE>
+	<LINE>
+		<id>1644</id>
+		<contents>Silkelen £unu! Ba£lang¡çta pek güzel de¦ildin.\nEllerini yukar¡da tut, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1645</id>
+		<contents>Dostum, bu çok çirkindi!\nHadi burada i£leri tersine çevirelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1646</id>
+		<contents>Bu onun için BÜYÜK bir turdu dostum.\nO halde hadi bu mücadeleyi tersine çevirelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1647</id>
+		<contents>Yüzündeki o bak¡£¡ kald¡r! Daha önce hiç dayak yemedin mi?\nHaydi dostum, buraya gelmelisin!</contents>
+	</LINE>
+	<LINE>
+		<id>1648</id>
+	</LINE>
+	<LINE>
+		<id>1649</id>
+		<contents>Tamams¡n? Bu büyük bir ba£ar¡yd¡!\nOdaklanmal¡s¡n¡z!</contents>
+	</LINE>
+	<LINE>
+		<id>1650</id>
+		<contents>Bu yüzden? Sana vurdu! Daha önce de vurulmu£tun!\nKendini toparla dostum!</contents>
+	</LINE>
+	<LINE>
+		<id>1651</id>
+		<contents>Tamam, odaklan¡n ve\ndövü£ü ona geri götürün!</contents>
+	</LINE>
+	<LINE>
+		<id>1652</id>
+		<contents>Çok fazla ki£inin üzerinize yüklenmesini istemeyeceksiniz.\nGev£ek kal¡n! Hareket etmeye devam edin!</contents>
+	</LINE>
+	<LINE>
+		<id>1653</id>
+		<contents>Evlat, bunun can¡n¡ yakt¡¦¡n¡ biliyorum - em, içeri gir -\nona bu konuda ne hissetti¦ini göster!</contents>
+	</LINE>
+	<LINE>
+		<id>1654</id>
+		<contents>O raundu ald¡n ama s¡k¡ tut!</contents>
+	</LINE>
+	<LINE>
+		<id>1655</id>
+		<contents>Senin turun ama yak¡nd¡. Keskin kal¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1656</id>
+		<contents>Bunu sen ald¡n ama o çok geride de¦il.\nYüzü¦ü kullan, hareket etmeye devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1657</id>
+		<contents>O raunt senindi -\nama f¡rsat verirsen üstüne çullan¡r!</contents>
+	</LINE>
+	<LINE>
+		<id>1658</id>
+		<contents>Güzel, güzel-\nama raunt ba£a ba£ geçti, daha iyisini yapabilirsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1659</id>
+		<contents>O turda gördüklerim ho£uma gitti,\nama okul için pek ho£ de¦ilsin.</contents>
+	</LINE>
+	<LINE>
+		<id>1660</id>
+		<contents>¢yi i£ ç¡kard¡n, o turu ba£ard¡n -\nbir dahaki sefere gaza basmaya ne dersin, ha?</contents>
+	</LINE>
+	<LINE>
+		<id>1661</id>
+		<contents>Tamam, o raunt senindi ama daha çok gayret etmeni istiyorum,\nbeni duyuyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>1662</id>
+		<contents>Sorun de¦il, bu senin, 2'ye 1.</contents>
+	</LINE>
+	<LINE>
+		<id>1663</id>
+		<contents>Neredeyse o raundu çald¡n,\nyine de hâlâ geli£tirilecek yer var!</contents>
+	</LINE>
+	<LINE>
+		<id>1664</id>
+		<contents>Biraz hava al¡n ve odaklan¡n...\nBunu ondan daha çok sen istiyorsun, tamam m¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1665</id>
+		<contents>Tamam, bak. Solun pop'unu kaybetti.\nOna bir yumrukla\nflapdoodle vermen ve sa¦ taraf¡na yüklemen gerekecek.</contents>
+	</LINE>
+	<LINE>
+		<id>1666</id>
+		<contents>Bu adam her zamanki gibi kurnaz.\nDarbeli bir £ekilde içeri giriyorsun, yumruktan kaç¡yorsun\nsonra vücuduna ate£ ediyorsun.</contents>
+	</LINE>
+	<LINE>
+		<id>1667</id>
+		<contents>Bu adamla u¦ra£may¡n,\nsadece içeri girin ve i£i yap¡n......</contents>
+	</LINE>
+	<LINE>
+		<id>1668</id>
+		<contents>Güzel, bu adam¡n tostu -\nHepsi sensin dostum!</contents>
+	</LINE>
+	<LINE>
+		<id>1669</id>
+		<contents>POW! Harika i£, can¡m¡ ac¡tt¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1670</id>
+		<contents>Harika i£ ç¡kard¡n evlat.\nDikkatli ol; bu dövü£ senin!</contents>
+	</LINE>
+	<LINE>
+		<id>1671</id>
+		<contents>Ding! O adam¡n zilini çald¡n.\nHarika i£ ç¡kard¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1672</id>
+		<contents>Ben de bundan bahsediyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1673</id>
+		<contents>Bu adam¡n her yerinde sen vars¡n, böyle devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1674</id>
+		<contents>Büyük vuru£, dostum!</contents>
+	</LINE>
+	<LINE>
+		<id>1675</id>
+		<contents>Her yerinde sen vars¡n!\nBu adam¡n üzerinde dur, her £ey senin olsun!</contents>
+	</LINE>
+	<LINE>
+		<id>1676</id>
+		<contents>Ne yaparsan yap, o bunu kald¡ramaz!</contents>
+	</LINE>
+	<LINE>
+		<id>1677</id>
+		<contents>Hepsi sensin! Devam etmek!</contents>
+	</LINE>
+	<LINE>
+		<id>1678</id>
+		<contents>Harika i£ ç¡kard¡n evlat! Onu eziyorsun!</contents>
+	</LINE>
+	<LINE>
+		<id>1679</id>
+		<contents>Harika raunt, evlat!\nDikkatini da¦¡tma, bu maç senin!</contents>
+	</LINE>
+	<LINE>
+		<id>1680</id>
+		<contents>Bu adam bir hiç! Ona devam edin!</contents>
+	</LINE>
+	<LINE>
+		<id>1681</id>
+		<contents>Orada iyi görünüyorsun!</contents>
+	</LINE>
+	<LINE>
+		<id>1682</id>
+		<contents>O raunt berabereydi, evlat -\nhadi kendine gel, beni duyuyor musun?!</contents>
+	</LINE>
+	<LINE>
+		<id>1683</id>
+		<contents>Tamam, sonraki rauntta biraz daha zorlaman¡ istiyorum.\nAnlad¡n m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1684</id>
+		<contents>Dürüst olay¡m, o raunt ba£a ba£ geçti -\nakl¡n¡ kullanmaya devam et, evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1685</id>
+		<contents>Fena de¦il, fena de¦il ama her at¡£ta sana uydu.\nBir ad¡m daha yükselt!</contents>
+	</LINE>
+	<LINE>
+		<id>1686</id>
+		<contents>Bu turda kazanan yok.\nGev£ek kal¡n ve ayaklar¡n¡z¡ hareket ettirmeye devam edin, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1687</id>
+		<contents>Oyun plan¡na sad¡k kal evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1688</id>
+		<contents>O raunt berabereydi -\nBiraz daha aç¡k vermesini sa¦lamay¡ denesene?</contents>
+	</LINE>
+	<LINE>
+		<id>1689</id>
+		<contents>Çok s¡k¡ bir raunttu, korumay¡ izle, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1690</id>
+		<contents>Sonraki turda ak¡ll¡ca kutulay¡n.\nKarttan biraz daha puan kazan¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>1691</id>
+		<contents>Bir arada tutun! Bu adam¡ çal¡£t¡rmaya devam edin!</contents>
+	</LINE>
+	<LINE>
+		<id>1692</id>
+		<contents>Tamam, tamam, o raundu unut,\nbir sonrakine odaklanal¡m, olur mu?</contents>
+	</LINE>
+	<LINE>
+		<id>1693</id>
+		<contents>O turu o yapt¡.\nHareket etmeye devam et evlat, seni etiketlemesine izin verme!</contents>
+	</LINE>
+	<LINE>
+		<id>1694</id>
+		<contents>Neredeyse evlat, neredeyse -\nYap ve hareket et ve bir sonraki tura ç¡k!</contents>
+	</LINE>
+	<LINE>
+		<id>1695</id>
+		<contents>Dostum, o turu o yapt¡.\nBu konuyu kafandan ç¡kar ve bir sonrakine bak.</contents>
+	</LINE>
+	<LINE>
+		<id>1696</id>
+		<contents>Son raundu unut,\nbunu hâlâ yapabilirsin evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1697</id>
+		<contents>Son dakika haberi, o tura ç¡kt¡.\nArka arkaya iki tane almas¡na izin vermeyin!</contents>
+	</LINE>
+	<LINE>
+		<id>1698</id>
+		<contents>Hadi evlat! Sen bundan daha iyisin!</contents>
+	</LINE>
+	<LINE>
+		<id>1699</id>
+		<contents>Onun turu.\nPartiye bundan daha fazlas¡n¡ getirmelisin evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1700</id>
+		<contents>Bu onun turuydu -\nbu sefer aç¡¦¡ azaltal¡m, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1701</id>
+		<contents>Hadi, kafan¡ oyuna ver evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1702</id>
+		<contents>O turu yapt¡ ama pek bir £ey yoktu.\nBunu senin yap!</contents>
+	</LINE>
+	<LINE>
+		<id>1703</id>
+		<contents>Sorun nedir evlat? O senin her yerindeydi!</contents>
+	</LINE>
+	<LINE>
+		<id>1704</id>
+		<contents>Haydi, harekete geçin!\nGörünü£ünüz konusunda duygusalla£mak için art¡k çok geç!</contents>
+	</LINE>
+	<LINE>
+		<id>1705</id>
+		<contents>Sorun nedir? Gard¡n¡ yukar¡da tut evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1706</id>
+		<contents>Onun turu! Senin olmal¡yd¡!\nKafan¡ orada kullanmaya ba£la!</contents>
+	</LINE>
+	<LINE>
+		<id>1707</id>
+		<contents>Bu durumu tersine çevirmelisiniz!\nBu adam¡n yüzüne girin ve onu incitmeye ba£lay¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1708</id>
+		<contents>Nas¡ls¡n? Harika bir at¡£t¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1709</id>
+		<contents>¢yi misin?\nOdaklan, akl¡n¡ ba£¡na topla ve boks yapmaya ba£la, kahretsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1710</id>
+		<contents>Bu ac¡tm¡£ olmal¡.\nHadi, onu içeri alma! Bunu tersine çevir!</contents>
+	</LINE>
+	<LINE>
+		<id>1711</id>
+		<contents>Tamams¡n? Sana büyük bir ödül kazand¡rd¡.\nEllerini yukar¡da tut!</contents>
+	</LINE>
+	<LINE>
+		<id>1712</id>
+		<contents>Seni etiketledi tamam.\nEllerini dü£ürme, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1713</id>
+		<contents>Harika, o raundu ba£ar¡yla tamamlad¡n;\nodaklanmaya devam et ve boksu ak¡ll¡ca yap.</contents>
+	</LINE>
+	<LINE>
+		<id>1714</id>
+		<contents>Bu senin turun ama kendini be¦enmi£ olma!</contents>
+	</LINE>
+	<LINE>
+		<id>1715</id>
+		<contents>San¡r¡m o turu sen geçtin.\nOnu zorlamaya devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1716</id>
+		<contents>Senin yuvarlak çocu¦un, senin yuvarlak,\nbuna devam et.</contents>
+	</LINE>
+	<LINE>
+		<id>1717</id>
+		<contents>Turunuz tamam!\nO gardiyan¡ izleyin ve sizi yakalamas¡na izin vermeyin!</contents>
+	</LINE>
+	<LINE>
+		<id>1718</id>
+		<contents>Güzel, güzel...bu sefer öndeydin.\nAma daha da iyi dövü£ebilirsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1719</id>
+		<contents>Turunuz! Bu adam yeti£emiyor.\nDemirlere bas evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1720</id>
+		<contents>Bu senin dövü£ün, senin turun.\nKap¡ya ad¡m atmas¡na izin verme!</contents>
+	</LINE>
+	<LINE>
+		<id>1721</id>
+		<contents>¢yi boks yapt¡n evlat. O rauntta\nolman gereken yerdeydin.</contents>
+	</LINE>
+	<LINE>
+		<id>1722</id>
+		<contents>Bu sizin raundunuzdu -\nama s¡k¡ tutun!</contents>
+	</LINE>
+	<LINE>
+		<id>1723</id>
+		<contents>Moore o gece tuvale be£ kez resmedildi.</contents>
+	</LINE>
+	<LINE>
+		<id>2138</id>
+		<contents>O sadece aya¦a kalkmaya devam etti!</contents>
+	</LINE>
+	<LINE>
+		<id>2139</id>
+		<contents>Bu, bir çocuk için e¦itemeyece¦iniz türden bir kalptir...</contents>
+	</LINE>
+	<LINE>
+		<id>1724</id>
+		<contents>Bana neredeyse her sald¡r¡dan sonra aya¦a kalkabilen\nArchie Moore'u hat¡rlat¡yorsun, evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2140</id>
+		<contents>Marciano'ya kar£¡ kaybetmi£ olabilir,\nama o gece pek çok hayran edindi, inan¡n bana...</contents>
+	</LINE>
+	<LINE>
+		<id>1725</id>
+		<contents>...o noktada oldu¦unda,</contents>
+	</LINE>
+	<LINE>
+		<id>2141</id>
+		<contents>tek yapman¡z gereken di£li¦i ¡s¡rmak,\nkö£eden ç¡k¡p bombalar¡ bo£altmak!</contents>
+	</LINE>
+	<LINE>
+		<id>2142</id>
+		<contents>Hiçbir zaman güzel olmayacak.</contents>
+	</LINE>
+	<LINE>
+		<id>1726</id>
+		<contents>Final turunda antrenörün kula¦¡na ba¦¡r¡p\n'KO'YA ¢HT¢YACIN VAR!' dedi¦inde, Nakavt ya da fiyasko!</contents>
+	</LINE>
+	<LINE>
+		<id>2143</id>
+		<contents>Ba£¡n¡n belada oldu¦unu biliyorsun. Kaybedecek hiçbir £eyin yok.</contents>
+	</LINE>
+	<LINE>
+		<id>2144</id>
+		<contents>Benn ve Eubank da 93'teki hesapla£mada\nayn¡ duruma dü£mü£tü...</contents>
+	</LINE>
+	<LINE>
+		<id>1727</id>
+		<contents>Floyd o kemeri ilk kez\nba£¡na kald¡rd¡¦¡nda yaln¡zca yirmi bir ya£¡ndayd¡</contents>
+	</LINE>
+	<LINE>
+		<id>2145</id>
+		<contents>¢£in zor k¡sm¡ evlat, onu ald¡¦¡nda elinde tutmak!</contents>
+	</LINE>
+	<LINE>
+		<id>1728</id>
+		<contents>Genç bir £ampiyon olmak korkulacak bir £ey de¦il evlat</contents>
+	</LINE>
+	<LINE>
+		<id>2146</id>
+		<contents>Patterson'un yapt¡¦¡ gibi tarihteki o an¡ yakalamal¡s¡n¡z!</contents>
+	</LINE>
+	<LINE>
+		<id>1729</id>
+		<contents>Braddock, kar£¡l¡kl¡ yumrukla£t¡klar¡ son raunta kadar\nBaer'e direnmeyi ba£ard¡.</contents>
+	</LINE>
+	<LINE>
+		<id>2147</id>
+		<contents>Baer'in Braddock'un\nne kadar dayak yemeye dayanabilece¦i hakk¡nda H¢ÇB¢R fikri oldu¦unu sanm¡yorum...</contents>
+	</LINE>
+	<LINE>
+		<id>2148</id>
+		<contents>...ve yeme¦ini haz¡rla!</contents>
+	</LINE>
+	<LINE>
+		<id>1730</id>
+		<contents>Mazlum olman¡n iyi yanlar¡ vard¡r, evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2149</id>
+		<contents>Rakibinizin sizi hafife almas¡\nço¦u zaman gard¡n¡ dü£ürmesine yol açabilir.</contents>
+	</LINE>
+	<LINE>
+		<id>2150</id>
+		<contents>Braddock ve Baer'e bak¡n,\n35'te Madison'da tan¡£t¡klar¡nda...</contents>
+	</LINE>
+	<LINE>
+		<id>1731</id>
+		<contents>Braddock, romatizmal¡ sol elinin a¦r¡s¡n¡ hafifleten\nilac¡n etkisiyle ringe yava£ ad¡mlarla girdi.</contents>
+	</LINE>
+	<LINE>
+		<id>2151</id>
+		<contents>Yumru¦u vuruldu!\n¢yi ki sa¦ taraf¡ hala çal¡£¡yordu.</contents>
+	</LINE>
+	<LINE>
+		<id>1732</id>
+		<contents>Görünü£e göre elin hâlâ çok ac¡yor.</contents>
+	</LINE>
+	<LINE>
+		<id>2152</id>
+		<contents>ama her zaman en iyi durumdayken kavgaya giremezsin evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2153</id>
+		<contents>Bana 1937'de Braddock ile Louis aras¡ndaki çat¡£may¡ hat¡rlat¡yor...</contents>
+	</LINE>
+	<LINE>
+		<id>1733</id>
+		<contents>...37 ya£¡ndayken Louis elinden gelenin en iyisini yapm¡£t¡ ve bunu biliyordu!</contents>
+	</LINE>
+	<LINE>
+		<id>2154</id>
+		<contents>Fazla kilolar¡ onu yava£lat¡yordu;\nyeniden kondisyon kazanmas¡ gerekiyordu.</contents>
+	</LINE>
+	<LINE>
+		<id>1734</id>
+		<contents>Önemli olan vurmak de¦il.</contents>
+	</LINE>
+	<LINE>
+		<id>2155</id>
+		<contents>Bazen zor durumlardan kurtulmak için\nzekâna ve savunmana güvenmen gerekir.</contents>
+	</LINE>
+	<LINE>
+		<id>2156</id>
+		<contents>T¡pk¡ 51'de Louis ile Marciano aras¡ndaki klasik gibi...</contents>
+	</LINE>
+	<LINE>
+		<id>1735</id>
+		<contents>...78'de Ken Norton ve Larry Holmes aras¡ndaki a¦¡r s¡klet kar£¡la£mas¡.</contents>
+	</LINE>
+	<LINE>
+		<id>2157</id>
+		<contents>Son raunt, Holmes'un Norton'a nas¡l ¡skalatt¡¦¡n¡n\nve her hatas¡n¡n bedelini nas¡l ödetti¦inin kusursuz örne¦i!</contents>
+	</LINE>
+	<LINE>
+		<id>1736</id>
+		<contents>Adamlar¡ma her zaman £unu söylerim: Ba£¡n¡z¡ yan yana hareket ettirin,\n içeri girin ve vücudunuzu çal¡£t¡r¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>2158</id>
+		<contents>Hareketsiz kal¡rsan çivilenirsin...</contents>
+	</LINE>
+	<LINE>
+		<id>2159</id>
+		<contents>Her zaman!..</contents>
+	</LINE>
+	<LINE>
+		<id>1737</id>
+		<contents>Demek istedi¦im £u ki, büyük olaylara dikkat etmelisin.</contents>
+	</LINE>
+	<LINE>
+		<id>2160</id>
+		<contents>ve e¦er bir tane al¡rsan¡z, hemen geri\ngönderdi¦inizden emin olun!\nCapisce?</contents>
+	</LINE>
+	<LINE>
+		<id>1738</id>
+		<contents>¢lk nakavt¡n¡ ya£amak gerçek bir uyanma ça¦r¡s¡ olabilir evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2161</id>
+		<contents>Louis, 35'te dördüncü rauntta Baer'i yere serdi¦inde\nBaer büyük bir £ok ya£am¡£t¡.</contents>
+	</LINE>
+	<LINE>
+		<id>2162</id>
+		<contents>Ve ASLA gerçekten iyile£medi...</contents>
+	</LINE>
+	<LINE>
+		<id>1739</id>
+		<contents>Ellerin harika evlat!\nOnu ait oldu¦u yere b¡rak!</contents>
+	</LINE>
+	<LINE>
+		<id>1740</id>
+		<contents>Art¡k seni hissediyor!\nBask¡y¡ sürdür</contents>
+	</LINE>
+	<LINE>
+		<id>1741</id>
+		<contents>BAM!\nO nakavt yumru¦unu hâlâ hissedecek</contents>
+	</LINE>
+	<LINE>
+		<id>1742</id>
+		<contents>Sibirya k¡£¡ndan daha serin evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1743</id>
+		<contents>Bunu bir y¡l boyunca hissedecek!</contents>
+	</LINE>
+	<LINE>
+		<id>1744</id>
+		<contents>Sahip oldu¦un £ey bu evlat,\nve o da bunu art¡k biliyor!</contents>
+	</LINE>
+	<LINE>
+		<id>1745</id>
+		<contents>Bir sonraki turda devam etsin.\nOnu kaçt¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1746</id>
+		<contents>¢yi görünüyorsun evlat! Onu bu £ekilde yaralad¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1747</id>
+		<contents>Ate£lisin evlat, ate£i yakmaya devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1748</id>
+		<contents>Hepsi bu! Orada kal! Beni duyuyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>1749</id>
+		<contents>Harika raunt, evlat - h¡z kesme!</contents>
+	</LINE>
+	<LINE>
+		<id>1750</id>
+		<contents>Bilet bu evlat; her £eyi bu adam¡n üzerinde tut!</contents>
+	</LINE>
+	<LINE>
+		<id>1751</id>
+		<contents>Harika raunt, tamamen senindi - bask¡y¡ sürdür!</contents>
+	</LINE>
+	<LINE>
+		<id>1752</id>
+		<contents>Orada suyun üzerinde yürüyorsun evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1753</id>
+		<contents>Yak¡nla£ evlat -\nHaydi, bundan daha fazlas¡n¡n oldu¦unu biliyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1754</id>
+		<contents>O araman¡n çok yak¡n¡ndayd¡.\nOyun plan¡na sad¡k kal evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1755</id>
+		<contents>Bu turu e£it yap¡yorum.\nSen bundan daha iyisin!</contents>
+	</LINE>
+	<LINE>
+		<id>1756</id>
+		<contents>Bunda aran¡zda hiçbir £ey yok. Odaklan, evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1757</id>
+		<contents>Çok yak¡n bir turdu.\nBundan daha iyisini yapabilirsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1758</id>
+		<contents>Gev£e ve hareket etmeye devam et evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1759</id>
+		<contents>Bu turu aran¡zda payla£t¡racaklar.\nEllerinizi yukar¡da tutun!</contents>
+	</LINE>
+	<LINE>
+		<id>1760</id>
+		<contents>Bu adam seninle e£le£iyor\nDü£ünmeye devam etmelisin.</contents>
+	</LINE>
+	<LINE>
+		<id>1761</id>
+		<contents>Burada aran¡zda hiçbir £ey yok;\no yüzden ondan daha iyi dü£ünmelisiniz!</contents>
+	</LINE>
+	<LINE>
+		<id>1762</id>
+		<contents>Çok eski püskü de¦il.\nBu adama sald¡rmaya devam edin!</contents>
+	</LINE>
+	<LINE>
+		<id>1763</id>
+		<contents>Bütün bunlar neyle ilgiliydi? Hadi, odaklan!</contents>
+	</LINE>
+	<LINE>
+		<id>1764</id>
+		<contents>Hadi evlat, bu adam¡n sana böyle patronluk yapmas¡na izin vermeyecek kadar iyisin!</contents>
+	</LINE>
+	<LINE>
+		<id>1765</id>
+		<contents>Evlat, bundan daha iyisini yapabilece¦ini biliyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1766</id>
+		<contents>Bana göre bunu 2'ye 1 kaybettiniz.\nHadi ba£layal¡m!</contents>
+	</LINE>
+	<LINE>
+		<id>1767</id>
+		<contents>Haydi, gard¡n¡z¡ al¡n,\nyüzü¦ü kullan¡n ve at¡£lar¡n¡z¡ seçin!</contents>
+	</LINE>
+	<LINE>
+		<id>1768</id>
+		<contents>Hadi, gev£ek kal.\nHadi biraz vites yükseltelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1769</id>
+		<contents>Tamam, o raundu kaybettin,\nancak oyuna geri dön.</contents>
+	</LINE>
+	<LINE>
+		<id>1770</id>
+		<contents>Bunu ba£ard¡ ama çok fazla de¦il.\nDövü£ünüzü ona ta£¡mal¡s¡n¡z!</contents>
+	</LINE>
+	<LINE>
+		<id>1771</id>
+		<contents>O raundu kaybettin,\nama kafan¡ topla ve buradan devam edebilirsin.</contents>
+	</LINE>
+	<LINE>
+		<id>1772</id>
+		<contents>Bunu gölgeledi,\nburadan yan¡t verdi¦inizi görelim!</contents>
+	</LINE>
+	<LINE>
+		<id>1773</id>
+		<contents>Bunu ona verecekler,\nbu yüzden bu turda ona kar£¡l¡k vermelisin.</contents>
+	</LINE>
+	<LINE>
+		<id>1774</id>
+		<contents>Bu onun için büyük bir turdu.\nÖyleyse nefesinizi verin ve sallay¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>1775</id>
+		<contents>Art¡k kavga etti¦inizi biliyorsunuz, öyle mi?\nOdaklanman¡z gerekiyor!</contents>
+	</LINE>
+	<LINE>
+		<id>1776</id>
+		<contents>Bu raunt onun için çok iyi geçti.\n¥u lanet gard¡n¡ indirme, tamam m¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1777</id>
+		<contents>Böyle bir turdan sonra geri dönebilirsin-\nHadi, göster bana!</contents>
+	</LINE>
+	<LINE>
+		<id>1778</id>
+		<contents>Sana bu £ekilde patronluk taslamas¡na izin vermeyeceksin, de¦il mi?\nHay¡r, tabii ki vermeyeceksin!</contents>
+	</LINE>
+	<LINE>
+		<id>1779</id>
+		<contents>Kötü adam¡n bu yan¡na kalmas¡na izin vermeyeceksin, de¦il mi?\nBakal¡m i£in alt¡nda ne varm¡£ evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1780</id>
+		<contents>Tamams¡n? Bu tam bir yumruktu!\nSeni korkuttu¦unu dü£ünmesine izin verme!</contents>
+	</LINE>
+	<LINE>
+		<id>1781</id>
+		<contents>Seni iyi yakalad¡ evlat.\nKafan¡ temizle, oraya geri dön ve bu ilginin kar£¡l¡¦¡n¡ ver!</contents>
+	</LINE>
+	<LINE>
+		<id>1782</id>
+		<contents>Kafan nas¡l, evlat? Silkelen £unu!</contents>
+	</LINE>
+	<LINE>
+		<id>1783</id>
+		<contents>Koruman hakk¡nda sana ne söyledi¦imi £imdi anlad¡n m¡?\nHaydi evlat, tad¡n¡ ç¡kar!</contents>
+	</LINE>
+	<LINE>
+		<id>1784</id>
+		<contents>¢yi misin evlat?\nBir saniye bekle. Ellerinizi yukar¡da tutun!</contents>
+	</LINE>
+	<LINE>
+		<id>1785</id>
+		<contents>Fena de¦il -\nO turu ba£ard¡n ama o senden çok da geride de¦ildi!</contents>
+	</LINE>
+	<LINE>
+		<id>1786</id>
+		<contents>¢kiye bir senin yoluna gitti.</contents>
+	</LINE>
+	<LINE>
+		<id>1787</id>
+		<contents>Evet, turu yeni bitirdiniz\nama burada kaymaya ba£lamay¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>1788</id>
+		<contents>¢yi i£ ç¡kard¡n, o turu tamamlad¡n - sadece!\nOna devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1789</id>
+		<contents>Fena de¦il evlat -\nYine de rahatlama, hâlâ yapacak i£lerin var.</contents>
+	</LINE>
+	<LINE>
+		<id>1790</id>
+		<contents>Senin turun evlat, ama içinde pek bir £ey yoktu!</contents>
+	</LINE>
+	<LINE>
+		<id>1791</id>
+		<contents>Turu tamamlad¡n,\nfakat vites yükseltti¦ini görmek istiyorum.</contents>
+	</LINE>
+	<LINE>
+		<id>1792</id>
+		<contents>Bu küçük bir galibiyetti, ba£ka bir £ey de¦il.\nKendini be¦enmi£lik yapma, tamam m¡?!</contents>
+	</LINE>
+	<LINE>
+		<id>1793</id>
+		<contents>O i£i ba£ard¡n evlat.\nÖrdeklerini s¡raya koy!</contents>
+	</LINE>
+	<LINE>
+		<id>1794</id>
+		<contents>Bu iyi evlat.\nAma geri durdu¦unu biliyorum.</contents>
+	</LINE>
+	<LINE>
+		<id>1795</id>
+		<contents>Basiliio kendi taraf¡n¡ oldukça iyi koruyor.</contents>
+	</LINE>
+	<LINE>
+		<id>2163</id>
+		<contents>Kafan¡n üzerine birkaç kombinasyon yerle£tir ki sa¦ kolunu korumak için\nkald¡rs¡n. O halde kaburgalar¡n üzerinde çal¡£maya ba£la! Anlad¡m?</contents>
+	</LINE>
+	<LINE>
+		<id>1796</id>
+		<contents>Kafas¡na kar£¡ koymay¡n.\nVücuduna kar£¡ koyun!</contents>
+	</LINE>
+	<LINE>
+		<id>1797</id>
+		<contents>Sa¦ yumru¦u! Sa¦¡na odaklan evlat.\nO taraftaki gard¡n¡ a£arsan i£ini bitirirsin.</contents>
+	</LINE>
+	<LINE>
+		<id>1798</id>
+		<contents>Oyun plan¡na sad¡k kal evlat.\nKaburgalar¡na vur ve bu dövü£ü kontrol et.</contents>
+	</LINE>
+	<LINE>
+		<id>1799</id>
+		<contents>Yere dü£ürmeyi veya puan toplamay¡ bekle evlat.\nE¦er karar al¡namayacak kadar yak¡nsa,\nyarg¡çlardan biri bunu nas¡l puanlayaca¦¡n¡ zaten biliyor.</contents>
+	</LINE>
+	<LINE>
+		<id>1800</id>
+		<contents>¢yi gidiyorsun ama buna devam et.\nBüyük bir ba£ar¡ kazanmad¡¦¡n sürece bunu kazanamazs¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1801</id>
+		<contents>E¦ilimli bir yarg¡c¡m¡z var evlat, elinden geleni\nseni i£aretliyor, bu adam¡ nakavt\nve hadi buradan ç¡kal¡m.</contents>
+	</LINE>
+	<LINE>
+		<id>1802</id>
+		<contents>Devam et evlat! Bu haliyle bir yarg¡ç geridesin.</contents>
+	</LINE>
+	<LINE>
+		<id>1803</id>
+		<contents>Yarg¡ç, evlat. Hakimi unutmay¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1804</id>
+		<contents>Tamam evlat, can¡n¡n yand¡¦¡n¡ biliyorum\nama ac¡n¡n seni yenmesine izin verme!</contents>
+	</LINE>
+	<LINE>
+		<id>1805</id>
+		<contents>Dayanmal¡,\nsolu kullanmal¡ ve yaln¡zca i£e yarayaca¦¡n¡ bildi¦in zaman\nbombalar¡ b¡rakmal¡s¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1806</id>
+		<contents>Hadi, bunu yapabilece¦ini biliyorum!</contents>
+	</LINE>
+	<LINE>
+		<id>1807</id>
+		<contents>Onunla kal evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1808</id>
+		<contents>Mecbur kald¡¦¡nda sa¦¡ sopa gibi kullan,\nfakat i£i solun yapmas¡na izin ver.</contents>
+	</LINE>
+	<LINE>
+		<id>1809</id>
+		<contents>Ac¡y¡ arkada£¡n¡z yapmay¡n, onunla evlenin.\nBir süre daha buralarda olacak!</contents>
+	</LINE>
+	<LINE>
+		<id>1810</id>
+		<contents>Gev£etin, rahatlay¡n, biraz hareket etmekten\nkorkmay¡n. B¡rak¡n o size gelsin\nsonra BAM! Bunu say¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1811</id>
+		<contents>Hala bu i£in içindesin, bunu unutma.\nOnu incitebilirsin ama bu seni de incitecek!</contents>
+	</LINE>
+	<LINE>
+		<id>1812</id>
+		<contents>Tamam evlat, bu çok zor olacak.\nJürilerin gözü önünde kal, tamam!</contents>
+	</LINE>
+	<LINE>
+		<id>1813</id>
+		<contents>Onu s¡k¡£t¡rmay¡n!\nYak¡nla£mas¡na izin verin, bir çanta dolusu numaray¡ ortaya ç¡karacakt¡r.</contents>
+	</LINE>
+	<LINE>
+		<id>1814</id>
+		<contents>Kal ve sadece d¡£ar¡da sava£ -\nBeni duydun mu?</contents>
+	</LINE>
+	<LINE>
+		<id>1815</id>
+		<contents>Bunu kazanabilirsin, yeter ki bir arada kal!</contents>
+	</LINE>
+	<LINE>
+		<id>1816</id>
+		<contents>Hakemle sonra ilgileniriz evlat.\n¥imdi sen Sanchez'le ilgilen.\nGözlerini ona dik.</contents>
+	</LINE>
+	<LINE>
+		<id>1817</id>
+		<contents>Onunla kal! Onu a£¡nd¡r¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1818</id>
+		<contents>B¡rak kendini yumruklas¡n evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1819</id>
+		<contents>Gücünün azald¡¦¡n¡ görüyor musun?\nBu i£i ba£ard¡k.</contents>
+	</LINE>
+	<LINE>
+		<id>1820</id>
+		<contents>Onu £imdi yakalad¡n evlat,\nayaklar¡ zar zor hareket ediyor.</contents>
+	</LINE>
+	<LINE>
+		<id>1821</id>
+		<contents>Ne hakk¡nda konu£tu¦umuzu hat¡rla.\nBunu yapabilirsin! Enerjinizi koruyun.</contents>
+	</LINE>
+	<LINE>
+		<id>1822</id>
+		<contents>Sana söyledim, her vuru£u de¦erlendir.</contents>
+	</LINE>
+	<LINE>
+		<id>1823</id>
+		<contents>Bu gece sen kahrolas¡ bir keskin ni£anc¡s¡n -\nTek yumruk. Tek vuru£!</contents>
+	</LINE>
+	<LINE>
+		<id>1824</id>
+		<contents>Hadi dayan evlat.\nBa£¡n belaya girdi¦inde sar¡l.</contents>
+	</LINE>
+	<LINE>
+		<id>1825</id>
+		<contents>Hala bizimle misin? Güzel\nGerginle£meyin, rahatlay¡n ve an¡n¡z¡ seçin.\nBu aptal¡ hâlâ kald¡rabilirsiniz!</contents>
+	</LINE>
+	<LINE>
+		<id>1826</id>
+		<contents>Yorgun oldu¦unu biliyorum.\nNe kadar derine kazabilece¦ini burada ö¦renece¦iz!\nK¡ç¡ndan o lanet küre¦i ç¡kar!</contents>
+	</LINE>
+	<LINE>
+		<id>1827</id>
+		<contents>Elbette formda de¦ilsin ama yine de bunu kazanabilirsin.\nVuru£lar¡n¡ bo£a harcama, enerjini koru evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1828</id>
+		<contents>Kaburgalar nas¡l? Henüz yorgun hissediyor musun?</contents>
+	</LINE>
+	<LINE>
+		<id>1829</id>
+		<contents>Bu turu büyük kazanman¡z gerekiyor. Nakavta ¢HT¢YACIN VAR!\nNe yapt¡¦¡n umurumda de¦il, sadece at¡£lardan kaç ve onu bombayla yere ser.</contents>
+	</LINE>
+	<LINE>
+		<id>1830</id>
+		<contents>Bu turda ellerinizi yukar¡da tutun,\no amc¡k at¡£lar¡n¡n sizi etkilemesine izin vermeyin.</contents>
+	</LINE>
+	<LINE>
+		<id>1831</id>
+		<contents>Nefes alacak bir adama ihtiyac¡n var.\nArka planda kal ve s¡k¡ bir savunma yap.</contents>
+	</LINE>
+	<LINE>
+		<id>1832</id>
+		<contents>Biraz hava al¡n ve odaklan¡n...\nBunu ondan daha çok sen istiyorsun, tamam m¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1833</id>
+		<contents>Tamam, bak. Solun pop'unu kaybetti.\nOna bir yumrukla\nflapdoodle vermen ve sa¦ taraf¡na yüklemen gerekecek.</contents>
+	</LINE>
+	<LINE>
+		<id>1834</id>
+		<contents>Bu adam her zamanki gibi kurnaz.\nDarbeli bir £ekilde içeri giriyorsun, yumruktan kaç¡yorsun\nsonra vücuduna ate£ ediyorsun.</contents>
+	</LINE>
+	<LINE>
+		<id>1835</id>
+		<contents>Bu adamla u¦ra£may¡n,\nsadece içeri girin ve i£i yap¡n......</contents>
+	</LINE>
+	<LINE>
+		<id>1836</id>
+		<contents>Moore o gece tuvale be£ kez resmedildi.</contents>
+	</LINE>
+	<LINE>
+		<id>2164</id>
+		<contents>O sadece aya¦a kalkmaya devam etti!</contents>
+	</LINE>
+	<LINE>
+		<id>2165</id>
+		<contents>Bu, bir çocuk için e¦itemeyece¦iniz türden bir kalptir...</contents>
+	</LINE>
+	<LINE>
+		<id>1837</id>
+		<contents>...o noktada oldu¦unda,</contents>
+	</LINE>
+	<LINE>
+		<id>2166</id>
+		<contents>tek yapman¡z gereken di£li¦i ¡s¡rmak,\nkö£eden ç¡k¡p bombalar¡ bo£altmak!</contents>
+	</LINE>
+	<LINE>
+		<id>2167</id>
+		<contents>Hiçbir zaman güzel olmayacak.</contents>
+	</LINE>
+	<LINE>
+		<id>1838</id>
+		<contents>Floyd o kemeri ilk kez\nba£¡na kald¡rd¡¦¡nda yaln¡zca yirmi bir ya£¡ndayd¡</contents>
+	</LINE>
+	<LINE>
+		<id>2168</id>
+		<contents>¢£in zor k¡sm¡ evlat, onu ald¡¦¡nda elinde tutmak!</contents>
+	</LINE>
+	<LINE>
+		<id>1839</id>
+		<contents>Braddock, kar£¡l¡kl¡ yumrukla£t¡klar¡ son raunta kadar\nBaer'e direnmeyi ba£ard¡.</contents>
+	</LINE>
+	<LINE>
+		<id>2169</id>
+		<contents>Baer'in Braddock'un\nne kadar dayak yemeye dayanabilece¦i hakk¡nda H¢ÇB¢R fikri oldu¦unu sanm¡yorum...</contents>
+	</LINE>
+	<LINE>
+		<id>2170</id>
+		<contents>...ve yeme¦ini haz¡rla!</contents>
+	</LINE>
+	<LINE>
+		<id>1840</id>
+		<contents>Braddock, romatizmal¡ sol elinin a¦r¡s¡n¡ hafifleten\nilac¡n etkisiyle ringe yava£ ad¡mlarla girdi.</contents>
+	</LINE>
+	<LINE>
+		<id>2171</id>
+		<contents>Yumru¦u vuruldu!\n¢yi ki sa¦ taraf¡ hala çal¡£¡yordu.</contents>
+	</LINE>
+	<LINE>
+		<id>1841</id>
+		<contents>...37 ya£¡ndayken Louis elinden gelenin en iyisini yapm¡£t¡ ve bunu biliyordu!</contents>
+	</LINE>
+	<LINE>
+		<id>2172</id>
+		<contents>Fazla kilolar¡ onu yava£lat¡yordu;\nyeniden kondisyon kazanmas¡ gerekiyordu.</contents>
+	</LINE>
+	<LINE>
+		<id>1842</id>
+		<contents>...78'de Ken Norton ve Larry Holmes aras¡ndaki a¦¡r s¡klet kar£¡la£mas¡.</contents>
+	</LINE>
+	<LINE>
+		<id>2173</id>
+		<contents>Son raunt, Holmes'un Norton'a nas¡l ¡skalatt¡¦¡n¡n\nve her hatas¡n¡n bedelini nas¡l ödetti¦inin kusursuz örne¦i!</contents>
+	</LINE>
+	<LINE>
+		<id>1843</id>
+		<contents>Demek istedi¦im £u ki, büyük olaylara dikkat etmelisin.</contents>
+	</LINE>
+	<LINE>
+		<id>2174</id>
+		<contents>ve e¦er bir tane al¡rsan¡z, hemen geri\ngönderdi¦inizden emin olun!\nCapisce?</contents>
+	</LINE>
+	<LINE>
+		<id>1844</id>
+		<contents>Seni etiketlemesine izin verme, ONU ENGELLE!</contents>
+	</LINE>
+	<LINE>
+		<id>1845</id>
+		<contents>Tamam, bakal¡m ringde ne bulacaks¡n¡z.</contents>
+	</LINE>
+	<LINE>
+		<id>1846</id>
+		<contents>Tamam, s¡radaki. ¢kiniz de temiz tutun.</contents>
+	</LINE>
+	<LINE>
+		<id>1847</id>
+		<contents>Temiz ve güzel bir dövü£ görmek istiyorum, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>2175</id>
+		<contents>Oraya gidin beyler</contents>
+	</LINE>
+	<LINE>
+		<id>1848</id>
+		<contents>¢yi boks yap¡p seyirciyi yan¡na çekti¦inde\nkendini harika hissedersin.</contents>
+	</LINE>
+	<LINE>
+		<id>2176</id>
+		<contents>Buna ''meyve suyu'' deniyor evlat ve GERÇEKTEN güçlü!</contents>
+	</LINE>
+	<LINE>
+		<id>1849</id>
+		<contents>Dövü£ü tersine çevirmek için bu gücü kullan¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>2177</id>
+		<contents>Öldürücü at¡£lar yapabilirsin ama onun yumruklar¡n¡ asla H¢SSEDEMEZS¢N evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1850</id>
+		<contents>¢yi bir dövü£çü, suyunu ne zaman kullanaca¦¡n¡ bilir.</contents>
+	</LINE>
+	<LINE>
+		<id>2178</id>
+		<contents>Kar¡£t¡r ve duruma uyum sa¦la,\nve her £eyin üstesinden gelebilirsin evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>1851</id>
+		<contents>¥imdi £ans¡n!\nEn büyük vuru£unu yaparak onu yere ser!</contents>
+	</LINE>
+	<LINE>
+		<id>1852</id>
+		<contents>Sadece yorulmas¡n¡ beklemeyin, gard¡n¡ k¡r¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1882</id>
+		<contents>Yak¡nla£t¡r¡n ve birkaç kombinasyon ekleyin - Chuck bundan hiç ho£lanmayacakt¡r.</contents>
+	</LINE>
+	<LINE>
+		<id>2181</id>
+		<contents>Unutma, burada sadece üç raundun var.\nKendini koru ama fazla da bekleme.</contents>
+	</LINE>
+	<LINE>
+		<id>1883</id>
+		<contents>Bir sonrakini de dü£ük tonlarda tutaca¦¡z.\nPolonya'da dedi¦imiz gibi '¢nsan¡n acelesi oldu¦unda £eytan mutlu olur'.</contents>
+	</LINE>
+	<LINE>
+		<id>2182</id>
+		<contents>Rudy bir sokak dövü£çüsü; yava£t¡r ama yine de yolunuza ç¡karsan¡z size zarar verebilir.\nAyaklar¡n¡z¡n üzerinde durun ve gard¡n¡z¡ yüksek tutun.</contents>
+	</LINE>
+	<LINE>
+		<id>1884</id>
+		<contents>Red art¡k sava£¡lmas¡ zor bir adam; i£i sana yapt¡racak.\nO halde onu tezgahta izle.</contents>
+	</LINE>
+	<LINE>
+		<id>2183</id>
+		<contents>Buras¡ onun bir aç¡kl¡k arad¡¦¡ yer.\nBu dövü£ü temize ç¡kar¡rsan evlat, bu senin amatör olarak sonuncun olacak.</contents>
+	</LINE>
+	<LINE>
+		<id>1885</id>
+		<contents>Bunu görmek güzel evlat. Art¡k amatör olarak\n- resmi olarak emekli oldunuz!</contents>
+	</LINE>
+	<LINE>
+		<id>2184</id>
+		<contents>Üç kavga! üç galibiyet! Ama £imdi büyük bir ad¡m att¡n¡z.\n¢lk profesyonel dövü£ünüz yerel bir çocuk olan Grant Harris'e kar£¡ olacak.</contents>
+	</LINE>
+	<LINE>
+		<id>1886</id>
+		<contents>Bu adama yap¡lan darbeye dikkat edin ve beladan uzak durun.\nAh, ba£ka bir £ey daha var; önemli organizatör Larry Easton'¡ duydunuz mu?\nDo¦ru.</contents>
+	</LINE>
+	<LINE>
+		<id>2185</id>
+		<contents>Sana iyice bakmak için ring kenar¡nda oturacak, o yüzden teslim etmelisin.</contents>
+	</LINE>
+	<LINE>
+		<id>1887</id>
+		<contents>Bu adam içeride çal¡£may¡ seviyor,\nbu yüzden onu uzak tutun, içeri girmesine izin vermeyin.</contents>
+	</LINE>
+	<LINE>
+		<id>2186</id>
+		<contents>Ellerinizi yukar¡da tutun ve sanki görevdeymi£ gibi vuru£u yap¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>2187</id>
+		<contents>Onu izlemeye bir menajer geliyor.\nSeni hemen yere sermek için yeterince nedeni var!</contents>
+	</LINE>
+	<LINE>
+		<id>1888</id>
+		<contents>Burada ayaklar¡n¡ kullanmal¡s¡n evlat, beladan uzak dur.\n¢plerden de uzak dur, yoksa o senin üzerinde çal¡£acakt¡r.</contents>
+	</LINE>
+	<LINE>
+		<id>1889</id>
+		<contents>Bu adam bir kontra vuru£çu,\ntüm i£i sana b¡rakmaktan mutlu oldu¦u anlam¡na geliyor,\naç¡kl¡klar¡ S¢Z¢N araman¡z gerekti¦i anlam¡na geliyor.O halde BAM!</contents>
+	</LINE>
+	<LINE>
+		<id>2188</id>
+		<contents>Seni cezaland¡rabilir, bu yüzden orada çok s¡k¡ dur evlat.\nÇok acele etme.</contents>
+	</LINE>
+	<LINE>
+		<id>1890</id>
+		<contents>Zil çalar çalmaz bu adam her yerinde olacak evlat!\nÖyleyse bu hamleyi erkenden yapmaya ba£la ve ellerini yukar¡da tut.</contents>
+	</LINE>
+	<LINE>
+		<id>2189</id>
+		<contents>'Sessiz Suikastç¡', k¡ç¡m! Biliyor musun?\nBirkaç yumruk att¡¦¡nda ondan bir iki ses ç¡karabilecek misin bir bak.</contents>
+	</LINE>
+	<LINE>
+		<id>1891</id>
+		<contents>Vay can¡na! Sana söylüyorum, bu adam ''Hispanic of Panic'';\nilk birkaç rauntta seni yakalayamazsa\n ne yapaca¦¡n¡ £a£¡r¡yor.</contents>
+	</LINE>
+	<LINE>
+		<id>2190</id>
+		<contents>Kaburgalar¡ndaki sorun mu? Bu, ortal¡kta dola£mak istemeyece¦i anlam¡na gelir.\nBa£ka ne yaparsan¡z yap¡n, kaburgalar¡na odaklan¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1892</id>
+		<contents>Direkt yumru¦unu at, evlat, arka arkaya devam et.</contents>
+	</LINE>
+	<LINE>
+		<id>2191</id>
+		<contents>Hâlâ seni uzakta tutuyorsa ayaklar¡n¡ çal¡£t¡r\nve farkl¡ aç¡lardan sald¡r.</contents>
+	</LINE>
+	<LINE>
+		<id>2192</id>
+		<contents>Sonra nerede oldu¦unuzu bilmeden\nbaz¡ kombinasyonlar¡ kullan¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>1893</id>
+		<contents>Art¡k bu adam boks yapabiliyor.</contents>
+	</LINE>
+	<LINE>
+		<id>2193</id>
+		<contents>¢zin verirseniz bütün gece boyunca orada kalabilir ve hareket edebilir,\nbu yüzden mücadeleyi ona ta£¡y¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>2194</id>
+		<contents>¢çeri girin ve sizinle ya£ayamayaca¦¡ndan emin olun.\nTempoyu yüksek tutun ve içeri girin!</contents>
+	</LINE>
+	<LINE>
+		<id>1894</id>
+		<contents>Bu Pitbull denen adam tam bir kedicik -\nsadece kürkünü yanl¡£ yöne ok£amay¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>2195</id>
+		<contents>O geride bekleyecek, sen de onu üstüne çek;\nsald¡r¡ya geçersen kombinasyonlar¡n¡ kullan.</contents>
+	</LINE>
+	<LINE>
+		<id>2196</id>
+		<contents>Ve ayaklar¡n¡z¡ hareket ettirin, yoksa dans ederek sizden uzakla£acakt¡r.</contents>
+	</LINE>
+	<LINE>
+		<id>1895</id>
+		<contents>Burada i£in ço¦unu ayaklar¡n yap¡yor evlat.\nHareket et, hareket et ve hareket etmeye devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>2197</id>
+		<contents>Direkt yumru¦unu at¡p hemen geri çek,\nPAT! PAT! PAT!</contents>
+	</LINE>
+	<LINE>
+		<id>2198</id>
+		<contents>Ard¡ndan, GERÇEKTEN ihtiyac¡n¡z oldu¦unda\nönemli çekimlerinizi haz¡r tutun!</contents>
+	</LINE>
+	<LINE>
+		<id>1896</id>
+		<contents>Bunu sana bir kez söyleyece¦im, evlat -\n''Sa¦ kro£eye dikkat et!''</contents>
+	</LINE>
+	<LINE>
+		<id>2199</id>
+		<contents>Yalan söyledim. Bir daha söyleyece¦im:\nSA¨ KRO¥EYE D¢KKAT ET!!</contents>
+	</LINE>
+	<LINE>
+		<id>2200</id>
+		<contents>Onu uzak tutun ve dengesini bozun.</contents>
+	</LINE>
+	<LINE>
+		<id>1897</id>
+		<contents>Burada kafa av¡na ç¡kma evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>2201</id>
+		<contents>Bu adam¡ yeterince raund oyalarsan\nKEND¢ kellesini sana tepside sunacak hale gelir!</contents>
+	</LINE>
+	<LINE>
+		<id>2202</id>
+		<contents>Bu yüzden alt¡nc¡ya gelene kadar tempoyu dü£ük tutun.</contents>
+	</LINE>
+	<LINE>
+		<id>1898</id>
+		<contents>Bu adam¡n çevik oldu¦unu biliyoruz.\nBirkaç yumru¦undan s¡yr¡l¡rsa so¦ukkanl¡l¡¦¡n¡ kaybetme.</contents>
+	</LINE>
+	<LINE>
+		<id>2203</id>
+		<contents>Ondan kopma\nve direkt yumruklar¡na devam et. Yak¡ndan yumrukla£maya kalkma.</contents>
+	</LINE>
+	<LINE>
+		<id>1899</id>
+		<contents>Larry'nin kafan¡ ne tür saçmal¡klarla doldurdu¦unu bilmiyorum\nama hepsini unutman gerek.</contents>
+	</LINE>
+	<LINE>
+		<id>2204</id>
+		<contents>Bu maç çok önemli, kafanda ise\ni£ine yarayacak pek bir £ey kalmam¡£.</contents>
+	</LINE>
+	<LINE>
+		<id>2205</id>
+		<contents>Bakal¡m birkaç tur dövdükten sonra çenesi hala çelikten yap¡lm¡£ m¡\n!</contents>
+	</LINE>
+	<LINE>
+		<id>1900</id>
+		<contents>Eliniz uyu£ana kadar sol elinizi olabildi¦ince kullan¡n.\nSonra onu beyzbol sopas¡ gibi etrafa f¡rlat¡rs¡n¡z\nve hiçbir £ey hissetmezsiniz.</contents>
+	</LINE>
+	<LINE>
+		<id>2206</id>
+		<contents>Ama o zamana kadar soldan çal¡£ ve içine gir!</contents>
+	</LINE>
+	<LINE>
+		<id>1901</id>
+		<contents>Bu adam¡n size KEND¢ dövü£ünü getirmesine izin vermeyin.\nKendi dövü£ünüzü getirmelisiniz!</contents>
+	</LINE>
+	<LINE>
+		<id>2207</id>
+		<contents>Sakinle£mesine ve temposunu kontrol etmesine izin vermeyin.\nKar¡£t¡r¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>2208</id>
+		<contents>Bir gözünüz yumrukta, di¦er gözünüz çarm¡hta olsun.\nBir gözünüz de ayaklar¡nda olsun.</contents>
+	</LINE>
+	<LINE>
+		<id>2209</id>
+		<contents>Ne?!! Daha fazla göz geli£tir evlat!\nE¦itimde bunun üzerinde çal¡£t¡k!</contents>
+	</LINE>
+	<LINE>
+		<id>1902</id>
+		<contents>''Tehlike''nin yumru¦u k¡s¡rd¡r, ama bu onun seni devirmek için gereken niteliklere\n sahip olmad¡¦¡ anlam¡na gelmez!</contents>
+	</LINE>
+	<LINE>
+		<id>2210</id>
+		<contents>E¦er izin verirsen orada birkaç maraton ko£acakt¡r.\nBu yüzden geri çekilmeli ve onun hareketlerini izlemelisiniz.</contents>
+	</LINE>
+	<LINE>
+		<id>2211</id>
+		<contents>Onu yava£ yava£ y¡prat! Raunt raunt.</contents>
+	</LINE>
+	<LINE>
+		<id>1903</id>
+		<contents>Bu adam avlanmay¡ seviyor, o yüzden b¡rak¡n onu!\nDurun ve hareket edin, vurun ve tekrar hareket edin.</contents>
+	</LINE>
+	<LINE>
+		<id>2212</id>
+		<contents>Kendini yedinci raunta kadar götür,\neski ku£kular¡ yeniden ba£ gösterecek.</contents>
+	</LINE>
+	<LINE>
+		<id>2213</id>
+		<contents>Sonra onu yakalad¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1904</id>
+		<contents>Carla sana ne söyledi bilmiyorum ama bu adam¡n\ndaha önce komisyonla ba£¡n¡n derde girdi¦i s¡r de¦il.</contents>
+	</LINE>
+	<LINE>
+		<id>2214</id>
+		<contents>Ama bu senin dü£ünmen gereken bir £ey de¦il.</contents>
+	</LINE>
+	<LINE>
+		<id>2215</id>
+		<contents>Vur ve hareket et; ringde onu\ntasmayla gezdiriyormu£ gibi dola£t¡r, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>1905</id>
+		<contents>Sab¡rl¡ olmal¡s¡n ve bu adama kar£¡ biraz nezaket göstermelisin.</contents>
+	</LINE>
+	<LINE>
+		<id>2216</id>
+		<contents>Oraya bir Kazak gibi kin besleyerek\ngirin, sanki para say¡yormu£ gibi sizi ba£¡ndan savacakt¡r!</contents>
+	</LINE>
+	<LINE>
+		<id>2217</id>
+		<contents>Aç¡lar¡ çal¡£¡n ve..\nBeklemedi¦i bir £ey bulun!</contents>
+	</LINE>
+	<LINE>
+		<id>1906</id>
+		<contents>Bu adam ringde gerçek bir i£çi,\nve kolay kolay pes etmiyor.</contents>
+	</LINE>
+	<LINE>
+		<id>2218</id>
+		<contents>Gard¡n¡ indirdi¦inde kafas¡n¡ hedef almaya heveslenme.\nYumruklar¡ yüzüyle kar£¡lamaya al¡£m¡£.</contents>
+	</LINE>
+	<LINE>
+		<id>2219</id>
+		<contents>Onu £a£¡rtm¡yorlar, bu yüzden cesede gidin.\nEnerjisini emerseniz oyunu bozars¡n¡z.</contents>
+	</LINE>
+	<LINE>
+		<id>1907</id>
+		<contents>Bana kalsa bu adamla asla dövü£mezdin.\nSenin gibi bir yetene¦in böyle bir gangsterle ringe ç¡kmas¡ utanç verici.</contents>
+	</LINE>
+	<LINE>
+		<id>2220</id>
+		<contents>O yüzden gard¡n¡z¡ yüksek tutun ve onu\n£apkas¡ndan tav£an ç¡karacakm¡£ gibi izleyin.</contents>
+	</LINE>
+	<LINE>
+		<id>2221</id>
+		<contents>Çünkü bir £eyler üzerinde çal¡£¡yor, oras¡ kesin!</contents>
+	</LINE>
+	<LINE>
+		<id>1908</id>
+		<contents>Bu adam¡n i¦nesi hakk¡nda söyledikleri do¦ru; ac¡mas¡z.\nFakat elinde bir sürü ba£ka i¦ne de var.</contents>
+	</LINE>
+	<LINE>
+		<id>2222</id>
+		<contents>Mesafenizi koruyun ve aç¡ld¡¦¡nda onu yakalay¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>1909</id>
+		<contents>Silva hakk¡nda sana henüz bilmedi¦in pek bir £ey anlatamam.</contents>
+	</LINE>
+	<LINE>
+		<id>2223</id>
+		<contents>Bu ''Silva Kur£unu'' sadece Silva'n¡n saçmal¡¦¡.</contents>
+	</LINE>
+	<LINE>
+		<id>2224</id>
+		<contents>Duygular¡n¡n akl¡n¡ buland¡rmas¡na izin verme evlat.\nOna bundan daha iyi ne yarayabilir ki?\nSenin ilk andan itibaren acele etmen ona yarar.</contents>
+	</LINE>
+	<LINE>
+		<id>2225</id>
+		<contents>Hay¡rseverlik sava£¡ olsun ya da olmas¡n, o seni çal¡£t¡racak.\nO halde aç¡lar¡ bul ve kar¡£t¡rmaya devam et!</contents>
+	</LINE>
+	<LINE>
+		<id>1910</id>
+		<contents>¢nsanlar bu adam¡n güçsüzlü¦ünü fazla abart¡yor;\nh¡z¡ ve boks zekâs¡ o kadar iyi ki buna ihtiyac¡ yok!</contents>
+	</LINE>
+	<LINE>
+		<id>2226</id>
+		<contents>Yapabilece¦iniz en iyi £ey onun içine girmek ve kombinasyonlar¡n¡z¡ - vücut ve kafa - çal¡£makt¡r.</contents>
+	</LINE>
+	<LINE>
+		<id>2227</id>
+		<contents>Peki evlat, bunu kazand¡¦¡nda?-\nbu sözde ''ya£am tarz¡n'' hakk¡nda konu£aca¦¡z.</contents>
+	</LINE>
+	<LINE>
+		<id>1911</id>
+		<contents>Bu adam¡ yenmenin yolu, onu darbenin sonunda sallanmaya devam ettirmektir -</contents>
+	</LINE>
+	<LINE>
+		<id>2228</id>
+		<contents>Onu bal¡k tutar gibi orada tutun,\nve etrafta debelenmeyi bitirene kadar geri koymay¡n.</contents>
+	</LINE>
+	<LINE>
+		<id>2229</id>
+		<contents>Burada ihtiyac¡n olan her zaman var,\nOnun temposuna kap¡lma evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1912</id>
+		<contents> ¥u 'Meltdown' denen adam ac¡ nedir bilmez;\ngard¡n¡ s¡k¡ tut ve i£i ONA b¡rak.</contents>
+	</LINE>
+	<LINE>
+		<id>2230</id>
+		<contents>Kendini yumruklayana kadar sana gelmesine izin ver.</contents>
+	</LINE>
+	<LINE>
+		<id>2231</id>
+		<contents>Da¦ gibi dur evlat; dalgalar¡ dinene kadar\nb¡rak senin üstüne gelip dursun.</contents>
+	</LINE>
+	<LINE>
+		<id>2232</id>
+		<contents>¢£te o zaman sald¡racaks¡n!</contents>
+	</LINE>
+	<LINE>
+		<id>1913</id>
+		<contents>Bu adam¡n 17 nakavt¡n¡n arkas¡nda hiçbir gizem yok evlat -</contents>
+	</LINE>
+	<LINE>
+		<id>2233</id>
+		<contents>Bas¡nç! Bas¡nç! Bas¡nç!</contents>
+	</LINE>
+	<LINE>
+		<id>2234</id>
+		<contents>Seni bir kez kendi kötü al¡£kanl¡¦¡na soktu¦unda anakonda gibi olur,\nsadece sana kar£¡ daha da s¡k¡la£¡r.</contents>
+	</LINE>
+	<LINE>
+		<id>2235</id>
+		<contents>Uzak durmal¡ ve onu yakalamad¡¦¡ndan emin olmal¡s¡n.\nHareket et ve ilerlemeye devam et, e¦er içeri girerse onu kayd¡r!</contents>
+	</LINE>
+	<LINE>
+		<id>2236</id>
+		<contents>Ve f¡rsat¡ yakalad¡¦¡nda ona orada oldu¦unu haber ver.</contents>
+	</LINE>
+	<LINE>
+		<id>1914</id>
+		<contents>Mesafe evlat, bu adamla böyle sava£¡l¡r!</contents>
+	</LINE>
+	<LINE>
+		<id>2237</id>
+		<contents>Onu vuru£unla uzak tut.\nBu vuru£lar¡n her biri bu adam¡n içine\n saplanacak ve bu F¡r¡nc¡n¡n ekme¦inin kabarmas¡n¡ engelleyecek.</contents>
+	</LINE>
+	<LINE>
+		<id>2238</id>
+		<contents>¢lk 3 rauntta senden\nönemli bir at¡£ görmek bile istemiyorum</contents>
+	</LINE>
+	<LINE>
+		<id>2239</id>
+		<contents>¢£te o zaman bu adam i£ini yapmay¡ seviyor!</contents>
+	</LINE>
+	<LINE>
+		<id>1915</id>
+		<contents>O gördü¦ün ilk solak de¦il\nson da olmayacak.</contents>
+	</LINE>
+	<LINE>
+		<id>2240</id>
+		<contents>Ama bu adam iyi; geri çekilip seni\nter ve hayal k¡r¡kl¡¦¡ içinde yorulurken izlemekten zevk al¡yor.</contents>
+	</LINE>
+	<LINE>
+		<id>2241</id>
+		<contents>O halde bugün burada i£ini\nyapma £eklin hakk¡nda birkaç fikir görelim evlat.</contents>
+	</LINE>
+	<LINE>
+		<id>1916</id>
+		<contents>¥u 'Pain' denen adam üstüne çullanacak.\nEllerini yukar¡ kald¡r ve gard¡n¡ indirme.</contents>
+	</LINE>
+	<LINE>
+		<id>2242</id>
+		<contents>Bugün yumruklar¡n çok uzun süre çal¡£acak.</contents>
+	</LINE>
+	<LINE>
+		<id>2243</id>
+		<contents>¢lk rauntlar¡ hasar almadan ç¡kar, kro£eni de\nhaz¡r tut!</contents>
+	</LINE>
+	<LINE>
+		<id>1917</id>
+		<contents>Ayak hareketlerini evlat, ayak hareketlerini unutma.</contents>
+	</LINE>
+	<LINE>
+		<id>2244</id>
+		<contents>Bu adam¡ yak¡na al¡rsan ''White Wolf''un di£lerinin\nne kadar keskin oldu¦unu görürsün; can¡n¡ çok yakar.</contents>
+	</LINE>
+	<LINE>
+		<id>2245</id>
+		<contents>Ama kollar¡n bunun için var.\nOnu uzak tutmak!</contents>
+	</LINE>
+	<LINE>
+		<id>1918</id>
+		<contents>Bu adam çok iyi hareket ediyor ve yumruklar¡ da etkili.\nÖnce direkt yumruklarla seni y¡prat¡yor, sonra kro£e serisine giriyor.</contents>
+	</LINE>
+	<LINE>
+		<id>2246</id>
+		<contents>O yüzden üzerinde bask¡ kur, tempoyu yüksek tut\nve ileri gelmesine izin verme.</contents>
+	</LINE>
+	<LINE>
+		<id>2247</id>
+		<contents>¢çeri girmenin bir yolunu bulun ve\n ona h¡zl¡ca vurun ki sizi gerçekten hissedebilsin!</contents>
+	</LINE>
+	<LINE>
+		<id>1919</id>
+		<contents>Bu adam¡n en çok istedi¦i £ey sanki k¡ç¡na havai fi£ek varm¡£ gibi\nona sald¡rman!</contents>
+	</LINE>
+	<LINE>
+		<id>2248</id>
+		<contents>Onu üçüncü rauntta nakavt etmek istiyorsan\nburada tam da bunu yapman gerekiyor.</contents>
+	</LINE>
+	<LINE>
+		<id>2249</id>
+		<contents>Üçte mi?.. Neden üçte demek zorundayd¡n?</contents>
+	</LINE>
+	<LINE>
+		<id>1920</id>
+		<contents>¢ki at¡£ evlat -\nBir sa¦ kro£e ve bir yumruk!</contents>
+	</LINE>
+	<LINE>
+		<id>2250</id>
+		<contents>Yak¡n mesafede çal¡£ onu\nve tempoyu onun belirlemesine izin verme, duydun mu?</contents>
+	</LINE>
+	<LINE>
+		<id>1921</id>
+		<contents>Akl¡n¡ mücadeleye ver evlat!</contents>
+	</LINE>
+	<LINE>
+		<id>2251</id>
+		<contents>¢£ini bitirmeden o kemeri hayal etmeye ba£larsan\nelinde yaln¡z bir serap kal¡r.</contents>
+	</LINE>
+	<LINE>
+		<id>2252</id>
+		<contents>Yani yapmak için burada oldu¦unuz i£i dü£ünün.\nBu adam¡n içeri girmesine izin verin ve o büyük bacaklar¡n¡ kald¡r¡n\nve sizi üst güverteye f¡rlatacak! Capishe mi?</contents>
+	</LINE>
+	<LINE>
+		<id>2253</id>
+		<contents>O halde hâlâ kafas¡n¡n neden yand¡¦¡n¡ merak ederken\nkombolar¡ vurun, vurun ve seçin!</contents>
+	</LINE>
+	<LINE>
+		<id>1922</id>
+		<contents>Yumru¦u hakk¡nda ne söylediklerini duydun, de¦il mi?\nÇevredeki en a¦¡r yumruklardan biri oldu¦unu söylüyorlar.</contents>
+	</LINE>
+	<LINE>
+		<id>2254</id>
+		<contents>Peki tahmin et ne oldu? Bunu ö¦renemeyeceksin!\nHavaya uçuyormu£ gibi hareket etmeye devam edeceksin, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>2255</id>
+		<contents>O, Empire State Binas¡'ndaki King Kong; siz çift kanatl¡ uçaks¡n¡z.</contents>
+	</LINE>
+	<LINE>
+		<id>2256</id>
+		<contents>Çift kanatl¡lar kazand¡ £ampiyon, unutma! -\nÇift kanatl¡ uçaklar kazand¡!</contents>
+	</LINE>
+	<LINE>
+		<id>1923</id>
+		<contents>Briggs'in hâlâ çok sert yumruklar¡ var;\nmenzilinden uzak dur, sert yumruk al¡£veri£ine girme, tamam m¡?</contents>
+	</LINE>
+	<LINE>
+		<id>2257</id>
+		<contents>Hareket etmeye devam edin ve vuru£ say¡n¡z¡ \nyüksek tutun.</contents>
+	</LINE>
+	<LINE>
+		<id>2258</id>
+		<contents>Seni kö£elere s¡k¡£t¡rmas¡na da izin verme;\nyoksa yerini al¡p seni dövmeye ba£lar.</contents>
+	</LINE>
+	<LINE>
+		<id>1924</id>
+		<contents>Bu adam usta, £ampiyon,\nbu yüzden tempoyu hiç dü£ürme.</contents>
+	</LINE>
+	<LINE>
+		<id>2259</id>
+		<contents>Dövü£ü kendi h¡z¡yla yürütmesine izin vermeyin.\nEri£imi var, bu yüzden içeri girmeye çal¡£mal¡s¡n¡z.</contents>
+	</LINE>
+	<LINE>
+		<id>2260</id>
+		<contents>Çenesinin alt¡na girdi¦inde birkaç kro£e ve aparkat ç¡kar.</contents>
+	</LINE>
+	<LINE>
+		<id>2261</id>
+		<contents>Ve lanet olas¡ ellerini yukar¡da tut, olur mu?</contents>
+	</LINE>
+	<LINE>
+		<id>1925</id>
+		<contents>Çenesinin alt¡na gir, £ampiyon, aparkat f¡rsat¡ kolla.\nYok, biraz kro£e ve çapraz yumruk da ekle!</contents>
+	</LINE>
+	<LINE>
+		<id>2262</id>
+		<contents>Ne kadar büyürlerse, o kadar sert dü£erler.\nBu adam bütün gün orada oturup sizi uzaktan avlayabilir.</contents>
+	</LINE>
+	<LINE>
+		<id>2263</id>
+		<contents>Hiç kimse sana Davut ve Golyat'tan bahsetti mi?</contents>
+	</LINE>
+	<LINE>
+		<id>1926</id>
+		<contents>Duygular¡n¡ bir kenara b¡rak £ampiyon,\nyoksa seni £imdiden yenmi£ demektir.</contents>
+	</LINE>
+	<LINE>
+		<id>2264</id>
+		<contents>Bu turlar için\nihtiyac¡n¡z olmayan her £eyden zihninizi uzak tutun, aksi halde bunlar sizi yava£latacakt¡r.</contents>
+	</LINE>
+	<LINE>
+		<id>2265</id>
+		<contents>Dalg¡ç k¡yafeti gibi her yerinin üzerinde olaca¦¡n¡ biliyorsun, tamam m¡?\nO yüzden sab¡rl¡ ol ve yumruklar¡n¡ sokmaya devam et.</contents>
+	</LINE>
+	<LINE>
+		<id>2266</id>
+		<contents>Onun çok iyi bir oyuncu oldu¦unu biliyoruz, o yüzden buna dikkat edin!\nAma kendi mücadelenizi sürdürün. Dans! Kar¡£t¡r¡n.\nEllerinizi yukar¡da tutun!</contents>
+	</LINE>
+	<LINE>
+		<id>2267</id>
+		<contents>¥imdi git ve yapmak için do¦du¦un £eyi yap!</contents>
+	</LINE>
+	<LINE>
+		<id>1927</id>
+		<contents>Bunu görmek güzel evlat. Art¡k amatör olarak\n- resmi olarak emekli oldunuz!</contents>
+	</LINE>
+	<LINE>
+		<id>2268</id>
+		<contents>Üç kavga! üç galibiyet! Ama £imdi büyük bir ad¡m att¡n¡z.\n¢lk profesyonel dövü£ünüz yerel bir çocuk olan Grant Harris'e kar£¡ olacak.</contents>
+	</LINE>
+</BANK>

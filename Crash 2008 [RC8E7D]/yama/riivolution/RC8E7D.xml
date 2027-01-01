@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RC8E" developer="7D" />
+  <options>
+    <section name="Türkçe Yama">
+      <option name="Türkçe" id="tr" default="1">
+        <choice name="Etkin">
+          <patch id="tr" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr">
+    <file disc="/default.rcf" external="RC8E7D/files/rcf_index.bin" offset="0x0" length="0x8000" resize="false" />
+    <file disc="/default.rcf" external="RC8E7D/files/rcf_append.bin" offset="0x3e2ff800" length="0x213e800" resize="true" />
+    <file disc="/homebutton/home.csv" external="RC8E7D/files/homebutton/home.csv" />
+    <file disc="/homebutton/homeBtn_ENG.arc" external="RC8E7D/files/homebutton/homeBtn_ENG.arc" />
+    <file disc="/homebutton/home_nosave.csv" external="RC8E7D/files/homebutton/home_nosave.csv" />
+  </patch>
+</wiidisc>

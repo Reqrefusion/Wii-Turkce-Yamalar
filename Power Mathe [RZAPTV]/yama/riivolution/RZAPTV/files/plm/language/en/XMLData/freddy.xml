@@ -1,0 +1,1091 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<localization version="1">
+  <entry>
+    <key>TEXT_LOAD_PROFILE</key>
+    <value>Profilini seç ve "OK" ile onayla.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_BUTTON_CREATE_PROFILE_TIP</key>
+    <value>Burada yeni bir oyuncu oluşturabilirsin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_BUTTON_EDIT_PROFILE_TIP</key>
+    <value>Burada, var olan bir oyuncuyu değiştirebilirsin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_BUTTON_LOAD_PROFILE_TIP</key>
+    <value>Burada bir oyunu, var olan bir oyuncu ile devam ettirebilirsin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_BUTTON_DELETE_PROFILE_TIP</key>
+    <value>Burada bir oyuncuyu silebilirsin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_CHOOSE_MINIGAME</key>
+    <value>Bir oyunu seçmek için Wii uzaktan kumandası ile bu oyuna işaret et ve A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_BUTTON_CANOE</key>
+    <value>Kanu gezintisi</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_BUTTON_ANIMALS</key>
+    <value>Nişan almak</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_BUTTON_BASKETBALL</key>
+    <value>Basketbol</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_BUTTON_BOXING</key>
+    <value>Boks</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_BUTTON_TIN</key>
+    <value>Kutu devirmek</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_BUTTON_BALLON</key>
+    <value>Uçan balon</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_BUTTON_BADMINTON</key>
+    <value>Badminton</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_BUTTON_DRUMS</key>
+    <value>Davul çalmak</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_BUTTON_FISHING</key>
+    <value>Ördek tutmak</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_CHOOSE_DIFFICULTY</key>
+    <value>Sınıfını seç ve "OK" ile onayla.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TOOLTIP_TRAINING</key>
+    <value>Buradan oyunlara geçiliyor.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TOOLTIP_RESULTS</key>
+    <value>Burada, şimdiye kadar kaç yıldız topladığını görüyorsun.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TOOLTIPS_OPTIONS</key>
+    <value>Burada bir oyuncuyu ekleyebilir, değiştirebilir, yükleyebilir ya da silebilirsin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TOOLTIPS_ABOUT_THE_GAME</key>
+    <value>Burada MAT hakkında bilgi edinebilirsin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TOOLTIPS_CREATE_PROFILE</key>
+    <value>Burada yeni bir oyuncu oluşturabilirsin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TOOLTIPS_EDIT_PROFILE</key>
+    <value>Burada oyuncu adını ve oyun figürünü değiştirebilirsin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TOOLTIPS_LOAD_PROFILE</key>
+    <value>Burada oyuncuyu değiştirebilirsin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TOOLTIPS_DELETE_PROFILE</key>
+    <value>Burada bir oyuncuyu silebilirsin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_STARS_COMPLETE</key>
+    <value>Kutlarım! Son yıldızını da kazandın. Süper bir başarı! Ama şimdi yıldızların tümünü toplamış olsan bile, oyunların hepsini her zaman tekrar oynayabilirsin elbette.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_DELETE_PROFILE</key>
+    <value>Silmek istediğin bir oyuncuyu seç ve "OK" ile onayla.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_EDIT_PROFILE_AVATAR</key>
+    <value>Kendine bir oyun figürü seç ve sağ ok ile onayla.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_EDIT_PROFILE_NAME</key>
+    <value>Şimdi oyuncu adını gir ve sağ ok ile onayla.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FEEDBACK_TRAINING_GOOD_01</key>
+    <value>Bu yıldızı hak ettin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FEEDBACK_TRAINING_GOOD_02</key>
+    <value>Böyle devam et! Bunun için bir yıldız veriliyor.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FEEDBACK_TRAINING_GOOD_03</key>
+    <value>Bir yıldız kazandın.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FEEDBACK_TRAINING_GOOD_04</key>
+    <value>Sana 2 yıldız!</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FEEDBACK_TRAINING_GOOD_05</key>
+    <value>Aferin!</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FEEDBACK_TRAINING_GOOD_06</key>
+    <value>İyi bir başarı!</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FEEDBACK_TRAINING_GOOD_07</key>
+    <value>Harikaydı!</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FEEDBACK_TRAINING_GOOD_08</key>
+    <value>Kutlarım! 3 yıldız!</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FEEDBACK_TRAINING_GOOD_09</key>
+    <value>Bu süperdi!</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FEEDBACK_TRAINING_BAD_01</key>
+    <value>Biraz daha alıştırma yapman gerekiyor.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FEEDBACK_TRAINING_BAD_02</key>
+    <value>Bu alıştırma üzerine çalışırsan, yakında sana daha kolay gelecektir.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FEEDBACK_TRAINING_BAD_03</key>
+    <value>Biraz daha çalışmayla mutlaka başarırsın.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_01_01_01</key>
+    <value>Kanu resmine bak, onu aklında tut ve A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_01_01_02</key>
+    <value>Aklında tutmuş olduğun kanuyu şimdi bul, Wii kumandası ile üstüne işaret et ve A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_01_02_01</key>
+    <value>Arka arkaya gösterilen hesap alıştırmalarını çöz.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_01_02_02</key>
+    <value>Bunun için kanu ile doğru yanıtın kapısından geç. Bu, gerçek kanu kullanmaktan daha kolay: sol kapıdan geçmek için Nunchuk ile geriye doğru bir hareket yap.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_01_02_03</key>
+    <value>Sağ kapıdan geçmek için Wii uzaktan kumandası ile geriye doğru bir hareket yapmalısın.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_01_02_04</key>
+    <value>Orta kapıdan geçmek için Nunchuk ve Wii uzaktan kumandası ile eşzamanlı olarak geriye doğru bir hareket yapmalısın.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_01_02_05</key>
+    <value>Daha hızlı gitmek için yön düğmesinin üst tarafına, daha yavaş gitmek için alt tarafına bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_01_03_01</key>
+    <value>Kanulara bir bak. Bunlardan hangilerinde aynadaki gibi tersten görünen rakamlar var? Bunları bul. Wii uzaktan kumandası ile bu kanulardan birine işaret et ve A düğmesine bal.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_02_01_01</key>
+    <value>Hayvanların karşına çıktığı sıralamayı iyice aklında tut. Sonra A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_02_01_02</key>
+    <value>Hayvanlardan birkaçı şimdi yerlerini değiştirdi. Wii uzaktan kumandası ile hayvanların üstüne işaret edip A düğmesine basarak onları yine doğru sıraya koy.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_02_02_01</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_02_02_02</key>
+    <value>Doğru yanıtın bulunduğu inek çanına tüfekle nişan al ve A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_02_03_01</key>
+    <value>Az önce gösterilen hayvanı, üçgenlerin ve dikdörtgenlerin yardımıyla oluşturmaya çalış.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_02_03_02</key>
+    <value>Wii uzaktan kumandası ile bir parçanın üstüne işaret et ve bu parçayı havaya kaldırmak için A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_02_03_03</key>
+    <value>Havaya kaldırılan bir parçayı çevirmek için yön düğmesinin soluna ya da sağına bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_02_03_04</key>
+    <value>Havaya kaldırılan bir parçayı yere bırakmak için tekrar A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_03_01_01</key>
+    <value>identisch mit 01_03_01</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_03_02_01</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_03_02_02</key>
+    <value>Gösterge tablosunda doğru yanıt göründüğünde basketbol topunu potaya atmalısın. Bunun için Wii uzaktan kumandası ve Nunchuk ile bir atış hareketi yap.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_03_02_03</key>
+    <value>Çözümü kaçırdıysan, çözüm  gösterge tablosunda yeniden görünene kadar beklemesin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_03_03_01</key>
+    <value>Wii uzaktan kumandasını istediğin yöne doğru yatırarak topu deliğe doğru yönlendir.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_04_01_01</key>
+    <value>Sudoku bulmacasını tamamla. Bunun için Wii uzaktan kumandası ile sol tarafta bulunan rakamlardan birinin üstüne işaret et ve A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_04_01_02</key>
+    <value>Rakamı yerleştirmek için boş alanlardan birine işaret ederek düğmeye bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_04_01_03</key>
+    <value>Bir rakamı bir alandan yeniden silmek için ona işaret et ve A düğmesine bas. Siyah rakamlar silinemez. Her rakamın her sırada yalnızca bir kez bulunabileceğini unutma.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_04_02_01</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_04_02_02</key>
+    <value>Doğru yanıtın yer aldığı yumruklama topuna vur. Nunchuk ile ileriye doğru bir hareket yaparak soldaki yumruklama topuna vurabilirsin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_04_02_03</key>
+    <value>Sağdaki yumruklama topuna vurmak için Wii uzaktan kumandası ile ileriye doğru bir hareket yapabilirsin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_04_02_04</key>
+    <value>Ortadaki yumruklama topuna vurmak için Nunchuk ve Wii uzaktan kumandası ile eşzamanlı olarak ileriye doğru bir hareket yapmalısın.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_04_03_01</key>
+    <value>Sol tarafta gösterilen rakam şemasını bul. Bunu yapmak için Wii uzaktan kumandası ile sağdaki rakam kutusunda bulunan doğru rakama işaret et ve A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_05_01_01</key>
+    <value>Yukarıda gösterilen kutunun aynadaki gibi tersten görünenini bul. Bunun yapmak için doğru kutuya Wii uzaktan kumandası ile işaret et ve A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_05_02_01</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_05_02_02</key>
+    <value>Doğru çözümün yer aldığı bir kutu piramidi ışıkta belirdiği anda bir top atmalısın.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_05_02_03</key>
+    <value>Topu atmak için Wii uzaktan kumandası ile bir atış hareketi yapmalısın.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_05_02_04</key>
+    <value>Kayar bandın daha hızlı hareket etmesini sağlamak için yön düğmesinin üst tarafına, daha yavaş hareket etmesini sağlamak için alt tarafına bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_05_03_01</key>
+    <value>Kutulara bir bak. Bunlardan bazıları aynı desene sahip. Bunları bul. Wii uzaktan kumandası ile bir kutuya işaret et ve A düğmesine bas. Bu işlemi aynı desenli diğer kutu için tekrarla.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_06_01_01</key>
+    <value>Yukarıda solda bir sıralama örneği görüyorsun. Bu sıralamayı devam ettir.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_06_01_02</key>
+    <value>Bunu yapmak için aşağıdaki oklar arasından doğru olanları seçmelisin. Bunun için Wii uzaktan kumandası ile bir okun üstüne işaret et ve A düğmesine bas. Sıra tamamlanana kadar buna devam et.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_06_02_01</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_06_02_02</key>
+    <value>Doğru çözümün yer aldığı balonu bir dart oku atarak patlat. Wii uzaktan kumandası ile işaret ederek bir balonu seç. Sonra A düğmesine bas, düğmeyi basılı tutarak bir atış hareketi yap.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_06_03_01</key>
+    <value>Yapbozu birleştir.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_06_03_02</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_06_03_03</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_06_03_04</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_07_01_01</key>
+    <value>Kutuda geriye kalan topları say. Ardından Wii uzaktan kumandası ile doğru çözüme işaret et ve A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_07_02_01</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_07_02_02</key>
+    <value>Doğru çözüm göründüğü anda gelen badminton topuna vurmalısın. Badminton topunun raketin ortasına kadar gelmesini bekle ve sonra Wii uzaktan kumandası ile bir vuruş hareketi yap.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_07_03_01</key>
+    <value>Topa iyice bak ve onu aklında tut, sonra da A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_07_03_02</key>
+    <value>Şimdi bu topu filede bul, Wii uzaktan kumandası ile üzerine işaret et ve A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_08_01_01</key>
+    <value>Arka arkaya iki kartı açarak doğru çiftleri bul. Kartlardaki resimler aynı olduğunda bunlar açık kalır. Kartlar örtüşmediklerinde yeniden kapanır.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_08_01_02</key>
+    <value>Bir kartı açmak için Wii uzaktan kumandası ile üzerine işaret ederek A düğmesine basmalısın.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_08_02_01</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_08_02_02</key>
+    <value>Doğru çözümün yer aldığı davula vuruş çubuğu ile vur. Soldaki davula vurmak için Nunchuk ile bir vuruş hareketi yap.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_08_02_03</key>
+    <value>Sağ davula vurmak için Wii uzaktan kumandası ile bir vuruş hareketi yap.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_08_02_04</key>
+    <value>Ortadaki davula vurmak için Nunchuk ve Wii uzaktan kumandası ile eşzamanlı olarak bir vuruş hareketi yapmalısın.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_08_03_01</key>
+    <value>Soldaki enstrümanda her şey doğru, sağdaki enstrümanda birkaç hata gizlenmiş durumda. Sağdaki resimde yer alan hataları bulmak için Wii uzaktan kumandası ile bu hatalara sırasıyla işaret et ve A düğmesine bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_09_01_01</key>
+    <value>Aşağıdaki alanda bulunan balıkların tümünü yukarıda solda gösterilen sıralamadaki gibi düzene sok. Bir balığı seçmek için Wii uzaktan kumandası ile onun üzerine işaret ederek A düğmesine basmalısın.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_09_02_01</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_09_02_02</key>
+    <value>Doğru yanıtın yer aldığı plastik ördeği tutarak sudan çekip çıkart.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_09_02_03</key>
+    <value>Bunun için Wii uzaktan kumandasını sağa, sola ya da yukarı, aşağı hareket ettirerek mıknatısı o plastik ördeğin üstüne doğru getir.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_09_02_04</key>
+    <value>Mıknatıs ördeğin başına dokunduğunda A düğmesini basılı tut ve Wii uzaktan kumandasıyla yukarı doğru bir hareketle ördeği sudan çek.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_09_02_05</key>
+    <value>A düğmesini zamanından önce bırakırsan, ördek yeniden suya düşer.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_09_03_01</key>
+    <value>Az önce gösterilen balığı dağınık duran yapboz parçalarından yeniden oluştur.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_09_03_02</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_09_03_03</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_TUTORIAL_MINIGAME_09_03_04</key>
+    <value>identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_SECURTIY_QUERY_DELETE_PROFILE</key>
+    <value>Bu oyuncuyu gerçekten silmek istiyor musun?</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_CLICK_ME</key>
+    <value>Yardıma ihtiyacın var mı? O zaman Wii uzaktan kumandasındaki A düğmesine şimdi bas.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_PLAYER_CLICKED_ON_FREDDY</key>
+    <value>Soru işaretini düğmelerden birinin üstüne getirip A düğmesine bas. Orada neler yapabileceğini sana açıklayacağım.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_WELCOME_01</key>
+    <value>Soracağın bir şey olursa, Wii uzaktan kumandasıyla üzerime işaret edip A düğmesine basman yeterli.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_01</key>
+    <value>Uyumak en iyi dinlenme biçimidir.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_02</key>
+    <value>Geceleri 10 saat uyumalısın, o zaman gün boyunca zinde kalırsın.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_03</key>
+    <value>Gün boyunca öğrendiklerin gece aklında kaydedilir.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_04</key>
+    <value>Kahvaltıyı hiçbir zaman atlama! Kafan gece çalıştıktan sonra yeni enerjiye gerek duyar.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_05</key>
+    <value>Sütlü yulaf ezmesi zihni harika biçimde açar.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_06</key>
+    <value>Açık havada hareket etmek beynine iyi gelir.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_07</key>
+    <value>Öğleleri kafan da dinlenmeye gerek duyar.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_08</key>
+    <value>Taze meyve ve sebzeler vitamin deposudur. Bunlar sayesinde daha iyi konsantre olabilirsin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_09</key>
+    <value>Fındık ve ceviz enerji deposudur.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_10</key>
+    <value>Şekerli yiyecekleri fazla tüketmek, konsantrasyon becerini zayıflatır.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_11</key>
+    <value>Gün içine yayarak su iç. Bu, tam konsantre olmana yardımcı olur.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_12</key>
+    <value>Su ve meyve suları beyninin en sevdiği içeceklerdir.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_13</key>
+    <value>Asla susamayı beklememeli, düzenli aralıklarla bir şeyler içmelisin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_14</key>
+    <value>Ders çalışırken sakız çiğnemeye izin var, çünkü bu, beynini hareketlendirir.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_15</key>
+    <value>Temiz hava soluyarak ders çalış. Pencereyi aç. Tam konsantre olabildiğini göreceksin.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_16</key>
+    <value>Hep çalışma masanda ders çalış. Böylece beynin bilir: Masaya oturunca ders çalışılacak!</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_17</key>
+    <value>Çalışma masanda yalnızca ders çalışmak için gerek duyduğun şeyler bulunmalı.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_18</key>
+    <value>Neşeliyken daha kolay öğrenilir.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_19</key>
+    <value>Yorulduğunda açık havada bir ara ver.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_MAIN_MENU_POOL_20</key>
+    <value>Spor, kafanı da yeni enerjiyle doldurur.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_60_MINUTES_01</key>
+    <value>Uzun süredir çalışıyorsun. Küçük bir mola vermeye ne dersin?</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_60_MINUTES_02</key>
+    <value>Böyle sıkı biçimde çalışanlar bir molayı hak etmiş demektir.</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_60_MINUTES_03</key>
+    <value>Uzun süredir çalışıyorsun. Küçük bir mola verelim mi?</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_OPTIONS_MENU</key>
+    <value>Ne yapmak istiyorsun?</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FORWARD_01</key>
+    <value>Şimdi hesap yapma zamanı!</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FORWARD_02</key>
+    <value>Haydi hesap yapmaya!</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+  <entry>
+    <key>TEXT_FORWARD_03</key>
+    <value>Hesap yapmaya devam!</value>
+    <comment>
+    </comment>
+    <speaker>
+    </speaker>
+  </entry>
+</localization>

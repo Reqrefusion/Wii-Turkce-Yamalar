@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SJTP" />
+  <options>
+    <section name="Just Dance: Best Of Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- Türkçe yerelleştirme: JD3BESTOF.bf içindeki 1730021a/1b/1f.bin LyN localisation kayıtları; WiiBitmapFontType1 BRFNT fontuna Türkçe glifler eklendi -->
+    <file disc="/HomeButton2/home.csv" external="SJTP41/files/HomeButton2/home.csv" />
+    <file disc="/HomeButton2/home_nosave.csv" external="SJTP41/files/HomeButton2/home_nosave.csv" />
+    <file disc="/HomeButton2/homeBtn_ENG.arc" external="SJTP41/files/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/JD3BESTOF.bf" external="SJTP41/files/JD3BESTOF.bf" />
+    <file disc="/WiiBitmapFontType1.brfnt" external="SJTP41/files/WiiBitmapFontType1.brfnt" />
+    <file disc="/WiiFontEU.brfnt" external="SJTP41/files/WiiFontEU.brfnt" />
+    <file disc="/logos/strap/noa/strap_en_169_0.tpl" external="SJTP41/files/logos/strap/noa/strap_en_169_0.tpl" />
+    <file disc="/logos/strap/noa/strap_en_43_0.tpl" external="SJTP41/files/logos/strap/noa/strap_en_43_0.tpl" />
+    <file disc="/logos/strap/noa/strap_en_MP_169_0.tpl" external="SJTP41/files/logos/strap/noa/strap_en_MP_169_0.tpl" />
+    <file disc="/logos/strap/noa/strap_en_MP_43_0.tpl" external="SJTP41/files/logos/strap/noa/strap_en_MP_43_0.tpl" />
+    <file disc="/logos/strap/noe/strap_en_169_0.tpl" external="SJTP41/files/logos/strap/noe/strap_en_169_0.tpl" />
+    <file disc="/logos/strap/noe/strap_en_43_0.tpl" external="SJTP41/files/logos/strap/noe/strap_en_43_0.tpl" />
+    <file disc="/logos/strap/noe/strap_en_MP_169_0.tpl" external="SJTP41/files/logos/strap/noe/strap_en_MP_169_0.tpl" />
+    <file disc="/logos/strap/noe/strap_en_MP_43_0.tpl" external="SJTP41/files/logos/strap/noe/strap_en_MP_43_0.tpl" />
+  </patch>
+</wiidisc>

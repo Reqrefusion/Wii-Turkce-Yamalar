@@ -1,0 +1,86 @@
+{
+  "format": "native numeric key, duplicate occurrences kept physical, source gaps exact",
+  "files": [
+    {
+      "locale": "EN",
+      "source_path": "files/Stuff/Text/english.txt",
+      "size": 71598,
+      "sha256": "45a23d31a33560b6b72023516a9ef3371512e4070d59c7711cb6036349780ca5",
+      "records": 1427,
+      "keys": 1427,
+      "duplicate_keys": 0
+    },
+    {
+      "locale": "FR",
+      "source_path": "files/Stuff/Text/french.txt",
+      "size": 80022,
+      "sha256": "60c67a10fdf46bf2125d01790bb4a3f31d3b8bd2973a6391ce3a672e2c5ea6c9",
+      "records": 1403,
+      "keys": 1403,
+      "duplicate_keys": 0
+    },
+    {
+      "locale": "DE",
+      "source_path": "files/Stuff/Text/german.txt",
+      "size": 79169,
+      "sha256": "fe160fe9ae1cc4dba9e09867476ca59b204aee145ea33b9958f167135e4b0000",
+      "records": 1405,
+      "keys": 1404,
+      "duplicate_keys": 1
+    },
+    {
+      "locale": "IT",
+      "source_path": "files/Stuff/Text/italian.txt",
+      "size": 79663,
+      "sha256": "0a83431b19cca893c6441c7ebbbb66921ebd30faeb7fd237f55bfc7778ddd8ac",
+      "records": 1401,
+      "keys": 1401,
+      "duplicate_keys": 0
+    },
+    {
+      "locale": "ES",
+      "source_path": "files/Stuff/Text/spanish.txt",
+      "size": 78008,
+      "sha256": "71bb870f2a6bbb2a588c88f93a25369018f18264ce309abf19bf72da6c5d434e",
+      "records": 1404,
+      "keys": 1404,
+      "duplicate_keys": 0
+    },
+    {
+      "locale": "DA",
+      "source_path": "files/Stuff/Text/danish.txt",
+      "size": 74982,
+      "sha256": "5150ed428dc290fc6d6e02e0afe5247c2e976612801cfd31c1604416aa9a9196",
+      "records": 1402,
+      "keys": 1402,
+      "duplicate_keys": 0
+    },
+    {
+      "locale": "JP",
+      "source_path": "files/Stuff/Text/japanese.txt",
+      "size": 44217,
+      "sha256": "8a132fc1c3050e7c33dae2c61009620c619b5f43da92db69836c69276015608a",
+      "records": 772,
+      "keys": 772,
+      "duplicate_keys": 0
+    },
+    {
+      "locale": "PL",
+      "source_path": "files/Stuff/Text/Polish.txt",
+      "size": 45417,
+      "sha256": "942f675b51b8d2d58310fe30724e1a44f624fdc17e028d9e75f755747d5c7db5",
+      "records": 1062,
+      "keys": 1057,
+      "duplicate_keys": 5
+    },
+    {
+      "locale": "RU",
+      "source_path": "files/Stuff/Text/Russian.txt",
+      "size": 64370,
+      "sha256": "08ab5c5ca1b1c1d450e88210caeb20faad39b8018605f57e3fa59a2d4b581d0c",
+      "records": 1062,
+      "keys": 1057,
+      "duplicate_keys": 5
+    }
+  ]
+}

@@ -1,0 +1,3267 @@
+{
+  "id": "R3RP8P",
+  "runtime": 12820,
+  "changed": 9918,
+  "unique": 2759,
+  "glyphs": 23670,
+  "files": [
+    {
+      "path": "Resource/SumoToolResources/Assets/Wii_error_popup_EN.stz",
+      "source": "6cea489c1b489f33b6c45325a72477f02fc3dc1740adaecb285a68385276c4ee",
+      "output": "edf66e5fe0e94275b407c7b0323cd2f48c20cfdd390de0d8087302b9273cf4e4",
+      "size": 95840,
+      "runtime": 22,
+      "changed": 22,
+      "glyphs": 122
+    },
+    {
+      "path": "Resource/SumoToolResources/Assets/Wii_error_popup_US.stz",
+      "source": "af54f0d0aaa1ad1dde303a6281da9567858aee636d3d9841aabd83baa5eb0a19",
+      "output": "9a8f7c5fc10eaa5b1fae7a56ec41ddb49b94c57a99ec6d39fae0e6ea024f2e50",
+      "size": 99104,
+      "runtime": 22,
+      "changed": 22,
+      "glyphs": 136
+    },
+    {
+      "path": "Resource/SumoToolResources/Credits_EN.stz",
+      "source": "8405aaff0b5943da72f25e543093b0e52c65f9c11275117d5dded3f5672f4172",
+      "output": "c3735d66a8169f2c868c5a212e845c4f16d3861320c5e4611b10984e2455bcba",
+      "size": 135904,
+      "runtime": 1128,
+      "changed": 188,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/Credits_US.stz",
+      "source": "108a1f2b168a6423d7a994b8af45bd03131556b2022021e460e4402ef800ddbf",
+      "output": "234877946e9cf2d6397db996abd7fa83c341fa8f30a9fefa328bbe6cdf4ddb79",
+      "size": 136160,
+      "runtime": 1128,
+      "changed": 188,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/dialogs_EN.stz",
+      "source": "f0ab0a544f07b97a3389172290bcafe884183e7ee2e5a2cd1595053e402ee242",
+      "output": "686da71ab808437a9591d88b95029904f3f61ea71177fc6dc600bb6fe3ce0e81",
+      "size": 146720,
+      "runtime": 638,
+      "changed": 590,
+      "glyphs": 126
+    },
+    {
+      "path": "Resource/SumoToolResources/dialogs_US.stz",
+      "source": "81b25e498698f21451ff40ff2e6ea10060ce162757259b12a81acbcd2cce3104",
+      "output": "71a950cd294665d228cc8d3b16dbf69d95a78bd110cf3f2860c9c93d34aa644f",
+      "size": 125664,
+      "runtime": 638,
+      "changed": 638,
+      "glyphs": 174
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_character_select_EN.stz",
+      "source": "a298fe11c56b97119d53aeb75b6898a631a4fa221bfb19502dad501307997d22",
+      "output": "93031915fd799a021947179b4d2ca281e9ea4f7d8c96654731612097a2b1bab0",
+      "size": 492576,
+      "runtime": 61,
+      "changed": 39,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_character_select_sub_EN.stz",
+      "source": "85b3f4e5244eba70a51362a273623cf518492770ac324818fe67d34a37432972",
+      "output": "c22a3399830368a88b6f82518826a1e3f9dba24dcd6c9d4bbb7b51e95d573e6a",
+      "size": 24288,
+      "runtime": 1,
+      "changed": 0,
+      "glyphs": 6
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_character_select_sub_US.stz",
+      "source": "372238ff293f458acc78079a78245e07d9a4e3deeb4f476cbb2fa92ed210b195",
+      "output": "e0d719887996c1d7722e9906a9e3aeb5174cc69e49c0d5b8960c7abe2f3ee821",
+      "size": 24416,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 6
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_character_select_US.stz",
+      "source": "b492e0aa5e149dabe3259473dc9253540efd51bc9d7576016196cd12d855ad6c",
+      "output": "af0808e7e5a7e770e652cf85c89c283631e07d3b360bbf76fa6b0fbfdda4564c",
+      "size": 489504,
+      "runtime": 61,
+      "changed": 53,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_gp_difficulty_EN.stz",
+      "source": "f2fad1a3d84623cffef5d709e78f82d31c76d0c29c05e5cc099672bdc47bedd6",
+      "output": "9d2144acf330416a4869899a2502b08cd266caf900475707b0ade3b749c0f22d",
+      "size": 75168,
+      "runtime": 3,
+      "changed": 3,
+      "glyphs": 18
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_gp_difficulty_US.stz",
+      "source": "af36f077b3b9fb707fa188e6bb8c6c818b16cabef053967e87c31263ef9ad89f",
+      "output": "11ecc71c171aa5501ab61cae87527ca979d9914343fa0d5639ed1e66ba832e35",
+      "size": 75168,
+      "runtime": 3,
+      "changed": 3,
+      "glyphs": 18
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_gp_select_EN.stz",
+      "source": "0d30f5276a6120be13b36d77b20d2dcbbc4ff4a81a40fdd93a05d95ee1ac3efe",
+      "output": "5e7ca1df17b0d1aab91e25b2d75475dfba051f1d8639a5b4b5ecfd14806da6d1",
+      "size": 504288,
+      "runtime": 43,
+      "changed": 41,
+      "glyphs": 87
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_gp_select_US.stz",
+      "source": "836ce74c095f3a40be3a41a78f6c55c19dcca6cfac88c451138d542cd7a54a25",
+      "output": "15becfb40e4bef3402c6f78ead95f7802d3d6b1de5e5680c700e204533cb96a9",
+      "size": 505248,
+      "runtime": 43,
+      "changed": 43,
+      "glyphs": 107
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_leaderbaords_EN.stz",
+      "source": "d3a5bf7301ba46d00b80954f03a334f46cfe727e8013f47f2b29c8aed6865ba8",
+      "output": "c18613257d7ed921bb1d552fea8ec733b457e8c82b822f6f2fdd0e284561a2f2",
+      "size": 282016,
+      "runtime": 65,
+      "changed": 39,
+      "glyphs": 18
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_leaderbaords_US.stz",
+      "source": "faf44d3824c7463cc63d2b28eb19b9a56952c210d015a6e120a585c207758bdc",
+      "output": "28e34119182828f00e3381aa74ce3343eef86346c3420bfd20c55571fbac7a1d",
+      "size": 281056,
+      "runtime": 65,
+      "changed": 65,
+      "glyphs": 18
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_keyboard_EN.stz",
+      "source": "d53868faf93f4d3a9a422b4640fe33f15d5630360f307a7ce184c0bff5421e2b",
+      "output": "40e2cbb9e1ff01da8ac979d120b05c85642167802179dfab0050cadb46ec8152",
+      "size": 95648,
+      "runtime": 72,
+      "changed": 4,
+      "glyphs": 18
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_keyboard_US.stz",
+      "source": "8d1ba6ec55a569ce7c451e471d97537028524bd67e46f39c7e0d5df03c86cb24",
+      "output": "4fa0c8aab098e9cee7a248276725fe99fa0e1dc285ae462047fad4f60bce8f7e",
+      "size": 95648,
+      "runtime": 72,
+      "changed": 72,
+      "glyphs": 18
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_mii_EN.stz",
+      "source": "0f80f0afff2a92c99a2a327cbb29320946a02640a5cb0c28628b1d6015cb5508",
+      "output": "1bb613f0d63eac2cf93d10e4285cf12a88ad369b9552b05c097af8a6b363f61d",
+      "size": 90656,
+      "runtime": 4,
+      "changed": 3,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_mii_US.stz",
+      "source": "d274e1343b2f20915dbf3e2209192d0634b538c8171f33a2158bfd86355e8a86",
+      "output": "640ff61d2fd758a9d481d7ce951b2ff671af430e77d807d6c4df54db47999093",
+      "size": 89696,
+      "runtime": 4,
+      "changed": 4,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_nationality_EN.stz",
+      "source": "6ad6f7b08c62f2a83a221af01b99480c2c4284f5b99577f45b10cb9ad8e251dd",
+      "output": "903f1f53a2c484dac0f6f033518b4031b9635ef88ee8c32cb10240bb166f2a2f",
+      "size": 34080,
+      "runtime": 30,
+      "changed": 29,
+      "glyphs": 6
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_nationality_US.stz",
+      "source": "cf3fd3827877eba0342dbec953fe7c6a24bfac65757e2c3bd9fa496b2483e6d9",
+      "output": "c21035dfa832fae87d9a921495a5cd4220187107f76f0b3240259f0055516ec7",
+      "size": 32736,
+      "runtime": 30,
+      "changed": 30,
+      "glyphs": 6
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_portrait_EN.stz",
+      "source": "8dc6f9445e3c7cd7f75e7344c56416e8ddd52921c14333717a4477ca6cf8d47f",
+      "output": "1887e9175ae91fd376197be86287eccdd62c915a2f20e39c217e070698ef11d7",
+      "size": 77344,
+      "runtime": 4,
+      "changed": 4,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_portrait_US.stz",
+      "source": "3ea9e7efa0988431f3637eb369981fe82675b3808471268c36772bef5e044ace",
+      "output": "1e895c82669382e0e13179ef7107cb30b7b60065a926da0d0ee811aaf1e03918",
+      "size": 76000,
+      "runtime": 4,
+      "changed": 4,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_records_EN.stz",
+      "source": "e075d498a30883682860125b8f56c017ff82d062dc33f3e2d5390e63d042a612",
+      "output": "241e1298ee5542d5bc2964556f683ab6f11b435e26a28f947fc1a7b9aa93a21b",
+      "size": 57376,
+      "runtime": 125,
+      "changed": 101,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_records_US.stz",
+      "source": "c9e4088ad5cde3e5693cc72edfc6fc14dcab60d1aa6473e94b39bd61cc970b09",
+      "output": "8138d23c6e8e2bb19b9e2af90704b237a5e643ec4a045512e9434a3436005be6",
+      "size": 56288,
+      "runtime": 125,
+      "changed": 125,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_trophies_EN.stz",
+      "source": "add7c2679b310bcee7f65d52a278ad20055cf3bcc81d05f070074d0fdb8709aa",
+      "output": "a8b89628543dcec9e05662d01bbc366824f1744a7dc4ab0831f3aa7e859ac35d",
+      "size": 70944,
+      "runtime": 125,
+      "changed": 78,
+      "glyphs": 46
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_trophies_US.stz",
+      "source": "4d02a743aed05ca3c035ebd1b9756e52a2e7b80bf697649d1dd04a793acdecf8",
+      "output": "64d2085cd25460a942cdc35cc37faa2a33bf176ced26a5ab486c073a27b10d93",
+      "size": 67296,
+      "runtime": 125,
+      "changed": 125,
+      "glyphs": 136
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_view_EN.stz",
+      "source": "0f6cb51c43cc91a1d031a664ca70ac35bbf94154cfbd27a92faa4725899b5923",
+      "output": "2dd8f438b9279b6cf08161d2a70d6d6a0abb9b2fc9e6542c7857d81ecd7c17d4",
+      "size": 168416,
+      "runtime": 6,
+      "changed": 3,
+      "glyphs": 36
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_license_view_US.stz",
+      "source": "1b7fb147816f2be5354fce9aa20ca02c03789d27ceefe48a5bf99909fbba87dc",
+      "output": "d3764a1ace99ec1f9089f0126c4511cee596984eec6a3ca505c60e6878de70d1",
+      "size": 168672,
+      "runtime": 6,
+      "changed": 6,
+      "glyphs": 36
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_mainmenu_EN.stz",
+      "source": "3781f3a32f684936129d707ea0672b05acbb013e81e5f168f8cf29b8415fadeb",
+      "output": "58ac9ebf4f3b49293944056a459386f54b1525403c07440a7608e6bb33026ade",
+      "size": 267744,
+      "runtime": 48,
+      "changed": 46,
+      "glyphs": 6
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_mainmenu_US.stz",
+      "source": "bc18bf25d2d943d3b0856de70c432b9270d207140a6f097b31e91dd6ccc26a42",
+      "output": "c65e4a81fac1242b1164ee04c78aabf754e7135859ba8e21e21ac6bc5d154e1c",
+      "size": 267872,
+      "runtime": 48,
+      "changed": 48,
+      "glyphs": 6
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_missions_EN.stz",
+      "source": "5ad55a54ae18962c5977b8f8889f44566445ff6e0092d3929685d6b6994a0a0c",
+      "output": "ef9cb0b10ca0ea8f7fd82d5d6dd818fb9602c6883a2c4b69f8928389a4fc9e90",
+      "size": 988256,
+      "runtime": 367,
+      "changed": 328,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_missions_US.stz",
+      "source": "a43d70bad54080e7368be0377ab8c5b5b167c561dec47fad9b46f621d9a95e4d",
+      "output": "ee48b8ac02bbf0c4e828d2a2875a329bc15b3c9f319726a3c286b194e4bf0fd9",
+      "size": 983264,
+      "runtime": 367,
+      "changed": 367,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_multimode_EN.stz",
+      "source": "f56f9222e2b95323cd2ef09ce4aedc2e9ef0bf1d4f3717c245dd57fa4393ce34",
+      "output": "1df4bb4f994dff773f46be9621588ba9142c644595c167e9aa9ee5ea3f0dc744",
+      "size": 281184,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 71
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_multimode_US.stz",
+      "source": "8c156f9bae2dfc4e71d6150b6aaa0e5236e25af637d51d6cfcf500297cbf96eb",
+      "output": "51027b71749c80765fc695d4930745e58e8994f8d10e9b37a61e0241ebf6f6d8",
+      "size": 280288,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 84
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_navigator_EN.stz",
+      "source": "5f94a248bb796ccbcfe571a2481364cf0cd8db79c0bf06d78696494b375c602d",
+      "output": "c2b5142f43004654008099314ee1794d5512c9aeca1a4d40a3e372da77756d0e",
+      "size": 456480,
+      "runtime": 5,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_navigator_US.stz",
+      "source": "c5557dba445d1754350a8345c729d9ac6aae4ced49506630092989cbfb129520",
+      "output": "23307682011d5bd00fef94f4c48ae486b8018962a6d707d476cf0ccc9918bd3d",
+      "size": 456352,
+      "runtime": 5,
+      "changed": 5,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_net_lobby_EN.stz",
+      "source": "aea7aafddc0226c66afc9e5ecf118b904f846d335bee70643757d9984b55d27f",
+      "output": "5546fac4b81f5fdc07ec45f117d4e979449fc989a2498ada619bdbc91c3e27ab",
+      "size": 282912,
+      "runtime": 85,
+      "changed": 67,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_net_lobby_popups_EN.stz",
+      "source": "def75ebcc20610af9c78108e648c77de82d6b911e0b8600caca08123c6888bce",
+      "output": "0f1acb7f9566c9f76cb48fe2cdc1e3dc45ccb70951db7c73835b11285ffbd2ee",
+      "size": 279712,
+      "runtime": 87,
+      "changed": 52,
+      "glyphs": 68
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_net_lobby_popups_US.stz",
+      "source": "9ef7340a67bd1b03481ac6ef0321c8cf9a7d58051c0a41db8da0f9c087f77844",
+      "output": "f6c78caa93702d1d9ebc9157a36b61f62ae036dfec744f5a769a4e93bd64b0d8",
+      "size": 277536,
+      "runtime": 87,
+      "changed": 87,
+      "glyphs": 89
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_net_lobby_posbar_EN.stz",
+      "source": "73926327580789ea82cbc63701f996087750871c495628a76e39631423a27cdc",
+      "output": "8caf78734fc193eb9ca2de93af84ebb1cbc1bff8541d3d708d3d3f19e423fd63",
+      "size": 13792,
+      "runtime": 11,
+      "changed": 3,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_net_lobby_posbar_US.stz",
+      "source": "7c6f14859c87590c85975ed83012f46983f3951f32780b6dacefbcabc7fab424",
+      "output": "8c7bdc39d162af8a680a3d171ab21ea9cdde836c7a37d6da453e7ee4bd2fc98b",
+      "size": 13792,
+      "runtime": 11,
+      "changed": 11,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_net_lobby_US.stz",
+      "source": "d3f4fc55da253ac545de6c0453e9a9c49f826e05c7b3b084c4cf1c35a60ee6f1",
+      "output": "94e56153975506f1b07ee3a36171f56df7cadd7f09374bc97402b13228ced7fd",
+      "size": 283296,
+      "runtime": 85,
+      "changed": 85,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_network_game_EN.stz",
+      "source": "6bb6481bf89ef6dd748936adea3def2a2ef033a39581e5c7a9c14ef0eb04d438",
+      "output": "68337c3d72053a5efda71b845e7462732f9a73425d73bf72d637bb818d1b3228",
+      "size": 61344,
+      "runtime": 17,
+      "changed": 13,
+      "glyphs": 18
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_network_game_US.stz",
+      "source": "e07334cda9489fe32526fd5aa5579552d03c51fa863fba4fcb34887fcc88f01d",
+      "output": "30a9452e919925ab21f34411866e23c85ae0ade5346c6722d8bd2de25df47a65",
+      "size": 61600,
+      "runtime": 17,
+      "changed": 17,
+      "glyphs": 18
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_option_audio_EN.stz",
+      "source": "0b64f57562d1e4d4c49f1377953f0b7d84eaf46f139da4ace81061bc8550c12d",
+      "output": "a566869ee861df595365036b41292b28108db926170d550a4f2adcee696a6001",
+      "size": 89504,
+      "runtime": 21,
+      "changed": 17,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_option_audio_US.stz",
+      "source": "4a89083195e238002db80f8d491eab9da10344fff5a6771edc604664683e69b1",
+      "output": "5ac42cf9f1ee6fd308b24bb62929ae420d64c723f43e7a448de4500cc7f052dd",
+      "size": 89248,
+      "runtime": 21,
+      "changed": 21,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_option_controller_EN.stz",
+      "source": "fb67e0c36fc7e12f4f5911e3986cf7a87735b837febda9fc2142c1b07bfcb7b7",
+      "output": "bd9500af6e2305fbd5578bbf564dea0d8dfa5062e19a77539d533eef533f1259",
+      "size": 135904,
+      "runtime": 25,
+      "changed": 25,
+      "glyphs": 18
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_option_controller_US.stz",
+      "source": "24700517398dfa6e08022d350a654a7621253df6d1e2e8e48fc7830d7a42491d",
+      "output": "55473a307999c62a5506384a402b3f8d6fc8b6dc0b7899a67144bc0bbcf5b5fb",
+      "size": 135328,
+      "runtime": 25,
+      "changed": 25,
+      "glyphs": 18
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_option_display_EN.stz",
+      "source": "05bcf6e56760581af56156a97f451f3ce585ee120e20ec335b6892bd7fb3370e",
+      "output": "896f8a5669b808243b76b69adf6f1412dafe67ae25034ed2ee07f3a37b7ed524",
+      "size": 35296,
+      "runtime": 2,
+      "changed": 1,
+      "glyphs": 6
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_option_display_US.stz",
+      "source": "ba95cd5a6a61958953c0f7f818ea0d9e239c8031f67fe0390c8d9f3d15a33425",
+      "output": "67a529481c5abd9cacdbb0bdbcffaf111ae743b9ebb309e86c6cafada3498b60",
+      "size": 35360,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 6
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_option_rules_EN.stz",
+      "source": "a456f10226e876ccf8b724fbfad997b2c55086d07be63d98ca57fdd607409aeb",
+      "output": "8a6e7adc298961e3aeb4b6cb420274f5652264bae14b1cb0371b04643f7c7495",
+      "size": 89376,
+      "runtime": 17,
+      "changed": 15,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_option_rules_US.stz",
+      "source": "47d1ef9a148e8db60fb3514f5daa2b0d4bd91b59c1f332368fb0ef69b3f0fb0f",
+      "output": "46bc2e0621a085854275176111be2408f91706a6f6dd2dcbba4b87eeebe3f922",
+      "size": 89312,
+      "runtime": 17,
+      "changed": 17,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_shop_intro_EN.stz",
+      "source": "eb2a88fe43b81bb7e4ff9602e18d978a2277d151e64212fdc93c298f2494a7a7",
+      "output": "cdfe90f2bc6368939c4df82de28a5ee2b818c60520934e2c9bf6993877f53ae9",
+      "size": 65184,
+      "runtime": 3,
+      "changed": 3,
+      "glyphs": 122
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_shop_intro_US.stz",
+      "source": "221206952cc83dd6df91624657911f3a2ba91e8e3e8044f53714659fdb285407",
+      "output": "e2b344a7b99a733841e6204df8dd41a9ad3f0fb1ca9c10474bc51dc584196fd2",
+      "size": 63904,
+      "runtime": 3,
+      "changed": 3,
+      "glyphs": 154
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_shopping_EN.stz",
+      "source": "df82b7b881f7fe8da32c53e1840cd67bb585f8fc1df82c5d95c56097709235a4",
+      "output": "2d7d991f570e62c2396d8086c1573dc5119acf989cb7397f4cac4d0a98cab54d",
+      "size": 1152992,
+      "runtime": 91,
+      "changed": 33,
+      "glyphs": 18
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_shopping_US.stz",
+      "source": "964a995942e1313f36a85ddcc77bb57e600f36040b04832af2ba618f56afad35",
+      "output": "1c52e6a6dee5cc025a103a0b2fed92468d093c8b18c3fa4852e5b0105e38e1f3",
+      "size": 1150688,
+      "runtime": 91,
+      "changed": 91,
+      "glyphs": 18
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_track_select_EN.stz",
+      "source": "a98f1b8165aeed353637258871e1961162fd887aca786d88d607ea6dca68f122",
+      "output": "0ad70ed288666eec55a9e86fda5e2ac8148693e69d5fc48200ece2abd3291c0b",
+      "size": 1013472,
+      "runtime": 90,
+      "changed": 39,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_track_select_US.stz",
+      "source": "9472a7f2ed5c157ef3eda0dfa9be3872db8917a2fff89afb7ddff800340bcd29",
+      "output": "08bc63d143764614cc3c85eb005157dbddeeb8064336b5f71eb5d8e5432a6373",
+      "size": 1012256,
+      "runtime": 90,
+      "changed": 90,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_wii_friendslist_EN.stz",
+      "source": "fd0c201ee1d400c6c473411a671642af66762ce9fb55944ae0a09b616e220c52",
+      "output": "faaaab38e97e1fed9054c901e9b1e77a9164fc105742e04f70043c5b3be3beb7",
+      "size": 135264,
+      "runtime": 22,
+      "changed": 9,
+      "glyphs": 30
+    },
+    {
+      "path": "Resource/SumoToolResources/fe_wii_friendslist_US.stz",
+      "source": "156966a7787f7c417011b7a655843136380c794ab5c7940ec76b8dc69ce17df4",
+      "output": "f0ee742a67544548c1e81e314e5349a97afc3021202cba707184b4ebf9ab5eb4",
+      "size": 134944,
+      "runtime": 22,
+      "changed": 22,
+      "glyphs": 30
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/Allstar_opa_US.stz",
+      "source": "38c0bd05676d455413b290e7014ac2bca1a9575acca53c53d54198b65fc890c4",
+      "output": "857015654b6459ca79c33a4e59a898d27cf61d702f5812c44ee2dbe883675474",
+      "size": 8864,
+      "runtime": 3,
+      "changed": 3,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/CommonHud_4_3_EN.stz",
+      "source": "c2bfb8bde4ba948f2050a5e74c1a236396f4669e6b6cb2861a6fcaa0c72c56ce",
+      "output": "cd58df1ca02b572b210bfe923451f8661379cb3ff917c930b726b74ffdd5ef4b",
+      "size": 596832,
+      "runtime": 228,
+      "changed": 188,
+      "glyphs": 559
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/CommonHud_4_3_US.stz",
+      "source": "30cd8a1686dd5ea6392987041300844e81a7f29a696f4fe7c88fd9ddaaf39ffa",
+      "output": "503380f809a9459f1670f2f12e2b5e4999d6f65481d7bfec74ae3fee778f0b92",
+      "size": 588192,
+      "runtime": 228,
+      "changed": 228,
+      "glyphs": 728
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/CommonHud_EN.stz",
+      "source": "118259701012f723640797266eec0faa264176283484541dd5026ab9be6578e8",
+      "output": "cff1f110a1c1efd2ee0e65d5ee62b328e67a75daf0c9676ac56c105875f9f0d8",
+      "size": 597920,
+      "runtime": 228,
+      "changed": 188,
+      "glyphs": 559
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/CommonHud_US.stz",
+      "source": "682ded133239689478a09214002d85b9888967f93c1a0b7e45a753b951125e89",
+      "output": "b3df08656b628f1cc67035c5b1067a82ffca33015f984af8f4b85109ffd57185",
+      "size": 589344,
+      "runtime": 228,
+      "changed": 228,
+      "glyphs": 728
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/Dust_effect_EN.stz",
+      "source": "c644409a95e856e9c7fb3a99a7c3725a9a4b270a1e2a134ab67fe9ba95e89165",
+      "output": "a258e31fffd7f64a56b8a10387e06774ad85de6669b8e239ae7f333a89246a72",
+      "size": 33824,
+      "runtime": 8,
+      "changed": 7,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/Dust_effect_US.stz",
+      "source": "bc9114f1469f0d2776aa369d548e9d7721c787203e42bd2aa0344df73f779331",
+      "output": "0555442a88e0ddc72a2f5f28cd6f98428ad12cb8e55e739cf2c9818fbada6081",
+      "size": 33696,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/gppodium_EN.stz",
+      "source": "df2465bd3f6e8f5d72eb898ef18cd6c5f26b9d1d30dce0c52ce0f8bb4c871bd7",
+      "output": "d8da9ef7758ab7fb3fc151bbd823307790543338b6d482a29ee04e83adaf217d",
+      "size": 125280,
+      "runtime": 5,
+      "changed": 2,
+      "glyphs": 102
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/gppodium_US.stz",
+      "source": "60783aee0503ac5fb6e1c7b694c79e5196a09c4fa8c3052265b8930c5958aa90",
+      "output": "23eed2e3460c81599d388e054ebaf9d4e6e8284ed6b753bee7f8acb68defed06",
+      "size": 124896,
+      "runtime": 5,
+      "changed": 5,
+      "glyphs": 130
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/Jetset_tags_EN.stz",
+      "source": "9aa6bc8433b1109398475b4fd87e8f9014c474b3b8aaf68c3f7b43cb6cf4292f",
+      "output": "e9d04a16178b8f9cea2bd905b8d8ee93bdf7b94b189703ec78c9b126dc40e47b",
+      "size": 23968,
+      "runtime": 8,
+      "changed": 7,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/Jetset_tags_US.stz",
+      "source": "5c6f1f721905781791fa443dece948947144a07b74e801eaaa180a4dffe93afa",
+      "output": "dfb601fa8d98887daaee38e4c37a13a887bb4ec0c2db79e60ca435e33e134f10",
+      "size": 23840,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/MenuSelect_EN.stz",
+      "source": "fb36fde7c4d0ffa1fd17afa5cec83ef4cff4780a64be00852ed4bc4e460eebae",
+      "output": "99bb5a0f991ccd7195d6af51543bf5560379da72682c4ce4608c43c6f3c56e9a",
+      "size": 30816,
+      "runtime": 3,
+      "changed": 1,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/MenuSelect_US.stz",
+      "source": "a89e0f1ebecf032dcf58d496525f041dfbd2fe06879ebd6cd6ca4d04af635700",
+      "output": "d1874833b5ff86b87d8cea1a2fd4c81dde712bae766a315102eef687cd9ad196",
+      "size": 30816,
+      "runtime": 3,
+      "changed": 3,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/RaceResults_4_3_EN.stz",
+      "source": "17dfcf99e8655ce4d4d78f5fc69ebba0fda38d89c2d17a0522bd29d10d3a4451",
+      "output": "291d85e1ec80ca8b72a8843cd7d408c749b678691a882f0bca31e03f362d1654",
+      "size": 336672,
+      "runtime": 290,
+      "changed": 259,
+      "glyphs": 456
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/RaceResults_4_3_US.stz",
+      "source": "475faf5246c319f3708ffaede08ef142f568401b7bc62ba30e30b0875a66732d",
+      "output": "8316dc47533eb1a768bc73df10979aca80420746fb7ed3145b632e9d05e80130",
+      "size": 308832,
+      "runtime": 290,
+      "changed": 290,
+      "glyphs": 645
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/RaceResults_EN.stz",
+      "source": "921a173f7c7931942d05dd98232458531ca83e8f96b9196f35858530df9c407c",
+      "output": "181b6678e8b2de8ce0f54641a2a284f6cdde43a3c0996612b12d8a66b3a655a4",
+      "size": 390368,
+      "runtime": 297,
+      "changed": 266,
+      "glyphs": 508
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/RaceResults_US.stz",
+      "source": "333ee5e2422574d06a22a847c61b1de267f9e2bed3e783896d2bec6512b98197",
+      "output": "6a769979368d0fb3ca89948e0e24e75d1c7807267afef33a705cc064f0cc4227",
+      "size": 347040,
+      "runtime": 297,
+      "changed": 297,
+      "glyphs": 739
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/SpeechBubble_4_3_EN.stz",
+      "source": "ce1ca21d72bc9a6d6091c494e6e8765d6a760fe8a0e058e1d902e2f36ef422bc",
+      "output": "ed99048547520c25a1a5d7954e6e7b738723337fef246f2c80e4a6e017170530",
+      "size": 92704,
+      "runtime": 207,
+      "changed": 167,
+      "glyphs": 40
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/SpeechBubble_4_3_US.stz",
+      "source": "5e284f509659a87bc721e0197770c1e19d538b4984ddf2be2f44e4711d8aab38",
+      "output": "68b589aca39b52f02e986e3cef04415dc0012bfd847c627bc6eec7ee2b6bc864",
+      "size": 91936,
+      "runtime": 207,
+      "changed": 207,
+      "glyphs": 51
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/SpeechBubble_EN.stz",
+      "source": "e16fa56fd3652f56b5ca1d145f20cdd4abecf0ede596b23946fa4683af2e3a76",
+      "output": "9e73225f0f6dc616c6baf62d69a807795a4119ef3e726f7d001e3a4809a86056",
+      "size": 92640,
+      "runtime": 207,
+      "changed": 167,
+      "glyphs": 40
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/SpeechBubble_US.stz",
+      "source": "e7570697c5a8073a05f55b138e5104d328618708a61753854855b6a506cf80cd",
+      "output": "deeb57e2a5f5aee7a3ede943020281db37079db9eaac5eb9fa814b55d146afe8",
+      "size": 91936,
+      "runtime": 207,
+      "changed": 207,
+      "glyphs": 51
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/tutorial_EN.stz",
+      "source": "ba9dd488ee461522a509aee2ce39f34b698a5fa8d737115e883bc1357e9e22f1",
+      "output": "5e4473602e5e9358b9719db4b3e7c240527bb99eb748be52d8c72df4aad19ac2",
+      "size": 57056,
+      "runtime": 43,
+      "changed": 42,
+      "glyphs": 62
+    },
+    {
+      "path": "Resource/SumoToolResources/Ingame/tutorial_US.stz",
+      "source": "5712f2785db971377bd34e63d9a5b071c92496fea112a9cbfc392074bc0ef31f",
+      "output": "90af0f12d738420a77a28fd88ab4175b46725e6597d4433dd0e0416611d9bb12",
+      "size": 54752,
+      "runtime": 43,
+      "changed": 43,
+      "glyphs": 142
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/billyhatcher_easy_EN.stz",
+      "source": "b847bb4c0cf658c1f089e4daebd6cb331200dac08b6223526d660daad1867e3d",
+      "output": "ab5487b76fc8c946ce7882f35ad8b49f254596f63b473aa5819b957f400d7cad",
+      "size": 119968,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/billyhatcher_easy_US.stz",
+      "source": "071deb8f04d740959dbe7c6cf4f503dc41b9c70bbaf8431882c543c2104a1dc8",
+      "output": "4df5fce420a2d122391a56a39aa43cbf9107c484112b581cd28e94442776517b",
+      "size": 119904,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/billyhatcher_hard_EN.stz",
+      "source": "c5645f6b5b6d7228f38461c2a3e67781e534fce3a7dab04cb2af0b22f2f5a3d9",
+      "output": "f4b507888fd39b6f2d75be8e14dbe20bc36752de9a114c84bbfcc3467240ff2b",
+      "size": 127264,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/billyhatcher_hard_US.stz",
+      "source": "aa684a7f171bbf83f91e56b3b10b3c84be96bc7b11194af2c3635c18461e71bc",
+      "output": "a9f74fdb7ea8bd2b3b4f3aa8b7479f2ad134e45a8bd029bbf28ae5e464aa4ae1",
+      "size": 127264,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/billyhatcher_medium_EN.stz",
+      "source": "c8c2532b276803c0afa12ef9e7b66116af961a28403bdca223a8c8bc922437cb",
+      "output": "396d7256f4f54f48165c6a2b20c855103f63ea4fd182cbf01a2e2fed43b5bc94",
+      "size": 126368,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/billyhatcher_medium_US.stz",
+      "source": "ac0a4f7426af06a844001d1a77778e00c542dcbb5136d1f7bf29841403a2112f",
+      "output": "fe0d96bdd585f270f0889ab888aec8c71112f7e2d3d426a1d89afa9d5f8066a6",
+      "size": 126368,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/casinopark_easy_EN.stz",
+      "source": "7cfd144ad960bf0eb5c1434c38f9368b56e839ae58a60477fb719a7d3aaa17a6",
+      "output": "2cdee93f83044e16db46a6608048ace5e7eddbac937b652e15bcc42d647fce32",
+      "size": 119392,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/casinopark_easy_US.stz",
+      "source": "b407b00f43c2874c6f72d1d7cef532441ec2fb7f3987fdec5c276c1d7bd7c8a1",
+      "output": "05f95993b62d463a8eac18bb1ed09beb2bab741c00b21f92cb320d59620497de",
+      "size": 119392,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/casinopark_hard_EN.stz",
+      "source": "5dc5a469743daf4ed4752ee2fab8d33fd02adc9e333f611ec563c39e25d5bf1d",
+      "output": "bf2b3390f89abfd1ef8b0d54144ae2ff29ed3338db85b28f026ceae55827bd04",
+      "size": 119456,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/casinopark_hard_US.stz",
+      "source": "074384dbb64cda490dde3b147d26bc34fc9eba09bd44f5727d0ff569311e93bc",
+      "output": "dce03baaa027725a941c48d546d3a216ee1edfe9783594b5d65573eaf6d78c36",
+      "size": 119456,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/casinopark_medium_EN.stz",
+      "source": "0723bfbcef92fada9904ed0483e4332b07848a6c971c225d9e281e86443a9e75",
+      "output": "d215dfd8267667af9ad045def3864a206eafc881735d63e9b6f91b1733f6ebae",
+      "size": 121824,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/casinopark_medium_US.stz",
+      "source": "f7d84b46dec4b3fa2a7be4be9eeef31fc9158823695e8f0dabff1366d08ddf8d",
+      "output": "9e2292838de4da7843c5ce5b1afec28c4106fe6b813fc3cbb44f0a0a4bf241f3",
+      "size": 121824,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_aiai_EN.stz",
+      "source": "45b8c3a4f58ab5068892cd29bb4732dbe8bd69c7a6a1b7d11846bcd0540b5c9b",
+      "output": "aa86f5371b8695d3f4fbe6fb40f7eb1f5b55cb51fe3bbd917aa85e62754c4be9",
+      "size": 10336,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_aiai_US.stz",
+      "source": "8196bc6d1a8c99060618b2a306d97f9872a73bfa5ad5ac5d943ea030612d53f7",
+      "output": "2190e89caf439ed2a12f02f7f8c228255b0089050cbf886d85f18b6e739a8b6a",
+      "size": 10336,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_alexkidd_EN.stz",
+      "source": "19a8e3b0a2bde4ce6568a609841f87e6a17d78a2238a35d6ecfd7a67da5e412f",
+      "output": "a479dcd6d733b2add83bba284a75ed79ea84517d78245f5c7e5a09344ea2e248",
+      "size": 12576,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_alexkidd_US.stz",
+      "source": "73442e353b5718ca66c65a9b54dede9e03a3ba4b34174c201aeaa2749f5f2146",
+      "output": "fdb85f4518d9401a7ba28c7983a64157ff6b2cabd8f8729e0f819c84a1c1c9d5",
+      "size": 12576,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_amigo_EN.stz",
+      "source": "781d62257d8e7a79a3374ffb57de2d34c7147c946e15d60deef5dac1376ba4a5",
+      "output": "b799cec69bfc2a24f62f711cbc58b10f0d33cc8b59349c6009abdc991e7c5ed8",
+      "size": 15648,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_amigo_US.stz",
+      "source": "f967da3b6b57dd47a601c4a1df6b3ab3f322d111dfd91ab45ef3757e08b59a63",
+      "output": "fbd38b0402a8e55b11f23b69cd7ec61a65eef1e668ff6488c4c8adb99d1dcbf3",
+      "size": 15584,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_amy_EN.stz",
+      "source": "2ce8c12b1f0cb6e990391e2e1e356208eb8dfed22b220ab7c00dc52ac08f3e30",
+      "output": "76dbd7720d58271f1d8c3e6f91bc294a407b260f42afad2f3948bf0e1f832b97",
+      "size": 12640,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_amy_US.stz",
+      "source": "610e521d393043295a802a2464e0133a56e14b498462d87fbfb62a6ef9cc1084",
+      "output": "5f62381b0372547bff997679ecf2649dd87d5acadcf724fabdd6f0028585faef",
+      "size": 12640,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_avatar_EN.stz",
+      "source": "96da84ace7cfede53997b682c92d5b84aede5518a585d129b1043f2b6a7f3c63",
+      "output": "96df52bbe8940602ce54a297d25e656749e104088c648ed819f4ebfc44455bab",
+      "size": 7072,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_avatar_US.stz",
+      "source": "f75510a5d09c1f313d75310d35a7af7241dbf1b7a4f7345f2caef667936a067e",
+      "output": "22099ee195ea2f6f1593c6bd39b07ce02c75be5229b0d8c4aae64a31ff9b0e57",
+      "size": 7008,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_banjokazooie_EN.stz",
+      "source": "772fc62ffddb68b871b2028fc9db411fe716db1d0d6033babc7447e820c0a6d2",
+      "output": "8571daf1664c4ff7ec55bf02e2b9ffd019a61741bc5cd116407f314bb9a8e52b",
+      "size": 12704,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_banjokazooie_US.stz",
+      "source": "cf9f42ac76bd59831baa83bda8d7d3e6f5e77b201965ebff6ee27caabe2e60d8",
+      "output": "120edcd5b60cf5c5ce4ee451da33c5ed852db651686c0af7c3b4bbf1d30d7c63",
+      "size": 12704,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_bdjoe_EN.stz",
+      "source": "71c36b98c5edf5a17b7dc4714eb7db1f1264e5b85aa9ca2f517e9fd9d98f0ee7",
+      "output": "05553d20f426b64fabaefbb1aae6726faf2959e6bec0e355db0c0059ca843f4c",
+      "size": 12192,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_bdjoe_US.stz",
+      "source": "88425a80998ccaeeaeb7078882fb053cc091a40ddb9aafebb3db164989805aa1",
+      "output": "7a4f96847aefcde733b62a1161ae6676abb9107ef439ae1afab9a9454899f7b0",
+      "size": 12192,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_beat_EN.stz",
+      "source": "bfde6123574a3963a90b07c70313e80b53d62cb242f410a20488dda680ea0535",
+      "output": "33d11345fa6ff571677dfd3bd022a3192de6c56df959a748916c628bfadabf2a",
+      "size": 9760,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_beat_US.stz",
+      "source": "2bb606cd925fdc67d68bd91fc4959814bd766010ea4d2932f31572907ef9cd23",
+      "output": "69e6becc44c282993502486d69c05b5d98a86847144054590a82c47af07f72e1",
+      "size": 9696,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_bigthecat_EN.stz",
+      "source": "ab29b9983de6531cfb568f953782c64751a5d8268b5df82b9e593e8bf98127fb",
+      "output": "9b8051087b3c93c59e728ce2b962e170f86ba62f25af4e66955c99f18fed1229",
+      "size": 13664,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_bigthecat_US.stz",
+      "source": "c3227598b045d42add9b8c9ef33aec2a26931d6923f8edbe48bc01f9fdec08bd",
+      "output": "e232ff1819d982a8ed9915842040bd4f5214f0dcaed04ecbbe9a19ebd5fae0c7",
+      "size": 13664,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_billyhatcher_EN.stz",
+      "source": "1ae5e8954c0c5271c854151b0b9926ada3a5cb369e8fac2476dfaaec45c6a120",
+      "output": "86a846130c7f2a0fc381e166bf1a9b2e30de8c7c2191c1c7ce2ae5a614fd3ec5",
+      "size": 13280,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_billyhatcher_US.stz",
+      "source": "fd40aff5717147b250c2bc30477b8835a08f32b074090beaae7b6d209e84748e",
+      "output": "d64940e1dc79d30ede03620de248b09f4ae936f395641618a8f8c04c73ae265a",
+      "size": 13280,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_bonanzabros_EN.stz",
+      "source": "9a88d685acf1234096ce09f69b8aa69f94e7e83f63bb6835cfd1cf32e2160491",
+      "output": "0c0ee8b1f75f24cf3b6d25ffb63330e316658a0dffb1926efb88d90d8a544941",
+      "size": 7904,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_bonanzabros_US.stz",
+      "source": "a0054864a25016a85c07f5d29223d490b8ab924874e2e361132ba5702fc0f03d",
+      "output": "2665bd83d6365a7da945703ebf64c5885419de2a4696118a4d13da158f34c9e7",
+      "size": 7904,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_chuchu_EN.stz",
+      "source": "d97d36ae40869fd596fe8f3029faef883ab55b9a74ef3b3414f4a3c9a8846818",
+      "output": "c020fceeabc1ea4747baf4a4764dda9b1e3991deadf4671c0582b5ec33de2857",
+      "size": 12192,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_chuchu_US.stz",
+      "source": "ab558f44a7c00067be40f94678fa6321834521ccb2fb8201c04dd5ecf5479bad",
+      "output": "d5a67ba8fd5f64e053699cb75aa9836a4c9ee05b9d416d0a2337301a0d8aa15c",
+      "size": 12192,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_eggman_EN.stz",
+      "source": "9f648f917a78939dc24ca46a2704cbc5d4aed5f4dea498f61f86fa6776f28196",
+      "output": "3bd9ffe06171d6c45c149faab984ad40c9cd07119238957244f3c24bc2ed42a3",
+      "size": 12384,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_eggman_US.stz",
+      "source": "362bc3518792a8b7f0bbf6e7501f4f9e9e28b56b6dfc1a3557e46701b50b0b47",
+      "output": "b31223968f2131e88ed39b9525d78d5bfc9475c15f629b6b0a4b551ba3a72139",
+      "size": 12320,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_hotd_EN.stz",
+      "source": "3541677609ad87906255c89e522107b5d9b6f85fe090d6e5553ce1f1937c70ec",
+      "output": "532a15611dbb95aae2b10272de1ef7964a9926271e8f229fa84550544a0220df",
+      "size": 12896,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_hotd_US.stz",
+      "source": "4a7726a0a7c18f2e610100e7ab4f6159ff3c955d103d1825b7a811c8e5219793",
+      "output": "35b7961236531e68331b06942c5b5d31c63709504b1ddc09cdb28b0d91dd6ce0",
+      "size": 12896,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_jackybryant_EN.stz",
+      "source": "3ca6efa9384f4bd24e9ebda73e2d4b4ce91908e7c1117f2101f7d3ec748fb13f",
+      "output": "1085c1ba958c0f5fe4d993cfe49f5cb548a966e453415078dae1cf14848dccf0",
+      "size": 11680,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_jackybryant_US.stz",
+      "source": "00069d28830095e323c970efec6dff7de849de9a9a805c50cc6ed3890cc6eaa0",
+      "output": "e95dcc6bb50e210f1bbf6abd2a8daf39afbf6f3da7f8dfda12ac691f4a70793a",
+      "size": 11680,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_knuckles_EN.stz",
+      "source": "87a94885096a3e921062f417dc286bb2eef0c1eb811709dce657817d56b9fc3e",
+      "output": "b1a6e0817a0dbc503b8110f061acc0fcbfa589bfa4d74fbd755644477da55a5c",
+      "size": 13024,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_knuckles_US.stz",
+      "source": "be941c334f3545f7123faafff431161928e3d5346841ed95d4bfc1c35f140a2b",
+      "output": "9b2d8cf0ed3b58f530d04a380a21fc9e9371fccf40a63ea1e943de0cca246af4",
+      "size": 12960,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_mii_EN.stz",
+      "source": "997f2e947b369e812c84f77282964f02e67fe1b3e78c9cce7a56f56fed80483b",
+      "output": "d4df5a5221b92804477996e074e18e20c1b79d151b9169361f789a62eedf4a91",
+      "size": 8032,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_mii_US.stz",
+      "source": "ad1a8dde2a607fca1828d0c24ed16aca7fe6225c0a27c9144156d966a5f61bf5",
+      "output": "f3d8d11d7e0a437737c0682f52da8b806590e1de379ebb83fe9b16cb9b0c24b9",
+      "size": 8032,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_opaopa_EN.stz",
+      "source": "4b29af99eb112c936dae1e800861ecd7e57f6e7052a7c40be43a2963eb51e5c5",
+      "output": "cb2e04569ca39e421fd1c1068244612d09ef7b330283fd3588c0491027ca34fe",
+      "size": 8416,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_opaopa_US.stz",
+      "source": "dd389ac1ded0ed1af5f747d87a5e4102ee0cbf7e856662b6dbc33e2808a65ad8",
+      "output": "8a4df628e2220ca7d06958c1e128271daf266e387bd392036e4fc037aab66f60",
+      "size": 8352,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_ryo_EN.stz",
+      "source": "aab288efcf4835edbaee61d71fdc97a10c4bc5dfd504fa2a2470cddae2dae736",
+      "output": "14a7175139b657bb5970e1fc287528386bb3dff1b271a68058db7cc4c8342ed3",
+      "size": 9184,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_ryo_US.stz",
+      "source": "c3526e7f8778d017061c273afe9f2ac21572280601f212789a0d78e5faf63864",
+      "output": "9209c297147132689e8189c77015a0af8cac34aa11c263c088d5bb9010029f7b",
+      "size": 9120,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_ryoforklift_EN.stz",
+      "source": "dfcdb6a70ac52ed1ac3ba82b0d534639c39fe230a04e1812f5a8e38ae722ab26",
+      "output": "5793d713e4c94c5a271e5d99499b71fce0972c57c1044672b74ab5ca909f6447",
+      "size": 10784,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_ryoforklift_US.stz",
+      "source": "3d074475bf20da940e59fbd9f4d9007f09977aba733b79c4660b2054accf456f",
+      "output": "e53a9d4906c85d813c110bb1d06e9f3c29061b6218a65dd81a47ebe18fb23ea1",
+      "size": 10720,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_shadow_EN.stz",
+      "source": "5a82d2b19fa82441c09bb827b0ae014590fbd22bfc79a55a80c8d823c870fe9b",
+      "output": "e515168b2d77b407540763de3723b2cc245b8ebba61e2945eb559f50f5d47ae6",
+      "size": 12192,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_shadow_US.stz",
+      "source": "cedec0eb393ea4cce4eec76d342f3d5d3cccc4555ff7b52d9664825f902be3f0",
+      "output": "20793836aff1261d12e2c57a103eca19f7d5e6d90493970f3c68a201a68713a4",
+      "size": 12192,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_sonic_EN.stz",
+      "source": "5379f3fcaed16b06d830d2b5b8336c8448d771be448a00fd7e94ea76a3122f0d",
+      "output": "7c0a912695fa621cc63ad7d10314ed0821508fe82a16ef159947f7732612008f",
+      "size": 11488,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_sonic_US.stz",
+      "source": "568a1a8e875ace5a1608fde0c83a03edaa257e9ac48676ebe1c16d458283b807",
+      "output": "0dc9c164a2c2b3610fb0bccb8e121c93d692ba39670b6404a71e5f1f66ca67b2",
+      "size": 11424,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_tails_EN.stz",
+      "source": "c54b3c4a6236dab2df484210c77613e8db449c72e49d76d35191d7b3b1d871bd",
+      "output": "52afa14a2e39804a92c546e6a1ff838ddfbdf7aa61086ae015b18ee7c09799b4",
+      "size": 14816,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_tails_US.stz",
+      "source": "72bf21e229cd1992f0ee99d9d976f4eeacda5b95cc0d5c6c0f8237509c4bd7e3",
+      "output": "6c15fd61cc1e259b2a3450ed81e12e98c0f6001e7b4e55db42e6d810df03ab1c",
+      "size": 14816,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_ulala_EN.stz",
+      "source": "17203309a0d8d611b257ab37ae2d7f6d5c0481d3f50d73ef71fc5cd3a4d1d81c",
+      "output": "28f23b916477920c9cfbb7e806d5f17ccb4396753cf3b69538815c4b5f6e97ea",
+      "size": 9632,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/character_ulala_US.stz",
+      "source": "000b89f2637cb6789485bb73a5eb6bfd0832f2c96216cf39278382fbb463a699",
+      "output": "0d754551b7d5d8210e038539be632aa0cf3246d545b5efcba03327a182251962",
+      "size": 9632,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/finalfortress_easy_EN.stz",
+      "source": "945126bce87455a5484438a9696e933041fe5ae5654eb5524cbfdab1fdc17ce6",
+      "output": "10bfa6c7709d3529615957204f34688693f425522ea3a376b11dc164c4245d4d",
+      "size": 123808,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/finalfortress_easy_US.stz",
+      "source": "11b731d7d9f0f71d1d3e5f84318fe0462961c667b2d5010f7ca2115956fdee0e",
+      "output": "f54aa67b998956dd226a35eba53a09e701322ab5a0e4af67614cf52358ec7d5b",
+      "size": 123808,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/finalfortress_hard_EN.stz",
+      "source": "60578306aeabc738e3cc086a2dc6f75fbfcb994791e9de2629c7d21ae8038856",
+      "output": "4638b642c0aafbc086aa03840b47cfb75c6a08d4f6ed5a41ffd5d13818fec849",
+      "size": 120352,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/finalfortress_hard_US.stz",
+      "source": "a5d98c09aeb2fbe7c5945d60cd559e5e617504d393cedab378ba51d797e873f0",
+      "output": "e9d725b518248926982b59a9b34a32442ab36ac93ab478a4aadea0d8508128f4",
+      "size": 120352,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/finalfortress_medium_EN.stz",
+      "source": "ce1ab2cad66cfee29f5ec4121f97c9488e31fddd2f9497390aa1ff3070f4c6b0",
+      "output": "d4c604b5350748dc9716582958f4e7ce809240d9baffdd0c80cf657106970b27",
+      "size": 130208,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/finalfortress_medium_US.stz",
+      "source": "7b5ad5e3137d2a9b98ac0baa1f5cd5ae0b354b244680233285b7832fee890680",
+      "output": "0395fb9e77ff880db9730579bcbede5f0cfed8534cd50558d40a1a8745c9fde9",
+      "size": 130144,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/hotd_arena_EN.stz",
+      "source": "3f08d97e6fdcab0187d88b2c444d5dca89256374436ec5b8e43c86a588e6ba75",
+      "output": "eb3a90bdc21f7b1f556ddcd385f9d5bf086d403fa98a16e1e91a7f55b2eb6067",
+      "size": 113312,
+      "runtime": 2,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/hotd_arena_US.stz",
+      "source": "32da474f776c3085e6836d5649eb26df448ca6e82e0eaa6c9db3d590fe7c7b41",
+      "output": "da849828c95173507f94463908a09481a46c7abcb6a044daec045127ee70dfc4",
+      "size": 113312,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/houseofthedead_easy_EN.stz",
+      "source": "6518ef7c251d33532afaae54a8c31a42f1a266560872e361566f053040b4f339",
+      "output": "273f194237ed61ac3a5e32e25990b9a0b411b877559e4a1526cec1ff3f1763f3",
+      "size": 118304,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/houseofthedead_easy_US.stz",
+      "source": "a6e3a9985ca9d2ea4f78bfc4f85072a7cb7263d61c74c074045e6e3e81aa826e",
+      "output": "dbab06274dd55b7abc77272912eaafb2e63073ef333dc2bbaf37dbbb474cabd2",
+      "size": 118240,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/houseofthedead_hard_EN.stz",
+      "source": "ee5db4ada1e406524d1b5a7c7c5049aa549486a50e56bb209c7e36c3c9677108",
+      "output": "22de6616df0a04b032154b8848dff0efe2d4b99c9f22cdbae91660fe8cf7a1fc",
+      "size": 120096,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/houseofthedead_hard_US.stz",
+      "source": "f7da22db374eef8dbdf942e9d1f20495478d1358da1b2665869cecb903ab5a3a",
+      "output": "538555227ebb24b756851de7600346cfceeb82a076fa001c48db06416e06c6eb",
+      "size": 120032,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/houseofthedead_medium_EN.stz",
+      "source": "0e67bf927d0e9ea00153e63baa81f38075604c0baa29219d0255d9f9089afd98",
+      "output": "796050211f2636b5b3eae5789ce44969c7f036a54e1f445585024d502f4e03b2",
+      "size": 124064,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/houseofthedead_medium_US.stz",
+      "source": "c815b7e5df6cd07c6851e44a759d432d8a075e0dbd159f6c2ed9576ce0b209c8",
+      "output": "084c32c946e5645bb121eaec4854899cee77d49fdcc155b91068f27649eb368f",
+      "size": 124000,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/jetsetradio_easy_EN.stz",
+      "source": "71af60f7b22facbffecffa758da86967579923b3fc2f799469af6a1533f26bac",
+      "output": "af94b8bfa1a690db450dd66cb0bd142d66b4d44257f129d83faf2a96f1e903eb",
+      "size": 112928,
+      "runtime": 2,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/jetsetradio_easy_US.stz",
+      "source": "6314c5913fa3d456a30687cb8defd08c43f668f70c8fe79e8037fc32e06de9b3",
+      "output": "1f0dfb689ff2dc2c24d024d322f59d9151d3aa7de03ac63f5288cb2506397bc4",
+      "size": 112928,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/jetsetradio_hard_EN.stz",
+      "source": "9ee41a5b90c545ff710ef6ae009c205022f63f08a8c4aaaf392aa8cf10ad453f",
+      "output": "afc7f17a74ed6e22e1be2ef558c5b764ebfd9932772e9f7b7de904d9d14b5cc4",
+      "size": 115040,
+      "runtime": 2,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/jetsetradio_hard_US.stz",
+      "source": "d80dd73d38fa3abc9a057809dbfbf9eb938ea890763fd83106f127fe45d9f8ab",
+      "output": "3b613f255324658cc7dc98fa71690f0e4066b4cfc3b3be83b34d9ce770818ae2",
+      "size": 114976,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/jetsetradio_medium_EN.stz",
+      "source": "5a30731b077eb9f6b0e2b63ed4d1869c4ac0db898050bab151d4a433b966140e",
+      "output": "0f78e061d16860be4ac82c1937a6aae583cbd582cb5ad50953d2926dcf2cf6fb",
+      "size": 107488,
+      "runtime": 2,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/jetsetradio_medium_US.stz",
+      "source": "e7ac1be80c33030ae1c8060d9f7306db75564b364da4fd579524cacc92d36537",
+      "output": "b2fb7380e19b0517690498f252222edef3484cc961dfc682c933d20f87bf5d59",
+      "size": 107488,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/loading_back_EN.stz",
+      "source": "5e27781fcd5be3b16a31ca9f16a7d3a2c045b4845a4964f68f38c90f4905e12b",
+      "output": "1eba8f95dbada9ee21df5d041fa54e09cd934d8b74269700ba6c31e8f596f7a2",
+      "size": 189344,
+      "runtime": 61,
+      "changed": 61,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/loading_back_US.stz",
+      "source": "16c176308a8af3b4f46ef5312665db332a6e86e1eba6f51d72e2a6c3a5d51499",
+      "output": "2b8a9b4933648a75b1653e2302560306b2e6716f6d425430f4efa0db71d0133f",
+      "size": 187488,
+      "runtime": 61,
+      "changed": 61,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/loading_EN.stz",
+      "source": "567a0c2a8bdb3d3964e1966dd397db9f9ca108854084ed301240d3f30ca2a49a",
+      "output": "e81f3e2830116c93e383b268c3abcc5e9eb55ecd67d626f9c88ed5a78375dcb6",
+      "size": 253600,
+      "runtime": 263,
+      "changed": 246,
+      "glyphs": 60
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/loading_gp_EN.stz",
+      "source": "766139922ef0e2fff61616a8dd55b1fb0f0a7adc1124023ca3877a805e30418a",
+      "output": "b05ea64226f14e7e3e49931299248024b4ea6b0d026070100c97b927b991188d",
+      "size": 288352,
+      "runtime": 47,
+      "changed": 45,
+      "glyphs": 36
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/loading_gp_US.stz",
+      "source": "10e6695870ab6843586b5c1acbafa7e1795167175005b68182215f4cd48882de",
+      "output": "3b8d4a7e5d4792a01e20dcff68298bc432a7c5e12fa80a1af718d8b396c608f0",
+      "size": 288416,
+      "runtime": 47,
+      "changed": 47,
+      "glyphs": 36
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Loading_tips_EN.stz",
+      "source": "52781e65308ad71ae8e77a6348f5f8d73cd1a5bbdce664316518f67d9f79b342",
+      "output": "0749375936cafdc779dba61812128241877a33026a3e06ec2cf8354abbda1d90",
+      "size": 112352,
+      "runtime": 83,
+      "changed": 83,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Loading_tips_US.stz",
+      "source": "2fe8e82003e3809a25630d1131979fff102e5f08482696d9614d85b698751d50",
+      "output": "9a80a3143655e1cbea957f16db02ddbfffac63278dae5bad1a5108f65e2ea099",
+      "size": 109408,
+      "runtime": 83,
+      "changed": 83,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/loading_US.stz",
+      "source": "172decb9a785369727e7cc8a02aa58eb0c3c930ae0402b2c11d01501d6e0b21e",
+      "output": "7f8dc618bf9bc07cdb223e54e8561b01d3cf4d935ca4e1fa795df2cabffa7a9a",
+      "size": 247456,
+      "runtime": 263,
+      "changed": 263,
+      "glyphs": 60
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_avoid_EN.stz",
+      "source": "d63bdc4b12bc986b864802fa5d0db25a39a4b20cc790bb0a7e631deb951eff24",
+      "output": "e38470a3e4d42bbe18232bb924e35d627ed4127f7cd0beff7ec7975c9d87c433",
+      "size": 11168,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_avoid_US.stz",
+      "source": "f2948d991982fffebeed266d3ae5bbc4fafa9f6f17fc79cbfad0389da485c3fc",
+      "output": "ec31a7b13d339f390becfa232a6e49a01121aaf91ce41121911bec0cf344c640",
+      "size": 11168,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_battle_EN.stz",
+      "source": "735b56966f41dc145d647a92ed0ccb9afe1da5e7b4b769d0516c73e572bfd6fb",
+      "output": "d5a564c55c869172689c2753afbe5a77e94d9c5cd5612bf38ef61ac632f598a7",
+      "size": 7456,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_battle_US.stz",
+      "source": "e694064eada156b3388816b17b12374525f42f34d86c7084ded8b41aa7f48990",
+      "output": "967d1abbf6c501589d7fc66acea6a89cab3d37ae5c682e436ef3e6f7d256496f",
+      "size": 7456,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_cartarget_EN.stz",
+      "source": "ff6e56e9521cf1eb4d1e08a3ce93e4ef2b38c7b505f9da2000176fba5e379fc6",
+      "output": "cb7c03e833a973de593182e255c7a2b2c91881d9f3065b9e94458ac7cf77af60",
+      "size": 11040,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_cartarget_US.stz",
+      "source": "a8c725ff42a326b711c76aef2acb8207f9313fc20c3b51777935ae019624fbfd",
+      "output": "597b82ffd3f7a829188da4eab70691e5c15266359219acd298893a941c97dce5",
+      "size": 10976,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_chao_EN.stz",
+      "source": "05ea65ee2f13714702c62df740fa218679c12cf7707a33e2c00236fd3f66ef4d",
+      "output": "0cafb7ff75b863a102e1c88bb756e44a6463073a5799ebb4e274ec64e70af014",
+      "size": 12128,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_chao_US.stz",
+      "source": "119449f1e3de3a6302829aad89986367b0f0495f01a24c0851b21bb01f8e59bb",
+      "output": "a252be468560427634a776a4f33840132272a000063ac78b0cdd32058a29e256",
+      "size": 12128,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_collect_EN.stz",
+      "source": "e52d77947f2f08ae82502959d4d97b6b7b0e0ba730ea4adc37d333a0d951d8f0",
+      "output": "cb9fa418c58978324c0c201522874526b9e87c89b1f617235bc4b9d24acdedb6",
+      "size": 11488,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_collect_US.stz",
+      "source": "dd457a788551308d2ceaaaeb18d5a4bf46ad1caec88d6ca93267e4dbc496fc4c",
+      "output": "2b1d33f60ff44765e95e61265cc3a2f162cb4d3758ba28633d691572ee4ed5b8",
+      "size": 11488,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_drift_EN.stz",
+      "source": "31544a48e9be283d1c94f9897b5a1f96b95206baba77824ccdfec156f8baf2ae",
+      "output": "248c745c182ddaeb6d163d4ec413935d89956fb6824951c48cd25ea25ff70a4b",
+      "size": 12128,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_drift_US.stz",
+      "source": "ffe97083ebfe5b486e0814ec333434d2b688227cc0f1981d508a9b94acc2138b",
+      "output": "f438b25abe13132caf38d74f1f80fe4f108b1c267a4981efcb4292ec017d08e0",
+      "size": 12128,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_gates_EN.stz",
+      "source": "b1ff091b910a6b966c2be5a84874ebdce50fe2204bf5658313b486022ba1044f",
+      "output": "a8852a5c0e3a74e4f5b85601b1a4f609c24384b442c9f67edd5ed1429d8cf337",
+      "size": 16928,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_gates_US.stz",
+      "source": "8d4dd8e234b13152be9b7b18e34008e7a1f8498a30f5e194a55bc4720b59bcf6",
+      "output": "0d6a0d7351ace65ccb29e5fed9b06870f596710b1f84fc6afc3b09dc5763ed6a",
+      "size": 16928,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_grab_EN.stz",
+      "source": "06fce045851af7fd649a0fbde692aedaa5ad86fbd7a43f95f8ea361e2a4670fe",
+      "output": "02d9f7d4001b5c10f921c758d17bed15524656f0494985fb5e3e4b1b0e7ff625",
+      "size": 11168,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_grab_US.stz",
+      "source": "d02edbcf5652c683b1bcab0893396ac79e450412b19c598f60829a1beb9a663d",
+      "output": "02d9f7d4001b5c10f921c758d17bed15524656f0494985fb5e3e4b1b0e7ff625",
+      "size": 11168,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_hit_EN.stz",
+      "source": "eff933c0180fe3a2f92a22d6e2f4f4450e3e0cf2fe0d4e9f6b8084c015f7bd62",
+      "output": "9de02832f91555ffe2f1cb3f6bfba791bc11fa681b02faec59adf958b730f0b6",
+      "size": 16928,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_hit_US.stz",
+      "source": "264f5167d69b446518f8b299b00587d1a74247507395ddf2d04686caf699b824",
+      "output": "0c3c6fc44662b42bdeffb9bf26464a5b78ef7e1bec5b6c4fb58622eede6eae8e",
+      "size": 16928,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_kindofthehill_EN.stz",
+      "source": "4053049848d21c168f9b89b51583191274469bc0fea1e1d1835a5f2450f5d80a",
+      "output": "34e11d00813e10d5b708895dbfc194015d6f9310b920a6eceda7214263c9481d",
+      "size": 13280,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_kindofthehill_US.stz",
+      "source": "90000651cacd464dedf521c1bc8ee8818a741096d8a115ccf485fa8e68b54f9a",
+      "output": "caa6fab35db1f7d99c7642cb8c73df528c3eb911eae0b26af5be131c5d584063",
+      "size": 13280,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_knockout_EN.stz",
+      "source": "24406a2da7b74921ebca1ea4a78cbdf4ea7241c28c5916a0c3a1cd495be844aa",
+      "output": "c26954c2c79b35eee9845d33f68606c74cc0d593007ca11df82757a61f13c165",
+      "size": 10016,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_knockout_US.stz",
+      "source": "fc8b3ab45c2484ec0e6067dcc0bab52b96b3b3652cdd845d0a2e2a42257f68c0",
+      "output": "ad028f43e128f6a787093ef9e7f8705ae12b4d3054a742adb5b8a119f1d17f54",
+      "size": 10016,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_race_EN.stz",
+      "source": "67d1adf14ffcb4d059652eca72117bb422f51b868bd171cb64f1df45e646616d",
+      "output": "ae47f99a8f1b7dc5a858bda3c9c8964dc68547bf3af0a4150c591bd6d0e8dfc3",
+      "size": 9248,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_race_US.stz",
+      "source": "817acdd746cee3936f5d34ff5fdb5423f1c420d0124579ad72b5808ef34020a1",
+      "output": "836d1ed550e73d5a815ecfb2c8682b7dbcd36b00bf7b3fd08091272125daa612",
+      "size": 9248,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_timetrial_EN.stz",
+      "source": "ec50c5f25b61e516734e794d284ace218ea51e9828bd0d8ca970fbb918483e63",
+      "output": "20c2516f145e52556114be625b7a5a57ce7c26df02f95f7ea989bee6d84ecc7e",
+      "size": 11424,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/Mission_timetrial_US.stz",
+      "source": "1d91ab7cb64c29674903b708664131ffffda86a886d93b816611700bece673e6",
+      "output": "e931d1be7d6e0d059377f6258f85cd9b324ccce303a0b571355f59550e79ede0",
+      "size": 11424,
+      "runtime": 1,
+      "changed": 1,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/monkeyball_arena_EN.stz",
+      "source": "4a1780321e21f95575e7a5f0c6e7898d8a2834d86af6e7107a5f303507d1b9f2",
+      "output": "9eb81670f2784e59c5e9880cdaa74b8d719c3c0ce3eba91866206c03dc27a0d6",
+      "size": 129440,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/monkeyball_arena_US.stz",
+      "source": "fb18565b695e39cb10d4f176f0858dbab3d60895d2af9b538868e9480bbbb2bd",
+      "output": "f06618aa5e722e2287f59dfe38abc4357003b09df6b9928d43b964f24bb4a47d",
+      "size": 129376,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/samba_easy_EN.stz",
+      "source": "62a30381e3011ce534a8fd08f32f0445b06ff74818f88caa32790034e7232ee0",
+      "output": "ef92b18a069baf3f7e0dc9943eabd6d15824659bb8a7c1fd3063e153b47091c7",
+      "size": 107808,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/samba_easy_US.stz",
+      "source": "f6df07455e53c983e78382b8f2f6a3b75a9c511fdf37ad9bb082b6e0ffc86bdc",
+      "output": "0d4ade6817d7b1adcad42f4e713f67845a64fe37dd43c9fd48b53eca4ec20428",
+      "size": 107808,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/samba_hard_EN.stz",
+      "source": "6cdefb43b7d12f4823a03622b7265ff15087e5ffd0f413085edcb58994bba549",
+      "output": "8f5719c4255f0205c428a3506c3ef6194a4db7f73a1a1b72a2669d57881c5de5",
+      "size": 130464,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/samba_hard_US.stz",
+      "source": "87d11afe9c339ecf77b130ede77ed76316e52108a6706bc554d12fe28b3a4ac1",
+      "output": "7d34d92dac3a8f7967d3664ac4c09cf5ad1a33905a4b4d7b875f626a7d30f1d9",
+      "size": 130400,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/samba_medium_EN.stz",
+      "source": "6cdd291c5734b49a0ef1a02bb7500ac4914d468615998d5c62fdb7e9e82a8061",
+      "output": "f85fce0b17d385a9910db46944778df55b596f3ffb841e370b7554678ea4b1a1",
+      "size": 125792,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/samba_medium_US.stz",
+      "source": "5ddc9182c669fd8f5b437625b53ebe21f93ade2382092cd0d1af5f690b1c59b2",
+      "output": "9a6bb4e7febf25664e47125007b0bdea75a2805769ff31a904eadf43406d2704",
+      "size": 125792,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/seasidehill_arena_EN.stz",
+      "source": "3a869466352513618d3d40420c1755f44fd375009dfed7fcacddbaed6bc5f9a0",
+      "output": "9599441f7825135d3ecabcc691b9c926a4a48a42387bb980e14ffd2ed5ec6a62",
+      "size": 121696,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/seasidehill_arena_US.stz",
+      "source": "387410d728fc593f848b2628bc1d27ad5b74a070e90b6d244ea1f422e62e4072",
+      "output": "827adb8bc03b4a2f2d238d89366318a94a81ac23c3a1fea95fa631ed7d2a1d58",
+      "size": 121696,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/seasidehill_easy_EN.stz",
+      "source": "3a62783e1cee8048d91aab8183821dd77bc93cd28fd59e25498a668b1854fbab",
+      "output": "11498f9b0ac8409bb5c1d726e1420fb59b8706cea4ae0d74af4872cbd72ed0c0",
+      "size": 121632,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/seasidehill_easy_US.stz",
+      "source": "73be1a5d016cf39ca7cee8c34c3b2f2dc0aa85ec36f83cd3a38364b6314e7703",
+      "output": "f75e24a0a966e6c7a4d2c34d01243e67f90f10d4771ec4d00d47aefc24774f37",
+      "size": 121568,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/seasidehill_hard_EN.stz",
+      "source": "dc05c9ac0907a7382de8dba070c75ef4d64fb653ebd237c71251f3c262ff5544",
+      "output": "649919bada889d4fa58d601c777f27b0d6a3060f4f29f4b58ba7237e1c6e4744",
+      "size": 108768,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/seasidehill_hard_US.stz",
+      "source": "df98300ad7a64b9f6e1211efa8de63242a544ee1f4cfa1cbd6e4515f625a1758",
+      "output": "5855207c5c474b47a7dfc0f276a08359a6302812b1decd79120593cb9d74cc04",
+      "size": 108704,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/seasidehill_medium_EN.stz",
+      "source": "b120c3854737acc4dac17f973f02b2d75b6873a3e9ddb9a8d119e73523800850",
+      "output": "3bb4de5ca45967e31cf6e0dc52f2b2f79eb41687449584cb416c6fb3e9f2b81d",
+      "size": 132192,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/seasidehill_medium_US.stz",
+      "source": "19775daed603bc521dd82dee42d37e749548f366610fb7c9433b0a90a2bf0313",
+      "output": "7967bce1d5b5b212b898c86ad59dd4fed7ee4b59f660adce19a4854103523607",
+      "size": 132128,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/smb_easy_EN.stz",
+      "source": "595864a7094e6d8c13c118a21de7c3d82fc425c64ea803e1a4b993107eea34c4",
+      "output": "9797d1601f77ced801de2b436df27f83a4f0b5d57ad0aae92635a776b700db03",
+      "size": 144928,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/smb_easy_US.stz",
+      "source": "206512a0c5f8b8487b4e92e1424e92bbeb1ef4da48e70bdb3d594bde83caf366",
+      "output": "aee6e3451ad176f5483cfb9e33b55eb7279305f922afedc02c1bd668f4b60e0f",
+      "size": 144928,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/smb_hard_EN.stz",
+      "source": "a9b3528a8917caebb125d54ae9330fabf6ea6c304bea49f3467d639bbf36b8d1",
+      "output": "359496ac8b84e947d6ea59087003280b5ea34b38776754dd18041db93a6609c2",
+      "size": 135136,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/smb_hard_US.stz",
+      "source": "0a46a365a1d5addb3942141e1a343a77ab7640506b895e7cbbc91814db453f21",
+      "output": "597161ba5097f63a3bd182c033bb90ece28fe2e761ba0914afff979c284bfd92",
+      "size": 135136,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/smb_medium_EN.stz",
+      "source": "78cb1068deee9656f5dc104a84f6d5ce820e06ada65fa87ab673330d5574f278",
+      "output": "3af62d48fe0a9361480ebf4992ef6ea6beacd03195c9576f39382743c25e63cb",
+      "size": 128864,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Loading/smb_medium_US.stz",
+      "source": "56818fdccddc3d613418f4535a7981eba325ff3a451f48aff41231df39a289ae",
+      "output": "b76db8ac846e804cdd7630cb196671d89061f495e6e639ae8ebfec938a4d55f6",
+      "size": 128864,
+      "runtime": 2,
+      "changed": 2,
+      "glyphs": 0
+    },
+    {
+      "path": "Resource/SumoToolResources/Navigator_info_EN.stz",
+      "source": "2daf4c58d693a4a66f17f31928ff27a6293cfbb861c7c157e44cadc0b457785d",
+      "output": "53c36e9cc30593778550d723e3829fd1c3fd5029fde1559d8456c045239a3be4",
+      "size": 197600,
+      "runtime": 136,
+      "changed": 109,
+      "glyphs": 165
+    },
+    {
+      "path": "Resource/SumoToolResources/Navigator_info_US.stz",
+      "source": "8218449ac5053a2b4101396fc153e5943d2815114278bfe0061f3d214ffcd975",
+      "output": "594344534d468a0dbf2502881a1c54afdec610109fef532f334650c65334ae1a",
+      "size": 192800,
+      "runtime": 136,
+      "changed": 136,
+      "glyphs": 275
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_aiai_EN.stz",
+      "source": "b854af1170bed5ac680116de9f3dc871488ad0edc08edadcb573ad6958343ec1",
+      "output": "c782eba3a4566088b665f2356a2d6b61c75a2d16e90687b974496983ac8e4ab8",
+      "size": 55520,
+      "runtime": 16,
+      "changed": 14,
+      "glyphs": 75
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_aiai_US.stz",
+      "source": "907a60bfe69ffccdcc96843178bf008f3cbdb8ffaa2be604f8cb7f4d12394eab",
+      "output": "7e40c2c3c4b091d270827a6104fcc98b36bb97e0c3773bb027ba7378f47ee9ae",
+      "size": 52512,
+      "runtime": 16,
+      "changed": 16,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_alexkidd_EN.stz",
+      "source": "cf288787e5c1d0cb22e786f20f2bb99db769adc8ac48e0ca332e504a63124eb7",
+      "output": "0a75bd0e57af48cf606a90f22f02a8fc72d05d60be6524ddd2ba035488b60672",
+      "size": 59040,
+      "runtime": 16,
+      "changed": 12,
+      "glyphs": 72
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_alexkidd_US.stz",
+      "source": "254176ced7c492bb31cbf7da2c45770e89b3e36610849c3187e080b2cf902b76",
+      "output": "5d7d345dc469771daaba816a1f2c61d329c1724769f7fe6ebbec34ebb8df30a7",
+      "size": 55392,
+      "runtime": 16,
+      "changed": 16,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_amigo_EN.stz",
+      "source": "b79c5564b7b2faa5c3de203c2eef02c0c622fed31e12ce8b3b9be8850e43cf47",
+      "output": "4d6f1118aa03a0818a4faa1685698d6795b3ea398595bdb15f1e8526ec49a21b",
+      "size": 59808,
+      "runtime": 16,
+      "changed": 12,
+      "glyphs": 81
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_amigo_US.stz",
+      "source": "d2917702524727c53d9a7f2e1292516619c85c0b7fbba73b03709f3db6334cb3",
+      "output": "dfc8ee58b423d70340768be8b6de72b79b845f34719179e69e74cbd68b077631",
+      "size": 57632,
+      "runtime": 16,
+      "changed": 16,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_amy_EN.stz",
+      "source": "b32beedc7a2ed740840348fc4a4ccd7b60685371b8766c46f34a062368a48766",
+      "output": "3b3f6299df3bfb580ab015565579438f8e81685e3941fad4d1e9eaa9315a9621",
+      "size": 57440,
+      "runtime": 16,
+      "changed": 14,
+      "glyphs": 87
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_amy_US.stz",
+      "source": "b3df35c0075388e78430e1b15bdc670dd3449591d86bef3142779c6a4a911108",
+      "output": "005100eec82d52a4b5d9932b86dd870f98689a853bbc5de1bffafeb76455098e",
+      "size": 54624,
+      "runtime": 16,
+      "changed": 16,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_avatar_EN.stz",
+      "source": "40560dcf0c971ab4767fdbc7e74ab955162654acd5fcbb699c32f7f5d7f01846",
+      "output": "be0945da47b59c25e58493f508d6716640703dccab8fe3227777dac837109604",
+      "size": 53152,
+      "runtime": 14,
+      "changed": 10,
+      "glyphs": 78
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_avatar_US.stz",
+      "source": "025fc74ef5dad83ed87e5de5a5da081681bb3379b2ff1edbe96f3fe11dbcdf73",
+      "output": "ef78e88f468a6f19ebdbfecf9899ca67250cada547aea2b6461f716bb9577705",
+      "size": 48928,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_banjokazooie_EN.stz",
+      "source": "34977d6670fd0ef7c9c808a8a8febea6e531b7ba532c740c4a1c2ac960437e2c",
+      "output": "611e1420274c4161c2aaf9dd446e052bc33b0f5e0ee5f107886752c99233e451",
+      "size": 58528,
+      "runtime": 16,
+      "changed": 13,
+      "glyphs": 69
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_banjokazooie_US.stz",
+      "source": "e227c3955118cdd363b594e0ee8b570ee062061b6f4cd6fbb7368bb9fc9024f7",
+      "output": "fd22dd6f38c1131199364558880bbd74cf902c9453627bc29370139acb0b267b",
+      "size": 55328,
+      "runtime": 16,
+      "changed": 16,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_bdjoe_EN.stz",
+      "source": "4c32f24e9078b10bed9baa73f3c4f8b4007dc9349663dedc514612437424ab93",
+      "output": "430dcd35b52729d9fbcd55ef4786cd569322d52152ad8d2dd4f2d62b3d7fa81f",
+      "size": 58208,
+      "runtime": 16,
+      "changed": 13,
+      "glyphs": 66
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_bdjoe_US.stz",
+      "source": "3f187f78de12e2157ba42ec2ef7d298419f66912910eccccb6110ccf0e831a21",
+      "output": "28c1e7a4f1e22ab856e23f9ae735c547926d7cc382dce9fb05478c57dcb67dad",
+      "size": 54496,
+      "runtime": 16,
+      "changed": 16,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_beat_EN.stz",
+      "source": "84d30a108718a9ddaa5420d7dc713dde2800efd11338f9390a8253a3500f40cb",
+      "output": "eb54606ab826fd1f7c19a3e2d059e044bee9bee2e7a9392ca4cc25baf163445c",
+      "size": 55840,
+      "runtime": 14,
+      "changed": 11,
+      "glyphs": 72
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_beat_US.stz",
+      "source": "49ed674c85b3851cfa862379783f5b2489836106fd3afdcd6a3e6a1e7872d394",
+      "output": "c6ba589a72296e937f4a58c3462421604925f50e7cd0f6ae4bad35443881ecc4",
+      "size": 51808,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_bigthecat_EN.stz",
+      "source": "7f1cf6329eeadb569c28368f4cf7221ae8ebf84c85c0bb8f7a447a0992c3513f",
+      "output": "71033c035fb6f5dcd57fa3367fc72a81177fa9f48da938966b52ca6753f24354",
+      "size": 57760,
+      "runtime": 14,
+      "changed": 11,
+      "glyphs": 75
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_bigthecat_US.stz",
+      "source": "bcb25876050a8821499b58a0f08eca4defb4f32da77a2714d2052f3c934d6cc6",
+      "output": "2afed745b6e5ae8db65b860f9b0bf8e9a591c731c7a6895973ace9105d2be731",
+      "size": 55712,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_billyhatcher_EN.stz",
+      "source": "83340ae181eb1d89a17b4fd273298b6c406efd84f10ab03b4ff99886b2c0742a",
+      "output": "4ff6145e7a6b606ed9e7a74753892c5e99076c3114944bc54c7e984c75e44001",
+      "size": 58656,
+      "runtime": 14,
+      "changed": 12,
+      "glyphs": 75
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_billyhatcher_US.stz",
+      "source": "a975f7757c8f6fffbe7c5fca07329061d3d5c0a8902101dfb6f6a693d8fa0b4d",
+      "output": "799af29523763d780a9693884b9a7bb8abfc3a953016fcf4573717f1aea45620",
+      "size": 55136,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_bonanzabros_EN.stz",
+      "source": "ffb4997ba4a2fd3775071521a66cd8296366ad8e0812bfa825493a629a7d681d",
+      "output": "7d74630a8cea102cac932fef73b98d686495dfc2ac058772f32996b623fa1d27",
+      "size": 52896,
+      "runtime": 14,
+      "changed": 12,
+      "glyphs": 81
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_bonanzabros_US.stz",
+      "source": "80fdf0dad3a165556df963cf0a66501c5149418546310d79ae91fa4952f43b14",
+      "output": "6d063196c8a0cca6be05d7cdb8103c9191fcb63df00c8839121fae5a4a4ceab4",
+      "size": 49504,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_chuchu_EN.stz",
+      "source": "324d7890f0a991d6b47aee08337c75de2ed2a29724215dd5e975e9b2ac0d1035",
+      "output": "3114d48d9796a41ecfbaf314111f63d203c166aa1fd8d374b57387b727681069",
+      "size": 56416,
+      "runtime": 14,
+      "changed": 11,
+      "glyphs": 78
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_chuchu_US.stz",
+      "source": "353f5edc7c5bfccbfc491ec2fcbc77a06fff85cd9d7c89862e3c734c5cd20c7c",
+      "output": "ffdee6e4caec2dfef5997056082d34844702a810827678755e52434670f78bd2",
+      "size": 53344,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_eggman_EN.stz",
+      "source": "a3403d9070d0feadc9f62ef7e67ba17c5e2e0fd456dee64e21505658bb104b10",
+      "output": "1741eed3b63041985de14b047810b7c2c57f9491caa2d33f526f0340f3917260",
+      "size": 56480,
+      "runtime": 15,
+      "changed": 12,
+      "glyphs": 69
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_eggman_US.stz",
+      "source": "3126df1077154a6c0a0be2c993d6cf4291af83c787221be43a2cba82ef661af0",
+      "output": "82aa529a435fc8af7ea892471fb3731e9145730bc8f015d51fe67b24fafe469b",
+      "size": 53664,
+      "runtime": 15,
+      "changed": 15,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_hotd_EN.stz",
+      "source": "eb0b85dd67d4396e08259cd0d330d55d6dfeca8c3c63487a6532406f58f040b2",
+      "output": "530822a5c6d7047345da2fb23d3482956d1c463f34a3429701e316857c0b0982",
+      "size": 58912,
+      "runtime": 14,
+      "changed": 11,
+      "glyphs": 69
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_hotd_US.stz",
+      "source": "6540a8a80db1bb41b1112c81f3227340350db504bc606efd1af9cd501d3e52cb",
+      "output": "30ae9fd2c279d1281509803c45627967913af85abdfa6024058991b259ebf319",
+      "size": 55264,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_jackybryant_EN.stz",
+      "source": "23607d6c532e741fe125d581a8576910c438df0d4e250d875662dec0aa52317b",
+      "output": "f2844c6c31e068231f49b00bd9038d32193d530bc9f54b9e6f44cfb03da6a614",
+      "size": 57696,
+      "runtime": 14,
+      "changed": 12,
+      "glyphs": 72
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_jackybryant_US.stz",
+      "source": "17cdb34f58dfccf124d6f2a8fe1105022cfa3d9d5623531674e34baf8a69154b",
+      "output": "394a5e05b750792c95df04123672a225dc7a665f4a4d408ba3f3fcefed2de582",
+      "size": 53984,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_knuckles_EN.stz",
+      "source": "ef5d3263f36f8f93c5e244eeaacbba43e7a05aabd5467226bc0efe2a013bb76b",
+      "output": "99907d7668f04ac29ebee19cc07e12421b77c5f992c919b292a96242925fb698",
+      "size": 58720,
+      "runtime": 14,
+      "changed": 12,
+      "glyphs": 78
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_knuckles_US.stz",
+      "source": "c74023c17111cdf9dadb66cae223cd2d7b70e876ca2bab7d130ae311a945d1b9",
+      "output": "250f2154149580828096b25806f895569a8d74494fafa651c1d34437658e54ba",
+      "size": 54880,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_mii_EN.stz",
+      "source": "917bc253fd28bbcc429359fb0eb4da5e11e1aee6010fa5bd02a7d40bdcb723e4",
+      "output": "10fda33480717d7a407b56169e29e754777188f175e9f0700f30745a5d53e6de",
+      "size": 51616,
+      "runtime": 16,
+      "changed": 12,
+      "glyphs": 87
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_mii_US.stz",
+      "source": "c7c39a1d3f99520fe50c1d65b65553d522df11e5109a125d9745d4559a7e856b",
+      "output": "b0d5a866140a6d72fadcb9d46adaa451d3be6ecc159a37e2b6d750b969d2a6ad",
+      "size": 48800,
+      "runtime": 16,
+      "changed": 16,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_opaopa_EN.stz",
+      "source": "c522eba612db00cbb8c527d7b1e765bbd99bc7a897136334a704c4036707c184",
+      "output": "d91214bcba7e7351f033ee173852090864db18b8b5303dc99d01adf600e23f9e",
+      "size": 52768,
+      "runtime": 14,
+      "changed": 11,
+      "glyphs": 81
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_opaopa_US.stz",
+      "source": "e1f6b2a3f044d1ab092947366c1a261da7f522631acc1ce13588bde7dc508151",
+      "output": "f741286b7c8d1a9eed81536ec78195f41c64343a08e31fa6841774b9a711f944",
+      "size": 49760,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_ryo_EN.stz",
+      "source": "a9a3e3eda8e3596220855d640a93fc47e2d42dbf4c42a2804f74f6a93ea8a2fa",
+      "output": "24299a6675f940e6c1157c4aadb7c6365a98cd172e812b437874bc6479ec8a10",
+      "size": 53024,
+      "runtime": 14,
+      "changed": 10,
+      "glyphs": 69
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_ryo_forklift_EN.stz",
+      "source": "e6f00f9c4645ae2166b8d3335c79d5aad33189bafbfe44aa0195f4950cd3bbe4",
+      "output": "784b771868a13b4caf9673052aac1bca68bb67f9294c215d71604559039ff67d",
+      "size": 55200,
+      "runtime": 14,
+      "changed": 11,
+      "glyphs": 66
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_ryo_forklift_US.stz",
+      "source": "7913999271237d5f3a10734a6396d14964d561a3f1faeb556adf39608f5cdcbd",
+      "output": "67b8441b800b477871d4cd3d668bd2394a847be5b19adc9a315819c7249021a8",
+      "size": 53088,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_ryo_US.stz",
+      "source": "05330a0946d355fdb8b71988a0934fbeaac5434c9dbb706a31789707ea7e9459",
+      "output": "225c4e01ada6d4c78b52c85b3499c57e8a5d575c15666586da3f2c572e0e56ee",
+      "size": 50912,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_shadow_EN.stz",
+      "source": "ec37b586bdd6a957d6face633ff715c3929788c4e15bf7c8125d52bd17049d17",
+      "output": "6637212df8de3fc96215fa9d2b6156fadec1a59e625618c55bc1e000c6f4d935",
+      "size": 57312,
+      "runtime": 14,
+      "changed": 12,
+      "glyphs": 87
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_shadow_US.stz",
+      "source": "94e8ccd3d3d5d1e257e7af176f8001a7f833de261d4c2dc103a7c3a8e1d80a67",
+      "output": "f1a8dcc3031c2279cc8c9a3bb50fde1c3f412119d1933cf8f895e5b2050b327d",
+      "size": 53728,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_sonic_EN.stz",
+      "source": "7738c58abce3b33d16a657707a0384f7defc03ee7a660899d9a03e888ea145dd",
+      "output": "36f026055c878cd0b0382029eb6f61471f612072e6c9336bce35b1d51a06d2cd",
+      "size": 57632,
+      "runtime": 18,
+      "changed": 12,
+      "glyphs": 87
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_sonic_US.stz",
+      "source": "cb691cf1919365c5fbcd2432e72ebe5ad02dfd49f00f3023f88adbc9a3cfd074",
+      "output": "29b9356c04fbb3e67c19882ff321b4b738cc96f74d2c5dea4bae537127a65788",
+      "size": 53344,
+      "runtime": 18,
+      "changed": 18,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_tails_EN.stz",
+      "source": "87001c3d8eba8dd59517e868baea6e5ac5ef0b28bee4abf6a68b41eed717a449",
+      "output": "630456df2903f870f3945b655afd8bf5061f8f6f36db01c0fc3683eb38b95104",
+      "size": 59808,
+      "runtime": 14,
+      "changed": 11,
+      "glyphs": 75
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_tails_US.stz",
+      "source": "c2bf7949c73dd2bf2914997d0bcbdeebe3735da63e92f0be9439856332922e3b",
+      "output": "761e1f147217ec5e78481b42acf94fdfa5cdfd8fdb933065518f593a83d2666c",
+      "size": 56352,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_ulala_EN.stz",
+      "source": "7f8e677536a099ec7ac33953fac910baca203f541a1bdc6a9dc345566f6cf6c8",
+      "output": "80ac1fa10aa3fdc1e26c27d1fe014be4bac62b9597c162e4e03f7e187d86d60e",
+      "size": 55200,
+      "runtime": 14,
+      "changed": 12,
+      "glyphs": 81
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Characterbio_ulala_US.stz",
+      "source": "736feaa5576a7275548e044ec1f1923f035e13513ea9e731bf348573b1c7d0aa",
+      "output": "c395fbf8aeac54fae50dfb1b69f5df70635b6b46d29ba4914485370a86e61308",
+      "size": 51424,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_billyhatcher_easy_EN.stz",
+      "source": "b1ece280f9282bf45baa469890e37a9d65d3b9076a51f39b7055965b307e0b79",
+      "output": "f53e4d5450f65f8ee7d9ca80e8bb28d4efb600555baab5e87b1cf42bb48321ef",
+      "size": 53152,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 81
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_billyhatcher_easy_US.stz",
+      "source": "5dad1ab1a9675a2f9d30146f5b47a44b395df49bc9950c3489350b891a175bd3",
+      "output": "703e5415194c14299bcd14589c151c4c2436b0039cfe8194fc35bf2a9b17f160",
+      "size": 52512,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 180
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_billyhatcher_hard_EN.stz",
+      "source": "e34bc7b108b739544ac41dbb3c4f41fda751a5e5b2d527d6d1e9be325373e62c",
+      "output": "ce6c953ea9542bf3b216256d86fac6054a8087991c9f299b737aa4c2fe245187",
+      "size": 57504,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 84
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_billyhatcher_hard_US.stz",
+      "source": "1165a7510d5a45ef1d482f7600cc384767f9fb5bce28c26fb553a0f781718f40",
+      "output": "d5c9f24efef7dd05bc3b57bc53d8bf826a7976167bba1d184e2fcf63eef46165",
+      "size": 56480,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_billyhatcher_medium_EN.stz",
+      "source": "67443413b5462fd76e2c134226f42716c831cf4c45ed48319f362481e2f18104",
+      "output": "daadb814ded410fa14b11fc62bd42bdeac83ece39a89ae46de3a2e3b0170bdd0",
+      "size": 52896,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 84
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_billyhatcher_medium_US.stz",
+      "source": "e0d02d032146f2a6b68b05a221341549a62cd8132fb81cdd0be70b4806879b61",
+      "output": "3a060b33b24dbc6ef39923a0619706d5b9f33cab67a628c4b903a36b5bad7509",
+      "size": 52000,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_casinopark_easy_EN.stz",
+      "source": "a12777a0e6752f111b2814b3abd5c90405d1067b2013c6e6e0272a754e908654",
+      "output": "e94664cf79f6cc9001672624e959525cdf4d67c5b98b279e0579a3561d57c15f",
+      "size": 53408,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 87
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_casinopark_easy_US.stz",
+      "source": "52984b5bf598c09ec65a2c1c9a4bb880420b375e83c0d9c7d5ccb991efad74fb",
+      "output": "0bfbdcd87684a968c193eac9719bb1b8d018995ee8d2069d065c11f2e3813434",
+      "size": 52512,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_casinopark_hard_EN.stz",
+      "source": "868e2ca7d1483f7e22cbaeade4edb153c72eb1e7241acfc44838a5ef152e2800",
+      "output": "1a075a945a8211fc882feefcc99cf15cd25c6f7950f03dd0867a92b22cfbf19c",
+      "size": 53536,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 90
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_casinopark_hard_US.stz",
+      "source": "4f3078ceb432a0af83189f277e2ea0ad10141281498e90c2a69c84c28bb109be",
+      "output": "3e958d8a776eb92b9fd6305c71769693940226b58b8b5bf3e2ca59bea28a9166",
+      "size": 52064,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_casinopark_medium_EN.stz",
+      "source": "34be5c66cdec0283db8919d653b6e1c048012ed2813b02f25730294ae43cbcf5",
+      "output": "47e8a31b8f7100b65e19f2a529777ac7506477270830d8613c357b6218c1630f",
+      "size": 58400,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 87
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_casinopark_medium_US.stz",
+      "source": "53c945cee60bcfca031f6279f2520782ed5d92aff29e9b3572a605ca94f8322b",
+      "output": "af8772b84cf3e5172413beee79bc4b47d0a8c30c602078b9ce687b761036b0ec",
+      "size": 57312,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_finalfortress_easy_EN.stz",
+      "source": "b04e934062315b2925bff3b6b091d13e2e80d5dfb359c0feb61054078c9dfc0e",
+      "output": "d0723124597fa8bfb779fb5c1b57d3ff4c2ba824ca1cf00827a8451b70df41f6",
+      "size": 55392,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 90
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_finalfortress_easy_US.stz",
+      "source": "7e0a71d86f99e13d7ea0db1992983d8f5264d5b8487777d02c1005dc2e29cfb5",
+      "output": "4aea6d722830be03cb7341d85e1858b5cfcac5acf20be0a94ab18afe09a9fa68",
+      "size": 54560,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_finalfortress_hard_EN.stz",
+      "source": "ffc66f64287353f5714f8d36da5db47afd612e83ed7a2ef1f892948e4168cd36",
+      "output": "61897f354379d1239493735c33df16bb6e5687d96153fd2e3859af743dfe8365",
+      "size": 54688,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 84
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_finalfortress_hard_US.stz",
+      "source": "b5ec7761c4e39c7b4c9a04c42eaf59cfea1046786623b8e8f3938adcd898636a",
+      "output": "19078a55f84c70aa69f6c0e78ab4ab5222aef40b6a78c24ca70050ab23bce025",
+      "size": 53920,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_finalfortress_medium_EN.stz",
+      "source": "a7cabeaddddef66347d97d8227044794ea422700cfa7db051fe729a804f35fbe",
+      "output": "0b2f41d5ad7275d72f06855f6b4987f0536d90e2b8bf759f817c3a7def180da0",
+      "size": 53280,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 87
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_finalfortress_medium_US.stz",
+      "source": "07583dd715898e4ba16853bcb95a203243efff37c7476a8f8ab7fa2149395888",
+      "output": "13293bb410e9cd38619c20dd803be7799cd176799035f21ff4d023ff56f2aac8",
+      "size": 52256,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_hotd_easy_EN.stz",
+      "source": "de315c6c10bcb612c12bf3cc699d6bf75c2801c331b4397352cd28ab874fc7ec",
+      "output": "80dc0a0a4eb4687aeddb1a8063a5c2710f654e3e47738f2951e1db353d6cda7a",
+      "size": 54560,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 78
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_hotd_easy_US.stz",
+      "source": "f21cf19abd8c895320a0fca24a4c0336c471c2731cd53fad007932a747b95265",
+      "output": "ace687e20f60eb595347197f243be43c14a22646259526428a0c8017ad0256d7",
+      "size": 53280,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_hotd_hard_EN.stz",
+      "source": "03c6008c294e3e56f00f77bcafed41d7642cc6e62b9e0788580d3da7443255ea",
+      "output": "6a4e2c3ce0736810656e9ff22050af13abafa0916c2d3908dd555f879e5bbb7c",
+      "size": 52896,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 87
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_hotd_hard_US.stz",
+      "source": "696034a0f48d438e2e8dcd09785aa28cde9ae138ecf45803a24515cd05015fb0",
+      "output": "9a0cf53b85a9783fe75a2aae92fd04fc092b1f134574a76c606a11c3ddce5f50",
+      "size": 51616,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_hotd_medium_EN.stz",
+      "source": "abb652d938a4e940cb19b98feeea8cd1a61c4e58f8f00fd023453cd24b4feb57",
+      "output": "3d5914aa3d413cdce04aa630e8ad9da2abe5574d7a0b1b41cbf1a6ef545d35db",
+      "size": 54752,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 81
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_hotd_medium_US.stz",
+      "source": "c7efb8b11237a2faf043e9b1ad069ceaf38b7a934f2c2497447ada80313acfee",
+      "output": "0bc9ce65dbd3b5aa2bf6db173a28c6c25c2a46c40c2f5e311a2022a824e7adaa",
+      "size": 53664,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_jsr_easy_EN.stz",
+      "source": "07972298bb71f800c7707637129369fc26a45c1ad52ef97a53eba91af44846b9",
+      "output": "50d31a3c7e22c21591286ee86b984089c920e4ed2802bc9ac3fad032f415f01a",
+      "size": 53984,
+      "runtime": 8,
+      "changed": 5,
+      "glyphs": 75
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_jsr_easy_US.stz",
+      "source": "e7700a779245078a5ca125b812f08bb04aa2cba02967f1eaa522bd80a5a674eb",
+      "output": "06d85a101d5d3a63494cdc49e4921fe94d76fde0804ed9bf5d7c91759e42f418",
+      "size": 53152,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_jsr_hard_EN.stz",
+      "source": "c4ecc0f7ed3ba7ccb68a8b1e7c8c5f22743a4eb1910ae42068e14416c75e3431",
+      "output": "57613b7babaaab4e3598a036eadf211f36fc899f4d4e2fcf075ce709315f4ef9",
+      "size": 53856,
+      "runtime": 8,
+      "changed": 5,
+      "glyphs": 72
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_jsr_hard_US.stz",
+      "source": "9a1a6950aff6a88a2db9617770a07de6297660b08b8720513c3a67a777c9a8c7",
+      "output": "411aa59e21f33c46cd8c1b94c5842583362ae90358ff7fa7392841624a1f0476",
+      "size": 53408,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_jsr_medium_EN.stz",
+      "source": "f0d0348f6a2b91e9831a8e0a8a8aab341bd35081c13e06dfe761b052c038465c",
+      "output": "9ebd560aed5a8bc279d7c43dd1fbd183c5db495d28654c08503ebbaa420263c4",
+      "size": 55968,
+      "runtime": 8,
+      "changed": 5,
+      "glyphs": 78
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_jsr_medium_US.stz",
+      "source": "3178e22120999aa3790fdbd88b1268ce8e5980f965f58951eb5037e8c69b0feb",
+      "output": "c930043d29c99bfd50357a1434def22d64180c7161b8222863294fad5374d208",
+      "size": 54752,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_monkeyball_easy_EN.stz",
+      "source": "7c17d05724feccc4f7a254930e236c5b48746121e0fedaefe5f187f7bb0602a9",
+      "output": "0718dbba4e174b5c85dc1ea7201c05be89c17fbb71f84f57c65cd77dff509f34",
+      "size": 54048,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 78
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_monkeyball_easy_US.stz",
+      "source": "bba86e8c5edfc0cce88868a8ffde81ebf7b3b35dd014f644e6363fd5a97f4e08",
+      "output": "84bcd75b97995635ffdb9a5c1a4ac77bf24a8b4657e79b6d4d4b92614af8fa53",
+      "size": 52640,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_monkeyball_hard_EN.stz",
+      "source": "5fd71776ef4f442fc69da4cc4464ac3410fc2e5934ca08d24a24e44603ec7e07",
+      "output": "ca619ba52c9d4ab16f3c92c28bf38c41534b982734d53d7f413edf6875a9829b",
+      "size": 51808,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 84
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_monkeyball_hard_US.stz",
+      "source": "224596e5b2e203746087ffdf57d53c6407b6751a6a332a9864b96c13d0f66e07",
+      "output": "a8f7e22838451416691270bfe23b0518997b5cf3299dd13297d3b2c5eccbace4",
+      "size": 50208,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_monkeyball_medium_EN.stz",
+      "source": "d626747d07dc48125c32b7cc3953ddfc110ab471515d50b52f893af794aa155f",
+      "output": "963abd39852fc9bde50de7c67ab2c66e3e05e7ce9ae55310ac955fe0a5658ee6",
+      "size": 53600,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 78
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_monkeyball_medium_US.stz",
+      "source": "cb13bf28143466665d89d6ba9ac609af252f412a151a716926e95ece88b87a6e",
+      "output": "0be638c8cc71eded8448e1ef521c681953723189140daa9d244f09be5b75f527",
+      "size": 52256,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_samba_easy_EN.stz",
+      "source": "ad0a0ca7490cf2350878bd657fe69d931673a3f63e19aaec2adc9fb058dc5b1a",
+      "output": "628917c02a995e6aaac603bbb61ba9a15e61266072e39c3c955aeec5d76ba879",
+      "size": 53728,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 84
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_samba_easy_US.stz",
+      "source": "b29ff4e45a743de8af216face88fde3ca720b09dd5de46e607d1e1365f279806",
+      "output": "c68f0de186089c321b75ed2e3a4fd004354f4d0ca3e2f64b0bceb9095d2ce066",
+      "size": 52384,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_samba_hard_EN.stz",
+      "source": "40d06a023ed31c7e4ba13e4e5b13748a54fac120528a8b8dfc3fa51cf5657122",
+      "output": "3f9026ed408ba975f46f26f4906ebef37b1e43c2d3d0397cfc1218047b9f5243",
+      "size": 53152,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 84
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_samba_hard_US.stz",
+      "source": "fd33aad54b6ad7cdb40590b0b2c0b749a2286a0111743dc6ff9439f95241912b",
+      "output": "bdae65ad5472ed2cf35718e9cdac613e704c6e9b7eaaa56aed96bdc41136d40a",
+      "size": 51808,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_samba_medium_EN.stz",
+      "source": "0e8705556a8d654727c04b71a4d3f470a8e20cfcb0b6ad0a30de2fdcd10059bc",
+      "output": "06a9e18b3c6db9a7b954fbbfe895b19b6f2dcb33eb56f86cacd8acde2e9b41d0",
+      "size": 54176,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 81
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_samba_medium_US.stz",
+      "source": "9b11ea78704c7d7d564959577fdbb3ee08ea4019e936c7b3c57f196e1ba0c2cd",
+      "output": "dfe17fa8d49fe2f652788eedbf31a4362d968d9bace8aba7ae1e0e6ac41bf673",
+      "size": 53152,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_seasidehill_easy_EN.stz",
+      "source": "303db4590fec972379b562825e5e2ba0c600e2fcb7c672bfcf64b11f1fd23aea",
+      "output": "8e331bf5ab11e05456d0eb3c48ffb2f3f071465064c5b6ea1fc76e2e51919d1f",
+      "size": 52448,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 84
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_seasidehill_easy_US.stz",
+      "source": "4acf5103bfac0be9ee57b2720d96c480a69fcb758cf537333670f0148a4cd440",
+      "output": "89dba3f691eb0e9bc4755d141c3e9c2e6d45ee0325594ee3a9f9870eae614f34",
+      "size": 51808,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_seasidehill_hard_EN.stz",
+      "source": "5042b3e78a008f707161e6a93c62e48283b83def1f52ff72a5abe62f141c9d0a",
+      "output": "6269169048aca5c846b8ffb9d19df9ef09424f17c1d305580ade5084958bf891",
+      "size": 54560,
+      "runtime": 9,
+      "changed": 7,
+      "glyphs": 81
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_seasidehill_hard_US.stz",
+      "source": "8b69e7e34a699e223f2b4893b171d5abc6953e5b4d8dfd9e988e26cf913928fd",
+      "output": "c04444d1f2ff562c9e17fa7f8d009a91d9c88b893947419ab7a94a0ae1f13dc8",
+      "size": 53216,
+      "runtime": 9,
+      "changed": 9,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_seasidehill_medium_EN.stz",
+      "source": "cb3750d006785cdc0e3d3799cc83aa82e1ec2b1ff6cac379ab50f957ffe45d59",
+      "output": "609cd9e36ac05bd030c0bab815089d65327b013c7ed97eb5bcf23666ba73a330",
+      "size": 54560,
+      "runtime": 8,
+      "changed": 6,
+      "glyphs": 84
+    },
+    {
+      "path": "Resource/SumoToolResources/Shopping/Trackbio_seasidehill_medium_US.stz",
+      "source": "32865ba0d34238b2435f2f3f0e12e7a859b250f94633b4d53d2a39e7b058e07a",
+      "output": "a805d47c47ead3bdc987cc252299a0023975b73a39ef36d2c101915b53ac69d1",
+      "size": 53664,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 195
+    },
+    {
+      "path": "Resource/SumoToolResources/Splash_screens_EN.stz",
+      "source": "ad16d00126bae190d49aa0a05de77b7ebfe8cb0ac2310f550df94f53acd9f531",
+      "output": "096229d232e534ef82809cdfce25fd0c9628d2392e85aa3a763066c048abb455",
+      "size": 32480,
+      "runtime": 6,
+      "changed": 6,
+      "glyphs": 6
+    },
+    {
+      "path": "Resource/SumoToolResources/Splash_screens_US.stz",
+      "source": "a7392cb82c3d36ea51519763b28dc29cb62f5e1169ed90bff95557fcc39ed688",
+      "output": "be8e838f8516f5f66b0765ffb73e83a7870813e52d8f80c26478e116cb6bb38d",
+      "size": 32224,
+      "runtime": 6,
+      "changed": 6,
+      "glyphs": 6
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_arena_4_3_EN.stz",
+      "source": "0286adfe782fc145da7b1afe1115ada9ced3114e4fc958ab90753bc1a3e3c158",
+      "output": "65700c1972655820b5933c6cadb3b3189d490b82d33c3a5102428c280c12e0c1",
+      "size": 87072,
+      "runtime": 15,
+      "changed": 14,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_arena_4_3_US.stz",
+      "source": "9c9b63a0c44c572124dfa105775db09a4d166ec1585f770975f91e0017f49cea",
+      "output": "dc6f24a8afab08eee6d689b8f8cdb8dc16e1cfcf797fc0e971abc67ea7bc6dfa",
+      "size": 87392,
+      "runtime": 15,
+      "changed": 15,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_arena_EN.stz",
+      "source": "86ada35703e6cb43040184516b4b00609417a23e1447b7ebd70634c1ab4e07a4",
+      "output": "3e80e44f0c03fa0f60778b2c986f86178d67cdae609a6ef4cf42ee7f4e5af987",
+      "size": 121248,
+      "runtime": 15,
+      "changed": 14,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_arena_US.stz",
+      "source": "bb71b2bcd6019ad7aefb10935665d8e87651554b32d5ef0fb2123065f2518d18",
+      "output": "1b48cf5d43e196b2a15ed87a5439d55fdf9bcfdda125af9d1d3f704f1c52f59c",
+      "size": 121824,
+      "runtime": 15,
+      "changed": 15,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_billyhatcher_4_3_EN.stz",
+      "source": "9035a43454a54ae57d508f426ca6dd0a2869de0d9d4f0f662cf7fb4d81531809",
+      "output": "49a9ddd9ca48d6a6ad30cb2a4ab7067d50df58e28e8073dbe5d73987dc3ba892",
+      "size": 85088,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_billyhatcher_4_3_US.stz",
+      "source": "a2638e16223e003bfc0ceb27316635290056871afe91f219393b008bb118ea81",
+      "output": "683aad186fbaa1e3c82e27ce629e49b5dc4f78dc8da4064208d1f80e814cf3dd",
+      "size": 85152,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_billyhatcher_EN.stz",
+      "source": "77502a6a89b0294ed7556244bfddac83e8ed77e3a76cf86779048da285e6d7d6",
+      "output": "224d97b3f3ebe5648c92cfb7746b9857e920e54a3c784887f6faa9f1d395a9d4",
+      "size": 120224,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_billyhatcher_US.stz",
+      "source": "29acd6b4b271cb201f26ba3a559949fc734dfde0c7a0ad5af9d0eb03ccd171c5",
+      "output": "5e4201ffcbb5144b7ef880cc9c57abf5949431d76fdec16592c09b99af0e6708",
+      "size": 121120,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_gp_4_3_EN.stz",
+      "source": "9022a6e2957515109daa9be1089881daea1c97bfc397a44bb6f81019f4f80b9c",
+      "output": "232ba6d45c32432743bcc8aceaefb7ff3062cbe05785a8347a101cdf6c914044",
+      "size": 70240,
+      "runtime": 14,
+      "changed": 13,
+      "glyphs": 204
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_gp_4_3_US.stz",
+      "source": "2d99d0573bb4d1e22df6e5dafeff90b7c2431d34ee1fff40914b154b402e9b56",
+      "output": "849205842978c58536c79031f8d5bd33a93edc4a05e68d306c418b93d30335fb",
+      "size": 67232,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 260
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_gp_EN.stz",
+      "source": "a5f9cd7de24ca4634dcf9757243119f1386c20fbd6303e34e5c6b043fda88b4e",
+      "output": "7bb44d4bce71e073349bd57279f6456a0c729d020d9dec806ca28b7b76bf087a",
+      "size": 79776,
+      "runtime": 14,
+      "changed": 13,
+      "glyphs": 204
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_gp_US.stz",
+      "source": "108367af43995d39c37d720541127ab2e9fcda1fb8ae566995cea5ce729f74b5",
+      "output": "dfe5ec4040a25e8c25d97e1783ac693dde0e76392d1fe0a05266fbd284a0433b",
+      "size": 74656,
+      "runtime": 14,
+      "changed": 14,
+      "glyphs": 260
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_hotd_4_3_EN.stz",
+      "source": "bb1e91c467c99b23856f65915b64ed155ec798d81c7cd40d737c8dbe4135d892",
+      "output": "6ff9993d936319ed0534d06af88af5e18c6d7e4663cf7c448bf15ae91e7cd965",
+      "size": 85536,
+      "runtime": 10,
+      "changed": 9,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_hotd_4_3_US.stz",
+      "source": "5c0dba059f80815d5702b98f4629f203e788390b207e9264e98799b3cfd13781",
+      "output": "6131bb2c950ffe46f6666ce2b290b4b404f45175288bb36dfac51f09881a2c74",
+      "size": 85344,
+      "runtime": 10,
+      "changed": 10,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_hotd_EN.stz",
+      "source": "9805a7cba736da213944d2da36c5487797d0758c37d6c463af12e9cd616cacc5",
+      "output": "a0ef179f049cd2173fa3e22a604b70293ba6ece401056f06b06e57c2ef4ec357",
+      "size": 120224,
+      "runtime": 10,
+      "changed": 9,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_hotd_US.stz",
+      "source": "aa542cc93124cd2a885d696338e8f9e9f20169df2737185119b3696337ac6448",
+      "output": "30ee5f4a9fb2f1ab59dff1f5e43324c629192390db2759bbf70acf141480c168",
+      "size": 121120,
+      "runtime": 10,
+      "changed": 10,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_jetset_4_3_EN.stz",
+      "source": "9085712597be95fac1c47be70f9a8838ede480426355089f2a7972c62ca1b76b",
+      "output": "14dc577d15f4bf3e75bbf32e535e3162c53aaa83a446ba13235a9cd680e92dec",
+      "size": 81056,
+      "runtime": 8,
+      "changed": 5,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_jetset_4_3_US.stz",
+      "source": "f6413094453b859c04035206f482cfe6276b52cdeb28d9e8a379ddc2b0fd946a",
+      "output": "57bfc93a47eb146dc12e8cb57d5c298fc809634d8517c1a696f054181f20442a",
+      "size": 80928,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_jetset_EN.stz",
+      "source": "2f634c094fd8db8c1ab7d72a8b932b2c0770577f26a68733f426fe5fc69fa1c3",
+      "output": "7783f35b20a7e601734b0ed406a5ce944225fef88ac1e54d1cef08597755077e",
+      "size": 115744,
+      "runtime": 8,
+      "changed": 5,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_jetset_US.stz",
+      "source": "5e9d45085360aacf67f58893e0dc62af3e4e36e5b13842c22258810a088d0eca",
+      "output": "f6c0407646833322b980e4c3d567ee5c475e25b139000f95f909b8898ce0b9d9",
+      "size": 116704,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_monkeyball_4_3_EN.stz",
+      "source": "af54952bc11ecef3d991182c3e7effe14db7f2a43780a03efc241143b5a33758",
+      "output": "6d979824c561e42b2acab526d1ccb2ace93ca9746df8735bcf0447a71780e0ee",
+      "size": 101024,
+      "runtime": 10,
+      "changed": 10,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_monkeyball_4_3_US.stz",
+      "source": "25a5742aad1235b98dfa6e79df9028c09e54d9f97dc6d6795f238e881daba4e1",
+      "output": "807c349a2174386b23f1428398d1dc63d212580be154750956edc66feae095c6",
+      "size": 100832,
+      "runtime": 10,
+      "changed": 10,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_monkeyball_EN.stz",
+      "source": "87e208f6471c4bf146989e92d7dd217ef031f15cf24482f09367dbbabdcba60c",
+      "output": "e46a9c15a7ea00c5c9df9cc65face27678853633cc90b79935bd20964099f386",
+      "size": 136032,
+      "runtime": 10,
+      "changed": 10,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_monkeyball_US.stz",
+      "source": "ee77bfdf2d5e39b8d903cd86b42b04dccde3ec3f84a5f05a5d7229ae1a75c616",
+      "output": "d177a5aaddd9bc561888152cd24497574e1d9181570294b675052a24b18fb600",
+      "size": 136864,
+      "runtime": 10,
+      "changed": 10,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_music_4_3_EN.stz",
+      "source": "422dd732d82e5950df27a61613ac34d103fd4acbc069a558e8ac99b02c6bbd71",
+      "output": "c3dd898801d1f268ae208c5709e267f1ef50a54a0bbd32452b39af3836bd239d",
+      "size": 29920,
+      "runtime": 90,
+      "changed": 33,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_music_4_3_US.stz",
+      "source": "2d2348fac4967d4c24e31729acce8934723e3c32eb91a90ef002ed2324824f89",
+      "output": "bc26658303307211649559643067f8595e55860935409bc57512ae8cfae482a2",
+      "size": 28896,
+      "runtime": 90,
+      "changed": 90,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_music_EN.stz",
+      "source": "bd2794844301d3dc06bb854c9583fa9afc36ea58eaeb200c94ffa027c96a1895",
+      "output": "d8a9361110b912f844cad7a9c6c593b641e5657a996c3eb62602c81e62e5ed8d",
+      "size": 42976,
+      "runtime": 90,
+      "changed": 33,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_music_US.stz",
+      "source": "70f24f109a2c5df3bb3a83a75552f05cde56009bc77f3c48c5f78e462047ce2d",
+      "output": "e3fbe330d716e5fac6532630481be2d6b50106d83b58c40ec30d48dee6444974",
+      "size": 41696,
+      "runtime": 90,
+      "changed": 90,
+      "glyphs": 12
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_samba_4_3_EN.stz",
+      "source": "5e1d6cb73f474f7e37b970fce2123252e1ecdb04703e5651578d60f554209f00",
+      "output": "26a68dc6a84b6e4c1b14dfe712cc63cfab1d675374aa3e10be2e2faa67679355",
+      "size": 82336,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_samba_4_3_US.stz",
+      "source": "f99b6c7f317772448c1ed40ecdcd41901445ebca8252199a86dfb4f4fb2c77eb",
+      "output": "405e6c5f531091331c971d2e29605fd7e2e8805fc0e7ad50aed0b532ad729524",
+      "size": 82208,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_samba_EN.stz",
+      "source": "444be6124a1d936ebc82fb399a2f377011dc597d8fd02e7a047607b39f1aa492",
+      "output": "c734cc2adca76606d6d180a9fc059196d7743073cc5a883ffb6a26f387f268a6",
+      "size": 117088,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_samba_US.stz",
+      "source": "22365c3eaee1686d1477b78af7330951897fc248f366a7c68f6a967c99033fdc",
+      "output": "46630f62b0d74cb73188edded4323964bc43a833a3f23bd85f39eaa6755d972b",
+      "size": 117600,
+      "runtime": 8,
+      "changed": 8,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_sonic_4_3_EN.stz",
+      "source": "4fa05da38287d92e7502027dcdbf6ec244cd942759325447ccbacf604b2c7324",
+      "output": "9373e0b4de4e7eeb3ba3b147714ec4049f31bd544c490522060595de63c42813",
+      "size": 82784,
+      "runtime": 22,
+      "changed": 22,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_sonic_4_3_US.stz",
+      "source": "f181279cf2be2b77b2af53fa31820010469c79c0da7d199998889d89b9a9e995",
+      "output": "5d239b4848f4379f750fbda6785500b6231f193826d93f177393fd56bf10b468",
+      "size": 82720,
+      "runtime": 22,
+      "changed": 22,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_sonic_EN.stz",
+      "source": "ef0301647c0acb89a9f0c9cb582f751432d7a7bbc5dbc824a4f0c9cff292ce51",
+      "output": "a1a01efda08c40a5790365d6c9058039458b46ebac1377e4f3e0bd0901931b77",
+      "size": 116768,
+      "runtime": 22,
+      "changed": 22,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/TrackIntro/track_intro_sonic_US.stz",
+      "source": "340909a7fea9231b787eaf307251c07ffc7320b8e9e96277afa11fe62d211a61",
+      "output": "37269e3327cd7e2fd1b9ae9d58e55472133ef33c409c1385bf9b2a33b7d4b3d1",
+      "size": 117280,
+      "runtime": 22,
+      "changed": 22,
+      "glyphs": 24
+    },
+    {
+      "path": "Resource/SumoToolResources/Wii_error_popup_EN.stz",
+      "source": "24b6971e673a0fae0215545e2bda2da09271e80e9b9737480e19189a7bbf1957",
+      "output": "c15ae9687d24195f1850e90bb4bd2ecd77ae657f6acc75b3d1b5ac3b62acf78e",
+      "size": 109152,
+      "runtime": 22,
+      "changed": 22,
+      "glyphs": 122
+    },
+    {
+      "path": "Resource/SumoToolResources/Wii_error_popup_US.stz",
+      "source": "61e17fe5cfaec1fac611b9e35ba41ea652e6df663c45400570754e30ee1d9f7d",
+      "output": "ff4ca4556753fe6a3a1864d15a2118753966e8ef474963adb4985237f83838f4",
+      "size": 109088,
+      "runtime": 22,
+      "changed": 22,
+      "glyphs": 136
+    }
+  ],
+  "system": [
+    {
+      "path": "Resource/System/HomeButton2/home.csv",
+      "source": "670d37a7857c66f677580793bf561a6c42e1fe52c7577847a24d49e648d9a664",
+      "output": "13378e07c5f7f0534156bb018db665c4aa73dbece5b46c0c91e29a6dddcd98ae",
+      "size": 4512
+    },
+    {
+      "path": "Resource/System/HomeButton2/home_nosave.csv",
+      "source": "c1add6f75385a4464b272dda1314cc5e3ba8fa7c2a2ecb6f83eac975bd270bf5",
+      "output": "429379b390634659a5a571d406e263a6e0b93493d7e5a8dee16a350632d896d4",
+      "size": 3168
+    },
+    {
+      "path": "Resource/System/HomeButton2/homeBtn_ENG.arc",
+      "source": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "output": "49b5b13c9d2b515124466720175bc7272162ec9fadc202b5c79856aeb132f0c7",
+      "size": 432192
+    },
+    {
+      "path": "Resource/System/WristStrap/strap_ENG.tpl",
+      "source": "c1fb97d2c0f551899232b4d0ccba28b566d03539aa7b440fbd4d07d0c6d47da8",
+      "output": "f138835ddc1865ee075c4a0bbb880d7c10b3f2ddabe7be4f3263bd24c8fbad43",
+      "size": 615584,
+      "csv": "8ac397ab0be5f3f74176ac79155d83016eba48337e7f9c352147f40a7ab7d2ea"
+    }
+  ]
+}

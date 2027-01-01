@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="S72E" />
+  <options>
+    <section name="Kirby's Dream Collection Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/font/jp/Arare.brfnt" external="S72E01/files/font/jp/Arare.brfnt" />
+    <file disc="/font/jp/CommonEB.brfnt" external="S72E01/files/font/jp/CommonEB.brfnt" />
+    <file disc="/font/jp/CommonEBFixed.brfnt" external="S72E01/files/font/jp/CommonEBFixed.brfnt" />
+    <file disc="/font/jp/CommonEBOL.brfnt" external="S72E01/files/font/jp/CommonEBOL.brfnt" />
+    <file disc="/font/jp/CommonEBOLFixed.brfnt" external="S72E01/files/font/jp/CommonEBOLFixed.brfnt" />
+    <file disc="/font/jp/Skip.brfnt" external="S72E01/files/font/jp/Skip.brfnt" />
+    <file disc="/font/jp/SkipOutline.brfnt" external="S72E01/files/font/jp/SkipOutline.brfnt" />
+    <file disc="/font/jp/StaffCredits.brfnt" external="S72E01/files/font/jp/StaffCredits.brfnt" />
+    <file disc="/hbm/home.csv" external="S72E01/files/hbm/home.csv" />
+    <file disc="/hbm/home_nosave.csv" external="S72E01/files/hbm/home_nosave.csv" />
+    <file disc="/hbm/homeBtn_ENG.arc" external="S72E01/files/hbm/homeBtn_ENG.arc" />
+    <file disc="/lyt/strap/Main.US_ENG.arc.cmp" external="S72E01/files/lyt/strap/Main.US_ENG.arc.cmp" />
+    <file disc="/msg/US_English/Challenge.msbt" external="S72E01/files/msg/US_English/Challenge.msbt" />
+    <file disc="/msg/US_English/ChallengeFileSelect.msbt" external="S72E01/files/msg/US_English/ChallengeFileSelect.msbt" />
+    <file disc="/msg/US_English/ChallengeTitle.msbt" external="S72E01/files/msg/US_English/ChallengeTitle.msbt" />
+    <file disc="/msg/US_English/Common.msbt" external="S72E01/files/msg/US_English/Common.msbt" />
+    <file disc="/msg/US_English/GrandMenu.msbt" external="S72E01/files/msg/US_English/GrandMenu.msbt" />
+    <file disc="/msg/US_English/GrandTitle.msbt" external="S72E01/files/msg/US_English/GrandTitle.msbt" />
+    <file disc="/msg/US_English/History.msbt" external="S72E01/files/msg/US_English/History.msbt" />
+    <file disc="/msg/US_English/LvMap.msbt" external="S72E01/files/msg/US_English/LvMap.msbt" />
+    <file disc="/msg/US_English/News.msbt" external="S72E01/files/msg/US_English/News.msbt" />
+    <file disc="/msg/US_English/Option.msbt" external="S72E01/files/msg/US_English/Option.msbt" />
+    <file disc="/msg/US_English/Pause.msbt" external="S72E01/files/msg/US_English/Pause.msbt" />
+    <file disc="/msg/US_English/PlayMovie.msbt" external="S72E01/files/msg/US_English/PlayMovie.msbt" />
+    <file disc="/msg/US_English/Product.msbt" external="S72E01/files/msg/US_English/Product.msbt" />
+    <file disc="/msg/US_English/Resident.msbt" external="S72E01/files/msg/US_English/Resident.msbt" />
+    <file disc="/msg/US_English/Ship.msbt" external="S72E01/files/msg/US_English/Ship.msbt" />
+    <file disc="/msg/US_English/StaffCredit.msbt" external="S72E01/files/msg/US_English/StaffCredit.msbt" />
+    <file disc="/msg/US_English/Step.msbt" external="S72E01/files/msg/US_English/Step.msbt" />
+    <file disc="/vc/64_k64/html.arc" external="S72E01/files/vc/64_k64/html.arc" />
+    <file disc="/vc/content/HomeButton3/home.csv" external="S72E01/files/vc/content/HomeButton3/home.csv" />
+    <file disc="/vc/content/HomeButton3/home_nosave.csv" external="S72E01/files/vc/content/HomeButton3/home_nosave.csv" />
+    <file disc="/vc/content/HomeButton3/LZ77_homeBtn_ENG.arc" external="S72E01/files/vc/content/HomeButton3/LZ77_homeBtn_ENG.arc" />
+    <file disc="/vc/FC_yume/emanual.arc" external="S72E01/files/vc/FC_yume/emanual.arc" />
+    <file disc="/vc/GB_kby1/Errors_WTRL_Err_us_en.bin" external="S72E01/files/vc/GB_kby1/Errors_WTRL_Err_us_en.bin" />
+    <file disc="/vc/GB_kby1/GB_kby1_eManual.arc" external="S72E01/files/vc/GB_kby1/GB_kby1_eManual.arc" />
+    <file disc="/vc/GB_kby2/Errors_WTRL_Err_us_en.bin" external="S72E01/files/vc/GB_kby2/Errors_WTRL_Err_us_en.bin" />
+    <file disc="/vc/GB_kby2/GB_kby2_eManual.arc" external="S72E01/files/vc/GB_kby2/GB_kby2_eManual.arc" />
+    <file disc="/vc/SF_kby3/LZH8emanual.arc" external="S72E01/files/vc/SF_kby3/LZH8emanual.arc" />
+    <file disc="/vc/SF_sdx/LZH8emanual.arc" external="S72E01/files/vc/SF_sdx/LZH8emanual.arc" />
+    <file disc="/vc/FC_yume/FC_yume.dol" external="S72E01/files/vc_system/FC_yume_english_0.bin" offset="0x1e0fe0" length="0x100" resize="false" />
+    <file disc="/vc/FC_yume/FC_yume.dol" external="S72E01/files/vc_system/FC_yume_english_1.bin" offset="0x1e12e0" length="0x100" resize="false" />
+    <file disc="/vc/SF_kby3/SF_kby3.dol" external="S72E01/files/vc_system/SF_kby3_english_0.bin" offset="0x5079e8" length="0x100" resize="false" />
+    <file disc="/vc/SF_kby3/SF_kby3.dol" external="S72E01/files/vc_system/SF_kby3_english_1.bin" offset="0x507ce8" length="0x100" resize="false" />
+    <file disc="/vc/SF_sdx/SF_sdx.dol" external="S72E01/files/vc_system/SF_sdx_english_0.bin" offset="0x504c50" length="0x100" resize="false" />
+    <file disc="/vc/SF_sdx/SF_sdx.dol" external="S72E01/files/vc_system/SF_sdx_english_1.bin" offset="0x504f50" length="0x100" resize="false" />
+    <file disc="/vc/64_k64/64_k64.dol" external="S72E01/files/n64_vc/en_st10.bin" offset="0x17c9a0" length="0xfec" resize="false" />
+    <file disc="/vc/64_k64/64_k64.dol" external="S72E01/files/n64_vc/eu_st10.bin" offset="0x17ea60" length="0xf90" resize="false" />
+  </patch>
+</wiidisc>

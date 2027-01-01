@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SUPP" />
+  <options>
+    <section name="Wii Party Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- Türkçe mesajlar (mess.bin) ve Türkçe glifli wbf1.brfnt fontu (text_box.arc.lz) -->
+    <file disc="/locale/en_EU/mess.bin" external="SUPP01/files/locale/en_EU/mess.bin" />
+    <file disc="/system/window/text_box.arc.lz" external="SUPP01/files/system/window/text_box.arc.lz" />
+    <file disc="/locale/en_EU/boot/strap.arc.lz" external="SUPP01/files/locale/en_EU/boot/strap.arc.lz" />
+    <file disc="/HomeButton2/homeBtn_ENG.arc" external="SUPP01/files/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/locale/en_EU/layout/common.arc.lz" external="SUPP01/files/locale/en_EU/layout/common.arc.lz" />
+    <file disc="/locale/en_EU/layout/inst.arc.lz" external="SUPP01/files/locale/en_EU/layout/inst.arc.lz" />
+    <file disc="/locale/en_EU/layout/mg_score/mg501.arc.lz" external="SUPP01/files/locale/en_EU/layout/mg_score/mg501.arc.lz" />
+    <file disc="/locale/en_EU/layout/mg_score/mg502.arc.lz" external="SUPP01/files/locale/en_EU/layout/mg_score/mg502.arc.lz" />
+    <file disc="/locale/en_EU/layout/mg_score/mg504.arc.lz" external="SUPP01/files/locale/en_EU/layout/mg_score/mg504.arc.lz" />
+    <file disc="/locale/en_EU/layout/mg_select.arc.lz" external="SUPP01/files/locale/en_EU/layout/mg_select.arc.lz" />
+    <file disc="/locale/en_EU/layout/mg_telop.arc.lz" external="SUPP01/files/locale/en_EU/layout/mg_telop.arc.lz" />
+    <file disc="/locale/en_EU/layout/mg_telop_p.arc.lz" external="SUPP01/files/locale/en_EU/layout/mg_telop_p.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_score/common.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_score/common.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_score/opening.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_score/opening.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_score/wmr_031.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_score/wmr_031.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_score/wmr_052.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_score/wmr_052.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_score/wmr_062.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_score/wmr_062.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_score/wmr_083.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_score/wmr_083.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_score/wmr_711.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_score/wmr_711.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_score/wmr_713.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_score/wmr_713.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_score/wmr_731.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_score/wmr_731.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_telop/common.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_telop/common.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_telop/mr_adventure_road.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_telop/mr_adventure_road.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_telop/mr_balance_ship.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_telop/mr_balance_ship.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_telop/mr_bowwow_karuta.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_telop/mr_bowwow_karuta.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_telop/mr_hide_remocon.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_telop/mr_hide_remocon.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_telop/mr_kokontozai_bomb.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_telop/mr_kokontozai_bomb.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_telop/mr_lier_hunter.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_telop/mr_lier_hunter.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_telop/mr_matching_mii.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_telop/mr_matching_mii.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_telop/mr_mii_jong.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_telop/mr_mii_jong.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_telop/mr_minigame_bingo.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_telop/mr_minigame_bingo.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_telop/mr_my_feeling.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_telop/mr_my_feeling.arc.lz" />
+    <file disc="/locale/en_EU/layout/mr_telop/mr_pair_checker.arc.lz" external="SUPP01/files/locale/en_EU/layout/mr_telop/mr_pair_checker.arc.lz" />
+  </patch>
+</wiidisc>

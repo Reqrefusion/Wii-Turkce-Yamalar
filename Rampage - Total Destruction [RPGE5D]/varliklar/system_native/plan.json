@@ -1,0 +1,376 @@
+{
+  "labels": {
+    "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437|Kapat": {
+      "png": "home_00.png",
+      "size": [
+        136,
+        40
+      ],
+      "source_sha256": "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437",
+      "target_sha256": "0872024df9cf414b0cadec9bd1fbce5d6f978fd2358fbf3a556e47e5e42670be",
+      "path": "/arc/timg/tx_btn_00.tpl"
+    },
+    "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70|Wii Menüsü": {
+      "png": "home_01.png",
+      "size": [
+        240,
+        64
+      ],
+      "source_sha256": "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70",
+      "target_sha256": "344d7b19403b60dc17003e92cef2ae379736fe721cf7b2fc32c0335943ed85fe",
+      "path": "/arc/timg/tx_btn_L_00.tpl"
+    },
+    "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c|Sıfırla": {
+      "png": "home_02.png",
+      "size": [
+        240,
+        64
+      ],
+      "source_sha256": "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c",
+      "target_sha256": "8de529bacd0aaf06035211fa916e23c28883440f79b51ed9174b35beef18dcc0",
+      "path": "/arc/timg/tx_btn_L_11.tpl"
+    },
+    "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86|Wii Remote Ayarları": {
+      "png": "home_03.png",
+      "size": [
+        424,
+        32
+      ],
+      "source_sha256": "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86",
+      "target_sha256": "3436ee85ff30baeab427596bb4a2f1b30fcafa567ddf483720fdeb21d7a28848",
+      "path": "/arc/timg/tx_cntrl_00.tpl"
+    },
+    "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced|Wii Remote Ayarlarını Kapat": {
+      "png": "home_04.png",
+      "size": [
+        424,
+        32
+      ],
+      "source_sha256": "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced",
+      "target_sha256": "37a3e84853de58a28d7da42e87e7afe5055d391c1f29d544502d653978414715",
+      "path": "/arc/timg/tx_cntrl_01.tpl"
+    },
+    "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d|Evet": {
+      "png": "home_05.png",
+      "size": [
+        200,
+        32
+      ],
+      "source_sha256": "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d",
+      "target_sha256": "9031127ed829d033286c9f2d35ebe40baff2643a3968d2a56472f957d4ce6d94",
+      "path": "/arc/timg/tx_msgBtn_00.tpl"
+    },
+    "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff|Hayır": {
+      "png": "home_06.png",
+      "size": [
+        200,
+        32
+      ],
+      "source_sha256": "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff",
+      "target_sha256": "e60a1ccbf3191d45614187daeac6e57fc4991644d1cab97d0e7efc9065aacf05",
+      "path": "/arc/timg/tx_msgBtn_01.tpl"
+    },
+    "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42|Açık": {
+      "png": "home_07.png",
+      "size": [
+        128,
+        64
+      ],
+      "source_sha256": "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42",
+      "target_sha256": "feaaadfd46697161cce3c54796c307bde09bd63218eaa6b6a29914394d8405ac",
+      "path": "/arc/timg/tx_optnBtn_10.tpl"
+    },
+    "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11|Kapalı": {
+      "png": "home_08.png",
+      "size": [
+        128,
+        64
+      ],
+      "source_sha256": "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11",
+      "target_sha256": "7c10193644628cf863417e88905f0bf8521df8a43bc437d93629fb0ecbe6e300",
+      "path": "/arc/timg/tx_optnBtn_11.tpl"
+    },
+    "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e|Yeniden Bağlan": {
+      "png": "home_09.png",
+      "size": [
+        320,
+        64
+      ],
+      "source_sha256": "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e",
+      "target_sha256": "89a4dfc9b13e4b4e3b032bfac6b1fb2bb1ea2a17a5fa1c8e527e3ff8d5080fb3",
+      "path": "/arc/timg/tx_optnBtn_20.tpl"
+    },
+    "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504|Ses": {
+      "png": "home_10.png",
+      "size": [
+        112,
+        64
+      ],
+      "source_sha256": "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504",
+      "target_sha256": "d1406fe0fe8f53c419e1a62703adb0cecb23b822ffaa5bfa56c064c14a05a023",
+      "path": "/arc/timg/tx_optn_00.tpl"
+    },
+    "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362|Titreşim": {
+      "png": "home_11.png",
+      "size": [
+        112,
+        64
+      ],
+      "source_sha256": "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362",
+      "target_sha256": "d3fef5048b6c3a35097677832edfd52cf698c5c459238845d6e32b71cf76d2eb",
+      "path": "/arc/timg/tx_optn_10.tpl"
+    },
+    "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f|Bağlantı": {
+      "png": "home_12.png",
+      "size": [
+        112,
+        64
+      ],
+      "source_sha256": "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f",
+      "target_sha256": "bab3715fe81d58f149063275bfd3afb94c91d27d0c2b3afb90193a8da60bd302",
+      "path": "/arc/timg/tx_optn_20.tpl"
+    },
+    "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3|HOME Menüsü": {
+      "png": "home_13.png",
+      "size": [
+        368,
+        40
+      ],
+      "source_sha256": "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3",
+      "target_sha256": "3e1ed306072abea94bbbec5e0b0ed250c6ef53cd487996519d82b85605262b37",
+      "path": "/arc/timg/tx_ttl_wrd_a.tpl"
+    }
+  },
+  "glyphs": {
+    "75": {
+      "png": "font_004b.png",
+      "size": [
+        29,
+        31
+      ],
+      "gid": 108,
+      "metrics": [
+        0,
+        18,
+        17
+      ],
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+      "origin": "historical Arial raster fallback; no invented native donor"
+    },
+    "89": {
+      "png": "font_0059.png",
+      "size": [
+        29,
+        31
+      ],
+      "gid": 109,
+      "metrics": [
+        0,
+        18,
+        17
+      ],
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+      "origin": "historical Arial raster fallback; no invented native donor"
+    },
+    "199": {
+      "png": "font_00c7.png",
+      "size": [
+        29,
+        31
+      ],
+      "gid": 110,
+      "metrics": [
+        0,
+        19,
+        19
+      ],
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+      "origin": "historical Arial raster fallback; no invented native donor"
+    },
+    "214": {
+      "png": "font_00d6.png",
+      "size": [
+        29,
+        31
+      ],
+      "gid": 111,
+      "metrics": [
+        0,
+        20,
+        20
+      ],
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+      "origin": "historical Arial raster fallback; no invented native donor"
+    },
+    "220": {
+      "png": "font_00dc.png",
+      "size": [
+        29,
+        31
+      ],
+      "gid": 112,
+      "metrics": [
+        0,
+        19,
+        19
+      ],
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+      "origin": "historical Arial raster fallback; no invented native donor"
+    },
+    "231": {
+      "png": "font_00e7.png",
+      "size": [
+        29,
+        31
+      ],
+      "gid": 113,
+      "metrics": [
+        0,
+        13,
+        13
+      ],
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+      "origin": "historical Arial raster fallback; no invented native donor"
+    },
+    "246": {
+      "png": "font_00f6.png",
+      "size": [
+        29,
+        31
+      ],
+      "gid": 114,
+      "metrics": [
+        0,
+        14,
+        14
+      ],
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+      "origin": "historical Arial raster fallback; no invented native donor"
+    },
+    "286": {
+      "png": "font_011e.png",
+      "size": [
+        29,
+        31
+      ],
+      "gid": 115,
+      "metrics": [
+        0,
+        20,
+        20
+      ],
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+      "origin": "historical Arial raster fallback; no invented native donor"
+    },
+    "287": {
+      "png": "font_011f.png",
+      "size": [
+        29,
+        31
+      ],
+      "gid": 116,
+      "metrics": [
+        0,
+        14,
+        14
+      ],
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+      "origin": "historical Arial raster fallback; no invented native donor"
+    },
+    "304": {
+      "png": "font_0130.png",
+      "size": [
+        29,
+        31
+      ],
+      "gid": 117,
+      "metrics": [
+        0,
+        7,
+        7
+      ],
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+      "origin": "historical Arial raster fallback; no invented native donor"
+    },
+    "305": {
+      "png": "font_0131.png",
+      "size": [
+        29,
+        31
+      ],
+      "gid": 118,
+      "metrics": [
+        0,
+        7,
+        7
+      ],
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+      "origin": "historical Arial raster fallback; no invented native donor"
+    },
+    "350": {
+      "png": "font_015e.png",
+      "size": [
+        29,
+        31
+      ],
+      "gid": 119,
+      "metrics": [
+        0,
+        17,
+        17
+      ],
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+      "origin": "historical Arial raster fallback; no invented native donor"
+    },
+    "351": {
+      "png": "font_015f.png",
+      "size": [
+        29,
+        31
+      ],
+      "gid": 120,
+      "metrics": [
+        0,
+        13,
+        13
+      ],
+      "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+      "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+      "origin": "historical Arial raster fallback; no invented native donor"
+    }
+  },
+  "strap": {
+    "(48, 40, 592, 104)": {
+      "png": "strap_0.png",
+      "size": [
+        544,
+        64
+      ],
+      "source_texture_sha256": "8ae95553177ce4916839fc92a8d2fc77f6455775a3e5fc46437408a61b22b695",
+      "descriptor_sha256": "fab46957d6a4dfa3c366c66e382148fd29ea9a9d5f150350999b357711d90465",
+      "TR": "Hatırlatma:\nBilek kayışını gösterildiği gibi sıkıca takın."
+    },
+    "(312, 320, 608, 424)": {
+      "png": "strap_1.png",
+      "size": [
+        296,
+        104
+      ],
+      "source_texture_sha256": "8ae95553177ce4916839fc92a8d2fc77f6455775a3e5fc46437408a61b22b695",
+      "descriptor_sha256": "fab46957d6a4dfa3c366c66e382148fd29ea9a9d5f150350999b357711d90465",
+      "TR": "Wii Remote’a bağlı bir\nkumanda kullanırken bilek\nkayışını bağlantı kancasından\ngeçirin."
+    }
+  }
+}

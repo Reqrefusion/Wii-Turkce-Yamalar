@@ -1,0 +1,76 @@
+{
+  "game": "SUPP01",
+  "format": "XMSG",
+  "missing": [
+    "JP"
+  ],
+  "identity": "unique 4390 ordered native ASCII (name,key); EN canonical ID alias differs by source locale",
+  "sources": {
+    "EN": {
+      "fst": "/files/locale/en_EU/mess.bin",
+      "sha256": "4af4ae20c9c38c6c929c63f594d3d39ec543d4c74a992bc0d5e9a35e4ccb9664",
+      "bytes": 361632,
+      "version": 537920771,
+      "physical": 4390,
+      "unique_text_pointers": 3449,
+      "text_start": 115760,
+      "blob_start": 360528,
+      "text_pool_tail_hex": ""
+    },
+    "FR": {
+      "fst": "/files/locale/fr_EU/mess.bin",
+      "sha256": "aedc6c88d1674ec80a8f230439ee1bdca1b20417400d50a65082fdc0644dece1",
+      "bytes": 371676,
+      "version": 537920771,
+      "physical": 4390,
+      "unique_text_pointers": 3443,
+      "text_start": 115760,
+      "blob_start": 370556,
+      "text_pool_tail_hex": ""
+    },
+    "DE": {
+      "fst": "/files/locale/ge_EU/mess.bin",
+      "sha256": "e937c264fd77542b083b91eac5b951ee416738be4320f6f8f41c7858e9126747",
+      "bytes": 384164,
+      "version": 537920771,
+      "physical": 4390,
+      "unique_text_pointers": 3472,
+      "text_start": 115760,
+      "blob_start": 383044,
+      "text_pool_tail_hex": "2424"
+    },
+    "IT": {
+      "fst": "/files/locale/it_EU/mess.bin",
+      "sha256": "74b7c541ae0fe072b75ad80bf40f04be19ee50fb160563ae17f45debb526c7df",
+      "bytes": 377328,
+      "version": 537920771,
+      "physical": 4390,
+      "unique_text_pointers": 3519,
+      "text_start": 115760,
+      "blob_start": 376208,
+      "text_pool_tail_hex": ""
+    },
+    "ES": {
+      "fst": "/files/locale/sp_EU/mess.bin",
+      "sha256": "5a2cffbcc18f2ecf3132003d534a12b555736ba4b1182e3660b6af83fede1a2a",
+      "bytes": 385884,
+      "version": 537920771,
+      "physical": 4390,
+      "unique_text_pointers": 3601,
+      "text_start": 115760,
+      "blob_start": 384732,
+      "text_pool_tail_hex": "2424"
+    },
+    "NL": {
+      "fst": "/files/locale/du_EU/mess.bin",
+      "sha256": "54f15157ccaa4ece40527f3dea15eb92a40858486bf362723bcf951676ab8589",
+      "bytes": 373996,
+      "version": 537920771,
+      "physical": 4390,
+      "unique_text_pointers": 3515,
+      "text_start": 115760,
+      "blob_start": 372860,
+      "text_pool_tail_hex": ""
+    }
+  }
+}

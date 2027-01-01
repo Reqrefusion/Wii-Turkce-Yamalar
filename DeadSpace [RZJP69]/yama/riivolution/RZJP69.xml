@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1">
+  <id game="RZJP" developer="69" />
+  <options>
+    <section name="Dead Space Extraction">
+      <option name="Türkçe (İngilizce metin)" default="1">
+        <choice name="Açık">
+          <patch id="turkce" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="turkce">
+    <file disc="/Filelist.bin" external="RZJP69/files/Filelist.bin" />
+    <file disc="/Filelist.000" external="RZJP69/files/Filelist.000.font" offset="0x40000" length="0x59000" resize="false" />
+    <file disc="/Filelist.000" external="RZJP69/files/Filelist.000.text" offset="0x36709800" length="0x36e000" resize="true" />
+    <file disc="/HomeButton2/homeBtn_ENG.arc" external="RZJP69/files/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/HomeButton3/homeBtn_ENG.arc" external="RZJP69/files/HomeButton3/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

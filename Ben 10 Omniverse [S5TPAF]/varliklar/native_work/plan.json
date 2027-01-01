@@ -1,0 +1,834 @@
+{
+  "version": 1,
+  "gam": {
+    "source_decoded_sha256": "41af2a59730c206a048b568665148bfe93dc037871ce07da66e36ca12dc74d0b",
+    "source_glyph_table_sha256": "4c2c9d44c3d4d4161420833e1edfb02485e3f522f3a7b73030d0d98cc3fbb5dc",
+    "source_color_sha256": "6e93ec34e0624ef5c02eb181e90cfc976435c6069a192c0615df1f397b504d8c",
+    "source_alpha_sha256": "ea4b3dd6985e8e50ab795bc56db6ecab95c0afc5a3c4a2e57bc9edaf50483ebe",
+    "format": "GX CMPR alpha green, endpoints 07e0/0000; actual 0/85/170/255 values",
+    "source_aliases": {
+      "128": [
+        128,
+        347,
+        1,
+        16,
+        22,
+        6,
+        0,
+        16,
+        1,
+        0
+      ],
+      "133": [
+        133,
+        49,
+        1,
+        24,
+        7,
+        4,
+        2,
+        24,
+        3,
+        0
+      ],
+      "138": [
+        138,
+        453,
+        50,
+        14,
+        28,
+        6,
+        0,
+        14,
+        1,
+        0
+      ],
+      "140": [
+        140,
+        23,
+        50,
+        24,
+        24,
+        6,
+        1,
+        24,
+        0,
+        0
+      ],
+      "142": [
+        142,
+        267,
+        50,
+        15,
+        27,
+        6,
+        0,
+        15,
+        1,
+        0
+      ],
+      "153": [
+        153,
+        223,
+        1,
+        18,
+        13,
+        16,
+        1,
+        18,
+        2,
+        0
+      ]
+    },
+    "source_compressed_sha256": "8e6e69814ffd3f182f7eeb32a4e918b25bc31f272dc032627451647101693fe4",
+    "loading_source_sha256": "14f80552150cec7989df94193e7e7f64bdbdfc9149956526d68ad8e01605f3d2",
+    "loading_delta": -22600,
+    "cells": [
+      {
+        "codes": "Ğğ",
+        "records": [
+          [
+            286,
+            0,
+            128,
+            16,
+            28,
+            6,
+            1,
+            16,
+            1,
+            0
+          ],
+          [
+            287,
+            0,
+            128,
+            16,
+            28,
+            6,
+            1,
+            16,
+            1,
+            0
+          ]
+        ],
+        "png": "gam_011e.png",
+        "donors": [
+          {
+            "record": [
+              71,
+              234,
+              25,
+              16,
+              23,
+              6,
+              1,
+              16,
+              1,
+              0
+            ],
+            "roi_sha256": "a7089ee3a4c864ae1e6847bca366564fae12cc917ba9c7e8b5140bc499bea768"
+          },
+          {
+            "record": [
+              197,
+              251,
+              50,
+              15,
+              27,
+              6,
+              0,
+              15,
+              1,
+              0
+            ],
+            "roi_sha256": "9b504efcec463da9b676d4cbba69d6165d5ed0916247da0d3103c6f096c267fb"
+          }
+        ],
+        "source_roi_sha256": "5c55c8f4db4010ba9203d83536d0609856af8c847ac039e37e7dde8fbd574b61",
+        "baseline_roi_sha256": "759c41ca4aeb405d66f1609f11381f483d336f9f43335102cf3c326b9f9b9603",
+        "baseline_active_blocks": [
+          32776,
+          32800,
+          32784,
+          32792,
+          32816,
+          32824,
+          34816,
+          34824,
+          34848,
+          34856,
+          34832,
+          34840,
+          34864,
+          34872,
+          36864,
+          36872,
+          36896,
+          36904,
+          36880,
+          36888,
+          36912,
+          36920,
+          38912,
+          38920,
+          38944,
+          38952
+        ]
+      },
+      {
+        "codes": "İ",
+        "records": [
+          [
+            304,
+            32,
+            128,
+            6,
+            28,
+            6,
+            1,
+            6,
+            1,
+            0
+          ]
+        ],
+        "png": "gam_0130.png",
+        "donors": [
+          {
+            "record": [
+              73,
+              403,
+              1,
+              6,
+              23,
+              6,
+              1,
+              6,
+              1,
+              0
+            ],
+            "roi_sha256": "3d5951ec42d085b8126b6fdc697fdceefc9ce1a36ec047d04024da3ddd980989"
+          },
+          {
+            "record": [
+              207,
+              299,
+              50,
+              8,
+              28,
+              6,
+              0,
+              8,
+              0,
+              0
+            ],
+            "roi_sha256": "9df79714bc7f81b8caa483ef68e06a771a425a6db30af600c490f2f8ba99f9ad"
+          }
+        ],
+        "source_roi_sha256": "e3c2af35d1dfc500e16f826a071cc311bf55003a3de77de7ea3376c6b6fa2857",
+        "baseline_roi_sha256": "cf08990d0fce8cc9625aeb44dc89a2a6e158797f5311db91d094dbeb7d1c1b7d",
+        "baseline_active_blocks": [
+          32896,
+          32904,
+          32912,
+          32920,
+          34944,
+          34952,
+          34960,
+          34968,
+          36992,
+          37000,
+          37008,
+          37016,
+          39040,
+          39048
+        ]
+      },
+      {
+        "codes": "Şş",
+        "records": [
+          [
+            350,
+            64,
+            128,
+            14,
+            28,
+            1,
+            0,
+            14,
+            1,
+            0
+          ],
+          [
+            351,
+            64,
+            128,
+            14,
+            28,
+            1,
+            0,
+            14,
+            1,
+            0
+          ]
+        ],
+        "png": "gam_015e.png",
+        "donors": [
+          {
+            "record": [
+              83,
+              16,
+              25,
+              14,
+              23,
+              6,
+              0,
+              14,
+              1,
+              0
+            ],
+            "roi_sha256": "852157b1b8273e77c9c3c93bdecf3e84ddbfda4018ae84d60fd6e290e6985683"
+          },
+          {
+            "record": [
+              199,
+              369,
+              50,
+              13,
+              28,
+              1,
+              1,
+              13,
+              1,
+              0
+            ],
+            "roi_sha256": "961d7c9c3b0544394c4e3ff6c01f5c1fe8347f175c0fc5564a56f02f97ac6565"
+          }
+        ],
+        "source_roi_sha256": "3eefc4790b52024832ea4c03c6e7a781f3ef9416866a959b2777fce101ad9d61",
+        "baseline_roi_sha256": "88250c1424d4cf1c483fa6b9f20068f1c4783b90bb335c82024d50d5aad8e543",
+        "baseline_active_blocks": [
+          33024,
+          33032,
+          33056,
+          33064,
+          33040,
+          33048,
+          33072,
+          33080,
+          35072,
+          35080,
+          35104,
+          35112,
+          35088,
+          35096,
+          35120,
+          35128,
+          37120,
+          37128,
+          37152,
+          37160,
+          37136,
+          37144,
+          37168,
+          39176,
+          39200
+        ]
+      }
+    ],
+    "alias_record": [
+      305,
+      403,
+      1,
+      6,
+      23,
+      6,
+      1,
+      6,
+      1,
+      0
+    ],
+    "baseline_decoded_sha256": "229bf347739942fb556e9c15ced5ed83827983356f632c1e57a64cdca3fa1d67"
+  },
+  "warning": [
+    {
+      "file": "warning_eng.tpl",
+      "style": "gray",
+      "rect": [
+        272,
+        224,
+        600,
+        276
+      ],
+      "source_sha256": "1f289ff431da5aa6e1169c8fd3981b86b790b3c81675dbce466b67bf20c4576e",
+      "source_roi_sha256": "026bb5c0cb7168a3bb7f54d6ac7a76c4c3917d1d80c28b06b335aa27258001c2",
+      "baseline_roi_sha256": "05fd1e58d75a88106bc57f90637fef39841b934fb62d05bec3def521e6e701f0",
+      "png": "warning_eng_gray.png",
+      "TR": "Oynarken etrafınızda yeterli\nboş alan bırakın."
+    },
+    {
+      "file": "warning_eng.tpl",
+      "style": "cyan",
+      "rect": [
+        40,
+        360,
+        610,
+        438
+      ],
+      "source_sha256": "1f289ff431da5aa6e1169c8fd3981b86b790b3c81675dbce466b67bf20c4576e",
+      "source_roi_sha256": "4a91f2c490289f067a39af273185e6afd2a0a0c5213a0247c1b7cd906ae07b9f",
+      "baseline_roi_sha256": "81ca8e9b62bc7fd27e3d77eedf2d0ca9254cfd41d37f23e39544386f9b3e4694",
+      "png": "warning_eng_cyan.png",
+      "TR": "Wii Remote'un bilek kayışını takıp sıkın.\nWii Remote'u sıkıca tutun ve bırakmayın.\nWii Remote koruyucu kılıfını kullanın."
+    },
+    {
+      "file": "warningExt_eng.tpl",
+      "style": "gray",
+      "rect": [
+        294,
+        224,
+        600,
+        324
+      ],
+      "source_sha256": "d53cac332f7890c537361c5fcbfa6ba8fd6710bc13a8dad456b473313d02c406",
+      "source_roi_sha256": "b0a09337e50026134258bb11938af619cd160178aaeb97f520201d4079b85adc",
+      "baseline_roi_sha256": "3878842004da30571777565bba50aed827d8e16a30f9159161c66f69513d3654",
+      "png": "warningExt_eng_gray.png",
+      "TR": "Wii Remote'a bağlı bir\nkumanda kullanırken bilek\nkayışını bağlantı\nkancasından geçirin."
+    },
+    {
+      "file": "warningExt_eng.tpl",
+      "style": "cyan",
+      "rect": [
+        40,
+        360,
+        610,
+        438
+      ],
+      "source_sha256": "d53cac332f7890c537361c5fcbfa6ba8fd6710bc13a8dad456b473313d02c406",
+      "source_roi_sha256": "4a91f2c490289f067a39af273185e6afd2a0a0c5213a0247c1b7cd906ae07b9f",
+      "baseline_roi_sha256": "81ca8e9b62bc7fd27e3d77eedf2d0ca9254cfd41d37f23e39544386f9b3e4694",
+      "png": "warningExt_eng_cyan.png",
+      "TR": "Wii Remote'un bilek kayışını takıp sıkın.\nWii Remote'u sıkıca tutun ve bırakmayın.\nWii Remote koruyucu kılıfını kullanın."
+    }
+  ],
+  "home": {
+    "source_archive_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+    "font_member": "RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+    "source_font_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+    "source_font_texture_sha256": "5c1237ce9975ac2afb5cd4a419e7f6e0925f6b36f226f1582f68ec6b084f8bfb",
+    "baseline_font_sha256": "054fd71c67e89c4de8c25b4c9a53e9ddbc3425f2d709cdd28ae0c5a446eb493e",
+    "labels": [
+      {
+        "member": "tx_btn_00.tpl",
+        "source_sha256": "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437",
+        "header_hex": "0020af30000000010000000c00000014000000000028008800000000000000400000000000000000000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          20,
+          5,
+          118,
+          35
+        ],
+        "target_bbox": [
+          28,
+          4,
+          110,
+          36
+        ],
+        "size": [
+          136,
+          40
+        ],
+        "TR": "Kapat",
+        "png": "tx_btn_00.tpl.png",
+        "baseline_sha256": "c9e03af25097823995a8a3e2e73550e51785212786fd8f456f9a2ac3cda27f7a"
+      },
+      {
+        "member": "tx_btn_L_00.tpl",
+        "source_sha256": "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70",
+        "header_hex": "0020af30000000010000000c0000001400000000004000f000000000000000400000000000000000000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          61,
+          21,
+          178,
+          43
+        ],
+        "target_bbox": [
+          33,
+          20,
+          204,
+          44
+        ],
+        "size": [
+          240,
+          64
+        ],
+        "TR": "Wii Menüsü",
+        "png": "tx_btn_L_00.tpl.png",
+        "baseline_sha256": "95e001f8506b4e4785aaa58d86bfdd8a16daedf75b87467ccf7012fa953aa053"
+      },
+      {
+        "member": "tx_btn_L_11.tpl",
+        "source_sha256": "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c",
+        "header_hex": "0020af30000000010000000c0000001400000000004000f000000000000000400000000000000000000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          85,
+          21,
+          157,
+          43
+        ],
+        "target_bbox": [
+          82,
+          20,
+          158,
+          44
+        ],
+        "size": [
+          240,
+          64
+        ],
+        "TR": "Sıfırla",
+        "png": "tx_btn_L_11.tpl.png",
+        "baseline_sha256": "7a27285b46702f491eb2afbccab5cd544cb69a61a31336008be8c803dd6600ef"
+      },
+      {
+        "member": "tx_cntrl_00.tpl",
+        "source_sha256": "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86",
+        "header_hex": "0020af30000000010000000c0000001400000000002001a800000000000000400000000000000000000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          82,
+          4,
+          342,
+          31
+        ],
+        "target_bbox": [
+          65,
+          3,
+          357,
+          32
+        ],
+        "size": [
+          424,
+          32
+        ],
+        "TR": "Wii Kumandası Ayarları",
+        "png": "tx_cntrl_00.tpl.png",
+        "baseline_sha256": "36bc25ece9c38d720bf21852a901c839763a27a16267126c5f7cc88fa950bc13"
+      },
+      {
+        "member": "tx_cntrl_01.tpl",
+        "source_sha256": "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced",
+        "header_hex": "0020af30000000010000000c0000001400000000002001a800000000000000400000000000000000000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          42,
+          4,
+          382,
+          31
+        ],
+        "target_bbox": [
+          12,
+          3,
+          411,
+          32
+        ],
+        "size": [
+          424,
+          32
+        ],
+        "TR": "Wii Kumandası Ayarlarını Kapat",
+        "png": "tx_cntrl_01.tpl.png",
+        "baseline_sha256": "c52bf8d2dc11610a0f5412068ed550d46889825fec9fc8520eb0a9d7114486f2"
+      },
+      {
+        "member": "tx_msgBtn_00.tpl",
+        "source_sha256": "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d",
+        "header_hex": "0020af30000000010000000c0000001400000000002000c800000000000000400000000000000000000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          77,
+          5,
+          122,
+          27
+        ],
+        "target_bbox": [
+          71,
+          4,
+          130,
+          28
+        ],
+        "size": [
+          200,
+          32
+        ],
+        "TR": "Evet",
+        "png": "tx_msgBtn_00.tpl.png",
+        "baseline_sha256": "e95848e319b617df5b906904ea245d3442daa1991fbf14b262b939fdff0b73bb"
+      },
+      {
+        "member": "tx_msgBtn_01.tpl",
+        "source_sha256": "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff",
+        "header_hex": "0020af30000000010000000c0000001400000000002000c800000000000000400000000000000000000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          84,
+          5,
+          118,
+          27
+        ],
+        "target_bbox": [
+          72,
+          4,
+          129,
+          28
+        ],
+        "size": [
+          200,
+          32
+        ],
+        "TR": "Hayır",
+        "png": "tx_msgBtn_01.tpl.png",
+        "baseline_sha256": "f91a31a86f3c97d25528339f2df71d6b7bfe9dfcfb41cd4d0fd73c7b0a2ef578"
+      },
+      {
+        "member": "tx_optnBtn_10.tpl",
+        "source_sha256": "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42",
+        "header_hex": "0020af30000000010000000c00000014000000000040008000000000000000400000000100000001000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          47,
+          21,
+          81,
+          43
+        ],
+        "target_bbox": [
+          40,
+          20,
+          88,
+          44
+        ],
+        "size": [
+          128,
+          64
+        ],
+        "TR": "Açık",
+        "png": "tx_optnBtn_10.tpl.png",
+        "baseline_sha256": "e8b28d9507c1a54044c9a25bfbe9796b8de2f522bdc3c290ece956a3d3cda460"
+      },
+      {
+        "member": "tx_optnBtn_11.tpl",
+        "source_sha256": "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11",
+        "header_hex": "0020af30000000010000000c00000014000000000040008000000000000000400000000100000001000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          48,
+          21,
+          82,
+          43
+        ],
+        "target_bbox": [
+          34,
+          20,
+          94,
+          44
+        ],
+        "size": [
+          128,
+          64
+        ],
+        "TR": "Kapalı",
+        "png": "tx_optnBtn_11.tpl.png",
+        "baseline_sha256": "3f74c8045e5d33adad8cb9e0c3e17fb5cf4a207576efea01796afe365dffa5e2"
+      },
+      {
+        "member": "tx_optnBtn_20.tpl",
+        "source_sha256": "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e",
+        "header_hex": "0020af30000000010000000c00000014000000000040014000000000000000400000000000000000000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          93,
+          21,
+          229,
+          43
+        ],
+        "target_bbox": [
+          77,
+          20,
+          241,
+          44
+        ],
+        "size": [
+          320,
+          64
+        ],
+        "TR": "Yeniden Bağlan",
+        "png": "tx_optnBtn_20.tpl.png",
+        "baseline_sha256": "4279d7c1c7f7fab6aea03952dbfaa67ab2e4fd1f60a4f8ac1b5c060e77a73c19"
+      },
+      {
+        "member": "tx_optn_00.tpl",
+        "source_sha256": "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504",
+        "header_hex": "0020af30000000010000000c00000014000000000040007000000000000000400000000000000000000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          8,
+          21,
+          104,
+          43
+        ],
+        "target_bbox": [
+          33,
+          20,
+          80,
+          44
+        ],
+        "size": [
+          112,
+          64
+        ],
+        "TR": "Ses",
+        "png": "tx_optn_00.tpl.png",
+        "baseline_sha256": "6c365ae6ab8881ee43fb1710b62cb3ab9f5b94e2f476386931ff2f4788aab87b"
+      },
+      {
+        "member": "tx_optn_10.tpl",
+        "source_sha256": "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362",
+        "header_hex": "0020af30000000010000000c00000014000000000040007000000000000000400000000000000000000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          10,
+          21,
+          104,
+          43
+        ],
+        "target_bbox": [
+          10,
+          20,
+          100,
+          44
+        ],
+        "size": [
+          112,
+          64
+        ],
+        "TR": "Titreşim",
+        "png": "tx_optn_10.tpl.png",
+        "baseline_sha256": "fbbdc7739d98f44225b5e551190a4605928f2bed4067ec483d0870df09455633"
+      },
+      {
+        "member": "tx_optn_20.tpl",
+        "source_sha256": "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f",
+        "header_hex": "0020af30000000010000000c00000014000000000040007000000000000000400000000000000000000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          0,
+          21,
+          112,
+          43
+        ],
+        "target_bbox": [
+          2,
+          20,
+          84,
+          44
+        ],
+        "size": [
+          112,
+          64
+        ],
+        "TR": "Bağlantı",
+        "png": "tx_optn_20.tpl.png",
+        "baseline_sha256": "b3d30b528a82bc08a890a8b36dc05bbbe73010a66955fdd6b47403c39ccc0d7d"
+      },
+      {
+        "member": "tx_ttl_wrd_a.tpl",
+        "source_sha256": "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3",
+        "header_hex": "0020af30000000010000000c00000014000000000028017000000000000000400000000000000000000000010000000100000000000000000000000000000000",
+        "source_bbox": [
+          1,
+          5,
+          222,
+          35
+        ],
+        "target_bbox": [
+          4,
+          5,
+          281,
+          35
+        ],
+        "size": [
+          368,
+          40
+        ],
+        "TR": "HOME Menüsü",
+        "png": "tx_ttl_wrd_a.tpl.png",
+        "baseline_sha256": "e6354a91133e17db23b5ad4896b3f32d2a1740942dd2f34831874d4956dc6c27"
+      }
+    ],
+    "cells": [
+      {
+        "codepoint": 246,
+        "gid": 108,
+        "donor_gid": 37,
+        "metrics": [
+          1,
+          13,
+          16
+        ],
+        "donor_roi_sha256": "28bd8df42eeafdee9cf48d9c0df0fc3914a9ae4fa6a836116dc72a0ddf23edbb",
+        "source_empty_roi_sha256": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89",
+        "png": "home_glyph_00f6.png",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_roi_sha256": "3f5cbef3d24c7a340f3664c15002a8c4c05cf412780aae4c2f5cfb6e0e94e992"
+      },
+      {
+        "codepoint": 287,
+        "gid": 109,
+        "donor_gid": 29,
+        "metrics": [
+          1,
+          13,
+          15
+        ],
+        "donor_roi_sha256": "9c42551cf211bfb54a074e6e5b69a6dfae2c092f0c94e97926eecbb28707a8e6",
+        "source_empty_roi_sha256": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89",
+        "png": "home_glyph_011f.png",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_roi_sha256": "e715eebf5d871f345023c8985c1a3e9ac92c41e4cfa644e328aa224792d2281e"
+      },
+      {
+        "codepoint": 305,
+        "gid": 110,
+        "donor_gid": 31,
+        "metrics": [
+          1,
+          7,
+          9
+        ],
+        "donor_roi_sha256": "ec869ab7f28e346de0874cd19980d854cabc2a17cf8e85162c8d233d65909c3e",
+        "source_empty_roi_sha256": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89",
+        "png": "home_glyph_0131.png",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_roi_sha256": "f9cbed81fc306f62748cc47e3d5b006503de084ecd2be6f77bfffcd8e4a88586"
+      },
+      {
+        "codepoint": 351,
+        "gid": 111,
+        "donor_gid": 41,
+        "metrics": [
+          2,
+          10,
+          13
+        ],
+        "donor_roi_sha256": "9d96c0fa4c1a240c4d9caf8ea0e3a1470d070de6df04cdd72d4794f12e6045c3",
+        "source_empty_roi_sha256": "0a2d80da374693d0dc29164985bc4ce84b1ff9bfd5db0354c51fe9a861b1fc89",
+        "png": "home_glyph_015f.png",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_roi_sha256": "de8bafddc457b8db83758f6d1a211790bb6c4b124755848a3942baed424f3eef"
+      }
+    ]
+  }
+}

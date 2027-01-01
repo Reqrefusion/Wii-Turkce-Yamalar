@@ -1,0 +1,205 @@
+{
+  "game": "SFIP01",
+  "main_format": "MSBT UTF8",
+  "identity": "same unique ASCII LBL1 names and TXT2 index vector across all 10 locale banks",
+  "legacy": "separate test/example string corpus, not merged with gameplay; XML/STR IDs independent; XMB schema only",
+  "missing_main_locales": [
+    "Chinese",
+    "Korean",
+    "Portuguese"
+  ],
+  "files": {
+    "/Scripts/common/UI/Strings_Dutch.msbt": {
+      "sha256": "de7ff4d2d2676f697f28ab0667d9213860edc4f7b16c426d26be26c942f1bce9",
+      "size": 145792,
+      "records": 2425,
+      "nonempty": 2424,
+      "section_SHA": {
+        "LBL1": "f24dd6ff87912746af4ea3c6f163f4ce1e2bcf4f4cd221eea87d7495c4c97171",
+        "ATR1": "f80d3a8c7968f94434de624818849e541e7b79495027d59987f46ef34e81f84b",
+        "TXT2": "1bb2d097c8b40d22e3fc2ac2e744e59e13571cfda37e77e0b30cef00ee2c1e92"
+      }
+    },
+    "/Scripts/common/UI/Strings_EU_English.msbt": {
+      "sha256": "0109d05ea3d810d7f62ffc944be622c99127ea0827395fb0eb381aea1b57a11f",
+      "size": 138480,
+      "records": 2425,
+      "nonempty": 2424,
+      "section_SHA": {
+        "LBL1": "f24dd6ff87912746af4ea3c6f163f4ce1e2bcf4f4cd221eea87d7495c4c97171",
+        "ATR1": "f80d3a8c7968f94434de624818849e541e7b79495027d59987f46ef34e81f84b",
+        "TXT2": "82dcfd1623ca497a25862739951b1e1ea43948c0c31a903f10c0d2da58cf3891"
+      }
+    },
+    "/Scripts/common/UI/Strings_EU_French.msbt": {
+      "sha256": "e6e94b7d5f4bb2be13ded7e8e29cd77c1e93314f20a41c6582a6ffdb150492d3",
+      "size": 153920,
+      "records": 2425,
+      "nonempty": 2423,
+      "section_SHA": {
+        "LBL1": "f24dd6ff87912746af4ea3c6f163f4ce1e2bcf4f4cd221eea87d7495c4c97171",
+        "ATR1": "f80d3a8c7968f94434de624818849e541e7b79495027d59987f46ef34e81f84b",
+        "TXT2": "fd7c34e320c96c4e45a2de32740d9f99c249d9211a66242452ef3f50aad40721"
+      }
+    },
+    "/Scripts/common/UI/Strings_EU_German.msbt": {
+      "sha256": "bdd79303bdc999d0a19e44b8fdeca48d0f3411392965b620cf449c2b4c4374fd",
+      "size": 150992,
+      "records": 2425,
+      "nonempty": 2424,
+      "section_SHA": {
+        "LBL1": "f24dd6ff87912746af4ea3c6f163f4ce1e2bcf4f4cd221eea87d7495c4c97171",
+        "ATR1": "f80d3a8c7968f94434de624818849e541e7b79495027d59987f46ef34e81f84b",
+        "TXT2": "c1a828e8f8b92bf08a8926b9620fc9e6335e05a68d7f0a48ec657f3e3efb256e"
+      }
+    },
+    "/Scripts/common/UI/Strings_EU_Italian.msbt": {
+      "sha256": "5ba0f9487bc042d33a96bd6d3aa9b5ae661e8a9cdc26128aff3531348df1fa68",
+      "size": 149920,
+      "records": 2425,
+      "nonempty": 2420,
+      "section_SHA": {
+        "LBL1": "f24dd6ff87912746af4ea3c6f163f4ce1e2bcf4f4cd221eea87d7495c4c97171",
+        "ATR1": "f80d3a8c7968f94434de624818849e541e7b79495027d59987f46ef34e81f84b",
+        "TXT2": "44603a3da5d2c6964ccdf277e3a648456d109239b5ada225cc3cc5a7b733dcc8"
+      }
+    },
+    "/Scripts/common/UI/Strings_EU_Spanish.msbt": {
+      "sha256": "f256f4aff8ccac4e8abb640d8c91fa5b1c87fa884871bafa4de15b6c052ee460",
+      "size": 146384,
+      "records": 2425,
+      "nonempty": 2425,
+      "section_SHA": {
+        "LBL1": "f24dd6ff87912746af4ea3c6f163f4ce1e2bcf4f4cd221eea87d7495c4c97171",
+        "ATR1": "f80d3a8c7968f94434de624818849e541e7b79495027d59987f46ef34e81f84b",
+        "TXT2": "64985b5edf685841d68a09b367122b7358d0b1dcd242a8a358bb0b9a502e70b8"
+      }
+    },
+    "/Scripts/common/UI/Strings_JP_Japanese.msbt": {
+      "sha256": "253170b341e97f81dc3790da6c8a16bb8cde10b55613f652de98a5a48f464e1d",
+      "size": 79040,
+      "records": 2425,
+      "nonempty": 0,
+      "section_SHA": {
+        "LBL1": "f24dd6ff87912746af4ea3c6f163f4ce1e2bcf4f4cd221eea87d7495c4c97171",
+        "ATR1": "f80d3a8c7968f94434de624818849e541e7b79495027d59987f46ef34e81f84b",
+        "TXT2": "9e1a8a5659640f5c6ed76862414e0e3ced4b9c87f6bd0b3481738bebb15e1eae"
+      }
+    },
+    "/Scripts/common/UI/Strings_US_English.msbt": {
+      "sha256": "a0fec6665f588b37789034c809ebdc6f761da1f2bfe397797079fc9a86c381fb",
+      "size": 135936,
+      "records": 2425,
+      "nonempty": 2424,
+      "section_SHA": {
+        "LBL1": "f24dd6ff87912746af4ea3c6f163f4ce1e2bcf4f4cd221eea87d7495c4c97171",
+        "ATR1": "f80d3a8c7968f94434de624818849e541e7b79495027d59987f46ef34e81f84b",
+        "TXT2": "63d409c0ddbec7569e4e0303b572dfac2a8f3f7d4ef73c724c79a672e227c3a0"
+      }
+    },
+    "/Scripts/common/UI/Strings_US_French.msbt": {
+      "sha256": "253170b341e97f81dc3790da6c8a16bb8cde10b55613f652de98a5a48f464e1d",
+      "size": 79040,
+      "records": 2425,
+      "nonempty": 0,
+      "section_SHA": {
+        "LBL1": "f24dd6ff87912746af4ea3c6f163f4ce1e2bcf4f4cd221eea87d7495c4c97171",
+        "ATR1": "f80d3a8c7968f94434de624818849e541e7b79495027d59987f46ef34e81f84b",
+        "TXT2": "9e1a8a5659640f5c6ed76862414e0e3ced4b9c87f6bd0b3481738bebb15e1eae"
+      }
+    },
+    "/Scripts/common/UI/Strings_US_Spanish.msbt": {
+      "sha256": "253170b341e97f81dc3790da6c8a16bb8cde10b55613f652de98a5a48f464e1d",
+      "size": 79040,
+      "records": 2425,
+      "nonempty": 0,
+      "section_SHA": {
+        "LBL1": "f24dd6ff87912746af4ea3c6f163f4ce1e2bcf4f4cd221eea87d7495c4c97171",
+        "ATR1": "f80d3a8c7968f94434de624818849e541e7b79495027d59987f46ef34e81f84b",
+        "TXT2": "9e1a8a5659640f5c6ed76862414e0e3ced4b9c87f6bd0b3481738bebb15e1eae"
+      }
+    },
+    "/Scripts/common/UI/Strings_English.str": {
+      "sha256": "96ab2457f9119a7d74c76fa55594a080ea435a931cf7be32746d4bb2c6176976",
+      "size": 111,
+      "format": "legacy STR",
+      "language_id": 0,
+      "ids": [
+        "21a99719",
+        "21a9971a",
+        "3ae47039"
+      ],
+      "empty_bank": false,
+      "raw_hex": "e762375a0000000000014fb7ebba5dd30000000321a997190000000b21a9971a0000001f3ae47039000000000000003f48656c6c6f310a776f77004e6163686920796f752061726520636f6f6c21004772656574696e6733204772656574696e6733212120596f20596f20596f2100"
+    },
+    "/Scripts/common/UI/Strings_French.str": {
+      "sha256": "8212420056c6fcb8c283298453711346b6a9347370597c196328bcd1225fc5ca",
+      "size": 24,
+      "format": "legacy STR",
+      "language_id": 4,
+      "ids": [],
+      "empty_bank": true,
+      "raw_hex": "e762375a0000000400014fb7ebba5dd30000000000000000"
+    },
+    "/Scripts/common/UI/Strings_German.str": {
+      "sha256": "bc10c2dd3e966decde5a8e388eacfd9b57073b0ed3e729dde71b1df97521ac49",
+      "size": 24,
+      "format": "legacy STR",
+      "language_id": 5,
+      "ids": [],
+      "empty_bank": true,
+      "raw_hex": "e762375a0000000500014fb7ebba5dd30000000000000000"
+    },
+    "/Scripts/common/UI/Strings_Japanese.str": {
+      "sha256": "94fea3cb345317c1b2ceedd6879e05c50e5dba43445144f71655a9b9fd8272a5",
+      "size": 81,
+      "format": "legacy STR",
+      "language_id": 2,
+      "ids": [
+        "21a99719",
+        "21a9971a",
+        "3ae47039"
+      ],
+      "empty_bank": false,
+      "raw_hex": "e762375a0000000200014fb7ebba5dd30000000321a997190000000a21a9971a000000143ae470390000000000000021e3839ce3839ee3839200e38386e382b8e382a900e382b0e383abe383bce3839700"
+    },
+    "/Scripts/common/UI/Strings_Spanish.str": {
+      "sha256": "c6191ed5466308d573fe8a625c0cf24c92bba503ab9f8b1695b13e2a2028511c",
+      "size": 24,
+      "format": "legacy STR",
+      "language_id": 1,
+      "ids": [],
+      "empty_bank": true,
+      "raw_hex": "e762375a0000000100014fb7ebba5dd30000000000000000"
+    },
+    "/Scripts/common/UI/Strings.xml": {
+      "sha256": "f151c46454cfe912bc902e0b3c78bcad9ccc05b826347066921434c5b299d088",
+      "size": 616,
+      "format": "legacy XML",
+      "raw_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d225554462d38223f3e0d0a0d0a3c537472696e675461626c653e0d0a202020203c537472696e67204944203d20224772656574696e67223e0d0a20202020202020203c456e676c6973683e48656c6c6f315c6e776f773c2f456e676c6973683e0d0a20202020202020203c4a6170616e6573653ee3839ce3839ee383923c2f4a6170616e6573653e0d0a20202020202020203c4368696e6573653ee582b73c2f4368696e6573653e0d0a202020203c2f537472696e673e0d0a202020200d0a202020203c537472696e67204944203d20224772656574696e6732223e0d0a20202020202020203c456e676c6973683e4e6163686920796f752061726520636f6f6c213c2f456e676c6973683e0d0a20202020202020203c4a6170616e6573653ee38386e382b8e382a93c2f4a6170616e6573653e0d0a20202020202020203c4368696e6573653ee6a193e6a290e582853c2f4368696e6573653e0d0a202020203c2f537472696e673e0d0a090d0a202020203c537472696e67204944203d20224772656574696e6733223e0d0a20202020202020203c456e676c6973683e4772656574696e6733204772656574696e6733212120596f20596f20596f213c2f456e676c6973683e0d0a20202020202020203c4a6170616e6573653ee382b0e383abe383bce383973c2f4a6170616e6573653e0d0a20202020202020203c4368696e6573653ee585a7e59cb0e698a8e697a5e5aea3e5b883e68ea8e587ba3c2f4368696e6573653e0d0a202020203c2f537472696e673e0d0a090d0a3c2f537472696e675461626c653e0d0a"
+    },
+    "/Scripts/common/UI/Strings.xmb": {
+      "sha256": "f12d687a73b93b6dc7cc826854097c84202b3d55deb00e7b2cdf1f738e3e1816",
+      "size": 268,
+      "format": "legacy XMB schema",
+      "raw_hex": "4c000000537472696e675461626c6500537472696e67004944004772656574696e6700456e676c697368004a6170616e657365004368696e657365004772656574696e6732004772656574696e6733000d0000000300000000000000ffffffff000000000c000000000000000100000016000000130000001f00000001000000000000002700000001000000000000003000000001000000000000000c000000000000000100000038000000130000001f00000005000000000000002700000005000000000000003000000005000000000000000c000000000000000100000042000000130000001f0000000900000000000000270000000900000000000000300000000900000000000000",
+      "schema_names": [
+        "StringTable",
+        "String",
+        "ID",
+        "Greeting",
+        "English",
+        "Japanese",
+        "Chinese",
+        "Greeting2",
+        "Greeting3"
+      ]
+    }
+  },
+  "counts": {
+    "native_labels": 2425,
+    "physical_main": 24250,
+    "filled": 16964,
+    "legacy_rows": 18
+  }
+}

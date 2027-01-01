@@ -1,0 +1,74 @@
+{
+  "A": {
+    "source_base_sha256": [
+      "f0d6aacb8686234e5df3736b09678ee0caec840a3ba682604f52cfea4bd911bb",
+      "e603ee1af73436a302b453cbb35d7d58b79f2da3c70bdc6e71f5976b9eff2a67"
+    ],
+    "source_screen_sha256": "ccea624b3ddea48c924269c0d93374385d883c7438e5780cdf6c8b013575cd3e",
+    "target_screen_sha256": "f76dea4c4a21dcc07d3cb7b605e10d503d4eb9232dfcbeaa4f82d1350c1c29f8",
+    "TR_gray": "Oyun sırasında çevrenizde\nyeterli boş alan bırakın.",
+    "TR_blue": "Bilek kayışını takıp sıkın.\nWii Remote’u sıkıca tutun ve bırakmayın.\nWii Remote koruyucu kılıfını kullanın.",
+    "regions": [
+      {
+        "png": "A_0.png",
+        "box": [
+          464,
+          240,
+          764,
+          288
+        ],
+        "source_pixel_sha256": "806047acd1f83ad521af50eab281965ace87a1da2c385ce3d6f4a8575d6a878a",
+        "target_pixel_sha256": "d72783cab22c5fbfde5231927d1017ac11a0c40f8c9bc773edd5c27af52243be",
+        "painted_pixels": 7831
+      },
+      {
+        "png": "A_1.png",
+        "box": [
+          232,
+          376,
+          788,
+          452
+        ],
+        "source_pixel_sha256": "7a8f9e9875a13c021a5af98ce99e00bd8bbccf838ae85aad614f5fa19a26b9aa",
+        "target_pixel_sha256": "ff1ef246a9c0cf3edf7e770cf3dcb55fa6ea1218816de084bca55eeef0216231",
+        "painted_pixels": 21073
+      }
+    ]
+  },
+  "B": {
+    "source_base_sha256": [
+      "97247402b277d02eeb5c3e3d30a3f842a8c0ea090400a03a68d9e022642ae20c",
+      "2c4056c2095b5cfd6ca86e37b1d9c55903721bb4fda1794f7e336e89cb555877"
+    ],
+    "source_screen_sha256": "a3237a5b58fd2e91148b862352610ad3d424169bd9f40e29fba33fae7cad627d",
+    "target_screen_sha256": "29587dfb34ac3207cdad3948f8c2cc003a25e609a749b16816dd03a350834f55",
+    "TR_gray": "Wii Remote’a bir kontrolcü\nbağladığınızda bilek kayışını\nbağlantı kancasından geçirin.",
+    "TR_blue": "Bilek kayışını takıp sıkın.\nWii Remote’u sıkıca tutun ve bırakmayın.\nWii Remote koruyucu kılıfını kullanın.",
+    "regions": [
+      {
+        "png": "B_0.png",
+        "box": [
+          488,
+          240,
+          757,
+          340
+        ],
+        "source_pixel_sha256": "2e47c5d3c38ccae5665b94c8e8e94a28b9505161cb9c108e86c750bd521c47e9",
+        "target_pixel_sha256": "3791f7557212fe8597aa2458c6ec932a9c4d1426e95768d5fb648b28b9c0380f",
+        "painted_pixels": 14871
+      },
+      {
+        "png": "B_1.png",
+        "box": [
+          232,
+          376,
+          788,
+          452
+        ],
+        "source_pixel_sha256": "7a8f9e9875a13c021a5af98ce99e00bd8bbccf838ae85aad614f5fa19a26b9aa",
+        "target_pixel_sha256": "ff1ef246a9c0cf3edf7e770cf3dcb55fa6ea1218816de084bca55eeef0216231",
+        "painted_pixels": 21073
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SAVX" developer="5G" />
+  <options>
+    <section name="Alvin ve Sincaplar 2 Türkçe Yama">
+      <option name="Türkçe metin (İngilizce)" id="tr_yama" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/language.lua" external="SAVX5G/files/language.lua" />
+    <file disc="/Platform/Wii/SumoTool/CheatMenu/CheatMenu_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/CheatMenu/CheatMenu_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/ContinueMenu/ContinueMenu_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/ContinueMenu/ContinueMenu_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/Credits/Credits_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/Credits/Credits_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/EndGameSummary/EndGameSummary_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/EndGameSummary/EndGameSummary_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/Interstitials/Interstitials_3PANEL_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/Interstitials/Interstitials_3PANEL_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/Interstitials/Interstitials_DIALOG_BG_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/Interstitials/Interstitials_DIALOG_BG_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/LoadingScreen/LoadingScreen_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/LoadingScreen/LoadingScreen_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/MainMenu/MainMenu_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/MainMenu/MainMenu_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/MemCardMsgs/MCMsgs_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/MemCardMsgs/MCMsgs_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/MultiplayerMenu/MultiplayerMenu_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/MultiplayerMenu/MultiplayerMenu_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/MusicCatcher/MusicCatcher_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/MusicCatcher/MusicCatcher_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/PauseMenu/PauseMenu_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/PauseMenu/PauseMenu_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/Pop_ups/EU_Pop_ups_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/Pop_ups/EU_Pop_ups_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/Pop_ups/UK_Pop_ups_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/Pop_ups/UK_Pop_ups_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/Pop_ups/US_Pop_ups_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/Pop_ups/US_Pop_ups_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/Splash_screens/Splash_screens_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/Splash_screens/Splash_screens_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/Tutorials/Tutorials_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/Tutorials/Tutorials_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/WorldMap/worldmap_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/WorldMap/worldmap_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/jukebox/jukebox_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/jukebox/jukebox_EN.dat" />
+    <file disc="/Platform/Wii/SumoTool/optionsmenu/options_menu_EN.dat" external="SAVX5G/files/Platform/Wii/SumoTool/optionsmenu/options_menu_EN.dat" />
+    <file disc="/HomeButton2/homeBtn_ENG.arc" external="SAVX5G/files/HomeButton2/homeBtn_ENG.arc" />
+  </patch>
+</wiidisc>

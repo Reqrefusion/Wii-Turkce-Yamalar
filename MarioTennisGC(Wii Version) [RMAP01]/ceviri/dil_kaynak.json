@@ -1,0 +1,198 @@
+{
+  "source_fst_inventory_sha256": "c0615357c415b23db1997ddb90156709a61091642c7cb0c5732044008d835124",
+  "FST_files": 3694,
+  "all_STPL": 2631,
+  "locale_counts": [
+    {
+      "locale": "",
+      "family": "common_graphics",
+      "banks": 260
+    },
+    {
+      "locale": "noaeng",
+      "family": "grp",
+      "banks": 191
+    },
+    {
+      "locale": "noaeng",
+      "family": "textures_l10n",
+      "banks": 108
+    },
+    {
+      "locale": "noafra",
+      "family": "grp",
+      "banks": 190
+    },
+    {
+      "locale": "noafra",
+      "family": "textures_l10n",
+      "banks": 106
+    },
+    {
+      "locale": "noaspa",
+      "family": "grp",
+      "banks": 190
+    },
+    {
+      "locale": "noaspa",
+      "family": "textures_l10n",
+      "banks": 106
+    },
+    {
+      "locale": "noeeng",
+      "family": "grp",
+      "banks": 190
+    },
+    {
+      "locale": "noeeng",
+      "family": "textures_l10n",
+      "banks": 106
+    },
+    {
+      "locale": "noefra",
+      "family": "grp",
+      "banks": 190
+    },
+    {
+      "locale": "noefra",
+      "family": "textures_l10n",
+      "banks": 106
+    },
+    {
+      "locale": "noeger",
+      "family": "grp",
+      "banks": 190
+    },
+    {
+      "locale": "noeger",
+      "family": "textures_l10n",
+      "banks": 106
+    },
+    {
+      "locale": "noeita",
+      "family": "grp",
+      "banks": 190
+    },
+    {
+      "locale": "noeita",
+      "family": "textures_l10n",
+      "banks": 106
+    },
+    {
+      "locale": "noespa",
+      "family": "grp",
+      "banks": 190
+    },
+    {
+      "locale": "noespa",
+      "family": "textures_l10n",
+      "banks": 106
+    }
+  ],
+  "languages": {
+    "noaeng": [
+      "EN",
+      "Main Menu",
+      "Options"
+    ],
+    "noafra": [
+      "FR",
+      "Menu principal",
+      "Options"
+    ],
+    "noaspa": [
+      "ES",
+      "Menú principal",
+      "Opciones"
+    ],
+    "noeeng": [
+      "EN",
+      "Main Menu",
+      "Options"
+    ],
+    "noefra": [
+      "FR",
+      "Menu principal",
+      "Options"
+    ],
+    "noeger": [
+      "DE",
+      "Hauptmenü",
+      "Optionen"
+    ],
+    "noeita": [
+      "IT",
+      "Menu Principale",
+      "Opzioni"
+    ],
+    "noespa": [
+      "ES",
+      "Menú principal",
+      "Opciones"
+    ]
+  },
+  "native_checked_banks": 262,
+  "native_selected_texture_rows": 1678,
+  "graphical_witnesses": 16,
+  "explicit_source_text_fields": 167,
+  "HOME": [
+    {
+      "path": "hbm/HomeButton2/home.csv",
+      "sha256": "670d37a7857c66f677580793bf561a6c42e1fe52c7577847a24d49e648d9a664",
+      "size": 4528,
+      "rows": 4,
+      "columns": 10
+    },
+    {
+      "path": "hbm/HomeButton2/home_nosave.csv",
+      "sha256": "c1add6f75385a4464b272dda1314cc5e3ba8fa7c2a2ecb6f83eac975bd270bf5",
+      "size": 3168,
+      "rows": 4,
+      "columns": 10
+    },
+    {
+      "path": "hbm/HomeButton3/home.csv",
+      "sha256": "670d37a7857c66f677580793bf561a6c42e1fe52c7577847a24d49e648d9a664",
+      "size": 4528,
+      "rows": 4,
+      "columns": 10
+    },
+    {
+      "path": "hbm/HomeButton3/home_nosave.csv",
+      "sha256": "c1add6f75385a4464b272dda1314cc5e3ba8fa7c2a2ecb6f83eac975bd270bf5",
+      "size": 3168,
+      "rows": 4,
+      "columns": 10
+    },
+    {
+      "path": "hbm/HomeButton3/network.csv",
+      "sha256": "e65e66e0a478f871192980eae6b24a13c20928c5598768aca1961d41ed6b336b",
+      "size": 1138,
+      "rows": 1,
+      "columns": 7
+    }
+  ],
+  "direct_text_candidate_paths": [
+    "blddate.dat",
+    "env0.dat",
+    "grp/court/peach/nurie/nuriwake01.dat",
+    "grp/court/peach/nurie/nuriwake_diddy.dat",
+    "grp/court/peach/nurie/nuriwake_koopa.dat",
+    "grp/court/peach/nurie/nuriwake_luigi.dat",
+    "grp/court/peach/nurie/nuriwake_luigi2.dat",
+    "grp/court/peach/nurie/nuriwake_mario.dat",
+    "grp/court/peach/nurie/nuriwake_mario2.dat",
+    "grp/court/peach/nurie/nuriwake_yoshi.dat",
+    "grp/court/peach/nurie/paintcircle.dat",
+    "grp/court/peach/nurie/painttex.dat",
+    "hbm/HomeButton2/config.txt",
+    "hbm/HomeButton2/home.csv",
+    "hbm/HomeButton2/home_nosave.csv",
+    "hbm/HomeButton3/config.txt",
+    "hbm/HomeButton3/home.csv",
+    "hbm/HomeButton3/home_nosave.csv",
+    "hbm/HomeButton3/network.csv",
+    "revsion.dat"
+  ],
+  "scope": "Only direct FST candidate inventory and actual selected STPL native texture metadata; opaque unrelated game containers are not claimed text-free. Other locale source banks listed by FST, only 16 visual witness labels transcribed."
+}

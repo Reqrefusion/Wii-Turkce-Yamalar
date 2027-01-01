@@ -1,0 +1,637 @@
+{
+  "C": {
+    "disc_path": "/files/C.arc",
+    "archive_size": 649895552,
+    "archive_sha256": "3134ecbb7d35d6ef2303a32add2742325599a96312cf6061640c0b1cc70f1e9b",
+    "members": {
+      "Achievements.loc": {
+        "path": "/Loc/Achievements.loc",
+        "node": 18680,
+        "offset": 549142560,
+        "size": 2182,
+        "sha256": "4449e2e47fa86f39091e2e3d20d8b0ddbe25d79a7d4d3d77435b7b647cc79644",
+        "input": "C/Achievements.loc"
+      },
+      "CarsFrontEndUI.loc": {
+        "path": "/Loc/CarsFrontEndUI.loc",
+        "node": 18681,
+        "offset": 549144768,
+        "size": 5218,
+        "sha256": "b3e6773d07371d0fa28a73e8b870506d7b69873ad2664b1b73336434c812fddb",
+        "input": "C/CarsFrontEndUI.loc"
+      },
+      "CommonUI.loc": {
+        "path": "/Loc/CommonUI.loc",
+        "node": 18685,
+        "offset": 549150368,
+        "size": 8046,
+        "sha256": "bf6f21ef9adeb04951cbd0ebb8a822ecaeaf8a28257f4cf2c8917c4aa76e4118",
+        "input": "C/CommonUI.loc"
+      },
+      "CutScene_1.loc": {
+        "path": "/Loc/CutScene_1.loc",
+        "node": 18687,
+        "offset": 549158496,
+        "size": 1426,
+        "sha256": "6468d908c7bb8c50c5234369e2aa8167690b21673481f01b9f96a1565c16ecc7",
+        "input": "C/CutScene_1.loc"
+      },
+      "EventInfo.loc": {
+        "path": "/Loc/EventInfo.loc",
+        "node": 18688,
+        "offset": 549159936,
+        "size": 14554,
+        "sha256": "0c82d078ed4b1c1bfd5814355dd49d4ce1bec19f49bcebee6b7854654754f69d",
+        "input": "C/EventInfo.loc"
+      },
+      "InGameUI.loc": {
+        "path": "/Loc/InGameUI.loc",
+        "node": 18689,
+        "offset": 549174496,
+        "size": 8150,
+        "sha256": "5a16540081f637b714b1ae738cadd3b1428ac209b47df929041fdc16581d22b1",
+        "input": "C/InGameUI.loc"
+      },
+      "LoadingTips.loc": {
+        "path": "/Loc/LoadingTips.loc",
+        "node": 18690,
+        "offset": 549182656,
+        "size": 571,
+        "sha256": "01993d9c4877bc3fc3cc6bcd36eb8f3b1a6edec67d2ad893e19c2e07bb5739d9",
+        "input": "C/LoadingTips.loc"
+      },
+      "MiniGames.loc": {
+        "path": "/Loc/MiniGames.loc",
+        "node": 18691,
+        "offset": 549183232,
+        "size": 508,
+        "sha256": "7666d7bdf03ca57c59322c07d16bbcea1c8a6f1c1b91d025be789b00fb71e461",
+        "input": "C/MiniGames.loc"
+      },
+      "RelayRaceUI.loc": {
+        "path": "/Loc/RelayRaceUI.loc",
+        "node": 18692,
+        "offset": 549183744,
+        "size": 162,
+        "sha256": "0da378cb7d61567a85bb9e3d39788144b3e710a88ad22a8a45bc7f023a199cef",
+        "input": "C/RelayRaceUI.loc"
+      },
+      "RustbucketUI.loc": {
+        "path": "/Loc/RustbucketUI.loc",
+        "node": 18693,
+        "offset": 549183936,
+        "size": 165,
+        "sha256": "b2525f8ff111cdb5bb5d877ca8c6dc6ab770e0297805f2f6cb52c800ee22e4bf",
+        "input": "C/RustbucketUI.loc"
+      },
+      "TRC_PS2.loc": {
+        "path": "/Loc/TRC_PS2.loc",
+        "node": 18694,
+        "offset": 549184128,
+        "size": 3352,
+        "sha256": "73dbad5c14db68a74e49fff8954885cabd7ea74b604a643866063a464a31de7b",
+        "input": "C/TRC_PS2.loc"
+      },
+      "TRC_PS3.loc": {
+        "path": "/Loc/TRC_PS3.loc",
+        "node": 18695,
+        "offset": 549187488,
+        "size": 3913,
+        "sha256": "c23e05f717a5296c73b4518f79e7200c874f4db06dd492db0e91136bbee386ec",
+        "input": "C/TRC_PS3.loc"
+      },
+      "TRC_WII.loc": {
+        "path": "/Loc/TRC_WII.loc",
+        "node": 18696,
+        "offset": 549191424,
+        "size": 3780,
+        "sha256": "53a2f61b40458fa9f0d9030c3e8bac9126e68ccac1f44c0c6560ec9cbed2a5b0",
+        "input": "C/TRC_WII.loc"
+      },
+      "TRC_WII_EU.loc": {
+        "path": "/Loc/TRC_WII_EU.loc",
+        "node": 18697,
+        "offset": 549195232,
+        "size": 3780,
+        "sha256": "b0c65a3c325a8d05767c01f33b7eb4281e35cf3085c4eb610130052fa4c463a8",
+        "input": "C/TRC_WII_EU.loc"
+      },
+      "TRC_X360.loc": {
+        "path": "/Loc/TRC_X360.loc",
+        "node": 18698,
+        "offset": 549199040,
+        "size": 3353,
+        "sha256": "635cb1c3571f065fcd3b688bdf061ee3425a715cb4f5ad89283836b95765f69c",
+        "input": "C/TRC_X360.loc"
+      }
+    }
+  },
+  "E": {
+    "disc_path": "/files/E.arc",
+    "archive_size": 319537952,
+    "archive_sha256": "0855e62ba51699560564aa12c9e72066ff721b5549d61b2ee50c027a77be26b8",
+    "members": {
+      "E_L_Achievements.bin": {
+        "path": "/Loc/E_L_Achievements.bin",
+        "node": 4329,
+        "offset": 316302752,
+        "size": 3636,
+        "sha256": "c8a8be4af823756f2aac7aaf9cd47517f3a605c3fa56b6d8552b9d2b067f3bef",
+        "input": "E/E_L_Achievements.bin"
+      },
+      "E_L_CarsFrontEndUI.bin": {
+        "path": "/Loc/E_L_CarsFrontEndUI.bin",
+        "node": 4330,
+        "offset": 316306400,
+        "size": 11468,
+        "sha256": "a5aad9bd34d20f12b3dffbcdca4f5b147bb6ca8078571c2b7c5e70351fafd56d",
+        "input": "E/E_L_CarsFrontEndUI.bin"
+      },
+      "E_L_CommonUI.bin": {
+        "path": "/Loc/E_L_CommonUI.bin",
+        "node": 4331,
+        "offset": 316317888,
+        "size": 22129,
+        "sha256": "d7c106a7baed1c91127f0d539efd2841fa638ad80c7c35e6c8bb1831267756f1",
+        "input": "E/E_L_CommonUI.bin"
+      },
+      "E_L_CutScene_1.bin": {
+        "path": "/Loc/E_L_CutScene_1.bin",
+        "node": 4332,
+        "offset": 316340032,
+        "size": 14724,
+        "sha256": "054e3d652c28f33e22fec0018e9c056012461b62c24737b5709fb8d5ddf11ed0",
+        "input": "E/E_L_CutScene_1.bin"
+      },
+      "E_L_EventInfo.bin": {
+        "path": "/Loc/E_L_EventInfo.bin",
+        "node": 4333,
+        "offset": 316354784,
+        "size": 96534,
+        "sha256": "2a1618d4714039b06ee4b92efce96a087cbb54367e9b9b31bf68091ede33b11b",
+        "input": "E/E_L_EventInfo.bin"
+      },
+      "E_L_InGameUI.bin": {
+        "path": "/Loc/E_L_InGameUI.bin",
+        "node": 4334,
+        "offset": 316451328,
+        "size": 25884,
+        "sha256": "c8b747a7d14370394ce77011a4003600e494b8121cca5f063d41517120e08fbc",
+        "input": "E/E_L_InGameUI.bin"
+      },
+      "E_L_LoadingTips.bin": {
+        "path": "/Loc/E_L_LoadingTips.bin",
+        "node": 4335,
+        "offset": 316477216,
+        "size": 7017,
+        "sha256": "40dc7b0f8223ad4bf556013e8ba7620cad6f08097c47bf320ae2833699e5af21",
+        "input": "E/E_L_LoadingTips.bin"
+      },
+      "E_L_MiniGames.bin": {
+        "path": "/Loc/E_L_MiniGames.bin",
+        "node": 4336,
+        "offset": 316484256,
+        "size": 576,
+        "sha256": "ac2ec6259ce89ea2683018547631fc1fce61382129da23da6c88d422ab33c4b0",
+        "input": "E/E_L_MiniGames.bin"
+      },
+      "E_L_RelayRaceUI.bin": {
+        "path": "/Loc/E_L_RelayRaceUI.bin",
+        "node": 4337,
+        "offset": 316484832,
+        "size": 856,
+        "sha256": "578834bd1f0263eee0b176687ef2e292467c878c13a8f00c5a849dfc37ff95cc",
+        "input": "E/E_L_RelayRaceUI.bin"
+      },
+      "E_L_RustbucketUI.bin": {
+        "path": "/Loc/E_L_RustbucketUI.bin",
+        "node": 4338,
+        "offset": 316485696,
+        "size": 610,
+        "sha256": "69ef857b8caebc02ecf1fa1934061156448f723242e5d2436a73682440db5823",
+        "input": "E/E_L_RustbucketUI.bin"
+      },
+      "E_L_TRC_PS2.bin": {
+        "path": "/Loc/E_L_TRC_PS2.bin",
+        "node": 4339,
+        "offset": 316486336,
+        "size": 26364,
+        "sha256": "095c4fc4f6b1ca7c338785f18e4ae3859504d08dc90f78a8e07a84ae7baa4057",
+        "input": "E/E_L_TRC_PS2.bin"
+      },
+      "E_L_TRC_PS3.bin": {
+        "path": "/Loc/E_L_TRC_PS3.bin",
+        "node": 4340,
+        "offset": 316512704,
+        "size": 10845,
+        "sha256": "f178b55ee13f7ab88502a08cbd65a853c5f036477303e434b212d51ca64d9a89",
+        "input": "E/E_L_TRC_PS3.bin"
+      },
+      "E_L_TRC_WII.bin": {
+        "path": "/Loc/E_L_TRC_WII.bin",
+        "node": 4341,
+        "offset": 316523552,
+        "size": 10790,
+        "sha256": "d9954f81cdf706aeade7f9d520c27b4c3cd792afc73d40c751b05b6a8d07c0e9",
+        "input": "E/E_L_TRC_WII.bin"
+      },
+      "E_L_TRC_WII_EU.bin": {
+        "path": "/Loc/E_L_TRC_WII_EU.bin",
+        "node": 4342,
+        "offset": 316534368,
+        "size": 10670,
+        "sha256": "871afc830d933b0f367e238455ae4f901b12de230ce0260795cbbe9f068756d2",
+        "input": "E/E_L_TRC_WII_EU.bin"
+      },
+      "E_L_TRC_X360.bin": {
+        "path": "/Loc/E_L_TRC_X360.bin",
+        "node": 4343,
+        "offset": 316545056,
+        "size": 10042,
+        "sha256": "72490e31815609ea7dc77ee35280164c37ce1ec56d38052000d3ac0d2e1296ff",
+        "input": "E/E_L_TRC_X360.bin"
+      }
+    }
+  },
+  "F": {
+    "disc_path": "/files/F.arc",
+    "archive_size": 314914528,
+    "archive_sha256": "e0bc82b9dee276b2f5af1c931b983c4ec4b48a79ffc5c2913ed97a35fc8ff459",
+    "members": {
+      "F_L_Achievements.bin": {
+        "path": "/Loc/F_L_Achievements.bin",
+        "node": 4328,
+        "offset": 311649888,
+        "size": 4416,
+        "sha256": "b4f570ad5d4a543869a308c8ef470fde1aaa7daef84d2287d6f6dd797cccde2b",
+        "input": "F/F_L_Achievements.bin"
+      },
+      "F_L_CarsFrontEndUI.bin": {
+        "path": "/Loc/F_L_CarsFrontEndUI.bin",
+        "node": 4329,
+        "offset": 311654304,
+        "size": 12072,
+        "sha256": "78b53c397d8f3dcb9b3234646c20dab961a1acb7074e47fde47b646eff35c9d6",
+        "input": "F/F_L_CarsFrontEndUI.bin"
+      },
+      "F_L_CommonUI.bin": {
+        "path": "/Loc/F_L_CommonUI.bin",
+        "node": 4330,
+        "offset": 311666400,
+        "size": 23731,
+        "sha256": "50fce0ed227376bdf049620bdbc9b63a7f383fd842df6a7fcd80020df4b9f676",
+        "input": "F/F_L_CommonUI.bin"
+      },
+      "F_L_CutScene_1.bin": {
+        "path": "/Loc/F_L_CutScene_1.bin",
+        "node": 4331,
+        "offset": 311690144,
+        "size": 14724,
+        "sha256": "054e3d652c28f33e22fec0018e9c056012461b62c24737b5709fb8d5ddf11ed0",
+        "input": "F/F_L_CutScene_1.bin"
+      },
+      "F_L_EventInfo.bin": {
+        "path": "/Loc/F_L_EventInfo.bin",
+        "node": 4332,
+        "offset": 311704896,
+        "size": 114096,
+        "sha256": "4011da696f03bde1ad6e27a1d57b2bf69d5d6cfbd46c9961d59572dcfe3a5376",
+        "input": "F/F_L_EventInfo.bin"
+      },
+      "F_L_InGameUI.bin": {
+        "path": "/Loc/F_L_InGameUI.bin",
+        "node": 4333,
+        "offset": 311819008,
+        "size": 27932,
+        "sha256": "917568d226e7c45ba07db2139f90d933d490ee8c9ace43bbb93de691e51164f9",
+        "input": "F/F_L_InGameUI.bin"
+      },
+      "F_L_LoadingTips.bin": {
+        "path": "/Loc/F_L_LoadingTips.bin",
+        "node": 4334,
+        "offset": 311846944,
+        "size": 8271,
+        "sha256": "753adff91bdb5d2b3ee3faec64e97827738164a87857f1ae4b3edb51f512dd76",
+        "input": "F/F_L_LoadingTips.bin"
+      },
+      "F_L_MiniGames.bin": {
+        "path": "/Loc/F_L_MiniGames.bin",
+        "node": 4335,
+        "offset": 311855232,
+        "size": 648,
+        "sha256": "8141b301190fefdeb833f2361e08b8a75e9842060778a12c2ed3792ec12ac13b",
+        "input": "F/F_L_MiniGames.bin"
+      },
+      "F_L_RelayRaceUI.bin": {
+        "path": "/Loc/F_L_RelayRaceUI.bin",
+        "node": 4336,
+        "offset": 311855904,
+        "size": 1040,
+        "sha256": "6b4e554faafc37d1b7d8bdc6a54472e63777d63d233f9f505cb8165e5b10a259",
+        "input": "F/F_L_RelayRaceUI.bin"
+      },
+      "F_L_RustbucketUI.bin": {
+        "path": "/Loc/F_L_RustbucketUI.bin",
+        "node": 4337,
+        "offset": 311856960,
+        "size": 778,
+        "sha256": "fe392f58e1f0bbb6e03aa344f300ddb2e8d556a78c001cffc4310d53bf4bdcd7",
+        "input": "F/F_L_RustbucketUI.bin"
+      },
+      "F_L_TRC_PS2.bin": {
+        "path": "/Loc/F_L_TRC_PS2.bin",
+        "node": 4338,
+        "offset": 311857760,
+        "size": 26816,
+        "sha256": "3a922bd4a1473d0f593cbbb9b22ab51ad03f0e7135bdb60241b21d17a5f4f6f6",
+        "input": "F/F_L_TRC_PS2.bin"
+      },
+      "F_L_TRC_PS3.bin": {
+        "path": "/Loc/F_L_TRC_PS3.bin",
+        "node": 4339,
+        "offset": 311884576,
+        "size": 12061,
+        "sha256": "3240e3d4df4efd38569a3a6981de1ba15de86bfe7ec7aedffcf671dd453a77f5",
+        "input": "F/F_L_TRC_PS3.bin"
+      },
+      "F_L_TRC_WII.bin": {
+        "path": "/Loc/F_L_TRC_WII.bin",
+        "node": 4340,
+        "offset": 311896640,
+        "size": 12094,
+        "sha256": "9cfafa83d057df3ffab1dcc593527445be8f0199e498746971d2f8a667d330d9",
+        "input": "F/F_L_TRC_WII.bin"
+      },
+      "F_L_TRC_WII_EU.bin": {
+        "path": "/Loc/F_L_TRC_WII_EU.bin",
+        "node": 4341,
+        "offset": 311908736,
+        "size": 11930,
+        "sha256": "5906c3943b7205ddf9deb26680f273e6f2ca040076cc8b6179f5397119858e36",
+        "input": "F/F_L_TRC_WII_EU.bin"
+      },
+      "F_L_TRC_X360.bin": {
+        "path": "/Loc/F_L_TRC_X360.bin",
+        "node": 4342,
+        "offset": 311920672,
+        "size": 10988,
+        "sha256": "e1f72dedafe69a6b0000135653fc681f277772b0392be38bd0d742e5ef58c646",
+        "input": "F/F_L_TRC_X360.bin"
+      }
+    }
+  },
+  "I": {
+    "disc_path": "/files/I.arc",
+    "archive_size": 3545856,
+    "archive_sha256": "759d53d9bbaa84fa2b3c8e87b43d340b40891271f4a770d202e2de1ded021b17",
+    "members": {
+      "I_L_Achievements.bin": {
+        "path": "/Loc/I_L_Achievements.bin",
+        "node": 16,
+        "offset": 292864,
+        "size": 4400,
+        "sha256": "b92e72ed13b5452845003d5cfed98dee17c0440c9a64be44ac64afe7d1ac1277",
+        "input": "I/I_L_Achievements.bin"
+      },
+      "I_L_CarsFrontEndUI.bin": {
+        "path": "/Loc/I_L_CarsFrontEndUI.bin",
+        "node": 17,
+        "offset": 297280,
+        "size": 12244,
+        "sha256": "e97b01d1248c528206fca3f1c47cc7049406311562ebcb496a3fefe944710a3c",
+        "input": "I/I_L_CarsFrontEndUI.bin"
+      },
+      "I_L_CommonUI.bin": {
+        "path": "/Loc/I_L_CommonUI.bin",
+        "node": 18,
+        "offset": 309536,
+        "size": 23565,
+        "sha256": "c9cbae2a3700e4d512bbb111d90aed6c548ecd75f32ae8ca4c919860a775db10",
+        "input": "I/I_L_CommonUI.bin"
+      },
+      "I_L_CutScene_1.bin": {
+        "path": "/Loc/I_L_CutScene_1.bin",
+        "node": 19,
+        "offset": 333120,
+        "size": 16068,
+        "sha256": "05dd7e8c54939f681f7d20ce9fe572972372cacc05d322726633cd0d8a6cf0df",
+        "input": "I/I_L_CutScene_1.bin"
+      },
+      "I_L_EventInfo.bin": {
+        "path": "/Loc/I_L_EventInfo.bin",
+        "node": 20,
+        "offset": 349216,
+        "size": 105630,
+        "sha256": "3ec31a4438b501a4e1a2994ac99285faef7b44bcb4653908b525ded2ec3dd18f",
+        "input": "I/I_L_EventInfo.bin"
+      },
+      "I_L_InGameUI.bin": {
+        "path": "/Loc/I_L_InGameUI.bin",
+        "node": 21,
+        "offset": 454848,
+        "size": 26832,
+        "sha256": "10885d0b0ab0155f897a14fddac06025a928fc5960cfeb03f374ef5819d3710a",
+        "input": "I/I_L_InGameUI.bin"
+      },
+      "I_L_LoadingTips.bin": {
+        "path": "/Loc/I_L_LoadingTips.bin",
+        "node": 22,
+        "offset": 481696,
+        "size": 7325,
+        "sha256": "28f1802de20e0092d6d9133b7d2562df3da7520414d260f837c3a3a7c84db008",
+        "input": "I/I_L_LoadingTips.bin"
+      },
+      "I_L_MiniGames.bin": {
+        "path": "/Loc/I_L_MiniGames.bin",
+        "node": 23,
+        "offset": 489024,
+        "size": 622,
+        "sha256": "94ae37a162fa1e584c93293f1cffe2931b58a456ed855d4fdf3d0ae65122db6f",
+        "input": "I/I_L_MiniGames.bin"
+      },
+      "I_L_RelayRaceUI.bin": {
+        "path": "/Loc/I_L_RelayRaceUI.bin",
+        "node": 24,
+        "offset": 489664,
+        "size": 974,
+        "sha256": "c89da3817b7ea8f6568a61bd4c2a58659780c3bfd3c54cc68e8b18d888879b70",
+        "input": "I/I_L_RelayRaceUI.bin"
+      },
+      "I_L_RustbucketUI.bin": {
+        "path": "/Loc/I_L_RustbucketUI.bin",
+        "node": 25,
+        "offset": 490656,
+        "size": 694,
+        "sha256": "58547c9751d85aa140c91bd25ce75b18fa02bd76b731e4acd978a1d70271bb44",
+        "input": "I/I_L_RustbucketUI.bin"
+      },
+      "I_L_TRC_PS2.bin": {
+        "path": "/Loc/I_L_TRC_PS2.bin",
+        "node": 26,
+        "offset": 491360,
+        "size": 25090,
+        "sha256": "bf8158098558e69624d31643b031d22f580db33563d1cb11438e31f5a64dad64",
+        "input": "I/I_L_TRC_PS2.bin"
+      },
+      "I_L_TRC_PS3.bin": {
+        "path": "/Loc/I_L_TRC_PS3.bin",
+        "node": 27,
+        "offset": 516480,
+        "size": 11569,
+        "sha256": "c49b96f5f1be1d7c204e620bd19961cb1140f33b8cf932607e8ff5fb9e42b25b",
+        "input": "I/I_L_TRC_PS3.bin"
+      },
+      "I_L_TRC_WII.bin": {
+        "path": "/Loc/I_L_TRC_WII.bin",
+        "node": 28,
+        "offset": 528064,
+        "size": 12098,
+        "sha256": "6a7376e4b3690a5b911d715702c6c46d9ab41541eea14cc620ef3399732577ff",
+        "input": "I/I_L_TRC_WII.bin"
+      },
+      "I_L_TRC_WII_EU.bin": {
+        "path": "/Loc/I_L_TRC_WII_EU.bin",
+        "node": 29,
+        "offset": 540192,
+        "size": 12112,
+        "sha256": "f0337fd885ea680c36d77e71d30d8bb21a6bb834d57faa16aa391c4009a67012",
+        "input": "I/I_L_TRC_WII_EU.bin"
+      },
+      "I_L_TRC_X360.bin": {
+        "path": "/Loc/I_L_TRC_X360.bin",
+        "node": 30,
+        "offset": 552320,
+        "size": 10664,
+        "sha256": "dbcb4fa0b851fb8c9b57271e96511ca73b964967e24f74c70a60d72142b78dfe",
+        "input": "I/I_L_TRC_X360.bin"
+      }
+    }
+  },
+  "S": {
+    "disc_path": "/files/S.arc",
+    "archive_size": 321354624,
+    "archive_sha256": "787812301d1ddbfbecade7ced92e55c9bdbf749f46641076a4243ce543f5d087",
+    "members": {
+      "S_L_Achievements.bin": {
+        "path": "/Loc/S_L_Achievements.bin",
+        "node": 4328,
+        "offset": 318095808,
+        "size": 4272,
+        "sha256": "1a7b7fac03cbd5d63eb478f7bc71a8965a19cd70e698d0fd852e9646f9e380f5",
+        "input": "S/S_L_Achievements.bin"
+      },
+      "S_L_CarsFrontEndUI.bin": {
+        "path": "/Loc/S_L_CarsFrontEndUI.bin",
+        "node": 4329,
+        "offset": 318100096,
+        "size": 12184,
+        "sha256": "6e0df40faf6da7bdcd1705f6ddc48fd07a06a1914d476d954629288d23ef4bf6",
+        "input": "S/S_L_CarsFrontEndUI.bin"
+      },
+      "S_L_CommonUI.bin": {
+        "path": "/Loc/S_L_CommonUI.bin",
+        "node": 4330,
+        "offset": 318112288,
+        "size": 24095,
+        "sha256": "b65aa3305fff8803223b33b3382fba2eba96cccf385fccff4a1587d0aaed6852",
+        "input": "S/S_L_CommonUI.bin"
+      },
+      "S_L_CutScene_1.bin": {
+        "path": "/Loc/S_L_CutScene_1.bin",
+        "node": 4331,
+        "offset": 318136384,
+        "size": 14724,
+        "sha256": "054e3d652c28f33e22fec0018e9c056012461b62c24737b5709fb8d5ddf11ed0",
+        "input": "S/S_L_CutScene_1.bin"
+      },
+      "S_L_EventInfo.bin": {
+        "path": "/Loc/S_L_EventInfo.bin",
+        "node": 4332,
+        "offset": 318151136,
+        "size": 103018,
+        "sha256": "5b4c47d985ee9164266b0ea4854102b27a41f134b402bba0973af254798fc574",
+        "input": "S/S_L_EventInfo.bin"
+      },
+      "S_L_InGameUI.bin": {
+        "path": "/Loc/S_L_InGameUI.bin",
+        "node": 4333,
+        "offset": 318254176,
+        "size": 27250,
+        "sha256": "69678fabede4e7bdcb8c9edb97ebb4e20246e5f890819105867e5bb82e0910b0",
+        "input": "S/S_L_InGameUI.bin"
+      },
+      "S_L_LoadingTips.bin": {
+        "path": "/Loc/S_L_LoadingTips.bin",
+        "node": 4334,
+        "offset": 318281440,
+        "size": 7129,
+        "sha256": "de1a1cc8f565b16da3b008449bbd192b7e17cba5a5cce2461531237566e63a31",
+        "input": "S/S_L_LoadingTips.bin"
+      },
+      "S_L_MiniGames.bin": {
+        "path": "/Loc/S_L_MiniGames.bin",
+        "node": 4335,
+        "offset": 318288576,
+        "size": 636,
+        "sha256": "c7d7dac3aa793da3b311e0ef16444f5035090c07a7bb8979f6f02064dba8d9da",
+        "input": "S/S_L_MiniGames.bin"
+      },
+      "S_L_RelayRaceUI.bin": {
+        "path": "/Loc/S_L_RelayRaceUI.bin",
+        "node": 4336,
+        "offset": 318289216,
+        "size": 862,
+        "sha256": "5c95da82d959c86f43ff7e44a21791750e880545f2c47451bb40bfacbcc25a48",
+        "input": "S/S_L_RelayRaceUI.bin"
+      },
+      "S_L_RustbucketUI.bin": {
+        "path": "/Loc/S_L_RustbucketUI.bin",
+        "node": 4337,
+        "offset": 318290080,
+        "size": 650,
+        "sha256": "6bcc5a5584e87b64d204011c59701583a08e36d05dbe9a7f2b2fd90c1c25eb64",
+        "input": "S/S_L_RustbucketUI.bin"
+      },
+      "S_L_TRC_PS2.bin": {
+        "path": "/Loc/S_L_TRC_PS2.bin",
+        "node": 4338,
+        "offset": 318290752,
+        "size": 33050,
+        "sha256": "58ce5bd864ca6e7d3eb4aef85840d304c8d944ec77256197b8461e27f71f8a69",
+        "input": "S/S_L_TRC_PS2.bin"
+      },
+      "S_L_TRC_PS3.bin": {
+        "path": "/Loc/S_L_TRC_PS3.bin",
+        "node": 4339,
+        "offset": 318323808,
+        "size": 12497,
+        "sha256": "0f9d1a6721be8bf246b8608ae93e7527eb941c63c1772f35dd7d91fcde404dd4",
+        "input": "S/S_L_TRC_PS3.bin"
+      },
+      "S_L_TRC_WII.bin": {
+        "path": "/Loc/S_L_TRC_WII.bin",
+        "node": 4340,
+        "offset": 318336320,
+        "size": 12132,
+        "sha256": "560da80c94412bc31fb34c0486a6b6d43f2e6eea22b51a5d0c6adbe3567716b3",
+        "input": "S/S_L_TRC_WII.bin"
+      },
+      "S_L_TRC_WII_EU.bin": {
+        "path": "/Loc/S_L_TRC_WII_EU.bin",
+        "node": 4341,
+        "offset": 318348480,
+        "size": 12038,
+        "sha256": "03b8cefe1709fea7cfd3538924ed85380c35c5024339a20f0f7a93206b16cad0",
+        "input": "S/S_L_TRC_WII_EU.bin"
+      },
+      "S_L_TRC_X360.bin": {
+        "path": "/Loc/S_L_TRC_X360.bin",
+        "node": 4342,
+        "offset": 318360544,
+        "size": 11226,
+        "sha256": "db2ee5fb71f2d7eee0d26a53e4c4245decadb12540246b6c300af2fb2e859dde",
+        "input": "S/S_L_TRC_X360.bin"
+      }
+    }
+  }
+}

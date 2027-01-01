@@ -1,0 +1,1058 @@
+{
+  "f8763c7832ec90e30447ecbb5944c03d58a308b226d58baae36679e4e5e79510": {
+    "row": {
+      "pac": "EXTRA.PAC",
+      "archive": "/EXTRA/EXTRA.arc",
+      "member": "/EXTRA/timg/WIN1_title_menu.tpl",
+      "source_pac_sha": "a5ad5765e71d41c1cb9ed7fed958b5e5ab608ae8fee9bb686e71ee16649e3ced",
+      "source_tpl_sha": "b11c01e2a7adcf1e8153e38d6d5e22d949723db495c411162fb103b2ad0a3a87",
+      "roi": "9,5,112,32",
+      "EN": "MENU",
+      "TR": "MENÜ"
+    },
+    "source_sha": "b11c01e2a7adcf1e8153e38d6d5e22d949723db495c411162fb103b2ad0a3a87",
+    "header_sha": "7d9debce7d0e17a0c2f98e3fa24da688cafdae96eed36876d46082c8a1ce3d1f",
+    "geometry": [
+      121,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "00_f8763c7832.png",
+    "size": [
+      77,
+      27
+    ],
+    "destination": [
+      22,
+      5
+    ],
+    "baseline_render_sha": "ae5e6ff9b3b441bfe74a814ae813333565f63bf3309ae8a116750396ac087684",
+    "baseline_tpl_sha": "2efdb48da107e5d3fc75506b4005b8d2989c822f6a5b71d4dbc59b331a7d0822"
+  },
+  "55c46535c4872580071925b85b69e77d2384bd082235ea7f9389e4f4b7f7e252": {
+    "row": {
+      "pac": "EXTRA.PAC",
+      "archive": "/EXTRA/EXTRA_WIN.arc",
+      "member": "/EXTRA_WIN/timg/WIN1_title_extra.tpl",
+      "source_pac_sha": "a5ad5765e71d41c1cb9ed7fed958b5e5ab608ae8fee9bb686e71ee16649e3ced",
+      "source_tpl_sha": "76dee469b9623bf8075431b036e693b0fdae5acb1b7ac58ab285d0391c7b91aa",
+      "roi": "3,4,273,32",
+      "EN": "BONUS CONTENT",
+      "TR": "BONUS İÇERİK"
+    },
+    "source_sha": "76dee469b9623bf8075431b036e693b0fdae5acb1b7ac58ab285d0391c7b91aa",
+    "header_sha": "ad51a66e870096bd0011f33d97f23f124d5c45ad2013beb1414579bc7faf5109",
+    "geometry": [
+      279,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "01_55c46535c4.png",
+    "size": [
+      166,
+      28
+    ],
+    "destination": [
+      55,
+      4
+    ],
+    "baseline_render_sha": "a98b0ecd6e70bb2fe29291b6ceffa65643677d19addc3c2bbbb132bb41cf6d92",
+    "baseline_tpl_sha": "ceab84e3cf284daa8a632a3fe32744a756ae5c5a98639303098a562ce83f110e"
+  },
+  "ed76792ab09b3f50734c654845185bcaad25cd15c9a2a2089a70634d9ffa0a95": {
+    "row": {
+      "pac": "MAINMENU.PAC",
+      "archive": "/MAINMENU/MENU.arc",
+      "member": "/MENU/timg/WIN1_title_menu.tpl",
+      "source_pac_sha": "9428082045637eb39feda3422fdb78f3ae05673ed88932ac79a18b8514f7a4cf",
+      "source_tpl_sha": "b11c01e2a7adcf1e8153e38d6d5e22d949723db495c411162fb103b2ad0a3a87",
+      "roi": "9,5,112,32",
+      "EN": "MENU",
+      "TR": "MENÜ"
+    },
+    "source_sha": "b11c01e2a7adcf1e8153e38d6d5e22d949723db495c411162fb103b2ad0a3a87",
+    "header_sha": "7d9debce7d0e17a0c2f98e3fa24da688cafdae96eed36876d46082c8a1ce3d1f",
+    "geometry": [
+      121,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "02_ed76792ab0.png",
+    "size": [
+      77,
+      27
+    ],
+    "destination": [
+      22,
+      5
+    ],
+    "baseline_render_sha": "ae5e6ff9b3b441bfe74a814ae813333565f63bf3309ae8a116750396ac087684",
+    "baseline_tpl_sha": "2efdb48da107e5d3fc75506b4005b8d2989c822f6a5b71d4dbc59b331a7d0822"
+  },
+  "ad797aa8bb4ced9c7750e8292360eb8f51fbd4a8266f35a44dbc8b3fc9f61554": {
+    "row": {
+      "pac": "MAINMENU.PAC",
+      "archive": "/MAINMENU/MENU_WIN.arc",
+      "member": "/MENU_WIN/timg/WIN1_title_menu.tpl",
+      "source_pac_sha": "9428082045637eb39feda3422fdb78f3ae05673ed88932ac79a18b8514f7a4cf",
+      "source_tpl_sha": "b11c01e2a7adcf1e8153e38d6d5e22d949723db495c411162fb103b2ad0a3a87",
+      "roi": "9,5,112,32",
+      "EN": "MENU",
+      "TR": "MENÜ"
+    },
+    "source_sha": "b11c01e2a7adcf1e8153e38d6d5e22d949723db495c411162fb103b2ad0a3a87",
+    "header_sha": "7d9debce7d0e17a0c2f98e3fa24da688cafdae96eed36876d46082c8a1ce3d1f",
+    "geometry": [
+      121,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "03_ad797aa8bb.png",
+    "size": [
+      77,
+      27
+    ],
+    "destination": [
+      22,
+      5
+    ],
+    "baseline_render_sha": "ae5e6ff9b3b441bfe74a814ae813333565f63bf3309ae8a116750396ac087684",
+    "baseline_tpl_sha": "2efdb48da107e5d3fc75506b4005b8d2989c822f6a5b71d4dbc59b331a7d0822"
+  },
+  "0118a2bc20bd8294484e35b37767c0de501a0a0a8a508e07e284aace445f4b80": {
+    "row": {
+      "pac": "MISSION.PAC",
+      "archive": "/MISSION/MISSION_WIN.arc",
+      "member": "/MISSION_WIN/timg/WIN1_title_mission.tpl",
+      "source_pac_sha": "e1a04326e9346908b14cca2b3d42be85565fbcfe99198a783cec12cd99f4dc38",
+      "source_tpl_sha": "18f0d227c263500f3be211ec5b537301e6fa2460cfe04cb47edf8f40a0100f2d",
+      "roi": "2,13,245,41",
+      "EN": "MISSION MODE",
+      "TR": "GÖREV MODU"
+    },
+    "source_sha": "18f0d227c263500f3be211ec5b537301e6fa2460cfe04cb47edf8f40a0100f2d",
+    "header_sha": "cc76efbf1ffd91af678fb36d4cd55a85ad8f241adb83ea443426a321d31f2fcb",
+    "geometry": [
+      267,
+      45,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "04_0118a2bc20.png",
+    "size": [
+      179,
+      28
+    ],
+    "destination": [
+      34,
+      13
+    ],
+    "baseline_render_sha": "f59c790e91041169c7d3fcf436ff381e7d54cbb3ca808769ff0518b9e402f0a5",
+    "baseline_tpl_sha": "80fe7d4b6d48a21ba8a88b66e7c5ca623caac8fce51332cb4b03210a9ff892a4"
+  },
+  "cbbda8ee901a87abc31bb202cf16db8b8605468450cdb80fb5b0edaccbd61a3a": {
+    "row": {
+      "pac": "OPTION.PAC",
+      "archive": "/OPTION/OPTION_WIN.arc",
+      "member": "/OPTION_WIN/timg/WIN1_title_option.tpl",
+      "source_pac_sha": "87f64759ea7425fbee7ac8c43d944ff84571b7a8df58450f30bec448a9a18ed8",
+      "source_tpl_sha": "c034892452198de914e0aea068ea6f513b777c58e33b2cb52d97a11d8e9c26fa",
+      "roi": "3,3,144,31",
+      "EN": "OPTIONS",
+      "TR": "SEÇENEKLER"
+    },
+    "source_sha": "c034892452198de914e0aea068ea6f513b777c58e33b2cb52d97a11d8e9c26fa",
+    "header_sha": "987c98d3731b5cb551cfefe216ed42dd5959a7de365274025c4d31e6c8767ac5",
+    "geometry": [
+      144,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "05_cbbda8ee90.png",
+    "size": [
+      141,
+      28
+    ],
+    "destination": [
+      3,
+      3
+    ],
+    "baseline_render_sha": "7895dda735beb517b7fcd57c00e2e677c832f5aeb0935641c4eb017c904a1210",
+    "baseline_tpl_sha": "9c20ccd304af3e98c9a8d586ffb5ab67d4dea86332db82944c4c6074ae955dbd"
+  },
+  "2e45ef029de5cae75891de2f862943830f0dfdac977a61c0a91ab46d876befb1": {
+    "row": {
+      "pac": "RESULT_MIS.PAC",
+      "archive": "/RESULT_MIS/RESULT_WIN.arc",
+      "member": "/RESULT_WIN/timg/WIN1_title_result.tpl",
+      "source_pac_sha": "8e6ba5cd21dc8c34adbe438698829057c59f1812330903da03c2263b51215d5d",
+      "source_tpl_sha": "e37e615f88abb576a1e153dec1fb0b6f2f3d513734a26f01cebcf810d2100a0e",
+      "roi": "1,3,142,32",
+      "EN": "RESULT",
+      "TR": "SONUÇ"
+    },
+    "source_sha": "e37e615f88abb576a1e153dec1fb0b6f2f3d513734a26f01cebcf810d2100a0e",
+    "header_sha": "987c98d3731b5cb551cfefe216ed42dd5959a7de365274025c4d31e6c8767ac5",
+    "geometry": [
+      144,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "06_2e45ef029d.png",
+    "size": [
+      98,
+      29
+    ],
+    "destination": [
+      22,
+      3
+    ],
+    "baseline_render_sha": "0b4946402f9917d2eaead8ec14043106342eb4320847d199dfd80d359d588b44",
+    "baseline_tpl_sha": "3e46ad00b8ff833ea7e0d50ad12180ecd36bd276c68c6e1a76e904023efad7bf"
+  },
+  "5c3828cb5e51cb079ad2e9066a21a753aaf6825e57793fa5ae6f871cdb2dd84c": {
+    "row": {
+      "pac": "RULE.PAC",
+      "archive": "/RULE/RULE_WIN.arc",
+      "member": "/RULE_WIN/timg/WIN1_title_rule.tpl",
+      "source_pac_sha": "a2ceca170b939b200ba09ec1e1be45a63588114f0781bcfcf5869495ff687c2f",
+      "source_tpl_sha": "812168b84b59e2b9b70698b597493658809f3dc0f70af669ba6e371348df4584",
+      "roi": "1,3,219,31",
+      "EN": "RULE SETTINGS",
+      "TR": "KURAL AYARLARI"
+    },
+    "source_sha": "812168b84b59e2b9b70698b597493658809f3dc0f70af669ba6e371348df4584",
+    "header_sha": "7ba46deedfc16fc50180e542ae390e95d12e3f95be977b35daa23aec085b79e7",
+    "geometry": [
+      220,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "07_5c3828cb5e.png",
+    "size": [
+      218,
+      28
+    ],
+    "destination": [
+      1,
+      3
+    ],
+    "baseline_render_sha": "54e5276a8f8d2753f5f2ca0d9d97ac9aeafc751e68fbc315dbc0a0cf61c13da9",
+    "baseline_tpl_sha": "f29cd255c655d9e3535a11333e5316ac2988c9645fac5bc7d04f50a854eaf15b"
+  },
+  "1cb139599c3ba6c036a21ec57219d8af4be932af38d42125f14600f204d45644": {
+    "row": {
+      "pac": "STAGE.PAC",
+      "archive": "/STAGE/STAGE_WIN.arc",
+      "member": "/STAGE_WIN/timg/WIN1_title_stageselect.tpl",
+      "source_pac_sha": "b3a2cb720966f577417c6e2a75c6a01503865121038d8e1450f7927a9c0e895e",
+      "source_tpl_sha": "4b669d31e0ed292d0f3cee2dbaaad43eb2e633def36bae565ce3606fe6ad7234",
+      "roi": "0,3,262,31",
+      "EN": "STAGE SELECT",
+      "TR": "ARENA SEÇİMİ"
+    },
+    "source_sha": "4b669d31e0ed292d0f3cee2dbaaad43eb2e633def36bae565ce3606fe6ad7234",
+    "header_sha": "388fcf0d9681fc3ceedac5c765723a4edb7aa40bd3aebb7ae80720b05779a340",
+    "geometry": [
+      264,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "08_1cb139599c.png",
+    "size": [
+      164,
+      28
+    ],
+    "destination": [
+      49,
+      3
+    ],
+    "baseline_render_sha": "76b510074eccb063de18f380957adf13be32c7a16cc47873ac306a017586d04d",
+    "baseline_tpl_sha": "80f53bfa5606f6cb05d07947eaac4329cab1cb5ff582aabaf51f1d539b31095b"
+  },
+  "98a1c939c0c7201d865feb1a6609c9d40ce4270dfe332e631e8262d73315e6a3": {
+    "row": {
+      "pac": "BONUS.PAC",
+      "archive": "/BONUS/BONUS_WIN.arc",
+      "member": "/BONUS_WIN/timg/WIN1_title_bonusgames.tpl",
+      "source_pac_sha": "b6cd1f05ab3a10f7797fb2426886190a9d21ae5dbbf569e1459d75e1a9945b8e",
+      "source_tpl_sha": "6c5947a062a903ac0c73c8b19795f8e9990d2426f5ea1f30c5b12762050855a2",
+      "roi": "0,3,229,32",
+      "EN": "BONUS GAMES",
+      "TR": "BONUS OYUNLAR"
+    },
+    "source_sha": "6c5947a062a903ac0c73c8b19795f8e9990d2426f5ea1f30c5b12762050855a2",
+    "header_sha": "394dc856f3196d8fef3d43052d2231ec8415955720c04353e324b7e2eb859697",
+    "geometry": [
+      234,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "09_98a1c939c0.png",
+    "size": [
+      229,
+      29
+    ],
+    "destination": [
+      0,
+      3
+    ],
+    "baseline_render_sha": "dbf12caa9131b67428d65c05b60bd30a1092b836f28be466c8bc3a7c7bb30ad6",
+    "baseline_tpl_sha": "879b5bee9b013e0627bf9dfd2c5c7611a08256fae523bc8019e35fc2d0b01147"
+  },
+  "08d5d2c63c2e925ed641c50cd37d248851617ddb957e7f80b77ee4f0fa161238": {
+    "row": {
+      "pac": "COLLECTION2D.PAC",
+      "archive": "/COLLECTION2D/COLLECTION_WIN.arc",
+      "member": "/COLLECTION_WIN/timg/WIN1_title_collectionroom.tpl",
+      "source_pac_sha": "810f5fbfc261e5a5ad264239d630146c5720098923a9e050dc6830eaa3c967f7",
+      "source_tpl_sha": "3977a966f9dcb1b7cb8440b5766aa2ad14cfedcc681708256f512db90d57f6cc",
+      "roi": "0,3,268,31",
+      "EN": "COLLECTION ROOM",
+      "TR": "KOLEKSİYON ODASI"
+    },
+    "source_sha": "3977a966f9dcb1b7cb8440b5766aa2ad14cfedcc681708256f512db90d57f6cc",
+    "header_sha": "9602acf83a7c5c94d38ac04a9ea8b72cd511ad25c622cfd5a9cfa6cf2be224d5",
+    "geometry": [
+      268,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "10_08d5d2c63c.png",
+    "size": [
+      258,
+      28
+    ],
+    "destination": [
+      5,
+      3
+    ],
+    "baseline_render_sha": "ba70144900423802e3f2dc9c08817b79464dae3b46ac02e275c4bc1cf3faf73d",
+    "baseline_tpl_sha": "9a16d77fb0a1f598e73e6246309b7daf3423664335a7225a589a8a3d9b097307"
+  },
+  "a96c925e21ce989de8d0c916551dabda55394868157b2b2db59a904a73d81add": {
+    "row": {
+      "pac": "CSEL.PAC",
+      "archive": "/CSEL/CHARACTER_WIN.arc",
+      "member": "/CHARACTER_WIN/timg/WIN1_title_characterselect.tpl",
+      "source_pac_sha": "80a023bae75f89dfe0f40dc5d7ffa7f9f1427bb0a3bcd6d0adbc553bea364a83",
+      "source_tpl_sha": "c5812d02919ac3f5fb0a9ce53a5f981f88f60cd50a34f05ac60c11ba07fa0b6a",
+      "roi": "1,3,294,32",
+      "EN": "CHARACTER SELECT",
+      "TR": "KARAKTER SEÇİMİ"
+    },
+    "source_sha": "c5812d02919ac3f5fb0a9ce53a5f981f88f60cd50a34f05ac60c11ba07fa0b6a",
+    "header_sha": "5eddb54ebbb073d2cdcc6655a47cf8fe0c2c1c6b5bb8609915b1bef767204f36",
+    "geometry": [
+      319,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "11_a96c925e21.png",
+    "size": [
+      216,
+      29
+    ],
+    "destination": [
+      39,
+      3
+    ],
+    "baseline_render_sha": "b6bd723a9f4be9c1ba2b79fca2de54054101e05cfc08ebb83d55ce1e1ae301ee",
+    "baseline_tpl_sha": "095a161fd6cf6faf5549871afd98366faa95733bdffd695148ae90a5f0f4d6a5"
+  },
+  "3d2be72e9b1db3d34738c2134d811cd608d0e85ab161a0aeb929ce45a2a868e3": {
+    "row": {
+      "pac": "CUP.PAC",
+      "archive": "/CUP/CUP_WIN.arc",
+      "member": "/CUP_WIN/timg/WIN1_title_cup.tpl",
+      "source_pac_sha": "28d79cb43212ef4461f93619acfd3008d5a03b5e870b9cb3dfd08618f9d3141a",
+      "source_tpl_sha": "9828fa86ac8dfd382877a9688594650b05283c93859cebc7273b86bb652a2c07",
+      "roi": "0,3,228,31",
+      "EN": "TROPHY MAKING",
+      "TR": "KUPA YAPIMI"
+    },
+    "source_sha": "9828fa86ac8dfd382877a9688594650b05283c93859cebc7273b86bb652a2c07",
+    "header_sha": "56c82ea8ef9805462e55b76298a3db9ac1da39905625726b9bcea6f4b29b486e",
+    "geometry": [
+      230,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "12_3d2be72e9b.png",
+    "size": [
+      203,
+      28
+    ],
+    "destination": [
+      12,
+      3
+    ],
+    "baseline_render_sha": "020854e786a13452a4e858897988dac8c09b6ddee12e35ba8bf3ef9e05c109c8",
+    "baseline_tpl_sha": "2b0f31b2e34c6e58e441f98e2e4dc3f2418b3220f7cac5f024386873656a8fee"
+  },
+  "7fca6bd67bde7877bce071ada5778faadf921f5e3727797ed8619b644d42a483": {
+    "row": {
+      "pac": "CUPRESULT.PAC",
+      "archive": "/CUPRESULT/TROPHYTOURNAMENT_WIN.arc",
+      "member": "/TROPHYTOURNAMENT_WIN/timg/WIN1_title_collectionroom.tpl",
+      "source_pac_sha": "7b1f8184e310c07e4ec6072dc3e7b0ff5ccab6911ddee204281481b30840fd70",
+      "source_tpl_sha": "3977a966f9dcb1b7cb8440b5766aa2ad14cfedcc681708256f512db90d57f6cc",
+      "roi": "0,3,268,31",
+      "EN": "COLLECTION ROOM",
+      "TR": "KOLEKSİYON ODASI"
+    },
+    "source_sha": "3977a966f9dcb1b7cb8440b5766aa2ad14cfedcc681708256f512db90d57f6cc",
+    "header_sha": "9602acf83a7c5c94d38ac04a9ea8b72cd511ad25c622cfd5a9cfa6cf2be224d5",
+    "geometry": [
+      268,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "13_7fca6bd67b.png",
+    "size": [
+      258,
+      28
+    ],
+    "destination": [
+      5,
+      3
+    ],
+    "baseline_render_sha": "ba70144900423802e3f2dc9c08817b79464dae3b46ac02e275c4bc1cf3faf73d",
+    "baseline_tpl_sha": "9a16d77fb0a1f598e73e6246309b7daf3423664335a7225a589a8a3d9b097307"
+  },
+  "1a0970cb2a86038f6cce1684db75270cf2a20077ea3d70d977ff480e0a46f2b4": {
+    "row": {
+      "pac": "CUPRESULT.PAC",
+      "archive": "/CUPRESULT/TROPHYTOURNAMENT_WIN.arc",
+      "member": "/TROPHYTOURNAMENT_WIN/timg/WIN1_title_trophytournament.tpl",
+      "source_pac_sha": "7b1f8184e310c07e4ec6072dc3e7b0ff5ccab6911ddee204281481b30840fd70",
+      "source_tpl_sha": "09c342f239eee485ce1298e9a84ccaf09545382a29a19155150cb5b8a4883597",
+      "roi": "2,3,325,31",
+      "EN": "TROPHY TOURNAMENT",
+      "TR": "KUPA TURNUVASI"
+    },
+    "source_sha": "09c342f239eee485ce1298e9a84ccaf09545382a29a19155150cb5b8a4883597",
+    "header_sha": "dd74c35499aa4f2eed2917cdf0b21fd033558d378eb628ef3da71670a097247d",
+    "geometry": [
+      327,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "14_1a0970cb2a.png",
+    "size": [
+      271,
+      28
+    ],
+    "destination": [
+      28,
+      3
+    ],
+    "baseline_render_sha": "53c7a24934fa35df609d458d5bd27b875d261309931ff0b4c6937118c3fe0c2b",
+    "baseline_tpl_sha": "b5585a3f1ef30b0eb4e789f10a393b48401db40682ebee6511a29707fe9c67a9"
+  },
+  "ae1dd6c708ddd6c83ffa5900c3dca0c17df4789b893c1ed04c95d2a5fd7b7136": {
+    "row": {
+      "pac": "CUPSELECT.PAC",
+      "archive": "/CUPSELECT/TROPHYTOURNAMENT_WIN.arc",
+      "member": "/TROPHYTOURNAMENT_WIN/timg/WIN1_title_collectionroom.tpl",
+      "source_pac_sha": "498014d607cd323d0c062e8ea57d7d52a43269cf355c85a0a197594833c842ba",
+      "source_tpl_sha": "3977a966f9dcb1b7cb8440b5766aa2ad14cfedcc681708256f512db90d57f6cc",
+      "roi": "0,3,268,31",
+      "EN": "COLLECTION ROOM",
+      "TR": "KOLEKSİYON ODASI"
+    },
+    "source_sha": "3977a966f9dcb1b7cb8440b5766aa2ad14cfedcc681708256f512db90d57f6cc",
+    "header_sha": "9602acf83a7c5c94d38ac04a9ea8b72cd511ad25c622cfd5a9cfa6cf2be224d5",
+    "geometry": [
+      268,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "15_ae1dd6c708.png",
+    "size": [
+      258,
+      28
+    ],
+    "destination": [
+      5,
+      3
+    ],
+    "baseline_render_sha": "ba70144900423802e3f2dc9c08817b79464dae3b46ac02e275c4bc1cf3faf73d",
+    "baseline_tpl_sha": "9a16d77fb0a1f598e73e6246309b7daf3423664335a7225a589a8a3d9b097307"
+  },
+  "8b0aabc5518692494d82fa57b715347ccab77bdb0339fa34d2abc2f9e811454f": {
+    "row": {
+      "pac": "CUPSELECT.PAC",
+      "archive": "/CUPSELECT/TROPHYTOURNAMENT_WIN.arc",
+      "member": "/TROPHYTOURNAMENT_WIN/timg/WIN1_title_trophytournament.tpl",
+      "source_pac_sha": "498014d607cd323d0c062e8ea57d7d52a43269cf355c85a0a197594833c842ba",
+      "source_tpl_sha": "09c342f239eee485ce1298e9a84ccaf09545382a29a19155150cb5b8a4883597",
+      "roi": "2,3,325,31",
+      "EN": "TROPHY TOURNAMENT",
+      "TR": "KUPA TURNUVASI"
+    },
+    "source_sha": "09c342f239eee485ce1298e9a84ccaf09545382a29a19155150cb5b8a4883597",
+    "header_sha": "dd74c35499aa4f2eed2917cdf0b21fd033558d378eb628ef3da71670a097247d",
+    "geometry": [
+      327,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "16_8b0aabc551.png",
+    "size": [
+      271,
+      28
+    ],
+    "destination": [
+      28,
+      3
+    ],
+    "baseline_render_sha": "53c7a24934fa35df609d458d5bd27b875d261309931ff0b4c6937118c3fe0c2b",
+    "baseline_tpl_sha": "b5585a3f1ef30b0eb4e789f10a393b48401db40682ebee6511a29707fe9c67a9"
+  },
+  "86dabc217b667267d47c6240741c0bc7829621a2ced155b0a057d59e15decf34": {
+    "row": {
+      "pac": "CUPVIEW.PAC",
+      "archive": "/CUPVIEW/CUPSELECT_WIN.arc",
+      "member": "/CUPSELECT_WIN/timg/WIN1_title_cupselect.tpl",
+      "source_pac_sha": "592df4c25c3d89b41f7b9b1a258c263a70b9e8fcd7035431f64afdb5875fd9ed",
+      "source_tpl_sha": "1dbe9a84ec9a442ffcfc6bde225266f7394e9ce33a5ac083dc14beab28af152d",
+      "roi": "2,3,225,31",
+      "EN": "TROPHY SELECT",
+      "TR": "KUPA SEÇİMİ"
+    },
+    "source_sha": "1dbe9a84ec9a442ffcfc6bde225266f7394e9ce33a5ac083dc14beab28af152d",
+    "header_sha": "8632146bc33369d2d1710963cb452293b34f3350c082aea4128ed65e5b0b7f1e",
+    "geometry": [
+      225,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "17_86dabc217b.png",
+    "size": [
+      149,
+      28
+    ],
+    "destination": [
+      39,
+      3
+    ],
+    "baseline_render_sha": "49309c4e71076c8e7a56608bcf77988516b5d6fec4e6de374a802c1564823ead",
+    "baseline_tpl_sha": "93dad193546fbf2c3c21688299d7067f1fd1dd40bc8fca52a3658a250bf168f1"
+  },
+  "bd4d8e008ad75d00e02ca17db5c066c569784af3998701197d9ab667e61e7a5d": {
+    "row": {
+      "pac": "HOT.PAC",
+      "archive": "/HOT/HOT_WIN.arc",
+      "member": "/HOT_WIN/timg/WIN1_title_trophyroom.tpl",
+      "source_pac_sha": "f0a5eccd407ad197915ab2afe42fa58426cdbcf4ea4c46e5e336f0e28db46d01",
+      "source_tpl_sha": "2ba6e7beb4c5fb562d2211064784784f28bb593ca7c0215546e61e86b97f1ce7",
+      "roi": "2,4,263,31",
+      "EN": "TROPHY ROOM",
+      "TR": "KUPA ODASI"
+    },
+    "source_sha": "2ba6e7beb4c5fb562d2211064784784f28bb593ca7c0215546e61e86b97f1ce7",
+    "header_sha": "ad51a66e870096bd0011f33d97f23f124d5c45ad2013beb1414579bc7faf5109",
+    "geometry": [
+      279,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "18_bd4d8e008a.png",
+    "size": [
+      182,
+      27
+    ],
+    "destination": [
+      41,
+      4
+    ],
+    "baseline_render_sha": "db5df5664e650fc5129d29b5e0470522653fdefcd20e8fb37467df8c5c82a976",
+    "baseline_tpl_sha": "8a735d38e7a8b58570b681f5f9067db686f164b8d94599d9682a05d021480da6"
+  },
+  "bde29649087f541d97c103474f84871b870287397485a58bb18b040f00104bd8": {
+    "row": {
+      "pac": "LOBBY.PAC",
+      "archive": "/LOBBY/LOBBY_WIN.arc",
+      "member": "/LOBBY_WIN/timg/WIN1_title_friendbattle.tpl",
+      "source_pac_sha": "0259ec166336fa161b7fc2c2f0d364e579c1a0a7306fdffd1cef9bd882c1c7e1",
+      "source_tpl_sha": "2457c35d370b900bc72dca58e36cabb417e3f0a783583ee2ef2e62476def98a3",
+      "roi": "2,4,272,31",
+      "EN": "FRIEND BATTLE",
+      "TR": "ARKADAŞLARLA DÖVÜŞ"
+    },
+    "source_sha": "2457c35d370b900bc72dca58e36cabb417e3f0a783583ee2ef2e62476def98a3",
+    "header_sha": "ad51a66e870096bd0011f33d97f23f124d5c45ad2013beb1414579bc7faf5109",
+    "geometry": [
+      279,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "19_bde2964908.png",
+    "size": [
+      259,
+      27
+    ],
+    "destination": [
+      7,
+      4
+    ],
+    "baseline_render_sha": "1f7b04259b84963fdab02fb23f91df6c26dc1af1105a5f43961f0aba0e898f34",
+    "baseline_tpl_sha": "b483b7df112cb414bdcf6b312abb488c864ccd823fcd928bc9c68d081d9217d2"
+  },
+  "af96d75490c8f4f6d109765f975a428053399465c616f7205c43b1f34309492b": {
+    "row": {
+      "pac": "LOBBY.PAC",
+      "archive": "/LOBBY/SETTING_WIN.arc",
+      "member": "/SETTING_WIN/timg/WIN1_title_onlinesettings.tpl",
+      "source_pac_sha": "0259ec166336fa161b7fc2c2f0d364e579c1a0a7306fdffd1cef9bd882c1c7e1",
+      "source_tpl_sha": "5cd4a63f0245ca1f4670fb0fce86edfb54a8b9f3278b37437f0bf47e6561b4e7",
+      "roi": "3,3,249,31",
+      "EN": "PLAYER OPTIONS",
+      "TR": "OYUNCU SEÇENEKLERİ"
+    },
+    "source_sha": "5cd4a63f0245ca1f4670fb0fce86edfb54a8b9f3278b37437f0bf47e6561b4e7",
+    "header_sha": "6dbee88dc14fe9eeba59eb68899cb418a98ce5566675ec77c0fcae2405e3107e",
+    "geometry": [
+      250,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "20_af96d75490.png",
+    "size": [
+      246,
+      28
+    ],
+    "destination": [
+      3,
+      3
+    ],
+    "baseline_render_sha": "d428fb7c003b87509953d67a289e0d76229639c57db7ee6fc0205d3d4029f248",
+    "baseline_tpl_sha": "1d1e577bbc2f499dfc8a4665ad0d59a44b6bdf9a2e9c5236302b4122e03071b6"
+  },
+  "37d1e79c11e84d14db1a31f2bd398f257adf78e970fc6fc345428f44d6b80358": {
+    "row": {
+      "pac": "RESULT_BON.PAC",
+      "archive": "/RESULT_BON/RESULT_WIN.arc",
+      "member": "/RESULT_WIN/timg/WIN1_title_result.tpl",
+      "source_pac_sha": "2b2ebefc2dec8065c6d5b00eaa838680242da4c81253d04b96ebe389b0f6516b",
+      "source_tpl_sha": "e37e615f88abb576a1e153dec1fb0b6f2f3d513734a26f01cebcf810d2100a0e",
+      "roi": "1,3,142,32",
+      "EN": "RESULT",
+      "TR": "SONUÇ"
+    },
+    "source_sha": "e37e615f88abb576a1e153dec1fb0b6f2f3d513734a26f01cebcf810d2100a0e",
+    "header_sha": "987c98d3731b5cb551cfefe216ed42dd5959a7de365274025c4d31e6c8767ac5",
+    "geometry": [
+      144,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "21_37d1e79c11.png",
+    "size": [
+      98,
+      29
+    ],
+    "destination": [
+      22,
+      3
+    ],
+    "baseline_render_sha": "0b4946402f9917d2eaead8ec14043106342eb4320847d199dfd80d359d588b44",
+    "baseline_tpl_sha": "3e46ad00b8ff833ea7e0d50ad12180ecd36bd276c68c6e1a76e904023efad7bf"
+  },
+  "24507c5b304d2a00445ee8de54136b6c340d914f49367703c0c184a66677826a": {
+    "row": {
+      "pac": "RESULT_BR.PAC",
+      "archive": "/RESULT_BR/RESULT_WIN.arc",
+      "member": "/RESULT_WIN/timg/WIN1_title_result.tpl",
+      "source_pac_sha": "608c6d4754d3833049fd2d92235c157e2a601b0e5997fcb640bd3895368e2e3a",
+      "source_tpl_sha": "e37e615f88abb576a1e153dec1fb0b6f2f3d513734a26f01cebcf810d2100a0e",
+      "roi": "1,3,142,32",
+      "EN": "RESULT",
+      "TR": "SONUÇ"
+    },
+    "source_sha": "e37e615f88abb576a1e153dec1fb0b6f2f3d513734a26f01cebcf810d2100a0e",
+    "header_sha": "987c98d3731b5cb551cfefe216ed42dd5959a7de365274025c4d31e6c8767ac5",
+    "geometry": [
+      144,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "22_24507c5b30.png",
+    "size": [
+      98,
+      29
+    ],
+    "destination": [
+      22,
+      3
+    ],
+    "baseline_render_sha": "0b4946402f9917d2eaead8ec14043106342eb4320847d199dfd80d359d588b44",
+    "baseline_tpl_sha": "3e46ad00b8ff833ea7e0d50ad12180ecd36bd276c68c6e1a76e904023efad7bf"
+  },
+  "df9892d55ae6f2067c63c411e0f92d3dad11d54d3c2963b8c9f33e658da78e4f": {
+    "row": {
+      "pac": "RESULT_STR.PAC",
+      "archive": "/RESULT_STR/RESULT_WIN.arc",
+      "member": "/RESULT_WIN/timg/WIN1_title_result.tpl",
+      "source_pac_sha": "2d1a5f2f7de133129471278b163347f5befcd11d5ee1f676d96680498f538aca",
+      "source_tpl_sha": "e37e615f88abb576a1e153dec1fb0b6f2f3d513734a26f01cebcf810d2100a0e",
+      "roi": "1,3,142,32",
+      "EN": "RESULT",
+      "TR": "SONUÇ"
+    },
+    "source_sha": "e37e615f88abb576a1e153dec1fb0b6f2f3d513734a26f01cebcf810d2100a0e",
+    "header_sha": "987c98d3731b5cb551cfefe216ed42dd5959a7de365274025c4d31e6c8767ac5",
+    "geometry": [
+      144,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "23_df9892d55a.png",
+    "size": [
+      98,
+      29
+    ],
+    "destination": [
+      22,
+      3
+    ],
+    "baseline_render_sha": "0b4946402f9917d2eaead8ec14043106342eb4320847d199dfd80d359d588b44",
+    "baseline_tpl_sha": "3e46ad00b8ff833ea7e0d50ad12180ecd36bd276c68c6e1a76e904023efad7bf"
+  },
+  "2bc9e00cbfaa4e85d8c4fb5507607dbe17333068d2e9877ceb8134555ba8f314": {
+    "row": {
+      "pac": "RESULT_SUR.PAC",
+      "archive": "/RESULT_SUR/RESULT_WIN.arc",
+      "member": "/RESULT_WIN/timg/WIN1_title_result.tpl",
+      "source_pac_sha": "b4a4ecfd9533717e756be2d8b631496be22655778f3dd006952e3d4290471a04",
+      "source_tpl_sha": "e37e615f88abb576a1e153dec1fb0b6f2f3d513734a26f01cebcf810d2100a0e",
+      "roi": "1,3,142,32",
+      "EN": "RESULT",
+      "TR": "SONUÇ"
+    },
+    "source_sha": "e37e615f88abb576a1e153dec1fb0b6f2f3d513734a26f01cebcf810d2100a0e",
+    "header_sha": "987c98d3731b5cb551cfefe216ed42dd5959a7de365274025c4d31e6c8767ac5",
+    "geometry": [
+      144,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "24_2bc9e00cbf.png",
+    "size": [
+      98,
+      29
+    ],
+    "destination": [
+      22,
+      3
+    ],
+    "baseline_render_sha": "0b4946402f9917d2eaead8ec14043106342eb4320847d199dfd80d359d588b44",
+    "baseline_tpl_sha": "3e46ad00b8ff833ea7e0d50ad12180ecd36bd276c68c6e1a76e904023efad7bf"
+  },
+  "1f66c2b78fb92f22769b0fdfc7c0e466031b891b3bf6c6afa6427dec23f1fe15": {
+    "row": {
+      "pac": "TOURNAMENT.PAC",
+      "archive": "/TOURNAMENT/TOURNAMENT_WIN.arc",
+      "member": "/TOURNAMENT_WIN/timg/WIN1_title_tournament.tpl",
+      "source_pac_sha": "cf9269fd85c03cfb25a9ec05b1485e5a547820b80638efa8770e50178ed8d6e6",
+      "source_tpl_sha": "45ebaea02f92696e2fbfe0eaff99437b327c8bb955eb88f8faa0d4141e73951d",
+      "roi": "1,3,250,32",
+      "EN": "TOURNAMENT",
+      "TR": "TURNUVA"
+    },
+    "source_sha": "45ebaea02f92696e2fbfe0eaff99437b327c8bb955eb88f8faa0d4141e73951d",
+    "header_sha": "9602acf83a7c5c94d38ac04a9ea8b72cd511ad25c622cfd5a9cfa6cf2be224d5",
+    "geometry": [
+      268,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "25_1f66c2b78f.png",
+    "size": [
+      161,
+      29
+    ],
+    "destination": [
+      45,
+      3
+    ],
+    "baseline_render_sha": "039d762f029b2afa1079da4e517a05ff1c9b251280f53690c79f794d86706775",
+    "baseline_tpl_sha": "510315694d1a467b9327831455d2daf62aa5cf6cc05a8ab46eadcf05e1ef2f56"
+  },
+  "836bcf76197147a4fd21179a317b8865c7983da840daab42b9545a5d7ea40ffc": {
+    "row": {
+      "pac": "WIN_ENT.PAC",
+      "archive": "/WIN_ENT/WIN_WIN.arc",
+      "member": "/WIN_WIN/timg/WIN1_title_clearoff.tpl",
+      "source_pac_sha": "6cdb88c3b456b315b34a8e2ea5d37978707610383a1a1afa8631c31ead375e96",
+      "source_tpl_sha": "32725874c819bdd3ddc197c704117ba4789bb23b3d0777067d1b9bba2250f197",
+      "roi": "3,3,191,31",
+      "EN": "WINNER STAYS",
+      "TR": "KAZANAN KALIR"
+    },
+    "source_sha": "32725874c819bdd3ddc197c704117ba4789bb23b3d0777067d1b9bba2250f197",
+    "header_sha": "7ba46deedfc16fc50180e542ae390e95d12e3f95be977b35daa23aec085b79e7",
+    "geometry": [
+      220,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "26_836bcf7619.png",
+    "size": [
+      188,
+      28
+    ],
+    "destination": [
+      3,
+      3
+    ],
+    "baseline_render_sha": "8a1d5af1e7a299644c64cf9121b589f9fd95b423509c0f0a9cc1c861b1ef184e",
+    "baseline_tpl_sha": "e60b35a59b8d16db87a10cd77f07a4ed51669d2ee72bd0894a0af0f3eeaeb2d0"
+  },
+  "1ddef7ca6b424866dac220b37869c6df56851de9c0342e2e3a10f00262e275e9": {
+    "row": {
+      "pac": "WIN_ENT.PAC",
+      "archive": "/WIN_ENT/WIN_WIN.arc",
+      "member": "/WIN_WIN/timg/WIN1_title_winnerstay.tpl",
+      "source_pac_sha": "6cdb88c3b456b315b34a8e2ea5d37978707610383a1a1afa8631c31ead375e96",
+      "source_tpl_sha": "7c1e7fbc4e1c66f31abb69f76c83b75bd18b0018c4add85caef3cbbe7c8d405c",
+      "roi": "4,8,156,36",
+      "EN": "SWAP OUT",
+      "TR": "SIRAYLA OYNA"
+    },
+    "source_sha": "7c1e7fbc4e1c66f31abb69f76c83b75bd18b0018c4add85caef3cbbe7c8d405c",
+    "header_sha": "61a88719be0f633d7197114d6f4070b218cd3f19715810b5828650bac4476172",
+    "geometry": [
+      220,
+      40,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "27_1ddef7ca6b.png",
+    "size": [
+      152,
+      28
+    ],
+    "destination": [
+      4,
+      8
+    ],
+    "baseline_render_sha": "eb1fa27485c477453e1288eb09b30d00bf94b606e30731ccb1929dbd0c4a863d",
+    "baseline_tpl_sha": "f5089c36de74f0416fe392521a3ad103604fb28f0c20a858a2efb012e5513e11"
+  },
+  "b5b61ebd0b48170a8dfcc061952d078d2e88a907dbda3f456249216adab3be61": {
+    "row": {
+      "pac": "WIN_NXT.PAC",
+      "archive": "/WIN_NXT/WIN_WIN.arc",
+      "member": "/WIN_WIN/timg/WIN1_title_clearoff.tpl",
+      "source_pac_sha": "542f1887209826a798b642b04240adb0eb5ded0664a59a2888493b171f355a80",
+      "source_tpl_sha": "32725874c819bdd3ddc197c704117ba4789bb23b3d0777067d1b9bba2250f197",
+      "roi": "3,3,191,31",
+      "EN": "WINNER STAYS",
+      "TR": "KAZANAN KALIR"
+    },
+    "source_sha": "32725874c819bdd3ddc197c704117ba4789bb23b3d0777067d1b9bba2250f197",
+    "header_sha": "7ba46deedfc16fc50180e542ae390e95d12e3f95be977b35daa23aec085b79e7",
+    "geometry": [
+      220,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "28_b5b61ebd0b.png",
+    "size": [
+      188,
+      28
+    ],
+    "destination": [
+      3,
+      3
+    ],
+    "baseline_render_sha": "8a1d5af1e7a299644c64cf9121b589f9fd95b423509c0f0a9cc1c861b1ef184e",
+    "baseline_tpl_sha": "e60b35a59b8d16db87a10cd77f07a4ed51669d2ee72bd0894a0af0f3eeaeb2d0"
+  },
+  "a225aec2a14e63ae255e9c7379ff4ca546da70c26b6db2e55bd1d5908c683f3c": {
+    "row": {
+      "pac": "WIN_NXT.PAC",
+      "archive": "/WIN_NXT/WIN_WIN.arc",
+      "member": "/WIN_WIN/timg/WIN1_title_winnerstay.tpl",
+      "source_pac_sha": "542f1887209826a798b642b04240adb0eb5ded0664a59a2888493b171f355a80",
+      "source_tpl_sha": "7c1e7fbc4e1c66f31abb69f76c83b75bd18b0018c4add85caef3cbbe7c8d405c",
+      "roi": "4,8,156,36",
+      "EN": "SWAP OUT",
+      "TR": "SIRAYLA OYNA"
+    },
+    "source_sha": "7c1e7fbc4e1c66f31abb69f76c83b75bd18b0018c4add85caef3cbbe7c8d405c",
+    "header_sha": "61a88719be0f633d7197114d6f4070b218cd3f19715810b5828650bac4476172",
+    "geometry": [
+      220,
+      40,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "29_a225aec2a1.png",
+    "size": [
+      152,
+      28
+    ],
+    "destination": [
+      4,
+      8
+    ],
+    "baseline_render_sha": "eb1fa27485c477453e1288eb09b30d00bf94b606e30731ccb1929dbd0c4a863d",
+    "baseline_tpl_sha": "f5089c36de74f0416fe392521a3ad103604fb28f0c20a858a2efb012e5513e11"
+  },
+  "707389c79e664339ee63b2ee96efad5a558e0cc5e22e26428243b001b433b1d5": {
+    "row": {
+      "pac": "WIN_SEL.PAC",
+      "archive": "/WIN_SEL/WIN_WIN.arc",
+      "member": "/WIN_WIN/timg/WIN1_title_clearoff.tpl",
+      "source_pac_sha": "75f5c344b73d72a60cc95e01177a525a561e85126ed51ade31ecd151d112b395",
+      "source_tpl_sha": "32725874c819bdd3ddc197c704117ba4789bb23b3d0777067d1b9bba2250f197",
+      "roi": "3,3,191,31",
+      "EN": "WINNER STAYS",
+      "TR": "KAZANAN KALIR"
+    },
+    "source_sha": "32725874c819bdd3ddc197c704117ba4789bb23b3d0777067d1b9bba2250f197",
+    "header_sha": "7ba46deedfc16fc50180e542ae390e95d12e3f95be977b35daa23aec085b79e7",
+    "geometry": [
+      220,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "30_707389c79e.png",
+    "size": [
+      188,
+      28
+    ],
+    "destination": [
+      3,
+      3
+    ],
+    "baseline_render_sha": "8a1d5af1e7a299644c64cf9121b589f9fd95b423509c0f0a9cc1c861b1ef184e",
+    "baseline_tpl_sha": "e60b35a59b8d16db87a10cd77f07a4ed51669d2ee72bd0894a0af0f3eeaeb2d0"
+  },
+  "8fd5f5cc8bf5f4e58ddfa753f924a44654df81ef5cf2dcf494c326c8a26418ca": {
+    "row": {
+      "pac": "WIN_SEL.PAC",
+      "archive": "/WIN_SEL/WIN_WIN.arc",
+      "member": "/WIN_WIN/timg/WIN1_title_winnerstay.tpl",
+      "source_pac_sha": "75f5c344b73d72a60cc95e01177a525a561e85126ed51ade31ecd151d112b395",
+      "source_tpl_sha": "7c1e7fbc4e1c66f31abb69f76c83b75bd18b0018c4add85caef3cbbe7c8d405c",
+      "roi": "4,8,156,36",
+      "EN": "SWAP OUT",
+      "TR": "SIRAYLA OYNA"
+    },
+    "source_sha": "7c1e7fbc4e1c66f31abb69f76c83b75bd18b0018c4add85caef3cbbe7c8d405c",
+    "header_sha": "61a88719be0f633d7197114d6f4070b218cd3f19715810b5828650bac4476172",
+    "geometry": [
+      220,
+      40,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "31_8fd5f5cc8b.png",
+    "size": [
+      152,
+      28
+    ],
+    "destination": [
+      4,
+      8
+    ],
+    "baseline_render_sha": "eb1fa27485c477453e1288eb09b30d00bf94b606e30731ccb1929dbd0c4a863d",
+    "baseline_tpl_sha": "f5089c36de74f0416fe392521a3ad103604fb28f0c20a858a2efb012e5513e11"
+  },
+  "e9f9a727d2eada5cfc400c930920fe199b0603b72f045af4e0dc159b16326678": {
+    "row": {
+      "pac": "STAGE0.PAC",
+      "archive": "/SHOOTING/RANGE_WIN.arc",
+      "member": "/RANGE_WIN/timg/WIN1_title_onlinesettings.tpl",
+      "source_pac_sha": "dde8f702f57bf9617ef98de57de7c266709dfd71b8236cc39a97984df1e581b7",
+      "source_tpl_sha": "5cd4a63f0245ca1f4670fb0fce86edfb54a8b9f3278b37437f0bf47e6561b4e7",
+      "roi": "3,3,249,31",
+      "EN": "PLAYER OPTIONS",
+      "TR": "OYUNCU SEÇENEKLERİ"
+    },
+    "source_sha": "5cd4a63f0245ca1f4670fb0fce86edfb54a8b9f3278b37437f0bf47e6561b4e7",
+    "header_sha": "6dbee88dc14fe9eeba59eb68899cb418a98ce5566675ec77c0fcae2405e3107e",
+    "geometry": [
+      250,
+      35,
+      64,
+      6
+    ],
+    "palette": null,
+    "png": "32_e9f9a727d2.png",
+    "size": [
+      246,
+      28
+    ],
+    "destination": [
+      3,
+      3
+    ],
+    "baseline_render_sha": "d428fb7c003b87509953d67a289e0d76229639c57db7ee6fc0205d3d4029f248",
+    "baseline_tpl_sha": "1d1e577bbc2f499dfc8a4665ad0d59a44b6bdf9a2e9c5236302b4122e03071b6"
+  }
+}

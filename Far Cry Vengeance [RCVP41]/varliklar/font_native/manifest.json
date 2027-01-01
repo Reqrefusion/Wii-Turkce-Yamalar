@@ -1,0 +1,1175 @@
+{
+  "f4544db5": {
+    "source_font_sha": "d18e7f159fbe2a19c69f9716951e880c34931479049cb0c866aa18cf4f71c77f",
+    "source_pages": {
+      "a094b6f6": "9ea0c39eb9919c14182ef6beab9c1a3741bfed3f2769c92b6ddd3e8551f8edd8",
+      "9df49f46": "ae23bb7304c386111cf089056c6ad6dd4a2d0a311918558590bed06bf460511c",
+      "da54e596": "348ec0954223803ad41442bed67b1ab9aa3fb14e6390b74fb296eb59908acd5f"
+    },
+    "source_dims": [
+      [
+        256,
+        128
+      ],
+      [
+        256,
+        128
+      ],
+      [
+        256,
+        128
+      ]
+    ],
+    "target_dims": [
+      [
+        256,
+        128
+      ],
+      [
+        256,
+        128
+      ],
+      [
+        256,
+        256
+      ]
+    ],
+    "target_font_sha": "4d375f359da3ba72d771b2c2c388a5dcc57bc8b29388f158fa275218b4e75d3b",
+    "target_page_sha": "d61ea06b4b896db15509db722b41700a8104027941972347da833542b71d6c83",
+    "glyphs": {
+      "Ç": {
+        "target": {
+          "record_hex": "c7000912000e090020104000e0104000a0124000a01540",
+          "box": [
+            2,
+            65,
+            68,
+            74,
+            86
+          ],
+          "mask": "ff4666aecfe0d2011d472765b10b209c106314f1ecccc68fca1362d4583209bf.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "Ç",
+            "record_hex": "c7000912000e090020104000c0214000a0124000402b40",
+            "box": [
+              2,
+              65,
+              68,
+              74,
+              86
+            ],
+            "mask": "ff4666aecfe0d2011d472765b10b209c106314f1ecccc68fca1362d4583209bf.png"
+          }
+        ]
+      },
+      "ç": {
+        "target": {
+          "record_hex": "e700070e000a070060264000200f400060284000e01240",
+          "box": [
+            2,
+            154,
+            61,
+            161,
+            75
+          ],
+          "mask": "7f5036bfe5ceea98b60237d3a0fc042722c5764e881ee2daa76300fbf62de672.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "ç",
+            "record_hex": "e700070e000a070060264000401e400060284000c02540",
+            "box": [
+              2,
+              154,
+              61,
+              161,
+              75
+            ],
+            "mask": "7f5036bfe5ceea98b60237d3a0fc042722c5764e881ee2daa76300fbf62de672.png"
+          }
+        ]
+      },
+      "Ğ": {
+        "target": {
+          "record_hex": "00e00912001209006000400060204000e0024000202540",
+          "box": [
+            2,
+            2,
+            130,
+            11,
+            148
+          ],
+          "mask": "943c7dd176dffbef4a09336a85b2ff472fd941530c90342208b373bf87fb780c.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "G",
+            "record_hex": "4700090e000e0900e0124000c010400060154000401840",
+            "box": [
+              2,
+              76,
+              34,
+              85,
+              48
+            ],
+            "mask": "e29c8056cf29b4c3e65a4e4fd1f63d941a2d908ec7ceacd096302adfac15f337.png"
+          }
+        ]
+      },
+      "ğ": {
+        "target": {
+          "record_hex": "01e00811000e08006003400060204000a0054000e02440",
+          "box": [
+            2,
+            14,
+            130,
+            22,
+            147
+          ],
+          "mask": "4def6e9f2e795d4fee42bdd650387179452f537e9754a59d13fa235c0d5221bc.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "g",
+            "record_hex": "6700080d000a0800601e4000401e4000a0204000402540",
+            "box": [
+              2,
+              122,
+              61,
+              130,
+              74
+            ],
+            "mask": "f6a634fd9de62ff70c9268eb6594db6a234a6e1feb74a82612d31fefc9a8f237.png"
+          }
+        ]
+      },
+      "İ": {
+        "target": {
+          "record_hex": "02e0031201120500200640006020400020074000202540",
+          "box": [
+            2,
+            25,
+            130,
+            28,
+            148
+          ],
+          "mask": "05be122e4e34d23dc59ae8d89151440dfe886a0510ccd83f89cf0667ad9c5f43.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "I",
+            "record_hex": "4900030e010e0500a0304000c0374000a0314000403f40",
+            "box": [
+              2,
+              195,
+              112,
+              198,
+              126
+            ],
+            "mask": "037bfcca149534d925cc40ec2d18a5fcd65efd7e418a02dec4fe38dc291ba985.png"
+          }
+        ]
+      },
+      "ı": {
+        "target": {
+          "record_hex": "03e0030a010a0400a007400060204000a0084000202340",
+          "box": [
+            2,
+            31,
+            130,
+            34,
+            140
+          ],
+          "mask": "c142e1e8dcdcc283d27d91fbf24b3afc5524acf5ec563a6c4567e8f5a644dd38.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "i",
+            "record_hex": "6900030e010e0400e030400040004000e0314000c00740",
+            "box": [
+              2,
+              196,
+              1,
+              199,
+              15
+            ],
+            "mask": "5159d02c41d2bda36a2660706fc0405a89e11553dc71ef6c9b94937926344409.png"
+          }
+        ]
+      },
+      "Ö": {
+        "target": {
+          "record_hex": "d600091100110900a0124000600e400020154000e01240",
+          "box": [
+            2,
+            75,
+            58,
+            84,
+            75
+          ],
+          "mask": "4d8e74eecf7ea889ab61be81d5bcc7a67285480bb182931cbd59fffcbf225a48.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "Ö",
+            "record_hex": "d600091100110900a0124000c01c400020154000c02540",
+            "box": [
+              2,
+              75,
+              58,
+              84,
+              75
+            ],
+            "mask": "4d8e74eecf7ea889ab61be81d5bcc7a67285480bb182931cbd59fffcbf225a48.png"
+          }
+        ]
+      },
+      "ö": {
+        "target": {
+          "record_hex": "f600070d000d0700602a4000a0114000602c4000201540",
+          "box": [
+            2,
+            170,
+            71,
+            177,
+            84
+          ],
+          "mask": "062b0044baa22948fa38f918c9e86249ec597d6947a37cffab569324c43d6e2f.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "ö",
+            "record_hex": "f600070d000d0700602a400040234000602c4000402a40",
+            "box": [
+              2,
+              170,
+              71,
+              177,
+              84
+            ],
+            "mask": "062b0044baa22948fa38f918c9e86249ec597d6947a37cffab569324c43d6e2f.png"
+          }
+        ]
+      },
+      "Ş": {
+        "target": {
+          "record_hex": "04e00812000e08002009400060204000600b4000202540",
+          "box": [
+            2,
+            37,
+            130,
+            45,
+            148
+          ],
+          "mask": "9127bb9e56bf026ec0c4abe37b5d11e5062916df4bb7a60329eedf286844ea84.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "S",
+            "record_hex": "5300080e000e0800201e4000c034400060204000403c40",
+            "box": [
+              2,
+              121,
+              106,
+              129,
+              120
+            ],
+            "mask": "647135d6350dbf6a8bdb13dec60e564f0344474637c9e16614d50550bf727e54.png"
+          },
+          {
+            "character": "Ç",
+            "record_hex": "c7000912000e090020104000c0214000a0124000402b40",
+            "box": [
+              2,
+              65,
+              68,
+              74,
+              86
+            ],
+            "mask": "ff4666aecfe0d2011d472765b10b209c106314f1ecccc68fca1362d4583209bf.png"
+          }
+        ]
+      },
+      "ş": {
+        "target": {
+          "record_hex": "05e0070e000a0700e00b400060204000e00d4000202440",
+          "box": [
+            2,
+            48,
+            130,
+            55,
+            144
+          ],
+          "mask": "a4fcac72a3f3f80d5495fc022e22e8c42d51b438e5b821b82d7406918da34a8a.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "s",
+            "record_hex": "7300070a000a0700602a4000c0364000602c4000403c40",
+            "box": [
+              2,
+              170,
+              110,
+              177,
+              120
+            ],
+            "mask": "bb92733ab2456740dfc8a04bd60b28fb4472d7d5c69c0f3a60a055fa44f6e986.png"
+          },
+          {
+            "character": "ç",
+            "record_hex": "e700070e000a070060264000401e400060284000c02540",
+            "box": [
+              2,
+              154,
+              61,
+              161,
+              75
+            ],
+            "mask": "7f5036bfe5ceea98b60237d3a0fc042722c5764e881ee2daa76300fbf62de672.png"
+          }
+        ]
+      },
+      "Ü": {
+        "target": {
+          "record_hex": "dc00081100110900e0194000a0044000201c4000200940",
+          "box": [
+            2,
+            104,
+            19,
+            112,
+            36
+          ],
+          "mask": "ea2a6f80b8527c458b1a3163315a69f73a3ccbd5eb656d0c025a3e190808bd4e.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "Ü",
+            "record_hex": "dc00081100110900e019400040094000201c4000401240",
+            "box": [
+              2,
+              104,
+              19,
+              112,
+              36
+            ],
+            "mask": "ea2a6f80b8527c458b1a3163315a69f73a3ccbd5eb656d0c025a3e190808bd4e.png"
+          }
+        ]
+      },
+      "ü": {
+        "target": {
+          "record_hex": "fc00070d010d0800602a400020154000602c4000a01840",
+          "box": [
+            2,
+            170,
+            85,
+            177,
+            98
+          ],
+          "mask": "f6949db213df6c6cd59314dcfe1b212c3ffb25db72246e3a307647219d0f3414.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "ü",
+            "record_hex": "fc00070d010d0800602a4000402a4000602c4000403140",
+            "box": [
+              2,
+              170,
+              85,
+              177,
+              98
+            ],
+            "mask": "f6949db213df6c6cd59314dcfe1b212c3ffb25db72246e3a307647219d0f3414.png"
+          }
+        ]
+      }
+    }
+  },
+  "9c3a56e2": {
+    "source_font_sha": "e718749579deae18d1487c5b091f478bbad34a7394b37cc6a391744c663acc6a",
+    "source_pages": {
+      "df0bdce7": "4612f4524a710e0325bb42a887ff84434ed5bb7ee9942cf454c919c8ad8a345e",
+      "e26bf557": "62f4d5c53919dfc4a83146ae9d843009a92e778eb4d98a7c8f24b8df3c956c0f"
+    },
+    "source_dims": [
+      [
+        256,
+        128
+      ],
+      [
+        128,
+        128
+      ]
+    ],
+    "target_dims": [
+      [
+        256,
+        128
+      ],
+      [
+        128,
+        256
+      ]
+    ],
+    "target_font_sha": "8d67bb52f934f053760aec1d058563fda700fb5c13074d68f4d865e0f59c4e12",
+    "target_page_sha": "a1e3d9ca7f2ccff0863e2800411ccf9c2aac97db845bb3648e35643107db27b2",
+    "glyphs": {
+      "Ç": {
+        "target": {
+          "record_hex": "c7000c1500110d0080503f0000803b00805d3f0000343e",
+          "box": [
+            0,
+            209,
+            1,
+            221,
+            22
+          ],
+          "mask": "95407db8009c0b04e72be95a51afb01aa3c9ce45489480de1a7813df0e7949d6.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "Ç",
+            "record_hex": "c7000c1500110d0080503f0000803b00805d3f0000343e",
+            "box": [
+              0,
+              209,
+              1,
+              221,
+              22
+            ],
+            "mask": "95407db8009c0b04e72be95a51afb01aa3c9ce45489480de1a7813df0e7949d6.png"
+          }
+        ]
+      },
+      "ç": {
+        "target": {
+          "record_hex": "e7000a12000c0a0080973f0040993f0080a23f00c0a23f",
+          "box": [
+            1,
+            24,
+            51,
+            34,
+            69
+          ],
+          "mask": "8cfbe26c71c5d14a47a8b4ec5aedff83288bab0f39ca17c69b781ce4d55f9fc2.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "ç",
+            "record_hex": "e7000a12000c0a0080973f0080b23f0080a23f0080c53f",
+            "box": [
+              1,
+              24,
+              51,
+              34,
+              69
+            ],
+            "mask": "8cfbe26c71c5d14a47a8b4ec5aedff83288bab0f39ca17c69b781ce4d55f9fc2.png"
+          }
+        ]
+      },
+      "Ğ": {
+        "target": {
+          "record_hex": "00e00e1600160e0080813f00c0c03f0080903f0040cc3f",
+          "box": [
+            1,
+            2,
+            130,
+            16,
+            152
+          ],
+          "mask": "78e36e28c768d4cf0249109d149443a70e80ea66dd619d260834c60048175bc7.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "G",
+            "record_hex": "47000e1100110e0080253f0000803b0080343f0000143e",
+            "box": [
+              0,
+              166,
+              1,
+              180,
+              18
+            ],
+            "mask": "2d7837826bbfeda902a33387b6f9d88088156ddd77f30c04191316f9dfc904f0.png"
+          }
+        ]
+      },
+      "ğ": {
+        "target": {
+          "record_hex": "01e00b15000f0b0080923f00c0c03f00809e3f00c0cb3f",
+          "box": [
+            1,
+            19,
+            130,
+            30,
+            151
+          ],
+          "mask": "414d334c1228f4200e178376df3c9ce192817f29b3776855d569138eb7b83ed5.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "g",
+            "record_hex": "67000b10000a0b00808c3f0080803f0080983f0080913f",
+            "box": [
+              1,
+              13,
+              1,
+              24,
+              17
+            ],
+            "mask": "b330766d9fa8b03d53d9e6e6267cc7548a62beecc7f4dcc42997b20d4ee78f81.png"
+          }
+        ]
+      },
+      "İ": {
+        "target": {
+          "record_hex": "02e00c1600160a0080a03f00c0c03f0080ad3f0040cc3f",
+          "box": [
+            1,
+            33,
+            130,
+            45,
+            152
+          ],
+          "mask": "06f0a765829368ac62f6f60c018031f8605d6fb58ef1b0d81b57afdc8dee3141.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "I",
+            "record_hex": "49000c1100110a00805d3f0000963e00806a3f0000de3e",
+            "box": [
+              0,
+              222,
+              38,
+              234,
+              55
+            ],
+            "mask": "64587e1d072aefebcfae0cdc8451244f02170f6db331f692bc481956f50ef0eb.png"
+          }
+        ]
+      },
+      "ı": {
+        "target": {
+          "record_hex": "03e00b080008080080af3f00c0c03f0080bb3f0040c53f",
+          "box": [
+            1,
+            48,
+            130,
+            59,
+            138
+          ],
+          "mask": "0a41abc70340d24a806ac6a2afa0848ea98d4ce73ea5bba7d1be0c087a1efd6d.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "i",
+            "record_hex": "69000b110011080080803f0080ce3f00808c3f0080e03f",
+            "box": [
+              1,
+              1,
+              79,
+              12,
+              96
+            ],
+            "mask": "d7dbb6afafcad0c1b5d2a54a707fff9d82cb822f20dcec008236a94f2bea94ee.png"
+          }
+        ]
+      },
+      "Ö": {
+        "target": {
+          "record_hex": "d6000f150014100000ed3e0000433f0080063f00006f3f",
+          "box": [
+            0,
+            119,
+            98,
+            134,
+            119
+          ],
+          "mask": "85ac5d378b9f7b3e0a12404acf447f06f440772a669de8b00bb24edff309f7b2.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "Ö",
+            "record_hex": "d6000f150014100000ed3e0000433f0080063f00006f3f",
+            "box": [
+              0,
+              119,
+              98,
+              134,
+              119
+            ],
+            "mask": "85ac5d378b9f7b3e0a12404acf447f06f440772a669de8b00bb24edff309f7b2.png"
+          }
+        ]
+      },
+      "ö": {
+        "target": {
+          "record_hex": "f6000a1100110a0080a23f0040a43f0080ad3f0040ad3f",
+          "box": [
+            1,
+            35,
+            73,
+            45,
+            90
+          ],
+          "mask": "cde08b7b4d8d0ac585a594a5da3e0edb347f27e5ff21b78263500a5baa0467e7.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "ö",
+            "record_hex": "f6000a1100110a0080a23f0080c83f0080ad3f0080da3f",
+            "box": [
+              1,
+              35,
+              73,
+              45,
+              90
+            ],
+            "mask": "cde08b7b4d8d0ac585a594a5da3e0edb347f27e5ff21b78263500a5baa0467e7.png"
+          }
+        ]
+      },
+      "Ş": {
+        "target": {
+          "record_hex": "04e00d14ff110c0080bd3f00c0c03f0080cb3f0040cb3f",
+          "box": [
+            1,
+            62,
+            130,
+            75,
+            150
+          ],
+          "mask": "eb506e784bc8205c38163fcfb616af15f1df69214fc0b2b7c280e0f7d7e3de91.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "S",
+            "record_hex": "53000d11ff110c0080423f0000e23e0080503f0000153f",
+            "box": [
+              0,
+              195,
+              57,
+              208,
+              74
+            ],
+            "mask": "a3eafbcb314ac3a8e03e8026ca8e188c7659a77fa0c8c42ba88a564bf8c5fbcd.png"
+          },
+          {
+            "character": "Ç",
+            "record_hex": "c7000c1500110d0080503f0000803b00805d3f0000343e",
+            "box": [
+              0,
+              209,
+              1,
+              221,
+              22
+            ],
+            "mask": "95407db8009c0b04e72be95a51afb01aa3c9ce45489480de1a7813df0e7949d6.png"
+          }
+        ]
+      },
+      "ş": {
+        "target": {
+          "record_hex": "05e00b10ff0a0a0080cd3f00c0c03f0080d93f0040c93f",
+          "box": [
+            1,
+            78,
+            130,
+            89,
+            146
+          ],
+          "mask": "6eae681503ec034791998768fbba0c90980875930cc6bfab8d74e0ed021e177a.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "s",
+            "record_hex": "73000b0aff0a0a00808c3f00809c3f0080983f0080a73f",
+            "box": [
+              1,
+              13,
+              29,
+              24,
+              39
+            ],
+            "mask": "a47c0f6b521f658c73a0a7ff5a2beba113837a4fb5d03191767fa0b4d602e01f.png"
+          },
+          {
+            "character": "ç",
+            "record_hex": "e7000a12000c0a0080973f0080b23f0080a23f0080c53f",
+            "box": [
+              1,
+              24,
+              51,
+              34,
+              69
+            ],
+            "mask": "8cfbe26c71c5d14a47a8b4ec5aedff83288bab0f39ca17c69b781ce4d55f9fc2.png"
+          }
+        ]
+      },
+      "Ü": {
+        "target": {
+          "record_hex": "dc0011140014110000853e00003c3e0000a93e0000b23e",
+          "box": [
+            0,
+            67,
+            24,
+            84,
+            44
+          ],
+          "mask": "48adcede9e7ec3a9b802413a81f7ea724616a75d6780fdf1eaaf286b2826e938.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "Ü",
+            "record_hex": "dc0011140014110000853e00003c3e0000a93e0000b23e",
+            "box": [
+              0,
+              67,
+              24,
+              84,
+              44
+            ],
+            "mask": "48adcede9e7ec3a9b802413a81f7ea724616a75d6780fdf1eaaf286b2826e938.png"
+          }
+        ]
+      },
+      "ü": {
+        "target": {
+          "record_hex": "fc000c1200110c00805d3f0000803b00806a3f00001c3e",
+          "box": [
+            0,
+            222,
+            1,
+            234,
+            19
+          ],
+          "mask": "5977a35c7408525e44f09c627137093039646e9a28a8bd23d77e6a5388e3b577.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "ü",
+            "record_hex": "fc000c1200110c00805d3f0000803b00806a3f00001c3e",
+            "box": [
+              0,
+              222,
+              1,
+              234,
+              19
+            ],
+            "mask": "5977a35c7408525e44f09c627137093039646e9a28a8bd23d77e6a5388e3b577.png"
+          }
+        ]
+      }
+    }
+  },
+  "c820c1ac": {
+    "source_font_sha": "c43a44e720a5db321c1d8ca50c4ba7fe52a60ec9797529a692ebb11fbc4c24e1",
+    "source_pages": {
+      "df9aec91": "686c9020ce42a9b8028836566f4e9148d57de97746568b3ed5bde5652313d9ee"
+    },
+    "source_dims": [
+      [
+        128,
+        256
+      ]
+    ],
+    "target_dims": [
+      [
+        128,
+        512
+      ]
+    ],
+    "target_font_sha": "1fc0ea8a7dbde116bf2c8377c5fb4b8baf48ff065999ad6b2c007181a613ad66",
+    "target_page_sha": "774705659d38a10a0734bfc3648c80be4c2b86c20a0a7d0264b5449067e822a7",
+    "glyphs": {
+      "Ç": {
+        "target": {
+          "record_hex": "c7000e23011e0f0000293f0080bf3e0000473f0080e33e",
+          "box": [
+            0,
+            85,
+            192,
+            99,
+            227
+          ],
+          "mask": "27c8f225637a4f84ed7e9830895d75af8e00dc2de21a2e27915371fd396b14fc.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "Ç",
+            "record_hex": "c7000e23011e0f0000293f00803f3f0000473f0080633f",
+            "box": [
+              0,
+              85,
+              192,
+              99,
+              227
+            ],
+            "mask": "27c8f225637a4f84ed7e9830895d75af8e00dc2de21a2e27915371fd396b14fc.png"
+          }
+        ]
+      },
+      "ç": {
+        "target": {
+          "record_hex": "e7000e23011e0f0000403c00c0003f0000043e00c0123f",
+          "box": [
+            0,
+            2,
+            258,
+            16,
+            293
+          ],
+          "mask": "27c8f225637a4f84ed7e9830895d75af8e00dc2de21a2e27915371fd396b14fc.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "Ç",
+            "record_hex": "c7000e23011e0f0000293f00803f3f0000473f0080633f",
+            "box": [
+              0,
+              85,
+              192,
+              99,
+              227
+            ],
+            "mask": "27c8f225637a4f84ed7e9830895d75af8e00dc2de21a2e27915371fd396b14fc.png"
+          }
+        ]
+      },
+      "Ğ": {
+        "target": {
+          "record_hex": "00e00f270127100000143e00c0003f00008a3e00c0143f",
+          "box": [
+            0,
+            19,
+            258,
+            34,
+            297
+          ],
+          "mask": "f312b7b30599e831586a2681e8a203b565872d7aafd2e9056ec7e4ca3f4d4c71.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "G",
+            "record_hex": "47000f1f011f100000e23e0000003b0000113f0000023e",
+            "box": [
+              0,
+              57,
+              1,
+              72,
+              32
+            ],
+            "mask": "d1440b5214f17bca5c7dbf5d2bf6e40d60b597cd60c6c60415669b8001cfff7c.png"
+          }
+        ]
+      },
+      "ğ": {
+        "target": {
+          "record_hex": "01e00f270127100000923e00c0003f0000d23e00c0143f",
+          "box": [
+            0,
+            37,
+            258,
+            52,
+            297
+          ],
+          "mask": "f312b7b30599e831586a2681e8a203b565872d7aafd2e9056ec7e4ca3f4d4c71.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "G",
+            "record_hex": "47000f1f011f100000e23e0000003b0000113f0000023e",
+            "box": [
+              0,
+              57,
+              1,
+              72,
+              32
+            ],
+            "mask": "d1440b5214f17bca5c7dbf5d2bf6e40d60b597cd60c6c60415669b8001cfff7c.png"
+          }
+        ]
+      },
+      "İ": {
+        "target": {
+          "record_hex": "02e006250025060000da3e00c0003f0000f63e00c0133f",
+          "box": [
+            0,
+            55,
+            258,
+            61,
+            295
+          ],
+          "mask": "b969139473e15f48f2c7e5aa70ecc2e82f095a23dc48a91a0116c84fbac24f0b.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "I",
+            "record_hex": "4900061d001d060000653f0000853e0000733f0000c13e",
+            "box": [
+              0,
+              115,
+              67,
+              121,
+              96
+            ],
+            "mask": "2c6508629720addba9e63e405ec5799507b89068ea75e0835fe3e8c4049cc3eb.png"
+          }
+        ]
+      },
+      "ı": {
+        "target": {
+          "record_hex": "03e0061d001d060000fe3e00c0003f00000d3f00c00f3f",
+          "box": [
+            0,
+            64,
+            258,
+            70,
+            287
+          ],
+          "mask": "2c6508629720addba9e63e405ec5799507b89068ea75e0835fe3e8c4049cc3eb.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "I",
+            "record_hex": "4900061d001d060000653f0000853e0000733f0000c13e",
+            "box": [
+              0,
+              115,
+              67,
+              121,
+              96
+            ],
+            "mask": "2c6508629720addba9e63e405ec5799507b89068ea75e0835fe3e8c4049cc3eb.png"
+          }
+        ]
+      },
+      "Ö": {
+        "target": {
+          "record_hex": "d6000e2301221000002f3f0000923d00004d3f0000113e",
+          "box": [
+            0,
+            88,
+            37,
+            102,
+            72
+          ],
+          "mask": "75a956191f9b4e1dcf69808a93296e82dece8da79fb3f00475bb70e3e6c71057.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "Ö",
+            "record_hex": "d6000e2301221000002f3f0000123e00004d3f0000913e",
+            "box": [
+              0,
+              88,
+              37,
+              102,
+              72
+            ],
+            "mask": "75a956191f9b4e1dcf69808a93296e82dece8da79fb3f00475bb70e3e6c71057.png"
+          }
+        ]
+      },
+      "ö": {
+        "target": {
+          "record_hex": "f6000e230122100000113f00c0003f00002f3f00c0123f",
+          "box": [
+            0,
+            73,
+            258,
+            87,
+            293
+          ],
+          "mask": "75a956191f9b4e1dcf69808a93296e82dece8da79fb3f00475bb70e3e6c71057.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "Ö",
+            "record_hex": "d6000e2301221000002f3f0000123e00004d3f0000913e",
+            "box": [
+              0,
+              88,
+              37,
+              102,
+              72
+            ],
+            "mask": "75a956191f9b4e1dcf69808a93296e82dece8da79fb3f00475bb70e3e6c71057.png"
+          }
+        ]
+      },
+      "Ş": {
+        "target": {
+          "record_hex": "04e00e23001e0e0000333f00c0003f0000513f00c0123f",
+          "box": [
+            0,
+            90,
+            258,
+            104,
+            293
+          ],
+          "mask": "3e43d8ae54587977dd820db81e4a9c987487bdd83dd5c3d649e4f5c84889f9ad.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "S",
+            "record_hex": "53000e1e001e0e0000093f00805e3f0000273f00807d3f",
+            "box": [
+              0,
+              69,
+              223,
+              83,
+              253
+            ],
+            "mask": "0bdf38cc48f03f11e3d8caabbdf32f5fc98e6a8cf787a068e3a4cf5c855c62d0.png"
+          },
+          {
+            "character": "Ç",
+            "record_hex": "c7000e23011e0f0000293f00803f3f0000473f0080633f",
+            "box": [
+              0,
+              85,
+              192,
+              99,
+              227
+            ],
+            "mask": "27c8f225637a4f84ed7e9830895d75af8e00dc2de21a2e27915371fd396b14fc.png"
+          }
+        ]
+      },
+      "ş": {
+        "target": {
+          "record_hex": "05e00e23001e0e0000553f00c0003f0000733f00c0123f",
+          "box": [
+            0,
+            107,
+            258,
+            121,
+            293
+          ],
+          "mask": "3e43d8ae54587977dd820db81e4a9c987487bdd83dd5c3d649e4f5c84889f9ad.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "S",
+            "record_hex": "53000e1e001e0e0000093f00805e3f0000273f00807d3f",
+            "box": [
+              0,
+              69,
+              223,
+              83,
+              253
+            ],
+            "mask": "0bdf38cc48f03f11e3d8caabbdf32f5fc98e6a8cf787a068e3a4cf5c855c62d0.png"
+          },
+          {
+            "character": "Ç",
+            "record_hex": "c7000e23011e0f0000293f00803f3f0000473f0080633f",
+            "box": [
+              0,
+              85,
+              192,
+              99,
+              227
+            ],
+            "mask": "27c8f225637a4f84ed7e9830895d75af8e00dc2de21a2e27915371fd396b14fc.png"
+          }
+        ]
+      },
+      "Ü": {
+        "target": {
+          "record_hex": "dc000f230123100000d23e0080ca3e0000093f0080ee3e",
+          "box": [
+            0,
+            53,
+            203,
+            68,
+            238
+          ],
+          "mask": "165f63b77dbdb3893a4de97e5c5c46cc9c5f68e1313a730d3b24a5776df17477.png"
+        },
+        "new": false,
+        "donors": [
+          {
+            "character": "Ü",
+            "record_hex": "dc000f230123100000d23e00804a3f0000093f00806e3f",
+            "box": [
+              0,
+              53,
+              203,
+              68,
+              238
+            ],
+            "mask": "165f63b77dbdb3893a4de97e5c5c46cc9c5f68e1313a730d3b24a5776df17477.png"
+          }
+        ]
+      },
+      "ü": {
+        "target": {
+          "record_hex": "fc000f230123100000403c0040163f00000c3e0040283f",
+          "box": [
+            0,
+            2,
+            301,
+            17,
+            336
+          ],
+          "mask": "165f63b77dbdb3893a4de97e5c5c46cc9c5f68e1313a730d3b24a5776df17477.png"
+        },
+        "new": true,
+        "donors": [
+          {
+            "character": "Ü",
+            "record_hex": "dc000f230123100000d23e00804a3f0000093f00806e3f",
+            "box": [
+              0,
+              53,
+              203,
+              68,
+              238
+            ],
+            "mask": "165f63b77dbdb3893a4de97e5c5c46cc9c5f68e1313a730d3b24a5776df17477.png"
+          }
+        ]
+      }
+    }
+  }
+}

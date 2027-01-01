@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SC7E" developer="52" />
+  <options>
+    <section name="Black Ops Türkçe">
+      <option name="Türkçe" id="tr" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/code_post_gfx.ff" external="SC7E52/files/code_post_gfx.ff" />
+    <file disc="/common.ff" external="SC7E52/files/common.ff" />
+    <file disc="/code_post_gfx_zombie.ff" external="SC7E52/files/code_post_gfx_zombie.ff" />
+    <file disc="/frontend.ff" external="SC7E52/files/frontend.ff" />
+    <file disc="/common_zombie.ff" external="SC7E52/files/common_zombie.ff" />
+    <file disc="/creek_1.ff" external="SC7E52/files/creek_1.ff" />
+    <file disc="/cuba_a.ff" external="SC7E52/files/cuba_a.ff" />
+    <file disc="/cuba_b.ff" external="SC7E52/files/cuba_b.ff" />
+    <file disc="/flashpoint.ff" external="SC7E52/files/flashpoint.ff" />
+    <file disc="/fullahead_a.ff" external="SC7E52/files/fullahead_a.ff" />
+    <file disc="/fullahead_b.ff" external="SC7E52/files/fullahead_b.ff" />
+    <file disc="/hue_city_a.ff" external="SC7E52/files/hue_city_a.ff" />
+    <file disc="/hue_city_b.ff" external="SC7E52/files/hue_city_b.ff" />
+    <file disc="/int_escape.ff" external="SC7E52/files/int_escape.ff" />
+    <file disc="/khe_sanh_a.ff" external="SC7E52/files/khe_sanh_a.ff" />
+    <file disc="/khe_sanh_b.ff" external="SC7E52/files/khe_sanh_b.ff" />
+    <file disc="/kowloon.ff" external="SC7E52/files/kowloon.ff" />
+    <file disc="/outro.ff" external="SC7E52/files/outro.ff" />
+    <file disc="/pentagon.ff" external="SC7E52/files/pentagon.ff" />
+    <file disc="/pow.ff" external="SC7E52/files/pow.ff" />
+    <file disc="/rebirth_a.ff" external="SC7E52/files/rebirth_a.ff" />
+    <file disc="/rebirth_b.ff" external="SC7E52/files/rebirth_b.ff" />
+    <file disc="/river.ff" external="SC7E52/files/river.ff" />
+    <file disc="/ui_mp.ff" external="SC7E52/files/ui_mp.ff" />
+    <file disc="/ui_zombie.ff" external="SC7E52/files/ui_zombie.ff" />
+    <file disc="/underwaterbase_a.ff" external="SC7E52/files/underwaterbase_a.ff" />
+    <file disc="/underwaterbase_b.ff" external="SC7E52/files/underwaterbase_b.ff" />
+    <file disc="/vorkuta_a.ff" external="SC7E52/files/vorkuta_a.ff" />
+    <file disc="/vorkuta_b.ff" external="SC7E52/files/vorkuta_b.ff" />
+    <file disc="/wmd.ff" external="SC7E52/files/wmd.ff" />
+    <file disc="/wmd_sr71.ff" external="SC7E52/files/wmd_sr71.ff" />
+    <file disc="/zombie_theater.ff" external="SC7E52/files/zombie_theater.ff" />
+    <file disc="/code_post_gfx_mp.ff" external="SC7E52/files/code_post_gfx_mp.ff" />
+    <file disc="/images/strapa_640x480_english.iwi" external="SC7E52/files/images/strapa_640x480_english.iwi" />
+    <file disc="/images/strapa_640x480_english_eu.iwi" external="SC7E52/files/images/strapa_640x480_english_eu.iwi" />
+    <file disc="/images/strapb_640x480_english.iwi" external="SC7E52/files/images/strapb_640x480_english.iwi" />
+    <file disc="/images/strapb_640x480_english_eu.iwi" external="SC7E52/files/images/strapb_640x480_english_eu.iwi" />
+    <file disc="/hbm/HomeButton2/home.csv" external="SC7E52/files/hbm/HomeButton2/home.csv" />
+    <file disc="/hbm/HomeButton2/homeBtn_ENG.arc" external="SC7E52/files/hbm/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/hbm/HomeButton2/home_nosave.csv" external="SC7E52/files/hbm/HomeButton2/home_nosave.csv" />
+    <file disc="/hbm/HomeButton3/home.csv" external="SC7E52/files/hbm/HomeButton3/home.csv" />
+    <file disc="/hbm/HomeButton3/homeBtn_ENG.arc" external="SC7E52/files/hbm/HomeButton3/homeBtn_ENG.arc" />
+    <file disc="/hbm/HomeButton3/homeBtn_nwm_eng.arc" external="SC7E52/files/hbm/HomeButton3/homeBtn_nwm_eng.arc" />
+    <file disc="/hbm/HomeButton3/home_nosave.csv" external="SC7E52/files/hbm/HomeButton3/home_nosave.csv" />
+    <file disc="/hbm/HomeButton3/network.csv" external="SC7E52/files/hbm/HomeButton3/network.csv" />
+  </patch>
+</wiidisc>

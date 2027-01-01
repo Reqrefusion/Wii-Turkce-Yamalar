@@ -1,0 +1,415 @@
+{
+  "locales": {
+    "en": {
+      "counts": {
+        "aligned": 2591,
+        "dynamic_slots": 299,
+        "copied_templates": 121,
+        "ascii_X_buffers": 420,
+        "source_empty": 5
+      },
+      "tables": {
+        "Achievements": {
+          "records": 72,
+          "keys": 72,
+          "status": "aligned",
+          "member_sha256": "c8a8be4af823756f2aac7aaf9cd47517f3a605c3fa56b6d8552b9d2b067f3bef"
+        },
+        "CarsFrontEndUI": {
+          "records": 214,
+          "keys": 214,
+          "status": "aligned",
+          "member_sha256": "a5aad9bd34d20f12b3dffbcdca4f5b147bb6ca8078571c2b7c5e70351fafd56d"
+        },
+        "CommonUI": {
+          "records": 415,
+          "keys": 415,
+          "status": "aligned",
+          "member_sha256": "d7c106a7baed1c91127f0d539efd2841fa638ad80c7c35e6c8bb1831267756f1"
+        },
+        "CutScene_1": {
+          "records": 102,
+          "keys": 102,
+          "status": "aligned",
+          "member_sha256": "054e3d652c28f33e22fec0018e9c056012461b62c24737b5709fb8d5ddf11ed0"
+        },
+        "EventInfo": {
+          "records": 642,
+          "keys": 642,
+          "status": "aligned",
+          "member_sha256": "2a1618d4714039b06ee4b92efce96a087cbb54367e9b9b31bf68091ede33b11b"
+        },
+        "InGameUI": {
+          "records": 420,
+          "keys": 420,
+          "status": "aligned",
+          "member_sha256": "c8b747a7d14370394ce77011a4003600e494b8121cca5f063d41517120e08fbc"
+        },
+        "LoadingTips": {
+          "records": 47,
+          "keys": 47,
+          "status": "aligned",
+          "member_sha256": "40dc7b0f8223ad4bf556013e8ba7620cad6f08097c47bf320ae2833699e5af21"
+        },
+        "MiniGames": {
+          "records": 26,
+          "keys": 26,
+          "status": "aligned",
+          "member_sha256": "ac2ec6259ce89ea2683018547631fc1fce61382129da23da6c88d422ab33c4b0"
+        },
+        "RelayRaceUI": {
+          "records": 10,
+          "keys": 10,
+          "status": "aligned",
+          "member_sha256": "578834bd1f0263eee0b176687ef2e292467c878c13a8f00c5a849dfc37ff95cc"
+        },
+        "RustbucketUI": {
+          "records": 6,
+          "keys": 6,
+          "status": "aligned",
+          "member_sha256": "69ef857b8caebc02ecf1fa1934061156448f723242e5d2436a73682440db5823"
+        },
+        "TRC_PS2": {
+          "records": 116,
+          "keys": 116,
+          "status": "aligned",
+          "member_sha256": "095c4fc4f6b1ca7c338785f18e4ae3859504d08dc90f78a8e07a84ae7baa4057"
+        },
+        "TRC_PS3": {
+          "records": 135,
+          "keys": 135,
+          "status": "aligned",
+          "member_sha256": "f178b55ee13f7ab88502a08cbd65a853c5f036477303e434b212d51ca64d9a89"
+        },
+        "TRC_WII": {
+          "records": 136,
+          "keys": 136,
+          "status": "aligned",
+          "member_sha256": "d9954f81cdf706aeade7f9d520c27b4c3cd792afc73d40c751b05b6a8d07c0e9"
+        },
+        "TRC_WII_EU": {
+          "records": 136,
+          "keys": 136,
+          "status": "aligned",
+          "member_sha256": "871afc830d933b0f367e238455ae4f901b12de230ce0260795cbbe9f068756d2"
+        },
+        "TRC_X360": {
+          "records": 114,
+          "keys": 114,
+          "status": "aligned",
+          "member_sha256": "72490e31815609ea7dc77ee35280164c37ce1ec56d38052000d3ac0d2e1296ff"
+        }
+      }
+    },
+    "fr": {
+      "counts": {
+        "aligned": 2591,
+        "dynamic_slots": 299,
+        "copied_templates": 116,
+        "ascii_X_buffers": 415,
+        "source_empty": 4
+      },
+      "tables": {
+        "Achievements": {
+          "records": 72,
+          "keys": 72,
+          "status": "aligned",
+          "member_sha256": "b4f570ad5d4a543869a308c8ef470fde1aaa7daef84d2287d6f6dd797cccde2b"
+        },
+        "CarsFrontEndUI": {
+          "records": 214,
+          "keys": 214,
+          "status": "aligned",
+          "member_sha256": "78b53c397d8f3dcb9b3234646c20dab961a1acb7074e47fde47b646eff35c9d6"
+        },
+        "CommonUI": {
+          "records": 415,
+          "keys": 415,
+          "status": "aligned",
+          "member_sha256": "50fce0ed227376bdf049620bdbc9b63a7f383fd842df6a7fcd80020df4b9f676"
+        },
+        "CutScene_1": {
+          "records": 102,
+          "keys": 102,
+          "status": "aligned",
+          "member_sha256": "054e3d652c28f33e22fec0018e9c056012461b62c24737b5709fb8d5ddf11ed0"
+        },
+        "EventInfo": {
+          "records": 642,
+          "keys": 642,
+          "status": "aligned",
+          "member_sha256": "4011da696f03bde1ad6e27a1d57b2bf69d5d6cfbd46c9961d59572dcfe3a5376"
+        },
+        "InGameUI": {
+          "records": 420,
+          "keys": 420,
+          "status": "aligned",
+          "member_sha256": "917568d226e7c45ba07db2139f90d933d490ee8c9ace43bbb93de691e51164f9"
+        },
+        "LoadingTips": {
+          "records": 47,
+          "keys": 47,
+          "status": "aligned",
+          "member_sha256": "753adff91bdb5d2b3ee3faec64e97827738164a87857f1ae4b3edb51f512dd76"
+        },
+        "MiniGames": {
+          "records": 26,
+          "keys": 26,
+          "status": "aligned",
+          "member_sha256": "8141b301190fefdeb833f2361e08b8a75e9842060778a12c2ed3792ec12ac13b"
+        },
+        "RelayRaceUI": {
+          "records": 10,
+          "keys": 10,
+          "status": "aligned",
+          "member_sha256": "6b4e554faafc37d1b7d8bdc6a54472e63777d63d233f9f505cb8165e5b10a259"
+        },
+        "RustbucketUI": {
+          "records": 6,
+          "keys": 6,
+          "status": "aligned",
+          "member_sha256": "fe392f58e1f0bbb6e03aa344f300ddb2e8d556a78c001cffc4310d53bf4bdcd7"
+        },
+        "TRC_PS2": {
+          "records": 116,
+          "keys": 116,
+          "status": "aligned",
+          "member_sha256": "3a922bd4a1473d0f593cbbb9b22ab51ad03f0e7135bdb60241b21d17a5f4f6f6"
+        },
+        "TRC_PS3": {
+          "records": 135,
+          "keys": 135,
+          "status": "aligned",
+          "member_sha256": "3240e3d4df4efd38569a3a6981de1ba15de86bfe7ec7aedffcf671dd453a77f5"
+        },
+        "TRC_WII": {
+          "records": 136,
+          "keys": 136,
+          "status": "aligned",
+          "member_sha256": "9cfafa83d057df3ffab1dcc593527445be8f0199e498746971d2f8a667d330d9"
+        },
+        "TRC_WII_EU": {
+          "records": 136,
+          "keys": 136,
+          "status": "aligned",
+          "member_sha256": "5906c3943b7205ddf9deb26680f273e6f2ca040076cc8b6179f5397119858e36"
+        },
+        "TRC_X360": {
+          "records": 114,
+          "keys": 114,
+          "status": "aligned",
+          "member_sha256": "e1f72dedafe69a6b0000135653fc681f277772b0392be38bd0d742e5ef58c646"
+        }
+      }
+    },
+    "it": {
+      "counts": {
+        "aligned": 2591,
+        "dynamic_slots": 299,
+        "copied_templates": 116,
+        "ascii_X_buffers": 415,
+        "source_empty": 4
+      },
+      "tables": {
+        "Achievements": {
+          "records": 72,
+          "keys": 72,
+          "status": "aligned",
+          "member_sha256": "b92e72ed13b5452845003d5cfed98dee17c0440c9a64be44ac64afe7d1ac1277"
+        },
+        "CarsFrontEndUI": {
+          "records": 214,
+          "keys": 214,
+          "status": "aligned",
+          "member_sha256": "e97b01d1248c528206fca3f1c47cc7049406311562ebcb496a3fefe944710a3c"
+        },
+        "CommonUI": {
+          "records": 415,
+          "keys": 415,
+          "status": "aligned",
+          "member_sha256": "c9cbae2a3700e4d512bbb111d90aed6c548ecd75f32ae8ca4c919860a775db10"
+        },
+        "CutScene_1": {
+          "records": 102,
+          "keys": 102,
+          "status": "aligned",
+          "member_sha256": "05dd7e8c54939f681f7d20ce9fe572972372cacc05d322726633cd0d8a6cf0df"
+        },
+        "EventInfo": {
+          "records": 642,
+          "keys": 642,
+          "status": "aligned",
+          "member_sha256": "3ec31a4438b501a4e1a2994ac99285faef7b44bcb4653908b525ded2ec3dd18f"
+        },
+        "InGameUI": {
+          "records": 420,
+          "keys": 420,
+          "status": "aligned",
+          "member_sha256": "10885d0b0ab0155f897a14fddac06025a928fc5960cfeb03f374ef5819d3710a"
+        },
+        "LoadingTips": {
+          "records": 47,
+          "keys": 47,
+          "status": "aligned",
+          "member_sha256": "28f1802de20e0092d6d9133b7d2562df3da7520414d260f837c3a3a7c84db008"
+        },
+        "MiniGames": {
+          "records": 26,
+          "keys": 26,
+          "status": "aligned",
+          "member_sha256": "94ae37a162fa1e584c93293f1cffe2931b58a456ed855d4fdf3d0ae65122db6f"
+        },
+        "RelayRaceUI": {
+          "records": 10,
+          "keys": 10,
+          "status": "aligned",
+          "member_sha256": "c89da3817b7ea8f6568a61bd4c2a58659780c3bfd3c54cc68e8b18d888879b70"
+        },
+        "RustbucketUI": {
+          "records": 6,
+          "keys": 6,
+          "status": "aligned",
+          "member_sha256": "58547c9751d85aa140c91bd25ce75b18fa02bd76b731e4acd978a1d70271bb44"
+        },
+        "TRC_PS2": {
+          "records": 116,
+          "keys": 116,
+          "status": "aligned",
+          "member_sha256": "bf8158098558e69624d31643b031d22f580db33563d1cb11438e31f5a64dad64"
+        },
+        "TRC_PS3": {
+          "records": 135,
+          "keys": 135,
+          "status": "aligned",
+          "member_sha256": "c49b96f5f1be1d7c204e620bd19961cb1140f33b8cf932607e8ff5fb9e42b25b"
+        },
+        "TRC_WII": {
+          "records": 136,
+          "keys": 136,
+          "status": "aligned",
+          "member_sha256": "6a7376e4b3690a5b911d715702c6c46d9ab41541eea14cc620ef3399732577ff"
+        },
+        "TRC_WII_EU": {
+          "records": 136,
+          "keys": 136,
+          "status": "aligned",
+          "member_sha256": "f0337fd885ea680c36d77e71d30d8bb21a6bb834d57faa16aa391c4009a67012"
+        },
+        "TRC_X360": {
+          "records": 114,
+          "keys": 114,
+          "status": "aligned",
+          "member_sha256": "dbcb4fa0b851fb8c9b57271e96511ca73b964967e24f74c70a60d72142b78dfe"
+        }
+      }
+    },
+    "es": {
+      "counts": {
+        "aligned": 2591,
+        "dynamic_slots": 299,
+        "copied_templates": 116,
+        "ascii_X_buffers": 415,
+        "source_empty": 4
+      },
+      "tables": {
+        "Achievements": {
+          "records": 72,
+          "keys": 72,
+          "status": "aligned",
+          "member_sha256": "1a7b7fac03cbd5d63eb478f7bc71a8965a19cd70e698d0fd852e9646f9e380f5"
+        },
+        "CarsFrontEndUI": {
+          "records": 214,
+          "keys": 214,
+          "status": "aligned",
+          "member_sha256": "6e0df40faf6da7bdcd1705f6ddc48fd07a06a1914d476d954629288d23ef4bf6"
+        },
+        "CommonUI": {
+          "records": 415,
+          "keys": 415,
+          "status": "aligned",
+          "member_sha256": "b65aa3305fff8803223b33b3382fba2eba96cccf385fccff4a1587d0aaed6852"
+        },
+        "CutScene_1": {
+          "records": 102,
+          "keys": 102,
+          "status": "aligned",
+          "member_sha256": "054e3d652c28f33e22fec0018e9c056012461b62c24737b5709fb8d5ddf11ed0"
+        },
+        "EventInfo": {
+          "records": 642,
+          "keys": 642,
+          "status": "aligned",
+          "member_sha256": "5b4c47d985ee9164266b0ea4854102b27a41f134b402bba0973af254798fc574"
+        },
+        "InGameUI": {
+          "records": 420,
+          "keys": 420,
+          "status": "aligned",
+          "member_sha256": "69678fabede4e7bdcb8c9edb97ebb4e20246e5f890819105867e5bb82e0910b0"
+        },
+        "LoadingTips": {
+          "records": 47,
+          "keys": 47,
+          "status": "aligned",
+          "member_sha256": "de1a1cc8f565b16da3b008449bbd192b7e17cba5a5cce2461531237566e63a31"
+        },
+        "MiniGames": {
+          "records": 26,
+          "keys": 26,
+          "status": "aligned",
+          "member_sha256": "c7d7dac3aa793da3b311e0ef16444f5035090c07a7bb8979f6f02064dba8d9da"
+        },
+        "RelayRaceUI": {
+          "records": 10,
+          "keys": 10,
+          "status": "aligned",
+          "member_sha256": "5c95da82d959c86f43ff7e44a21791750e880545f2c47451bb40bfacbcc25a48"
+        },
+        "RustbucketUI": {
+          "records": 6,
+          "keys": 6,
+          "status": "aligned",
+          "member_sha256": "6bcc5a5584e87b64d204011c59701583a08e36d05dbe9a7f2b2fd90c1c25eb64"
+        },
+        "TRC_PS2": {
+          "records": 116,
+          "keys": 116,
+          "status": "aligned",
+          "member_sha256": "58ce5bd864ca6e7d3eb4aef85840d304c8d944ec77256197b8461e27f71f8a69"
+        },
+        "TRC_PS3": {
+          "records": 135,
+          "keys": 135,
+          "status": "aligned",
+          "member_sha256": "0f9d1a6721be8bf246b8608ae93e7527eb941c63c1772f35dd7d91fcde404dd4"
+        },
+        "TRC_WII": {
+          "records": 136,
+          "keys": 136,
+          "status": "aligned",
+          "member_sha256": "560da80c94412bc31fb34c0486a6b6d43f2e6eea22b51a5d0c6adbe3567716b3"
+        },
+        "TRC_WII_EU": {
+          "records": 136,
+          "keys": 136,
+          "status": "aligned",
+          "member_sha256": "03b8cefe1709fea7cfd3538924ed85380c35c5024339a20f0f7a93206b16cad0"
+        },
+        "TRC_X360": {
+          "records": 114,
+          "keys": 114,
+          "status": "aligned",
+          "member_sha256": "db2ee5fb71f2d7eee0d26a53e4c4245decadb12540246b6c300af2fb2e859dde"
+        }
+      }
+    }
+  },
+  "aligned_rows": 10364,
+  "unaligned_rows": 0,
+  "source_data_sha256": "4913d8a0f2a72ea1355abae0670531239cbb764564ecfd12e526142952777610",
+  "output_sha256": {
+    "native_aligned.csv": "c2741dc14845876531dd3dc0d33ebf7eea2355fed7478121ea3ce3dd921f068d",
+    "native_unaligned.csv": "82d0bd042ac51a743fa712a82917524c83785f49dcfade61ebe0abce9dc1b8f0"
+  }
+}

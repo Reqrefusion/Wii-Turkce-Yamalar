@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RFEP" developer="01" />
+  <options>
+    <section name="Fire Emblem: Radiant Dawn">
+      <option name="Türkçe yama" id="tr" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/Mess/e_common.m" external="RFEP01/files/Mess/e_common.m" />
+    <file disc="/Mess/e_tut.m" external="RFEP01/files/Mess/e_tut.m" />
+    <file disc="/Mess/e_intro.m" external="RFEP01/files/Mess/e_intro.m" />
+    <file disc="/Mess/e_dic.m" external="RFEP01/files/Mess/e_dic.m" />
+    <file disc="/Mess/e_gmap_1.m" external="RFEP01/files/Mess/e_gmap_1.m" />
+    <file disc="/Mess/e_gmap_2.m" external="RFEP01/files/Mess/e_gmap_2.m" />
+    <file disc="/Mess/e_gmap_3.m" external="RFEP01/files/Mess/e_gmap_3.m" />
+    <file disc="/Mess/e_gmap_4.m" external="RFEP01/files/Mess/e_gmap_4.m" />
+    <file disc="/Mess/e_c0101.m" external="RFEP01/files/Mess/e_c0101.m" />
+    <file disc="/Mess/e_c0102.m" external="RFEP01/files/Mess/e_c0102.m" />
+    <file disc="/Mess/e_c0103.m" external="RFEP01/files/Mess/e_c0103.m" />
+    <file disc="/Mess/e_c0104.m" external="RFEP01/files/Mess/e_c0104.m" />
+    <file disc="/Mess/e_c0105.m" external="RFEP01/files/Mess/e_c0105.m" />
+    <file disc="/Mess/e_c0106.m" external="RFEP01/files/Mess/e_c0106.m" />
+    <file disc="/Mess/e_c0107.m" external="RFEP01/files/Mess/e_c0107.m" />
+    <file disc="/Mess/e_c0108.m" external="RFEP01/files/Mess/e_c0108.m" />
+    <file disc="/Mess/e_c0109.m" external="RFEP01/files/Mess/e_c0109.m" />
+    <file disc="/Mess/e_c0110.m" external="RFEP01/files/Mess/e_c0110.m" />
+    <file disc="/Mess/e_c0111.m" external="RFEP01/files/Mess/e_c0111.m" />
+    <file disc="/Mess/e_c0201.m" external="RFEP01/files/Mess/e_c0201.m" />
+    <file disc="/Mess/e_c0202.m" external="RFEP01/files/Mess/e_c0202.m" />
+    <file disc="/Mess/e_c0203.m" external="RFEP01/files/Mess/e_c0203.m" />
+    <file disc="/Mess/e_c0204.m" external="RFEP01/files/Mess/e_c0204.m" />
+    <file disc="/Mess/e_c0205.m" external="RFEP01/files/Mess/e_c0205.m" />
+    <file disc="/Mess/e_c0301.m" external="RFEP01/files/Mess/e_c0301.m" />
+    <file disc="/Mess/e_c0302.m" external="RFEP01/files/Mess/e_c0302.m" />
+    <file disc="/Mess/e_c0303.m" external="RFEP01/files/Mess/e_c0303.m" />
+    <file disc="/Mess/e_c0304.m" external="RFEP01/files/Mess/e_c0304.m" />
+    <file disc="/Mess/e_c0305.m" external="RFEP01/files/Mess/e_c0305.m" />
+    <file disc="/Mess/e_c0306.m" external="RFEP01/files/Mess/e_c0306.m" />
+    <file disc="/Mess/e_c0307.m" external="RFEP01/files/Mess/e_c0307.m" />
+    <file disc="/Mess/e_c0308.m" external="RFEP01/files/Mess/e_c0308.m" />
+    <file disc="/Mess/e_c0309.m" external="RFEP01/files/Mess/e_c0309.m" />
+    <file disc="/Mess/e_c0310.m" external="RFEP01/files/Mess/e_c0310.m" />
+    <file disc="/Mess/e_c0311.m" external="RFEP01/files/Mess/e_c0311.m" />
+    <file disc="/Mess/e_c0312.m" external="RFEP01/files/Mess/e_c0312.m" />
+    <file disc="/Mess/e_c0313.m" external="RFEP01/files/Mess/e_c0313.m" />
+    <file disc="/Mess/e_c0314.m" external="RFEP01/files/Mess/e_c0314.m" />
+    <file disc="/Mess/e_c0315.m" external="RFEP01/files/Mess/e_c0315.m" />
+    <file disc="/Mess/e_c0401.m" external="RFEP01/files/Mess/e_c0401.m" />
+    <file disc="/Mess/e_c0402.m" external="RFEP01/files/Mess/e_c0402.m" />
+    <file disc="/Mess/e_c0403.m" external="RFEP01/files/Mess/e_c0403.m" />
+    <file disc="/Mess/e_c0404.m" external="RFEP01/files/Mess/e_c0404.m" />
+    <file disc="/Mess/e_c0405.m" external="RFEP01/files/Mess/e_c0405.m" />
+    <file disc="/Mess/e_c0406.m" external="RFEP01/files/Mess/e_c0406.m" />
+    <file disc="/Mess/e_c0407a.m" external="RFEP01/files/Mess/e_c0407a.m" />
+    <file disc="/Mess/e_c0407b.m" external="RFEP01/files/Mess/e_c0407b.m" />
+    <file disc="/Mess/e_c0407c.m" external="RFEP01/files/Mess/e_c0407c.m" />
+    <file disc="/Mess/e_c0407d.m" external="RFEP01/files/Mess/e_c0407d.m" />
+    <file disc="/Mess/e_c0407e.m" external="RFEP01/files/Mess/e_c0407e.m" />
+    <file disc="/Mess/e_ending.m" external="RFEP01/files/Mess/e_ending.m" />
+    <file disc="/Mess/e_epilogue.m" external="RFEP01/files/Mess/e_epilogue.m" />
+    <file disc="/Mess/e_yell_fe8.m" external="RFEP01/files/Mess/e_yell_fe8.m" />
+    <file disc="/Mess/e_yell_mini_1.m" external="RFEP01/files/Mess/e_yell_mini_1.m" />
+    <file disc="/Mess/e_yell_mini_2.m" external="RFEP01/files/Mess/e_yell_mini_2.m" />
+    <file disc="/Mess/e_yell_mini_3.m" external="RFEP01/files/Mess/e_yell_mini_3.m" />
+    <file disc="/Mess/e_yell_mini_4.m" external="RFEP01/files/Mess/e_yell_mini_4.m" />
+    <file disc="/Mess/e_yell_mini_5.m" external="RFEP01/files/Mess/e_yell_mini_5.m" />
+    <file disc="/Mess/e_yell_mini_6.m" external="RFEP01/files/Mess/e_yell_mini_6.m" />
+    <file disc="/Mess/e_yell_mini_7.m" external="RFEP01/files/Mess/e_yell_mini_7.m" />
+    <file disc="/Fonts/talk.cms" external="RFEP01/files/Fonts/talk.cms" />
+    <file disc="/Fonts/talk_w.cms" external="RFEP01/files/Fonts/talk_w.cms" />
+    <file disc="/Fonts/system.cms" external="RFEP01/files/Fonts/system.cms" />
+    <file disc="/Fonts/system_w.cms" external="RFEP01/files/Fonts/system_w.cms" />
+    <file disc="/Fonts/alpha.cms" external="RFEP01/files/Fonts/alpha.cms" />
+    <file disc="/Fonts/alpha_w.cms" external="RFEP01/files/Fonts/alpha_w.cms" />
+    <file disc="/Fonts/fe_font.cms" external="RFEP01/files/Fonts/fe_font.cms" />
+    <file disc="/Fonts/fe_font_w.cms" external="RFEP01/files/Fonts/fe_font_w.cms" />
+    <file disc="/Fonts/ruby.cms" external="RFEP01/files/Fonts/ruby.cms" />
+    <file disc="/Fonts/debug.cms" external="RFEP01/files/Fonts/debug.cms" />
+    <file disc="/system/HomeButton/home.csv" external="RFEP01/files/system/HomeButton/home.csv" resize="true" />
+    <file disc="/system/HomeButton/homeBtn_ENG.cms" external="RFEP01/files/system/HomeButton/homeBtn_ENG.cms" resize="true" />
+    <file disc="/window/filemenu/filemenu_en.cms" external="RFEP01/files/window/filemenu/filemenu_en.cms" resize="true" />
+    <file disc="/window/filemenu/filemenu_en_w.cms" external="RFEP01/files/window/filemenu/filemenu_en_w.cms" resize="true" />
+    <file disc="/window/title/e_ch0101.cms" external="RFEP01/files/window/title/e_ch0101.cms" resize="true" />
+    <file disc="/window/title/e_ch0102.cms" external="RFEP01/files/window/title/e_ch0102.cms" resize="true" />
+    <file disc="/window/title/e_ch0103.cms" external="RFEP01/files/window/title/e_ch0103.cms" resize="true" />
+    <file disc="/window/title/e_ch0104.cms" external="RFEP01/files/window/title/e_ch0104.cms" resize="true" />
+    <file disc="/window/title/e_ch0105.cms" external="RFEP01/files/window/title/e_ch0105.cms" resize="true" />
+    <file disc="/window/title/e_ch0106.cms" external="RFEP01/files/window/title/e_ch0106.cms" resize="true" />
+    <file disc="/window/title/e_ch0107.cms" external="RFEP01/files/window/title/e_ch0107.cms" resize="true" />
+    <file disc="/window/title/e_ch0108.cms" external="RFEP01/files/window/title/e_ch0108.cms" resize="true" />
+    <file disc="/window/title/e_ch0109.cms" external="RFEP01/files/window/title/e_ch0109.cms" resize="true" />
+    <file disc="/window/title/e_ch0110.cms" external="RFEP01/files/window/title/e_ch0110.cms" resize="true" />
+    <file disc="/window/title/e_ch0111.cms" external="RFEP01/files/window/title/e_ch0111.cms" resize="true" />
+    <file disc="/window/title/e_ch0201.cms" external="RFEP01/files/window/title/e_ch0201.cms" resize="true" />
+    <file disc="/window/title/e_ch0202.cms" external="RFEP01/files/window/title/e_ch0202.cms" resize="true" />
+    <file disc="/window/title/e_ch0203.cms" external="RFEP01/files/window/title/e_ch0203.cms" resize="true" />
+    <file disc="/window/title/e_ch0204.cms" external="RFEP01/files/window/title/e_ch0204.cms" resize="true" />
+    <file disc="/window/title/e_ch0205.cms" external="RFEP01/files/window/title/e_ch0205.cms" resize="true" />
+    <file disc="/window/title/e_ch0301.cms" external="RFEP01/files/window/title/e_ch0301.cms" resize="true" />
+    <file disc="/window/title/e_ch0302.cms" external="RFEP01/files/window/title/e_ch0302.cms" resize="true" />
+    <file disc="/window/title/e_ch0303.cms" external="RFEP01/files/window/title/e_ch0303.cms" resize="true" />
+    <file disc="/window/title/e_ch0304.cms" external="RFEP01/files/window/title/e_ch0304.cms" resize="true" />
+    <file disc="/window/title/e_ch0305.cms" external="RFEP01/files/window/title/e_ch0305.cms" resize="true" />
+    <file disc="/window/title/e_ch0306.cms" external="RFEP01/files/window/title/e_ch0306.cms" resize="true" />
+    <file disc="/window/title/e_ch0307.cms" external="RFEP01/files/window/title/e_ch0307.cms" resize="true" />
+    <file disc="/window/title/e_ch0308.cms" external="RFEP01/files/window/title/e_ch0308.cms" resize="true" />
+    <file disc="/window/title/e_ch0309.cms" external="RFEP01/files/window/title/e_ch0309.cms" resize="true" />
+    <file disc="/window/title/e_ch0310.cms" external="RFEP01/files/window/title/e_ch0310.cms" resize="true" />
+    <file disc="/window/title/e_ch0311.cms" external="RFEP01/files/window/title/e_ch0311.cms" resize="true" />
+    <file disc="/window/title/e_ch0312.cms" external="RFEP01/files/window/title/e_ch0312.cms" resize="true" />
+    <file disc="/window/title/e_ch0313.cms" external="RFEP01/files/window/title/e_ch0313.cms" resize="true" />
+    <file disc="/window/title/e_ch0314.cms" external="RFEP01/files/window/title/e_ch0314.cms" resize="true" />
+    <file disc="/window/title/e_ch0315.cms" external="RFEP01/files/window/title/e_ch0315.cms" resize="true" />
+    <file disc="/window/title/e_ch0401.cms" external="RFEP01/files/window/title/e_ch0401.cms" resize="true" />
+    <file disc="/window/title/e_ch0402.cms" external="RFEP01/files/window/title/e_ch0402.cms" resize="true" />
+    <file disc="/window/title/e_ch0403.cms" external="RFEP01/files/window/title/e_ch0403.cms" resize="true" />
+    <file disc="/window/title/e_ch0404.cms" external="RFEP01/files/window/title/e_ch0404.cms" resize="true" />
+    <file disc="/window/title/e_ch0405.cms" external="RFEP01/files/window/title/e_ch0405.cms" resize="true" />
+    <file disc="/window/title/e_ch0406.cms" external="RFEP01/files/window/title/e_ch0406.cms" resize="true" />
+    <file disc="/window/title/e_ch0407a.cms" external="RFEP01/files/window/title/e_ch0407a.cms" resize="true" />
+    <file disc="/window/title/e_ch0407b.cms" external="RFEP01/files/window/title/e_ch0407b.cms" resize="true" />
+    <file disc="/window/title/e_ch0407c.cms" external="RFEP01/files/window/title/e_ch0407c.cms" resize="true" />
+    <file disc="/window/title/e_ch0407d.cms" external="RFEP01/files/window/title/e_ch0407d.cms" resize="true" />
+    <file disc="/window/title/e_ch0407e.cms" external="RFEP01/files/window/title/e_ch0407e.cms" resize="true" />
+    <file disc="/window/achieve/achieve_en.cms" external="RFEP01/files/window/achieve/achieve_en.cms" resize="true" />
+    <file disc="/window/achieve/achieve_en_w.cms" external="RFEP01/files/window/achieve/achieve_en_w.cms" resize="true" />
+    <file disc="/window/clearrecord/clearrecord_en.cms" external="RFEP01/files/window/clearrecord/clearrecord_en.cms" resize="true" />
+    <file disc="/window/clearrecord/clearrecord_en_w.cms" external="RFEP01/files/window/clearrecord/clearrecord_en_w.cms" resize="true" />
+    <file disc="/window/jyokyo/jyokyo_en.cms" external="RFEP01/files/window/jyokyo/jyokyo_en.cms" resize="true" />
+    <file disc="/window/jyokyo/jyokyo_en_w.cms" external="RFEP01/files/window/jyokyo/jyokyo_en_w.cms" resize="true" />
+    <file disc="/window/unitranking/unitranking_en.cms" external="RFEP01/files/window/unitranking/unitranking_en.cms" resize="true" />
+    <file disc="/window/unitranking/unitranking_en_w.cms" external="RFEP01/files/window/unitranking/unitranking_en_w.cms" resize="true" />
+    <file disc="/window/xinfo/xinfo_en.cms" external="RFEP01/files/window/xinfo/xinfo_en.cms" resize="true" />
+    <file disc="/window/xinfo/xinfo_en_w.cms" external="RFEP01/files/window/xinfo/xinfo_en_w.cms" resize="true" />
+    <file disc="/window/base_en.cms" external="RFEP01/files/window/base_en.cms" resize="true" />
+    <file disc="/window/base_en_w.cms" external="RFEP01/files/window/base_en_w.cms" resize="true" />
+    <file disc="/window/fukidasi/fukidasi_en.cms" external="RFEP01/files/window/fukidasi/fukidasi_en.cms" resize="true" />
+    <file disc="/window/fukidasi/fukidasi_en_w.cms" external="RFEP01/files/window/fukidasi/fukidasi_en_w.cms" resize="true" />
+    <file disc="/window/onbtlwin_en.cms" external="RFEP01/files/window/onbtlwin_en.cms" resize="true" />
+    <file disc="/window/ranking/ranking_en.cms" external="RFEP01/files/window/ranking/ranking_en.cms" resize="true" />
+    <file disc="/window/ranking/ranking_en_w.cms" external="RFEP01/files/window/ranking/ranking_en_w.cms" resize="true" />
+    <file disc="/Movie/Caption/e_s1.cms" external="RFEP01/files/Movie/Caption/e_s1.cms" />
+    <file disc="/Movie/Caption/e_s3.cms" external="RFEP01/files/Movie/Caption/e_s3.cms" />
+    <file disc="/Movie/Caption/e_s4.cms" external="RFEP01/files/Movie/Caption/e_s4.cms" />
+    <file disc="/Movie/Caption/e_s6.cms" external="RFEP01/files/Movie/Caption/e_s6.cms" />
+    <file disc="/Movie/Caption/e_s6_2.cms" external="RFEP01/files/Movie/Caption/e_s6_2.cms" />
+    <file disc="/Movie/Caption/e_s7.cms" external="RFEP01/files/Movie/Caption/e_s7.cms" />
+    <file disc="/Movie/Caption/e_s8.cms" external="RFEP01/files/Movie/Caption/e_s8.cms" />
+    <file disc="/intro/archer.cms" external="RFEP01/files/intro/archer.cms" />
+    <file disc="/intro/archsage.cms" external="RFEP01/files/intro/archsage.cms" />
+    <file disc="/intro/arrowknight.cms" external="RFEP01/files/intro/arrowknight.cms" />
+    <file disc="/intro/assassin.cms" external="RFEP01/files/intro/assassin.cms" />
+    <file disc="/intro/axebrave.cms" external="RFEP01/files/intro/axebrave.cms" />
+    <file disc="/intro/axeknight.cms" external="RFEP01/files/intro/axeknight.cms" />
+    <file disc="/intro/bandit.cms" external="RFEP01/files/intro/bandit.cms" />
+    <file disc="/intro/beasttribe_c.cms" external="RFEP01/files/intro/beasttribe_c.cms" />
+    <file disc="/intro/beasttribe_l.cms" external="RFEP01/files/intro/beasttribe_l.cms" />
+    <file disc="/intro/beasttribe_t.cms" external="RFEP01/files/intro/beasttribe_t.cms" />
+    <file disc="/intro/beasttribe_w.cms" external="RFEP01/files/intro/beasttribe_w.cms" />
+    <file disc="/intro/birdtribe_c.cms" external="RFEP01/files/intro/birdtribe_c.cms" />
+    <file disc="/intro/birdtribe_h.cms" external="RFEP01/files/intro/birdtribe_h.cms" />
+    <file disc="/intro/bishop.cms" external="RFEP01/files/intro/bishop.cms" />
+    <file disc="/intro/blade.cms" external="RFEP01/files/intro/blade.cms" />
+    <file disc="/intro/brave.cms" external="RFEP01/files/intro/brave.cms" />
+    <file disc="/intro/caeser.cms" external="RFEP01/files/intro/caeser.cms" />
+    <file disc="/intro/chancellor.cms" external="RFEP01/files/intro/chancellor.cms" />
+    <file disc="/intro/cleric.cms" external="RFEP01/files/intro/cleric.cms" />
+    <file disc="/intro/darkknight.cms" external="RFEP01/files/intro/darkknight.cms" />
+    <file disc="/intro/dragonking.cms" external="RFEP01/files/intro/dragonking.cms" />
+    <file disc="/intro/dragonknight.cms" external="RFEP01/files/intro/dragonknight.cms" />
+    <file disc="/intro/dragonmaster.cms" external="RFEP01/files/intro/dragonmaster.cms" />
+    <file disc="/intro/dragonprince.cms" external="RFEP01/files/intro/dragonprince.cms" />
+    <file disc="/intro/dragontribe_r.cms" external="RFEP01/files/intro/dragontribe_r.cms" />
+    <file disc="/intro/dragontribe_w.cms" external="RFEP01/files/intro/dragontribe_w.cms" />
+    <file disc="/intro/druid.cms" external="RFEP01/files/intro/druid.cms" />
+    <file disc="/intro/enlilknight.cms" external="RFEP01/files/intro/enlilknight.cms" />
+    <file disc="/intro/espion.cms" external="RFEP01/files/intro/espion.cms" />
+    <file disc="/intro/falconknight.cms" external="RFEP01/files/intro/falconknight.cms" />
+    <file disc="/intro/fighter.cms" external="RFEP01/files/intro/fighter.cms" />
+    <file disc="/intro/firemage.cms" external="RFEP01/files/intro/firemage.cms" />
+    <file disc="/intro/goddess.cms" external="RFEP01/files/intro/goddess.cms" />
+    <file disc="/intro/goldknight.cms" external="RFEP01/files/intro/goldknight.cms" />
+    <file disc="/intro/greatdux.cms" external="RFEP01/files/intro/greatdux.cms" />
+    <file disc="/intro/halberdier.cms" external="RFEP01/files/intro/halberdier.cms" />
+    <file disc="/intro/holylancer.cms" external="RFEP01/files/intro/holylancer.cms" />
+    <file disc="/intro/kingcrow.cms" external="RFEP01/files/intro/kingcrow.cms" />
+    <file disc="/intro/kinghawk.cms" external="RFEP01/files/intro/kinghawk.cms" />
+    <file disc="/intro/kinglion.cms" external="RFEP01/files/intro/kinglion.cms" />
+    <file disc="/intro/lancearmor.cms" external="RFEP01/files/intro/lancearmor.cms" />
+    <file disc="/intro/lightmage.cms" external="RFEP01/files/intro/lightmage.cms" />
+    <file disc="/intro/lightsage.cms" external="RFEP01/files/intro/lightsage.cms" />
+    <file disc="/intro/marshal.cms" external="RFEP01/files/intro/marshal.cms" />
+    <file disc="/intro/pegasusknight.cms" external="RFEP01/files/intro/pegasusknight.cms" />
+    <file disc="/intro/priest.cms" external="RFEP01/files/intro/priest.cms" />
+    <file disc="/intro/princeegret.cms" external="RFEP01/files/intro/princeegret.cms" />
+    <file disc="/intro/princessegret.cms" external="RFEP01/files/intro/princessegret.cms" />
+    <file disc="/intro/queen.cms" external="RFEP01/files/intro/queen.cms" />
+    <file disc="/intro/queenwolf.cms" external="RFEP01/files/intro/queenwolf.cms" />
+    <file disc="/intro/rlindwurm.cms" external="RFEP01/files/intro/rlindwurm.cms" />
+    <file disc="/intro/rogue.cms" external="RFEP01/files/intro/rogue.cms" />
+    <file disc="/intro/sagittary.cms" external="RFEP01/files/intro/sagittary.cms" />
+    <file disc="/intro/saint.cms" external="RFEP01/files/intro/saint.cms" />
+    <file disc="/intro/shaman.cms" external="RFEP01/files/intro/shaman.cms" />
+    <file disc="/intro/silverknight.cms" external="RFEP01/files/intro/silverknight.cms" />
+    <file disc="/intro/sniper.cms" external="RFEP01/files/intro/sniper.cms" />
+    <file disc="/intro/soldier.cms" external="RFEP01/files/intro/soldier.cms" />
+    <file disc="/intro/summoner.cms" external="RFEP01/files/intro/summoner.cms" />
+    <file disc="/intro/swordeschatos.cms" external="RFEP01/files/intro/swordeschatos.cms" />
+    <file disc="/intro/swordmaster.cms" external="RFEP01/files/intro/swordmaster.cms" />
+    <file disc="/intro/thief.cms" external="RFEP01/files/intro/thief.cms" />
+    <file disc="/intro/thundersage.cms" external="RFEP01/files/intro/thundersage.cms" />
+    <file disc="/intro/valkyria.cms" external="RFEP01/files/intro/valkyria.cms" />
+    <file disc="/intro/vanguard.cms" external="RFEP01/files/intro/vanguard.cms" />
+    <file disc="/intro/warrior.cms" external="RFEP01/files/intro/warrior.cms" />
+    <file disc="/intro/intro.cms" external="RFEP01/files/intro/intro.cms" />
+    <file disc="/intro/intro_e.cms" external="RFEP01/files/intro/intro_e.cms" />
+    <file disc="/window/logo_en.cms" external="RFEP01/files/window/logo_en.cms" />
+    <file disc="/window/logo_en_w.cms" external="RFEP01/files/window/logo_en_w.cms" />
+  </patch>
+</wiidisc>

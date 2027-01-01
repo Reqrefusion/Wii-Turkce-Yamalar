@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RTAE" />
+  <options>
+    <section name="H.A.W.X. 2 Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- Türkçe yerelleştirme (english.ccd) + Tango fontları Türkçe glifleri -->
+    <file disc="/data/ini/english.ccd" external="RTAE41/files/data/ini/english.ccd" />
+    <file disc="/data/textures/fonts/Tango_Charlie_360.off" external="RTAE41/files/data/textures/fonts/Tango_Charlie_360.off" />
+    <file disc="/data/textures/fonts/tango_charlie_360.tpl" external="RTAE41/files/data/textures/fonts/tango_charlie_360.tpl" />
+    <file disc="/data/textures/fonts/Tango_Charlie_Menu48px.off" external="RTAE41/files/data/textures/fonts/Tango_Charlie_Menu48px.off" />
+    <file disc="/data/textures/fonts/tango_charlie_menu48px.tpl" external="RTAE41/files/data/textures/fonts/tango_charlie_menu48px.tpl" />
+    <file disc="/data/textures/loading_screens/wriststrap/wriststrap1_e.tpl" external="RTAE41/files/data/textures/loading_screens/wriststrap/wriststrap1_e.tpl" />
+    <file disc="/data/textures/loading_screens/wriststrap/wriststrap1_ew.tpl" external="RTAE41/files/data/textures/loading_screens/wriststrap/wriststrap1_ew.tpl" />
+    <file disc="/data/textures/loading_screens/wriststrap/wriststrap_e.tpl" external="RTAE41/files/data/textures/loading_screens/wriststrap/wriststrap_e.tpl" />
+    <file disc="/data/textures/loading_screens/wriststrap/wriststrap_ew.tpl" external="RTAE41/files/data/textures/loading_screens/wriststrap/wriststrap_ew.tpl" />
+    <file disc="/data/HomeButton2/homeBtn_ENG.arc" external="RTAE41/files/data/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/data/movies/bio/Arrow_part01.srt" external="RTAE41/files/data/movies/bio/Arrow_part01.srt" />
+    <file disc="/data/movies/bio/Arrow_part02.srt" external="RTAE41/files/data/movies/bio/Arrow_part02.srt" />
+    <file disc="/data/movies/bio/Arrow_part03.srt" external="RTAE41/files/data/movies/bio/Arrow_part03.srt" />
+    <file disc="/data/movies/bio/Dagger_part01.srt" external="RTAE41/files/data/movies/bio/Dagger_part01.srt" />
+    <file disc="/data/movies/bio/Dagger_part02.srt" external="RTAE41/files/data/movies/bio/Dagger_part02.srt" />
+    <file disc="/data/movies/bio/Dagger_part03.srt" external="RTAE41/files/data/movies/bio/Dagger_part03.srt" />
+    <file disc="/data/movies/bio/H2Wii_Characters_Teaser.srt" external="RTAE41/files/data/movies/bio/H2Wii_Characters_Teaser.srt" />
+    <file disc="/data/movies/bio/Manny_part01.srt" external="RTAE41/files/data/movies/bio/Manny_part01.srt" />
+    <file disc="/data/movies/bio/Manny_part02.srt" external="RTAE41/files/data/movies/bio/Manny_part02.srt" />
+    <file disc="/data/movies/bio/Manny_part03.srt" external="RTAE41/files/data/movies/bio/Manny_part03.srt" />
+    <file disc="/data/movies/bio/Rainmaker_part01.srt" external="RTAE41/files/data/movies/bio/Rainmaker_part01.srt" />
+    <file disc="/data/movies/bio/Rainmaker_part02.srt" external="RTAE41/files/data/movies/bio/Rainmaker_part02.srt" />
+    <file disc="/data/movies/bio/Rainmaker_part03.srt" external="RTAE41/files/data/movies/bio/Rainmaker_part03.srt" />
+    <file disc="/data/movies/bio/Ringo_part01.srt" external="RTAE41/files/data/movies/bio/Ringo_part01.srt" />
+    <file disc="/data/movies/bio/Ringo_part02.srt" external="RTAE41/files/data/movies/bio/Ringo_part02.srt" />
+    <file disc="/data/movies/bio/Ringo_part03.srt" external="RTAE41/files/data/movies/bio/Ringo_part03.srt" />
+    <file disc="/data/movies/bio/Sonnet_part01.srt" external="RTAE41/files/data/movies/bio/Sonnet_part01.srt" />
+    <file disc="/data/movies/bio/Sonnet_part02.srt" external="RTAE41/files/data/movies/bio/Sonnet_part02.srt" />
+    <file disc="/data/movies/bio/Sonnet_part03.srt" external="RTAE41/files/data/movies/bio/Sonnet_part03.srt" />
+    <file disc="/data/movies/bio/Twister_part01.srt" external="RTAE41/files/data/movies/bio/Twister_part01.srt" />
+    <file disc="/data/movies/bio/Twister_part02.srt" external="RTAE41/files/data/movies/bio/Twister_part02.srt" />
+    <file disc="/data/movies/bio/Twister_part03.srt" external="RTAE41/files/data/movies/bio/Twister_part03.srt" />
+    <file disc="/data/movies/bio/Zeal_part01.srt" external="RTAE41/files/data/movies/bio/Zeal_part01.srt" />
+    <file disc="/data/movies/bio/Zeal_part02.srt" external="RTAE41/files/data/movies/bio/Zeal_part02.srt" />
+    <file disc="/data/movies/bio/Zeal_part03.srt" external="RTAE41/files/data/movies/bio/Zeal_part03.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_1.1.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_1.1.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_1.2.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_1.2.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_1.3.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_1.3.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_1.4.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_1.4.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_1.5.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_1.5.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_1.6.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_1.6.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_2.1.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_2.1.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_2.2.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_2.2.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_2.3.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_2.3.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_2.4.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_2.4.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_2.5.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_2.5.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_2.6.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_2.6.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_3.1.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_3.1.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_3.2.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_3.2.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_3.3.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_3.3.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_3.5.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_3.5.srt" />
+    <file disc="/data/movies/cine/H2W_Cut_3.6.srt" external="RTAE41/files/data/movies/cine/H2W_Cut_3.6.srt" />
+    <file disc="/data/missions/Afghanistan/mission_chatter.ccd" external="RTAE41/files/data/missions/Afghanistan/mission_chatter.ccd" />
+    <file disc="/data/missions/Afghanistan_02/mission_chatter.ccd" external="RTAE41/files/data/missions/Afghanistan_02/mission_chatter.ccd" />
+    <file disc="/data/missions/Afghanistan_02/mission_chatter_26.ccd" external="RTAE41/files/data/missions/Afghanistan_02/mission_chatter_26.ccd" />
+    <file disc="/data/missions/Algeria/mission_chatter.ccd" external="RTAE41/files/data/missions/Algeria/mission_chatter.ccd" />
+    <file disc="/data/missions/Algeria_02/mission_chatter.ccd" external="RTAE41/files/data/missions/Algeria_02/mission_chatter.ccd" />
+    <file disc="/data/missions/Algeria_03/mission_chatter.ccd" external="RTAE41/files/data/missions/Algeria_03/mission_chatter.ccd" />
+    <file disc="/data/missions/Appalachian/mission_chatter.ccd" external="RTAE41/files/data/missions/Appalachian/mission_chatter.ccd" />
+    <file disc="/data/missions/Appalachian/mission_chatter_dfg.ccd" external="RTAE41/files/data/missions/Appalachian/mission_chatter_dfg.ccd" />
+    <file disc="/data/missions/Appalachian_02/mission2_chatter.ccd" external="RTAE41/files/data/missions/Appalachian_02/mission2_chatter.ccd" />
+    <file disc="/data/missions/Appalachian_02/mission_chatter.ccd" external="RTAE41/files/data/missions/Appalachian_02/mission_chatter.ccd" />
+    <file disc="/data/missions/Appalachian_02/mission_chatter_02.ccd" external="RTAE41/files/data/missions/Appalachian_02/mission_chatter_02.ccd" />
+    <file disc="/data/missions/Appalachian_02/mission_chatter_dfg.ccd" external="RTAE41/files/data/missions/Appalachian_02/mission_chatter_dfg.ccd" />
+    <file disc="/data/missions/Appalachian_02/static2_chatter.ccd" external="RTAE41/files/data/missions/Appalachian_02/static2_chatter.ccd" />
+    <file disc="/data/missions/Canaveral/mission_chatter.ccd" external="RTAE41/files/data/missions/Canaveral/mission_chatter.ccd" />
+    <file disc="/data/missions/Caribbean/mission_chatter.ccd" external="RTAE41/files/data/missions/Caribbean/mission_chatter.ccd" />
+    <file disc="/data/missions/Caribbean_02/mission_chatter.ccd" external="RTAE41/files/data/missions/Caribbean_02/mission_chatter.ccd" />
+    <file disc="/data/missions/Caribbean_02/mission_chatter_03.ccd" external="RTAE41/files/data/missions/Caribbean_02/mission_chatter_03.ccd" />
+    <file disc="/data/missions/Caribbean_02/mission_chatter_dfg.ccd" external="RTAE41/files/data/missions/Caribbean_02/mission_chatter_dfg.ccd" />
+    <file disc="/data/missions/Caribbean_03/mission_chatter.ccd" external="RTAE41/files/data/missions/Caribbean_03/mission_chatter.ccd" />
+    <file disc="/data/missions/Caribbean_03/mission_chatter_35.ccd" external="RTAE41/files/data/missions/Caribbean_03/mission_chatter_35.ccd" />
+    <file disc="/data/missions/Caribbean_04/mission_chatter.ccd" external="RTAE41/files/data/missions/Caribbean_04/mission_chatter.ccd" />
+    <file disc="/data/missions/Caribbean_04/static_chat_chaser.ccd" external="RTAE41/files/data/missions/Caribbean_04/static_chat_chaser.ccd" />
+    <file disc="/data/missions/Caribbean_Clouds/mission_chatter.ccd" external="RTAE41/files/data/missions/Caribbean_Clouds/mission_chatter.ccd" />
+    <file disc="/data/missions/CityRacers/mission_chatter.ccd" external="RTAE41/files/data/missions/CityRacers/mission_chatter.ccd" />
+    <file disc="/data/missions/Clouds/mission_chatter.ccd" external="RTAE41/files/data/missions/Clouds/mission_chatter.ccd" />
+    <file disc="/data/missions/GunFPP/mission_chatter.ccd" external="RTAE41/files/data/missions/GunFPP/mission_chatter.ccd" />
+    <file disc="/data/missions/GunFPP/mission_chatter_27.ccd" external="RTAE41/files/data/missions/GunFPP/mission_chatter_27.ccd" />
+    <file disc="/data/missions/GunFPP_02/mission_chatter.ccd" external="RTAE41/files/data/missions/GunFPP_02/mission_chatter.ccd" />
+    <file disc="/data/missions/Himalaya/mission_chatter.ccd" external="RTAE41/files/data/missions/Himalaya/mission_chatter.ccd" />
+    <file disc="/data/missions/Himalaya_02/mission_chatter.ccd" external="RTAE41/files/data/missions/Himalaya_02/mission_chatter.ccd" />
+    <file disc="/data/missions/Himalaya_03/mission_chatter.ccd" external="RTAE41/files/data/missions/Himalaya_03/mission_chatter.ccd" />
+    <file disc="/data/missions/Lake/mission_chatter.ccd" external="RTAE41/files/data/missions/Lake/mission_chatter.ccd" />
+    <file disc="/data/missions/Lake/mission_chatter_dfg.ccd" external="RTAE41/files/data/missions/Lake/mission_chatter_dfg.ccd" />
+    <file disc="/data/missions/Lake_02/mission_chatter.ccd" external="RTAE41/files/data/missions/Lake_02/mission_chatter.ccd" />
+    <file disc="/data/missions/Lake_02/mission_chatter_dfg.ccd" external="RTAE41/files/data/missions/Lake_02/mission_chatter_dfg.ccd" />
+    <file disc="/data/missions/Lake_03/mission_chatter.ccd" external="RTAE41/files/data/missions/Lake_03/mission_chatter.ccd" />
+    <file disc="/data/missions/Lake_04/mission_chatter.ccd" external="RTAE41/files/data/missions/Lake_04/mission_chatter.ccd" />
+    <file disc="/data/missions/Lake_04/mission_chatter_dfg.ccd" external="RTAE41/files/data/missions/Lake_04/mission_chatter_dfg.ccd" />
+    <file disc="/data/missions/Lake_05/mission_chatter.ccd" external="RTAE41/files/data/missions/Lake_05/mission_chatter.ccd" />
+    <file disc="/data/missions/Lake_05/mission_chatter_dfg.ccd" external="RTAE41/files/data/missions/Lake_05/mission_chatter_dfg.ccd" />
+    <file disc="/data/missions/Lake_06/mission_chatter.ccd" external="RTAE41/files/data/missions/Lake_06/mission_chatter.ccd" />
+    <file disc="/data/missions/Magelan/mission_chatter.ccd" external="RTAE41/files/data/missions/Magelan/mission_chatter.ccd" />
+    <file disc="/data/missions/Magelan_02/mission_chatter.ccd" external="RTAE41/files/data/missions/Magelan_02/mission_chatter.ccd" />
+    <file disc="/data/missions/Magelan_03/mission_chatter.ccd" external="RTAE41/files/data/missions/Magelan_03/mission_chatter.ccd" />
+    <file disc="/data/missions/Magelan_03/mission_chatter_dfg.ccd" external="RTAE41/files/data/missions/Magelan_03/mission_chatter_dfg.ccd" />
+    <file disc="/data/missions/Mogadishu/mission_chatter.ccd" external="RTAE41/files/data/missions/Mogadishu/mission_chatter.ccd" />
+    <file disc="/data/missions/Namibia/mission_chatter.ccd" external="RTAE41/files/data/missions/Namibia/mission_chatter.ccd" />
+    <file disc="/data/missions/Namibia/mission_chatter_08.ccd" external="RTAE41/files/data/missions/Namibia/mission_chatter_08.ccd" />
+    <file disc="/data/missions/Nevada/mission_chatter.ccd" external="RTAE41/files/data/missions/Nevada/mission_chatter.ccd" />
+    <file disc="/data/missions/nevada_02/mission_chatter.ccd" external="RTAE41/files/data/missions/nevada_02/mission_chatter.ccd" />
+    <file disc="/data/missions/Nevada_03/mission_chatter.ccd" external="RTAE41/files/data/missions/Nevada_03/mission_chatter.ccd" />
+    <file disc="/data/missions/Nigeria/mission_chatter.ccd" external="RTAE41/files/data/missions/Nigeria/mission_chatter.ccd" />
+    <file disc="/data/missions/Nigeria/mission_chatter_19.ccd" external="RTAE41/files/data/missions/Nigeria/mission_chatter_19.ccd" />
+    <file disc="/data/missions/Nigeria_02/mission_chatter.ccd" external="RTAE41/files/data/missions/Nigeria_02/mission_chatter.ccd" />
+    <file disc="/data/missions/Nigeria_03/mission_chatter.ccd" external="RTAE41/files/data/missions/Nigeria_03/mission_chatter.ccd" />
+    <file disc="/data/missions/Nigeria_03/mission_chatter_dfg.ccd" external="RTAE41/files/data/missions/Nigeria_03/mission_chatter_dfg.ccd" />
+    <file disc="/data/missions/Norfolk/mission_chatter.ccd" external="RTAE41/files/data/missions/Norfolk/mission_chatter.ccd" />
+    <file disc="/data/missions/Nurek_Dam/mission_chatter.ccd" external="RTAE41/files/data/missions/Nurek_Dam/mission_chatter.ccd" />
+    <file disc="/data/missions/Nurek_Dam_02/mission_chatter.ccd" external="RTAE41/files/data/missions/Nurek_Dam_02/mission_chatter.ccd" />
+    <file disc="/data/missions/Nurek_Dam_03/mission_chatter.ccd" external="RTAE41/files/data/missions/Nurek_Dam_03/mission_chatter.ccd" />
+    <file disc="/data/missions/Nurek_Dam_04/mission_chatter.ccd" external="RTAE41/files/data/missions/Nurek_Dam_04/mission_chatter.ccd" />
+    <file disc="/data/missions/Rio/@static_chatter_meta_m38.ccd" external="RTAE41/files/data/missions/Rio/@static_chatter_meta_m38.ccd" />
+    <file disc="/data/missions/Rio/_static_chatter_arrow_subtitle.ccd" external="RTAE41/files/data/missions/Rio/_static_chatter_arrow_subtitle.ccd" />
+    <file disc="/data/missions/Rio/mission_chatter.ccd" external="RTAE41/files/data/missions/Rio/mission_chatter.ccd" />
+    <file disc="/data/missions/Rio/mission_chatter_dfg.ccd" external="RTAE41/files/data/missions/Rio/mission_chatter_dfg.ccd" />
+    <file disc="/data/missions/Space/mission_chatter.ccd" external="RTAE41/files/data/missions/Space/mission_chatter.ccd" />
+    <file disc="/data/missions/Space/mission_chatter_32.ccd" external="RTAE41/files/data/missions/Space/mission_chatter_32.ccd" />
+    <file disc="/data/missions/Space_02/mission_chatter.ccd" external="RTAE41/files/data/missions/Space_02/mission_chatter.ccd" />
+    <file disc="/data/missions/Space_02/mission_chatter_34.ccd" external="RTAE41/files/data/missions/Space_02/mission_chatter_34.ccd" />
+    <file disc="/data/static_chatter/@static_chatter_meta_m10.ccd" external="RTAE41/files/data/static_chatter/@static_chatter_meta_m10.ccd" />
+    <file disc="/data/static_chatter/@static_chatter_meta_m38.ccd" external="RTAE41/files/data/static_chatter/@static_chatter_meta_m38.ccd" />
+    <file disc="/data/static_chatter/_static_chatter_arrow_subtitle.ccd" external="RTAE41/files/data/static_chatter/_static_chatter_arrow_subtitle.ccd" />
+    <file disc="/data/static_chatter/static_chat_chaser.ccd" external="RTAE41/files/data/static_chatter/static_chat_chaser.ccd" />
+    <file disc="/data/static_chatter/static_chatter_chaser.ccd" external="RTAE41/files/data/static_chatter/static_chatter_chaser.ccd" />
+    <file disc="/data/bubbles/bubbles.dbk" external="RTAE41/files/data/bubbles/bubbles.dbk" />
+  </patch>
+</wiidisc>

@@ -1,0 +1,19 @@
+<wiidisc version="1" root="/riivolution">
+  <id game="SKUP" />
+  <options>
+    <section name="Kung Fu Panda 2 Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/fonts_embedded.res" external="SKUP78/files/fonts_embedded.res" />
+    <file disc="/interface.res" external="SKUP78/files/interface.res" />
+    <file disc="/loc/eng/levels/legal.res" external="SKUP78/files/loc/eng/levels/legal.res" />
+    <file disc="/loc/eng.res" external="SKUP78/files/loc/eng.res" />
+    <file disc="/scaleform/fonts_eng_ptemp.gfx" external="SKUP78/files/scaleform/fonts_eng_ptemp.gfx" />
+    <file disc="/scaleform/gfxfontlib.gfx" external="SKUP78/files/scaleform/gfxfontlib.gfx" />
+    <file disc="/wiistartup.res" external="SKUP78/files/wiistartup.res" />
+  </patch>
+</wiidisc>

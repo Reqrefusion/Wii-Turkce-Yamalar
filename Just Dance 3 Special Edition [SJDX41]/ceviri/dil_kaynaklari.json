@@ -1,0 +1,939 @@
+{
+  "original_BF_sha_from_verified_proof": "bb030a912e34474543c9e8d41b0979c0d8c66af268a5e0ae83ca876032e89c69",
+  "current_BF_sha": "b08a2521c9f538f8918edb0185c17e49991a6a94c01d143f62119d43fd6ec6fd",
+  "map_entry": {
+    "name": "fcf19953.bin",
+    "sha256": "0f193377db46e33385684530cf546fc98dc80557d64e08bb4d7effc200e66823",
+    "raw_hex": "09000000f0b2ca5e0000000000000000f1b2ca5e0000000001000000f2b2ca5e0000000003000000f3b2ca5e0000000005000000f4b2ca5e0000000006000000f5b2ca5e0000000007000000f6b2ca5e000000001d000000f7b2ca5e000000001e000000f8b2ca5e000000001f000000",
+    "records": [
+      {
+        "table": "5ecab2f0.bin",
+        "native_language_id": 0,
+        "label": "FR"
+      },
+      {
+        "table": "5ecab2f1.bin",
+        "native_language_id": 1,
+        "label": "EN_ID1"
+      },
+      {
+        "table": "5ecab2f2.bin",
+        "native_language_id": 3,
+        "label": "EN_ID3"
+      },
+      {
+        "table": "5ecab2f3.bin",
+        "native_language_id": 5,
+        "label": "DE"
+      },
+      {
+        "table": "5ecab2f4.bin",
+        "native_language_id": 6,
+        "label": "IT"
+      },
+      {
+        "table": "5ecab2f5.bin",
+        "native_language_id": 7,
+        "label": "ES"
+      },
+      {
+        "table": "5ecab2f6.bin",
+        "native_language_id": 29,
+        "label": "EN_ID29"
+      },
+      {
+        "table": "5ecab2f7.bin",
+        "native_language_id": 30,
+        "label": "AUX_ID30"
+      },
+      {
+        "table": "5ecab2f8.bin",
+        "native_language_id": 31,
+        "label": "AUX_ID31"
+      }
+    ]
+  },
+  "tables": {
+    "5ecab2f0.bin": {
+      "sha256": "286f0d5411a6813c191b699f7d75901bf557383bbd1bcd1ce801d419b84ecdb8",
+      "size": 232036,
+      "sections": [
+        {
+          "section": 0,
+          "start": 0,
+          "end": 2864,
+          "header_hex": "608a030081c53109240b0000680c00000400000029000000",
+          "count": 41,
+          "pool_units": 844,
+          "pool_start": 1176,
+          "pool_sha": "361f8bc96d13344ba09bc5107276cc3cf84956e9a336add5ccb70c9f84553dfb",
+          "gaps": []
+        },
+        {
+          "section": 1,
+          "start": 2864,
+          "end": 9970,
+          "header_hex": "63993109ba1b0000661f00000400000076000000",
+          "count": 118,
+          "pool_units": 1889,
+          "pool_start": 6192,
+          "pool_sha": "63b4ba69dcee5093c90d8e521e0e16195786995be08385cfae9c973a992384ca",
+          "gaps": []
+        },
+        {
+          "section": 2,
+          "start": 9970,
+          "end": 16316,
+          "header_hex": "e501808cc21800002e1c0000040000006e000000",
+          "count": 110,
+          "pool_units": 1621,
+          "pool_start": 13074,
+          "pool_sha": "bef34100e6fb619b999b5b53f2401ba3e6e83a611c2b77ddb217201c12f08998",
+          "gaps": []
+        },
+        {
+          "section": 3,
+          "start": 16316,
+          "end": 52412,
+          "header_hex": "81c5310900000000999b3109f08c0000949900000400000095010000",
+          "count": 405,
+          "pool_units": 12362,
+          "pool_start": 27688,
+          "pool_sha": "45a89ec2c3e51387cd1d980f5cbb960f5db00df77defa9c92e6770c3a39f46ff",
+          "gaps": []
+        },
+        {
+          "section": 4,
+          "start": 52412,
+          "end": 85806,
+          "header_hex": "1a0380c46a820000b6860000040000008a000000",
+          "count": 138,
+          "pool_units": 14753,
+          "pool_start": 56300,
+          "pool_sha": "eb8b357494a3164634f68ec6cffc9f2758cd5cbb9059dc16582b74773fc59042",
+          "gaps": []
+        },
+        {
+          "section": 5,
+          "start": 85806,
+          "end": 104810,
+          "header_hex": "980980fb344a00003851000004000000e1000000",
+          "count": 225,
+          "pool_units": 6340,
+          "pool_start": 92130,
+          "pool_sha": "27b252563ab93425e0a21988df1786d64d8ad89dceb99d0e06cff01ba519cf4c",
+          "gaps": []
+        },
+        {
+          "section": 6,
+          "start": 104810,
+          "end": 113682,
+          "header_hex": "1e0a80fba02200003c2500000400000054000000",
+          "count": 84,
+          "pool_units": 3248,
+          "pool_start": 107186,
+          "pool_sha": "599945cd71eb0e7bc92a65a3c7c4a1f954d8b710fbf86a8ce557d411ec02bdbb",
+          "gaps": []
+        },
+        {
+          "section": 7,
+          "start": 113682,
+          "end": 114858,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "count": 36,
+          "pool_units": 72,
+          "pool_start": 114714,
+          "pool_sha": "cbec684b0128c4b5d94a836c7e385728bad554be25fbddbf3e0ab7121f9ec8fd",
+          "gaps": []
+        },
+        {
+          "section": 8,
+          "start": 114858,
+          "end": 232036,
+          "header_hex": "fba480fbb2c901002e08020004000000d0070000",
+          "count": 2000,
+          "pool_units": 30577,
+          "pool_start": 170882,
+          "pool_sha": "1fd69506cc26cfe9dd545ea90df9a8ed22d94232c2244bdcc20fd2f08ec7326a",
+          "gaps": []
+        }
+      ],
+      "source_table": "5ecab2f0.bin",
+      "native_language_id": 0,
+      "label": "FR",
+      "provenance": "original_source_table_recorded_sha256",
+      "current_patch_sha": "2befd9fb9f2d71e82cc337290cd0505a162b0ce3131cc361133d112e620be49d",
+      "role": "main_locale"
+    },
+    "5ecab2f1.bin": {
+      "sha256": "f15669f08ac010ac0b3bd8d6f9b8e74eb39743c9b3adad91264404eaae6d3add",
+      "size": 220670,
+      "sections": [
+        {
+          "section": 0,
+          "start": 0,
+          "end": 2598,
+          "header_hex": "fa5d030082c531091a0a00005e0b00000400000029000000",
+          "count": 41,
+          "pool_units": 711,
+          "pool_start": 1176,
+          "pool_sha": "448bda671ce07cb09dddb553d77d5483161aa2b3549860c881eddee69ad6badd",
+          "gaps": []
+        },
+        {
+          "section": 1,
+          "start": 2598,
+          "end": 9704,
+          "header_hex": "63993109ba1b0000661f00000400000076000000",
+          "count": 118,
+          "pool_units": 1889,
+          "pool_start": 5926,
+          "pool_sha": "63b4ba69dcee5093c90d8e521e0e16195786995be08385cfae9c973a992384ca",
+          "gaps": []
+        },
+        {
+          "section": 2,
+          "start": 9704,
+          "end": 16050,
+          "header_hex": "e501808cc21800002e1c0000040000006e000000",
+          "count": 110,
+          "pool_units": 1621,
+          "pool_start": 12808,
+          "pool_sha": "bef34100e6fb619b999b5b53f2401ba3e6e83a611c2b77ddb217201c12f08998",
+          "gaps": []
+        },
+        {
+          "section": 3,
+          "start": 16050,
+          "end": 48054,
+          "header_hex": "82c53109000000009a9b3109f47c0000988900000400000095010000",
+          "count": 405,
+          "pool_units": 10316,
+          "pool_start": 27422,
+          "pool_sha": "123cbd12b72f34ca66cc056afe81d321a29dc6d1b3d2a10d141077545d24665e",
+          "gaps": []
+        },
+        {
+          "section": 4,
+          "start": 48054,
+          "end": 76742,
+          "header_hex": "1b0380c40870000054740000040000008a000000",
+          "count": 138,
+          "pool_units": 12400,
+          "pool_start": 51942,
+          "pool_sha": "8e26b56e6038de046a6d7b8d1e77950d01cc3b2ecf68ebfad4902b7840a59cc7",
+          "gaps": []
+        },
+        {
+          "section": 5,
+          "start": 76742,
+          "end": 94108,
+          "header_hex": "990980fbce430000d24a000004000000e1000000",
+          "count": 225,
+          "pool_units": 5521,
+          "pool_start": 83066,
+          "pool_sha": "8d501cbc9027f94c8bd16d85343e54f591bfede9841ef55fc6689d555a727ae6",
+          "gaps": []
+        },
+        {
+          "section": 6,
+          "start": 94108,
+          "end": 102316,
+          "header_hex": "1f0a80fb08200000a42200000400000054000000",
+          "count": 84,
+          "pool_units": 2916,
+          "pool_start": 96484,
+          "pool_sha": "3f4cd6940ddda147dcdcf69cf7820c47ba355c6c30762ba30e018100df80b9a1",
+          "gaps": []
+        },
+        {
+          "section": 7,
+          "start": 102316,
+          "end": 103492,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "count": 36,
+          "pool_units": 72,
+          "pool_start": 103348,
+          "pool_sha": "cbec684b0128c4b5d94a836c7e385728bad554be25fbddbf3e0ab7121f9ec8fd",
+          "gaps": []
+        },
+        {
+          "section": 8,
+          "start": 103492,
+          "end": 220670,
+          "header_hex": "fba480fbb2c901002e08020004000000d0070000",
+          "count": 2000,
+          "pool_units": 30577,
+          "pool_start": 159516,
+          "pool_sha": "1fd69506cc26cfe9dd545ea90df9a8ed22d94232c2244bdcc20fd2f08ec7326a",
+          "gaps": []
+        }
+      ],
+      "source_table": "5ecab2f1.bin",
+      "native_language_id": 1,
+      "label": "EN_ID1",
+      "provenance": "original_source_table_recorded_sha256",
+      "current_patch_sha": "cf8baeabe78776b8853d8f96755060c3ba7a025a9c535bf3000d50cc68486c27",
+      "role": "main_locale"
+    },
+    "5ecab2f2.bin": {
+      "sha256": "1db3a0e6988ea5186b40329317eb43a4e62166c10bab895e2b3298f8a2058ae4",
+      "size": 219652,
+      "sections": [
+        {
+          "section": 0,
+          "start": 0,
+          "end": 2598,
+          "header_hex": "005a0300f30080491a0a00005e0b00000400000029000000",
+          "count": 41,
+          "pool_units": 711,
+          "pool_start": 1176,
+          "pool_sha": "448bda671ce07cb09dddb553d77d5483161aa2b3549860c881eddee69ad6badd",
+          "gaps": []
+        },
+        {
+          "section": 1,
+          "start": 2598,
+          "end": 9704,
+          "header_hex": "63993109ba1b0000661f00000400000076000000",
+          "count": 118,
+          "pool_units": 1889,
+          "pool_start": 5926,
+          "pool_sha": "63b4ba69dcee5093c90d8e521e0e16195786995be08385cfae9c973a992384ca",
+          "gaps": []
+        },
+        {
+          "section": 2,
+          "start": 9704,
+          "end": 16050,
+          "header_hex": "e501808cc21800002e1c0000040000006e000000",
+          "count": 110,
+          "pool_units": 1621,
+          "pool_start": 12808,
+          "pool_sha": "bef34100e6fb619b999b5b53f2401ba3e6e83a611c2b77ddb217201c12f08998",
+          "gaps": []
+        },
+        {
+          "section": 3,
+          "start": 16050,
+          "end": 47036,
+          "header_hex": "f3008049000000000f0080fbfa7800009e8500000400000095010000",
+          "count": 405,
+          "pool_units": 9807,
+          "pool_start": 27422,
+          "pool_sha": "43c02436ad3e5c5f1028f1f6be11c49857e45b2b2aa320a0afc528fa0502796d",
+          "gaps": []
+        },
+        {
+          "section": 4,
+          "start": 47036,
+          "end": 75724,
+          "header_hex": "230380c40870000054740000040000008a000000",
+          "count": 138,
+          "pool_units": 12400,
+          "pool_start": 50924,
+          "pool_sha": "cdd45e13e9b0fb43b36e49b26e4fd7b130dd337f664b2f6d2c497e360ec1ff01",
+          "gaps": []
+        },
+        {
+          "section": 5,
+          "start": 75724,
+          "end": 93090,
+          "header_hex": "9c0980fbce430000d24a000004000000e1000000",
+          "count": 225,
+          "pool_units": 5521,
+          "pool_start": 82048,
+          "pool_sha": "8d501cbc9027f94c8bd16d85343e54f591bfede9841ef55fc6689d555a727ae6",
+          "gaps": []
+        },
+        {
+          "section": 6,
+          "start": 93090,
+          "end": 101298,
+          "header_hex": "220a80fb08200000a42200000400000054000000",
+          "count": 84,
+          "pool_units": 2916,
+          "pool_start": 95466,
+          "pool_sha": "3f4cd6940ddda147dcdcf69cf7820c47ba355c6c30762ba30e018100df80b9a1",
+          "gaps": []
+        },
+        {
+          "section": 7,
+          "start": 101298,
+          "end": 102474,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "count": 36,
+          "pool_units": 72,
+          "pool_start": 102330,
+          "pool_sha": "cbec684b0128c4b5d94a836c7e385728bad554be25fbddbf3e0ab7121f9ec8fd",
+          "gaps": []
+        },
+        {
+          "section": 8,
+          "start": 102474,
+          "end": 219652,
+          "header_hex": "fba480fbb2c901002e08020004000000d0070000",
+          "count": 2000,
+          "pool_units": 30577,
+          "pool_start": 158498,
+          "pool_sha": "1fd69506cc26cfe9dd545ea90df9a8ed22d94232c2244bdcc20fd2f08ec7326a",
+          "gaps": []
+        }
+      ],
+      "source_table": "5ecab2f2.bin",
+      "native_language_id": 3,
+      "label": "EN_ID3",
+      "provenance": "original_source_table_recorded_sha256",
+      "current_patch_sha": "b7f46ba3979c1a53e615b0e90d6db03be027ad6b77feb1e33d836f51ab607a21",
+      "role": "main_locale"
+    },
+    "5ecab2f3.bin": {
+      "sha256": "e95b2915b9907b64d9e5b88138f7079b0336c792c644ab6dd2f822d6b7564e0e",
+      "size": 230790,
+      "sections": [
+        {
+          "section": 0,
+          "start": 0,
+          "end": 2284,
+          "header_hex": "8285030083c53109e0080000240a00000400000029000000",
+          "count": 41,
+          "pool_units": 554,
+          "pool_start": 1176,
+          "pool_sha": "085ef3618ce4b8bc280b727d6e846181161219e6bd2afbfb55c234253498c0b0",
+          "gaps": []
+        },
+        {
+          "section": 1,
+          "start": 2284,
+          "end": 9390,
+          "header_hex": "63993109ba1b0000661f00000400000076000000",
+          "count": 118,
+          "pool_units": 1889,
+          "pool_start": 5612,
+          "pool_sha": "63b4ba69dcee5093c90d8e521e0e16195786995be08385cfae9c973a992384ca",
+          "gaps": []
+        },
+        {
+          "section": 2,
+          "start": 9390,
+          "end": 15736,
+          "header_hex": "e501808cc21800002e1c0000040000006e000000",
+          "count": 110,
+          "pool_units": 1621,
+          "pool_start": 12494,
+          "pool_sha": "bef34100e6fb619b999b5b53f2401ba3e6e83a611c2b77ddb217201c12f08998",
+          "gaps": []
+        },
+        {
+          "section": 3,
+          "start": 15736,
+          "end": 48708,
+          "header_hex": "83c53109000000009b9b3109bc800000608d00000400000095010000",
+          "count": 405,
+          "pool_units": 10800,
+          "pool_start": 27108,
+          "pool_sha": "a5a14ee16b45209df427383fb9b013bc04a5f6f126fb14261806d0987ef292c7",
+          "gaps": []
+        },
+        {
+          "section": 4,
+          "start": 48708,
+          "end": 84186,
+          "header_hex": "1c0380c48e8a0000da8e0000040000008a000000",
+          "count": 138,
+          "pool_units": 15795,
+          "pool_start": 52596,
+          "pool_sha": "4161dab3d810233b0c8b6383ef51b47e831da4005c4b9fa57f81360c60835293",
+          "gaps": []
+        },
+        {
+          "section": 5,
+          "start": 84186,
+          "end": 103322,
+          "header_hex": "9a0980fbb84a0000bc51000004000000e1000000",
+          "count": 225,
+          "pool_units": 6406,
+          "pool_start": 90510,
+          "pool_sha": "ee3f89051579377f851f3f05b8d53d165953739a7578efe30d8ce6b8b49b3a65",
+          "gaps": []
+        },
+        {
+          "section": 6,
+          "start": 103322,
+          "end": 112436,
+          "header_hex": "200a80fb922300002e2600000400000054000000",
+          "count": 84,
+          "pool_units": 3369,
+          "pool_start": 105698,
+          "pool_sha": "137148bf352546d402cffad7084388d34007cc1ba26ee81635d1c4380b0cca0c",
+          "gaps": []
+        },
+        {
+          "section": 7,
+          "start": 112436,
+          "end": 113612,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "count": 36,
+          "pool_units": 72,
+          "pool_start": 113468,
+          "pool_sha": "cbec684b0128c4b5d94a836c7e385728bad554be25fbddbf3e0ab7121f9ec8fd",
+          "gaps": []
+        },
+        {
+          "section": 8,
+          "start": 113612,
+          "end": 230790,
+          "header_hex": "fba480fbb2c901002e08020004000000d0070000",
+          "count": 2000,
+          "pool_units": 30577,
+          "pool_start": 169636,
+          "pool_sha": "1fd69506cc26cfe9dd545ea90df9a8ed22d94232c2244bdcc20fd2f08ec7326a",
+          "gaps": []
+        }
+      ],
+      "source_table": "5ecab2f3.bin",
+      "native_language_id": 5,
+      "label": "DE",
+      "provenance": "original_source_table_recorded_sha256",
+      "current_patch_sha": "5b187d1ec749eea27c38c093cb35bbc514f6dd754e68b46a80990ac5a6d6eaa4",
+      "role": "main_locale"
+    },
+    "5ecab2f4.bin": {
+      "sha256": "778bfea16470bb2fb1fab2d6b80ad44da7c21d704326116d1ae0cb54cb2980ac",
+      "size": 227576,
+      "sections": [
+        {
+          "section": 0,
+          "start": 0,
+          "end": 2336,
+          "header_hex": "f4780300f400804914090000580a00000400000029000000",
+          "count": 41,
+          "pool_units": 580,
+          "pool_start": 1176,
+          "pool_sha": "105a58676b099c0c159b8d1144b1bbe0fab3238dde82e503df8c523d318ceb98",
+          "gaps": []
+        },
+        {
+          "section": 1,
+          "start": 2336,
+          "end": 9442,
+          "header_hex": "63993109ba1b0000661f00000400000076000000",
+          "count": 118,
+          "pool_units": 1889,
+          "pool_start": 5664,
+          "pool_sha": "63b4ba69dcee5093c90d8e521e0e16195786995be08385cfae9c973a992384ca",
+          "gaps": []
+        },
+        {
+          "section": 2,
+          "start": 9442,
+          "end": 15788,
+          "header_hex": "e501808cc21800002e1c0000040000006e000000",
+          "count": 110,
+          "pool_units": 1621,
+          "pool_start": 12546,
+          "pool_sha": "bef34100e6fb619b999b5b53f2401ba3e6e83a611c2b77ddb217201c12f08998",
+          "gaps": []
+        },
+        {
+          "section": 3,
+          "start": 15788,
+          "end": 48864,
+          "header_hex": "f400804900000000100080fb24810000c88d00000400000095010000",
+          "count": 405,
+          "pool_units": 10852,
+          "pool_start": 27160,
+          "pool_sha": "269a10d20d57c100dacce707b53fa79d8648fc5e0161519ec9b2714f71ed0ecc",
+          "gaps": []
+        },
+        {
+          "section": 4,
+          "start": 48864,
+          "end": 81260,
+          "header_hex": "220380c4847e0000d0820000040000008a000000",
+          "count": 138,
+          "pool_units": 14254,
+          "pool_start": 52752,
+          "pool_sha": "fb1b43b6bb1575fdd553783849c3696cf42a0c72b65ee2cda593692ca16b9580",
+          "gaps": []
+        },
+        {
+          "section": 5,
+          "start": 81260,
+          "end": 99782,
+          "header_hex": "9d0980fb52480000564f000004000000e1000000",
+          "count": 225,
+          "pool_units": 6099,
+          "pool_start": 87584,
+          "pool_sha": "6aacafb80d3270a225af0afd7de99f01855c97af507aa9801623d895cf8ba176",
+          "gaps": []
+        },
+        {
+          "section": 6,
+          "start": 99782,
+          "end": 109222,
+          "header_hex": "230a80fbd8240000742700000400000054000000",
+          "count": 84,
+          "pool_units": 3532,
+          "pool_start": 102158,
+          "pool_sha": "5d9be7e326be14c113437ad452cb435b9d896ec3e66e7178d91c21b0e86d4d32",
+          "gaps": []
+        },
+        {
+          "section": 7,
+          "start": 109222,
+          "end": 110398,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "count": 36,
+          "pool_units": 72,
+          "pool_start": 110254,
+          "pool_sha": "cbec684b0128c4b5d94a836c7e385728bad554be25fbddbf3e0ab7121f9ec8fd",
+          "gaps": []
+        },
+        {
+          "section": 8,
+          "start": 110398,
+          "end": 227576,
+          "header_hex": "fba480fbb2c901002e08020004000000d0070000",
+          "count": 2000,
+          "pool_units": 30577,
+          "pool_start": 166422,
+          "pool_sha": "1fd69506cc26cfe9dd545ea90df9a8ed22d94232c2244bdcc20fd2f08ec7326a",
+          "gaps": []
+        }
+      ],
+      "source_table": "5ecab2f4.bin",
+      "native_language_id": 6,
+      "label": "IT",
+      "provenance": "original_source_table_recorded_sha256",
+      "current_patch_sha": "4b2e890f547af4865d41f47642846e12d8abccb32da307990d2f1374cad5f0ac",
+      "role": "main_locale"
+    },
+    "5ecab2f5.bin": {
+      "sha256": "d90d4cb589090589ad9f9fe6d93c263762fb72a3af71d3b4e22e544d1a8bc8d8",
+      "size": 225222,
+      "sections": [
+        {
+          "section": 0,
+          "start": 0,
+          "end": 2286,
+          "header_hex": "c26f0300f5008049e2080000260a00000400000029000000",
+          "count": 41,
+          "pool_units": 555,
+          "pool_start": 1176,
+          "pool_sha": "837b843830bc27439cb160b88ed1409978f497d9b8b7a94f7ffff4f84a3998aa",
+          "gaps": []
+        },
+        {
+          "section": 1,
+          "start": 2286,
+          "end": 9392,
+          "header_hex": "63993109ba1b0000661f00000400000076000000",
+          "count": 118,
+          "pool_units": 1889,
+          "pool_start": 5614,
+          "pool_sha": "63b4ba69dcee5093c90d8e521e0e16195786995be08385cfae9c973a992384ca",
+          "gaps": []
+        },
+        {
+          "section": 2,
+          "start": 9392,
+          "end": 15738,
+          "header_hex": "e501808cc21800002e1c0000040000006e000000",
+          "count": 110,
+          "pool_units": 1621,
+          "pool_start": 12496,
+          "pool_sha": "bef34100e6fb619b999b5b53f2401ba3e6e83a611c2b77ddb217201c12f08998",
+          "gaps": []
+        },
+        {
+          "section": 3,
+          "start": 15738,
+          "end": 47218,
+          "header_hex": "f500804900000000110080fbe87a00008c8700000400000095010000",
+          "count": 405,
+          "pool_units": 10054,
+          "pool_start": 27110,
+          "pool_sha": "9f66303dcfe8d3b1bbf5ce62887291032342c82bb120501498e76eb4ab0b9ed6",
+          "gaps": []
+        },
+        {
+          "section": 4,
+          "start": 47218,
+          "end": 79886,
+          "header_hex": "210380c4947f0000e0830000040000008a000000",
+          "count": 138,
+          "pool_units": 14390,
+          "pool_start": 51106,
+          "pool_sha": "6acb1fac596ce09ab854ef04ffffb249bcb586b8cdb403e3450901b233349d61",
+          "gaps": []
+        },
+        {
+          "section": 5,
+          "start": 79886,
+          "end": 97864,
+          "header_hex": "9e0980fb32460000364d000004000000e1000000",
+          "count": 225,
+          "pool_units": 5827,
+          "pool_start": 86210,
+          "pool_sha": "689884e8d604caa875bbc6d55d6a1cc7e9ea259081bc00d76e0357741b8f91b7",
+          "gaps": []
+        },
+        {
+          "section": 6,
+          "start": 97864,
+          "end": 106868,
+          "header_hex": "240a80fb24230000c02500000400000054000000",
+          "count": 84,
+          "pool_units": 3314,
+          "pool_start": 100240,
+          "pool_sha": "94b85c447717d1cc607039a096047ca1907d1234cd193bf50f16922b9c839908",
+          "gaps": []
+        },
+        {
+          "section": 7,
+          "start": 106868,
+          "end": 108044,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "count": 36,
+          "pool_units": 72,
+          "pool_start": 107900,
+          "pool_sha": "cbec684b0128c4b5d94a836c7e385728bad554be25fbddbf3e0ab7121f9ec8fd",
+          "gaps": []
+        },
+        {
+          "section": 8,
+          "start": 108044,
+          "end": 225222,
+          "header_hex": "fba480fbb2c901002e08020004000000d0070000",
+          "count": 2000,
+          "pool_units": 30577,
+          "pool_start": 164068,
+          "pool_sha": "1fd69506cc26cfe9dd545ea90df9a8ed22d94232c2244bdcc20fd2f08ec7326a",
+          "gaps": []
+        }
+      ],
+      "source_table": "5ecab2f5.bin",
+      "native_language_id": 7,
+      "label": "ES",
+      "provenance": "original_source_table_recorded_sha256",
+      "current_patch_sha": "e7b465369d86cae6fb4ccaddcc0175abc5db3417d077d031f1a59cc1605924eb",
+      "role": "main_locale"
+    },
+    "5ecab2f6.bin": {
+      "sha256": "cdc5a4aab8077d576191ce58624a70314063c2306e31ea21e2edda95969124ff",
+      "size": 221626,
+      "sections": [
+        {
+          "section": 0,
+          "start": 0,
+          "end": 2598,
+          "header_hex": "b6610300f60080491a0a00005e0b00000400000029000000",
+          "count": 41,
+          "pool_units": 711,
+          "pool_start": 1176,
+          "pool_sha": "448bda671ce07cb09dddb553d77d5483161aa2b3549860c881eddee69ad6badd",
+          "gaps": []
+        },
+        {
+          "section": 1,
+          "start": 2598,
+          "end": 9704,
+          "header_hex": "63993109ba1b0000661f00000400000076000000",
+          "count": 118,
+          "pool_units": 1889,
+          "pool_start": 5926,
+          "pool_sha": "63b4ba69dcee5093c90d8e521e0e16195786995be08385cfae9c973a992384ca",
+          "gaps": []
+        },
+        {
+          "section": 2,
+          "start": 9704,
+          "end": 16050,
+          "header_hex": "e501808cc21800002e1c0000040000006e000000",
+          "count": 110,
+          "pool_units": 1621,
+          "pool_start": 12808,
+          "pool_sha": "bef34100e6fb619b999b5b53f2401ba3e6e83a611c2b77ddb217201c12f08998",
+          "gaps": []
+        },
+        {
+          "section": 3,
+          "start": 16050,
+          "end": 49010,
+          "header_hex": "f600804900000000120080fbb0800000548d00000400000095010000",
+          "count": 405,
+          "pool_units": 10794,
+          "pool_start": 27422,
+          "pool_sha": "936325d053f7a26c3f7ab4f011d30f74553a1fc01f5afef987e8b538857c9d99",
+          "gaps": []
+        },
+        {
+          "section": 4,
+          "start": 49010,
+          "end": 77698,
+          "header_hex": "1f0080fb0870000054740000040000008a000000",
+          "count": 138,
+          "pool_units": 12400,
+          "pool_start": 52898,
+          "pool_sha": "36d27246344715929391f343eaee08bfa33ebceddeda6b593fcdc5d2c3bfb88f",
+          "gaps": []
+        },
+        {
+          "section": 5,
+          "start": 77698,
+          "end": 95064,
+          "header_hex": "9f0980fbce430000d24a000004000000e1000000",
+          "count": 225,
+          "pool_units": 5521,
+          "pool_start": 84022,
+          "pool_sha": "8d501cbc9027f94c8bd16d85343e54f591bfede9841ef55fc6689d555a727ae6",
+          "gaps": []
+        },
+        {
+          "section": 6,
+          "start": 95064,
+          "end": 103272,
+          "header_hex": "250a80fb08200000a42200000400000054000000",
+          "count": 84,
+          "pool_units": 2916,
+          "pool_start": 97440,
+          "pool_sha": "3f4cd6940ddda147dcdcf69cf7820c47ba355c6c30762ba30e018100df80b9a1",
+          "gaps": []
+        },
+        {
+          "section": 7,
+          "start": 103272,
+          "end": 104448,
+          "header_hex": "7c0a80fb90040000ac0500000400000024000000",
+          "count": 36,
+          "pool_units": 72,
+          "pool_start": 104304,
+          "pool_sha": "cbec684b0128c4b5d94a836c7e385728bad554be25fbddbf3e0ab7121f9ec8fd",
+          "gaps": []
+        },
+        {
+          "section": 8,
+          "start": 104448,
+          "end": 221626,
+          "header_hex": "fba480fbb2c901002e08020004000000d0070000",
+          "count": 2000,
+          "pool_units": 30577,
+          "pool_start": 160472,
+          "pool_sha": "1fd69506cc26cfe9dd545ea90df9a8ed22d94232c2244bdcc20fd2f08ec7326a",
+          "gaps": []
+        }
+      ],
+      "source_table": "5ecab2f6.bin",
+      "native_language_id": 29,
+      "label": "EN_ID29",
+      "provenance": "original_source_table_recorded_sha256",
+      "current_patch_sha": "c16b0df20e6e6574fdf2c1ec012d712996de75da6ddd08692d953e0f52800aae",
+      "role": "main_locale"
+    },
+    "5ecab2f7.bin": {
+      "sha256": "91304a70e8f88d6efec8ecbd8ceba1c7ae98c2845fe98cf7616e8fe835214e99",
+      "size": 5938,
+      "sections": [
+        {
+          "section": 0,
+          "start": 0,
+          "end": 5938,
+          "header_hex": "2e1700002b0b80fb26170000721b0000040000008a000000",
+          "count": 138,
+          "pool_units": 1023,
+          "pool_start": 3892,
+          "pool_sha": "b99e2521ff17940be7c35dc85c1117d066f20cd96cf8fc2769e8339b2b10134f",
+          "gaps": []
+        }
+      ],
+      "source_table": "5ecab2f7.bin",
+      "native_language_id": 30,
+      "label": "AUX_ID30",
+      "provenance": "unchanged_archive_entry_matches_local_extracted",
+      "current_patch_sha": "91304a70e8f88d6efec8ecbd8ceba1c7ae98c2845fe98cf7616e8fe835214e99",
+      "role": "auxiliary_localisation_id_not_assumed_language"
+    },
+    "5ecab2f8.bin": {
+      "sha256": "1ede55205456a355045f71e3ba92d05ea47e67617dfcb58dfa4fb517d1a0d12e",
+      "size": 4602,
+      "sections": [
+        {
+          "section": 0,
+          "start": 0,
+          "end": 4602,
+          "header_hex": "f61100002c0b80fbee1100003a160000040000008a000000",
+          "count": 138,
+          "pool_units": 355,
+          "pool_start": 3892,
+          "pool_sha": "7322431be29fb995146c7e192a9598cf65c80fa349315f5970569785f56747ab",
+          "gaps": []
+        }
+      ],
+      "source_table": "5ecab2f8.bin",
+      "native_language_id": 31,
+      "label": "AUX_ID31",
+      "provenance": "unchanged_archive_entry_matches_local_extracted",
+      "current_patch_sha": "1ede55205456a355045f71e3ba92d05ea47e67617dfcb58dfa4fb517d1a0d12e",
+      "role": "auxiliary_localisation_id_not_assumed_language"
+    }
+  },
+  "language_witnesses": {
+    "fb800028": {
+      "FR": "Oui",
+      "EN_ID1": "Yes",
+      "EN_ID3": "Yes",
+      "DE": "Ja",
+      "IT": "Sì",
+      "ES": "Sí",
+      "EN_ID29": "Yes"
+    },
+    "fb800029": {
+      "FR": "Non",
+      "EN_ID1": "No",
+      "EN_ID3": "No",
+      "DE": "Nein",
+      "IT": "No",
+      "ES": "No",
+      "EN_ID29": "No"
+    },
+    "fb800075": {
+      "FR": "Annuler",
+      "EN_ID1": "Cancel",
+      "EN_ID3": "Cancel",
+      "DE": "Abbruch",
+      "IT": "Annulla",
+      "ES": "Cancelar",
+      "EN_ID29": "Cancel"
+    },
+    "fb800076": {
+      "FR": "Retour",
+      "EN_ID1": "Back",
+      "EN_ID3": "Back",
+      "DE": "Zurück",
+      "IT": "Indietro",
+      "ES": "Atrás",
+      "EN_ID29": "Back"
+    },
+    "fb8009b5": {
+      "FR": "Options",
+      "EN_ID1": "Options",
+      "EN_ID3": "Options",
+      "DE": "Optionen",
+      "IT": "Opzioni",
+      "ES": "Opciones",
+      "EN_ID29": "Options"
+    }
+  },
+  "stats": {
+    "main_locale_tables": 7,
+    "auxiliary_tables": 2,
+    "native_main_tags": 3157,
+    "main_physical_records": 22099,
+    "auxiliary_physical_records": 276,
+    "source_only_nonempty_vs_EN": 8,
+    "native_null_main": 7,
+    "marker_occurrences": 9484,
+    "protected_tags_per_main_bank": 2264
+  }
+}

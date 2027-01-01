@@ -1,0 +1,919 @@
+FILE,KEY,EN,EN_STATE,EN_COMMENT,EN_SPEAKER,EN_ORDINAL,DE,DE_STATE,DE_COMMENT,DE_SPEAKER,DE_ORDINAL,ES,ES_STATE,ES_COMMENT,ES_SPEAKER,ES_ORDINAL,FR,FR_STATE,FR_COMMENT,FR_SPEAKER,FR_ORDINAL,IT,IT_STATE,IT_COMMENT,IT_SPEAKER,IT_ORDINAL,TR,TR_STATE,TR_COMMENT,TR_SPEAKER,TR_ORDINAL
+application.xml,GameTitle,Successfully Learning Power Mathematics,TEXT,"
+    ","
+    ",1,Lernerfolg Grundschule Power Mathe ,TEXT,"
+    ","
+    ",1,Éxito en primaria Poder en Matemáticas,TEXT,"
+    ","
+    ",1,Succès au primaire Power Maths,TEXT,"
+    ","
+    ",1,Successo alle elementari Power Matematica,TEXT,"
+    ","
+    ",1,İlkokulda öğrenme başarısı: Power Matematik,TEXT,"
+    ","
+    ",1
+application.xml,WindowTitle,Successfully Learning Power Mathematics (English),TEXT,Only needed for PC development,"
+    ",0,Lernerfolg Grundschule Power Mathe (Deutsch),TEXT,Only needed for PC development,"
+    ",0,Éxito en primaria Poder en Matemáticas (Español),TEXT,Only needed for PC development,"
+    ",0,Succès au primaire Power Maths (Francais),TEXT,Only needed for PC development,"
+    ",0,Successo alle elementari Power Matematica (Italiano),TEXT,Only needed for PC development,"
+    ",0,İlkokulda öğrenme başarısı: Power Matematik (Türkisch),TEXT,Only needed for PC development,"
+    ",0
+freddy.xml,TEXT_60_MINUTES_01,You have been studying hard. What about a short break?,TEXT,,,129,Du hast schon lange geübt. Wie wäre es mit einer kleinen Pause?,TEXT,"
+    ","
+    ",129,Ya has practicado mucho tiempo. Qué te parece hacer una pausa?,TEXT,,,129,Tu t'es déjà longtemps entraîné. Que dires-tu d'une petite pause?,TEXT,,,129,Ti sei esercitato già molto. Che ne dici di una pausa?,TEXT,,,129,Uzun süredir çalışıyorsun. Küçük bir mola vermeye ne dersin?,TEXT,"
+    ","
+    ",129
+freddy.xml,TEXT_60_MINUTES_02,You deserve a break working this hard.,TEXT,,,130,"Wer so fleißig übt, sollte sich auch eine Pause gönnen.",TEXT,"
+    ","
+    ",130,"Quien practica de forma tan disciplinada, se merece una pausa.",TEXT,,,130,"Quand on a bien travaillé, on mérite une pause.",TEXT,,,130,Chi si esercita così diligentemente deve concedersi anche una pausa.,TEXT,,,130,Böyle sıkı biçimde çalışanlar bir molayı hak etmiş demektir.,TEXT,"
+    ","
+    ",130
+freddy.xml,TEXT_60_MINUTES_03,You have been studying hard. Shall we take a short break?,TEXT,,,131,Du übst schon lange. Wollen wir eine kleine Pause einlegen?,TEXT,"
+    ","
+    ",131,Ya has practicado mucho tiempo. Hacemos una pausa?,TEXT,,,131,Tu t'entraînes déjà depuis longtemps. On fait une petite pause?,TEXT,,,131,Ti stai esercitando da tanto. Facciamo una pausa?,TEXT,,,131,Uzun süredir çalışıyorsun. Küçük bir mola verelim mi?,TEXT,"
+    ","
+    ",131
+freddy.xml,TEXT_BUTTON_ANIMALS,Take aim,TEXT,,,7,Schießbude,TEXT,"
+    ","
+    ",7,Puesto de tiro,TEXT,,,7,Stand de tir,TEXT,,,7,Tiro a segno,TEXT,,,7,Nişan almak,TEXT,"
+    ","
+    ",7
+freddy.xml,TEXT_BUTTON_BADMINTON,Badminton,TEXT,,,12,Federball,TEXT,"
+    ","
+    ",12,Badminton,TEXT,,,12,Volant,TEXT,,,12,Badminton,TEXT,,,12,Badminton,TEXT,"
+    ","
+    ",12
+freddy.xml,TEXT_BUTTON_BALLON,Flying balloon,TEXT,,,11,Luftballons,TEXT,"
+    ","
+    ",11,Globos,TEXT,,,11,Ballons,TEXT,,,11,Palloncini,TEXT,,,11,Uçan balon,TEXT,"
+    ","
+    ",11
+freddy.xml,TEXT_BUTTON_BASKETBALL,Basketball,TEXT,,,8,Basketball,TEXT,"
+    ","
+    ",8,Baloncesto,TEXT,,,8,Basket-ball,TEXT,,,8,Pallacanestro,TEXT,,,8,Basketbol,TEXT,"
+    ","
+    ",8
+freddy.xml,TEXT_BUTTON_BOXING,Boxing,TEXT,,,9,Boxen,TEXT,"
+    ","
+    ",9,Boxeo,TEXT,,,9,Boxe,TEXT,,,9,Boxe,TEXT,,,9,Boks,TEXT,"
+    ","
+    ",9
+freddy.xml,TEXT_BUTTON_CANOE,Canoe trip,TEXT,,,6,Kanufahren,TEXT,"
+    ","
+    ",6,Piragüismo,TEXT,,,6,Canoë ,TEXT,,,6,Gita in canoa,TEXT,,,6,Kanu gezintisi,TEXT,"
+    ","
+    ",6
+freddy.xml,TEXT_BUTTON_CREATE_PROFILE_TIP,You can create a new player here.,TEXT,,,1,Hier kannst du einen neuen Spieler erstellen.,TEXT,"
+    ","
+    ",1,Aquí puedes crear un nuevo jugador.,TEXT,,,1,Ici tu peux créer un nouveau joueur.,TEXT,,,1,Qui puoi creare un nuovo giocatore.,TEXT,,,1,Burada yeni bir oyuncu oluşturabilirsin.,TEXT,"
+    ","
+    ",1
+freddy.xml,TEXT_BUTTON_DELETE_PROFILE_TIP,You can delete a player here.,TEXT,,,4,Hier kannst du einen Spieler löschen.,TEXT,"
+    ","
+    ",4,Aquí puedes eliminar un jugador.,TEXT,,,4,Ici tu peux supprimer un joueur.,TEXT,,,4,Qui puoi cancellare un giocatore.,TEXT,,,4,Burada bir oyuncuyu silebilirsin.,TEXT,"
+    ","
+    ",4
+freddy.xml,TEXT_BUTTON_DRUMS,Drumming,TEXT,,,13,Trommeln,TEXT,"
+    ","
+    ",13,Tambor,TEXT,,,13,Tambour,TEXT,,,13,Tamburo,TEXT,,,13,Davul çalmak,TEXT,"
+    ","
+    ",13
+freddy.xml,TEXT_BUTTON_EDIT_PROFILE_TIP,You can change a current player here.,TEXT,,,2,Hier kannst du einen bereits vorhandenen Spieler verändern.,TEXT,"
+    ","
+    ",2,Aquí puedes cambiar un jugador ya existente.,TEXT,,,2,Ici tu peux modifier un joueur déjà existant.,TEXT,,,2,Qui puoi modificare un giocatore esistente.,TEXT,,,2,"Burada, var olan bir oyuncuyu değiştirebilirsin.",TEXT,"
+    ","
+    ",2
+freddy.xml,TEXT_BUTTON_FISHING,Catching ducks,TEXT,,,14,Entenangeln,TEXT,"
+    ","
+    ",14,Pescar patos,TEXT,,,14,Pêche,TEXT,,,14,Pescare l’anatra,TEXT,,,14,Ördek tutmak,TEXT,"
+    ","
+    ",14
+freddy.xml,TEXT_BUTTON_LOAD_PROFILE_TIP,You can change a current player here.,TEXT,,,3,Hier kannst du ein Spiel mit einem vorhandenem Spieler fortsetzen.,TEXT,"
+    ","
+    ",3,Aquí puedes continuar el juego con un jugador ya existente.,TEXT,,,3,Ici tu peux continuer un jeu avec un joueur déjà existant.,TEXT,,,3,Qui puoi continuare un gioco con un giocatore esistente. ,TEXT,,,3,"Burada bir oyunu, var olan bir oyuncu ile devam ettirebilirsin.",TEXT,"
+    ","
+    ",3
+freddy.xml,TEXT_BUTTON_TIN,Pyramid,TEXT,,,10,Dosen werfen,TEXT,"
+    ","
+    ",10,Tiro de latas,TEXT,,,10,Boîtes,TEXT,,,10,Barattoli,TEXT,,,10,Kutu devirmek,TEXT,"
+    ","
+    ",10
+freddy.xml,TEXT_CHOOSE_DIFFICULTY,"Choose your class and press ""OK"".",TEXT,,,15,"Wähl deine Klasse aus und bestätige mit ""OK"".",TEXT,"
+    ","
+    ",15,Elige tu clase y confirma con OK.,TEXT,,,15,"Choisis ta classe et confirme avec ""OK"".",TEXT,,,15,"Scegli la tua classe e conferma con ""OK"".",TEXT,,,15,"Sınıfını seç ve ""OK"" ile onayla.",TEXT,"
+    ","
+    ",15
+freddy.xml,TEXT_CHOOSE_MINIGAME,"If you want to choose a game, point to the game with the Wii Remote and press the A Button.",TEXT,,,5,"Um ein Spiel auszuwählen, zeige mit der Wii-Fernbedienung darauf und drücke den A-Knopf.",TEXT,"
+    ","
+    ",5,"Para elegir un juego, señala con el mando de Wii y pulsa el botón A.",TEXT,,,5,"Pour choisir un jeu, pointe la télécommande Wii sur le jeu et appuie sur le bouton A.",TEXT,,,5,Per scegliere un gioco punta su quel gioco con il telecomando Wii e premi il pulsante A. ,TEXT,,,5,Bir oyunu seçmek için Wii uzaktan kumandası ile bu oyuna işaret et ve A düğmesine bas.,TEXT,"
+    ","
+    ",5
+freddy.xml,TEXT_CLICK_ME,Do you need help? Press the A Button on the Wii Remote now.,TEXT,,,106,Brauchst du Hilfe? Dann drücke jetzt den A-Knopf auf deiner Wii-Fernbedienung.,TEXT,"
+    ","
+    ",106,Necesitas ayuda? Si es así pulsa ahora el botón A con el mando de Wii.,TEXT,,,106,As-tu besoin d'aide? Alors appuie maintenant sur le bouton A de ta télécommande Wii.,TEXT,,,106,Hai bisogno di aiuto? Premi allora il pulsante A sul telecomando Wii.,TEXT,,,106,Yardıma ihtiyacın var mı? O zaman Wii uzaktan kumandasındaki A düğmesine şimdi bas.,TEXT,"
+    ","
+    ",106
+freddy.xml,TEXT_DELETE_PROFILE,"Choose the player you want to delete and press ""OK"".",TEXT,,,25,"Wähl einen Spieler aus, den du löschen möchtest und bestätige mit ""OK"".",TEXT,"
+    ","
+    ",25,Elige el jugador que quieras eliminar y confirma con OK.,TEXT,,,25,"Choisis un joueur que tu veux supprimer et confirme avec ""OK"".",TEXT,,,25,"Scegli un giocatore che vuoi eliminare e conferma con ""OK"".",TEXT,,,25,"Silmek istediğin bir oyuncuyu seç ve ""OK"" ile onayla.",TEXT,"
+    ","
+    ",25
+freddy.xml,TEXT_EDIT_PROFILE_AVATAR,Choose a figure for yourself and press the right arrow.,TEXT,,,26,Such dir eine Spielfigur aus und bestätige mit dem rechten Pfeil.,TEXT,"
+    ","
+    ",26,Elige un personaje y confirma con la flecha derecha.,TEXT,,,26,Choisis une figurine de jeu et confirme avec la flèche de droite.,TEXT,,,26,Scegli la tua figura di gioco e conferma con la freccia verso destra.,TEXT,,,26,Kendine bir oyun figürü seç ve sağ ok ile onayla.,TEXT,"
+    ","
+    ",26
+freddy.xml,TEXT_EDIT_PROFILE_NAME,Enter the name of your player and press the right arrow.,TEXT,,,27,Gib jetzt deinen Spielernamen ein und bestätige mit dem rechten Pfeil.,TEXT,"
+    ","
+    ",27,Introduce ahora tu nombre y confirma con la flecha derecha.,TEXT,,,27,Indique maintenant ton nom de joueur et confirme avec la flèche de droite.,TEXT,,,27,Adesso inserisci il nome del giocatore e conferma con la freccia verso destra. ,TEXT,,,27,Şimdi oyuncu adını gir ve sağ ok ile onayla.,TEXT,"
+    ","
+    ",27
+freddy.xml,TEXT_FEEDBACK_TRAINING_BAD_01,You need some more exercise.,TEXT,,,37,Du brauchst noch ein bisschen Übung.,TEXT,"
+    ","
+    ",37,Tienes que practicar un poquito más.,TEXT,,,37,Tu as encore besoin de t'entraîner.,TEXT,,,37,Devi fare fare un po' di pratica.,TEXT,,,37,Biraz daha alıştırma yapman gerekiyor.,TEXT,"
+    ","
+    ",37
+freddy.xml,TEXT_FEEDBACK_TRAINING_BAD_02,It'll be easier for you if you work on this exercise.,TEXT,,,38,"Wenn du diese Aufgabe übst, fällt sie dir bald leichter.",TEXT,"
+    ","
+    ",38,"Si practicas este ejercicio, la próxima vez te será más fácil.",TEXT,,,38,"Si tu t'entraînes à cet exercice, il te paraîtra plus facile.",TEXT,,,38,"Se ripeti questo esercizio, fra poco ti riuscirà più facile.",TEXT,,,38,"Bu alıştırma üzerine çalışırsan, yakında sana daha kolay gelecektir.",TEXT,"
+    ","
+    ",38
+freddy.xml,TEXT_FEEDBACK_TRAINING_BAD_03,You will definitely succeed with some more exercise.,TEXT,,,39,"Noch ein bisschen üben, dann schaffst du es bestimmt.",TEXT,"
+    ","
+    ",39,"Practica un poquito más, seguro que entonces lo conseguirás.",TEXT,,,39,"Entraîne-toi encore un peu, et tu réussiras sûrement.",TEXT,,,39,Facendo più pratica sicuramente riuscirai.,TEXT,,,39,Biraz daha çalışmayla mutlaka başarırsın.,TEXT,"
+    ","
+    ",39
+freddy.xml,TEXT_FEEDBACK_TRAINING_GOOD_01,You have earned this star.,TEXT,,,28,Den Stern hast du dir verdient.,TEXT,"
+    ","
+    ",28,Esta estrella te la has ganado.,TEXT,,,28,Tu as mérité cette étoile!,TEXT,,,28,Ti sei proprio meritato questa stella!,TEXT,,,28,Bu yıldızı hak ettin.,TEXT,"
+    ","
+    ",28
+freddy.xml,TEXT_FEEDBACK_TRAINING_GOOD_02,Keep at it! You deserve a star for that.,TEXT,,,29,Weiter so! Dafür gibt's einen Stern.,TEXT,"
+    ","
+    ",29,Sigue así! Por haberlo conseguido hay una estrella.,TEXT,,,29,Continue comme ça! Pour cela tu reçois une étoile.,TEXT,,,29,Continua cosi! Per questo ti viene data una stella.,TEXT,,,29,Böyle devam et! Bunun için bir yıldız veriliyor.,TEXT,"
+    ","
+    ",29
+freddy.xml,TEXT_FEEDBACK_TRAINING_GOOD_03,You've got a star.,TEXT,,,30,Du hast einen Stern erreicht.,TEXT,"
+    ","
+    ",30,Has ganado una estrella.,TEXT,,,30,Tu as atteint une étoile.,TEXT,,,30,Hai vinto una stella.,TEXT,,,30,Bir yıldız kazandın.,TEXT,"
+    ","
+    ",30
+freddy.xml,TEXT_FEEDBACK_TRAINING_GOOD_04,2 stars for you!,TEXT,,,31,2 Sterne für dich!,TEXT,"
+    ","
+    ",31,Dos estrellas parat ti!,TEXT,,,31,2 étoiles pour toi!,TEXT,,,31,2 stelle per te! ,TEXT,,,31,Sana 2 yıldız!,TEXT,"
+    ","
+    ",31
+freddy.xml,TEXT_FEEDBACK_TRAINING_GOOD_05,Well done!,TEXT,,,32,Gut gemacht!,TEXT,"
+    ","
+    ",32,Bien hecho!,TEXT,,,32,Bravo! ,TEXT,,,32,Bravo!,TEXT,,,32,Aferin!,TEXT,"
+    ","
+    ",32
+freddy.xml,TEXT_FEEDBACK_TRAINING_GOOD_06,Good performance!,TEXT,,,33,Eine gute Leistung!,TEXT,"
+    ","
+    ",33,Buen rendimiento!,TEXT,,,33,Une bonne performance!,TEXT,,,33,Un grande successo!,TEXT,,,33,İyi bir başarı!,TEXT,"
+    ","
+    ",33
+freddy.xml,TEXT_FEEDBACK_TRAINING_GOOD_07,Perfect!,TEXT,,,34,Das war toll!,TEXT,"
+    ","
+    ",34,Eso ha estado genial!,TEXT,,,34,C'était formidable!,TEXT,,,34,E’ stato fantastico!,TEXT,,,34,Harikaydı!,TEXT,"
+    ","
+    ",34
+freddy.xml,TEXT_FEEDBACK_TRAINING_GOOD_08,Congratulations! 3 stars!,TEXT,,,35,Glückwunsch! 3 Sterne!,TEXT,"
+    ","
+    ",35,Felicidades! Tres estrellas!,TEXT,,,35,Félicitations! 3 étoiles!,TEXT,,,35,Complimenti! 3 stelle! ,TEXT,,,35,Kutlarım! 3 yıldız!,TEXT,"
+    ","
+    ",35
+freddy.xml,TEXT_FEEDBACK_TRAINING_GOOD_09,That was splendid.,TEXT,,,36,Das war super!,TEXT,"
+    ","
+    ",36,Eso ha sido súper!,TEXT,,,36,C'était super!,TEXT,,,36,Questo è stato geniale.,TEXT,,,36,Bu süperdi!,TEXT,"
+    ","
+    ",36
+freddy.xml,TEXT_FORWARD_01,Now it's time to do some calculations!,TEXT,,,133,Jetzt wird gerechnet!,TEXT,"
+    ","
+    ",133,Ahora vamos a calcular!,TEXT,,,133,Il est temps de calculer maintenant!,TEXT,,,133,È l'ora d'aritmetica! Ora si calcola!,TEXT,,,133,Şimdi hesap yapma zamanı!,TEXT,"
+    ","
+    ",133
+freddy.xml,TEXT_FORWARD_02,Let's calculate!,TEXT,,,134,Auf zum Rechnen!,TEXT,"
+    ","
+    ",134,A calcular!,TEXT,,,134,"Vas-y, commence à calculer!",TEXT,,,134,"Su, al calcolo!",TEXT,,,134,Haydi hesap yapmaya!,TEXT,"
+    ","
+    ",134
+freddy.xml,TEXT_FORWARD_03,Keep on calculating!,TEXT,,,135,Weiter mit Rechnen!,TEXT,"
+    ","
+    ",135,Sigamos calculando!,TEXT,,,135,Continue!,TEXT,,,135,Avanti col calcolo!,TEXT,,,135,Hesap yapmaya devam!,TEXT,"
+    ","
+    ",135
+freddy.xml,TEXT_LOAD_PROFILE,"Choose your profile and then press ""OK"".",TEXT,,,0,"Wähle dein Profil aus und bestätige mit ""OK"". ",TEXT,"
+    ","
+    ",0,Elige tu perfil y confirma con „OK“.,TEXT,,,0,"Choisis ton profil et confirme avec ""OK"".",TEXT,,,0,"Scegli il tuo profilo e conferma con ""OK"". ",TEXT,,,0,"Profilini seç ve ""OK"" ile onayla.",TEXT,"
+    ","
+    ",0
+freddy.xml,TEXT_MAIN_MENU_POOL_01,Sleeping is the best way to rest.,TEXT,,,109,Schlaf ist die beste Entspannung.,TEXT,"
+    ","
+    ",109,Dormir es la mejor forma de relajarse.,TEXT,,,109,Le sommeil est le meilleur moyen de se relaxer.,TEXT,,,109,Il sonno è il massimo relax. ,TEXT,,,109,Uyumak en iyi dinlenme biçimidir.,TEXT,"
+    ","
+    ",109
+freddy.xml,TEXT_MAIN_MENU_POOL_02,"If you sleep 10 hours a night, you'll feel energene all day.",TEXT,,,110,Nachts solltest du 10 Stunden schlafen dann bist du tagsüber topfit.,TEXT,"
+    ","
+    ",110,Por la noche deberías dormir 10 horas para estar en forma por el día.,TEXT,,,110,"Pour être en forme toute la journée, tu dois dormir 10 heures pendant la nuit.",TEXT,,,110,"Di notte si deve dormire 10 ore, così durante il giorno sei in perfetta forma. ",TEXT,,,110,"Geceleri 10 saat uyumalısın, o zaman gün boyunca zinde kalırsın.",TEXT,"
+    ","
+    ",110
+freddy.xml,TEXT_MAIN_MENU_POOL_03,Everything you have learned during the day is recorded in your mind at night.,TEXT,,,111,Was du am Tag gelernt hast wird nachts in deinem Kopf gespeichert.,TEXT,"
+    ","
+    ",111,"Lo que aprendes por el día, tu cabeza lo procesa y lo graba por la noche.",TEXT,,,111,Ce que tu as appris pendant la journée est assimilé par ton cerveau pendant la nuit.,TEXT,,,111,Quello che impari durante il giorno si archivia nella tua testa di notte. ,TEXT,,,111,Gün boyunca öğrendiklerin gece aklında kaydedilir.,TEXT,"
+    ","
+    ",111
+freddy.xml,TEXT_MAIN_MENU_POOL_04,Never skip breakfast! Your brain needs the energy,TEXT,,,112,"Verzichte nie auf dein Frühstück! Dein Kopf braucht ,nach der Arbeit in der Nacht, neue Energie.",TEXT,"
+    ","
+    ",112,Nunca te olvides de desayunar! Tu cabeza necesita nuevas energías después de todo lo que ha trabajado por la noche mientras tu dormías.,TEXT,,,112,Ne néglige jamais ton petit déjeuner! Ton cerveau a de nouveau besoin d’énergie après le travail de la nuit.,TEXT,,,112,Non dimenticare mai la prima colazione! Dopo aver lavorato tutta la notte la tua testa ha bisogno d'energia nuova. ,TEXT,,,112,Kahvaltıyı hiçbir zaman atlama! Kafan gece çalıştıktan sonra yeni enerjiye gerek duyar.,TEXT,"
+    ","
+    ",112
+freddy.xml,TEXT_MAIN_MENU_POOL_05,Having milk on your cereal is good für your brain,TEXT,,,113,Ein Müsli mit Milch ist ein toller geistiger Fitmacher.,TEXT,"
+    ","
+    ",113,Una buena mezcla de cereales pondrá tu mente en forma.,TEXT,,,113,Des céréales avec du lait est un excellent stimulant pour ton esprit.,TEXT,,,113,I cereali sono un grande stimolatore spirituale. ,TEXT,,,113,Sütlü yulaf ezmesi zihni harika biçimde açar.,TEXT,"
+    ","
+    ",113
+freddy.xml,TEXT_MAIN_MENU_POOL_06,Moving around in the open air is good for your brain.,TEXT,,,114,Bewegung an der frischen Luft tut deinem Kopf gut.,TEXT,"
+    ","
+    ",114,Moverse al aire libre es muy bueno para tu cabeza.,TEXT,,,114,Bouger en plein air fait du bien à ton cerveau.,TEXT,,,114,Le attività all'aria aperta fanno bene alla tua testa. ,TEXT,,,114,Açık havada hareket etmek beynine iyi gelir.,TEXT,"
+    ","
+    ",114
+freddy.xml,TEXT_MAIN_MENU_POOL_07,Your brain needs rest in the afternoon.,TEXT,,,115,Mittags braucht auch dein Kopf eine Pause.,TEXT,"
+    ","
+    ",115,Al medio día tu cabeza necesita una pausa.,TEXT,,,115,"A midi, ton cerveau a également besoin d'une pause.",TEXT,,,115,A pranzo la tua testa ha bisogno di riposo. ,TEXT,,,115,Öğleleri kafan da dinlenmeye gerek duyar.,TEXT,"
+    ","
+    ",115
+freddy.xml,TEXT_MAIN_MENU_POOL_08,Fresh fruits and vegetables are full of vitamins. They'll help you to concentrate better.,TEXT,,,116,Frisches Obst und Gemüse steckt voller Vitamine. Damit kannst du dich besser konzentrieren.,TEXT,"
+    ","
+    ",116,La fruta fresca y la verdura contienen muchísimas vitaminas. Si las comes te podrás concentrar mejor.,TEXT,,,116,Les fruits et les légumes frais contiennent beaucoup de vitamines qui favorisent la concentration.,TEXT,,,116,"La frutta e la verdura sono ricche di vitamine, quali aiutano a concentrarsi meglio. ",TEXT,,,116,Taze meyve ve sebzeler vitamin deposudur. Bunlar sayesinde daha iyi konsantre olabilirsin.,TEXT,"
+    ","
+    ",116
+freddy.xml,TEXT_MAIN_MENU_POOL_09,Nuts are full of energy.,TEXT,,,117,Nüsse stecken voller Energie.,TEXT,"
+    ","
+    ",117,Las nueces también contienen un montón de energía.,TEXT,,,117,Les noix sont très énergétiques.,TEXT,,,117,Le noci sono piene d'energia.,TEXT,,,117,Fındık ve ceviz enerji deposudur.,TEXT,"
+    ","
+    ",117
+freddy.xml,TEXT_MAIN_MENU_POOL_10,Eating too much sugar will impair your concentration skills.,TEXT,,,118,Zu viele Süßigkeiten schwächen deine Konzentrationsfähigkeit.,TEXT,"
+    ","
+    ",118,"Si comes muchos dulces, perderás la capacidad para concentrarte.",TEXT,,,118,Trop de sucreries affaiblissent ta capacité de concentration.,TEXT,,,118,Troppi dolci indeboliscono la tua capacità di concentrazione. ,TEXT,,,118,"Şekerli yiyecekleri fazla tüketmek, konsantrasyon becerini zayıflatır.",TEXT,"
+    ","
+    ",118
+freddy.xml,TEXT_MAIN_MENU_POOL_11,Spread your water consumption over the day. This will help your concentration.,TEXT,,,119,"Trinke über den Tag verteilt, das hilft dir um voll konzentriert zu sein.",TEXT,"
+    ","
+    ",119,Bebe a lo largo del día. Beber también te ayuda a concentrarte.,TEXT,,,119,Il faut boire régulièrement pendant la journée pour être bien concentré.,TEXT,,,119,"Bevi durante la giornata, ciò ti aiuta a concentrarti a pieno. ",TEXT,,,119,"Gün içine yayarak su iç. Bu, tam konsantre olmana yardımcı olur.",TEXT,"
+    ","
+    ",119
+freddy.xml,TEXT_MAIN_MENU_POOL_12,Water and fruit juices are your brain's favourite drinks,TEXT,,,120,Wasser und Saftschorlen sind das Lieblingsgetränk deines Gehirns.,TEXT,"
+    ","
+    ",120,El agua y los zumos mezclados con agua son la bebida preferida por tu cerebro.,TEXT,,,120,L'eau et les jus de fruit sont les boissons préférées de ton cerveau.,TEXT,,,120,L'acqua e il succo di frutta sono le bevande preferite del tuo cervello. ,TEXT,,,120,Su ve meyve suları beyninin en sevdiği içeceklerdir.,TEXT,"
+    ","
+    ",120
+freddy.xml,TEXT_MAIN_MENU_POOL_13,"Don't wait until you get thirsty, make sure you drink regulary",TEXT,,,121,"Du solltest nie Durst verspüren, sondern regelmäßig etwas trinken.",TEXT,"
+    ","
+    ",121,No tienes que esperar a tener sed para beber. Es mejor que bebas a menudo.,TEXT,,,121,"Tu ne dois jamais avoir soif, et tu dois boire régulièrement.",TEXT,,,121,"Non dovresti mai sentire la sete, ma devi bere qualcosa regolarmente durante tutta la giornata. ",TEXT,,,121,"Asla susamayı beklememeli, düzenli aralıklarla bir şeyler içmelisin.",TEXT,"
+    ","
+    ",121
+freddy.xml,TEXT_MAIN_MENU_POOL_14,Chew gum while studying to activate the brain.,TEXT,,,122,"Kaugummikauen ist beim Lernen erlaubt, es bringt dein Gehirn in Schwung.",TEXT,"
+    ","
+    ",122,Mientras aprendes puedes mascar chicle. Mascar chicle ayuda a tu cerebro a ponerse en forma.,TEXT,,,122,"Il est autorisé d'apprendre en machant un chewing-gum, cela te permet d'activer ton cerveau.",TEXT,,,122,Masticare il chewing-gum mentre studi fa bene e mette in moto il tuo cervello.,TEXT,,,122,"Ders çalışırken sakız çiğnemeye izin var, çünkü bu, beynini hareketlendirir.",TEXT,"
+    ","
+    ",122
+freddy.xml,TEXT_MAIN_MENU_POOL_15,Fresh air helps you study. Open the window. You'll see that you can concentrate better.,TEXT,,,123,Lerne bei frischer Luft – Fenster auf – und du bist voll konzentriert.,TEXT,"
+    ","
+    ",123,Estudia con aire fresco. Si abres las ventanas podrás concentrarte mucho mejor.,TEXT,,,123,"Pour être concentré et bien apprendre, il faut de l’air frais – ouvre la fenêtre!",TEXT,,,123,Studia con l'aria fresca – apri la finestra – e tu sei concetrato.,TEXT,,,123,Temiz hava soluyarak ders çalış. Pencereyi aç. Tam konsantre olabildiğini göreceksin.,TEXT,"
+    ","
+    ",123
+freddy.xml,TEXT_MAIN_MENU_POOL_16,"Always study at your desk. This way your brain will know that: When you sit at your desk, you are studying.",TEXT,,,124,"Lerne immer an deinem Schreibitsch, so weiß dein Kopf: Jetzt wird gelernt!",TEXT,"
+    ","
+    ",124,"Estudia siempre en tu escritorio. Así, en cuanto te sientes frente a él tu cabeza pensará: Ahora toca aprender!",TEXT,,,124,Etudie toujours à ton bureau afin que ton cerveau sache: maintenant on étudie!,TEXT,,,124,"Studia sempre alla tua scrivania, così la tua testa sa che é ora di studiare!",TEXT,,,124,Hep çalışma masanda ders çalış. Böylece beynin bilir: Masaya oturunca ders çalışılacak!,TEXT,"
+    ","
+    ",124
+freddy.xml,TEXT_MAIN_MENU_POOL_17,Only have what you need to study with on your desk.,TEXT,,,125,"Auf deinem Schreibtisch sollte nur das liegen, was du zum Lernen brauchst.",TEXT,"
+    ","
+    ",125,Coloca sobre tu escritorio tan solo las cosas que necesites para estudiar.,TEXT,,,125,Sur ton bureau il doit y avoir uniquement ce dont tu as besoin pour étudier.,TEXT,,,125,Sulla tua scrivania devono esserci solo le cose di cui hai bisogno per studiare.,TEXT,,,125,Çalışma masanda yalnızca ders çalışmak için gerek duyduğun şeyler bulunmalı.,TEXT,"
+    ","
+    ",125
+freddy.xml,TEXT_MAIN_MENU_POOL_18,You learn faster when you are in a good mood.,TEXT,,,126,Mit guter Laune lernt es sich am besten.,TEXT,"
+    ","
+    ",126,Se aprende mucho mejor si estás de buen humor.,TEXT,,,126,On travaille mieux en étant de bonne humeur.,TEXT,,,126,Di buon umore si impara meglio. ,TEXT,,,126,Neşeliyken daha kolay öğrenilir.,TEXT,"
+    ","
+    ",126
+freddy.xml,TEXT_MAIN_MENU_POOL_19,Take a break in the open air when you get tired.,TEXT,,,127,Wenn du müde bist mach eine Pause an der frischen Luft.,TEXT,"
+    ","
+    ",127,Si estás cansado haz una pausa y toma aire fresco.,TEXT,,,127,"Si tu es fatigué, fais donc une pause et vas prendre l’air.",TEXT,,,127,Se sei stanco fai una pausa all'aria fresca. ,TEXT,,,127,Yorulduğunda açık havada bir ara ver.,TEXT,"
+    ","
+    ",127
+freddy.xml,TEXT_MAIN_MENU_POOL_20,Sports give your brain energy.,TEXT,,,128,Sport macht auch deinen Kopf wieder munter.,TEXT,"
+    ","
+    ",128,El deporte ayuda a tu cabeza a refrescarse.,TEXT,,,128,Le sport ragaillardit aussi ton cerveau.,TEXT,,,128,Anche lo sport risveglia la tua testa.,TEXT,,,128,"Spor, kafanı da yeni enerjiyle doldurur.",TEXT,"
+    ","
+    ",128
+freddy.xml,TEXT_MAIN_MENU_WELCOME_01,"If you have any questions, simply point at me with the Wii Remote and press the A Button.",TEXT,,,108,"Falls du Fragen haben solltest, musst du einfach nur mit der Wii-Fernbedienung auf mich zeigen und den A-Knopf drücken.",TEXT,"
+    ","
+    ",108,"Si tienes preguntas, apunta hacia mí con el mando de Wii y pulsa el botón A.",TEXT,,,108,"Si tu as des questions, il te suffit de pointer la télécommande Wii sur moi et d'appuyer sur le bouton A. ",TEXT,,,108,"Se avessi qualche domanda, basta mostrare col telecomando Wii su di me e premere il pulsante A.",TEXT,,,108,"Soracağın bir şey olursa, Wii uzaktan kumandasıyla üzerime işaret edip A düğmesine basman yeterli.",TEXT,"
+    ","
+    ",108
+freddy.xml,TEXT_OPTIONS_MENU,What do you want to do?,TEXT,,,132,Was möchtest du tun?,TEXT,"
+    ","
+    ",132,Qué quieres hacer?,TEXT,,,132,Que veux-tu faire?,TEXT,,,132,Cosa vorresti fare?,TEXT,,,132,Ne yapmak istiyorsun?,TEXT,"
+    ","
+    ",132
+freddy.xml,TEXT_PLAYER_CLICKED_ON_FREDDY,Move the question mark to one of the buttons and press the A Button. I'll then explain what you can do there.,TEXT,,,107,Zeig mit dem Fragezeichen auf einen der Knöpfe und drück den A-Knopf. Ich erkläre dir dann was du dort machen kannst.,TEXT,"
+    ","
+    ",107,Señala con el signo de interrogación uno de los botones y pulsa el botón A. Entonces te explicaré qué puedes hacer.,TEXT,,,107,Place le point d'interrogation sur un des boutons et appuie sur le bouton A. Je t'expliquerai ensuite ce qu’il faut faire.,TEXT,,,107,Mostra col punto interrogativo su uno dei bottoni e premi il pulsante A. Così ti spegherò cosa ci puoi fare.,TEXT,,,107,Soru işaretini düğmelerden birinin üstüne getirip A düğmesine bas. Orada neler yapabileceğini sana açıklayacağım.,TEXT,"
+    ","
+    ",107
+freddy.xml,TEXT_SECURTIY_QUERY_DELETE_PROFILE,Do you really want to delete this player?,TEXT,,,105,Willst du diesen Spieler wirklich löschen?,TEXT,"
+    ","
+    ",105,Seguro que quieres eliminar este jugador?,TEXT,,,105,Veux-tu vraiment supprimer ce joueur?,TEXT,,,105,Vuoi davvero eliminare questo giocatore? ,TEXT,,,105,Bu oyuncuyu gerçekten silmek istiyor musun?,TEXT,"
+    ","
+    ",105
+freddy.xml,TEXT_STARS_COMPLETE,"Congratulations! You have got the last star. A perfect success! Even if you've you have collected all the stars, you can play all of the games from the beginning whenever you want.",TEXT,,,24,"Glückwunsch! Du hast dir deinen letzten Stern erspielt. Eine super Leistung! Aber auch wenn du jetzt alle Sterne gesammelt hast, kannst du natürlich jederzeit alle Spiele spielen.",TEXT,"
+    ","
+    ",24,"Felicidades! Has ganado tu última estrella! Súper redimiento! Pero aunque hayas ganado todas las estrellas, puedes volver a jugar todos los juegos cuando quieras.",TEXT,,,24,"Félicitations! Tu as gagné ta dernière étoile. Superbe performance! Même si tu as déjà assemblé toutes les étoiles, tu peux toujours jouer à tous les jeux.",TEXT,,,24,"Complimenti! Hai vinto anche la tua ultima stella. Un successo fantastico! Comunque anche adesso che hai raccolto tutte le stelle, puoi giocare i giochi quando vuoi.",TEXT,,,24,"Kutlarım! Son yıldızını da kazandın. Süper bir başarı! Ama şimdi yıldızların tümünü toplamış olsan bile, oyunların hepsini her zaman tekrar oynayabilirsin elbette.",TEXT,"
+    ","
+    ",24
+freddy.xml,TEXT_TOOLTIPS_ABOUT_THE_GAME,Here you can find information about MAT.,TEXT,,,19,Hier erfährst du etwas über MAT.,TEXT,"
+    ","
+    ",19,Aquí aprendes cosas sobre MAT.,TEXT,,,19,Ici tu t'informes sur MAT.,TEXT,,,19,Qui puoi ottenere delle informazioni riguardo al MAT.,TEXT,,,19,Burada MAT hakkında bilgi edinebilirsin.,TEXT,"
+    ","
+    ",19
+freddy.xml,TEXT_TOOLTIPS_CREATE_PROFILE,Here you can create a new player.,TEXT,,,20,Hier kannst du einen neuen Spieler hinzufügen.,TEXT,"
+    ","
+    ",20,Aquí puedes añadir un jugador.,TEXT,,,20,Ici tu peux rajouter un nouveau joueur.,TEXT,,,20,Qui puoi creare un nuovo giocatore.,TEXT,,,20,Burada yeni bir oyuncu oluşturabilirsin.,TEXT,"
+    ","
+    ",20
+freddy.xml,TEXT_TOOLTIPS_DELETE_PROFILE,Here you can delete a player.,TEXT,,,23,Hier kannst du einen Spieler löschen.,TEXT,"
+    ","
+    ",23,Aquí puedes eliminar un jugador.,TEXT,,,23,Ici tu peux supprimer un joueur.,TEXT,,,23,Qui puoi eliminare un giocatore.,TEXT,,,23,Burada bir oyuncuyu silebilirsin.,TEXT,"
+    ","
+    ",23
+freddy.xml,TEXT_TOOLTIPS_EDIT_PROFILE,Here you can change the name of your player and your figure.,TEXT,,,21,Hier kannst du deinen Spielernamen und die Spielfigur ändern.,TEXT,"
+    ","
+    ",21,Aquí puedes cambiar el nombre de un jugador y cambiar el personaje.,TEXT,,,21,Ici tu peux changer ton nom et ta figurine de jeu.,TEXT,,,21,Qui puoi cambiare il nome del giocatore e la sua immagine.,TEXT,,,21,Burada oyuncu adını ve oyun figürünü değiştirebilirsin.,TEXT,"
+    ","
+    ",21
+freddy.xml,TEXT_TOOLTIPS_LOAD_PROFILE,Here you can change the player.,TEXT,,,22,Hier kannst du den Spieler wechseln.,TEXT,"
+    ","
+    ",22,Aquí puedes cambiar de jugador.,TEXT,,,22,Ici tu peux modifier le joueur.,TEXT,,,22,Qui puoi cambiare il giocatore.,TEXT,,,22,Burada oyuncuyu değiştirebilirsin.,TEXT,"
+    ","
+    ",22
+freddy.xml,TEXT_TOOLTIPS_OPTIONS,"You can add, modify, load or delete a player here.",TEXT,,,18,"Hier kannst du einen Spieler hinzufügen, ändern, laden oder löschen.",TEXT,"
+    ","
+    ",18,"Aquí puedes añadir un jugador, cambiarlo, cargarlo o eliminarlo.",TEXT,,,18,"Ici tu peux rajouter un joueur, en changer, en charger, en supprimer.",TEXT,,,18,"Qui puoi aggiungere, modificare, caricare o cancellare un giocatore.",TEXT,,,18,"Burada bir oyuncuyu ekleyebilir, değiştirebilir, yükleyebilir ya da silebilirsin.",TEXT,"
+    ","
+    ",18
+freddy.xml,TEXT_TOOLTIP_RESULTS,"Here, you can see the number of stars you have collected so far.",TEXT,,,17,"Hier siehst du, wie viele Sterne du bereits gesammelt hast.",TEXT,"
+    ","
+    ",17,Aquí puedes ver cuántas estrellas has ganado.,TEXT,,,17,Ici tu peux voir combien d'étoiles tu as déjà assemblées.,TEXT,,,17,Qui vedi quante stelle hai raccolto fino ad ora.,TEXT,,,17,"Burada, şimdiye kadar kaç yıldız topladığını görüyorsun.",TEXT,"
+    ","
+    ",17
+freddy.xml,TEXT_TOOLTIP_TRAINING,You can play here.,TEXT,,,16,Hier geht's zu den Spielen.,TEXT,"
+    ","
+    ",16,Aquí accedes a los juegos.,TEXT,,,16,Par ici vers les jeux.,TEXT,,,16,Da qui si va ai giochi.,TEXT,,,16,Buradan oyunlara geçiliyor.,TEXT,"
+    ","
+    ",16
+freddy.xml,TEXT_TUTORIAL_MINIGAME_01_01_01,"Look at the canoe picture, keep it in your mind and then press the A Button.",TEXT,,,40,"Schau dir das abgebildete Kanu genau an, präg es dir ein und drück den A-Knopf.",TEXT,"
+    ","
+    ",40,Mira con atención la canoa de la imagen. Memorízala y pulsa el botón A.,TEXT,,,40,"Regarde bien l'image du canoë, mémorise-la et appuie sur le bouton A.",TEXT,,,40,"Guarda l'immagine della canoa, memorizzala e poi premi il pulsante A.",TEXT,,,40,"Kanu resmine bak, onu aklında tut ve A düğmesine bas.",TEXT,"
+    ","
+    ",40
+freddy.xml,TEXT_TUTORIAL_MINIGAME_01_01_02,"Now find the canoe you have kept in mind, point at it with the Wii Remote and then press the A Button.",TEXT,,,41,"Finde jetzt das Kanu, das du dir eingeprägt hast, indem du mit der Wii-Fernbedienung darauf zeigst und den A-Knopf drückst.",TEXT,"
+    ","
+    ",41,Ahora encuentra la canoa que has memorizado. Señálala con el mando de Wii y pulsa el botón A.,TEXT,,,41,"Maintenant, retrouve le canoë que tu as mémorisé en pointant la télécommande Wii dessus et appuie sur le bouton A.",TEXT,,,41,"Ora trova la canoa che hai tenuto a mente, punta il telecomando Wii verso di essa e premi il pulsante A.",TEXT,,,41,"Aklında tutmuş olduğun kanuyu şimdi bul, Wii kumandası ile üstüne işaret et ve A düğmesine bas.",TEXT,"
+    ","
+    ",41
+freddy.xml,TEXT_TUTORIAL_MINIGAME_01_02_01,"Solve the calculation exercises in the order they are given.
+",TEXT,,,42,"Löse verschiedene Rechenaufgaben, die nacheinander angezeigt werden.",TEXT,"
+    ","
+    ",42,Resuelve diversos ejercicios de cálculo que aparecen sucesivamente.,TEXT,,,42,Exécute différents exercices qui seront montrés les uns après les autres.,TEXT,,,42,Risolvi gli esercizi facendo i conti che compaiono uno dopo l’altro.,TEXT,,,42,Arka arkaya gösterilen hesap alıştırmalarını çöz.,TEXT,"
+    ","
+    ",42
+freddy.xml,TEXT_TUTORIAL_MINIGAME_01_02_02,"In order to do this, pass the door of the right answer with the canoe. This is easier than using a real canoe: Make a backwards move with the Nunchuk in order to pass through the left door.",TEXT,,,43,"Fahre hierzu mit dem Kanu durch das Tor mit der richtigen Lösung. Und das geht leichter als beim richtigen Kanufahren: Führ mit dem Nunchuk eine Rückwärtsbewegung aus, um durch das linke Tor zu fahren.",TEXT,"
+    ","
+    ",43,Pasa con la canoa por la puerta que indique la solución correcta. Es más fácil que montar en una canoa de verdad! Mueve el Nunchuk hacia atrás para pasar por la puerta izquierda.,TEXT,,,43,Passe en canoë sous le portail indiquant la solution. C'est plus facile que faire du canoë dans la réalité: exécute un mouvement à reculons avec le Nunchuk pour passer sous le portail de gauche. ,TEXT,,,43,Passa con la canoa attraverso la porta con la soluzione corretta. Questo è più facile che guidare una vera canoa: fai con il Nunchuk un movimento all’indietro per passare attraverso la porta di sinistra.,TEXT,,,43,"Bunun için kanu ile doğru yanıtın kapısından geç. Bu, gerçek kanu kullanmaktan daha kolay: sol kapıdan geçmek için Nunchuk ile geriye doğru bir hareket yap.",TEXT,"
+    ","
+    ",43
+freddy.xml,TEXT_TUTORIAL_MINIGAME_01_02_03,You should make a backwards move with the Wii Remote in order to pass through the right door.,TEXT,,,44,"Um durch das rechte Tor zu fahren, musst du mit der Wii-Fernbedienung eine Rückwärtsbewegung ausführen.",TEXT,"
+    ","
+    ",44,"Para pasar por la puerta derecha, tienes que mover el mando de Wii hacia atrás.",TEXT,,,44,Pour passer sous le portail de droite tu dois exécuter un mouvement à reculons avec la télécommande Wii.,TEXT,,,44,Per passare attraverso la porta di destra fai un movimento all’indietro il telecomando Wii. ,TEXT,,,44,Sağ kapıdan geçmek için Wii uzaktan kumandası ile geriye doğru bir hareket yapmalısın.,TEXT,"
+    ","
+    ",44
+freddy.xml,TEXT_TUTORIAL_MINIGAME_01_02_04,You should make a backwards move with the Nunchuk and the Wii Remote at the same time in order to pass through the central door.,TEXT,,,45,"Um durch das mittlere Tor zu fahren, musst du gleichzeitig mit dem Nunchuk und der Wii-Fernbedienung eine Rückwärtsbewegung ausführen.",TEXT,"
+    ","
+    ",45,"Para pasar por la puerta del centro, tienes que mover los mandos de Nunchuk y de Wii al mismo tiempo hacia atrás.",TEXT,,,45,"Pour passer sous le portail du milieu, tu dois exécuter un mouvement à reculons avec le Nunchuk et la télécommande Wii en même temps.",TEXT,,,45,Per passare dalla porta in mezzo devi fare un movimento all’indietro con il telecomando Wii e il Nunchuk in contemporanea. ,TEXT,,,45,Orta kapıdan geçmek için Nunchuk ve Wii uzaktan kumandası ile eşzamanlı olarak geriye doğru bir hareket yapmalısın.,TEXT,"
+    ","
+    ",45
+freddy.xml,TEXT_TUTORIAL_MINIGAME_01_02_05,"Press up on the plus Control Pad in order to get faster, and press down in order to slow down.",TEXT,,,46,"Drück das Steuerkreuz oben, um schneller oder unten, um langsamer zu fahren.",TEXT,"
+    ","
+    ",46,Pulsa la cruz de mandos de arriba para ir más rápido. Hacia abajo si quieres ir más despacio.,TEXT,,,46,Appuie sur le haut de la manette + pour accélérer ou le bas pour ralentir.,TEXT,,,46,"Per andare veloce premi la pulsantiera + in su, o in giù per andare più piano.",TEXT,,,46,"Daha hızlı gitmek için yön düğmesinin üst tarafına, daha yavaş gitmek için alt tarafına bas.",TEXT,"
+    ","
+    ",46
+freddy.xml,TEXT_TUTORIAL_MINIGAME_01_03_01,Look at the canoes. Which of them have upside-down figures as in the mirror? Find them. Point at one of these canoes with the Wii Remote and press the A Button.,TEXT,,,47,Sieh dir die Kanus an. Welche davon haben spiegelverkehrte Zahlen? Finde sie. Zeig dazu mit der Wii-Fernbienung auf eines dieser Kanus und drück auf den A-Knopf.,TEXT,"
+    ","
+    ",47,Mira las canoas. Cuál de ellas tiene los números invertidos? Encuéntrala. Señálala con el mando de Wii y pulsa el botón A.,TEXT,,,47,"Regarde les canoës. Certains ont des nombres inversés. Trouve-les ! Pour cela, pointe la télécommande Wii sur l’un de ces canoës et appuie sur le bouton A.",TEXT,,,47,Guarda le canoe. In quali di queste ci sono i numeri che si vedono riflessi come nello specchio? Trovali. Mira verso una di queste canoe con il telecomando Wii e premi il pulsante A.,TEXT,,,47,Kanulara bir bak. Bunlardan hangilerinde aynadaki gibi tersten görünen rakamlar var? Bunları bul. Wii uzaktan kumandası ile bu kanulardan birine işaret et ve A düğmesine bal.,TEXT,"
+    ","
+    ",47
+freddy.xml,TEXT_TUTORIAL_MINIGAME_02_01_01,Memorize the sequence of the animals you encounter. Then press the A Button.,TEXT,,,48,Merk dir die Reihenfolge in der die Tiere zu sehen sind ganz genau. Drück dann den A-Knopf.,TEXT,"
+    ","
+    ",48,Mira con atención el orden de sucesión en que aparecen los animales. Pulsa entonces el botón A.,TEXT,,,48,Note-toi bien précisément l'ordre dans lequel on peut voir les animaux. Appuie sur le bouton A.,TEXT,,,48,Tieni bene in mente la disposizione degli animali che si vedono. Poi premi il pulsante A.,TEXT,,,48,Hayvanların karşına çıktığı sıralamayı iyice aklında tut. Sonra A düğmesine bas.,TEXT,"
+    ","
+    ",48
+freddy.xml,TEXT_TUTORIAL_MINIGAME_02_01_02,Some of the animals have now changed their places. Point at the animals with the Wii Remote and put them in the right order again.,TEXT,,,49,"Ein paar der Tiere haben jetzt ihren Platz getauscht. Bring sie wieder in die richtige Reihenfolge, indem du der Reihe nach mit der Wii-Fernbedienung auf die Tiere zeigst und den A-Knopf drückst.",TEXT,"
+    ","
+    ",49,Algunos de los animales han cambiado de sitio. Colócalos en la posición correcta señalando cada animal con el mando de Wii y pulsando el botón A.,TEXT,,,49,Quelques animaux ont changé de place. Remet-les dans l’ordre en pointant avec la télécommande Wii sur les animaux l'un après l'autre suivant l'ordre souhaité et en appuyant sur le bouton A.,TEXT,,,49,Ora alcuni degli animali si sono spostati. Mettili di nuovo in ordine puntandoli uno dopo l'altro con il telecomando Wii e premendo il pulsante A. ,TEXT,,,49,Hayvanlardan birkaçı şimdi yerlerini değiştirdi. Wii uzaktan kumandası ile hayvanların üstüne işaret edip A düğmesine basarak onları yine doğru sıraya koy.,TEXT,"
+    ","
+    ",49
+freddy.xml,TEXT_TUTORIAL_MINIGAME_02_02_01,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,50,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",50,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,50,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,50,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,50,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",50
+freddy.xml,TEXT_TUTORIAL_MINIGAME_02_02_02,With your gun point at the bell with the correct result and press the A Button.,TEXT,,,51,Ziel mit dem Gewehr auf die Kuhglocke mit der richtigen Lösung und drücke den A-Knopf.,TEXT,"
+    ","
+    ",51,Apunta con el arma al cencerro que contenga la solución correcta y pulsa el botón A.,TEXT,,,51,Vise avec le fusil la cloche ayant la bonne solution et appuie sur le bouton A.,TEXT,,,51,Mira con il fucile alla campana della mucca dove c’è la risposta esatta e premi il pulsante A.,TEXT,,,51,Doğru yanıtın bulunduğu inek çanına tüfekle nişan al ve A düğmesine bas.,TEXT,"
+    ","
+    ",51
+freddy.xml,TEXT_TUTORIAL_MINIGAME_02_03_01,Try to create the animal that has just been shown by using triangles and rectangles.,TEXT,,,52,Bau das soeben gezeigte Tier mit Hilfe der Dreicke und Vierecke nach.,TEXT,"
+    ","
+    ",52,Construye el animal que aparece en pantalla con ayuda de los triángulos y los cuadrados.,TEXT,,,52,Reconstruis les animaux montrés précédemment à l'aide des triangles et des carrés.,TEXT,,,52,Prova a ricostruire l’animale che si è appena fatto vedere usando i triangoli e quadrati. ,TEXT,,,52,"Az önce gösterilen hayvanı, üçgenlerin ve dikdörtgenlerin yardımıyla oluşturmaya çalış.",TEXT,"
+    ","
+    ",52
+freddy.xml,TEXT_TUTORIAL_MINIGAME_02_03_02,Point at one of the pieces with the Wii Remote and press the A Button in order to pick it up.,TEXT,,,53,"Zeig mit der Wii-Fernbedienung auf ein Teil und drücke den A-Knopf, um es aufzuheben.",TEXT,"
+    ","
+    ",53,Señala con el mando de Wii una de las piezas y pulsa el botón A para levantarla.,TEXT,,,53,Pointe la télécommande Wii sur une figure et appuie sur le bouton A pour la soulever.,TEXT,,,53,Punta con il telecomando Wii su un pezzo e premi il pulsante A per sollevarlo.,TEXT,,,53,Wii uzaktan kumandası ile bir parçanın üstüne işaret et ve bu parçayı havaya kaldırmak için A düğmesine bas.,TEXT,"
+    ","
+    ",53
+freddy.xml,TEXT_TUTORIAL_MINIGAME_02_03_03,Press left or right on the plus Control Pad in order to rotate the piece.,TEXT,,,54,"Drück das Steuerkreuz links oder rechts, um ein aufgenommenes Teil zu drehen.",TEXT,"
+    ","
+    ",54,Mueve la cruz de mandos hacia la derecha o la izquierda para girar la pieza que hayas elegido.,TEXT,,,54,Appuie à gauche ou à droite sur la manette + pour tourner la figure ramassée.,TEXT,,,54,Per girare un pezzo alzato premi la pulsantiera + a destra o a sinistra.,TEXT,,,54,Havaya kaldırılan bir parçayı çevirmek için yön düğmesinin soluna ya da sağına bas.,TEXT,"
+    ","
+    ",54
+freddy.xml,TEXT_TUTORIAL_MINIGAME_02_03_04,Press the A Button again in order to put the piece down.,TEXT,,,55,"Drück erneut den A-Knopf, um ein aufgenommenes Teil wieder loszulassen.",TEXT,"
+    ","
+    ",55,Vuelve a pulsar el botón A para soltar una pieza que hayas elegido.,TEXT,,,55,"Afin de lâcher la figure ramassée, appuie à nouveau sur le bouton A.",TEXT,,,55,Premi di nuovo il pulsante A per rilasciare un pezzo.,TEXT,,,55,Havaya kaldırılan bir parçayı yere bırakmak için tekrar A düğmesine bas.,TEXT,"
+    ","
+    ",55
+freddy.xml,TEXT_TUTORIAL_MINIGAME_03_01_01,identisch mit 01_03_01,TEXT,,,56,identisch mit 01_03_01,TEXT,"
+    ","
+    ",56,identisch mit 01_03_01,TEXT,,,56,identisch mit 01_03_01,TEXT,,,56,identisch mit 01_03_01,TEXT,,,56,identisch mit 01_03_01,TEXT,"
+    ","
+    ",56
+freddy.xml,TEXT_TUTORIAL_MINIGAME_03_02_01,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,57,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",57,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,57,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,57,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,57,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",57
+freddy.xml,TEXT_TUTORIAL_MINIGAME_03_02_02,You should throw the basketball in the basket when the right answer is shown on the dashboard. Make a throwing movement with the Wii Remote and the Nunchuk to do this.,TEXT,,,58,Sobald auf der Anzeigetafel die richtige Lösung angezeigt wird musst du den Basketball in den Korb werfen. Führe dazu mit der Wii-Fernbedienung und dem Nunchuk eine Wurfbewegung aus.,TEXT,"
+    ","
+    ",58,"Cuando veas la solución correcta en la pantalla, tienes que lanzar el balón a la cesta. Para ello realiza un movimiento de tiro con el mando de Wii y el Nunchuk.",TEXT,,,58,Tu dois lancer le ballon de basket dans le panier dès que la bonne solution s'affiche sur le tableau. Exécute un mouvement de lancement avec la télécommande Wii et le Nunchuk. ,TEXT,,,58,"Quando si vede la risposta esatta sul tabellone, devi tirare la palla da basket a canestro. Fai un movimento di lancio con il telecomando Wii e il Nunchuk.",TEXT,,,58,Gösterge tablosunda doğru yanıt göründüğünde basketbol topunu potaya atmalısın. Bunun için Wii uzaktan kumandası ve Nunchuk ile bir atış hareketi yap.,TEXT,"
+    ","
+    ",58
+freddy.xml,TEXT_TUTORIAL_MINIGAME_03_02_03,"Have you missed the solution, you need to wait until the solution is shown on the dashboard again.",TEXT,,,59,"Hast du die Lösung verpasst, musst du warten, bis sie erneut auf der Anzeigetafel erscheint.",TEXT,"
+    ","
+    ",59,"Si no te ha dado tiempo a elegir la solución correcta, tienes que esperar a que vuelva a aparecer en la pantalla.",TEXT,,,59,"Si tu as raté la solution, tu dois attendre jusqu'à ce qu'elle réapparaisse sur le tableau.",TEXT,,,59,Se ti è sfuggita la soluzione devi aspettare finché non comparirà di nuovo sul tabellone.,TEXT,,,59,"Çözümü kaçırdıysan, çözüm  gösterge tablosunda yeniden görünene kadar beklemesin.",TEXT,"
+    ","
+    ",59
+freddy.xml,TEXT_TUTORIAL_MINIGAME_03_03_01,Direct the ball to the hole by moving and turning the Wii Remote in the direction you want.,TEXT,,,60,"Lenk die Kugel in das Loch, indem du die Wii-Fernbedienung in die gewünschte Richtung kippst.",TEXT,"
+    ","
+    ",60,Dirige las bolas hacia el hoyo inclinando el mando de Wii en la dirección que tú quieras.,TEXT,,,60,Dirige la boule dans le trou en inclinant la télécommande Wii dans la direction souhaitée.,TEXT,,,60,Guida la biglia nella buca inclinando il telecomando Wii nella direzione giusta.,TEXT,,,60,Wii uzaktan kumandasını istediğin yöne doğru yatırarak topu deliğe doğru yönlendir.,TEXT,"
+    ","
+    ",60
+freddy.xml,TEXT_TUTORIAL_MINIGAME_04_01_01,Complete the Sudoku puzzle. Point at one of the figures on the left with the Wii Remote and press the A Button.,TEXT,,,61,Vervollständige das Sudoku Rätsel. Zeig hierzu mit der Wii-Fernbedienung auf eine der Zahlen auf der linken Seite und drück den A-Knopf. ,TEXT,"
+    ","
+    ",61,Completa el acertijo de Sudoku. Para ello señala con el mando de Wii a los números del lado izquierdo y pulsa el botón A.,TEXT,,,61,Complète le sudoku. Pour cela pointe la télécommande Wii sur l’un des chiffres de gauche et appuie sur le bouton A.,TEXT,,,61,Completa il sudoku. Per fare questo punta il telecomando Wii verso uno dei numeri sulla sinistra e premi il pulsante A.,TEXT,,,61,Sudoku bulmacasını tamamla. Bunun için Wii uzaktan kumandası ile sol tarafta bulunan rakamlardan birinin üstüne işaret et ve A düğmesine bas.,TEXT,"
+    ","
+    ",61
+freddy.xml,TEXT_TUTORIAL_MINIGAME_04_01_02,Point at one of the empty places in order to position the figure and press the A Button.,TEXT,,,62,"Drück auf eines der leeren Felder, um die Zahl dort einzusetzen.",TEXT,"
+    ","
+    ",62,Pulsa el espacio vacío donde quieras colocar el número.,TEXT,,,62,Appuie sur un des champs libres pour y placer le chiffre.,TEXT,,,62,Per inserire il numero seleziona uno dei campi vuoti.,TEXT,,,62,Rakamı yerleştirmek için boş alanlardan birine işaret ederek düğmeye bas.,TEXT,"
+    ","
+    ",62
+freddy.xml,TEXT_TUTORIAL_MINIGAME_04_01_03,"In order to delete a figure from a place, point at it and press the A Button. Black figures cannot be deleted. Remember that every figure can be placed only once in each line. ",TEXT,,,63,"Um eine Zahl wieder von einem Feld zu entfernen zeig auf sie und drück den A-Knopf. Die schwarzen Zahlen können nicht entfernt werden. Beachte, dass jede Zahl nur einmal in jeder Reihe vorkommen darf.",TEXT,"
+    ","
+    ",63,"Si quieres cambiar un número de sitio, señálalo y pulsa el botón A. No puedes cambiar de sitio los números negros. Ten en cuenta que cada número sólo puede aparecer una vez en cada línea.",TEXT,,,63,"Pour supprimer un chiffre d'une case, indique-le et appuie sur le bouton A. Les chiffres en noir ne peuvent pas être supprimés. Veille à ce que chaque chiffre n'apparaisse qu'une seule fois dans chaque rangée.",TEXT,,,63,Per cancellare un numero dalla zona puntalo e premi il pulsante A. I numeri neri non si possono eliminare. Non dimenticare che ogni numero può comparire solo una volta in ogni fila. ,TEXT,,,63,Bir rakamı bir alandan yeniden silmek için ona işaret et ve A düğmesine bas. Siyah rakamlar silinemez. Her rakamın her sırada yalnızca bir kez bulunabileceğini unutma.,TEXT,"
+    ","
+    ",63
+freddy.xml,TEXT_TUTORIAL_MINIGAME_04_02_01,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,64,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",64,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,64,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,64,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,64,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",64
+freddy.xml,TEXT_TUTORIAL_MINIGAME_04_02_02,Kick at the punching ball which includes the right answer. You can kick at the punching ball on the left by making a move to the front with the Nunchuk.,TEXT,,,65,Schlag den Punching Ball mit der richtigen Lösung. Durch eine Vorwärtsbewegung mit dem Nunchuk schlägst du den linken Punching Ball.,TEXT,"
+    ","
+    ",65,Golpea el punching ball con la solución correcta. Moviendo el mando de Nunchuk hacia adelante golpearás el punching ball de la izquierda.,TEXT,,,65,"Frappe le punching-ball qui a la bonne solution. En faisant un mouvement vers l'avant avec le Nunchuk, tu frappes le punching-ball de gauche.",TEXT,,,65,Colpisci il punching ball con la soluzione esatta. Muovendo il Nunchuk in avanti puoi colpire il punching ball di sinistra. ,TEXT,,,65,Doğru yanıtın yer aldığı yumruklama topuna vur. Nunchuk ile ileriye doğru bir hareket yaparak soldaki yumruklama topuna vurabilirsin.,TEXT,"
+    ","
+    ",65
+freddy.xml,TEXT_TUTORIAL_MINIGAME_04_02_03,You can kick at the punching ball on the right by making a move to the front with the Wii Remote.,TEXT,,,66,"Um den rechten Punching Ball zu schlagen, führst du mit der Wii-Fernbedienung eine Vorwärtsbewegung aus.",TEXT,"
+    ","
+    ",66,"Para golpear el punching ball de la derecha, mueve hacia adelante el mando de Wii.",TEXT,,,66,"Pour frapper le punching-ball de droite, tu fais un mouvement vers l'avant avec la télécommande Wii.",TEXT,,,66,Per colpire il punching ball di destra muovi il telecomando Wii in avanti.,TEXT,,,66,Sağdaki yumruklama topuna vurmak için Wii uzaktan kumandası ile ileriye doğru bir hareket yapabilirsin.,TEXT,"
+    ","
+    ",66
+freddy.xml,TEXT_TUTORIAL_MINIGAME_04_02_04,To kick at the punching ball in the middle you should make a move to the front with the Nunchuk and the Wii Remote at the same time.,TEXT,,,67,Zum Schlagen des mittleren Punching Balls musst du gleichzeitig mit dem Nunchuk und der Wii-Fernbedienung eine Vorwärtsbewegung ausführen.,TEXT,"
+    ","
+    ",67,"Para golpear el punching ball del centro, tienes que mover al mismo tiempo el Nunchuk y el mando de Wii.",TEXT,,,67,Pour frapper le punching-ball du milieu tu dois faire un mouvement vers l'avant avec le Nunchuck et la télécommande Wii en même temps.,TEXT,,,67,Per colpire il punching ball in mezzo devi fare un movimento in avanti con il telecomando Wii e il Nunchuk in contemporanea.,TEXT,,,67,Ortadaki yumruklama topuna vurmak için Nunchuk ve Wii uzaktan kumandası ile eşzamanlı olarak ileriye doğru bir hareket yapmalısın.,TEXT,"
+    ","
+    ",67
+freddy.xml,TEXT_TUTORIAL_MINIGAME_04_03_01,"Find the figure diagram on the left. In order to do this, point at the figure on the can on the right with the Wii Remote and press the A Button.",TEXT,,,68,Finde das auf der linken Seite abgebildete Zahlenmuster. Zeig dazu auf dem Zahlenblock rechts mit der Wii-Fernbedienung auf die richtige Stelle und drück den A-Knopf.,TEXT,"
+    ","
+    ",68,Encuentra el modelo de números señalado en el lado izquierdo. Para ello señala el lugar correcto dentro del bloque de números de la derecha con el mando Wii y pulsa el botón A.,TEXT,,,68,Retrouve la combinaison de chiffres indiquée sur le côté gauche. Pour cela pointe la télécommande Wii sur le bon endroit dans le block de chiffres qui se trouve à droite et appuie sur le bouton A.,TEXT,,,68,Trova lo schema dei numeri che ti viene mostrato a sinistra. Punta con il con il telecomando Wii verso il gruppo di numeri corretto e premi il pulsante A.,TEXT,,,68,Sol tarafta gösterilen rakam şemasını bul. Bunu yapmak için Wii uzaktan kumandası ile sağdaki rakam kutusunda bulunan doğru rakama işaret et ve A düğmesine bas.,TEXT,"
+    ","
+    ",68
+freddy.xml,TEXT_TUTORIAL_MINIGAME_05_01_01,"Find the reverse image of the can above as seen in the mirror. In order to do this, point at the right can with the Wii Remote and press the A Button.",TEXT,,,69,Finde die gespiegelte Version der oben gezeigten Dose. Zeig hierzu mit der Wii-Fernbedienung auf die gesuchte Dose und drück den A-Knopf.,TEXT,"
+    ","
+    ",69,Busca la versión invertida de la lata que se encuentra arriba. Señala la lata correcta con el mando de Wii y pulsa el botón A.,TEXT,,,69,Trouve l’image inversée des boîtes ci-dessus. Indique la boite correspondante avec la télécommande Wii et appuie sur le bouton A.,TEXT,,,69,Trova l’immagine riflessa della lattina che compare in alto. Punta verso la lattina giusta con il telecomando Wii e premi il pulsante A.,TEXT,,,69,Yukarıda gösterilen kutunun aynadaki gibi tersten görünenini bul. Bunun yapmak için doğru kutuya Wii uzaktan kumandası ile işaret et ve A düğmesine bas.,TEXT,"
+    ","
+    ",69
+freddy.xml,TEXT_TUTORIAL_MINIGAME_05_02_01,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,70,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",70,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,70,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,70,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,70,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",70
+freddy.xml,TEXT_TUTORIAL_MINIGAME_05_02_02,You should throw a ball as soon as you see a can pyramid including the right solution is shown in the light.,TEXT,,,71,"Sobald sich die Dosenpyramide mit der richtigen Lösung im Licht befindet, musst du sie mit einem Ball abwerfen.",TEXT,"
+    ","
+    ",71,"Cuando aparezca iluminada la pirámide de latas con la solución correcta, tienes que golpearla con un balón.",TEXT,,,71,"Dès que la pyramide de boîtes indiquant la solution apparaît, tu dois la détruire avec une balle.",TEXT,,,71,Appena appare una piramide di lattine dove si trova la soluzione giusta devi abbatterla con una palla.,TEXT,,,71,Doğru çözümün yer aldığı bir kutu piramidi ışıkta belirdiği anda bir top atmalısın.,TEXT,"
+    ","
+    ",71
+freddy.xml,TEXT_TUTORIAL_MINIGAME_05_02_03,You should make a throwing movement with the Wii Remote in order to throw the ball.,TEXT,,,72,Um den Ball zu werfen musst du mit der Wii-Fernbedienung eine Wurfbewegung ausführen.,TEXT,"
+    ","
+    ",72,Para lanzar el balón tienes que realizar un movimiento de lanzamiento con el mando de Wii.,TEXT,,,72,Pour lancer la balle tu dois exécuter un mouvement de lancement avec la télécommande Wii.,TEXT,,,72,Per tirare la palla devi compiere un movimento di lancio con il telecomando Wii.,TEXT,,,72,Topu atmak için Wii uzaktan kumandası ile bir atış hareketi yapmalısın.,TEXT,"
+    ","
+    ",72
+freddy.xml,TEXT_TUTORIAL_MINIGAME_05_02_04,Press up on the +Control Pad in order to make the sliding band move faster and press down in order to slow it down.,TEXT,,,73,"Drück das Steuerkreuz oben, um das Förderband schneller laufen zu lassen oder unten, um das Förderband langsamer laufen zu lassen.",TEXT,"
+    ","
+    ",73,Pulsa la cruz de mandos hacia arriba para mover la cinta transportadora más rápido y hacia abajo para mover la cinta transportadora más lento.,TEXT,,,73,"Appuie en haut sur la manette + pour que la bande aille plus vite, et en bas pour qu'elle aille plus lentement.",TEXT,,,73,"Per far muovere più velocemente il nastro trasportatore premi la pulsantiera + in su, o in giù per farlo muovere più lentamente.",TEXT,,,73,"Kayar bandın daha hızlı hareket etmesini sağlamak için yön düğmesinin üst tarafına, daha yavaş hareket etmesini sağlamak için alt tarafına bas.",TEXT,"
+    ","
+    ",73
+freddy.xml,TEXT_TUTORIAL_MINIGAME_05_03_01,Look at the cans. Some of them have the same patterns. Find them. Point at one of the cans with the Wii Remote and press the A Button. Repeat this for the other can with the same pattern.,TEXT,,,74,Sieh dir die Dosen an. Einige von ihnen haben das gleiche Muster. Finde sie. Zeig mit der Wii-Fernbedienung auf eine Dose und drück den A-Knopf. Mach nun das gleiche mit der Partnerdose.,TEXT,"
+    ","
+    ",74,Mira las latas. Algunas de ellas tienen el mismo dibujo. Encuéntralas. Para ello señala la primera con el mando de Wii y pulsa el botón A. Encuentra su pareja: señálala y pulsa el botón A.,TEXT,,,74,Regarde les boîtes. Cetaines présentent le même motif. Trouve-les ! Pointe la télécommande Wii sur une boîte et appuie sur le bouton A. Puis recommence avec la boîte correspondante.,TEXT,,,74,"Dai un'occhiata alle lattine. Alcune di queste hanno lo stesso disegno. Trovale, punta verso una delle lattive con il telecomando Wii e premi il pulsante A. Poi fai lo stesso per la lattina con lo stesso disegno.",TEXT,,,74,Kutulara bir bak. Bunlardan bazıları aynı desene sahip. Bunları bul. Wii uzaktan kumandası ile bir kutuya işaret et ve A düğmesine bas. Bu işlemi aynı desenli diğer kutu için tekrarla.,TEXT,"
+    ","
+    ",74
+freddy.xml,TEXT_TUTORIAL_MINIGAME_06_01_01,You see a sequencing sample on the upper left side. Continue this sequencing.,TEXT,,,75,Oben links siehst du die Vorgabe einer Reihe. Setze diese Reihe fort.,TEXT,"
+    ","
+    ",75,Arriba a la izquierda ves un modelo de serie. Continúa la serie.,TEXT,,,75,En haut à gauche tu vois un début d’une rangée. Continue cette rangée.,TEXT,,,75,In alto a sinistra ti viene data una fila. Devi proseguirla.,TEXT,,,75,Yukarıda solda bir sıralama örneği görüyorsun. Bu sıralamayı devam ettir.,TEXT,"
+    ","
+    ",75
+freddy.xml,TEXT_TUTORIAL_MINIGAME_06_01_02,"Choose the right one among the arrows below. In order to do this, point at one of the arrows with the Wii Remote and press the A Button. Continue until the sequence is complete.",TEXT,,,76,"""Dies kannst du, indem du aus den Pfeilen unten die richtigen raussuchst. Zeig dazu mit der Wii-Fernbedienung auf einen Pfeil und drück den A-Knopf. Dies machst du so lange, bis die Reihe komplett ist.",TEXT,"
+    ","
+    ",76,"Para conseguirlo, tienes que elegir la flecha correcta del grupo que se encuentra abajo. Señala la flecha correcta con el mando Wii y pulsa el botón A. Pon las flechas en su sitio hasta que la serie esté completa.",TEXT,,,76,"Pour cela, choisis les bonnes flèches parmi celles qui sont en bas. Pointe la télécommande Wii sur une flèche et appuie sur le bouton A. Recommence jusqu'à ce que la rangée soit complète.",TEXT,,,76,Per fare questo devi scegliere le frecce giuste fra quelle in basso. Punta su di una freccia con il telecomando Wii e premi il pulsante A. Continua a farlo finché la fila é completata.,TEXT,,,76,Bunu yapmak için aşağıdaki oklar arasından doğru olanları seçmelisin. Bunun için Wii uzaktan kumandası ile bir okun üstüne işaret et ve A düğmesine bas. Sıra tamamlanana kadar buna devam et.,TEXT,"
+    ","
+    ",76
+freddy.xml,TEXT_TUTORIAL_MINIGAME_06_02_01,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,77,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",77,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,77,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,77,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,77,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",77
+freddy.xml,TEXT_TUTORIAL_MINIGAME_06_02_02,Use a dart to burst the balloon. Choose a balloon by pointing at it with the Wii Remote. Then press the A Button and shoot by holding the button down.,TEXT,,,78,"Bring den Ballon mit der richtigen Lösung zum Platzen, indem du ihn mit einem Dartpfeil abwirfst. Wähl einen Luftballon aus, indem du mit der Wii-Fernbedienung auf ihn zeigst. Drück dann den A-Knopf, halt ihn gedrückt und führ eine Wurfbewegung aus. Der Dart fliegt los..",TEXT,"
+    ","
+    ",78,"Explota el globo que contenga la solución correcta lanzándole un dardo. Para elegir el globo, señálalo con el mando Wii. Pulsa el botón A, mantenlo pulsado y realiza un movimiento de lanzanmiento. El dardo saldrá volando.",TEXT,,,78,Fais éclater le ballon indiquant la bonne solution avec une flèchette. Choisis un ballon en pointant de la télécommande Wii dessus et appuie sur le bouton A. Exécute un mouvement de lancement tout en continuant d’appuyer.,TEXT,,,78,"Fai scoppiare il palloncino con la soluzione esatta tirando una freccetta. Mira con il telecomando Wii al palloncino per sceglierlo. Poi premi il pulsante A, tienilo premuto ed esegui un movimento di lancio.",TEXT,,,78,"Doğru çözümün yer aldığı balonu bir dart oku atarak patlat. Wii uzaktan kumandası ile işaret ederek bir balonu seç. Sonra A düğmesine bas, düğmeyi basılı tutarak bir atış hareketi yap.",TEXT,"
+    ","
+    ",78
+freddy.xml,TEXT_TUTORIAL_MINIGAME_06_03_01,Complete the puzzle.,TEXT,,,79,Setze das Puzzle zusammen.,TEXT,"
+    ","
+    ",79,Haz el puzzle.,TEXT,,,79,Assemble le puzzle.,TEXT,,,79,Completa il puzzle.,TEXT,,,79,Yapbozu birleştir.,TEXT,"
+    ","
+    ",79
+freddy.xml,TEXT_TUTORIAL_MINIGAME_06_03_02,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02,TEXT,,,80,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02,TEXT,"
+    ","
+    ",80,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02,TEXT,,,80,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02,TEXT,,,80,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02,TEXT,,,80,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02,TEXT,"
+    ","
+    ",80
+freddy.xml,TEXT_TUTORIAL_MINIGAME_06_03_03,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03,TEXT,,,81,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03,TEXT,"
+    ","
+    ",81,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03,TEXT,,,81,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03,TEXT,,,81,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03,TEXT,,,81,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03,TEXT,"
+    ","
+    ",81
+freddy.xml,TEXT_TUTORIAL_MINIGAME_06_03_04,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04,TEXT,,,82,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04,TEXT,"
+    ","
+    ",82,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04,TEXT,,,82,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04,TEXT,,,82,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04,TEXT,,,82,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04,TEXT,"
+    ","
+    ",82
+freddy.xml,TEXT_TUTORIAL_MINIGAME_07_01_01,Count the remaining balls in the box. Then point at the right answer with the Wii Remote and press the A Button.,TEXT,,,83,"Zähl die Bälle, die in der Kiste liegen bleiben. Wähl im Anschluß die richtige Lösung aus, indem du mit der Wii-Fernbedienung darauf zeigst und den A-Knopf drückst.",TEXT,"
+    ","
+    ",83,"Cuenta cuántas bolas quedan en la caja. Elige a continuación la solución correcta, señalándola con el mando de Wii y pulsando el botón A.",TEXT,,,83,Compte les balles qui sont restées dans la boîte. Choisis ensuite le bon résultat en pointant dessus avec la télécommande Wii et en appuyant ensuite sur le bouton A.,TEXT,,,83,Conta le palle che rimangono nella cassetta. Poi punta il telecomando Wii verso la risposta esatta e premi il pulsante A.,TEXT,,,83,Kutuda geriye kalan topları say. Ardından Wii uzaktan kumandası ile doğru çözüme işaret et ve A düğmesine bas.,TEXT,"
+    ","
+    ",83
+freddy.xml,TEXT_TUTORIAL_MINIGAME_07_02_01,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,84,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",84,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,84,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,84,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,84,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",84
+freddy.xml,TEXT_TUTORIAL_MINIGAME_07_02_02,"Hit the badminton ball as soon as you see the right answer. Wait until the badminton ball comes to the middle of the racket, then make hitting movement with the Wii Remote.",TEXT,,,85,"Sobald das richtige Ergebnis angezeigt wird, musst du den ankommenden Federball schlagen. Warte ab, bis sich der Federball in der Mitte des Schlägers befindet und führ dann mit der Wii-Fernbedienung eine Schlagbewegung aus.",TEXT,"
+    ","
+    ",85,"En cuanto aparezca la solución correcta en la pantalla, tienes que lanzar la pluma de badminton. Espera hasta que la pluma se encuentre en el medio de la raqueta. Realiza entonces un movimiento de tiro con el mando de Wii.",TEXT,,,85,"Dès que le bon résultat s'affiche, tu dois renvoyer le volant qui arrive vers toi. Attends que le volant se trouve au milieu de la raquette et ensuite fais le mouvement correspondant avec la télécommande Wii.",TEXT,,,85,Appena appare la risposta esatta devi colpire il volano che vola verso di te. Aspetta che arrivi in mezzo alla racchetta e poi esegui con il telecomando Wii un movimento di schiacciata.,TEXT,,,85,Doğru çözüm göründüğü anda gelen badminton topuna vurmalısın. Badminton topunun raketin ortasına kadar gelmesini bekle ve sonra Wii uzaktan kumandası ile bir vuruş hareketi yap.,TEXT,"
+    ","
+    ",85
+freddy.xml,TEXT_TUTORIAL_MINIGAME_07_03_01,"Look at the ball and keep it in mind, then press the A Button.",TEXT,,,86,"Schau dir den Ball genau an, präge ihn dir ein und drück den A-Knopf.",TEXT,"
+    ","
+    ",86,Mira con atención este balón. Memorízalo y pulsa el botón A.,TEXT,,,86,"Observe bien la balle, mémorise-la et appuie sur le bouton A.",TEXT,,,86,"Guarda bene la palla e tienila in mente, poi premi il pulsante A.",TEXT,,,86,"Topa iyice bak ve onu aklında tut, sonra da A düğmesine bas.",TEXT,"
+    ","
+    ",86
+freddy.xml,TEXT_TUTORIAL_MINIGAME_07_03_02,"Now find this ball in the net, point at it with the Wii Remote and press the A Button.",TEXT,,,87,"Finde nun diesen Ball im Netz wieder, zeig mit der Wii-Fernbedienung darauf und drück den A-Knopf.",TEXT,"
+    ","
+    ",87,Ahora encuentra el mismo balón en la red. Señálalo con el mando de Wii y pulsa el botón A.,TEXT,,,87,"Retrouve à présent la balle dans le panier, pointe la télécommande Wii dessus et appuie sur le bouton A.",TEXT,,,87,"Ora ritrova questa palla nella borsa, punta verso di essa con il telecomando Wii e premi il pulsante A.",TEXT,,,87,"Şimdi bu topu filede bul, Wii uzaktan kumandası ile üzerine işaret et ve A düğmesine bas.",TEXT,"
+    ","
+    ",87
+freddy.xml,TEXT_TUTORIAL_MINIGAME_08_01_01,"Find the right pairs by turning two cards face up. When the pictures on the cards match, they stay face up. The cards will turn face down again if they are different.",TEXT,,,88,"Finde alle Pärchen, indem du nacheinander immer 2 Karten aufdeckst. Stimmen die Bilder auf den Karten überein, bleiben diese offen liegen. Stimmen sie nicht überein, werden die Karten wieder umgedreht.",TEXT,"
+    ","
+    ",88,"Encuentra todas las parejas descubriendo las cartas de dos en dos. Si las cartas coinciden quedarán abiertas. Si no coinciden, volverán a quedar escondidas.",TEXT,,,88,"Trouve toutes les paires en retournant successivement deux cartes à chaque fois. Si les images correspondent, elles restent à l’endroit. Sinon les cartes sont à nouveau retournées.",TEXT,,,88,Trova le coppie giuste scoprendo due carte consecutivamente. Quando le immagini sulle carte sono uguali rimarranno scoperte. Se invece non coincidono si volteranno di nuovo.,TEXT,,,88,Arka arkaya iki kartı açarak doğru çiftleri bul. Kartlardaki resimler aynı olduğunda bunlar açık kalır. Kartlar örtüşmediklerinde yeniden kapanır.,TEXT,"
+    ","
+    ",88
+freddy.xml,TEXT_TUTORIAL_MINIGAME_08_01_02,Point at the card with the Wii Remote in order to turn it and then press the A Button.,TEXT,,,89,Um eine Karte aufzudecken musst du mit der Wii-Fernbedienung darauf zeigen und den A-Knopf drücken.,TEXT,"
+    ","
+    ",89,Para descubrir una carta tienes que señalarla con el mando de Wii y pulsar el botón A.,TEXT,,,89,"Pour retourner une carte, tu dois pointer la télécommande Wii dessus et appuyer sur le bouton A.",TEXT,,,89,Per scoprire una carta puntala con il telecomando Wii e premi il pulsante A.,TEXT,,,89,Bir kartı açmak için Wii uzaktan kumandası ile üzerine işaret ederek A düğmesine basmalısın.,TEXT,"
+    ","
+    ",89
+freddy.xml,TEXT_TUTORIAL_MINIGAME_08_02_01,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,90,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",90,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,90,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,90,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,90,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",90
+freddy.xml,TEXT_TUTORIAL_MINIGAME_08_02_02,Hit the drum including the right answer by using the drum sticks. Make a hitting movement with the Nunchuk in order to hit the drum on the left.,TEXT,,,91,"Schlag die Trommel auf der sich das richtige Ergebnis befindet mit dem Drumstick. Führe mit dem Nunchuk eine Schlagbewegung aus, um die linke Trommel zu schlagen.",TEXT,"
+    ","
+    ",91,"Golpea el tambor que contenga la solución correcta con el palillo. Para golpear el tambor de la izquierda, mueve el mando de Nunchuk como si lo fueras a golpear.",TEXT,,,91,Frappe avec la baguette sur le tambour indiquant le bon résultat. Effectue un mouvement de battement avec le Nunchuk pour frapper le tambour de gauche. ,TEXT,,,91,Batti sul tamburo dove c’è la soluzione giusta con la bacchetta. Per battere il tamburo di sinistra dai un colpo con il Nunchuk.,TEXT,,,91,Doğru çözümün yer aldığı davula vuruş çubuğu ile vur. Soldaki davula vurmak için Nunchuk ile bir vuruş hareketi yap.,TEXT,"
+    ","
+    ",91
+freddy.xml,TEXT_TUTORIAL_MINIGAME_08_02_03,Make a hiting movement with the Wii Remote on the drum on the right.,TEXT,,,92,"Um die rechte Trommel zu schlagen, führst du mit der Wii-Fernbedienung eine Schlagbewegung aus.",TEXT,"
+    ","
+    ",92,"Para golpear el tambor de la derecha, mueve el mando de Wii como si golpearas con él el tambor.",TEXT,,,92,"Pour frapper sur le tambour de droite, tu effectues un mouvement de battement avec la télécommande Wii.",TEXT,,,92,Per battere il tamburo di destra dai un colpo con il telecomando Wii.,TEXT,,,92,Sağ davula vurmak için Wii uzaktan kumandası ile bir vuruş hareketi yap.,TEXT,"
+    ","
+    ",92
+freddy.xml,TEXT_TUTORIAL_MINIGAME_08_02_04,You should make a hitting movement with the Nunchuk and Wii Remote at the same time in order to hit the drum in the middle.,TEXT,,,93,Um die mittlere Trommel zu schlagen musst du gleichzeitig mit dem Nunchuk und der Wii-Fernbedienung eine Schlagbewegung ausführen.,TEXT,"
+    ","
+    ",93,"Para golpear el tambor del centro, tendrás que mover los mandos de Nunchuk y de Wii, como si golpearas con ellos el tambor.",TEXT,,,93,"Pour frapper sur le tambour du milieu, tu dois effectuer un mouvement de battement avec le Nunchuk et la télécommande Wii en même temps.",TEXT,,,93,Per battere il tamburo in mezzo devi dare un colpo con il telecomando Wii e il Nunchuk in contemporanea.,TEXT,,,93,Ortadaki davula vurmak için Nunchuk ve Wii uzaktan kumandası ile eşzamanlı olarak bir vuruş hareketi yapmalısın.,TEXT,"
+    ","
+    ",93
+freddy.xml,TEXT_TUTORIAL_MINIGAME_08_03_01,"Everything is correct on the instrument on the left while there are some  hidden errors on the right instrument. In order to find the mistakes on the right picture, point at them with the Wii Remote and press the A Button.",TEXT,,,94,"Beim Instrument auf der linken Steite ist alles richtig, beim Instrument auf der rechten haben sich ein paar Fehler eingeschlichen. Finde die Fehler im rechten Bild, indem du mit der Wii-Fernbedienung nacheinander auf die Fehler zeigst und den A-Knopf drückst. Die Noten rechts unten zeigen dir, wie viele Fehler du finden musst und wieviele du schon gefunden hast.",TEXT,"
+    ","
+    ",94,"En el instrumento de la izquierda todo es correcto. Pero en el de la derecha se han colado algunos fallos. Encuéntralos en la imagen de la derecha, señalando fallo por fallo con el mando de Wii y pulsando el botón A. Las notas situadas abajo a la derecha te indican cuántos fallos te quedan por encontrar y cuántos has encontrado ya.",TEXT,,,94,"Si tout est correct, l'instrument sera du côté gauche, mais si quelques erreurs se sont faufilées, il sera du côté droit. Trouve les erreurs dans l'image de droite en les indiquant successivement avec la télécommande Wii et puis en appuyant sur le bouton A.",TEXT,,,94,"Lo strumento musicale a sinistra è a posto, mentre nello strumento a destra si sono nascosti alcuni errori. Trova gli errori sull'immagine di destra, puntandoli uno dopo l’altro con il telecomando Wii e premendo il pulsante A.",TEXT,,,94,"Soldaki enstrümanda her şey doğru, sağdaki enstrümanda birkaç hata gizlenmiş durumda. Sağdaki resimde yer alan hataları bulmak için Wii uzaktan kumandası ile bu hatalara sırasıyla işaret et ve A düğmesine bas.",TEXT,"
+    ","
+    ",94
+freddy.xml,TEXT_TUTORIAL_MINIGAME_09_01_01,"Put the fish below in the same order as those above. In order to choose a fish, point at it with the Wii Remote and press the A Button.",TEXT,,,95,Ordne alle Fische im unteren Feld entsprechend der oben links angezeigten Reihenvorgabe. Um einen Fisch auszuwählen musst du mit der Wii-Fernbedienung auf ihn zeigen und den A-Knopf drücken.,TEXT,"
+    ","
+    ",95,"Coloca los peces en el campo de abajo, según el orden señalado arriba a la izquierda. Para elegir un pez tienes que señalarlo con el mando de Wii y pulsar el botón A.",TEXT,,,95,Classe les poissons dans le champ inférieur d'après l'ordre indiqué en haut à gauche. Pour choisir un poisson tu dois pointer dessus avec la télécommande Wii et appuyer sur le bouton A.,TEXT,,,95,Metti in ordine tutti i pesci che si trovano sulla parte inferiore dello schermo come quelli che vedi in alto a sinistra. Per scegliere un pesce punta verso di esso con il telecomando Wii e premi il pulsante A.,TEXT,,,95,Aşağıdaki alanda bulunan balıkların tümünü yukarıda solda gösterilen sıralamadaki gibi düzene sok. Bir balığı seçmek için Wii uzaktan kumandası ile onun üzerine işaret ederek A düğmesine basmalısın.,TEXT,"
+    ","
+    ",95
+freddy.xml,TEXT_TUTORIAL_MINIGAME_09_02_01,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,96,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",96,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,96,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,96,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,,,96,identisch mit VOICE_TUTORIAL_MINIGAME_01_02_01,TEXT,"
+    ","
+    ",96
+freddy.xml,TEXT_TUTORIAL_MINIGAME_09_02_02,Take the duck which has the right answer out of the water.,TEXT,,,97,Schnapp dir die Plastikente mit dem richtigen Ergebnis und ziehe sie aus dem Wasser.,TEXT,"
+    ","
+    ",97,Pesca el patito con la solución correcta y sácalo del agua.,TEXT,,,97,Saisis le canard en plastique indiquant le bon résultat et sors-le de l'eau.,TEXT,,,97,Pesca l’anatra di plastica dove si trova la risposta esatta e tirala fuori dall’acqua.,TEXT,,,97,Doğru yanıtın yer aldığı plastik ördeği tutarak sudan çekip çıkart.,TEXT,"
+    ","
+    ",97
+freddy.xml,TEXT_TUTORIAL_MINIGAME_09_02_03,"Move the Wii Remote to the right, left, above or below to bring the magnet towards the plastic duck. ",TEXT,,,98,"Beweg hierzu den Magneten über die gewünschte Plastikente, indem du die Wii-Fernbedienung nach links, rechts, oben oder unten bewegst.",TEXT,"
+    ","
+    ",98,"Para ello mueve los imanes sobre el patito que quieras, moviendo el mando de Wii hacia la izquierda, la derecha, hacia arriba o hacia abajo.",TEXT,,,98,"Pour cela bouge l'aimant au dessus du canard en plastique choisi en bougeant la télécommande Wii vers la gauche, la droite, en haut et en bas.",TEXT,,,98,"Per fare questo sposta la calamita sopra l’anatra desiderata puntando il telecomando Wii verso a destra, sinistra, l'alto o in basso. ",TEXT,,,98,"Bunun için Wii uzaktan kumandasını sağa, sola ya da yukarı, aşağı hareket ettirerek mıknatısı o plastik ördeğin üstüne doğru getir.",TEXT,"
+    ","
+    ",98
+freddy.xml,TEXT_TUTORIAL_MINIGAME_09_02_04,Hold the A Button down when the magnet touches the head of the duck and take the duck out of water by making an upwards movement with the Wii Remote.,TEXT,,,99,"Halt dann den A-Knopf gedrückt, sobald der Magnet den Kopf der Ente berührt und zieh sie dann durch eine Aufwärtsbewegung mit der Wii-Fernbedienung aus dem Wasser.",TEXT,"
+    ","
+    ",99,"Pulsa el botón A en cuanto el imán toque la cabeza del patito. Mueve entonces el mando de Wii, como si tuvieras que sacar hacia arriba al patito del agua. ",TEXT,,,99,Tiens le bouton A pressé dès que l'aimant a touché la tête du canard et tire-le ensuite de l'eau en faisant un mouvement ascendant avec la télécommande Wii.,TEXT,,,99,Appena il magnete tocca la testa dell'anatra tieni premuto il pulsante A e tirala fuori dall'acqua con un movimento verso l'alto del telecomando Wii.,TEXT,,,99,Mıknatıs ördeğin başına dokunduğunda A düğmesini basılı tut ve Wii uzaktan kumandasıyla yukarı doğru bir hareketle ördeği sudan çek.,TEXT,"
+    ","
+    ",99
+freddy.xml,TEXT_TUTORIAL_MINIGAME_09_02_05,"If you release the A Button early, the duck will drop back down into the water again.",TEXT,,,100,"Lässt du den A-Knopf zu früh los, fällt die Ente wieder zurück in das Wasser.",TEXT,"
+    ","
+    ",100,"Pero si dejas de pulsar el botón A, el patito volverá a caerse al agua.",TEXT,,,100,"Si tu lâches le bouton A, le canard retombe dans l'eau.",TEXT,,,100,"Riasciando il pulsante A troppo presto, l'anatra ricade nell'acqua.",TEXT,,,100,"A düğmesini zamanından önce bırakırsan, ördek yeniden suya düşer.",TEXT,"
+    ","
+    ",100
+freddy.xml,TEXT_TUTORIAL_MINIGAME_09_03_01,Recreate the fish that has just been shown using the puzzle pieces.,TEXT,,,101,Setz den soeben gezeigten Fisch aus den herumliegenden Puzzleteilen zusammen.,TEXT,"
+    ","
+    ",101,Construye el pez mostrado con las piezas del puzzle.,TEXT,,,101,Assemble le poisson montré précédemment avec les pièces de puzzle disponibles.,TEXT,,,101,Ricostruisci il pesce appena mostrato con i pezzi del puzzle che sono in giro.,TEXT,,,101,Az önce gösterilen balığı dağınık duran yapboz parçalarından yeniden oluştur.,TEXT,"
+    ","
+    ",101
+freddy.xml,TEXT_TUTORIAL_MINIGAME_09_03_02,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02,TEXT,,,102,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02,TEXT,"
+    ","
+    ",102,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02,TEXT,,,102,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02,TEXT,,,102,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02,TEXT,,,102,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_02,TEXT,"
+    ","
+    ",102
+freddy.xml,TEXT_TUTORIAL_MINIGAME_09_03_03,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03,TEXT,,,103,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03,TEXT,"
+    ","
+    ",103,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03,TEXT,,,103,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03,TEXT,,,103,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03,TEXT,,,103,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_03,TEXT,"
+    ","
+    ",103
+freddy.xml,TEXT_TUTORIAL_MINIGAME_09_03_04,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04,TEXT,,,104,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04,TEXT,"
+    ","
+    ",104,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04,TEXT,,,104,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04,TEXT,,,104,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04,TEXT,,,104,identisch mit VOICE_TUTORIAL_MINIGAME_02_03_04,TEXT,"
+    ","
+    ",104
+gui.xml,MG7_PH1_BALLSINBOX,How many balls are there in the box?,TEXT,,,59,Wieviele Bälle liegen in der Kiste?,TEXT,,,59,¿Cuántas balones están en la caja?,TEXT,,,59,Combien de balles y a-t-il dans la caisse?,TEXT,,,59,Quanti palloni si trovano nella cassetta?,TEXT,,,59,Kutuda kaç top var?,TEXT,,,59
+gui.xml,TEXT_BUTTON_ABOUT_THE_GAME,About MAT,TEXT,,,42,Über MAT,TEXT,,,42,Sobre MAT,TEXT,,,42,Sur MAT,TEXT,,,42,Il MAT,TEXT,,,42,MAT,TEXT,,,42
+gui.xml,TEXT_BUTTON_ANIMAL_ORDER,Classifying animals,TEXT,,,2,Tiere sortieren,TEXT,,,2,Clasificar los animales,TEXT,,,2,Classer les animaux,TEXT,,,2,Mettere in ordine gli animali,TEXT,,,2,Hayvanları sınıflandırmak,TEXT,,,2
+gui.xml,TEXT_BUTTON_ASSIGN_BALLS,Classifying balls,TEXT,,,4,Bälle sortieren,TEXT,,,4,Clasificar los balones,TEXT,,,4,Classer les ballons,TEXT,,,4,Mettere in ordine i palloni,TEXT,,,4,Topları sınıflandırmak,TEXT,,,4
+gui.xml,TEXT_BUTTON_BACK,Back,TEXT,,,32,Zurück,TEXT,,,32,atrás,TEXT,,,32,Retour,TEXT,,,32,Indietro,TEXT,,,32,Geri,TEXT,,,32
+gui.xml,TEXT_BUTTON_BALLNET,Ball net,TEXT,,,13,Ballnetz,TEXT,,,13,El red del balón,TEXT,,,13,Filet de ballons,TEXT,,,13,Rete di palloni,TEXT,,,13,Top filesi,TEXT,,,13
+gui.xml,TEXT_BUTTON_BALLOON_PUZZLE,Flying balloon puzzle,TEXT,,,11,Luftballon-Puzzle,TEXT,,,11,Globo-rompecabezas,TEXT,,,11,Puzzle-ballons,TEXT,,,11,Puzzle dei palloncini,TEXT,,,11,Uçan balon yapbozu,TEXT,,,11
+gui.xml,TEXT_BUTTON_BALLS_BOX,Balls in the box,TEXT,,,12,Bälle in der Kiste,TEXT,,,12,Balones en la caja,TEXT,,,12,Caisse de balles,TEXT,,,12,Palle nella cassetta,TEXT,,,12,Kutudaki toplar,TEXT,,,12
+gui.xml,TEXT_BUTTON_CANCEL,Exit,TEXT,,,28,Abbrechen,TEXT,,,28,Abortar,TEXT,,,28,Quitter,TEXT,,,28,Interrompere,TEXT,,,28,Çık,TEXT,,,28
+gui.xml,TEXT_BUTTON_CANOE_ORDER,Mirrored numbers,TEXT,,,1,Gespiegelte Zahlen,TEXT,,,1,Números en el espejo,TEXT,,,1,Chiffres en miroir,TEXT,,,1,Numeri allo specchio,TEXT,,,1,Yansımalı sayılar,TEXT,,,1
+gui.xml,TEXT_BUTTON_CANOE_PATTERN,Canoe pattern,TEXT,,,0,Kanumuster,TEXT,,,0,La muestra de piragua,TEXT,,,0,Décorations de canoë,TEXT,,,0,Modello di canoa,TEXT,,,0,Kano deseni,TEXT,,,0
+gui.xml,TEXT_BUTTON_CHANGE,Change,TEXT,,,39,Ändern,TEXT,,,39,Cambiar,TEXT,,,39,Modifier,TEXT,,,39,Modificare,TEXT,,,39,Değiştir,TEXT,,,39
+gui.xml,TEXT_BUTTON_CONTINUE,Continue,TEXT,,,27,Fortsetzen,TEXT,,,27,Continuar,TEXT,,,27,Continuer,TEXT,,,27,Proseguire,TEXT,,,27,Devam,TEXT,,,27
+gui.xml,TEXT_BUTTON_CREATE_PROFILE,Create player,TEXT,,,45,Spieler anlegen,TEXT,,,45,Poner un jugador,TEXT,,,45,Créer un joueur,TEXT,,,45,Creare giocatore,TEXT,,,45,Oyuncu oluştur,TEXT,,,45
+gui.xml,TEXT_BUTTON_DELETE,Delete,TEXT,,,43,Löschen,TEXT,,,43,Borrar,TEXT,,,43,Supprimer,TEXT,,,43,Cancellare,TEXT,,,43,Sil,TEXT,,,43
+gui.xml,TEXT_BUTTON_DELETE_PROFILE,Delete a player,TEXT,,,49,Spieler löschen,TEXT,,,49,Borrar el jugador,TEXT,,,49,Supprimer le joueur,TEXT,,,49,Eliminare giocatore,TEXT,,,49,Oyuncuyu sil,TEXT,,,49
+gui.xml,TEXT_BUTTON_DISTINCTIONS,Find the differences,TEXT,,,15,Finde die Unterschiede,TEXT,,,15,Busca las diferecencias,TEXT,,,15,Trouve les différences,TEXT,,,15,Trovare le differenze,TEXT,,,15,Farkları bul,TEXT,,,15
+gui.xml,TEXT_BUTTON_EDIT_PROFILE,Change player,TEXT,,,46,Spieler ändern,TEXT,,,46,Cambiar el jugador,TEXT,,,46,Modifier un joueur,TEXT,,,46,Modificare giocatore,TEXT,,,46,Oyuncu değiştir,TEXT,,,46
+gui.xml,TEXT_BUTTON_EXIT,Exit,TEXT,,,19,Beenden,TEXT,,,19,Terminar,TEXT,,,19,Quitter,TEXT,,,19,Terminare,TEXT,,,19,Çıkış,TEXT,,,19
+gui.xml,TEXT_BUTTON_FISH_PUZZLE,Fisch puzzle,TEXT,,,17,Fisch-Puzzle,TEXT,,,17,Pez-rompecabezas,TEXT,,,17,Puzzle-poisson,TEXT,,,17,Puzzle del pesce,TEXT,,,17,Balık yapbozu,TEXT,,,17
+gui.xml,TEXT_BUTTON_LABYRINTH,Labyrinth,TEXT,,,5,Labyrinth,TEXT,,,5,Labirento,TEXT,,,5,Labyrinthe,TEXT,,,5,Labirinto,TEXT,,,5,Labirent,TEXT,,,5
+gui.xml,TEXT_BUTTON_LOAD_PROFILE,Load player,TEXT,,,47,Spieler laden,TEXT,,,47,Cargar un jugador,TEXT,,,47,Charger un joueur,TEXT,,,47,Caricare giocatore,TEXT,,,47,Oyuncu yükle,TEXT,,,47
+gui.xml,TEXT_BUTTON_MEMORY,Match,TEXT,,,14,Paare finden,TEXT,,,14,Encontrar pajeras,TEXT,,,14,Chercher les paires,TEXT,,,14,Trovare le coppie,TEXT,,,14,Eşlerini bulmak,TEXT,,,14
+gui.xml,TEXT_BUTTON_MIRROR_TINS,Reverse images,TEXT,,,8,Dosen spiegeln,TEXT,,,8,Reflejar las casas,TEXT,,,8,Images inversées,TEXT,,,8,Rispecchiare le lattine,TEXT,,,8,Kutular aynadaki gibi ters görünüyor,TEXT,,,8
+gui.xml,TEXT_BUTTON_NEXT,Continue,TEXT,,,29,Weiter,TEXT,,,29,Siguente,TEXT,,,29,Continuer,TEXT,,,29,Avanti,TEXT,,,29,Devam,TEXT,,,29
+gui.xml,TEXT_BUTTON_NO,No,TEXT,,,31,Nein,TEXT,,,31,No,TEXT,,,31,Non,TEXT,,,31,No,TEXT,,,31,Hayır,TEXT,,,31
+gui.xml,TEXT_BUTTON_NUMBER_PATTERN,Figure sequencing,TEXT,,,7,Zahlenmuster,TEXT,,,7,Muestra de números,TEXT,,,7,Suites de nombres,TEXT,,,7,Schema di numeri,TEXT,,,7,Rakam sıralaması,TEXT,,,7
+gui.xml,TEXT_BUTTON_OK,OK,TEXT,,,44,OK,TEXT,,,44,OK,TEXT,,,44,OK,TEXT,,,44,OK,TEXT,,,44,OK,TEXT,,,44
+gui.xml,TEXT_BUTTON_OPTIONS,Profile,TEXT,,,41,Profil,TEXT,,,41,Perfil,TEXT,,,41,Profil,TEXT,,,41,Profilo,TEXT,,,41,Profil,TEXT,,,41
+gui.xml,TEXT_BUTTON_REPEAT,Repeat,TEXT,,,25,Wiederholen,TEXT,,,25,Repetir,TEXT,,,25,Recommencer,TEXT,,,25,Ripetere,TEXT,,,25,Tekrarla,TEXT,,,25
+gui.xml,TEXT_BUTTON_RESULTS,Results,TEXT,,,40,Ergebnisse,TEXT,,,40,Resultados,TEXT,,,40,Résultats,TEXT,,,40,Risultati,TEXT,,,40,Sonuçlar,TEXT,,,40
+gui.xml,TEXT_BUTTON_SORT_ARROWS,Classifying arrows,TEXT,,,10,Pfeile sortieren,TEXT,,,10,Clasificar las flechas,TEXT,,,10,Classer les flèches,TEXT,,,10,Mettere in ordine le freccette,TEXT,,,10,Okları sınıflandırmak,TEXT,,,10
+gui.xml,TEXT_BUTTON_SORT_FISH,Classifying fish,TEXT,,,16,Fische sortieren,TEXT,,,16,Clasificar los peces,TEXT,,,16,Classer les poissons,TEXT,,,16,Mettere in ordine i pesci,TEXT,,,16,Balıkları sınıflandırmak,TEXT,,,16
+gui.xml,TEXT_BUTTON_SORT_TINS,Classifying cans,TEXT,,,9,Dosen sortieren,TEXT,,,9,Clasificar las cajas,TEXT,,,9,Classer les boîtes,TEXT,,,9,Mettere in ordine le lattine,TEXT,,,9,Kutuları sınıflandırmak,TEXT,,,9
+gui.xml,TEXT_BUTTON_SUDOKU,Sudoku,TEXT,,,6,Sudoku,TEXT,,,6,Sudoku,TEXT,,,6,Sudoku,TEXT,,,6,Sudoku,TEXT,,,6,Sudoku,TEXT,,,6
+gui.xml,TEXT_BUTTON_TANGRAM,Tangram,TEXT,,,3,Tangram,TEXT,,,3,Tangram  ,TEXT,,,3,Tangram,TEXT,,,3,Tangram,TEXT,,,3,Tangram,TEXT,,,3
+gui.xml,TEXT_BUTTON_TEST,Test,TEXT,,,26,Test,TEXT,,,26,Test,TEXT,,,26,Test,TEXT,,,26,Prova,TEXT,,,26,Test,TEXT,,,26
+gui.xml,TEXT_BUTTON_TRAINING,Games,TEXT,,,38,Spiele,TEXT,,,38,Juegos,TEXT,,,38,Jeux,TEXT,,,38,Giochi,TEXT,,,38,Oyunlar,TEXT,,,38
+gui.xml,TEXT_BUTTON_YES,Yes,TEXT,,,30,Ja,TEXT,,,30,Sí,TEXT,,,30,Oui,TEXT,,,30,Sì,TEXT,,,30,Evet,TEXT,,,30
+gui.xml,TEXT_ERROR_MSG_1_NEW_LANGUAGE,"Choose a language and press ""OK"".",TEXT,,,52,"Wähle deine Sprache aus und klicke dann auf ""OK"".",TEXT,,,52,"Escoge tu idioma y pulsa ""OK"".",TEXT,,,52,"Choisis une langue et confirme avec ""OK"".",TEXT,,,52,"Scegli la tua lingua e premi su ""OK"".",TEXT,,,52,"Dili seçip ""OK"" düğmesine bas.",TEXT,,,52
+gui.xml,TEXT_ERROR_MSG_2_NEW_AVATAR,"Choose a player figure and press ""OK"".",TEXT,,,53,"Wähle deine Spielfigur aus und klicke dann auf ""OK"".",TEXT,,,53,"Escoge tu figura de juego y a continuación, pulsa ""OK"".",TEXT,,,53,"Choisis une figurine et confirme avec ""OK"".",TEXT,,,53,"Scegli il tuo personaggio di gioco e premi su ""OK"".",TEXT,,,53,"Oyuncu figürünü seçip ""OK"" düğmesine bas.",TEXT,,,53
+gui.xml,TEXT_ERROR_MSG_3_NEW_CLASS,"Choose a class and press ""OK"".",TEXT,,,54,"Wähle deine Klasse aus und klicke dann auf ""OK"".",TEXT,,,54,"Escoge tu figura clase y a continuación, pulsa ""OK"".",TEXT,,,54,"Choisis ta classe et et confirme avec ""OK"".",TEXT,,,54,"Scegli la tua classe e premi su ""OK"".",TEXT,,,54,"Sınıfını seçip ""OK"" düğmesine bas.",TEXT,,,54
+gui.xml,TEXT_ERROR_MSG_4_DELETE_PROFILE,You should choose the profile first.,TEXT,,,55,Du musst erst ein Profil auswählen.,TEXT,,,55,Primero debes seleccionar un perfil.,TEXT,,,55,Tu dois d'abord choisir ton profil.,TEXT,,,55,Per prima cosa devi scegliere un profilo.,TEXT,,,55,Önce profilini seçmelisin.,TEXT,,,55
+gui.xml,TEXT_ERROR_MSG_5_SELECT_PROFILE,You should choose the profile first.,TEXT,,,56,Du musst erst ein Profil auswählen.,TEXT,,,56,Primero debes seleccionar un perfil.,TEXT,,,56,Tu dois d'abord choisir ton profil.,TEXT,,,56,Per prima cosa devi scegliere un profilo.,TEXT,,,56,Önce profilini seçmelisin.,TEXT,,,56
+gui.xml,TEXT_ERROR_MSG_6_SELECT_GAMES,Please choose at least one game.,TEXT,,,57,Bitte mindestens ein Spiel auswählen,TEXT,,,57,"Por favor, selecciona al menos un juego",TEXT,,,57,Choisis au moins un jeu.,TEXT,,,57,Devi selezionare almeno un gioco,TEXT,,,57,Lütfen en az bir oyun seç.,TEXT,,,57
+gui.xml,TEXT_ERROR_MSG_NEW_PROFILE,Player name should be between 1 to 8 digits.,TEXT,,,51,Dein Spielername muss zwischen 1 und 8 Zeichen lang sein.,TEXT,,,51,Tu nombre de jugador debe ser de 1-8 caracteres.,TEXT,,,51,Ton nom de joueur doit comprendre entre 1 et 8 lettres.,TEXT,,,51,La lunghezza del tuo nome come giocatore deve essere compresa fra 1 e 8 lettere.,TEXT,,,51,Oyuncu adın 1 ila 8 harf arasında bir uzunlukta olmalı.,TEXT,,,51
+gui.xml,TEXT_ERROR_MSG_NUNCHUK,The Nunchuk is disconnected. Please connect the Nunchuk to the Wii Remote now.,TEXT,,,50,Nunchuk wurde entfernt. Bitte schließe jetzt das Nunchuk an die Wii-Fernbedienung an.,TEXT,,,50,"El Nunchuk se ha eliminado. Por favor, conecta ahora, el Nunchuk al mando de Wii.",TEXT,,,50,"Le Nunchuk a été enlevé. Maintenant, branche le Nunchuk sur la télécommande Wii.",TEXT,,,50,Il Nunchuk è stato scollegato. Per favore ricollegalo nuovamente al telecomando Wii.,TEXT,,,50,Nunchuk çıkartıldı. Lütfen şimdi Nunchuk'u Wii uzaktan kumandasına tak.,TEXT,,,50
+gui.xml,TEXT_LABEL_CLASS1,1,TEXT,,,24,1,TEXT,,,24,1,TEXT,,,24,CP,TEXT,,,24,1,TEXT,,,24,1,TEXT,,,24
+gui.xml,TEXT_LABEL_CLASS2,2,TEXT,,,23,2,TEXT,,,23,2,TEXT,,,23,CE1,TEXT,,,23,2,TEXT,,,23,2,TEXT,,,23
+gui.xml,TEXT_LABEL_CLASS3,3,TEXT,,,22,3,TEXT,,,22,3,TEXT,,,22,CE2,TEXT,,,22,3,TEXT,,,22,3,TEXT,,,22
+gui.xml,TEXT_LABEL_CLASS4,4,TEXT,,,21,4,TEXT,,,21,4,TEXT,,,21,CM1,TEXT,,,21,4,TEXT,,,21,4,TEXT,,,21
+gui.xml,TEXT_LABEL_GAME,Game,TEXT,,,37,Spiel,TEXT,,,37,Juego,TEXT,,,37,Jeu,TEXT,,,37,Gioco,TEXT,,,37,Oyun,TEXT,,,37
+gui.xml,TEXT_LABEL_SCORE_CLASS1,Year 1,TEXT,,,33,Klasse 1,TEXT,,,33,Clase 1,TEXT,,,33,CP,TEXT,,,33,Classe 1a,TEXT,,,33,1. Sınıf,TEXT,,,33
+gui.xml,TEXT_LABEL_SCORE_CLASS2,Year 2,TEXT,,,34,Klasse 2,TEXT,,,34,Clase 2,TEXT,,,34,CE1,TEXT,,,34,Classe 2a,TEXT,,,34,2. Sınıf,TEXT,,,34
+gui.xml,TEXT_LABEL_SCORE_CLASS3,Year 3,TEXT,,,35,Klasse 3,TEXT,,,35,Clase 3,TEXT,,,35,CE2,TEXT,,,35,Classe 3a,TEXT,,,35,3. Sınıf,TEXT,,,35
+gui.xml,TEXT_LABEL_SCORE_CLASS4,Year 4,TEXT,,,36,Klasse 4,TEXT,,,36,Clase 4,TEXT,,,36,CM1,TEXT,,,36,Classe 4a,TEXT,,,36,4. Sınıf,TEXT,,,36
+gui.xml,TEXT_LABEL_SELECT_CLASS,"Choose a class and press ""OK"".",TEXT,,,20,"Wähle deine Klasse aus und klicke dann auf ""OK"".",TEXT,,,20,"Escoge tu clase y pulsa ""OK""",TEXT,,,20,"Choisis ta classe et et confirme avec ""OK"".",TEXT,,,20,"Scegli la tua classe e premi su ""OK"".",TEXT,,,20,"Sınıfını seç ve sonra ""OK"" düğmesine bas.",TEXT,,,20
+gui.xml,TEXT_MSG_DELETE_PROFILE,Do you really want to delete this player?,TEXT,,,48,Willst du diesen Spieler wirklich löschen?,TEXT,,,48,¿Quieres borrar este jugador realmente?,TEXT,,,48,Es-tu vraiment sûr de vouloir supprimer ce joueur?,TEXT,,,48,Vuoi davvero eliminare questo giocatore? ,TEXT,,,48,Bu oyuncuyu gerçekten silmek istiyor musun?,TEXT,,,48
+gui.xml,TEXT_NUNCHUK,Please connect the Nunchuk to the Wii Remote now.,TEXT,,,18,Bitte schließe jetzt das Nunchuk an die Wii-Fernbedienung an.,TEXT,,,18,"Por favor, conecta ahora, el Nunchuk al mando de Wii.",TEXT,,,18,"Maintenant, branche le Nunchuk sur la télécommande Wii.",TEXT,,,18,Collega il Nunchuk al telecomando Wii.,TEXT,,,18,Lütfen şimdi Nunchuk'u Wii uzaktan kumandasına tak.,TEXT,,,18
+gui.xml,TEXT_PROFILE_ALREADY_EXISTS,"This name and game figure is already used by another player. Please choose another game figure and press ""OK"".",TEXT,,,61,"Es gibt bereits einen Spieler mit diesem Namen und dieser Spielfigur.  Bitte suche dir eine andere Spielfigur aus und klicke dann auf ""OK"".",TEXT,,,61,"Ya hay una jugadora con este nombre y esta figura de juego. Por favor, busca un carácter diferente y a continuación, pulsa ""OK"".",TEXT,,,61,"Il y a déjà un autre joueur portant ce nom et utilisant cette figure. Choisis une autre figure et confirme avec ""OK"".",TEXT,,,61,"Esiste già un giocatore con questo nome e questo personaggio di gioco. Seleziona un altro personaggio e poi premi su ""OK"", per favore.",TEXT,,,61,"Bu isimde ve bu oyun figürünü kullanan bir oyuncu var. Lütfen başka bir oyun figürü seçip ""OK"" düğmesine bas.",TEXT,,,61
+gui.xml,TEXT_SECURITY_QUERY_EXIT,Are you sure that you want to exit the game?,TEXT,,,60,"Bist du sicher, dass du das Spiel abbrechen möchtest?",TEXT,,,60,¿Estás seguro que desea cancelar el juego?,TEXT,,,60,Es-tu sûr de vouloir quitter le jeu?,TEXT,,,60,Sei sicuro di voler interrompere il gioco?,TEXT,,,60,Oyundan çıkmak istediğinden emin misin?,TEXT,,,60
+gui.xml,TEXT_SOFTKEYBOARD_QUERY,Your name,TEXT,,,58,Dein Name,TEXT,,,58,Tú nombre,TEXT,,,58,Ton nom  ,TEXT,,,58,Il tuo nome,TEXT,,,58,Adın,TEXT,,,58
+systemerrors.xml,WIIMSG_BUTTON_OK,OK,TEXT,"
+    ","
+    ",20,Ok,TEXT,"
+    ","
+    ",20,OK,TEXT,"
+    ","
+    ",20,OK,TEXT,"
+    ","
+    ",20,Ok,TEXT,"
+    ","
+    ",20,OK,TEXT,,,20
+systemerrors.xml,WIIMSG_CONT_09,The battery charge is running low.,TEXT,DO NOT EDIT!,"
+    ",14,Die Batterieleistung lässt nach.,TEXT,DO NOT EDIT!,"
+    ",14,Las pilas están a punto de agotarse.,TEXT,DO NOT EDIT!,"
+    ",14,Les piles sont presque vides.,TEXT,DO NOT EDIT!,"
+    ",14,Le batterie sono quasi scariche.,TEXT,DO NOT EDIT!,"
+    ",14,Alçak akü gücü.,TEXT,DO NOT EDIT!,,14
+systemerrors.xml,WIIMSG_CONT_10,Communications with the Wii Remote have been interrupted.,TEXT,DO NOT EDIT!,"
+    ",15,Die Verbindung zur Wii-Fernbedienung wurde unterbrochen.,TEXT,DO NOT EDIT!,"
+    ",15,Se ha interrumpido la conexión con el mando de Wii.,TEXT,DO NOT EDIT!,"
+    ",15,La connexion avec la télécommande Wii a été interrompue.,TEXT,DO NOT EDIT!,"
+    ",15,Il collegamento con il telecomando Wii si è interrotto.,TEXT,DO NOT EDIT!,"
+    ",15,Wii uzaktan kumandasına iletişim koptu.,TEXT,DO NOT EDIT!,,15
+systemerrors.xml,WIIMSG_DISC_01,Please insert the Power Maths disc.,TEXT,DO NOT EDIT!,"
+    ",16,Bitte schiebe die Power Mathe-Disc ein.,TEXT,DO NOT EDIT!,"
+    ",16,Inserta el disco de Poder en Matemáticas.,TEXT,DO NOT EDIT!,"
+    ",16,Veuillez insérer le disque Power Maths.,TEXT,DO NOT EDIT!,"
+    ",16,Inserisci il disco di Power Matematica.,TEXT,DO NOT EDIT!,"
+    ",16,Lütfen Power Matematik-Diskini tak.,TEXT,DO NOT EDIT!,,16
+systemerrors.xml,WIIMSG_DISC_02,Please insert the Power Maths disc.,TEXT,DO NOT EDIT!,"
+    ",17,Bitte schiebe die Power Mathe-Disc ein.,TEXT,DO NOT EDIT!,"
+    ",17,Inserta el disco de Poder en Matemáticas.,TEXT,DO NOT EDIT!,"
+    ",17,Veuillez insérer le disque Power Maths.,TEXT,DO NOT EDIT!,"
+    ",17,Inserisci il disco di Power Matematica.,TEXT,DO NOT EDIT!,"
+    ",17,Lütfen Power Matematik-Diskini tak.,TEXT,DO NOT EDIT!,,17
+systemerrors.xml,WIIMSG_DISC_03,The disc could not be read. Refer to the Wii Operations Manual for details.,TEXT,DO NOT EDIT!,"
+    ",18,"Diese Disc kann nicht gelesen werden. Bitte lies die Wii-Bedienungsanleitung, um weitere Informationen zu erhalten.",TEXT,DO NOT EDIT!,"
+    ",18,No se puede leer el disco. Consulta el manual de instrucciones de la consola Wii para obtener más información.,TEXT,DO NOT EDIT!,"
+    ",18,"Impossible de lire le disque.
+Veuillez vous référer au mode d'emploi Wii pour plus de détails.",TEXT,DO NOT EDIT!,"
+    ",18,"Impossibile leggere il disco. Per maggiori informazioni, consulta il manuale di istruzioni della console Wii.",TEXT,DO NOT EDIT!,"
+    ",18,Bu disk okunamıyor. Daha fazla bilgi alabilmek için lütfen Wii kullanma talimatını oku.,TEXT,DO NOT EDIT!,,18
+systemerrors.xml,WIIMSG_DISC_04,"An error has occurred.
+
+Press the EJECT Button, remove the disc, and turn off the power to the console. Please read the Wii Operations Manual for further instructions.",TEXT,DO NOT EDIT!,"
+    ",19,"Ein Fehler ist aufgetreten.
+
+Drücke den Ausgabeknopf, entnimm die Disc und schalte die Wii-Konsole aus. Bitte lies die Wii-Bedienungsanleitung, um weitere Informationen zu erhalten.",TEXT,DO NOT EDIT!,"
+    ",19,"Se ha producido un error.
+
+Pulsa el Botón EJECT, extrae el disco y apaga la consola. Consulta el manual de instrucciones de la consola Wii para obtener más información.",TEXT,DO NOT EDIT!,"
+    ",19,"Une erreur est survenue.
+
+Appuyez sur le bouton EJECT, retirez le disque et éteignez la console. Veuillez vous référer au mode d'emploi Wii pour plus de détails.",TEXT,DO NOT EDIT!,"
+    ",19,"Si è verificato un errore.
+
+Premi il pulsante EJECT, estrai il disco e spegni la console. Per maggiori informazioni, consulta il manuale di istruzioni della console Wii.",TEXT,DO NOT EDIT!,"
+    ",19,"Bir hata meydana geldi. Dışarı at düğmesine bas, diski çıkar ve Wii konsolunu kapat. Daha fazla bilgi alabilmek için lütfen Wii kullanma talimatını oku.",TEXT,DO NOT EDIT!,,19
+systemerrors.xml,WIIMSG_NAND_01,Saving. Please do not touch the POWER Button or RESET.,TEXT,DO NOT EDIT!,"
+    ",0,Speichervorgang. Bitte betätige weder den POWER-Schalter noch den RESET-Knopf.,TEXT,DO NOT EDIT!,"
+    ",0,Guardando. No toques el Botón POWER ni el Botón RESET.,TEXT,DO NOT EDIT!,"
+    ",0,"Sauvegarde.
+Ne touchez pas au bouton POWER ni au bouton RESET.",TEXT,DO NOT EDIT!,"
+    ",0,Salvataggio. Non toccare il pulsante POWER o il pulsante RESET.,TEXT,DO NOT EDIT!,"
+    ",0,Kayıt işlemi. Lütfen ne POWER şalterini ne de RESET tuşunu kullan.,TEXT,DO NOT EDIT!,,0
+systemerrors.xml,WIIMSG_NAND_02,"There is not enough available space in the Wii System Memory.
+Create %d block(s) of free space either by moving data to an SD Card or deleting data in the Wii console's Data Management screen.",TEXT,DO NOT EDIT!,"
+    ",1,"Nicht genügend freier Platz im Speicher der Wii-Konsole vorhanden. Bitte rufe den Datenverwaltungsbildschirm der Wii-Konsole auf, um Daten auf eine SD Card zu verschieben oder zu löschen (erforderliche Blöcke: %d).",TEXT,DO NOT EDIT!,"
+    ",1,"No hay suficiente espacio libre en la memoria de la consola Wii.
+Bloques libres necesarios: %d. Transfiere datos a una tarjeta SD o borra los que no necesites en la pantalla de gestión de datos de la consola Wii.",TEXT,DO NOT EDIT!,"
+    ",1,"Il n'y a pas assez d'espace libre dans la mémoire de la console Wii.
+Libérez %d bloc(s) en transférant des données vers une carte SD ou en les effaçant depuis l'écran de gestion des données de la console Wii.",TEXT,DO NOT EDIT!,"
+    ",1,"Non c'è abbastanza spazio libero nella memoria della console Wii. Blocchi liberi necessari: %d. Per creare spazio, vai allo schermo Gestione dati della console Wii e cancella alcuni dati o trasferiscili in una scheda SD.",TEXT,DO NOT EDIT!,"
+    ",1,Wii konsolunda yeterince boş hafıza yok. Verileri bir SD kartına göndermek veya silmek (gerekli bloklar %d) için lütfen veri işleme penceresini aç.,TEXT,DO NOT EDIT!,,1
+systemerrors.xml,WIIMSG_NAND_02_BUTTON_1,Continue without saving,TEXT,DO NOT EDIT!,"
+    ",2,Ohne Speichern fortfahren,TEXT,DO NOT EDIT!,"
+    ",2,Continuar sin guardar,TEXT,DO NOT EDIT!,"
+    ",2,Continuer sans sauvegarder,TEXT,DO NOT EDIT!,"
+    ",2,Prosegui senza salvare,TEXT,DO NOT EDIT!,"
+    ",2,Kayıt etmeden devam et,TEXT,DO NOT EDIT!,,2
+systemerrors.xml,WIIMSG_NAND_02_BUTTON_2,Data Management screen,TEXT,DO NOT EDIT!,"
+    ",3,Datenverwaltungsbildschirm,TEXT,DO NOT EDIT!,"
+    ",3,Pantalla de gestión de datos,TEXT,DO NOT EDIT!,"
+    ",3,Écran de gestion des données,TEXT,DO NOT EDIT!,"
+    ",3,Schermo Gestione dati,TEXT,DO NOT EDIT!,"
+    ",3,Veri işleme penceresine,TEXT,DO NOT EDIT!,,3
+systemerrors.xml,WIIMSG_NAND_03,"There is not enough available space in the Wii System Memory.
+Either move data to an SD Card or delete data in the Wii console's Data Management screen.",TEXT,DO NOT EDIT!,"
+    ",4,"Nicht genügend freier Platz im Speicher der Wii-Konsole vorhanden. Bitte rufe den Datenverwaltungsbildschirm der Wii-Konsole auf, um Daten auf eine SD Card zu verschieben oder zu löschen.",TEXT,DO NOT EDIT!,"
+    ",4,"No hay suficiente espacio libre en la memoria de la consola Wii.
+Transfiere datos a una tarjeta SD o borra los que no necesites en la pantalla de gestión de datos de la consola Wii.",TEXT,DO NOT EDIT!,"
+    ",4,"Il n'y a pas assez d'espace libre dans la mémoire de la console Wii.
+Transférez des données sur une carte SD ou effacez des données inutiles depuis l'écran de gestion des données de la console Wii.",TEXT,DO NOT EDIT!,"
+    ",4,"Non c'è abbastanza spazio libero nella memoria della console Wii. Per creare spazio, vai allo schermo Gestione dati della console Wii e cancella alcuni dati o trasferiscili in una scheda SD.",TEXT,DO NOT EDIT!,"
+    ",4,Wii konsolunda yeterince boş hafıza yok. Verileri bir SD kartına göndermek veya silmek için veri işleme penceresini aç lütfen.,TEXT,DO NOT EDIT!,,4
+systemerrors.xml,WIIMSG_NAND_03_BUTTON_1,Continue without saving,TEXT,DO NOT EDIT!,"
+    ",5,Ohne Speichern fortfahren,TEXT,DO NOT EDIT!,"
+    ",5,Continuar sin guardar,TEXT,DO NOT EDIT!,"
+    ",5,Continuer sans sauvegarder,TEXT,DO NOT EDIT!,"
+    ",5,Prosegui senza salvare,TEXT,DO NOT EDIT!,"
+    ",5,Kayıt etmeden devam et,TEXT,DO NOT EDIT!,,5
+systemerrors.xml,WIIMSG_NAND_03_BUTTON_2,Data Management screen,TEXT,DO NOT EDIT!,"
+    ",6,Datenverwaltungsbildschirm,TEXT,DO NOT EDIT!,"
+    ",6,Pantalla de gestión de datos,TEXT,DO NOT EDIT!,"
+    ",6,Écran de gestion des données,TEXT,DO NOT EDIT!,"
+    ",6,Schermo Gestione dati,TEXT,DO NOT EDIT!,"
+    ",6,Veri işleme penceresine,TEXT,DO NOT EDIT!,,6
+systemerrors.xml,WIIMSG_NAND_07,The %s file cannot be used because the data is corrupted.,TEXT,DO NOT EDIT!,"
+    ",7,Die %s-Datei ist fehlerhaft und kann daher nicht verwendet werden.,TEXT,DO NOT EDIT!,"
+    ",7,Los datos de %s están dañados y no se pueden usar.,TEXT,DO NOT EDIT!,"
+    ",7,Le fichier <Game Title or File Name> est corrompu et ne peut pas être utilisé.,TEXT,DO NOT EDIT!,"
+    ",7,Il file di %s non può essere usato perché i dati sono danneggiati.,TEXT,DO NOT EDIT!,"
+    ",7,%s-dosyası hatalı ve bu yüzden kullanılamaz.,TEXT,DO NOT EDIT!,,7
+systemerrors.xml,WIIMSG_NAND_07_BUTTON_1,Continue without saving/loading,TEXT,DO NOT EDIT!,"
+    ",8,Ohne Speichern/Laden fortfahren,TEXT,DO NOT EDIT!,"
+    ",8,Continuar sin guardar/cargar,TEXT,DO NOT EDIT!,"
+    ",8,Continuer sans sauvegarder/charger,TEXT,DO NOT EDIT!,"
+    ",8,Prosegui senza salvare/caricare,TEXT,DO NOT EDIT!,"
+    ",8,Kayıt etmeden/yüklemeden devam et,TEXT,DO NOT EDIT!,,8
+systemerrors.xml,WIIMSG_NAND_07_BUTTON_2,Delete file,TEXT,DO NOT EDIT!,"
+    ",9,Fehlerhafte Datei löschen,TEXT,DO NOT EDIT!,"
+    ",9,Borrar datos,TEXT,DO NOT EDIT!,"
+    ",9,Effacer le fichier,TEXT,DO NOT EDIT!,"
+    ",9,Cancella il file,TEXT,DO NOT EDIT!,"
+    ",9,Hatalı dosyayı sil,TEXT,DO NOT EDIT!,,9
+systemerrors.xml,WIIMSG_NAND_08,The Wii System Memory has been damaged. Refer to the Wii Operations Manual for details.,TEXT,DO NOT EDIT!,"
+    ",10,"Der Speicher der Wii-Konsole ist beschädigt. Bitte lies die Wii-Bedienungsanleitung, um weitere Informationen zu erhalten.",TEXT,DO NOT EDIT!,"
+    ",10,La memoria de la consola Wii está dañada. Consulta el manual de instrucciones de la consola Wii para obtener más información.,TEXT,DO NOT EDIT!,"
+    ",10,La mémoire de la console Wii est endommagée. Veuillez vous référer au mode d'emploi Wii pour plus de détails.,TEXT,DO NOT EDIT!,"
+    ",10,"La memoria della console Wii è danneggiata. Per maggiori informazioni, consulta il manuale di istruzioni della console Wii.",TEXT,DO NOT EDIT!,"
+    ",10,Wii konsolu hafızası hasarlı. Daha fazla bilgi alabilmek için lütfen Wii kullanma talimatını oku.,TEXT,DO NOT EDIT!,,10
+systemerrors.xml,WIIMSG_NAND_09,Saving in progress. Please do not touch the POWER Button or RESET.,TEXT,DO NOT EDIT!,"
+    ",11,Daten werden gespeichert. Bitte betätige weder den POWER-Schalter noch den RESET-Knopf.,TEXT,DO NOT EDIT!,"
+    ",11,Guardando. No toques el Botón POWER ni el Botón RESET.,TEXT,DO NOT EDIT!,"
+    ",11,"Sauvegarde en cours.
+Ne touchez pas au bouton POWER ni au bouton RESET.",TEXT,DO NOT EDIT!,"
+    ",11,Salvataggio in corso. Non toccare il pulsante POWER o il pulsante RESET.,TEXT,DO NOT EDIT!,"
+    ",11,Bilgiler kaydedilmekte. Lütfen ne POWER şalterini ne de RESET tuşunu kullan.,TEXT,DO NOT EDIT!,,11
+systemerrors.xml,WIIMSG_NAND_11,"Could not access the Wii System Memory.
+Refer to the Wii Operations Manual for details.",TEXT,DO NOT EDIT!,"
+    ",12,"Auf den Speicher der Wii-Konsole konnte nicht zugegriffen werden.
+Bitte lies die Wii-Bedienungsanleitung, um weitere Informationen zu erhalten.",TEXT,DO NOT EDIT!,"
+    ",12,"No se ha podido acceder a la memoria de la consola Wii.
+Consulta el manual de instrucciones de la consola Wii para obtener más información.",TEXT,DO NOT EDIT!,"
+    ",12,Impossible d'accéder à la mémoire de la console Wii. Veuillez vous référer au mode d'emploi Wii pour plus de détails.,TEXT,DO NOT EDIT!,"
+    ",12,"Impossibile accedere alla memoria della console Wii.
+Per maggiori informazioni, consulta il manuale di istruzioni della console Wii.",TEXT,DO NOT EDIT!,"
+    ",12,Wii konsolu hafızasına erişim gerçekleşmedi. Daha fazla bilgi alabilmek için lütfen Wii kullanma talimatını oku.,TEXT,DO NOT EDIT!,,12
+systemerrors.xml,WIIMSG_NAND_12,"An error occurred while accessing the Wii System Memory.
+Refer to the Wii Operations Manual for details.",TEXT,DO NOT EDIT!,"
+    ",13,"Beim Zugriff auf den Speicher der Wii-Konsole ist ein Fehler aufgetreten. Bitte lies die Wii-Bedienungsanleitung, um weitere Informationen zu erhalten.",TEXT,DO NOT EDIT!,"
+    ",13,Se ha producido un error al acceder a la memoria de la consola Wii. Consulta el manual de instrucciones de la consola Wii para obtener más información.,TEXT,DO NOT EDIT!,"
+    ",13,Une erreur est survenue lors de l'accès à la mémoire de la console Wii. Veuillez vous référer au mode d'emploi Wii pour plus de détails.,TEXT,DO NOT EDIT!,"
+    ",13,"Si è verificato un errore durante l'accesso ai dati contenuti nella memoria della console Wii. Per maggiori informazioni, consulta il manuale di istruzioni della console Wii.",TEXT,DO NOT EDIT!,"
+    ",13,Wii konsolu hafızasına erişim esnasında bir hata meydana geldi. Daha fazla bilgi alabilmek için lütfen Wii kullanma talimatını oku.,TEXT,DO NOT EDIT!,,13

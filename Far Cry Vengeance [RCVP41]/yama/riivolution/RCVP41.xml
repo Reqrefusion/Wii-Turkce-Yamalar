@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RCVP" developer="41"/>
+  <options><section name="Far Cry Vengeance"><option name="Turkce Yama" id="tr" default="1"><choice name="Etkin"><patch id="tr"/></choice></option></section></options>
+  <patch id="tr">
+    <file disc="/common.fat" external="RCVP41/common.fat" resize="false"/>
+    <file disc="/common.dat" external="RCVP41/common.dat.tail" offset="13297664" length="338126" resize="true"/>
+    <file disc="/HomeButton2/home.csv" external="RCVP41/files/HomeButton2/home.csv" resize="true"/>
+    <file disc="/HomeButton2/homeBtn_ENG.arc" external="RCVP41/files/HomeButton2/homeBtn_ENG.arc" resize="true"/>
+    <file disc="/HomeButton2/home_nosave.csv" external="RCVP41/files/HomeButton2/home_nosave.csv" resize="true"/>
+    <file disc="/HomeButton3/home.csv" external="RCVP41/files/HomeButton3/home.csv" resize="true"/>
+    <file disc="/HomeButton3/homeBtn_ENG.arc" external="RCVP41/files/HomeButton3/homeBtn_ENG.arc" resize="true"/>
+    <file disc="/HomeButton3/home_nosave.csv" external="RCVP41/files/HomeButton3/home_nosave.csv" resize="true"/>
+  </patch>
+</wiidisc>

@@ -1,0 +1,175 @@
+{
+  "native_unused_japanese_markers": [
+    "health_257",
+    "health_258",
+    "health_342",
+    "health_518",
+    "health_878",
+    "health_879",
+    "health_880",
+    "health_881",
+    "health_882",
+    "health_883",
+    "health_895",
+    "health_896",
+    "health_927",
+    "health_928",
+    "health_1040",
+    "health_1041",
+    "health_1042",
+    "health_1043",
+    "health_1191",
+    "health_3413",
+    "health_3794",
+    "health_3805",
+    "health_3809",
+    "health_4343",
+    "health_4411",
+    "health_4412",
+    "health_4469",
+    "health_4470",
+    "health_4473",
+    "health_4474",
+    "health_4507",
+    "health_4508",
+    "health_4631",
+    "health_4651",
+    "health_4652"
+  ],
+  "marker_source_locales": [
+    "EN",
+    "FR",
+    "DE",
+    "IT",
+    "ES"
+  ],
+  "method": "Exact native unused-slot marker retained; ordinary UI redaction from source locales only, no health measurements/medical/fitness instructions revised.",
+  "ui_redaction": [
+    {
+      "canonical_key": "health_122",
+      "native_MID1": "00043c02",
+      "source_locales": [
+        "FR",
+        "DE",
+        "IT",
+        "ES"
+      ],
+      "old_TR_sha256": "2a0b85988599fc922c2537d185404a1205bbe8e956d22677c22549a516e20d86",
+      "new_TR_sha256": "f0e5059e32e5b9284862ef17d0d0cf2025562763823a0e6c5a80fb7c14a7c8e6"
+    },
+    {
+      "canonical_key": "health_770",
+      "native_MID1": "0007e400",
+      "source_locales": [
+        "FR",
+        "DE",
+        "IT",
+        "ES"
+      ],
+      "old_TR_sha256": "d8c4b97bf3b7bc2bc3e5410021ea8a0983fceeac22ec06d9f39dfc602e5aed59",
+      "new_TR_sha256": "5d3d4215eb397d11ee81c290d17b1be9f6952126742c366bf8aa4b7ce8a93ee1"
+    },
+    {
+      "canonical_key": "health_1799",
+      "native_MID1": "001f6d08",
+      "source_locales": [
+        "FR",
+        "DE",
+        "IT",
+        "ES"
+      ],
+      "old_TR_sha256": "daa8f1ccb4e0dfc8627695dee17baaab3962213bf5a60d22bd4a9666d4489346",
+      "new_TR_sha256": "d333505b5162374d634176c5faf4037701a75353ca6e34caa64f84e214bbaedd"
+    },
+    {
+      "canonical_key": "health_4355",
+      "native_MID1": "003cdf04",
+      "source_locales": [
+        "FR",
+        "DE",
+        "IT",
+        "ES"
+      ],
+      "old_TR_sha256": "2ad625e906c1fc516deaa597de675aac7076dba69365874c8371e65d4f65d142",
+      "new_TR_sha256": "7e729414bc574f13ac237f26dc766d4cc3716492c6a2351b48913f58ded0a31d"
+    },
+    {
+      "canonical_key": "health_4445",
+      "native_MID1": "003e1e00",
+      "source_locales": [
+        "FR",
+        "DE",
+        "IT",
+        "ES"
+      ],
+      "old_TR_sha256": "c8950755a118d4029a1f20fb6f33f23869fce648b2a018879fd66eaff8f3a6f6",
+      "new_TR_sha256": "24196fe8174c313871519079c0a6930af2af38c9f217105f6e68b5f09e16af74"
+    },
+    {
+      "canonical_key": "health_4478",
+      "native_MID1": "003e5000",
+      "source_locales": [
+        "FR",
+        "DE",
+        "IT",
+        "ES"
+      ],
+      "old_TR_sha256": "d8ee730aac5ac923f40d01cc54fced139e1f681156c951b5726c93b44950bdf6",
+      "new_TR_sha256": "6ad39d1a0c8a51a21a7771b799f99ec81f132d97ce45921ba294fa5b31b38d0c"
+    },
+    {
+      "canonical_key": "health_4573",
+      "native_MID1": "003ea302",
+      "source_locales": [
+        "FR",
+        "DE",
+        "IT",
+        "ES"
+      ],
+      "old_TR_sha256": "f167867320696a89d6b4ca3e18b0d14569d9631486bedb0e2ac0e0fd53df0597",
+      "new_TR_sha256": "631a4e29cb1ab3b776db34c63731e9cd0ccac44ec6cbf2222ef9e28c4d52aafe"
+    },
+    {
+      "canonical_key": "health_4635",
+      "native_MID1": "003ecb1e",
+      "source_locales": [
+        "FR",
+        "DE",
+        "IT",
+        "ES"
+      ],
+      "old_TR_sha256": "ee0b8589bf6a5e0ac83094002cd5da1cc79201938ead48c24f2a6b62d247e6da",
+      "new_TR_sha256": "8a6eb3faee2a66c848126a533ee3a64fd5711324bec3db2b5a3ea1ae0ff2aab9"
+    },
+    {
+      "canonical_key": "health_5113",
+      "native_MID1": "0040db00",
+      "source_locales": [
+        "FR",
+        "DE",
+        "IT",
+        "ES"
+      ],
+      "old_TR_sha256": "d8c4b97bf3b7bc2bc3e5410021ea8a0983fceeac22ec06d9f39dfc602e5aed59",
+      "new_TR_sha256": "5d3d4215eb397d11ee81c290d17b1be9f6952126742c366bf8aa4b7ce8a93ee1"
+    },
+    {
+      "canonical_key": "health_5120",
+      "native_MID1": "00426900",
+      "source_locales": [
+        "FR",
+        "DE",
+        "ES"
+      ],
+      "old_TR_sha256": "c8950755a118d4029a1f20fb6f33f23869fce648b2a018879fd66eaff8f3a6f6",
+      "new_TR_sha256": "24196fe8174c313871519079c0a6930af2af38c9f217105f6e68b5f09e16af74"
+    }
+  ],
+  "payloads": {
+    "RFPP01/files/SP/Message/message.carc": "de2b140113df10082343270efd82edb49b057780b354c3423a3cbb3de555b89e",
+    "RFPP01/files/IT/Message/message.carc": "de2b140113df10082343270efd82edb49b057780b354c3423a3cbb3de555b89e",
+    "RFPP01/files/GE/Message/message.carc": "de2b140113df10082343270efd82edb49b057780b354c3423a3cbb3de555b89e",
+    "RFPP01/files/FR/Message/message.carc": "de2b140113df10082343270efd82edb49b057780b354c3423a3cbb3de555b89e",
+    "RFPP01/files/EN/Message/message.carc": "de2b140113df10082343270efd82edb49b057780b354c3423a3cbb3de555b89e"
+  }
+}

@@ -1,0 +1,689 @@
+{
+  "version": 1,
+  "fonts": [
+    {
+      "font": "KarnivoreBlack",
+      "source_fnt_sha256": "fe98f3ea315880f3780f0c1937ef9334fee3961c57493c8f54f73f751d28b8bb",
+      "source_header_hex": "58475346000140008f03000006000000",
+      "source_records_sha256": "70fa3f321e5a466c3744e1a59d6e97326fbb37f92b1a9ae2a8ba31bd485445bc",
+      "source_pages": [
+        {
+          "page": 0,
+          "file": "FE/Fonts/KarnivoreBlack_00.twi",
+          "sha256": "0573ec4372a58be8c35691779ffcd8e2c16162ec6953a9605c44a6f48db4ba09",
+          "header_hex": "5457490000000200000002000000000a00000004000000fa000000200002ab00",
+          "palette_hex": "0fff1fff2fff3fff4fff5fff6ffffffffc1ffc1ffc1ffc1ffc1ffc1ffc1ffc1f",
+          "base_sha256": "7a672708f680e59f0328b2c7b7b77c2524aedfbdb6613fe5d7be17fa68719727",
+          "mip_tail_sha256": "a61f6a67a0647c95fd544cae7a7421dfcb737ba4a0c811b9d0a3620b7221d48a",
+          "width": 512,
+          "height": 512,
+          "data_offset": 64
+        },
+        {
+          "page": 1,
+          "file": "FE/Fonts/KarnivoreBlack_01.twi",
+          "sha256": "fd037e72e8d46f6f2b40de4d76ea5985d47119baa84581e275c0f3ac868a9dd5",
+          "header_hex": "5457490000000200000002000000000a00000004000000fa000000200002ab00",
+          "palette_hex": "0fff1fff2fff3fff4fff5fff6ffffffffc1ffc1ffc1ffc1ffc1ffc1ffc1ffc1f",
+          "base_sha256": "7dca8e2c4213523839e08c4dae61b6d465998146891f289cbda8f67daccec559",
+          "mip_tail_sha256": "a757fd74626d2b4802763308f8c04ba7ad36c6a413260a3ae40ecba85c45121e",
+          "width": 512,
+          "height": 512,
+          "data_offset": 64
+        },
+        {
+          "page": 2,
+          "file": "FE/Fonts/KarnivoreBlack_02.twi",
+          "sha256": "d4dfbc2ffe719deb0f8a621de95e859a4c23190b2f3f4e47cfeff35735d71301",
+          "header_hex": "5457490000000200000002000000000a00000004000000fa000000200002ab00",
+          "palette_hex": "0fff1fff2fff3fff4fff5fff6ffffffffc1ffc1ffc1ffc1ffc1ffc1ffc1ffc1f",
+          "base_sha256": "8e3011a890e4a51a6f1e9133baf93354d03a4f72488ac7e3000b831ba25ccfb4",
+          "mip_tail_sha256": "d5e04242a40c4ebfdcef28df68b6a197eedeaa30192efa2c9825baa2084600ac",
+          "width": 512,
+          "height": 512,
+          "data_offset": 64
+        },
+        {
+          "page": 3,
+          "file": "FE/Fonts/KarnivoreBlack_03.twi",
+          "sha256": "6ba16cebbb21d5aa37cc32ee929bdf768afea15a8e5e187c481a19f49c695132",
+          "header_hex": "5457490000000200000002000000000a00000004000000fa000000200002ab00",
+          "palette_hex": "0fff1fff2fff3fff4fff5fff6ffffffffc1ffc1ffc1ffc1ffc1ffc1ffc1ffc1f",
+          "base_sha256": "284b60dea5e62904c9164eedd041ffe855a08facc03801ce63dcbe3818c70cf4",
+          "mip_tail_sha256": "7d84b4a90723069dcb0e2247d532ee7c5c274c4b0b8cf527f42669e5a94db981",
+          "width": 512,
+          "height": 512,
+          "data_offset": 64
+        },
+        {
+          "page": 4,
+          "file": "FE/Fonts/KarnivoreBlack_04.twi",
+          "sha256": "b4fe287e3a7d46b24ad52f86db2e47bff6e2578005c32397b8889837f108cb22",
+          "header_hex": "5457490000000200000002000000000a00000004000000fa000000200002ab00",
+          "palette_hex": "0fff1fff2fff3fff4fff5fff6ffffffffc1ffc1ffc1ffc1ffc1ffc1ffc1ffc1f",
+          "base_sha256": "f1ff75bfefe41231dff06241b014ea706c4a43be900405a32b999098ea00f16b",
+          "mip_tail_sha256": "4c3a690b5d8eb8bb0ef7fabc6b3df6866f76e9f558b9e20aab692c64bce29129",
+          "width": 512,
+          "height": 512,
+          "data_offset": 64
+        },
+        {
+          "page": 5,
+          "file": "FE/Fonts/KarnivoreBlack_05.twi",
+          "sha256": "298421271bcb3074740d3ad9c848d80dfe71ed6e48c639ab034188ff982306fd",
+          "header_hex": "5457490000000200000002000000000a00000004000000fa000000200002ab00",
+          "palette_hex": "0fff1fff2fff3fff4fff5fff6ffffffffc1ffc1ffc1ffc1ffc1ffc1ffc1ffc1f",
+          "base_sha256": "32e3b4874fa001c829a2eabbb1cbae8d9c959b796ca6ff8654b62f58e8224973",
+          "mip_tail_sha256": "a84f15dfe2b3e16197a38c5ef0c21b2ca648cc0c7db119f2ca7ee966d6543059",
+          "width": 512,
+          "height": 512,
+          "data_offset": 64
+        }
+      ],
+      "target_page": 5,
+      "format": "C4 indexed RGB5A3 palette; native low-nibble-first GX 8x8 tiles; only base mip modified",
+      "png": "KarnivoreBlack.png",
+      "cells": [
+        {
+          "record": [
+            5,
+            286,
+            2,
+            90,
+            27,
+            41
+          ],
+          "strip_x": 0,
+          "donors": [
+            {
+              "record": [
+                0,
+                71,
+                173,
+                43,
+                27,
+                41
+              ],
+              "roi_sha256": "abd69c991c6a2e7d81624992f01f62423dd71410201ed879afda293e41639806"
+            }
+          ],
+          "source_roi_sha256": "f440737f36c9a57bb9f65a6270d7df06458f71934ab125e236a61bb2adcb01e6",
+          "baseline_roi_sha256": "e85a5914e2d213ec7201e9925a542d1eaf89b07ff63db376965a97954c3637b6"
+        },
+        {
+          "record": [
+            5,
+            287,
+            34,
+            90,
+            22,
+            41
+          ],
+          "strip_x": 27,
+          "donors": [
+            {
+              "record": [
+                0,
+                103,
+                378,
+                85,
+                22,
+                41
+              ],
+              "roi_sha256": "d999424ce43fbf410c977f0bf2b294ba859fb9bf078b3ed7d5f20f0b61dde446"
+            }
+          ],
+          "source_roi_sha256": "8e1b2f3c38d9583ec30e0f44459700b5d81f4b6a2b2eefe88198c9230ec408ec",
+          "baseline_roi_sha256": "c351347ea36f3e47749a6c2424ca348648ec735b21fa3a7d7bd1dcf10f2c05db"
+        },
+        {
+          "record": [
+            5,
+            304,
+            61,
+            90,
+            10,
+            41
+          ],
+          "strip_x": 49,
+          "donors": [
+            {
+              "record": [
+                0,
+                73,
+                230,
+                43,
+                10,
+                41
+              ],
+              "roi_sha256": "c950d81bbecab885996c68050c62178e4fb3dd6e2ac679a11b085348c41f6f18"
+            },
+            {
+              "record": [
+                0,
+                105,
+                425,
+                85,
+                10,
+                41
+              ],
+              "roi_sha256": "26d7a1752707428b476c1b0fdb0a258c6abb7d9cb5336b2511d48ebf064df058"
+            }
+          ],
+          "source_roi_sha256": "69609dc1dbcade8177a4518bd189503ae36f8eb041f1c7e4eff3800c3f98b48a",
+          "baseline_roi_sha256": "41268fcf054eb4fcd7704b44d5cfca39c0a61723a487d214bb1a8480f1b76405"
+        },
+        {
+          "record": [
+            5,
+            305,
+            76,
+            90,
+            10,
+            41
+          ],
+          "strip_x": 59,
+          "donors": [
+            {
+              "record": [
+                0,
+                105,
+                425,
+                85,
+                10,
+                41
+              ],
+              "roi_sha256": "26d7a1752707428b476c1b0fdb0a258c6abb7d9cb5336b2511d48ebf064df058"
+            }
+          ],
+          "source_roi_sha256": "69609dc1dbcade8177a4518bd189503ae36f8eb041f1c7e4eff3800c3f98b48a",
+          "baseline_roi_sha256": "a14e9b7336ba84b50081f0383a5a9d7d3ee8fcddf22a89e3589739584664121d"
+        },
+        {
+          "record": [
+            5,
+            350,
+            91,
+            90,
+            20,
+            41
+          ],
+          "strip_x": 69,
+          "donors": [
+            {
+              "record": [
+                0,
+                83,
+                474,
+                43,
+                20,
+                41
+              ],
+              "roi_sha256": "da502d70d99adbe6230d766442882eb313c511444a27eeab923a2d75328a5467"
+            }
+          ],
+          "source_roi_sha256": "0d14e0beea945b6197f9da01278f8fe5ab9db98f50dda9761b68555e332837a1",
+          "baseline_roi_sha256": "66ee447e28888fe6c1b995cf80658ac414e3ea689a6691a5f64c2b039dab896d"
+        },
+        {
+          "record": [
+            5,
+            351,
+            116,
+            90,
+            16,
+            41
+          ],
+          "strip_x": 89,
+          "donors": [
+            {
+              "record": [
+                0,
+                115,
+                146,
+                127,
+                16,
+                41
+              ],
+              "roi_sha256": "766fd0363bbd05e9281d2c2076654382aa7104561c19af29a5befd66a5f3e899"
+            }
+          ],
+          "source_roi_sha256": "e06e79cdfedfc6d6107b945613e65b2de3a209e40115b9b00ab048d2b91cd7d5",
+          "baseline_roi_sha256": "2f6ea7251b71a636dcc63b10225cb394ffc6e4138aed78043520fdb58bb2dbe7"
+        }
+      ],
+      "baseline_fnt_sha256": "924b26734fd0826702ca885363b96ee740534781ae4e97ab3d177803e0d5273f",
+      "baseline_twi_sha256": {
+        "KarnivoreBlack_05.twi": "aa8400a74872f4bc8b09c706da92cf8329da332aa5f7fc47d27eb9ff5a2cf23e"
+      }
+    },
+    {
+      "font": "ProLamina",
+      "source_fnt_sha256": "1ebe5987fb4fb428e9319f5e8c393cd9b104a982d044ce6e5fef97b634919adc",
+      "source_header_hex": "58475346000140008f03000003000000",
+      "source_records_sha256": "e2c06bdefb5136de7f44d99eb03c21b6d9a1572e4613c518730a29b10a6c8ce9",
+      "source_pages": [
+        {
+          "page": 0,
+          "file": "FE/Fonts/ProLamina_00.twi",
+          "sha256": "ef28b051db9c04a9fa07783df404c7d2602bbcaf2284bfeaca1c8268c4415e12",
+          "header_hex": "5457490000000200000002000000000a00000004000000fa000000200002ab00",
+          "palette_hex": "0fff1fff2fff3fff4fff5fff6ffffffffc1ffc1ffc1ffc1ffc1ffc1ffc1ffc1f",
+          "base_sha256": "f1357ab537147b868d0cd467998a2a174743ca74c35cb68ab549972b4394f798",
+          "mip_tail_sha256": "055306ee8a95fba65aa376201bf67e96559fb0ea8f24e5a65b08d3b88f6f1a9d",
+          "width": 512,
+          "height": 512,
+          "data_offset": 64
+        },
+        {
+          "page": 1,
+          "file": "FE/Fonts/ProLamina_01.twi",
+          "sha256": "405a2237bb67740ec071c00866dd177eec24c269a5010148ccd64894cd6e64f5",
+          "header_hex": "5457490000000200000002000000000a00000004000000fa000000200002ab00",
+          "palette_hex": "0fff1fff2fff3fff4fff5fff6ffffffffc1ffc1ffc1ffc1ffc1ffc1ffc1ffc1f",
+          "base_sha256": "b82f7efdf6615a8fb07d9b8f8a0c5ef599840443206cd160f12783cfa7dd3c81",
+          "mip_tail_sha256": "a05adc961cc2af452cd03b7103cef835b9dfd9307ab46db37d5e6db5acc0cb83",
+          "width": 512,
+          "height": 512,
+          "data_offset": 64
+        },
+        {
+          "page": 2,
+          "file": "FE/Fonts/ProLamina_02.twi",
+          "sha256": "bbbf15981ef2c118a4cb45caa4ed5866f49c96bc8d71b4304458f445b647b5d9",
+          "header_hex": "5457490000000200000002000000000a00000004000000fa000000200002ab00",
+          "palette_hex": "0fff1fff2fff3fff4fff5fff6ffffffffc1ffc1ffc1ffc1ffc1ffc1ffc1ffc1f",
+          "base_sha256": "7b6f63d17c2b94a88b4334f8c3ace73b95deb43b15c574a84bbdf4739151e42f",
+          "mip_tail_sha256": "107dff642d0409134d341ddea4afd382ff8be1a8e15e4884c032b03428b94784",
+          "width": 512,
+          "height": 512,
+          "data_offset": 64
+        }
+      ],
+      "target_page": 2,
+      "format": "C4 indexed RGB5A3 palette; native low-nibble-first GX 8x8 tiles; only base mip modified",
+      "png": "ProLamina.png",
+      "cells": [
+        {
+          "record": [
+            2,
+            286,
+            2,
+            151,
+            18,
+            28
+          ],
+          "strip_x": 0,
+          "donors": [
+            {
+              "record": [
+                0,
+                71,
+                468,
+                1,
+                18,
+                28
+              ],
+              "roi_sha256": "1ced5b8dc07174e82bd7eeff850756de0dc238ac73006ed84fdb9e4564c2a1bb"
+            }
+          ],
+          "source_roi_sha256": "696bda342649ec9268da57b6a279df6f24b0e857d5e6d0605fd25af95adc3cee",
+          "baseline_roi_sha256": "8a49a2446e9f611262f0e2f35c9b7f7bb01485ea3f83d9f1ab06dd5d770acf14"
+        },
+        {
+          "record": [
+            2,
+            287,
+            25,
+            151,
+            14,
+            28
+          ],
+          "strip_x": 18,
+          "donors": [
+            {
+              "record": [
+                0,
+                103,
+                442,
+                30,
+                14,
+                28
+              ],
+              "roi_sha256": "b4aad05de51e52fb531fd4e47f299ff66d0a3b2ab6231ec67db682bb29df17cd"
+            }
+          ],
+          "source_roi_sha256": "3eefc4790b52024832ea4c03c6e7a781f3ef9416866a959b2777fce101ad9d61",
+          "baseline_roi_sha256": "a92cd4d90bbbf9650b3ac47d048dedbca439ca2e1f7675bbdca951cffed531e7"
+        },
+        {
+          "record": [
+            2,
+            304,
+            44,
+            151,
+            7,
+            28
+          ],
+          "strip_x": 32,
+          "donors": [
+            {
+              "record": [
+                0,
+                73,
+                1,
+                30,
+                7,
+                28
+              ],
+              "roi_sha256": "eb04609452ed4e08854c724f0bbd439ac88a5921c7443defbcf8843349a16e88"
+            },
+            {
+              "record": [
+                0,
+                105,
+                474,
+                30,
+                6,
+                28
+              ],
+              "roi_sha256": "e19ede7be1a6a8853aa16c51539bd6d2cec02c8cbadf7a9d76757bb7d915c6c6"
+            }
+          ],
+          "source_roi_sha256": "d904e1f1e028ba9058a128a6fd724f0f9892ae8fe49c8f7dc2613183f7f8bbca",
+          "baseline_roi_sha256": "1e981ffe75b7414db407e4313b5c875393b0a0a0c2fb7fa22410ae97f4d2aee3"
+        },
+        {
+          "record": [
+            2,
+            305,
+            56,
+            151,
+            6,
+            28
+          ],
+          "strip_x": 39,
+          "donors": [
+            {
+              "record": [
+                0,
+                105,
+                474,
+                30,
+                6,
+                28
+              ],
+              "roi_sha256": "e19ede7be1a6a8853aa16c51539bd6d2cec02c8cbadf7a9d76757bb7d915c6c6"
+            }
+          ],
+          "source_roi_sha256": "e3c2af35d1dfc500e16f826a071cc311bf55003a3de77de7ea3376c6b6fa2857",
+          "baseline_roi_sha256": "3cc7725c421f9cc4fb835998ad8ecbd59e8626a67852f416374fab7e87c21846"
+        },
+        {
+          "record": [
+            2,
+            350,
+            67,
+            151,
+            13,
+            28
+          ],
+          "strip_x": 45,
+          "donors": [
+            {
+              "record": [
+                0,
+                83,
+                170,
+                30,
+                13,
+                28
+              ],
+              "roi_sha256": "828ec393457d16a233a271c76033ddf7b5cd29ca70886fb4d7ea39ba2ec9b25f"
+            }
+          ],
+          "source_roi_sha256": "47f0149b43961165c5fa224dbd2d1e956cf0a26b86d15ee3e12652c2a6e013ca",
+          "baseline_roi_sha256": "c39f2f22e55b2738347b7360c7dc35062d47a5bb3ffcc26c10b1483e00de06c6"
+        },
+        {
+          "record": [
+            2,
+            351,
+            85,
+            151,
+            11,
+            28
+          ],
+          "strip_x": 58,
+          "donors": [
+            {
+              "record": [
+                0,
+                115,
+                107,
+                59,
+                11,
+                28
+              ],
+              "roi_sha256": "e06a667a978392a3348f305978b6b58138b9d2b1772d2b74b800ec3043031ce2"
+            }
+          ],
+          "source_roi_sha256": "9575b2125169377b2ade7b401ea36c81228331d971f49664d9648d4f255d4868",
+          "baseline_roi_sha256": "1c33e552d6e423120fc1844995ace6fa40bd91aa1a1115faa14e3ed2ca95b432"
+        }
+      ],
+      "baseline_fnt_sha256": "b7249fb9ccd51b4575300d98b95a56d58156cf987d9d3e2dcc98af3f2e5b9480",
+      "baseline_twi_sha256": {
+        "ProLamina_02.twi": "ffa535c56fb00ab746d5070f2a9976f12a6de50625d8627be38f3e6023d051e1"
+      }
+    },
+    {
+      "font": "YanoneKaffeesatz-Small",
+      "source_fnt_sha256": "dcaefd694bbca4552ac26f86be4feeafb0ee012c38c601c1e65a430231021e4b",
+      "source_header_hex": "58475346000140008f03000002000000",
+      "source_records_sha256": "bc5f0f67896be568733341485e39d0553d8ba21c3ca5459cc5f612940322785b",
+      "source_pages": [
+        {
+          "page": 0,
+          "file": "FE/Fonts/YanoneKaffeesatz-Small_00.twi",
+          "sha256": "fe78a6b642ff01c909d9173ac44fa0a80ffa391b64991feee0e7db31d98d73b2",
+          "header_hex": "5457490000000200000002000000000a00000004000000fa000000200002ab00",
+          "palette_hex": "0fff1fff2fff3fff4fff5fff6ffffffffc1ffc1ffc1ffc1ffc1ffc1ffc1ffc1f",
+          "base_sha256": "0ba003592996327cd886eece36348d70073d410142e7d02f3cda436fcd4d11b2",
+          "mip_tail_sha256": "f210e3674fb90ffc4a16c6735d725263db125995f1d2758012e918f011344460",
+          "width": 512,
+          "height": 512,
+          "data_offset": 64
+        },
+        {
+          "page": 1,
+          "file": "FE/Fonts/YanoneKaffeesatz-Small_01.twi",
+          "sha256": "cc1a267edef875f0a448fdc97a325b9299007dd78b20d253d41aac7bef79035b",
+          "header_hex": "5457490000000200000002000000000a00000004000000fa000000200002ab00",
+          "palette_hex": "0fff1fff2fff3fff4fff5fff6ffffffffc1ffc1ffc1ffc1ffc1ffc1ffc1ffc1f",
+          "base_sha256": "ddba0adec967d0aeadd71f48e5de2fe29fef49644ce1fa611932b729c1250167",
+          "mip_tail_sha256": "f2809ea1e0a0ffa971f8485d00941df2165b52743cf3e3005f143ce5a17d14b0",
+          "width": 512,
+          "height": 512,
+          "data_offset": 64
+        }
+      ],
+      "target_page": 1,
+      "format": "C4 indexed RGB5A3 palette; native low-nibble-first GX 8x8 tiles; only base mip modified",
+      "png": "YanoneKaffeesatz-Small.png",
+      "cells": [
+        {
+          "record": [
+            1,
+            286,
+            2,
+            163,
+            9,
+            22
+          ],
+          "strip_x": 0,
+          "donors": [
+            {
+              "record": [
+                0,
+                71,
+                295,
+                1,
+                9,
+                22
+              ],
+              "roi_sha256": "465f3543dfeaa07c8fa8d27b168e006fac5973d93a4dda0b0ea597ebf160c444"
+            }
+          ],
+          "source_roi_sha256": "a6eab4025a7c9c0877549f6e5d790f66af88ee7f2320e814954e638d8051f812",
+          "baseline_roi_sha256": "27fccb72c0259ee3afbcfb6dc8175caaa6d5173536841863134943dc845759e1"
+        },
+        {
+          "record": [
+            1,
+            287,
+            16,
+            163,
+            8,
+            22
+          ],
+          "strip_x": 9,
+          "donors": [
+            {
+              "record": [
+                0,
+                103,
+                71,
+                24,
+                8,
+                22
+              ],
+              "roi_sha256": "2b60ef34f38982cb80553393bc65fa708b28664a6b84fa1eb2bee90b65a1e043"
+            }
+          ],
+          "source_roi_sha256": "86d2cf5b090f43ee54d8f7c1dcf746a853951191457ff6dac96269a9d24860b9",
+          "baseline_roi_sha256": "5b01d89da3dd658696d8b0104903c3bad56ec3d65a23992bcf9f2a950b47cf6e"
+        },
+        {
+          "record": [
+            1,
+            304,
+            29,
+            163,
+            4,
+            22
+          ],
+          "strip_x": 17,
+          "donors": [
+            {
+              "record": [
+                0,
+                73,
+                317,
+                1,
+                4,
+                22
+              ],
+              "roi_sha256": "4f372fa16f0ff714a25e5b448599642bfcae1da4c11fb40d9fdc8dbdd73e08c6"
+            },
+            {
+              "record": [
+                0,
+                105,
+                90,
+                24,
+                4,
+                22
+              ],
+              "roi_sha256": "8a055c8578c1e4055ea746798c4e13ae720c44697451587c1ae10dc8c68f1fe9"
+            }
+          ],
+          "source_roi_sha256": "10eef285deef7a4b7c82b22aa53589b7833df29de3814649c772bbd5c832f365",
+          "baseline_roi_sha256": "bd5e8b23b9585a8b5661bc885e955cd58cad39bd30971131a39b5e8745e63973"
+        },
+        {
+          "record": [
+            1,
+            305,
+            38,
+            163,
+            4,
+            22
+          ],
+          "strip_x": 21,
+          "donors": [
+            {
+              "record": [
+                0,
+                105,
+                90,
+                24,
+                4,
+                22
+              ],
+              "roi_sha256": "8a055c8578c1e4055ea746798c4e13ae720c44697451587c1ae10dc8c68f1fe9"
+            }
+          ],
+          "source_roi_sha256": "10eef285deef7a4b7c82b22aa53589b7833df29de3814649c772bbd5c832f365",
+          "baseline_roi_sha256": "5cfc37e5aee63b7fbce5f95f38abf893c070308e015b0a24402fd764f5b99ac3"
+        },
+        {
+          "record": [
+            1,
+            350,
+            47,
+            163,
+            7,
+            22
+          ],
+          "strip_x": 25,
+          "donors": [
+            {
+              "record": [
+                0,
+                83,
+                414,
+                1,
+                7,
+                22
+              ],
+              "roi_sha256": "abe88c056fadde3fc385814351c61bb2c41d69f0aab30cd5a573d3a802e9b90e"
+            }
+          ],
+          "source_roi_sha256": "f911d00c6d988eeb76aa722c8c01f0c9b77d90f0bd23da5dc056f4dab1860896",
+          "baseline_roi_sha256": "12677205bec56ebe57c1a0777912b1b3c03447b17676661157db11beeea007f3"
+        },
+        {
+          "record": [
+            1,
+            351,
+            59,
+            163,
+            5,
+            22
+          ],
+          "strip_x": 32,
+          "donors": [
+            {
+              "record": [
+                0,
+                115,
+                175,
+                24,
+                5,
+                22
+              ],
+              "roi_sha256": "6d60d21a8b5a96f616a3ec20fc7b15e05098f719c5283af63d3aee750a0537bb"
+            }
+          ],
+          "source_roi_sha256": "f23391587f1c9fc48eabd1e95f4caf16f585ef09941b7bc24f023d228e81ccd5",
+          "baseline_roi_sha256": "fb2c02e281967fd189fc2eddca805515c783f51f45f15d44a6e3ed7097f5c1af"
+        }
+      ],
+      "baseline_fnt_sha256": "3a0ea03ea98cc55ca6fb0054612e3a77fbf2900d0aecdbc43a448325345a949e",
+      "baseline_twi_sha256": {
+        "YanoneKaffeesatz-Small_01.twi": "d85e73aa1b223f1c21c61813c9dd192a94cd5f21bfb6ac6c9ee9b0c0522a53bf"
+      }
+    }
+  ]
+}

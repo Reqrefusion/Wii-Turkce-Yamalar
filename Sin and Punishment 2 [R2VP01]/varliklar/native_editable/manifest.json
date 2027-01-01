@@ -1,0 +1,554 @@
+{
+  "ui": {
+    "m_font02eu_39_mip0": {
+      "file": "ui_m_font02eu_39_mip0.png",
+      "row": {
+        "member": "M_FONT02EU",
+        "archive": "comdat2een.arc",
+        "sprite": "M_FONT02EU",
+        "frame": "39",
+        "source_sha256": "2b2f01b239cb80a98c0306df84f4d83324d731788a5ec40e1c5db9c4f91773ff",
+        "sprx_sha256": "fd402d3a265cd99fc823a731f63384c51968dc5cdec606185cb68ce10fa45e9d",
+        "box": "224 64 288 96",
+        "roi": "231 68 282 92",
+        "mip_roi": "116 34 140 46",
+        "EN": "OK",
+        "TR": "ONAY",
+        "size": "15"
+      },
+      "mip": 0,
+      "texture": [
+        512,
+        128,
+        3
+      ],
+      "roi": [
+        231,
+        68,
+        282,
+        92
+      ],
+      "png_sha256": "fd26bbf6f62aadabd289fc52e53cc532c80da460b6912788e9c8f8c0a9f03ca1"
+    },
+    "m_font02eu_39_mip1": {
+      "file": "ui_m_font02eu_39_mip1.png",
+      "row": {
+        "member": "M_FONT02EU",
+        "archive": "comdat2een.arc",
+        "sprite": "M_FONT02EU",
+        "frame": "39",
+        "source_sha256": "2b2f01b239cb80a98c0306df84f4d83324d731788a5ec40e1c5db9c4f91773ff",
+        "sprx_sha256": "fd402d3a265cd99fc823a731f63384c51968dc5cdec606185cb68ce10fa45e9d",
+        "box": "224 64 288 96",
+        "roi": "231 68 282 92",
+        "mip_roi": "116 34 140 46",
+        "EN": "OK",
+        "TR": "ONAY",
+        "size": "15"
+      },
+      "mip": 1,
+      "texture": [
+        256,
+        64,
+        3
+      ],
+      "roi": [
+        116,
+        34,
+        140,
+        46
+      ],
+      "png_sha256": "dbee9d44cf34366a76f315acc835749867265a5c6a0599125c19a8aff871ff41"
+    },
+    "m_font02eu_40_mip0": {
+      "file": "ui_m_font02eu_40_mip0.png",
+      "row": {
+        "member": "M_FONT02EU",
+        "archive": "comdat2een.arc",
+        "sprite": "M_FONT02EU",
+        "frame": "40",
+        "source_sha256": "2b2f01b239cb80a98c0306df84f4d83324d731788a5ec40e1c5db9c4f91773ff",
+        "sprx_sha256": "fd402d3a265cd99fc823a731f63384c51968dc5cdec606185cb68ce10fa45e9d",
+        "box": "288 64 384 96",
+        "roi": "291 68 381 92",
+        "mip_roi": "146 34 190 46",
+        "EN": "CANCEL",
+        "TR": "İPTAL",
+        "size": "15"
+      },
+      "mip": 0,
+      "texture": [
+        512,
+        128,
+        3
+      ],
+      "roi": [
+        291,
+        68,
+        381,
+        92
+      ],
+      "png_sha256": "bc4af89f6f05706964c7a9f50f22ba9e9c501f7051670c9e44c00ee7044f7f3e"
+    },
+    "m_font02eu_40_mip1": {
+      "file": "ui_m_font02eu_40_mip1.png",
+      "row": {
+        "member": "M_FONT02EU",
+        "archive": "comdat2een.arc",
+        "sprite": "M_FONT02EU",
+        "frame": "40",
+        "source_sha256": "2b2f01b239cb80a98c0306df84f4d83324d731788a5ec40e1c5db9c4f91773ff",
+        "sprx_sha256": "fd402d3a265cd99fc823a731f63384c51968dc5cdec606185cb68ce10fa45e9d",
+        "box": "288 64 384 96",
+        "roi": "291 68 381 92",
+        "mip_roi": "146 34 190 46",
+        "EN": "CANCEL",
+        "TR": "İPTAL",
+        "size": "15"
+      },
+      "mip": 1,
+      "texture": [
+        256,
+        64,
+        3
+      ],
+      "roi": [
+        146,
+        34,
+        190,
+        46
+      ],
+      "png_sha256": "c13dcf81eda76651adf9ad72da99d6c58d957e19e55454b7eda0e8f2e6593928"
+    },
+    "menu02een_2_mip0": {
+      "file": "ui_menu02een_2_mip0.png",
+      "row": {
+        "member": "MENU02EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "MENU02EEN",
+        "frame": "2",
+        "source_sha256": "d2ea7153f1dab42a54b086b7707140b5752383acfe06afd70278d5fec9d99fb5",
+        "sprx_sha256": "dceaa5da76d32485e0dd6e756ed5d70c9b270c4c9994a6a2a9686a04ef926c62",
+        "box": "147 34 174 46",
+        "roi": "147 34 174 46",
+        "mip_roi": "",
+        "EN": "TIME",
+        "TR": "SÜRE",
+        "size": "8"
+      },
+      "mip": 0,
+      "texture": [
+        256,
+        128,
+        6
+      ],
+      "roi": [
+        147,
+        34,
+        174,
+        46
+      ],
+      "png_sha256": "b570217fa6caaaab820a5bf3c061878985dc0beab4d1ed624c5f032ec46c5b49"
+    },
+    "menu02een_5_mip0": {
+      "file": "ui_menu02een_5_mip0.png",
+      "row": {
+        "member": "MENU02EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "MENU02EEN",
+        "frame": "5",
+        "source_sha256": "d2ea7153f1dab42a54b086b7707140b5752383acfe06afd70278d5fec9d99fb5",
+        "sprx_sha256": "dceaa5da76d32485e0dd6e756ed5d70c9b270c4c9994a6a2a9686a04ef926c62",
+        "box": "2 97 71 118",
+        "roi": "2 97 71 118",
+        "mip_roi": "",
+        "EN": "SCORE",
+        "TR": "PUAN",
+        "size": "16"
+      },
+      "mip": 0,
+      "texture": [
+        256,
+        128,
+        6
+      ],
+      "roi": [
+        2,
+        97,
+        71,
+        118
+      ],
+      "png_sha256": "de423b26ace3d482482d448775ac31976de04f5787f8e1ecd8203d7d2f771baf"
+    },
+    "menu02een_1_mip0": {
+      "file": "ui_menu02een_1_mip0.png",
+      "row": {
+        "member": "MENU02EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "MENU02EEN",
+        "frame": "1",
+        "source_sha256": "d2ea7153f1dab42a54b086b7707140b5752383acfe06afd70278d5fec9d99fb5",
+        "sprx_sha256": "dceaa5da76d32485e0dd6e756ed5d70c9b270c4c9994a6a2a9686a04ef926c62",
+        "box": "0 32 136 64",
+        "roi": "0 32 136 64",
+        "mip_roi": "",
+        "EN": "COMMANDER",
+        "TR": "KOMUTAN",
+        "size": "20"
+      },
+      "mip": 0,
+      "texture": [
+        256,
+        128,
+        6
+      ],
+      "roi": [
+        0,
+        32,
+        136,
+        64
+      ],
+      "png_sha256": "e5b07e0a86a436d55c54d5ff216b882f2e19130f70695d9ddd04659ea8fe29c6"
+    },
+    "menu02een_3_mip0": {
+      "file": "ui_menu02een_3_mip0.png",
+      "row": {
+        "member": "MENU02EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "MENU02EEN",
+        "frame": "3",
+        "source_sha256": "d2ea7153f1dab42a54b086b7707140b5752383acfe06afd70278d5fec9d99fb5",
+        "sprx_sha256": "dceaa5da76d32485e0dd6e756ed5d70c9b270c4c9994a6a2a9686a04ef926c62",
+        "box": "0 64 136 96",
+        "roi": "0 64 136 96",
+        "mip_roi": "",
+        "EN": "COMMANDER",
+        "TR": "KOMUTAN",
+        "size": "20"
+      },
+      "mip": 0,
+      "texture": [
+        256,
+        128,
+        6
+      ],
+      "roi": [
+        0,
+        64,
+        136,
+        96
+      ],
+      "png_sha256": "80233e9dec2dedd3bf0dabf15a4ef0d4ae2c714e316b7962f7658151de5573fe"
+    },
+    "menu02een_13_mip0": {
+      "file": "ui_menu02een_13_mip0.png",
+      "row": {
+        "member": "MENU02EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "MENU02EEN",
+        "frame": "13",
+        "source_sha256": "d2ea7153f1dab42a54b086b7707140b5752383acfe06afd70278d5fec9d99fb5",
+        "sprx_sha256": "dceaa5da76d32485e0dd6e756ed5d70c9b270c4c9994a6a2a9686a04ef926c62",
+        "box": "118 0 180 16",
+        "roi": "118 0 180 16",
+        "mip_roi": "",
+        "EN": "HURRY UP!",
+        "TR": "ACELE ET!",
+        "size": "10"
+      },
+      "mip": 0,
+      "texture": [
+        256,
+        128,
+        6
+      ],
+      "roi": [
+        118,
+        0,
+        180,
+        16
+      ],
+      "png_sha256": "63f257e2ba4473abef357d823e9ce332650690191aec0e08f05f7b91352512b7"
+    },
+    "menu02een_14_mip0": {
+      "file": "ui_menu02een_14_mip0.png",
+      "row": {
+        "member": "MENU02EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "MENU02EEN",
+        "frame": "14",
+        "source_sha256": "d2ea7153f1dab42a54b086b7707140b5752383acfe06afd70278d5fec9d99fb5",
+        "sprx_sha256": "dceaa5da76d32485e0dd6e756ed5d70c9b270c4c9994a6a2a9686a04ef926c62",
+        "box": "118 16 178 32",
+        "roi": "118 16 178 32",
+        "mip_roi": "",
+        "EN": "LIFE RESTORED!",
+        "TR": "CAN YENİLENDİ!",
+        "size": "10"
+      },
+      "mip": 0,
+      "texture": [
+        256,
+        128,
+        6
+      ],
+      "roi": [
+        118,
+        16,
+        178,
+        32
+      ],
+      "png_sha256": "37fa21b33f55d8dfebcb8945d1b782a26ed3cdb29d32aea0bfb3a12084f16402"
+    },
+    "msicon04een_6_mip0": {
+      "file": "ui_msicon04een_6_mip0.png",
+      "row": {
+        "member": "MSICON04EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "MSICON04EEN",
+        "frame": "6",
+        "source_sha256": "21429bafc7b044ccd873654497759ca6ba346b3ed81c93733004817c97672000",
+        "sprx_sha256": "162c2c958d0b3cefcab6a54f48220df5b5292a875dc98044eda82f1f36de6811",
+        "box": "0 384 176 400",
+        "roi": "4 386 172 398",
+        "mip_roi": "",
+        "EN": "OPTIONS",
+        "TR": "SEÇENEKLER",
+        "size": "145"
+      },
+      "mip": 0,
+      "texture": [
+        256,
+        512,
+        6
+      ],
+      "roi": [
+        4,
+        386,
+        172,
+        398
+      ],
+      "png_sha256": "9d6a6033c32d168314b0975dd97c3dfe9dac0c04f9a4169947b455ecf67e07d0"
+    },
+    "msicon04een_7_mip0": {
+      "file": "ui_msicon04een_7_mip0.png",
+      "row": {
+        "member": "MSICON04EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "MSICON04EEN",
+        "frame": "7",
+        "source_sha256": "21429bafc7b044ccd873654497759ca6ba346b3ed81c93733004817c97672000",
+        "sprx_sha256": "162c2c958d0b3cefcab6a54f48220df5b5292a875dc98044eda82f1f36de6811",
+        "box": "0 400 256 416",
+        "roi": "4 402 248 415",
+        "mip_roi": "",
+        "EN": "CONTROLLER SETTINGS -",
+        "TR": "KUMANDA AYARLARI -",
+        "size": "228"
+      },
+      "mip": 0,
+      "texture": [
+        256,
+        512,
+        6
+      ],
+      "roi": [
+        4,
+        402,
+        248,
+        415
+      ],
+      "png_sha256": "e2da34c40e6b5992030b9a63dba157988d96619ff8a6274f003b46f22ceaada0"
+    },
+    "msicon04een_8_mip0": {
+      "file": "ui_msicon04een_8_mip0.png",
+      "row": {
+        "member": "MSICON04EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "MSICON04EEN",
+        "frame": "8",
+        "source_sha256": "21429bafc7b044ccd873654497759ca6ba346b3ed81c93733004817c97672000",
+        "sprx_sha256": "162c2c958d0b3cefcab6a54f48220df5b5292a875dc98044eda82f1f36de6811",
+        "box": "120 448 232 464",
+        "roi": "124 452 228 461",
+        "mip_roi": "",
+        "EN": "PLAYER 1",
+        "TR": "OYUNCU 1",
+        "size": "98"
+      },
+      "mip": 0,
+      "texture": [
+        256,
+        512,
+        6
+      ],
+      "roi": [
+        124,
+        452,
+        228,
+        461
+      ],
+      "png_sha256": "87fe7b89ff83481b8402c2ff921a30e65927c73ef17c05a72f880806d3864f17"
+    },
+    "msicon04een_11_mip0": {
+      "file": "ui_msicon04een_11_mip0.png",
+      "row": {
+        "member": "MSICON04EEN",
+        "archive": "comdat2een.arc",
+        "sprite": "MSICON04EEN",
+        "frame": "11",
+        "source_sha256": "21429bafc7b044ccd873654497759ca6ba346b3ed81c93733004817c97672000",
+        "sprx_sha256": "162c2c958d0b3cefcab6a54f48220df5b5292a875dc98044eda82f1f36de6811",
+        "box": "0 448 112 464",
+        "roi": "4 452 108 461",
+        "mip_roi": "",
+        "EN": "PLAYER 2",
+        "TR": "OYUNCU 2",
+        "size": "98"
+      },
+      "mip": 0,
+      "texture": [
+        256,
+        512,
+        6
+      ],
+      "roi": [
+        4,
+        452,
+        108,
+        461
+      ],
+      "png_sha256": "d2636730d50d4e17bb5d0210d102da69503fffe765739ed302509ab2e6c5af9c"
+    },
+    "m_icon03een_23_mip0": {
+      "file": "ui_m_icon03een_23_mip0.png",
+      "row": {
+        "member": "M_ICON03EEN",
+        "archive": "titdat2een.arc",
+        "sprite": "M_ICON03EEN",
+        "frame": "23",
+        "source_sha256": "11466db596871b03edc5303b5f79c4eea5e671338f0c6a8ea923f0e2227d9817",
+        "sprx_sha256": "40645065aec757deac3116794ca88eb8205918d4e60704e9ed34b621471f3cbc",
+        "box": "256 80 443 96",
+        "roi": "260 82 438 95",
+        "mip_roi": "",
+        "EN": "GAME",
+        "TR": "OYUN",
+        "size": "54"
+      },
+      "mip": 0,
+      "texture": [
+        512,
+        512,
+        6
+      ],
+      "roi": [
+        260,
+        82,
+        438,
+        95
+      ],
+      "png_sha256": "fb9cce2348b69f267d3fcb45b3f463229618418fd905f2c7fbf7553951592909"
+    }
+  },
+  "font": {
+    "source_sha256": "791d49e8b4baf6666ef3f16ef39fd436b576c8ab328c07a16864b405707deadf",
+    "cell": [
+      30,
+      29
+    ],
+    "native_format": "IA4 32x32, 30x29 inset",
+    "glyphs": [
+      {
+        "file": "font_165_g_breve.png",
+        "gid": 165,
+        "glyph": "g_breve",
+        "metrics": [
+          1,
+          18,
+          19
+        ],
+        "png_sha256": "97e959e879f7bf9059ddd69c8ef7cbe5aa93f4e8fd72531ab8bf67b27818bfc0"
+      },
+      {
+        "file": "font_166_G_breve.png",
+        "gid": 166,
+        "glyph": "G_breve",
+        "metrics": [
+          1,
+          20,
+          21
+        ],
+        "png_sha256": "34ca1c4291cc332ed50be33dc4252c88181072d19c2f911aad33668418d86bc6"
+      },
+      {
+        "file": "font_167_i_dotless.png",
+        "gid": 167,
+        "glyph": "i_dotless",
+        "metrics": [
+          1,
+          7,
+          8
+        ],
+        "png_sha256": "ff090ae91738ae658d8d555131ecebf46f986ea0ead7a105b77aa5726c422e58"
+      },
+      {
+        "file": "font_168_I_dotted.png",
+        "gid": 168,
+        "glyph": "I_dotted",
+        "metrics": [
+          1,
+          8,
+          9
+        ],
+        "png_sha256": "01478019988bc38bba6f88f78d1be98d2f9741943fa46469092dbce0ba6fec6f"
+      },
+      {
+        "file": "font_169_s_cedilla.png",
+        "gid": 169,
+        "glyph": "s_cedilla",
+        "metrics": [
+          1,
+          18,
+          19
+        ],
+        "png_sha256": "8210eb83391cbebf59c8479e176734c47b5041d7392b7e43081ea90157dd424d"
+      },
+      {
+        "file": "font_170_S_cedilla.png",
+        "gid": 170,
+        "glyph": "S_cedilla",
+        "metrics": [
+          1,
+          19,
+          20
+        ],
+        "png_sha256": "6eb1361a651291d4dd9e455ddf16516ff3ac72ef9c7176f9b430e88bb94fa124"
+      },
+      {
+        "file": "font_73_i_ascii.png",
+        "gid": 73,
+        "glyph": "i_ascii",
+        "metrics": [
+          1,
+          7,
+          8
+        ],
+        "png_sha256": "05b2a851182932d4f90132ce80f0d3ee202d47c87e6ee3c388f8b014c7a608bd"
+      }
+    ],
+    "rfnt_repair": {
+      "initial_output_sha256": "045a90d0f1dc63fe307510eeacc1f0fb2501f6c6d2b2cb1533a4f63ecf326671",
+      "corrected_output_sha256": "39e2be5f8aa5948b72317e0995cfb36305ab769c4f58a3102ca1cbd3959ffe68",
+      "declared_blocks": 7,
+      "terminal_next": 0,
+      "diff_offsets": [
+        15,
+        175997,
+        175998,
+        175999
+      ]
+    }
+  },
+  "note": "SHA values document accepted initial PNGs; edits intentional, source SHA still checked."
+}

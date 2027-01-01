@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RBBP" developer="99" />
+  <options>
+    <section name="Bomberman Land Wii">
+      <option name="Türkçe metin yaması (kısmi)" id="tr" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.index" offset="0x0" length="0x3000" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g16" offset="0xa8a1800" length="0x16f800" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g4" offset="0x9f28000" length="0x344800" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g5_append" offset="0xab7e000" length="0x1c3800" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g15" offset="0xa77f800" length="0x122000" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g183_append" offset="0xad41800" length="0x64000" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g637" offset="0x1688800" length="0x509000" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g639_append" offset="0xada5800" length="0x7c9000" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g640" offset="0x235b000" length="0xfa000" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g641" offset="0x2455000" length="0x123800" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g642" offset="0x2578800" length="0x21b800" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g643" offset="0x2794000" length="0x49c000" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g647" offset="0x3068000" length="0x433000" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g651" offset="0x3bca800" length="0x32f000" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g655" offset="0x4422800" length="0x3fa800" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g659" offset="0x4ba2800" length="0x46f000" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g663_append" offset="0xb56e800" length="0x3c1800" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g667" offset="0x5ffd000" length="0x253800" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g668" offset="0x6250800" length="0x493800" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g669_append" offset="0xb930000" length="0xf97800" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g670_append" offset="0xc8c7800" length="0x4e6800" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g671_append" offset="0xcdae000" length="0x65800" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g672_append" offset="0xce13800" length="0x25000" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g673_append" offset="0xce38800" length="0x25000" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g674_append" offset="0xce5d800" length="0x25000" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g675_append" offset="0xce82800" length="0x25000" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g676_append" offset="0xcea7800" length="0x25000" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g677_append" offset="0xcecc800" length="0x25000" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g678" offset="0x7c81800" length="0x27c000" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g680" offset="0x7fd0000" length="0x180800" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g681_append" offset="0xcef1800" length="0x411000" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g682" offset="0x855c000" length="0x29d000" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g684_append" offset="0xd302800" length="0xe0800" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g685" offset="0x89f7800" length="0x4ce000" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g687" offset="0x91fc000" length="0x5b000" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g688" offset="0x9257000" length="0x432800" resize="false" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g689_append" offset="0xd3e3000" length="0xe6800" resize="true" />
+    <file disc="/cddata.dig" external="RBBP99/files/cddata.dig.g690" offset="0x9767000" length="0x7b6000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.index" offset="0x0" length="0x800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g0" offset="0x800" length="0x83c000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g43" offset="0x5a47000" length="0x133000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g44_append" offset="0x5b7a000" length="0xd2800" resize="true" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g45" offset="0x900800" length="0x116000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g46" offset="0xa16800" length="0x10f800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g47" offset="0xb26000" length="0xec000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g48" offset="0xc12000" length="0xdc800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g50" offset="0xd99000" length="0x279800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g52" offset="0x10c3000" length="0xd5800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g53" offset="0x1198800" length="0x1ac000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g54" offset="0x1344800" length="0x129000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g55" offset="0x146d800" length="0x102000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g56" offset="0x156f800" length="0x1a2000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g57" offset="0x1711800" length="0x137000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g58" offset="0x1848800" length="0xe8000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g59" offset="0x1930800" length="0x256000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g60" offset="0x1b86800" length="0x102000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g61" offset="0x1c88800" length="0x2c2000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g62" offset="0x1f4a800" length="0xd7800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g63" offset="0x2022000" length="0x104800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g64" offset="0x2126800" length="0x234800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g65" offset="0x235b000" length="0x119000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g66" offset="0x2474000" length="0xda800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g67" offset="0x254e800" length="0x17c800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g69" offset="0x2703800" length="0xa0000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g70" offset="0x27a3800" length="0x22c800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g71" offset="0x29d0000" length="0x1e8800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g72" offset="0x2bb8800" length="0x39e000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g73" offset="0x2f56800" length="0x164000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g74" offset="0x30ba800" length="0x24f800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g75" offset="0x330a000" length="0x21e000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g76" offset="0x3528000" length="0x197000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g77" offset="0x36bf000" length="0x2bf000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g78" offset="0x397e000" length="0x20e800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g79" offset="0x3b8c800" length="0x307000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g80" offset="0x3e93800" length="0x1e1800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g81" offset="0x4075000" length="0x136000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g85" offset="0x41ab000" length="0x10e800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g86" offset="0x42b9800" length="0x192000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g87" offset="0x444b800" length="0x173800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g88" offset="0x45bf000" length="0x1d5000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g89" offset="0x4794000" length="0x298000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g98" offset="0x4a2c000" length="0x27a800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g99" offset="0x4ca6800" length="0xbe000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g100" offset="0x4d64800" length="0x109000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g101" offset="0x4e6d800" length="0x1fc800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g102" offset="0x506a000" length="0x35a800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g103" offset="0x53c4800" length="0xb1000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g104" offset="0x5475800" length="0x10d000" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g105" offset="0x5582800" length="0x145800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g106" offset="0x56c8000" length="0x297800" resize="false" />
+    <file disc="/cddata1.dig" external="RBBP99/files/cddata1.dig.g107" offset="0x595f800" length="0xe7800" resize="false" />
+    <file disc="/cddata2.dig" external="RBBP99/files/cddata2.dig.g0" offset="0x800" length="0xcf5000" resize="false" />
+  </patch>
+</wiidisc>

@@ -1,0 +1,467 @@
+{
+  "game": "RZAPTV",
+  "official_turkish": true,
+  "files": [
+    {
+      "disc": "/files/plm/language/de/XMLData/application.xml",
+      "sha256": "5cb4e60fac4206516be8538f980385f49ce34c7c88bd24f26f302f5fd1011b71",
+      "size": 472,
+      "entry_count": 2,
+      "line_count": 18,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/de/XMLData/freddy.xml",
+      "sha256": "8c4d2ad941faab3088d0bfb5007f1bca91a0b26b2cb592cdef77f73249ca4829",
+      "size": 31168,
+      "entry_count": 136,
+      "line_count": 1091,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/de/XMLData/gui.xml",
+      "sha256": "c327d8f09467f4d8e67e7f598b1e8c1619347acc06fd5947a590a2ba4210de9b",
+      "size": 7827,
+      "entry_count": 62,
+      "line_count": 375,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/de/XMLData/i18n.xml",
+      "sha256": "aab904aad974e69077113500f16c63a9c2296d9090c2086bc469e9034df13171",
+      "size": 277,
+      "entry_count": 0,
+      "line_count": 8,
+      "categories": [
+        {
+          "name": "application"
+        },
+        {
+          "name": "systemerrors"
+        },
+        {
+          "name": "messages"
+        },
+        {
+          "name": "gui"
+        },
+        {
+          "name": "freddy"
+        }
+      ],
+      "root_attributes": {
+        "language": "de",
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/de/XMLData/messages.xml",
+      "sha256": "f0a5dd8f9af89469e7b77c77073e4df970d19c03bbf40dfff6dafe94dca58b9b",
+      "size": 107,
+      "entry_count": 0,
+      "line_count": 4,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/de/XMLData/systemerrors.xml",
+      "sha256": "bb3d9a0db86428a39688ca9468d05fa0979cca744bc9c8fb195a5cdb6c1cee1b",
+      "size": 4840,
+      "entry_count": 21,
+      "line_count": 154,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/en/XMLData/application.xml",
+      "sha256": "65f78ef8475c64e53f9121914332c825b4bf0973c2613dbd78e549833fc5337f",
+      "size": 481,
+      "entry_count": 2,
+      "line_count": 18,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/en/XMLData/freddy.xml",
+      "sha256": "ed509a87520e5f37bc87261ef14f24c407eb079698bc9294c7fdd071dd7ecf55",
+      "size": 24419,
+      "entry_count": 136,
+      "line_count": 820,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/en/XMLData/gui.xml",
+      "sha256": "1c7705cdabdd629e32f0c676a2f130d81b3fe73de264b0d888d4c44e56dcac4a",
+      "size": 7641,
+      "entry_count": 62,
+      "line_count": 375,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/en/XMLData/i18n.xml",
+      "sha256": "aab904aad974e69077113500f16c63a9c2296d9090c2086bc469e9034df13171",
+      "size": 277,
+      "entry_count": 0,
+      "line_count": 8,
+      "categories": [
+        {
+          "name": "application"
+        },
+        {
+          "name": "systemerrors"
+        },
+        {
+          "name": "messages"
+        },
+        {
+          "name": "gui"
+        },
+        {
+          "name": "freddy"
+        }
+      ],
+      "root_attributes": {
+        "language": "de",
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/en/XMLData/messages.xml",
+      "sha256": "f0a5dd8f9af89469e7b77c77073e4df970d19c03bbf40dfff6dafe94dca58b9b",
+      "size": 107,
+      "entry_count": 0,
+      "line_count": 4,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/en/XMLData/systemerrors.xml",
+      "sha256": "bfbab74378f3f35f512f7358f4d5202feb3ffec7bc58a43b798fde421ca51229",
+      "size": 4498,
+      "entry_count": 21,
+      "line_count": 157,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/es/XMLData/application.xml",
+      "sha256": "2a0701f74ce57e06536a41ec7d770cbd7ca92665b518ba651ae421e0b15264ec",
+      "size": 484,
+      "entry_count": 2,
+      "line_count": 18,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/es/XMLData/freddy.xml",
+      "sha256": "947ae404b5cda8b356c4eee9b3b52f2698d02c6287984ecee6652617250e44d1",
+      "size": 25226,
+      "entry_count": 136,
+      "line_count": 819,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/es/XMLData/gui.xml",
+      "sha256": "78818ce5e3e79facd45c7da580fa8fbf65650ee56b38fa8a1dda9aa1029b5bc8",
+      "size": 7824,
+      "entry_count": 62,
+      "line_count": 375,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/es/XMLData/i18n.xml",
+      "sha256": "3dcb6b1c2145d1bc0b309ee1bf2988a912716c6b53f6b85cb9b63c5f04d730b3",
+      "size": 245,
+      "entry_count": 0,
+      "line_count": 7,
+      "categories": [
+        {
+          "name": "application"
+        },
+        {
+          "name": "systemerrors"
+        },
+        {
+          "name": "freddy"
+        },
+        {
+          "name": "gui"
+        }
+      ],
+      "root_attributes": {
+        "language": "es",
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/es/XMLData/systemerrors.xml",
+      "sha256": "b922cb1107bb0adc4423b6398f02859379162087cef916049586c13014ca0b18",
+      "size": 4740,
+      "entry_count": 21,
+      "line_count": 156,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/fr/XMLData/application.xml",
+      "sha256": "f44050e92b2e955f78a45e13d3b8f4b19a0004bd685e00e28ebe13ad61790e5f",
+      "size": 466,
+      "entry_count": 2,
+      "line_count": 18,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/fr/XMLData/freddy.xml",
+      "sha256": "c8bccdf9e5abeceeadaf094e4f829a74d80966d6bb46ab1974816956206b8a73",
+      "size": 25559,
+      "entry_count": 136,
+      "line_count": 819,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/fr/XMLData/gui.xml",
+      "sha256": "4e774c44f3b6b68f3a07abfc5059590b87b399635fd6303d70f3861b6755de0a",
+      "size": 7794,
+      "entry_count": 62,
+      "line_count": 375,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/fr/XMLData/i18n.xml",
+      "sha256": "3e2dc663ce1b3cb66c2026c4e457f083ba5c0b19f1fed502871780b41d1f17a9",
+      "size": 245,
+      "entry_count": 0,
+      "line_count": 7,
+      "categories": [
+        {
+          "name": "application"
+        },
+        {
+          "name": "systemerrors"
+        },
+        {
+          "name": "freddy"
+        },
+        {
+          "name": "gui"
+        }
+      ],
+      "root_attributes": {
+        "language": "fr",
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/fr/XMLData/systemerrors.xml",
+      "sha256": "7c268465891f9d196b4057f8e658f0a91a5f8babc7fe41df36b288e2f6dd1a35",
+      "size": 4775,
+      "entry_count": 21,
+      "line_count": 158,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/it/XMLData/application.xml",
+      "sha256": "335b51a55edf3973c718e8a9e2c027dda56a58462af2b9978fbf68b76a39da16",
+      "size": 486,
+      "entry_count": 2,
+      "line_count": 18,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/it/XMLData/freddy.xml",
+      "sha256": "2d4cfb03325cb79a101511736b57f859865b35a87a4454a15e4f2c6f70f619ce",
+      "size": 24924,
+      "entry_count": 136,
+      "line_count": 819,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/it/XMLData/gui.xml",
+      "sha256": "ab11fc8d8157e36c6ae2602007c50a06fa42499f8cb80f15e2c9ad302d3e8f7f",
+      "size": 7905,
+      "entry_count": 62,
+      "line_count": 375,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/it/XMLData/i18n.xml",
+      "sha256": "796f4f0bd599bb89180a5d0ca0eba6690a8dfac4c2c6da03efd21394f7856978",
+      "size": 245,
+      "entry_count": 0,
+      "line_count": 7,
+      "categories": [
+        {
+          "name": "application"
+        },
+        {
+          "name": "systemerrors"
+        },
+        {
+          "name": "gui"
+        },
+        {
+          "name": "freddy"
+        }
+      ],
+      "root_attributes": {
+        "language": "it",
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/it/XMLData/systemerrors.xml",
+      "sha256": "e20da594d9a390641d592017c1e56adec4c400cd6134f3c9e91d7221a4d70f7e",
+      "size": 4785,
+      "entry_count": 21,
+      "line_count": 154,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/tr/XMLData/application.xml",
+      "sha256": "cea00928c5378250a02258d055a01e750c5693141cb178595d190ddf2cc0d79b",
+      "size": 503,
+      "entry_count": 2,
+      "line_count": 18,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/tr/XMLData/freddy.xml",
+      "sha256": "98fe0819b28a9c038987d4a717e3c8bf18aba5e24c1dc6495c31ff233e67d2a5",
+      "size": 30762,
+      "entry_count": 136,
+      "line_count": 1091,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/tr/XMLData/gui.xml",
+      "sha256": "9fab089600e445594ae02f76b636cc1852ec64c0abfeae858f428d4e6d5276c5",
+      "size": 7779,
+      "entry_count": 62,
+      "line_count": 375,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/tr/XMLData/i18n.xml",
+      "sha256": "aab904aad974e69077113500f16c63a9c2296d9090c2086bc469e9034df13171",
+      "size": 277,
+      "entry_count": 0,
+      "line_count": 8,
+      "categories": [
+        {
+          "name": "application"
+        },
+        {
+          "name": "systemerrors"
+        },
+        {
+          "name": "messages"
+        },
+        {
+          "name": "gui"
+        },
+        {
+          "name": "freddy"
+        }
+      ],
+      "root_attributes": {
+        "language": "de",
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/tr/XMLData/messages.xml",
+      "sha256": "f0a5dd8f9af89469e7b77c77073e4df970d19c03bbf40dfff6dafe94dca58b9b",
+      "size": 107,
+      "entry_count": 0,
+      "line_count": 4,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    },
+    {
+      "disc": "/files/plm/language/tr/XMLData/systemerrors.xml",
+      "sha256": "f6e8fcb9d32185e57ce049e826bfe7f5ad383b1f0909254c60e736a6e08750a4",
+      "size": 4007,
+      "entry_count": 21,
+      "line_count": 129,
+      "categories": [],
+      "root_attributes": {
+        "version": "1"
+      }
+    }
+  ],
+  "missing": [
+    "ES/messages.xml",
+    "FR/messages.xml",
+    "IT/messages.xml"
+  ]
+}

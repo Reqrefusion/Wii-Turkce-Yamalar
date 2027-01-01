@@ -1,0 +1,83 @@
+{
+  "game": "RFPP01",
+  "title": "Wii Fit Plus (PAL)",
+  "format": "Yaz0 U8 health_message.bmg / UTF16BE INF1 MID1 DAT1",
+  "identity": "byte-identical native MID1 section and unique u32 MID1 IDs at identical physical index; controls and INF1 attributes remain locale-specific",
+  "missing": [
+    "NL",
+    "JP"
+  ],
+  "files": {
+    "/EN/Message/message.carc": {
+      "sha256": "71eff6d3dbad49d305a370f11627ba75fcef373f2ac9e99fa5db8634804f20d1",
+      "bytes": 163945,
+      "U8_header_SHA256": "50a9cb7e4fa3200e6d28fe77a56cd7ff839a92427d84607fca6a23935e5c7b9b",
+      "BMG_SHA256": "bb67fc3f3c573df73d2e316dba8d7a51eb4d9e4b331472df3b93051c51b7ad5e",
+      "BMG_bytes": 632896,
+      "INF1_normalized_SHA256": "c326831052a535845f70f22ed55bd838380492705d5e7b4990749825f7a9ded4",
+      "MID1_SHA256": "53c790653ef044d8f5bb468bb66dcbb8781d928676b1db8fe8c14708b3419b18",
+      "DAT1_zero_padding": 28,
+      "records": 6089,
+      "nonempty": 6003,
+      "zero_offset_aliases": 68
+    },
+    "/FR/Message/message.carc": {
+      "sha256": "ea2813a21247769fff0f63e39b9ecb3d3a1abb2a8ea64c1ea3fc7600c967595c",
+      "bytes": 164306,
+      "U8_header_SHA256": "50a9cb7e4fa3200e6d28fe77a56cd7ff839a92427d84607fca6a23935e5c7b9b",
+      "BMG_SHA256": "5072a342f79b5b2b2adb39669fb599a5c642819d72ab79a48bb0a9aa307888dc",
+      "BMG_bytes": 648928,
+      "INF1_normalized_SHA256": "d7e3174bd9cb3b659b37616a1766df7beeaaff0c8fbc412eb0192871f7f49dee",
+      "MID1_SHA256": "53c790653ef044d8f5bb468bb66dcbb8781d928676b1db8fe8c14708b3419b18",
+      "DAT1_zero_padding": 6,
+      "records": 6089,
+      "nonempty": 6003,
+      "zero_offset_aliases": 68
+    },
+    "/GE/Message/message.carc": {
+      "sha256": "62e7fefa729dc31130c36fb51e1b28ab70f6ed44b64a33b62e1ff9298290860b",
+      "bytes": 167510,
+      "U8_header_SHA256": "50a9cb7e4fa3200e6d28fe77a56cd7ff839a92427d84607fca6a23935e5c7b9b",
+      "BMG_SHA256": "3b899f44ff58b099525204c93c7bd592a22824ba5b4931aa6ead2a1ba9473afa",
+      "BMG_bytes": 644000,
+      "INF1_normalized_SHA256": "ce801e51078368f96197b31868c52736f0c7bc799a4498e005492ace12e9320a",
+      "MID1_SHA256": "53c790653ef044d8f5bb468bb66dcbb8781d928676b1db8fe8c14708b3419b18",
+      "DAT1_zero_padding": 20,
+      "records": 6089,
+      "nonempty": 5997,
+      "zero_offset_aliases": 68
+    },
+    "/IT/Message/message.carc": {
+      "sha256": "39dde40fb7425304e87c50649d7c83eb2ce1b1060d634198095d151faa6f1d23",
+      "bytes": 165424,
+      "U8_header_SHA256": "50a9cb7e4fa3200e6d28fe77a56cd7ff839a92427d84607fca6a23935e5c7b9b",
+      "BMG_SHA256": "b7b44e55f9ba828689f44ad2b63d24b512d2de053697041ff211c31c6ca3c030",
+      "BMG_bytes": 641344,
+      "INF1_normalized_SHA256": "a59839269b19ea7489575d99a49c3748072e7cd05f709438c4a4b3a3ef119379",
+      "MID1_SHA256": "53c790653ef044d8f5bb468bb66dcbb8781d928676b1db8fe8c14708b3419b18",
+      "DAT1_zero_padding": 30,
+      "records": 6089,
+      "nonempty": 6005,
+      "zero_offset_aliases": 68
+    },
+    "/SP/Message/message.carc": {
+      "sha256": "ed8fa5dcf02751b9f1bf32962ce6af7212fe0a77c8e93baa990830a06a76d69f",
+      "bytes": 163891,
+      "U8_header_SHA256": "50a9cb7e4fa3200e6d28fe77a56cd7ff839a92427d84607fca6a23935e5c7b9b",
+      "BMG_SHA256": "19969a385783c9ce6ad36f666474b04257480c33ec03da51368bda4699568fa8",
+      "BMG_bytes": 618304,
+      "INF1_normalized_SHA256": "ea8b0965c620a6ab3bd467e599ad333f0c1d6cfe4ee37a76e90460246982216f",
+      "MID1_SHA256": "53c790653ef044d8f5bb468bb66dcbb8781d928676b1db8fe8c14708b3419b18",
+      "DAT1_zero_padding": 20,
+      "records": 6089,
+      "nonempty": 6000,
+      "zero_offset_aliases": 68
+    }
+  },
+  "counts": {
+    "native_IDs": 6089,
+    "physical": 30445,
+    "nonempty": 30008,
+    "zero_offset_aliases": 340
+  }
+}

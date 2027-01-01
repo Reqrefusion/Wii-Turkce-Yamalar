@@ -1,0 +1,101 @@
+{
+  "title": "SNCP8P",
+  "fst_sha256": "a9d713d2768ef8ffa71c5d90aa4c83c20cb347c0a87e1e51a8df863ad92d4a3b",
+  "cpk_fst_entry": {
+    "fst_id": 45,
+    "path": "/sonic2010_0.cpk",
+    "data_offset": 777385120,
+    "size": 1176776029
+  },
+  "cpk_header_toc_sha256": "0427bcc4e96262c24b33cd9f9def9422f795882119592275669ca9db8a1abf89",
+  "cpk_header_toc_bytes": 180224,
+  "scope": "Every event, warning, hint locale bank and HOME SDK CSV native source; username profanity/config metadata-only. Other raster U8 and media not copied, separate language scopes. English x has two Colour spelling variants, no definitive region label.",
+  "source_locales": {
+    "e": "en",
+    "f": "fr",
+    "g": "de",
+    "i": "it",
+    "j": "ja",
+    "s": "es",
+    "x": "en-x"
+  },
+  "stats": {
+    "fst_files": 41,
+    "cpk_entries": 3180,
+    "source_game_groups": 32,
+    "logical_banks": 193,
+    "physical_xtb_banks": 382,
+    "logical_aligned_records": 22212,
+    "source_variant_only_records": 170,
+    "physical_records": 54512,
+    "physical_EN_records": 8292,
+    "physical_en_x_records": 4760,
+    "unaligned_native_keys": 0,
+    "canonical_EN_unique": 651,
+    "empty_logical_per_locale": {
+      "de": 2940,
+      "en": 2940,
+      "es": 2940,
+      "fr": 2940,
+      "it": 2940,
+      "ja": 2940,
+      "en-x": 0
+    },
+    "different_from_e_per_locale": {
+      "de": 741,
+      "en": 0,
+      "es": 747,
+      "fr": 750,
+      "it": 740,
+      "ja": 762,
+      "en-x": 2
+    },
+    "marker_count_per_locale": {
+      "de": 883,
+      "en": 507,
+      "es": 819,
+      "fr": 839,
+      "it": 765,
+      "ja": 441,
+      "en-x": 112
+    },
+    "home_distinct_fields": 80,
+    "home_physical_csv_copies": 14,
+    "home_physical_fields": 560,
+    "aux_metadata_copies": 13
+  },
+  "files": {
+    "native_aligned.csv": {
+      "size": 7129140,
+      "sha256": "e9dd8c18e608444c5e5cb85cc4b641de4d605f679d6bd93c7b16b81268e15c6f"
+    },
+    "native_variant_x.csv": {
+      "size": 63325,
+      "sha256": "a35c972fc918f642a5cced31c0aeba5f46a30ae13c530b4420ca04df68813cd4"
+    },
+    "native_bank_inventory.csv": {
+      "size": 38290,
+      "sha256": "e9de49d8ac2b3fbd35769b4714f277a9deb479195273bd9d5830d8f64a27cad6"
+    },
+    "native_bank_copies.csv": {
+      "size": 80416,
+      "sha256": "535f9e213058c9e2299716dded1a532c051e596a28c6ad4219fb98ba42fbc8a8"
+    },
+    "cpk_text_archive_copies.csv": {
+      "size": 42169,
+      "sha256": "f1790fab2e1384dd921bb2d143334215943e38bd2dff7602a527dc853449cb1e"
+    },
+    "home_source_only.csv": {
+      "size": 19533,
+      "sha256": "9117ac8147a901cdeb02facc97de669ad3268fd49b0eb85dd90121be938d151a"
+    },
+    "home_bank_copies.csv": {
+      "size": 2681,
+      "sha256": "8280746e4ab66c52a553fb9d6881ad4d34f1019fb3b9981a7d8cff7d10c41141"
+    },
+    "aux_metadata.csv": {
+      "size": 2043,
+      "sha256": "fb760b365fe166289e4c71abb631fc9b4bb0435b6d10eb36b864a12cbe9b6727"
+    }
+  }
+}

@@ -1,0 +1,4040 @@
+{
+  "commonPauseus_1_6_67": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseus.tls",
+        "texture": "1",
+        "y0": "0",
+        "y1": "40",
+        "EN": "Resume game",
+        "TR": "Oyuna dön",
+        "source_sha256": "b29e50fc9141b7516433f45c5a49dc614ca29edb12af5f8206b9a3ecd9996ffb"
+      },
+      "native_texture": [
+        352,
+        120,
+        5,
+        544
+      ],
+      "roi": [
+        67,
+        6,
+        287,
+        39
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseus_1_6_67.png",
+    "sha256": "48dab0c53a4c62ad866fd67f407bca5ae5d59ee07c31a318d5c75a359635975c"
+  },
+  "commonPauseus_1_46_94": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseus.tls",
+        "texture": "1",
+        "y0": "40",
+        "y1": "80",
+        "EN": "Start over",
+        "TR": "Baştan başla",
+        "source_sha256": "b29e50fc9141b7516433f45c5a49dc614ca29edb12af5f8206b9a3ecd9996ffb"
+      },
+      "native_texture": [
+        352,
+        120,
+        5,
+        544
+      ],
+      "roi": [
+        94,
+        46,
+        258,
+        74
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseus_1_46_94.png",
+    "sha256": "ed91b747ace8c52533db6834aa704234896cd8b066eda15d406afd9e5570a391"
+  },
+  "commonPauseus_1_86_94": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseus.tls",
+        "texture": "1",
+        "y0": "80",
+        "y1": "120",
+        "EN": "Quit game",
+        "TR": "Oyundan çık",
+        "source_sha256": "b29e50fc9141b7516433f45c5a49dc614ca29edb12af5f8206b9a3ecd9996ffb"
+      },
+      "native_texture": [
+        352,
+        120,
+        5,
+        544
+      ],
+      "roi": [
+        94,
+        86,
+        258,
+        119
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseus_1_86_94.png",
+    "sha256": "fa871bef25185b3312b3f077dd6f7ede5e58aab92d697d26edf21430d1159d5d"
+  },
+  "commonPauseus_4_6_40": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseus.tls",
+        "texture": "4",
+        "y0": "0",
+        "y1": "40",
+        "EN": "Exit Party Games",
+        "TR": "Parti oyunlarından çık",
+        "source_sha256": "b29e50fc9141b7516433f45c5a49dc614ca29edb12af5f8206b9a3ecd9996ffb"
+      },
+      "native_texture": [
+        352,
+        40,
+        5,
+        144480
+      ],
+      "roi": [
+        40,
+        6,
+        315,
+        39
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseus_4_6_40.png",
+    "sha256": "6172be5da1aab9ba56b0699e68d58afba44f19e7defb8eadb73061236fcd03a7"
+  },
+  "commonPauseus_5_11_43": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseus.tls",
+        "texture": "5",
+        "y0": "0",
+        "y1": "48",
+        "EN": "Select character",
+        "TR": "Karakter seç",
+        "source_sha256": "b29e50fc9141b7516433f45c5a49dc614ca29edb12af5f8206b9a3ecd9996ffb"
+      },
+      "native_texture": [
+        352,
+        48,
+        5,
+        172640
+      ],
+      "roi": [
+        43,
+        11,
+        311,
+        39
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseus_5_11_43.png",
+    "sha256": "4a09fcfcf64a77af5f5e859b3328680b8e305fc06b7fd8bce4527006146afe8f"
+  },
+  "commonPauseus_6_12_75": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseus.tls",
+        "texture": "6",
+        "y0": "0",
+        "y1": "48",
+        "EN": "Select event",
+        "TR": "Etkinlik seç",
+        "source_sha256": "b29e50fc9141b7516433f45c5a49dc614ca29edb12af5f8206b9a3ecd9996ffb"
+      },
+      "native_texture": [
+        352,
+        48,
+        5,
+        206432
+      ],
+      "roi": [
+        75,
+        12,
+        278,
+        40
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseus_6_12_75.png",
+    "sha256": "8790b01711a9126c95a7df7b01807cb43f72aa1d4011f33d03a579643a6f328f"
+  },
+  "commonPauseus_7_12_91": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseus.tls",
+        "texture": "7",
+        "y0": "0",
+        "y1": "48",
+        "EN": "Quit event",
+        "TR": "Etkinlikten çık",
+        "source_sha256": "b29e50fc9141b7516433f45c5a49dc614ca29edb12af5f8206b9a3ecd9996ffb"
+      },
+      "native_texture": [
+        352,
+        48,
+        5,
+        240224
+      ],
+      "roi": [
+        91,
+        12,
+        260,
+        43
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseus_7_12_91.png",
+    "sha256": "61af179c47d242409d731d4e3841cd6e57262fecfcd79953bf280180c7449d51"
+  },
+  "commonPauseus_8_12_73": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseus.tls",
+        "texture": "8",
+        "y0": "0",
+        "y1": "48",
+        "EN": "Select music",
+        "TR": "Müzik seç",
+        "source_sha256": "b29e50fc9141b7516433f45c5a49dc614ca29edb12af5f8206b9a3ecd9996ffb"
+      },
+      "native_texture": [
+        352,
+        48,
+        5,
+        274016
+      ],
+      "roi": [
+        73,
+        12,
+        280,
+        40
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseus_8_12_73.png",
+    "sha256": "7907c247aadf699e22e06ba40406c9a5840d666b4ddd5c105807f99e8e22dad4"
+  },
+  "commonTimingus_1_2_0": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonTimingus.tls",
+        "texture": "1",
+        "y0": "0",
+        "y1": "24",
+        "EN": "Perfect timing!",
+        "TR": "Tam zamanı!",
+        "source_sha256": "1dfdedb4894a747aa63df850f35006f273814a0605f50564902c678cbf2181bf"
+      },
+      "native_texture": [
+        128,
+        120,
+        5,
+        14464
+      ],
+      "roi": [
+        0,
+        2,
+        128,
+        23
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonTimingus_1_2_0.png",
+    "sha256": "d04d843688730ac2bba0aa04d5e184e76db0f7b6091b6dc404187c21f43da005"
+  },
+  "commonTimingus_1_26_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonTimingus.tls",
+        "texture": "1",
+        "y0": "24",
+        "y1": "48",
+        "EN": "A little early",
+        "TR": "Biraz erken",
+        "source_sha256": "1dfdedb4894a747aa63df850f35006f273814a0605f50564902c678cbf2181bf"
+      },
+      "native_texture": [
+        128,
+        120,
+        5,
+        14464
+      ],
+      "roi": [
+        1,
+        26,
+        126,
+        47
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonTimingus_1_26_1.png",
+    "sha256": "9e2f998e7b92e7501e132855cd6e5b670b8440a7a24140f9f3819b36066a1472"
+  },
+  "commonTimingus_1_50_14": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonTimingus.tls",
+        "texture": "1",
+        "y0": "48",
+        "y1": "72",
+        "EN": "Too early",
+        "TR": "Çok erken",
+        "source_sha256": "1dfdedb4894a747aa63df850f35006f273814a0605f50564902c678cbf2181bf"
+      },
+      "native_texture": [
+        128,
+        120,
+        5,
+        14464
+      ],
+      "roi": [
+        14,
+        50,
+        117,
+        71
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonTimingus_1_50_14.png",
+    "sha256": "45c2afedbdb595544200976a423b66e789a02317cb16ea0896afadbf30145c3c"
+  },
+  "commonTimingus_1_74_5": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonTimingus.tls",
+        "texture": "1",
+        "y0": "72",
+        "y1": "96",
+        "EN": "A little late",
+        "TR": "Biraz geç",
+        "source_sha256": "1dfdedb4894a747aa63df850f35006f273814a0605f50564902c678cbf2181bf"
+      },
+      "native_texture": [
+        128,
+        120,
+        5,
+        14464
+      ],
+      "roi": [
+        5,
+        74,
+        120,
+        93
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonTimingus_1_74_5.png",
+    "sha256": "7d5e20f310e0b5861e630c334983180ec4d2c298edb219c7c37fe7bd40182e8a"
+  },
+  "commonTimingus_1_98_19": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonTimingus.tls",
+        "texture": "1",
+        "y0": "96",
+        "y1": "120",
+        "EN": "Too late",
+        "TR": "Çok geç",
+        "source_sha256": "1dfdedb4894a747aa63df850f35006f273814a0605f50564902c678cbf2181bf"
+      },
+      "native_texture": [
+        128,
+        120,
+        5,
+        14464
+      ],
+      "roi": [
+        19,
+        98,
+        111,
+        117
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonTimingus_1_98_19.png",
+    "sha256": "136ed3c11d23dd5b86a0cb6624bed6cca80021c88b1db50b0bd5ae0d453db4b7"
+  },
+  "nowloadingus_1_0_62": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/nowloadingus.tls",
+        "texture": "1",
+        "y0": "0",
+        "y1": "16",
+        "EN": "Now loading",
+        "TR": "Yükleniyor",
+        "source_sha256": "24b04b74b7cce72b97df3fc4cc3646563295626f854cfc887546236b95afaaa5"
+      },
+      "native_texture": [
+        160,
+        16,
+        2,
+        160
+      ],
+      "roi": [
+        62,
+        0,
+        157,
+        15
+      ],
+      "tile": [
+        8,
+        4
+      ]
+    },
+    "file": "nowloadingus_1_0_62.png",
+    "sha256": "080a3d427abae0d74620a3a5a09122f9ea567e6c810ab0fd3fb454a1c5d8edbf"
+  },
+  "commonGradeus_0_1_75": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonGradeus.tls",
+        "texture": "0",
+        "y0": "0",
+        "y1": "34",
+        "EN": "GOOD!",
+        "TR": "İYİ!",
+        "source_sha256": "212952c3ca60cc420d7a808d5e875c36b49937732110a8491e71876f027cf550"
+      },
+      "native_texture": [
+        256,
+        168,
+        5,
+        128
+      ],
+      "roi": [
+        75,
+        1,
+        183,
+        33
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonGradeus_0_1_75.png",
+    "sha256": "9e826043eaf7deeeeec497066eee0a894133280f7488ee817dd7077fb8456199"
+  },
+  "commonGradeus_0_34_79": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonGradeus.tls",
+        "texture": "0",
+        "y0": "34",
+        "y1": "66",
+        "EN": "NICE!",
+        "TR": "GÜZEL!",
+        "source_sha256": "212952c3ca60cc420d7a808d5e875c36b49937732110a8491e71876f027cf550"
+      },
+      "native_texture": [
+        256,
+        168,
+        5,
+        128
+      ],
+      "roi": [
+        79,
+        34,
+        177,
+        65
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonGradeus_0_34_79.png",
+    "sha256": "34688da9ea8fcf413231ba37fff7dc4c42e3c2c558b071b1a398686e2803b22b"
+  },
+  "commonGradeus_0_67_64": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonGradeus.tls",
+        "texture": "0",
+        "y0": "66",
+        "y1": "99",
+        "EN": "GREAT!",
+        "TR": "HARİKA!",
+        "source_sha256": "212952c3ca60cc420d7a808d5e875c36b49937732110a8491e71876f027cf550"
+      },
+      "native_texture": [
+        256,
+        168,
+        5,
+        128
+      ],
+      "roi": [
+        64,
+        67,
+        193,
+        98
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonGradeus_0_67_64.png",
+    "sha256": "f7d73d7e77f072f50b8b9a65ae9d2fa6166d0ae97699e02fde9346e23bf84d89"
+  },
+  "commonGradeus_0_100_41": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonGradeus.tls",
+        "texture": "0",
+        "y0": "99",
+        "y1": "134",
+        "EN": "PERFECT!",
+        "TR": "MÜKEMMEL!",
+        "source_sha256": "212952c3ca60cc420d7a808d5e875c36b49937732110a8491e71876f027cf550"
+      },
+      "native_texture": [
+        256,
+        168,
+        5,
+        128
+      ],
+      "roi": [
+        41,
+        100,
+        215,
+        132
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonGradeus_0_100_41.png",
+    "sha256": "2a0e1203975d9baab7e9ec97ddf002c10ed3067acefa1adf7aa818c5d0f25500"
+  },
+  "commonGradeus_0_135_78": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonGradeus.tls",
+        "texture": "0",
+        "y0": "134",
+        "y1": "168",
+        "EN": "MISSED",
+        "TR": "KAÇTI",
+        "source_sha256": "212952c3ca60cc420d7a808d5e875c36b49937732110a8491e71876f027cf550"
+      },
+      "native_texture": [
+        256,
+        168,
+        5,
+        128
+      ],
+      "roi": [
+        78,
+        135,
+        178,
+        163
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonGradeus_0_135_78.png",
+    "sha256": "c03db567a8ee95a2fb1a3c7f1007f80655f38ca31fac663b4222e81aace6ce4f"
+  },
+  "GradeCeremonyus_8_6_58": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/GradeCeremonyus.tls",
+        "texture": "8",
+        "box": "58,6,483,39",
+        "source_sha": "47b2770798d4021f6f4582719ed9eedfcb71ae8738f0ecc34e35b23c2b21bee6",
+        "EN": "Go for the gold next time!",
+        "TR": "Bir dahaki sefere altını kazan!",
+        "fr_sha": "9d876097b4471579332f5ab390f97cbe00b5298cd0374e9f0907c39ae4be9c1d",
+        "fr_box": "9,8,532,38",
+        "ge_sha": "a3965afea53ec7b837b02d4e53c3eebf39e78c642868f420ae7cde8cbf723954",
+        "ge_box": "2,8,540,38",
+        "it_sha": "82048107e39f7e7f456e87b8535ea6789d8d7dba4e619bb38b3b88287e7c4bb0",
+        "it_box": "46,9,496,38"
+      },
+      "native_texture": [
+        542,
+        40,
+        9,
+        180384
+      ],
+      "roi": [
+        58,
+        6,
+        483,
+        39
+      ],
+      "tile": [
+        8,
+        4
+      ],
+      "palette": {
+        "entries": 256,
+        "format": 2,
+        "offset": 2208,
+        "sha256": "51ebd46681b1a8f15964b7051ff9ff75546a9383e9c3748cc87718c8eed4f881",
+        "quantization": "existing native RGB5A3 nearest premultiplied RGBA"
+      }
+    },
+    "file": "GradeCeremonyus_8_6_58.png",
+    "sha256": "b7b7114450d92e1a1e0da3ca8d0d423742b0240df8510b52f38bcbfd0e06d151"
+  },
+  "GradeTeamus_8_8_10": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/GradeTeamus.tls",
+        "texture": "8",
+        "EN": "Training completed!",
+        "TR": "Antrenman tamamlandı!",
+        "source_sha": "ab434f093dbb7aca335b339a826870d32ce0dd7a92d4706927c9685af12f9da0",
+        "box": "10,8,534,58",
+        "fr_sha": "3ca0f2774fd314030e5081da974ac2660fc1456087cf5fd26de1bd5ea1e9454a",
+        "fr_box": "11,10,533,54",
+        "ge_sha": "ba4abc393e38f423685772b721664e3749cfceae628c38cacadda909a470e6e3",
+        "ge_box": "10,14,534,56",
+        "it_sha": "d155e9dd7b29a025ac44c7743537a398f19d9b5fd12f197005fe3082098697e5",
+        "it_box": "12,16,532,57"
+      },
+      "native_texture": [
+        544,
+        64,
+        5,
+        159872
+      ],
+      "roi": [
+        10,
+        8,
+        534,
+        58
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "GradeTeamus_8_8_10.png",
+    "sha256": "4660e1c6c71d3fc00a4ffee25fbc39b967e961f818911466f3b5dec6cc1ac0a0"
+  },
+  "GradeTeamus_9_2_2": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/GradeTeamus.tls",
+        "texture": "9",
+        "EN": "Training completed!",
+        "TR": "Antrenman tamamlandı!",
+        "source_sha": "ab434f093dbb7aca335b339a826870d32ce0dd7a92d4706927c9685af12f9da0",
+        "box": "2,2,269,31",
+        "fr_sha": "3ca0f2774fd314030e5081da974ac2660fc1456087cf5fd26de1bd5ea1e9454a",
+        "fr_box": "3,3,269,29",
+        "ge_sha": "ba4abc393e38f423685772b721664e3749cfceae628c38cacadda909a470e6e3",
+        "ge_box": "3,5,269,30",
+        "it_sha": "d155e9dd7b29a025ac44c7743537a398f19d9b5fd12f197005fe3082098697e5",
+        "it_box": "4,6,268,31"
+      },
+      "native_texture": [
+        272,
+        32,
+        2,
+        229504
+      ],
+      "roi": [
+        2,
+        2,
+        269,
+        31
+      ],
+      "tile": [
+        8,
+        4
+      ]
+    },
+    "file": "GradeTeamus_9_2_2.png",
+    "sha256": "62472df22dc517cfdde1698799d6252903456d6f064deacdf01630db209e76b4"
+  },
+  "GradeTeamus_10_8_20": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/GradeTeamus.tls",
+        "texture": "10",
+        "EN": "Training incomplete",
+        "TR": "Antrenman tamamlanmadı",
+        "source_sha": "ab434f093dbb7aca335b339a826870d32ce0dd7a92d4706927c9685af12f9da0",
+        "box": "20,8,524,58",
+        "fr_sha": "3ca0f2774fd314030e5081da974ac2660fc1456087cf5fd26de1bd5ea1e9454a",
+        "fr_box": "10,14,530,57",
+        "ge_sha": "ba4abc393e38f423685772b721664e3749cfceae628c38cacadda909a470e6e3",
+        "ge_box": "7,10,537,58",
+        "it_sha": "d155e9dd7b29a025ac44c7743537a398f19d9b5fd12f197005fe3082098697e5",
+        "it_box": "9,9,535,51"
+      },
+      "native_texture": [
+        544,
+        64,
+        9,
+        238208
+      ],
+      "roi": [
+        20,
+        8,
+        524,
+        58
+      ],
+      "tile": [
+        8,
+        4
+      ],
+      "palette": {
+        "entries": 256,
+        "format": 2,
+        "offset": 1184,
+        "sha256": "876c377ab21679159f45256ba437f3c3bea07f957e75241949ac55a32a0c1343",
+        "quantization": "existing native RGB5A3 nearest premultiplied RGBA"
+      }
+    },
+    "file": "GradeTeamus_10_8_20.png",
+    "sha256": "65d0c53b04b261869fe1f7e266e8414a5323103225c909f370f4d418d45763f0"
+  },
+  "GradeTeamus_11_2_8": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/GradeTeamus.tls",
+        "texture": "11",
+        "EN": "Training incomplete",
+        "TR": "Antrenman tamamlanmadı",
+        "source_sha": "ab434f093dbb7aca335b339a826870d32ce0dd7a92d4706927c9685af12f9da0",
+        "box": "8,2,264,31",
+        "fr_sha": "3ca0f2774fd314030e5081da974ac2660fc1456087cf5fd26de1bd5ea1e9454a",
+        "fr_box": "3,5,267,31",
+        "ge_sha": "ba4abc393e38f423685772b721664e3749cfceae628c38cacadda909a470e6e3",
+        "ge_box": "1,3,271,31",
+        "it_sha": "d155e9dd7b29a025ac44c7743537a398f19d9b5fd12f197005fe3082098697e5",
+        "it_box": "2,2,270,28"
+      },
+      "native_texture": [
+        272,
+        32,
+        2,
+        273024
+      ],
+      "roi": [
+        8,
+        2,
+        264,
+        31
+      ],
+      "tile": [
+        8,
+        4
+      ]
+    },
+    "file": "GradeTeamus_11_2_8.png",
+    "sha256": "380bb1b0e1b45bfe787ff89aeb9536440a7cefe78b2e275b8725b865ede6f591"
+  },
+  "commonPauseGameEndus_2_11_92": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseGameEndus.tls",
+        "texture": "2",
+        "y0": "0",
+        "y1": "48",
+        "EN": "Play again",
+        "TR": "Tekrar oyna",
+        "source_sha": "44e5b2ff1f67251b958db31a5263c8293dfd8ad8bca69618d119229a44f36cd0",
+        "box": "92,11,260,44",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "eddddbd582ee27555a230a89ebaccaa14a53f2ce6b8bc97959999b539d6d1385",
+        "fr_box": "113,11,240,44",
+        "ge_sha": "5631f0e1a1101a310ecff0137c111d87e5146262d11fc6858138b8c25e4b9a5b",
+        "ge_box": "59,11,294,44",
+        "it_sha": "53f4419bcc83916f5a26d2a5d92b51a11fffdf7d245ad145c1ae3e8f60b32e97",
+        "it_box": "70,11,282,39"
+      },
+      "native_texture": [
+        352,
+        48,
+        5,
+        31392
+      ],
+      "roi": [
+        92,
+        11,
+        260,
+        44
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseGameEndus_2_11_92.png",
+    "sha256": "7fc0ba7e353fccfa8f96d6136fabc401824a8040631e037dc8af759b6f7dd429"
+  },
+  "commonPauseGameEndus_3_11_43": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseGameEndus.tls",
+        "texture": "3",
+        "y0": "0",
+        "y1": "48",
+        "EN": "Select character",
+        "TR": "Karakter seç",
+        "source_sha": "44e5b2ff1f67251b958db31a5263c8293dfd8ad8bca69618d119229a44f36cd0",
+        "box": "43,11,311,39",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "eddddbd582ee27555a230a89ebaccaa14a53f2ce6b8bc97959999b539d6d1385",
+        "fr_box": "20,10,332,44",
+        "ge_sha": "5631f0e1a1101a310ecff0137c111d87e5146262d11fc6858138b8c25e4b9a5b",
+        "ge_box": "8,11,344,39",
+        "it_sha": "53f4419bcc83916f5a26d2a5d92b51a11fffdf7d245ad145c1ae3e8f60b32e97",
+        "it_box": "7,11,345,44"
+      },
+      "native_texture": [
+        352,
+        48,
+        5,
+        65184
+      ],
+      "roi": [
+        43,
+        11,
+        311,
+        39
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseGameEndus_3_11_43.png",
+    "sha256": "4a09fcfcf64a77af5f5e859b3328680b8e305fc06b7fd8bce4527006146afe8f"
+  },
+  "commonPauseGameEndus_4_12_75": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseGameEndus.tls",
+        "texture": "4",
+        "y0": "0",
+        "y1": "48",
+        "EN": "Select event",
+        "TR": "Etkinlik seç",
+        "source_sha": "44e5b2ff1f67251b958db31a5263c8293dfd8ad8bca69618d119229a44f36cd0",
+        "box": "75,12,278,40",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "eddddbd582ee27555a230a89ebaccaa14a53f2ce6b8bc97959999b539d6d1385",
+        "fr_box": "53,11,306,45",
+        "ge_sha": "5631f0e1a1101a310ecff0137c111d87e5146262d11fc6858138b8c25e4b9a5b",
+        "ge_box": "16,12,336,45",
+        "it_sha": "53f4419bcc83916f5a26d2a5d92b51a11fffdf7d245ad145c1ae3e8f60b32e97",
+        "it_box": "39,12,315,40"
+      },
+      "native_texture": [
+        352,
+        48,
+        5,
+        98976
+      ],
+      "roi": [
+        75,
+        12,
+        278,
+        40
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseGameEndus_4_12_75.png",
+    "sha256": "8790b01711a9126c95a7df7b01807cb43f72aa1d4011f33d03a579643a6f328f"
+  },
+  "commonPauseGameEndus_5_11_93": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseGameEndus.tls",
+        "texture": "5",
+        "y0": "0",
+        "y1": "48",
+        "EN": "Quit game",
+        "TR": "Oyundan çık",
+        "source_sha": "44e5b2ff1f67251b958db31a5263c8293dfd8ad8bca69618d119229a44f36cd0",
+        "box": "93,11,257,44",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "eddddbd582ee27555a230a89ebaccaa14a53f2ce6b8bc97959999b539d6d1385",
+        "fr_box": "65,11,286,44",
+        "ge_sha": "5631f0e1a1101a310ecff0137c111d87e5146262d11fc6858138b8c25e4b9a5b",
+        "ge_box": "53,11,299,44",
+        "it_sha": "53f4419bcc83916f5a26d2a5d92b51a11fffdf7d245ad145c1ae3e8f60b32e97",
+        "it_box": "26,11,326,44"
+      },
+      "native_texture": [
+        352,
+        48,
+        5,
+        132768
+      ],
+      "roi": [
+        93,
+        11,
+        257,
+        44
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseGameEndus_5_11_93.png",
+    "sha256": "fa871bef25185b3312b3f077dd6f7ede5e58aab92d697d26edf21430d1159d5d"
+  },
+  "commonPauseGameEndus_6_12_77": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseGameEndus.tls",
+        "texture": "6",
+        "y0": "0",
+        "y1": "48",
+        "EN": "Select game",
+        "TR": "Oyun seç",
+        "source_sha": "44e5b2ff1f67251b958db31a5263c8293dfd8ad8bca69618d119229a44f36cd0",
+        "box": "77,12,275,45",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "eddddbd582ee27555a230a89ebaccaa14a53f2ce6b8bc97959999b539d6d1385",
+        "fr_box": "66,11,287,45",
+        "ge_sha": "5631f0e1a1101a310ecff0137c111d87e5146262d11fc6858138b8c25e4b9a5b",
+        "ge_box": "73,12,279,45",
+        "it_sha": "53f4419bcc83916f5a26d2a5d92b51a11fffdf7d245ad145c1ae3e8f60b32e97",
+        "it_box": "48,12,304,45"
+      },
+      "native_texture": [
+        352,
+        48,
+        5,
+        166560
+      ],
+      "roi": [
+        77,
+        12,
+        275,
+        45
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseGameEndus_6_12_77.png",
+    "sha256": "c3bc1ec82a33ff68b136b8b5a2d888d424d8881cdf58f321e26cdf4846a8d01d"
+  },
+  "commonPauseGameEndus_7_12_48": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseGameEndus.tls",
+        "texture": "7",
+        "y0": "0",
+        "y1": "48",
+        "EN": "End Party Game",
+        "TR": "Parti oyununu bitir",
+        "source_sha": "44e5b2ff1f67251b958db31a5263c8293dfd8ad8bca69618d119229a44f36cd0",
+        "box": "48,12,305,45",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "eddddbd582ee27555a230a89ebaccaa14a53f2ce6b8bc97959999b539d6d1385",
+        "fr_box": "48,12,306,45",
+        "ge_sha": "5631f0e1a1101a310ecff0137c111d87e5146262d11fc6858138b8c25e4b9a5b",
+        "ge_box": "21,12,331,45",
+        "it_sha": "53f4419bcc83916f5a26d2a5d92b51a11fffdf7d245ad145c1ae3e8f60b32e97",
+        "it_box": "30,12,324,45"
+      },
+      "native_texture": [
+        352,
+        48,
+        5,
+        200352
+      ],
+      "roi": [
+        48,
+        12,
+        305,
+        45
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseGameEndus_7_12_48.png",
+    "sha256": "e2a2b474d4c3b5b8d77efa5d8793928114984e453779fb5f059a53c42f877f1b"
+  },
+  "commonPauseGameEndus_8_12_144": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseGameEndus.tls",
+        "texture": "8",
+        "y0": "0",
+        "y1": "48",
+        "EN": "Exit",
+        "TR": "Çıkış",
+        "source_sha": "44e5b2ff1f67251b958db31a5263c8293dfd8ad8bca69618d119229a44f36cd0",
+        "box": "144,12,208,40",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "eddddbd582ee27555a230a89ebaccaa14a53f2ce6b8bc97959999b539d6d1385",
+        "fr_box": "119,12,234,43",
+        "ge_sha": "5631f0e1a1101a310ecff0137c111d87e5146262d11fc6858138b8c25e4b9a5b",
+        "ge_box": "98,12,254,40",
+        "it_sha": "53f4419bcc83916f5a26d2a5d92b51a11fffdf7d245ad145c1ae3e8f60b32e97",
+        "it_box": "141,12,211,40"
+      },
+      "native_texture": [
+        352,
+        48,
+        5,
+        234144
+      ],
+      "roi": [
+        144,
+        12,
+        208,
+        40
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseGameEndus_8_12_144.png",
+    "sha256": "bc8b6a76eef63df77ee2aee22e6dbec51f77bc636cb5265b2810de584cc54dfd"
+  },
+  "commonPauseGameEndus_9_12_73": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseGameEndus.tls",
+        "texture": "9",
+        "y0": "0",
+        "y1": "48",
+        "EN": "Select music",
+        "TR": "Müzik seç",
+        "source_sha": "44e5b2ff1f67251b958db31a5263c8293dfd8ad8bca69618d119229a44f36cd0",
+        "box": "73,12,280,40",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "eddddbd582ee27555a230a89ebaccaa14a53f2ce6b8bc97959999b539d6d1385",
+        "fr_box": "27,12,327,45",
+        "ge_sha": "5631f0e1a1101a310ecff0137c111d87e5146262d11fc6858138b8c25e4b9a5b",
+        "ge_box": "40,12,313,40",
+        "it_sha": "53f4419bcc83916f5a26d2a5d92b51a11fffdf7d245ad145c1ae3e8f60b32e97",
+        "it_box": "37,12,316,40"
+      },
+      "native_texture": [
+        352,
+        48,
+        5,
+        267936
+      ],
+      "roi": [
+        73,
+        12,
+        280,
+        40
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseGameEndus_9_12_73.png",
+    "sha256": "7907c247aadf699e22e06ba40406c9a5840d666b4ddd5c105807f99e8e22dad4"
+  },
+  "commonPauseTrainingus_2_17_2": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseTrainingus.tls",
+        "texture": "2",
+        "y0": "0",
+        "y1": "56",
+        "EN": "Resume game",
+        "TR": "Oyuna dön",
+        "source_sha": "56c34c0dab2815c84f05401d4908a4023b25a1f4f3baff91666ebeb3de7782b3",
+        "box": "2,17,158,43",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "61746be00f7ad89e4bbe57fe78de73c23e96d88a5cec34ec7cff89aef0532a65",
+        "fr_box": "18,4,142,55",
+        "ge_sha": "73dfecdf2a094d344f0141227166bae51a6591e8a9e93f639da3a9c5fbf46017",
+        "ge_box": "19,4,141,51",
+        "it_sha": "f5479a519e299739e757c758bf69e01f847bdfc9c627528aa394cf5ed5e2d778",
+        "it_box": "29,4,132,55"
+      },
+      "native_texture": [
+        160,
+        168,
+        5,
+        96576
+      ],
+      "roi": [
+        2,
+        17,
+        158,
+        43
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseTrainingus_2_17_2.png",
+    "sha256": "2d2746eca30db31ae96e2d3f9fa1f3a3f5084a33591945e4237439b75cbbc9b1"
+  },
+  "commonPauseTrainingus_2_73_20": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseTrainingus.tls",
+        "texture": "2",
+        "y0": "56",
+        "y1": "112",
+        "EN": "Quit game",
+        "TR": "Oyundan çık",
+        "source_sha": "56c34c0dab2815c84f05401d4908a4023b25a1f4f3baff91666ebeb3de7782b3",
+        "box": "20,17,136,43",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "61746be00f7ad89e4bbe57fe78de73c23e96d88a5cec34ec7cff89aef0532a65",
+        "fr_box": "1,17,155,42",
+        "ge_sha": "73dfecdf2a094d344f0141227166bae51a6591e8a9e93f639da3a9c5fbf46017",
+        "ge_box": "23,4,137,51",
+        "it_sha": "f5479a519e299739e757c758bf69e01f847bdfc9c627528aa394cf5ed5e2d778",
+        "it_box": "11,4,147,55"
+      },
+      "native_texture": [
+        160,
+        168,
+        5,
+        96576
+      ],
+      "roi": [
+        20,
+        73,
+        136,
+        99
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseTrainingus_2_73_20.png",
+    "sha256": "4d4b572c5a864d66a16d8e59903d4aee637fe9fa9e1d44b88fcb212d0e1212ed"
+  },
+  "commonPauseTrainingus_2_129_20": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/commonPauseTrainingus.tls",
+        "texture": "2",
+        "y0": "112",
+        "y1": "168",
+        "EN": "Start over",
+        "TR": "Baştan başla",
+        "source_sha": "56c34c0dab2815c84f05401d4908a4023b25a1f4f3baff91666ebeb3de7782b3",
+        "box": "20,17,136,39",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "61746be00f7ad89e4bbe57fe78de73c23e96d88a5cec34ec7cff89aef0532a65",
+        "fr_box": "4,18,155,39",
+        "ge_sha": "73dfecdf2a094d344f0141227166bae51a6591e8a9e93f639da3a9c5fbf46017",
+        "ge_box": "24,3,135,54",
+        "it_sha": "f5479a519e299739e757c758bf69e01f847bdfc9c627528aa394cf5ed5e2d778",
+        "it_box": "16,17,140,39"
+      },
+      "native_texture": [
+        160,
+        168,
+        5,
+        96576
+      ],
+      "roi": [
+        20,
+        129,
+        136,
+        151
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "commonPauseTrainingus_2_129_20.png",
+    "sha256": "6fddb45e5f9b39e9bcf474b77b8d293f666a202deafb31b6c8ce42baff255595"
+  },
+  "CommonPauseHelpus_1_3_0": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/CommonPauseHelpus.tls",
+        "texture": "1",
+        "y0": "0",
+        "y1": "24",
+        "EN": "Controls",
+        "TR": "Tuşlar",
+        "source_sha": "084bb7eb56763aa8eb0735a30b949f49551166347574450ab96aaa20cb1d4672",
+        "box": "0,3,88,21",
+        "border": "0,65,139",
+        "style": "upright",
+        "fr_sha": "e5db5786924043de4f9ee624675989b75a09d21bc0c95af441d28363ecede0e0",
+        "fr_box": "0,3,121,21",
+        "ge_sha": "7f8ce67ea2a5e4e7c9b7c09ab7418a834e496e07bc8cfd42fabde4e882b4bcff",
+        "ge_box": "0,3,106,24",
+        "it_sha": "81a714ef71156c003d36a964c081a32dbd2f6c6453f9aaca063abe87ae95b496",
+        "it_box": "0,3,88,21"
+      },
+      "native_texture": [
+        128,
+        120,
+        5,
+        24704
+      ],
+      "roi": [
+        0,
+        3,
+        88,
+        21
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "CommonPauseHelpus_1_3_0.png",
+    "sha256": "d9088da42b1f46eb2e7766b6840467169f61af00ee3c9c8b8fd1427c3b2d1553"
+  },
+  "CommonPauseHelpus_1_27_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/CommonPauseHelpus.tls",
+        "texture": "1",
+        "y0": "24",
+        "y1": "48",
+        "EN": "Rules",
+        "TR": "Kurallar",
+        "source_sha": "084bb7eb56763aa8eb0735a30b949f49551166347574450ab96aaa20cb1d4672",
+        "box": "1,3,58,21",
+        "border": "0,65,139",
+        "style": "upright",
+        "fr_sha": "e5db5786924043de4f9ee624675989b75a09d21bc0c95af441d28363ecede0e0",
+        "fr_box": "1,2,69,24",
+        "ge_sha": "7f8ce67ea2a5e4e7c9b7c09ab7418a834e496e07bc8cfd42fabde4e882b4bcff",
+        "ge_box": "1,3,70,24",
+        "it_sha": "81a714ef71156c003d36a964c081a32dbd2f6c6453f9aaca063abe87ae95b496",
+        "it_box": "1,3,71,24"
+      },
+      "native_texture": [
+        128,
+        120,
+        5,
+        24704
+      ],
+      "roi": [
+        1,
+        27,
+        58,
+        45
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "CommonPauseHelpus_1_27_1.png",
+    "sha256": "ac972e03d61fac6a2d19e7f521a831fb8ce7323b765a714c49dcdf6f0159d906"
+  },
+  "CommonPauseHelpus_1_51_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/CommonPauseHelpus.tls",
+        "texture": "1",
+        "y0": "48",
+        "y1": "72",
+        "EN": "Replay",
+        "TR": "Tekrar",
+        "source_sha": "084bb7eb56763aa8eb0735a30b949f49551166347574450ab96aaa20cb1d4672",
+        "box": "1,3,70,24",
+        "border": "0,65,139",
+        "style": "upright",
+        "fr_sha": "e5db5786924043de4f9ee624675989b75a09d21bc0c95af441d28363ecede0e0",
+        "fr_box": "1,3,80,21",
+        "ge_sha": "7f8ce67ea2a5e4e7c9b7c09ab7418a834e496e07bc8cfd42fabde4e882b4bcff",
+        "ge_box": "0,3,121,21",
+        "it_sha": "81a714ef71156c003d36a964c081a32dbd2f6c6453f9aaca063abe87ae95b496",
+        "it_box": "1,3,80,21"
+      },
+      "native_texture": [
+        128,
+        120,
+        5,
+        24704
+      ],
+      "roi": [
+        1,
+        51,
+        70,
+        72
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "CommonPauseHelpus_1_51_1.png",
+    "sha256": "b8ffcd859402cbdd1d751991341b540cf30c1f9c41bc6a5d6f080ac928d22597"
+  },
+  "CommonPauseHelpus_1_75_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/CommonPauseHelpus.tls",
+        "texture": "1",
+        "y0": "72",
+        "y1": "96",
+        "EN": "Back",
+        "TR": "Geri",
+        "source_sha": "084bb7eb56763aa8eb0735a30b949f49551166347574450ab96aaa20cb1d4672",
+        "box": "1,3,50,21",
+        "border": "0,65,139",
+        "style": "upright",
+        "fr_sha": "e5db5786924043de4f9ee624675989b75a09d21bc0c95af441d28363ecede0e0",
+        "fr_box": "1,3,70,21",
+        "ge_sha": "7f8ce67ea2a5e4e7c9b7c09ab7418a834e496e07bc8cfd42fabde4e882b4bcff",
+        "ge_box": "0,3,72,21",
+        "it_sha": "81a714ef71156c003d36a964c081a32dbd2f6c6453f9aaca063abe87ae95b496",
+        "it_box": "1,3,83,21"
+      },
+      "native_texture": [
+        128,
+        120,
+        5,
+        24704
+      ],
+      "roi": [
+        1,
+        75,
+        50,
+        93
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "CommonPauseHelpus_1_75_1.png",
+    "sha256": "90eacf4e593f6f9b227bc9202949a91585a7c3a3812cd196df20cc15038ef6df"
+  },
+  "CommonPauseHelpus_1_99_0": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/CommonPauseHelpus.tls",
+        "texture": "1",
+        "y0": "96",
+        "y1": "120",
+        "EN": "Skip",
+        "TR": "Atla",
+        "source_sha": "084bb7eb56763aa8eb0735a30b949f49551166347574450ab96aaa20cb1d4672",
+        "box": "0,3,46,24",
+        "border": "0,65,139",
+        "style": "upright",
+        "fr_sha": "e5db5786924043de4f9ee624675989b75a09d21bc0c95af441d28363ecede0e0",
+        "fr_box": "1,3,70,21",
+        "ge_sha": "7f8ce67ea2a5e4e7c9b7c09ab7418a834e496e07bc8cfd42fabde4e882b4bcff",
+        "ge_box": "1,0,115,24",
+        "it_sha": "81a714ef71156c003d36a964c081a32dbd2f6c6453f9aaca063abe87ae95b496",
+        "it_box": "0,3,54,21"
+      },
+      "native_texture": [
+        128,
+        120,
+        5,
+        24704
+      ],
+      "roi": [
+        0,
+        99,
+        46,
+        120
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "CommonPauseHelpus_1_99_0.png",
+    "sha256": "1ac174fcd4103b38fda384339c1c85272b815a21fb0611a58eb2030b18eb9c0e"
+  },
+  "CommonInputHelpus_1_3_32": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/CommonInputHelpus.tls",
+        "texture": "1",
+        "y0": "0",
+        "y1": "24",
+        "EN": "Next",
+        "TR": "İleri",
+        "source_sha": "178752edaf4b1192884c5e2464d4022eb63aee37de7dc0d593ef9b85d6846a44",
+        "box": "32,3,79,21",
+        "border": "0,65,139",
+        "style": "upright",
+        "fr_sha": "83358f66ca63930989598b6be284a4924a4bb42a61f404df604b1433d8460e8e",
+        "fr_box": "2,3,79,21",
+        "ge_sha": "58a9b68c025d34083fa4db1ccc0ecd09e6c0378edd32ed7eeab697e0915258f6",
+        "ge_box": "12,3,79,21",
+        "it_sha": "a686c0dfb568c7eeb81d95de2345752f18e5d9ba831bb5156825bf9d47b92fb1",
+        "it_box": "12,3,78,21"
+      },
+      "native_texture": [
+        128,
+        128,
+        5,
+        39104
+      ],
+      "roi": [
+        32,
+        3,
+        79,
+        21
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "CommonInputHelpus_1_3_32.png",
+    "sha256": "bd440cff72c2167dde81fec62b3932922428433657d0235c8ab14183b5c4baed"
+  },
+  "CommonInputHelpus_1_27_2": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/CommonInputHelpus.tls",
+        "texture": "1",
+        "y0": "24",
+        "y1": "48",
+        "EN": "Back",
+        "TR": "Geri",
+        "source_sha": "178752edaf4b1192884c5e2464d4022eb63aee37de7dc0d593ef9b85d6846a44",
+        "box": "2,3,51,21",
+        "border": "0,65,139",
+        "style": "upright",
+        "fr_sha": "83358f66ca63930989598b6be284a4924a4bb42a61f404df604b1433d8460e8e",
+        "fr_box": "2,3,70,21",
+        "ge_sha": "58a9b68c025d34083fa4db1ccc0ecd09e6c0378edd32ed7eeab697e0915258f6",
+        "ge_box": "3,2,73,21",
+        "it_sha": "a686c0dfb568c7eeb81d95de2345752f18e5d9ba831bb5156825bf9d47b92fb1",
+        "it_box": "2,3,79,21"
+      },
+      "native_texture": [
+        128,
+        128,
+        5,
+        39104
+      ],
+      "roi": [
+        2,
+        27,
+        51,
+        45
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "CommonInputHelpus_1_27_2.png",
+    "sha256": "90eacf4e593f6f9b227bc9202949a91585a7c3a3812cd196df20cc15038ef6df"
+  },
+  "CommonInputHelpus_1_51_34": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/CommonInputHelpus.tls",
+        "texture": "1",
+        "y0": "48",
+        "y1": "72",
+        "EN": "Skip",
+        "TR": "Atla",
+        "source_sha": "178752edaf4b1192884c5e2464d4022eb63aee37de7dc0d593ef9b85d6846a44",
+        "box": "34,3,79,24",
+        "border": "0,65,139",
+        "style": "upright",
+        "fr_sha": "83358f66ca63930989598b6be284a4924a4bb42a61f404df604b1433d8460e8e",
+        "fr_box": "11,3,79,21",
+        "ge_sha": "58a9b68c025d34083fa4db1ccc0ecd09e6c0378edd32ed7eeab697e0915258f6",
+        "ge_box": "2,1,79,23",
+        "it_sha": "a686c0dfb568c7eeb81d95de2345752f18e5d9ba831bb5156825bf9d47b92fb1",
+        "it_box": "26,3,79,21"
+      },
+      "native_texture": [
+        128,
+        128,
+        5,
+        39104
+      ],
+      "roi": [
+        34,
+        51,
+        79,
+        72
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "CommonInputHelpus_1_51_34.png",
+    "sha256": "849cc18c5e1c9f726de35df4bcf8458e9fd76ccdcedf01a0024d0828737dd5a2"
+  },
+  "CommonInputHelpus_1_76_3": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/CommonInputHelpus.tls",
+        "texture": "1",
+        "y0": "72",
+        "y1": "96",
+        "EN": "Exit",
+        "TR": "Çıkış",
+        "source_sha": "178752edaf4b1192884c5e2464d4022eb63aee37de7dc0d593ef9b85d6846a44",
+        "box": "3,4,43,22",
+        "border": "0,65,139",
+        "style": "upright",
+        "fr_sha": "83358f66ca63930989598b6be284a4924a4bb42a61f404df604b1433d8460e8e",
+        "fr_box": "2,4,75,24",
+        "ge_sha": "58a9b68c025d34083fa4db1ccc0ecd09e6c0378edd32ed7eeab697e0915258f6",
+        "ge_box": "2,4,79,22",
+        "it_sha": "a686c0dfb568c7eeb81d95de2345752f18e5d9ba831bb5156825bf9d47b92fb1",
+        "it_box": "2,4,44,22"
+      },
+      "native_texture": [
+        128,
+        128,
+        5,
+        39104
+      ],
+      "roi": [
+        3,
+        76,
+        43,
+        94
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "CommonInputHelpus_1_76_3.png",
+    "sha256": "e45adf5b34392928b17c7abf42f7685299dc3a2ec310903864c87ee77a9a9f61"
+  },
+  "SelectDataus_7_6_33": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/SelectDataus.tls",
+        "texture": "7",
+        "y0": "0",
+        "y1": "32",
+        "EN": "Delete data",
+        "TR": "Veriyi sil",
+        "source_sha": "8dd45f580ab7f6f45ec74110396b9949eb82be4558b00566678187310db80976",
+        "box": "33,6,174,27",
+        "border": "0,65,139",
+        "style": "upright-right",
+        "fr_sha": "224d7bcc6ec2b5df56b9da9c884f87085f815acca5d0a4d6cac121b7c53814ea",
+        "fr_box": "1,5,174,27",
+        "ge_sha": "ccda5f5babc2b370b45008dae407efcb5bf489b515986ff3bb213ba3df44a53c",
+        "ge_box": "73,5,173,27",
+        "it_sha": "2e1f7aa815fa0efc9651d736c9495a8a6b38082b72166b1d09004f9925f478a9",
+        "it_box": "50,6,174,28"
+      },
+      "native_texture": [
+        176,
+        96,
+        5,
+        268640
+      ],
+      "roi": [
+        33,
+        6,
+        174,
+        27
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "SelectDataus_7_6_33.png",
+    "sha256": "42a746d9e48c65348ed47402133457b2139a3263200fd8b224a6a4303c8832ad"
+  },
+  "SelectDataus_7_35_16": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/SelectDataus.tls",
+        "texture": "7",
+        "y0": "32",
+        "y1": "64",
+        "EN": "Current tokens",
+        "TR": "Mevcut jetonlar",
+        "source_sha": "8dd45f580ab7f6f45ec74110396b9949eb82be4558b00566678187310db80976",
+        "box": "16,3,175,26",
+        "border": "8,41,98",
+        "style": "italic-right",
+        "fr_sha": "224d7bcc6ec2b5df56b9da9c884f87085f815acca5d0a4d6cac121b7c53814ea",
+        "fr_box": "21,3,175,26",
+        "ge_sha": "ccda5f5babc2b370b45008dae407efcb5bf489b515986ff3bb213ba3df44a53c",
+        "ge_box": "3,3,175,26",
+        "it_sha": "2e1f7aa815fa0efc9651d736c9495a8a6b38082b72166b1d09004f9925f478a9",
+        "it_box": "23,3,175,26"
+      },
+      "native_texture": [
+        176,
+        96,
+        5,
+        268640
+      ],
+      "roi": [
+        16,
+        35,
+        175,
+        58
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "SelectDataus_7_35_16.png",
+    "sha256": "e95ef4ff2bb6f91e2e799ee567bf44f5e05fe631e26d9f73291043cfa1344429"
+  },
+  "SelectDataus_7_67_20": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/SelectDataus.tls",
+        "texture": "7",
+        "y0": "64",
+        "y1": "96",
+        "EN": "Tokens to give",
+        "TR": "Verilecek jetonlar",
+        "source_sha": "8dd45f580ab7f6f45ec74110396b9949eb82be4558b00566678187310db80976",
+        "box": "20,3,174,30",
+        "border": "8,41,98",
+        "style": "italic-right",
+        "fr_sha": "224d7bcc6ec2b5df56b9da9c884f87085f815acca5d0a4d6cac121b7c53814ea",
+        "fr_box": "2,2,176,26",
+        "ge_sha": "ccda5f5babc2b370b45008dae407efcb5bf489b515986ff3bb213ba3df44a53c",
+        "ge_box": "1,3,176,30",
+        "it_sha": "2e1f7aa815fa0efc9651d736c9495a8a6b38082b72166b1d09004f9925f478a9",
+        "it_box": "9,3,174,26"
+      },
+      "native_texture": [
+        176,
+        96,
+        5,
+        268640
+      ],
+      "roi": [
+        20,
+        67,
+        174,
+        94
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "SelectDataus_7_67_20.png",
+    "sha256": "38dd0b4afebd496a44b438f373d96e058c100d6e7b8f39f9ccbc5d5f037febf3"
+  },
+  "SelectDataWindowus_2_6_33": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/SelectDataWindowus.tls",
+        "texture": "2",
+        "y0": "0",
+        "y1": "32",
+        "EN": "Delete data",
+        "TR": "Veriyi sil",
+        "source_sha": "831186e6bda8dd77a61ffb43ca2888ac49d729919ce0373bbb5d8843fe12492a",
+        "box": "33,6,174,27",
+        "border": "0,65,139",
+        "style": "upright-right",
+        "fr_sha": "cf7734059e077f67635ad8cd005b95c610d31b66b8c35aedc6c27fc8cddc5b92",
+        "fr_box": "1,5,174,27",
+        "ge_sha": "c74a0b4ebeff8a891c00fc7649918753f9358f7ab45cdab67aeee0b0816f685e",
+        "ge_box": "73,5,173,27",
+        "it_sha": "2bae6b428afcb0b34b16f55a4095a81007905cbbbaafead9c01223aa6e35f164",
+        "it_box": "50,6,174,28"
+      },
+      "native_texture": [
+        176,
+        96,
+        5,
+        26944
+      ],
+      "roi": [
+        33,
+        6,
+        174,
+        27
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "SelectDataWindowus_2_6_33.png",
+    "sha256": "42a746d9e48c65348ed47402133457b2139a3263200fd8b224a6a4303c8832ad"
+  },
+  "SelectDataWindowus_2_35_16": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/SelectDataWindowus.tls",
+        "texture": "2",
+        "y0": "32",
+        "y1": "64",
+        "EN": "Current tokens",
+        "TR": "Mevcut jetonlar",
+        "source_sha": "831186e6bda8dd77a61ffb43ca2888ac49d729919ce0373bbb5d8843fe12492a",
+        "box": "16,3,175,26",
+        "border": "8,41,98",
+        "style": "italic-right",
+        "fr_sha": "cf7734059e077f67635ad8cd005b95c610d31b66b8c35aedc6c27fc8cddc5b92",
+        "fr_box": "21,3,175,26",
+        "ge_sha": "c74a0b4ebeff8a891c00fc7649918753f9358f7ab45cdab67aeee0b0816f685e",
+        "ge_box": "3,3,175,26",
+        "it_sha": "2bae6b428afcb0b34b16f55a4095a81007905cbbbaafead9c01223aa6e35f164",
+        "it_box": "23,3,175,26"
+      },
+      "native_texture": [
+        176,
+        96,
+        5,
+        26944
+      ],
+      "roi": [
+        16,
+        35,
+        175,
+        58
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "SelectDataWindowus_2_35_16.png",
+    "sha256": "e95ef4ff2bb6f91e2e799ee567bf44f5e05fe631e26d9f73291043cfa1344429"
+  },
+  "SelectDataWindowus_2_67_20": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/SelectDataWindowus.tls",
+        "texture": "2",
+        "y0": "64",
+        "y1": "96",
+        "EN": "Tokens to give",
+        "TR": "Verilecek jetonlar",
+        "source_sha": "831186e6bda8dd77a61ffb43ca2888ac49d729919ce0373bbb5d8843fe12492a",
+        "box": "20,3,174,30",
+        "border": "8,41,98",
+        "style": "italic-right",
+        "fr_sha": "cf7734059e077f67635ad8cd005b95c610d31b66b8c35aedc6c27fc8cddc5b92",
+        "fr_box": "2,2,176,26",
+        "ge_sha": "c74a0b4ebeff8a891c00fc7649918753f9358f7ab45cdab67aeee0b0816f685e",
+        "ge_box": "1,3,176,30",
+        "it_sha": "2bae6b428afcb0b34b16f55a4095a81007905cbbbaafead9c01223aa6e35f164",
+        "it_box": "9,3,174,26"
+      },
+      "native_texture": [
+        176,
+        96,
+        5,
+        26944
+      ],
+      "roi": [
+        20,
+        67,
+        174,
+        94
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "SelectDataWindowus_2_67_20.png",
+    "sha256": "38dd0b4afebd496a44b438f373d96e058c100d6e7b8f39f9ccbc5d5f037febf3"
+  },
+  "TopMenuus_3_2_7": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/TopMenuus.tls",
+        "texture": "3",
+        "y0": "0",
+        "y1": "32",
+        "EN": "Winter Games",
+        "TR": "Kış Oyunları",
+        "source_sha": "a247fc9bdec0771c1985dd23972fe413bfd9798486a147aab211939ed5054b04",
+        "box": "7,2,212,30",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "9eeb777c85ed7fb1b8e2cc0cb84748044e27fbb9a49aa22388f707d2dbce4ded",
+        "fr_box": "13,3,202,30",
+        "ge_sha": "1787da34da6fe69b3bf53aa4527caf32443f456a2e0f4d02d1fcd501dbbb8fbc",
+        "ge_box": "14,1,204,32",
+        "it_sha": "cf70a3164821cbbae3254a0362ca6876d5b5b836e51d65e15e75b78c3fcc7d63",
+        "it_box": "2,0,214,32"
+      },
+      "native_texture": [
+        216,
+        32,
+        5,
+        401024
+      ],
+      "roi": [
+        7,
+        2,
+        212,
+        30
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "TopMenuus_3_2_7.png",
+    "sha256": "eb879fda7042b4e6b4af3a56e107cda9a1d1bbd1f877bd30060a4454f6e24e93"
+  },
+  "TopMenuus_4_3_0": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/TopMenuus.tls",
+        "texture": "4",
+        "y0": "0",
+        "y1": "32",
+        "EN": "Party Games",
+        "TR": "Parti Oyunları",
+        "source_sha": "a247fc9bdec0771c1985dd23972fe413bfd9798486a147aab211939ed5054b04",
+        "box": "0,3,120,32",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "9eeb777c85ed7fb1b8e2cc0cb84748044e27fbb9a49aa22388f707d2dbce4ded",
+        "fr_box": "14,3,107,32",
+        "ge_sha": "1787da34da6fe69b3bf53aa4527caf32443f456a2e0f4d02d1fcd501dbbb8fbc",
+        "ge_box": "0,3,120,32",
+        "it_sha": "cf70a3164821cbbae3254a0362ca6876d5b5b836e51d65e15e75b78c3fcc7d63",
+        "it_box": "4,3,117,32"
+      },
+      "native_texture": [
+        120,
+        96,
+        5,
+        414848
+      ],
+      "roi": [
+        0,
+        3,
+        120,
+        32
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "TopMenuus_4_3_0.png",
+    "sha256": "cd504e018d01f709fefab63e71f0240cdf1f615d6b900e3f11fe672b9c829496"
+  },
+  "TopMenuus_4_35_2": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/TopMenuus.tls",
+        "texture": "4",
+        "y0": "32",
+        "y1": "64",
+        "EN": "Shopping",
+        "TR": "Alışveriş",
+        "source_sha": "a247fc9bdec0771c1985dd23972fe413bfd9798486a147aab211939ed5054b04",
+        "box": "2,3,116,32",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "9eeb777c85ed7fb1b8e2cc0cb84748044e27fbb9a49aa22388f707d2dbce4ded",
+        "fr_box": "2,3,116,32",
+        "ge_sha": "1787da34da6fe69b3bf53aa4527caf32443f456a2e0f4d02d1fcd501dbbb8fbc",
+        "ge_box": "2,3,118,27",
+        "it_sha": "cf70a3164821cbbae3254a0362ca6876d5b5b836e51d65e15e75b78c3fcc7d63",
+        "it_box": "2,3,116,32"
+      },
+      "native_texture": [
+        120,
+        96,
+        5,
+        414848
+      ],
+      "roi": [
+        2,
+        35,
+        116,
+        64
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "TopMenuus_4_35_2.png",
+    "sha256": "bc8c026dcccb6decb148d6639ed3190ac8a17e86bd025f4e4bc70dde7f1ef6a4"
+  },
+  "TopMenuus_4_66_9": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/TopMenuus.tls",
+        "texture": "4",
+        "y0": "64",
+        "y1": "96",
+        "EN": "Records",
+        "TR": "Rekorlar",
+        "source_sha": "a247fc9bdec0771c1985dd23972fe413bfd9798486a147aab211939ed5054b04",
+        "box": "9,2,111,27",
+        "border": "8,41,98",
+        "style": "italic",
+        "fr_sha": "9eeb777c85ed7fb1b8e2cc0cb84748044e27fbb9a49aa22388f707d2dbce4ded",
+        "fr_box": "9,2,111,27",
+        "ge_sha": "1787da34da6fe69b3bf53aa4527caf32443f456a2e0f4d02d1fcd501dbbb8fbc",
+        "ge_box": "9,3,112,28",
+        "it_sha": "cf70a3164821cbbae3254a0362ca6876d5b5b836e51d65e15e75b78c3fcc7d63",
+        "it_box": "16,2,106,27"
+      },
+      "native_texture": [
+        120,
+        96,
+        5,
+        414848
+      ],
+      "roi": [
+        9,
+        66,
+        111,
+        91
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "TopMenuus_4_66_9.png",
+    "sha256": "9a317a2d265b8124a534dc5e82ee936c330193ea073bfe3826f0de2b12538e67"
+  },
+  "menuTitleHeaderus_5_3_0": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "5",
+        "y0": "0",
+        "y1": "24",
+        "EN": "2-person team",
+        "TR": "2 kişilik takım",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "0,3,79,23",
+        "border": "0,57,82",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "0,0,79,23",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "0,3,79,21",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "0,2,79,22"
+      },
+      "native_texture": [
+        80,
+        216,
+        5,
+        53600
+      ],
+      "roi": [
+        0,
+        3,
+        79,
+        23
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_5_3_0.png",
+    "sha256": "5babb071c3e32c691033225b8e03bd515971f32b9edc4ba278f49bf8a0087435"
+  },
+  "menuTitleHeaderus_5_27_11": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "5",
+        "y0": "24",
+        "y1": "48",
+        "EN": "Team",
+        "TR": "Takım",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "11,3,70,24",
+        "border": "0,57,82",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "11,0,69,23",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "11,2,70,23",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "9,3,72,21"
+      },
+      "native_texture": [
+        80,
+        216,
+        5,
+        53600
+      ],
+      "roi": [
+        11,
+        27,
+        70,
+        48
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_5_27_11.png",
+    "sha256": "8b35ae903365e0abcd915d8ba406b2e6340fc148dbd9cab485870b0cf49d6543"
+  },
+  "menuTitleHeaderus_5_51_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "5",
+        "y0": "48",
+        "y1": "72",
+        "EN": "Individual",
+        "TR": "Bireysel",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "1,3,80,24",
+        "border": "0,57,82",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "1,2,80,23",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "7,2,72,23",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "0,3,80,21"
+      },
+      "native_texture": [
+        80,
+        216,
+        5,
+        53600
+      ],
+      "roi": [
+        1,
+        51,
+        80,
+        72
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_5_51_1.png",
+    "sha256": "e475a70d562c62125d78ac22561af88d377481341909fee3f2abdf650a34ac62"
+  },
+  "menuTitleHeaderus_5_79_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "5",
+        "y0": "72",
+        "y1": "96",
+        "EN": "Individual Match",
+        "TR": "Tekli maç",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "1,7,80,23",
+        "border": "0,57,82",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "1,3,80,22",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "0,4,79,20",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "1,4,80,19"
+      },
+      "native_texture": [
+        80,
+        216,
+        5,
+        53600
+      ],
+      "roi": [
+        1,
+        79,
+        80,
+        95
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_5_79_1.png",
+    "sha256": "39df2c00d07b3379a738294b854233c658b8728ca77159e34935db986ea186de"
+  },
+  "menuTitleHeaderus_5_98_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "5",
+        "y0": "96",
+        "y1": "120",
+        "EN": "4 Player Co-op",
+        "TR": "4'lü iş birliği",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "1,2,80,24",
+        "border": "0,57,82",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "0,3,79,21",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "2,4,79,21",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "0,3,80,21"
+      },
+      "native_texture": [
+        80,
+        216,
+        5,
+        53600
+      ],
+      "roi": [
+        1,
+        98,
+        80,
+        120
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_5_98_1.png",
+    "sha256": "efe23b4ab5c88f87ae0bf3203cf3c939b29942f7067690411383ff7cb439bd7b"
+  },
+  "menuTitleHeaderus_5_122_2": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "5",
+        "y0": "120",
+        "y1": "144",
+        "EN": "2-on-2",
+        "TR": "2'ye 2",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "2,2,79,24",
+        "border": "0,57,82",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "0,3,80,21",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "0,2,80,22",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "0,3,80,21"
+      },
+      "native_texture": [
+        80,
+        216,
+        5,
+        53600
+      ],
+      "roi": [
+        2,
+        122,
+        79,
+        144
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_5_122_2.png",
+    "sha256": "538ed6d85e28fa45750d36e19db0d03ec44c0de78aeb0ee752487e9f7b13115f"
+  },
+  "menuTitleHeaderus_5_146_0": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "5",
+        "y0": "144",
+        "y1": "168",
+        "EN": "Instructions",
+        "TR": "Talimatlar",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "0,2,80,23",
+        "border": "0,57,82",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "0,4,80,21",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "1,2,80,21",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "1,3,80,22"
+      },
+      "native_texture": [
+        80,
+        216,
+        5,
+        53600
+      ],
+      "roi": [
+        0,
+        146,
+        80,
+        167
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_5_146_0.png",
+    "sha256": "87a0cb7052c7f59523305c84e542af843b615fb5fcad570bf1a558b2c98ddaa2"
+  },
+  "menuTitleHeaderus_8_1_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "8",
+        "y0": "0",
+        "y1": "24",
+        "EN": "Rules",
+        "TR": "Kurallar",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "1,1,74,20",
+        "border": "8,41,98",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "1,0,89,23",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "1,1,90,23",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "2,1,91,23"
+      },
+      "native_texture": [
+        224,
+        192,
+        5,
+        143968
+      ],
+      "roi": [
+        1,
+        1,
+        74,
+        20
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_8_1_1.png",
+    "sha256": "b8c3a310b3a38432fb758e632e88eaa8d7c739b7fb0a88d9e351a80190d94c87"
+  },
+  "menuTitleHeaderus_8_24_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "8",
+        "y0": "24",
+        "y1": "48",
+        "EN": "Controls",
+        "TR": "Tuşlar",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "1,0,112,20",
+        "border": "8,41,98",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "1,1,156,20",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "1,1,135,23",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "2,1,115,20"
+      },
+      "native_texture": [
+        224,
+        192,
+        5,
+        143968
+      ],
+      "roi": [
+        1,
+        24,
+        112,
+        44
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_8_24_1.png",
+    "sha256": "d82acc7709ad5fad5828be415d2e2043952b231f51a246ca7e3fc19d1b85653a"
+  },
+  "menuTitleHeaderus_8_49_2": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "8",
+        "y0": "48",
+        "y1": "72",
+        "EN": "Tips",
+        "TR": "İpuçları",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "2,1,56,23",
+        "border": "8,41,98",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "0,2,104,21",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "2,1,72,23",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "3,1,109,23"
+      },
+      "native_texture": [
+        224,
+        192,
+        5,
+        143968
+      ],
+      "roi": [
+        2,
+        49,
+        56,
+        71
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_8_49_2.png",
+    "sha256": "8b3205ea9b4bbe96453cc4ba3690bb3ba97df44062c7a1dff4a07b1d57a8f629"
+  },
+  "menuTitleHeaderus_8_73_2": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "8",
+        "y0": "72",
+        "y1": "96",
+        "EN": "Tricks",
+        "TR": "Akrobasi",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "2,1,80,20",
+        "border": "8,41,98",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "1,1,98,23",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "2,1,80,20",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "1,1,131,20"
+      },
+      "native_texture": [
+        224,
+        192,
+        5,
+        143968
+      ],
+      "roi": [
+        2,
+        73,
+        80,
+        92
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_8_73_2.png",
+    "sha256": "b84a11cbe99eed5bcea8ac181b6629cbccec5015f21efe0d893afad01ffce0a8"
+  },
+  "menuTitleHeaderus_8_97_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "8",
+        "y0": "96",
+        "y1": "120",
+        "EN": "Items",
+        "TR": "Eşyalar",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "1,1,73,20",
+        "border": "8,41,98",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "1,1,86,23",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "1,1,170,23",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "2,1,99,23"
+      },
+      "native_texture": [
+        224,
+        192,
+        5,
+        143968
+      ],
+      "roi": [
+        1,
+        97,
+        73,
+        116
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_8_97_1.png",
+    "sha256": "9a754187f4b0fd04358334cba41e5d6380ea8dc9b8b7f81f216fddd069134e33"
+  },
+  "menuTitleHeaderus_8_121_2": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "8",
+        "y0": "120",
+        "y1": "144",
+        "EN": "Team setup",
+        "TR": "Takım ayarı",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "2,1,150,23",
+        "border": "8,41,98",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "1,0,213,23",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "2,1,214,23",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "2,1,223,23"
+      },
+      "native_texture": [
+        224,
+        192,
+        5,
+        143968
+      ],
+      "roi": [
+        2,
+        121,
+        150,
+        143
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_8_121_2.png",
+    "sha256": "261688c8bf2e079ae44d6c43b0c4877b90b7f4aa50f81566cba0521ff20bb633"
+  },
+  "menuTitleHeaderus_8_144_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "8",
+        "y0": "144",
+        "y1": "168",
+        "EN": "Select music",
+        "TR": "Müzik seç",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "1,0,167,20",
+        "border": "8,41,98",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "1,1,208,24",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "1,1,220,20",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "2,1,217,20"
+      },
+      "native_texture": [
+        224,
+        192,
+        5,
+        143968
+      ],
+      "roi": [
+        1,
+        144,
+        167,
+        164
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_8_144_1.png",
+    "sha256": "079cfe55b9003a95b742de68c4260e6f83bdc2eb33f0e42ec46db9aa781d746f"
+  },
+  "menuTitleHeaderus_8_168_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/menuTitleHeaderus.tls",
+        "texture": "8",
+        "y0": "168",
+        "y1": "192",
+        "EN": "Select style",
+        "TR": "Stil seç",
+        "source_sha": "0e2c4e8eec553392c4476d820bdf7f8e6d7414141abfdfd03e8b3c9494388100",
+        "box": "1,0,154,23",
+        "border": "8,41,98",
+        "fr_sha": "07675784c545805fe255bc6a3dba4775e3112272bd5627ffa66a2986502ce1c0",
+        "fr_box": "1,0,163,23",
+        "ge_sha": "fac1a8be9a0437f8db2ea628cc5908f9a3e88b75bb25f486ac370d18f49c035c",
+        "ge_box": "1,1,189,20",
+        "it_sha": "ad7862e66edf3bb355f1cc1352a30bbcd14316e472387795b7193f016911ba29",
+        "it_box": "2,1,192,20"
+      },
+      "native_texture": [
+        224,
+        192,
+        5,
+        143968
+      ],
+      "roi": [
+        1,
+        168,
+        154,
+        191
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "menuTitleHeaderus_8_168_1.png",
+    "sha256": "b231682886588edaa3cb31e97a6450fb74315c9c4a2ada71b6b16dd1d828aa72"
+  },
+  "SportsSelectus_2_3_2": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/SportsSelectus.tls",
+        "texture": "2",
+        "y0": "0",
+        "y1": "40",
+        "EN": "Olympic Events",
+        "TR": "Olimpik\nEtkinlikler",
+        "style": "left-bottom-narrow",
+        "stroke": "9",
+        "source_sha": "f164e572ded7be6c1495e71de587326d37844e8d8e3bf5d06186bad178306b9f",
+        "box": "2,20,97,39",
+        "roi": "2,3,97,39",
+        "border": "8,41,98",
+        "fr_sha": "9e939511d047b3a1b22e7f5515048cd41a7b89ea06a52062fa1f6ec4f88dc4bb",
+        "fr_box": "2,3,97,38",
+        "ge_sha": "bf1eb1b187d9e95b9aaebaa922b68ba6a64f35f6f0565b38ac4dd2e63f35bc49",
+        "ge_box": "3,7,96,39",
+        "it_sha": "6b12d3f8bbcb2e36cb6222569b2396efa02653069275363178b9e372d26cda27",
+        "it_box": "2,19,97,38"
+      },
+      "native_texture": [
+        104,
+        80,
+        5,
+        1078272
+      ],
+      "roi": [
+        2,
+        3,
+        97,
+        39
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "SportsSelectus_2_3_2.png",
+    "sha256": "ceed2fe8ff0384c1fd41a9d874828367dd708f4d387cb1b63f3bb498164f4e2e"
+  },
+  "SportsSelectus_2_57_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/SportsSelectus.tls",
+        "texture": "2",
+        "y0": "40",
+        "y1": "80",
+        "EN": "Dream Events",
+        "TR": "Hayal Etkinlikleri",
+        "style": "left-bottom-narrow",
+        "stroke": "9",
+        "source_sha": "f164e572ded7be6c1495e71de587326d37844e8d8e3bf5d06186bad178306b9f",
+        "box": "1,20,96,38",
+        "roi": "1,17,96,40",
+        "border": "8,41,98",
+        "fr_sha": "9e939511d047b3a1b22e7f5515048cd41a7b89ea06a52062fa1f6ec4f88dc4bb",
+        "fr_box": "2,17,95,40",
+        "ge_sha": "bf1eb1b187d9e95b9aaebaa922b68ba6a64f35f6f0565b38ac4dd2e63f35bc49",
+        "ge_box": "1,19,96,39",
+        "it_sha": "6b12d3f8bbcb2e36cb6222569b2396efa02653069275363178b9e372d26cda27",
+        "it_box": "1,19,96,39"
+      },
+      "native_texture": [
+        104,
+        80,
+        5,
+        1078272
+      ],
+      "roi": [
+        1,
+        57,
+        96,
+        80
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "SportsSelectus_2_57_1.png",
+    "sha256": "87bc7a99d0b07a5aadefcc04ad2337578356b7a871af465e5357ace9c6993a39"
+  },
+  "SportsSelectus_10_33_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/SportsSelectus.tls",
+        "texture": "10",
+        "y0": "0",
+        "y1": "64",
+        "EN": "Individual",
+        "TR": "Bireysel",
+        "style": "right",
+        "stroke": "12",
+        "source_sha": "f164e572ded7be6c1495e71de587326d37844e8d8e3bf5d06186bad178306b9f",
+        "box": "1,33,134,59",
+        "roi": "1,33,134,59",
+        "border": "8,41,98",
+        "fr_sha": "9e939511d047b3a1b22e7f5515048cd41a7b89ea06a52062fa1f6ec4f88dc4bb",
+        "fr_box": "1,33,134,59",
+        "ge_sha": "bf1eb1b187d9e95b9aaebaa922b68ba6a64f35f6f0565b38ac4dd2e63f35bc49",
+        "ge_box": "50,33,134,59",
+        "it_sha": "6b12d3f8bbcb2e36cb6222569b2396efa02653069275363178b9e372d26cda27",
+        "it_box": "3,33,134,59"
+      },
+      "native_texture": [
+        136,
+        128,
+        5,
+        1821184
+      ],
+      "roi": [
+        1,
+        33,
+        134,
+        59
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "SportsSelectus_10_33_1.png",
+    "sha256": "26bfe592d12c38014d24fdb1732e616f74038dc95fe79bf220299c9782c68a36"
+  },
+  "SportsSelectus_10_92_25": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/SportsSelectus.tls",
+        "texture": "10",
+        "y0": "64",
+        "y1": "128",
+        "EN": "Team",
+        "TR": "Takım",
+        "style": "right",
+        "stroke": "12",
+        "source_sha": "f164e572ded7be6c1495e71de587326d37844e8d8e3bf5d06186bad178306b9f",
+        "box": "64,33,134,58",
+        "roi": "25,28,134,62",
+        "border": "8,41,98",
+        "fr_sha": "9e939511d047b3a1b22e7f5515048cd41a7b89ea06a52062fa1f6ec4f88dc4bb",
+        "fr_box": "42,28,133,62",
+        "ge_sha": "bf1eb1b187d9e95b9aaebaa922b68ba6a64f35f6f0565b38ac4dd2e63f35bc49",
+        "ge_box": "64,33,134,58",
+        "it_sha": "6b12d3f8bbcb2e36cb6222569b2396efa02653069275363178b9e372d26cda27",
+        "it_box": "25,33,134,62"
+      },
+      "native_texture": [
+        136,
+        128,
+        5,
+        1821184
+      ],
+      "roi": [
+        25,
+        92,
+        134,
+        126
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "SportsSelectus_10_92_25.png",
+    "sha256": "2d07a952c8b6a7f5d2073e411018d61c8a2e796a2f3cd54b59153a8b34936444"
+  },
+  "OlympicMenuRecordus_1_6_39": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/OlympicMenuRecordus.tls",
+        "texture": "1",
+        "y0": "0",
+        "y1": "40",
+        "EN": "Top Records",
+        "TR": "En İyi Rekorlar",
+        "style": "center",
+        "stroke": "12",
+        "source_sha": "a53bc5346efa91b63cf9b40c38eb2fe607c55694b57f22b130adf62c4754ebce",
+        "box": "81,6,282,39",
+        "roi": "39,6,322,39",
+        "border": "8,41,98",
+        "fr_sha": "86c0fab6433b5c4afb53b34260947c29528785f4aadc5d6d465159801cf88f6b",
+        "fr_box": "39,6,322,34",
+        "ge_sha": "c6aca3cfa5a75741e1596e21cd7660c9defa545335b63a9b47f01fafa5765385",
+        "ge_box": "58,6,303,39",
+        "it_sha": "072aefd3bc685252040ec8a00c86db2c8fdb9338fc0bad8c0ec74576f2d8012c",
+        "it_box": "56,6,304,39"
+      },
+      "native_texture": [
+        360,
+        240,
+        5,
+        377024
+      ],
+      "roi": [
+        39,
+        6,
+        322,
+        39
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "OlympicMenuRecordus_1_6_39.png",
+    "sha256": "dd027f653425fdebbb5c3c485f2221779356fc4bba44adff1b6af9839bbf9283"
+  },
+  "OlympicMenuRecordus_1_46_36": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/OlympicMenuRecordus.tls",
+        "texture": "1",
+        "y0": "40",
+        "y1": "80",
+        "EN": "Award Gallery",
+        "TR": "Ödül Galerisi",
+        "style": "center",
+        "stroke": "12",
+        "source_sha": "a53bc5346efa91b63cf9b40c38eb2fe607c55694b57f22b130adf62c4754ebce",
+        "box": "65,6,293,39",
+        "roi": "36,6,325,39",
+        "border": "8,41,98",
+        "fr_sha": "86c0fab6433b5c4afb53b34260947c29528785f4aadc5d6d465159801cf88f6b",
+        "fr_box": "145,6,218,34",
+        "ge_sha": "c6aca3cfa5a75741e1596e21cd7660c9defa545335b63a9b47f01fafa5765385",
+        "ge_box": "83,6,277,39",
+        "it_sha": "072aefd3bc685252040ec8a00c86db2c8fdb9338fc0bad8c0ec74576f2d8012c",
+        "it_box": "36,6,325,39"
+      },
+      "native_texture": [
+        360,
+        240,
+        5,
+        377024
+      ],
+      "roi": [
+        36,
+        46,
+        325,
+        79
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "OlympicMenuRecordus_1_46_36.png",
+    "sha256": "2078a4e9c9fe6b70a2ab5ea6191b5cb908a477fc0178c964e1bd24c92c4f803a"
+  },
+  "OlympicMenuRecordus_1_86_2": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/OlympicMenuRecordus.tls",
+        "texture": "1",
+        "y0": "80",
+        "y1": "120",
+        "EN": "Nintendo WFC Rankings",
+        "TR": "Nintendo WFC Sıralaması",
+        "style": "center",
+        "stroke": "12",
+        "source_sha": "a53bc5346efa91b63cf9b40c38eb2fe607c55694b57f22b130adf62c4754ebce",
+        "box": "11,6,352,39",
+        "roi": "2,6,359,39",
+        "border": "8,41,98",
+        "fr_sha": "86c0fab6433b5c4afb53b34260947c29528785f4aadc5d6d465159801cf88f6b",
+        "fr_box": "3,6,358,34",
+        "ge_sha": "c6aca3cfa5a75741e1596e21cd7660c9defa545335b63a9b47f01fafa5765385",
+        "ge_box": "3,6,358,39",
+        "it_sha": "072aefd3bc685252040ec8a00c86db2c8fdb9338fc0bad8c0ec74576f2d8012c",
+        "it_box": "2,6,359,34"
+      },
+      "native_texture": [
+        360,
+        240,
+        5,
+        377024
+      ],
+      "roi": [
+        2,
+        86,
+        359,
+        119
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "OlympicMenuRecordus_1_86_2.png",
+    "sha256": "ec248dc4313158a0d343d5309767690af6bdebcf345d49e614d0d0810a53a918"
+  },
+  "OlympicMenuRecordus_1_124_81": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/OlympicMenuRecordus.tls",
+        "texture": "1",
+        "y0": "120",
+        "y1": "160",
+        "EN": "Olympic Medals",
+        "TR": "Olimpiyat Madalyaları",
+        "style": "center",
+        "stroke": "12",
+        "source_sha": "a53bc5346efa91b63cf9b40c38eb2fe607c55694b57f22b130adf62c4754ebce",
+        "box": "93,5,346,38",
+        "roi": "81,4,358,38",
+        "border": "8,41,98",
+        "fr_sha": "86c0fab6433b5c4afb53b34260947c29528785f4aadc5d6d465159801cf88f6b",
+        "fr_box": "83,4,358,38",
+        "ge_sha": "c6aca3cfa5a75741e1596e21cd7660c9defa545335b63a9b47f01fafa5765385",
+        "ge_box": "83,5,358,38",
+        "it_sha": "072aefd3bc685252040ec8a00c86db2c8fdb9338fc0bad8c0ec74576f2d8012c",
+        "it_box": "81,5,357,38"
+      },
+      "native_texture": [
+        360,
+        240,
+        5,
+        377024
+      ],
+      "roi": [
+        81,
+        124,
+        358,
+        158
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "OlympicMenuRecordus_1_124_81.png",
+    "sha256": "293e55acd80be05c35cab08119d45db0478f8b99f570dedd6bd05517413c1ab7"
+  },
+  "OlympicMenuRecordus_1_165_91": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/OlympicMenuRecordus.tls",
+        "texture": "1",
+        "y0": "160",
+        "y1": "200",
+        "EN": "Dream Medals",
+        "TR": "Hayal Madalyaları",
+        "style": "center",
+        "stroke": "12",
+        "source_sha": "a53bc5346efa91b63cf9b40c38eb2fe607c55694b57f22b130adf62c4754ebce",
+        "box": "104,6,335,34",
+        "roi": "91,5,348,39",
+        "border": "8,41,98",
+        "fr_sha": "86c0fab6433b5c4afb53b34260947c29528785f4aadc5d6d465159801cf88f6b",
+        "fr_box": "98,5,341,34",
+        "ge_sha": "c6aca3cfa5a75741e1596e21cd7660c9defa545335b63a9b47f01fafa5765385",
+        "ge_box": "94,6,346,34",
+        "it_sha": "072aefd3bc685252040ec8a00c86db2c8fdb9338fc0bad8c0ec74576f2d8012c",
+        "it_box": "91,6,348,39"
+      },
+      "native_texture": [
+        360,
+        240,
+        5,
+        377024
+      ],
+      "roi": [
+        91,
+        165,
+        348,
+        199
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "OlympicMenuRecordus_1_165_91.png",
+    "sha256": "333d6668e322765a59d7f460b4ca0af401a4410dffc2c94a5d50842b861f27ef"
+  },
+  "OlympicMenuRecordus_1_205_134": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/OlympicMenuRecordus.tls",
+        "texture": "1",
+        "y0": "200",
+        "y1": "240",
+        "EN": "Emblems",
+        "TR": "Amblemler",
+        "style": "center",
+        "stroke": "12",
+        "source_sha": "a53bc5346efa91b63cf9b40c38eb2fe607c55694b57f22b130adf62c4754ebce",
+        "box": "148,6,292,34",
+        "roi": "134,5,302,34",
+        "border": "8,41,98",
+        "fr_sha": "86c0fab6433b5c4afb53b34260947c29528785f4aadc5d6d465159801cf88f6b",
+        "fr_box": "139,5,300,34",
+        "ge_sha": "c6aca3cfa5a75741e1596e21cd7660c9defa545335b63a9b47f01fafa5765385",
+        "ge_box": "134,6,302,34",
+        "it_sha": "072aefd3bc685252040ec8a00c86db2c8fdb9338fc0bad8c0ec74576f2d8012c",
+        "it_box": "152,6,288,34"
+      },
+      "native_texture": [
+        360,
+        240,
+        5,
+        377024
+      ],
+      "roi": [
+        134,
+        205,
+        302,
+        234
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "OlympicMenuRecordus_1_205_134.png",
+    "sha256": "848387f2a8439ea407b21e571e40ac140e48b78548e2776dba0006fe24c60da2"
+  },
+  "TeamSelectus_1_0_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/TeamSelectus.tls",
+        "texture": "1",
+        "y0": "0",
+        "y1": "24",
+        "EN": "Registered teams",
+        "TR": "Kayıtlı takımlar",
+        "style": "left-narrow",
+        "stroke": "12",
+        "source_sha": "18ef3ce51d77b5e482ded0820bdf7af56f04ba337737057dd06244ba1910db00",
+        "box": "1,3,126,22",
+        "roi": "1,0,127,22",
+        "border": "8,41,98",
+        "fr_sha": "29bdc8219c09112914de0bf60d49f7a2790b67cec7b6b854db46d40df9317d2b",
+        "fr_box": "1,0,126,22",
+        "ge_sha": "c6ef04b900bac2658524401827d892277e0820776d907835830ec130012db262",
+        "ge_box": "1,3,127,22",
+        "it_sha": "d3e2a32f6c336f311ee206c8691a0050b981eb94ac8c0f01e5a382ff63df149f",
+        "it_box": "1,3,126,22"
+      },
+      "native_texture": [
+        128,
+        48,
+        5,
+        12672
+      ],
+      "roi": [
+        1,
+        0,
+        127,
+        22
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "TeamSelectus_1_0_1.png",
+    "sha256": "2d18e02bceac93f636fa8ae7b33c477bd057e63caa7dfaead887f198f04aad7d"
+  },
+  "TeamSelectus_1_27_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/TeamSelectus.tls",
+        "texture": "1",
+        "y0": "24",
+        "y1": "48",
+        "EN": "Change teams",
+        "TR": "Takımları değiştir",
+        "style": "left-narrow",
+        "stroke": "12",
+        "source_sha": "18ef3ce51d77b5e482ded0820bdf7af56f04ba337737057dd06244ba1910db00",
+        "box": "1,3,113,22",
+        "roi": "1,3,125,22",
+        "border": "8,41,98",
+        "fr_sha": "29bdc8219c09112914de0bf60d49f7a2790b67cec7b6b854db46d40df9317d2b",
+        "fr_box": "1,3,125,22",
+        "ge_sha": "c6ef04b900bac2658524401827d892277e0820776d907835830ec130012db262",
+        "ge_box": "1,3,123,19",
+        "it_sha": "d3e2a32f6c336f311ee206c8691a0050b981eb94ac8c0f01e5a382ff63df149f",
+        "it_box": "1,3,124,22"
+      },
+      "native_texture": [
+        128,
+        48,
+        5,
+        12672
+      ],
+      "roi": [
+        1,
+        27,
+        125,
+        46
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "TeamSelectus_1_27_1.png",
+    "sha256": "c23c5fc8ecc2393337ebfa8876625f40dd741523ea1d0b0bd41a10a42993db85"
+  },
+  "resultNormalus_20_3_4": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/resultNormalus.tls",
+        "texture": "20",
+        "y0": "0",
+        "y1": "24",
+        "EN": "Distance 1",
+        "TR": "Mesafe 1",
+        "style": "upright-center",
+        "stroke": "5",
+        "source_sha": "6861773a0e0d69dfbfc9367f2cfaaa79c7621610e5673f2ce0514fb940911c5c",
+        "box": "4,3,89,21",
+        "roi": "4,3,89,21",
+        "border": "8,41,90",
+        "fr_sha": "8a06070e95930a99ccc37afc3affe11ee1a0996efd42fe7b6883df9c5baad741",
+        "fr_box": "4,3,89,21",
+        "ge_sha": "d97d40c5572b2aeb711b80b0fcac27472d6aab9dd0fafb97dce324b0c4120d3f",
+        "ge_box": "18,3,75,21",
+        "it_sha": "72e5fb9a031e5ff76aecc119528e0f27607d7fe4faefc63047c91f7af0c6a9be",
+        "it_box": "6,3,88,21"
+      },
+      "native_texture": [
+        96,
+        192,
+        5,
+        334272
+      ],
+      "roi": [
+        4,
+        3,
+        89,
+        21
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "resultNormalus_20_3_4.png",
+    "sha256": "9f02784e4c00d47c8497e1f630118d14f059409c5135dc7fa8b89c04061d62d5"
+  },
+  "resultNormalus_20_27_4": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/resultNormalus.tls",
+        "texture": "20",
+        "y0": "24",
+        "y1": "48",
+        "EN": "Distance 2",
+        "TR": "Mesafe 2",
+        "style": "upright-center",
+        "stroke": "5",
+        "source_sha": "6861773a0e0d69dfbfc9367f2cfaaa79c7621610e5673f2ce0514fb940911c5c",
+        "box": "4,3,92,21",
+        "roi": "4,3,92,21",
+        "border": "8,41,90",
+        "fr_sha": "8a06070e95930a99ccc37afc3affe11ee1a0996efd42fe7b6883df9c5baad741",
+        "fr_box": "4,3,92,21",
+        "ge_sha": "d97d40c5572b2aeb711b80b0fcac27472d6aab9dd0fafb97dce324b0c4120d3f",
+        "ge_box": "18,3,78,21",
+        "it_sha": "72e5fb9a031e5ff76aecc119528e0f27607d7fe4faefc63047c91f7af0c6a9be",
+        "it_box": "6,3,90,21"
+      },
+      "native_texture": [
+        96,
+        192,
+        5,
+        334272
+      ],
+      "roi": [
+        4,
+        27,
+        92,
+        45
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "resultNormalus_20_27_4.png",
+    "sha256": "6871b816ea81bd9a09c20a0a1d9ed0fd15ffb18301d1b10f2ee1a65406854ead"
+  },
+  "resultNormalus_20_52_15": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/resultNormalus.tls",
+        "texture": "20",
+        "y0": "48",
+        "y1": "72",
+        "EN": "Points",
+        "TR": "Puan",
+        "style": "upright-center",
+        "stroke": "5",
+        "source_sha": "6861773a0e0d69dfbfc9367f2cfaaa79c7621610e5673f2ce0514fb940911c5c",
+        "box": "18,4,77,22",
+        "roi": "15,4,80,22",
+        "border": "8,41,90",
+        "fr_sha": "8a06070e95930a99ccc37afc3affe11ee1a0996efd42fe7b6883df9c5baad741",
+        "fr_box": "18,4,77,22",
+        "ge_sha": "d97d40c5572b2aeb711b80b0fcac27472d6aab9dd0fafb97dce324b0c4120d3f",
+        "ge_box": "15,4,80,22",
+        "it_sha": "72e5fb9a031e5ff76aecc119528e0f27607d7fe4faefc63047c91f7af0c6a9be",
+        "it_box": "23,4,72,22"
+      },
+      "native_texture": [
+        96,
+        192,
+        5,
+        334272
+      ],
+      "roi": [
+        15,
+        52,
+        80,
+        70
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "resultNormalus_20_52_15.png",
+    "sha256": "eaa649051e54f4721c994ae43c9aa07ba108b49899fa49602083737e893bf57b"
+  },
+  "resultNormalus_20_75_9": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/resultNormalus.tls",
+        "texture": "20",
+        "y0": "72",
+        "y1": "96",
+        "EN": "TOTAL",
+        "TR": "TOPLAM",
+        "style": "upright-center",
+        "stroke": "5",
+        "source_sha": "6861773a0e0d69dfbfc9367f2cfaaa79c7621610e5673f2ce0514fb940911c5c",
+        "box": "17,3,79,21",
+        "roi": "9,3,88,21",
+        "border": "8,41,90",
+        "fr_sha": "8a06070e95930a99ccc37afc3affe11ee1a0996efd42fe7b6883df9c5baad741",
+        "fr_box": "17,3,79,21",
+        "ge_sha": "d97d40c5572b2aeb711b80b0fcac27472d6aab9dd0fafb97dce324b0c4120d3f",
+        "ge_box": "9,3,88,21",
+        "it_sha": "72e5fb9a031e5ff76aecc119528e0f27607d7fe4faefc63047c91f7af0c6a9be",
+        "it_box": "11,3,84,21"
+      },
+      "native_texture": [
+        96,
+        192,
+        5,
+        334272
+      ],
+      "roi": [
+        9,
+        75,
+        88,
+        93
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "resultNormalus_20_75_9.png",
+    "sha256": "f099ed08c3242f13c4c971f1b3634c9c20afd9e6575d811e80be27a59b9818a3"
+  },
+  "resultNormalus_20_99_15": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/resultNormalus.tls",
+        "texture": "20",
+        "y0": "96",
+        "y1": "120",
+        "EN": "Air",
+        "TR": "Atlayış",
+        "style": "upright-center",
+        "stroke": "5",
+        "source_sha": "6861773a0e0d69dfbfc9367f2cfaaa79c7621610e5673f2ce0514fb940911c5c",
+        "box": "34,3,62,20",
+        "roi": "15,3,81,24",
+        "border": "8,41,90",
+        "fr_sha": "8a06070e95930a99ccc37afc3affe11ee1a0996efd42fe7b6883df9c5baad741",
+        "fr_box": "27,3,70,21",
+        "ge_sha": "d97d40c5572b2aeb711b80b0fcac27472d6aab9dd0fafb97dce324b0c4120d3f",
+        "ge_box": "15,3,81,24",
+        "it_sha": "72e5fb9a031e5ff76aecc119528e0f27607d7fe4faefc63047c91f7af0c6a9be",
+        "it_box": "24,3,73,21"
+      },
+      "native_texture": [
+        96,
+        192,
+        5,
+        334272
+      ],
+      "roi": [
+        15,
+        99,
+        81,
+        120
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "resultNormalus_20_99_15.png",
+    "sha256": "c7126f68b4c92fd750d84cd59e701ff4786045fe84d1756006adc8552671fc12"
+  },
+  "resultNormalus_20_123_17": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/resultNormalus.tls",
+        "texture": "20",
+        "y0": "120",
+        "y1": "144",
+        "EN": "Time",
+        "TR": "Süre",
+        "style": "upright-center",
+        "stroke": "5",
+        "source_sha": "6861773a0e0d69dfbfc9367f2cfaaa79c7621610e5673f2ce0514fb940911c5c",
+        "box": "25,3,71,21",
+        "roi": "17,3,79,23",
+        "border": "8,41,90",
+        "fr_sha": "8a06070e95930a99ccc37afc3affe11ee1a0996efd42fe7b6883df9c5baad741",
+        "fr_box": "18,3,78,23",
+        "ge_sha": "d97d40c5572b2aeb711b80b0fcac27472d6aab9dd0fafb97dce324b0c4120d3f",
+        "ge_box": "29,3,67,21",
+        "it_sha": "72e5fb9a031e5ff76aecc119528e0f27607d7fe4faefc63047c91f7af0c6a9be",
+        "it_box": "17,3,79,23"
+      },
+      "native_texture": [
+        96,
+        192,
+        5,
+        334272
+      ],
+      "roi": [
+        17,
+        123,
+        79,
+        143
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "resultNormalus_20_123_17.png",
+    "sha256": "abcbd9257321f1ed82548502b70947c8ebcf1ab952ce2c315f7fac02daec91e3"
+  },
+  "resultNormalus_20_147_9": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/resultNormalus.tls",
+        "texture": "20",
+        "y0": "144",
+        "y1": "168",
+        "EN": "Turns",
+        "TR": "Dönüşler",
+        "style": "upright-center",
+        "stroke": "5",
+        "source_sha": "6861773a0e0d69dfbfc9367f2cfaaa79c7621610e5673f2ce0514fb940911c5c",
+        "box": "21,3,75,21",
+        "roi": "9,3,87,24",
+        "border": "8,41,90",
+        "fr_sha": "8a06070e95930a99ccc37afc3affe11ee1a0996efd42fe7b6883df9c5baad741",
+        "fr_box": "18,3,78,24",
+        "ge_sha": "d97d40c5572b2aeb711b80b0fcac27472d6aab9dd0fafb97dce324b0c4120d3f",
+        "ge_box": "9,3,87,24",
+        "it_sha": "72e5fb9a031e5ff76aecc119528e0f27607d7fe4faefc63047c91f7af0c6a9be",
+        "it_box": "21,3,75,21"
+      },
+      "native_texture": [
+        96,
+        192,
+        5,
+        334272
+      ],
+      "roi": [
+        9,
+        147,
+        87,
+        168
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "resultNormalus_20_147_9.png",
+    "sha256": "76481a775e9294a5bb9b4bcb989885f04d880f1f259534fe680124c5a8e6c18b"
+  },
+  "resultNormalus_20_171_10": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/resultNormalus.tls",
+        "texture": "20",
+        "y0": "168",
+        "y1": "192",
+        "EN": "Distance",
+        "TR": "Mesafe",
+        "style": "upright-center",
+        "stroke": "5",
+        "source_sha": "6861773a0e0d69dfbfc9367f2cfaaa79c7621610e5673f2ce0514fb940911c5c",
+        "box": "10,3,85,21",
+        "roi": "10,3,86,21",
+        "border": "8,41,90",
+        "fr_sha": "8a06070e95930a99ccc37afc3affe11ee1a0996efd42fe7b6883df9c5baad741",
+        "fr_box": "10,3,85,21",
+        "ge_sha": "d97d40c5572b2aeb711b80b0fcac27472d6aab9dd0fafb97dce324b0c4120d3f",
+        "ge_box": "23,3,73,21",
+        "it_sha": "72e5fb9a031e5ff76aecc119528e0f27607d7fe4faefc63047c91f7af0c6a9be",
+        "it_box": "11,3,86,21"
+      },
+      "native_texture": [
+        96,
+        192,
+        5,
+        334272
+      ],
+      "roi": [
+        10,
+        171,
+        86,
+        189
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "resultNormalus_20_171_10.png",
+    "sha256": "bf6601d895bd2b65c9729a675b0abe00ae62b354f211b981da3d2e5cf27f3780"
+  },
+  "WifiMenuRankingus_1_5_0": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/WifiMenuRankingus.tls",
+        "texture": "1",
+        "y0": "0",
+        "y1": "64",
+        "EN": "World Rankings",
+        "TR": "Dünya\nSıralaması",
+        "style": "center-lines-narrow",
+        "stroke": "10",
+        "source_sha": "46a0e01c3fe272f9e4711648f4741278b47628834d8a404e3ef362280a069fc4",
+        "box": "6,6,131,63",
+        "roi": "0,5,136,63",
+        "border": "8,41,98",
+        "fr_sha": "1a3dea3e94433534a8449587dbedf4222459032cf78a7fdecf2173f685ec1cca",
+        "fr_box": "0,5,136,59",
+        "ge_sha": "921b573ca4d3bcf4aa91acff4c49228ba670e86d0a98015263a614ff60cbe474",
+        "ge_box": "3,6,132,63",
+        "it_sha": "05a7442cb1b9dd00868672d43f632a0c95d96f05a661cc3480918f26525fa50d",
+        "it_box": "1,5,136,59"
+      },
+      "native_texture": [
+        136,
+        192,
+        5,
+        37504
+      ],
+      "roi": [
+        0,
+        5,
+        136,
+        63
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "WifiMenuRankingus_1_5_0.png",
+    "sha256": "1c9095419619440e26fe8df2593620f74acade2d305cd9c9de3c0763db0393c7"
+  },
+  "WifiMenuRankingus_1_69_0": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/WifiMenuRankingus.tls",
+        "texture": "1",
+        "y0": "64",
+        "y1": "128",
+        "EN": "Local Rankings",
+        "TR": "Yerel\nSıralama",
+        "style": "center-lines-narrow",
+        "stroke": "10",
+        "source_sha": "46a0e01c3fe272f9e4711648f4741278b47628834d8a404e3ef362280a069fc4",
+        "box": "6,6,131,63",
+        "roi": "0,5,136,63",
+        "border": "8,41,98",
+        "fr_sha": "1a3dea3e94433534a8449587dbedf4222459032cf78a7fdecf2173f685ec1cca",
+        "fr_box": "0,5,136,59",
+        "ge_sha": "921b573ca4d3bcf4aa91acff4c49228ba670e86d0a98015263a614ff60cbe474",
+        "ge_box": "1,6,135,63",
+        "it_sha": "05a7442cb1b9dd00868672d43f632a0c95d96f05a661cc3480918f26525fa50d",
+        "it_box": "1,5,136,59"
+      },
+      "native_texture": [
+        136,
+        192,
+        5,
+        37504
+      ],
+      "roi": [
+        0,
+        69,
+        136,
+        127
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "WifiMenuRankingus_1_69_0.png",
+    "sha256": "5966116060e8722506fccd83eb6afb9dbb05548eb067994010b3bafa502fe96d"
+  },
+  "WifiMenuRankingus_1_133_0": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/WifiMenuRankingus.tls",
+        "texture": "1",
+        "y0": "128",
+        "y1": "192",
+        "EN": "Friend Rankings",
+        "TR": "Arkadaş\nSıralaması",
+        "style": "center-lines-narrow",
+        "stroke": "10",
+        "source_sha": "46a0e01c3fe272f9e4711648f4741278b47628834d8a404e3ef362280a069fc4",
+        "box": "8,6,133,63",
+        "roi": "0,5,136,63",
+        "border": "8,41,98",
+        "fr_sha": "1a3dea3e94433534a8449587dbedf4222459032cf78a7fdecf2173f685ec1cca",
+        "fr_box": "0,5,136,59",
+        "ge_sha": "921b573ca4d3bcf4aa91acff4c49228ba670e86d0a98015263a614ff60cbe474",
+        "ge_box": "3,6,133,63",
+        "it_sha": "05a7442cb1b9dd00868672d43f632a0c95d96f05a661cc3480918f26525fa50d",
+        "it_box": "1,5,136,59"
+      },
+      "native_texture": [
+        136,
+        192,
+        5,
+        37504
+      ],
+      "roi": [
+        0,
+        133,
+        136,
+        191
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "WifiMenuRankingus_1_133_0.png",
+    "sha256": "a41be291f6854770759a7d3eac86d56cd6ac8c82ba67b2979ede5b4cc4d44681"
+  },
+  "WifiMenuRankingus_3_20_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/WifiMenuRankingus.tls",
+        "texture": "3",
+        "y0": "0",
+        "y1": "64",
+        "EN": "Friend Roster",
+        "TR": "Arkadaş Listesi",
+        "style": "center-narrow",
+        "stroke": "11",
+        "source_sha": "46a0e01c3fe272f9e4711648f4741278b47628834d8a404e3ef362280a069fc4",
+        "box": "1,20,135,43",
+        "roi": "1,20,135,44",
+        "border": "8,41,98",
+        "fr_sha": "1a3dea3e94433534a8449587dbedf4222459032cf78a7fdecf2173f685ec1cca",
+        "fr_box": "3,20,133,44",
+        "ge_sha": "921b573ca4d3bcf4aa91acff4c49228ba670e86d0a98015263a614ff60cbe474",
+        "ge_box": "1,20,135,43",
+        "it_sha": "05a7442cb1b9dd00868672d43f632a0c95d96f05a661cc3480918f26525fa50d",
+        "it_box": "5,20,132,43"
+      },
+      "native_texture": [
+        136,
+        64,
+        5,
+        157312
+      ],
+      "roi": [
+        1,
+        20,
+        135,
+        44
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "WifiMenuRankingus_3_20_1.png",
+    "sha256": "7a878cfa563c00261aca36fb1c8faed8a0e041fac23c7cc796cacafd40a19559"
+  },
+  "WifiMenuRankingus_5_4_19": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/WifiMenuRankingus.tls",
+        "texture": "5",
+        "y0": "0",
+        "y1": "24",
+        "EN": "Participants",
+        "TR": "Katılımcılar",
+        "style": "center",
+        "stroke": "10",
+        "source_sha": "46a0e01c3fe272f9e4711648f4741278b47628834d8a404e3ef362280a069fc4",
+        "box": "20,4,124,23",
+        "roi": "19,4,125,23",
+        "border": "8,41,98",
+        "fr_sha": "1a3dea3e94433534a8449587dbedf4222459032cf78a7fdecf2173f685ec1cca",
+        "fr_box": "20,4,124,23",
+        "ge_sha": "921b573ca4d3bcf4aa91acff4c49228ba670e86d0a98015263a614ff60cbe474",
+        "ge_box": "25,4,120,21",
+        "it_sha": "05a7442cb1b9dd00868672d43f632a0c95d96f05a661cc3480918f26525fa50d",
+        "it_box": "19,4,125,23"
+      },
+      "native_texture": [
+        144,
+        24,
+        5,
+        179328
+      ],
+      "roi": [
+        19,
+        4,
+        125,
+        23
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "WifiMenuRankingus_5_4_19.png",
+    "sha256": "ca38acd0f3321392da9d091da1bfe69defe7c0aacddc3ec3b32a743f5211a016"
+  },
+  "WifiMenuus_1_4_0": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/WifiMenuus.tls",
+        "texture": "1",
+        "y0": "0",
+        "y1": "64",
+        "EN": "With players worldwide",
+        "TR": "Dünyadaki\nOyuncularla",
+        "style": "center-lines-narrow",
+        "stroke": "10",
+        "source_sha": "bf5ca5ca0e01693ee11a3444128434ef68ecfe93e1457d3f523d42f5e4612150",
+        "box": "1,5,134,59",
+        "roi": "0,4,136,62",
+        "border": "8,41,98",
+        "fr_sha": "f36a6d7dd2fb31c16877ad377bde6ad7ccb50b094cee890b5c8d32ab283087ff",
+        "fr_box": "4,5,132,62",
+        "ge_sha": "ba6da6bb136340650e0d48930adbb11730ef6940e9dc0e61da44bffeca55445e",
+        "ge_box": "0,4,136,59",
+        "it_sha": "644a25a10d7939c19b1ef931bafc34d99a967a70961ee2990c3c73d39797dc32",
+        "it_box": "1,4,135,59"
+      },
+      "native_texture": [
+        136,
+        128,
+        5,
+        37376
+      ],
+      "roi": [
+        0,
+        4,
+        136,
+        62
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "WifiMenuus_1_4_0.png",
+    "sha256": "4fee7d65b47a5661ecf9aadad72c6098177bc21737118228aa12eb8bab72742e"
+  },
+  "WifiMenuus_1_83_0": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/WifiMenuus.tls",
+        "texture": "1",
+        "y0": "64",
+        "y1": "128",
+        "EN": "With friends",
+        "TR": "Arkadaşlarla",
+        "style": "center-narrow",
+        "stroke": "10",
+        "source_sha": "bf5ca5ca0e01693ee11a3444128434ef68ecfe93e1457d3f523d42f5e4612150",
+        "box": "1,19,135,45",
+        "roi": "0,19,135,45",
+        "border": "8,41,98",
+        "fr_sha": "f36a6d7dd2fb31c16877ad377bde6ad7ccb50b094cee890b5c8d32ab283087ff",
+        "fr_box": "7,19,129,45",
+        "ge_sha": "ba6da6bb136340650e0d48930adbb11730ef6940e9dc0e61da44bffeca55445e",
+        "ge_box": "0,19,135,45",
+        "it_sha": "644a25a10d7939c19b1ef931bafc34d99a967a70961ee2990c3c73d39797dc32",
+        "it_box": "3,19,133,45"
+      },
+      "native_texture": [
+        136,
+        128,
+        5,
+        37376
+      ],
+      "roi": [
+        0,
+        83,
+        135,
+        109
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "WifiMenuus_1_83_0.png",
+    "sha256": "ebccb6ad23008034a099538a1e401ea5277ca92ea775d621c2e5ab87bdd05713"
+  },
+  "WifiMenuus_3_20_1": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/WifiMenuus.tls",
+        "texture": "3",
+        "y0": "0",
+        "y1": "64",
+        "EN": "Friend Roster",
+        "TR": "Arkadaş Listesi",
+        "style": "center-narrow",
+        "stroke": "11",
+        "source_sha": "bf5ca5ca0e01693ee11a3444128434ef68ecfe93e1457d3f523d42f5e4612150",
+        "box": "1,20,135,43",
+        "roi": "1,20,135,44",
+        "border": "8,41,98",
+        "fr_sha": "f36a6d7dd2fb31c16877ad377bde6ad7ccb50b094cee890b5c8d32ab283087ff",
+        "fr_box": "3,20,133,44",
+        "ge_sha": "ba6da6bb136340650e0d48930adbb11730ef6940e9dc0e61da44bffeca55445e",
+        "ge_box": "1,20,135,43",
+        "it_sha": "644a25a10d7939c19b1ef931bafc34d99a967a70961ee2990c3c73d39797dc32",
+        "it_box": "5,20,132,43"
+      },
+      "native_texture": [
+        136,
+        64,
+        5,
+        108800
+      ],
+      "roi": [
+        1,
+        20,
+        135,
+        44
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "WifiMenuus_3_20_1.png",
+    "sha256": "7a878cfa563c00261aca36fb1c8faed8a0e041fac23c7cc796cacafd40a19559"
+  },
+  "playSelectus_1_4_17": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/playSelectus.tls",
+        "texture": "1",
+        "y0": "0",
+        "y1": "40",
+        "EN": "Co-op Play",
+        "TR": "İş Birliği",
+        "style": "right",
+        "stroke": "11",
+        "source_sha": "2f62a4d91d99552f2bc5f715a594051ebf59565fc5c0d4ad43d17c38864a66e9",
+        "box": "28,4,238,40",
+        "roi": "17,4,238,40",
+        "border": "8,41,98",
+        "fr_sha": "db26cb65d690212e1e730dc111908e54ddd5b0da5218694455d4e0a5f3eb57bf",
+        "fr_box": "17,7,236,39",
+        "ge_sha": "601e816dce4299506b303cf112eae016cba7516b8f17a09847e53dc0dcb52afa",
+        "ge_box": "19,4,237,39",
+        "it_sha": "870cf59efc3a7a217c24938674fdb890fb6cd9cd8f3f73c06757b356a6465115",
+        "it_box": "17,4,237,39"
+      },
+      "native_texture": [
+        240,
+        200,
+        5,
+        377312
+      ],
+      "roi": [
+        17,
+        4,
+        238,
+        40
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "playSelectus_1_4_17.png",
+    "sha256": "fff71f6608dc56ad4a36b9e7d20406b18d584722233835fae6b8e98512ac6dae"
+  },
+  "playSelectus_1_44_103": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/playSelectus.tls",
+        "texture": "1",
+        "y0": "40",
+        "y1": "80",
+        "EN": "Versus",
+        "TR": "Karşılaşma",
+        "style": "right-narrow",
+        "stroke": "11",
+        "source_sha": "2f62a4d91d99552f2bc5f715a594051ebf59565fc5c0d4ad43d17c38864a66e9",
+        "box": "103,4,236,34",
+        "roi": "103,4,236,34",
+        "border": "8,41,98",
+        "fr_sha": "db26cb65d690212e1e730dc111908e54ddd5b0da5218694455d4e0a5f3eb57bf",
+        "fr_box": "185,6,236,34",
+        "ge_sha": "601e816dce4299506b303cf112eae016cba7516b8f17a09847e53dc0dcb52afa",
+        "ge_box": "103,4,236,34",
+        "it_sha": "870cf59efc3a7a217c24938674fdb890fb6cd9cd8f3f73c06757b356a6465115",
+        "it_box": "185,4,236,34"
+      },
+      "native_texture": [
+        240,
+        200,
+        5,
+        377312
+      ],
+      "roi": [
+        103,
+        44,
+        236,
+        74
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "playSelectus_1_44_103.png",
+    "sha256": "2b7691dfc86cf0a16e19c29bd1f028ead3de995e1038c777805d4c80ff4b3ad1"
+  },
+  "playSelectus_1_81_18": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/playSelectus.tls",
+        "texture": "1",
+        "y0": "80",
+        "y1": "120",
+        "EN": "Team Versus",
+        "TR": "Takım Karşılaşması",
+        "style": "right-narrow",
+        "stroke": "11",
+        "source_sha": "2f62a4d91d99552f2bc5f715a594051ebf59565fc5c0d4ad43d17c38864a66e9",
+        "box": "19,4,236,34",
+        "roi": "18,1,236,39",
+        "border": "8,41,98",
+        "fr_sha": "db26cb65d690212e1e730dc111908e54ddd5b0da5218694455d4e0a5f3eb57bf",
+        "fr_box": "50,1,236,39",
+        "ge_sha": "601e816dce4299506b303cf112eae016cba7516b8f17a09847e53dc0dcb52afa",
+        "ge_box": "18,4,236,34",
+        "it_sha": "870cf59efc3a7a217c24938674fdb890fb6cd9cd8f3f73c06757b356a6465115",
+        "it_box": "18,4,236,39"
+      },
+      "native_texture": [
+        240,
+        200,
+        5,
+        377312
+      ],
+      "roi": [
+        18,
+        81,
+        236,
+        119
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "playSelectus_1_81_18.png",
+    "sha256": "fa0eb356a4f47f6d51b550f64293b31f69c0b52e2e44c401142b586f39f6093d"
+  },
+  "playSelectus_2_6_65": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/playSelectus.tls",
+        "texture": "2",
+        "y0": "0",
+        "y1": "40",
+        "EN": "Singles",
+        "TR": "Bireysel",
+        "style": "right",
+        "stroke": "11",
+        "source_sha": "2f62a4d91d99552f2bc5f715a594051ebf59565fc5c0d4ad43d17c38864a66e9",
+        "box": "107,6,227,39",
+        "roi": "65,6,227,39",
+        "border": "8,41,98",
+        "fr_sha": "db26cb65d690212e1e730dc111908e54ddd5b0da5218694455d4e0a5f3eb57bf",
+        "fr_box": "65,6,227,34",
+        "ge_sha": "601e816dce4299506b303cf112eae016cba7516b8f17a09847e53dc0dcb52afa",
+        "ge_box": "127,6,227,34",
+        "it_sha": "870cf59efc3a7a217c24938674fdb890fb6cd9cd8f3f73c06757b356a6465115",
+        "it_box": "104,6,227,39"
+      },
+      "native_texture": [
+        240,
+        80,
+        5,
+        473312
+      ],
+      "roi": [
+        65,
+        6,
+        227,
+        39
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "playSelectus_2_6_65.png",
+    "sha256": "d7524e4e443b6c938d42e057893b74ff8aad083a995e320a92824ad4c0ea5ba0"
+  },
+  "playSelectus_2_40_96": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/playSelectus.tls",
+        "texture": "2",
+        "y0": "40",
+        "y1": "80",
+        "EN": "Team",
+        "TR": "Takım",
+        "style": "right",
+        "stroke": "11",
+        "source_sha": "2f62a4d91d99552f2bc5f715a594051ebf59565fc5c0d4ad43d17c38864a66e9",
+        "box": "143,6,227,34",
+        "roi": "96,0,227,39",
+        "border": "8,41,98",
+        "fr_sha": "db26cb65d690212e1e730dc111908e54ddd5b0da5218694455d4e0a5f3eb57bf",
+        "fr_box": "116,0,227,39",
+        "ge_sha": "601e816dce4299506b303cf112eae016cba7516b8f17a09847e53dc0dcb52afa",
+        "ge_box": "143,6,227,34",
+        "it_sha": "870cf59efc3a7a217c24938674fdb890fb6cd9cd8f3f73c06757b356a6465115",
+        "it_box": "96,6,227,39"
+      },
+      "native_texture": [
+        240,
+        80,
+        5,
+        473312
+      ],
+      "roi": [
+        96,
+        40,
+        227,
+        79
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "playSelectus_2_40_96.png",
+    "sha256": "416b6874249f065cea3170ca6bc9885bcc0fd808eb0a67b0c9e85db53874b9c6"
+  },
+  "BestRecordus_36_4_5": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/BestRecordus.tls",
+        "texture": "36",
+        "y0": "0",
+        "y1": "24",
+        "EN": "Personal Best",
+        "TR": "Kişisel Rekor",
+        "style": "left",
+        "stroke": "0",
+        "source_sha": "7210610531ba66a2fe9e3e5fac9aa6d4bcc5769155065074aec8f41558515d61",
+        "box": "5,4,135,20",
+        "roi": "5,4,165,23",
+        "border": "255,255,255",
+        "fr_sha": "27b7dde43add0df6e0b77be3a8f6ac05d6b948abb25d19ba785cea567acec950",
+        "fr_box": "5,4,165,23",
+        "ge_sha": "7e856e1cbf8843e7a26b3de6622075e1db93d21eb729d66b4381c06c6475007d",
+        "ge_box": "5,4,165,23",
+        "it_sha": "248fbe0c32ae4a689b6820f0257767e52a3f5dcd18f2419b24ae021babbc2268",
+        "it_box": "5,4,163,23"
+      },
+      "native_texture": [
+        168,
+        48,
+        5,
+        543872
+      ],
+      "roi": [
+        5,
+        4,
+        165,
+        23
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "BestRecordus_36_4_5.png",
+    "sha256": "861209fd9034571c45c400d0cc774c98a710e88c70cc04857597617443ea0d9e"
+  },
+  "BestRecordus_36_28_3": {
+    "meta": {
+      "row": {
+        "path": "csd/textures/BestRecordus.tls",
+        "texture": "36",
+        "y0": "24",
+        "y1": "48",
+        "EN": "Rankings",
+        "TR": "Sıralamalar",
+        "style": "left",
+        "stroke": "0",
+        "source_sha": "7210610531ba66a2fe9e3e5fac9aa6d4bcc5769155065074aec8f41558515d61",
+        "box": "3,4,88,23",
+        "roi": "3,4,120,23",
+        "border": "255,255,255",
+        "fr_sha": "27b7dde43add0df6e0b77be3a8f6ac05d6b948abb25d19ba785cea567acec950",
+        "fr_box": "3,4,120,20",
+        "ge_sha": "7e856e1cbf8843e7a26b3de6622075e1db93d21eb729d66b4381c06c6475007d",
+        "ge_box": "3,4,101,23",
+        "it_sha": "248fbe0c32ae4a689b6820f0257767e52a3f5dcd18f2419b24ae021babbc2268",
+        "it_box": "3,4,105,20"
+      },
+      "native_texture": [
+        168,
+        48,
+        5,
+        543872
+      ],
+      "roi": [
+        3,
+        28,
+        120,
+        47
+      ],
+      "tile": [
+        4,
+        4
+      ]
+    },
+    "file": "BestRecordus_36_28_3.png",
+    "sha256": "2ca75d8ec422aeb06b0650fdd88f43d5e0c38b4733366a1b06df1ebce5ea58c6"
+  }
+}

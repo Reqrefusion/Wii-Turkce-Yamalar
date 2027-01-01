@@ -1,0 +1,538 @@
+{
+  "records": {
+    "font_04ab0ae08aaca9ba0590d53a": {
+      "group": "font",
+      "proof": {
+        "native_font_sha256": "ffd5ebc12bb8357aee849f0e8267f5787d884467d0ca8d3741959c5bc26e4115",
+        "atlas_sha256": "dbdc63fe6cdf37e8e1493a80a7e9a042cff043788a5a2f8e59c679391ac4fce8",
+        "old": 192,
+        "new": 129,
+        "base": "g",
+        "source_slot": [
+          294,
+          80,
+          307,
+          99
+        ],
+        "source_metric": [
+          192,
+          0,
+          234,
+          11,
+          13,
+          19,
+          0,
+          0.5751953125,
+          0.62890625,
+          0.6005859375,
+          0.77734375
+        ],
+        "donor_metric": [
+          103,
+          1,
+          241,
+          11,
+          10,
+          16,
+          0,
+          0.1650390625,
+          0.12890625,
+          0.1845703125,
+          0.25390625
+        ],
+        "donor_roi": [
+          84,
+          16,
+          94,
+          32
+        ],
+        "donor_pixel_sha256": "05bee801bbf5a593a0bd57a1b5985837d16909950db7915460b2cf44891dbb22"
+      },
+      "metadata": {
+        "record_hex": "008101ee0b0a13003f1340003f2100003f1840003f470000",
+        "target_roi": [
+          294,
+          80,
+          304,
+          99
+        ]
+      },
+      "png": "font_04ab0ae08aaca9ba0590d53a.png",
+      "mode": "L",
+      "size": [
+        10,
+        19
+      ],
+      "initial_pixels_sha256": "6c8027d5204b1749b0835a2cb1f99c9d4f5cdae9d46119b00bd235725dce1e4e"
+    },
+    "font_ebcf9e027ac185e95ad4e559": {
+      "group": "font",
+      "proof": {
+        "native_font_sha256": "ffd5ebc12bb8357aee849f0e8267f5787d884467d0ca8d3741959c5bc26e4115",
+        "atlas_sha256": "dbdc63fe6cdf37e8e1493a80a7e9a042cff043788a5a2f8e59c679391ac4fce8",
+        "old": 193,
+        "new": 141,
+        "base": "G",
+        "source_slot": [
+          309,
+          80,
+          322,
+          99
+        ],
+        "source_metric": [
+          193,
+          0,
+          234,
+          11,
+          13,
+          19,
+          0,
+          0.6044921875,
+          0.62890625,
+          0.6298828125,
+          0.77734375
+        ],
+        "donor_metric": [
+          71,
+          1,
+          237,
+          12,
+          11,
+          16,
+          0,
+          0.5654296875,
+          0.00390625,
+          0.5869140625,
+          0.12890625
+        ],
+        "donor_roi": [
+          289,
+          0,
+          300,
+          16
+        ],
+        "donor_pixel_sha256": "3eb43efc089ca05b549cc2dde91c9d606699e2d5492ba3345f0a90904f660366"
+      },
+      "metadata": {
+        "record_hex": "008d01ea0c0b13003f1ac0003f2100003f2040003f470000",
+        "target_roi": [
+          309,
+          80,
+          320,
+          99
+        ]
+      },
+      "png": "font_ebcf9e027ac185e95ad4e559.png",
+      "mode": "L",
+      "size": [
+        11,
+        19
+      ],
+      "initial_pixels_sha256": "70860959c889880758d899c5c325fcb57e6235c7a6075b3396b39d7c6435b278"
+    },
+    "font_d461a527cc2caafe7e476306": {
+      "group": "font",
+      "proof": {
+        "native_font_sha256": "ffd5ebc12bb8357aee849f0e8267f5787d884467d0ca8d3741959c5bc26e4115",
+        "atlas_sha256": "dbdc63fe6cdf37e8e1493a80a7e9a042cff043788a5a2f8e59c679391ac4fce8",
+        "old": 204,
+        "new": 143,
+        "base": "i",
+        "source_slot": [
+          143,
+          88,
+          150,
+          107
+        ],
+        "source_metric": [
+          204,
+          255,
+          234,
+          5,
+          7,
+          19,
+          0,
+          0.2802734375,
+          0.69140625,
+          0.2939453125,
+          0.83984375
+        ],
+        "donor_metric": [
+          105,
+          1,
+          237,
+          5,
+          5,
+          16,
+          0,
+          0.8779296875,
+          0.12890625,
+          0.8876953125,
+          0.25390625
+        ],
+        "donor_roi": [
+          449,
+          16,
+          454,
+          32
+        ],
+        "donor_pixel_sha256": "5a11b8ba3410ec141b2bb876d132124463fb015990673a45447a21a775c63446"
+      },
+      "metadata": {
+        "record_hex": "008f01f105050c003e8f80003f3100003e9480003f490000",
+        "target_roi": [
+          143,
+          88,
+          148,
+          100
+        ]
+      },
+      "png": "font_d461a527cc2caafe7e476306.png",
+      "mode": "L",
+      "size": [
+        5,
+        12
+      ],
+      "initial_pixels_sha256": "ca811d64d0a88a977f58766824402b1d7463d08ed636e157ea0320640e756ff7"
+    },
+    "font_f3b54d4931aad761683a7244": {
+      "group": "font",
+      "proof": {
+        "native_font_sha256": "ffd5ebc12bb8357aee849f0e8267f5787d884467d0ca8d3741959c5bc26e4115",
+        "atlas_sha256": "dbdc63fe6cdf37e8e1493a80a7e9a042cff043788a5a2f8e59c679391ac4fce8",
+        "old": 205,
+        "new": 144,
+        "base": "I",
+        "source_slot": [
+          49,
+          92,
+          55,
+          111
+        ],
+        "source_metric": [
+          205,
+          1,
+          234,
+          5,
+          6,
+          19,
+          0,
+          0.0966796875,
+          0.72265625,
+          0.1083984375,
+          0.87109375
+        ],
+        "donor_metric": [
+          73,
+          1,
+          237,
+          5,
+          5,
+          16,
+          0,
+          0.8642578125,
+          0.12890625,
+          0.8740234375,
+          0.25390625
+        ],
+        "donor_roi": [
+          442,
+          16,
+          447,
+          32
+        ],
+        "donor_pixel_sha256": "480a96a5f99b0c4acbde68ff286a89d10e422ee8e8a66f5945b37aa8fea19298"
+      },
+      "metadata": {
+        "record_hex": "009001ea050513003dc600003f3900003dda00003f5f0000",
+        "target_roi": [
+          49,
+          92,
+          54,
+          111
+        ]
+      },
+      "png": "font_f3b54d4931aad761683a7244.png",
+      "mode": "L",
+      "size": [
+        5,
+        19
+      ],
+      "initial_pixels_sha256": "4e98611df8a65a6e78f44ad2c2334687272880031e1c2818f4cebaa42eb00237"
+    },
+    "font_0b572448dbcbf7fd13204255": {
+      "group": "font",
+      "proof": {
+        "native_font_sha256": "ffd5ebc12bb8357aee849f0e8267f5787d884467d0ca8d3741959c5bc26e4115",
+        "atlas_sha256": "dbdc63fe6cdf37e8e1493a80a7e9a042cff043788a5a2f8e59c679391ac4fce8",
+        "old": 224,
+        "new": 157,
+        "base": "s",
+        "source_slot": [
+          156,
+          16,
+          166,
+          32
+        ],
+        "source_metric": [
+          224,
+          1,
+          237,
+          10,
+          10,
+          16,
+          0,
+          0.3056640625,
+          0.12890625,
+          0.3251953125,
+          0.25390625
+        ],
+        "donor_metric": [
+          115,
+          1,
+          241,
+          10,
+          9,
+          12,
+          0,
+          0.4736328125,
+          0.78515625,
+          0.4912109375,
+          0.87890625
+        ],
+        "donor_roi": [
+          242,
+          100,
+          251,
+          112
+        ],
+        "donor_pixel_sha256": "f50382aa4fe59d2bc9c5113e948c500958cc54c78e7c6950c82f8e17928c6a3d"
+      },
+      "metadata": {
+        "record_hex": "009d01f10a090f003e9c80003e0400003ea580003e7c0000",
+        "target_roi": [
+          156,
+          16,
+          165,
+          31
+        ]
+      },
+      "png": "font_0b572448dbcbf7fd13204255.png",
+      "mode": "L",
+      "size": [
+        9,
+        15
+      ],
+      "initial_pixels_sha256": "52107471a53dcab2a7273ea36627fccad7a879b44bf8500f8e5a4027814c66bf"
+    },
+    "font_e6a666935c7565f4a9f2ebd2": {
+      "group": "font",
+      "proof": {
+        "native_font_sha256": "ffd5ebc12bb8357aee849f0e8267f5787d884467d0ca8d3741959c5bc26e4115",
+        "atlas_sha256": "dbdc63fe6cdf37e8e1493a80a7e9a042cff043788a5a2f8e59c679391ac4fce8",
+        "old": 210,
+        "new": 158,
+        "base": "S",
+        "source_slot": [
+          367,
+          80,
+          378,
+          99
+        ],
+        "source_metric": [
+          210,
+          1,
+          234,
+          12,
+          11,
+          19,
+          0,
+          0.7177734375,
+          0.62890625,
+          0.7392578125,
+          0.77734375
+        ],
+        "donor_metric": [
+          83,
+          1,
+          237,
+          11,
+          11,
+          16,
+          0,
+          0.6923828125,
+          0.00390625,
+          0.7138671875,
+          0.12890625
+        ],
+        "donor_roi": [
+          354,
+          0,
+          365,
+          16
+        ],
+        "donor_pixel_sha256": "d0c9de9ccc9e08ad50cd5068c739ea42df9b85aff0fce6296f38c061ee925695"
+      },
+      "metadata": {
+        "record_hex": "009e01ed0b0b13003f37c0003f2100003f3d40003f470000",
+        "target_roi": [
+          367,
+          80,
+          378,
+          99
+        ]
+      },
+      "png": "font_e6a666935c7565f4a9f2ebd2.png",
+      "mode": "L",
+      "size": [
+        11,
+        19
+      ],
+      "initial_pixels_sha256": "6c10447b6386309dfe3b3d89cdbc678a773953fd8da80ff0abaebc07720eb1ac"
+    },
+    "strap_17a2ecc863464f19d046efd6": {
+      "group": "strap",
+      "proof": {
+        "source_sha256": "bc25b580ce74a04dcc5d089a7746c955004ed8a583fc11b00f7ec0f19ffb15a9",
+        "kind": "grey",
+        "x0": "272",
+        "y0": "224",
+        "x1": "608",
+        "y1": "272",
+        "EN": "Allow adequate room around you\nduring game play.",
+        "TR": "Oyun sırasında çevrenizde\nyeterli boşluk bırakın."
+      },
+      "metadata": {},
+      "png": "strap_17a2ecc863464f19d046efd6.png",
+      "mode": "RGB",
+      "size": [
+        336,
+        48
+      ],
+      "initial_pixels_sha256": "cb44d6bf65ee7af28bce0efc83ab463cee84e5a1778ee459f3aa5e9b00461083"
+    },
+    "strap_d373b5220a222f5faf54f078": {
+      "group": "strap",
+      "proof": {
+        "source_sha256": "bc25b580ce74a04dcc5d089a7746c955004ed8a583fc11b00f7ec0f19ffb15a9",
+        "kind": "blue",
+        "x0": "40",
+        "y0": "360",
+        "x1": "608",
+        "y1": "440",
+        "EN": "Put on and tighten the wrist strap.\nHold the Wii Remote securely and do not let go of it.\nUse the Wii Remote Jacket.",
+        "TR": "Bilek kayışını takıp sıkın.\nWii kumandasını sıkıca tutun, elinizden bırakmayın.\nWii kumandası kılıfını kullanın."
+      },
+      "metadata": {},
+      "png": "strap_d373b5220a222f5faf54f078.png",
+      "mode": "RGB",
+      "size": [
+        568,
+        80
+      ],
+      "initial_pixels_sha256": "e9fcf8117be42d0dbe23a7677098063d3637257f46e1e375845dba1e199e2fef"
+    },
+    "strap_ecff874a191b37614b815c8c": {
+      "group": "strap",
+      "proof": {
+        "source_sha256": "a55e3afc745ea55217a7f644b9de9d3d5d29b4c5e184edd7f1da58e225089423",
+        "kind": "grey",
+        "x0": "296",
+        "y0": "224",
+        "x1": "608",
+        "y1": "328",
+        "EN": "When using a controller\nconnected to the Wii Remote,\nput the wrist strap\nthrough the connector hook.",
+        "TR": "Wii kumandasına bağlı bir\nkontrol cihazı kullanırken\nbilek kayışını bağlantı\nkancasından geçirin."
+      },
+      "metadata": {},
+      "png": "strap_ecff874a191b37614b815c8c.png",
+      "mode": "RGB",
+      "size": [
+        312,
+        104
+      ],
+      "initial_pixels_sha256": "196be2bd9cd382becc96c35f7fd38b4f91959e998216a996d669146f344607f5"
+    },
+    "strap_a2cd67311be79b6f0b9526e3": {
+      "group": "strap",
+      "proof": {
+        "source_sha256": "a55e3afc745ea55217a7f644b9de9d3d5d29b4c5e184edd7f1da58e225089423",
+        "kind": "blue",
+        "x0": "40",
+        "y0": "360",
+        "x1": "608",
+        "y1": "440",
+        "EN": "Put on and tighten the wrist strap.\nHold the Wii Remote securely and do not let go of it.\nUse the Wii Remote Jacket.",
+        "TR": "Bilek kayışını takıp sıkın.\nWii kumandasını sıkıca tutun, elinizden bırakmayın.\nWii kumandası kılıfını kullanın."
+      },
+      "metadata": {},
+      "png": "strap_a2cd67311be79b6f0b9526e3.png",
+      "mode": "RGB",
+      "size": [
+        568,
+        80
+      ],
+      "initial_pixels_sha256": "e9fcf8117be42d0dbe23a7677098063d3637257f46e1e375845dba1e199e2fef"
+    }
+  },
+  "files": {
+    "code_post_gfx.ff": {
+      "source_sha256": "061360c33efc80c61c5f2445799a54ee3c2d7ebc5d1c7cfce4ae267a1750b685",
+      "patch_sha256": "d027190d06f8670eb5f2227657774ef0a88e85e03016efa486e4b05e7e6764e0",
+      "native_font_key": "ffd5ebc12bb8357aee849f0e8267f5787d884467d0ca8d3741959c5bc26e4115",
+      "atlas_offset": 1360104,
+      "table_offsets": {
+        "bigFont": 1464114,
+        "smallFont": 1468522,
+        "boldFont": 1472929,
+        "normalFont": 1477338,
+        "extraBigFont": 1481749,
+        "objectiveFont": 1486161
+      }
+    },
+    "code_post_gfx_mp.ff": {
+      "source_sha256": "1d4830d30a9e159d91a149075e08578ff2eda020abe315a647b20cd88007a2e9",
+      "patch_sha256": "6d4798127af34445e7719f6795770291bf5c8dd9b3a129fec3b21f2c08d84b49",
+      "native_font_key": "ffd5ebc12bb8357aee849f0e8267f5787d884467d0ca8d3741959c5bc26e4115",
+      "atlas_offset": 8752376,
+      "table_offsets": {
+        "bigFont": 8895442,
+        "smallFont": 8899850,
+        "boldFont": 8904257,
+        "normalFont": 8908666,
+        "extraBigFont": 8913077,
+        "objectiveFont": 8917489
+      }
+    },
+    "code_post_gfx_zombie.ff": {
+      "source_sha256": "38b8f6f95fc6342d816851c8d573f5f391cad9252bde626b0d579d8d9aa36294",
+      "patch_sha256": "7ac9441d21c6799f57ecd47c3d5652a706023f8e8934a719a14d4ec5501b53e7",
+      "native_font_key": "ffd5ebc12bb8357aee849f0e8267f5787d884467d0ca8d3741959c5bc26e4115",
+      "atlas_offset": 1213007,
+      "table_offsets": {
+        "bigFont": 1317017,
+        "smallFont": 1321425,
+        "boldFont": 1325832,
+        "normalFont": 1330241,
+        "extraBigFont": 1334652,
+        "objectiveFont": 1339064
+      }
+    },
+    "images/strapa_640x480_english.iwi": {
+      "source_sha256": "bc25b580ce74a04dcc5d089a7746c955004ed8a583fc11b00f7ec0f19ffb15a9",
+      "patch_sha256": "d717bfc458acb278b1990698895d7b25cf00d4bf7e91880fef845a7a5c364407"
+    },
+    "images/strapa_640x480_english_eu.iwi": {
+      "source_sha256": "bc25b580ce74a04dcc5d089a7746c955004ed8a583fc11b00f7ec0f19ffb15a9",
+      "patch_sha256": "d717bfc458acb278b1990698895d7b25cf00d4bf7e91880fef845a7a5c364407"
+    },
+    "images/strapb_640x480_english.iwi": {
+      "source_sha256": "a55e3afc745ea55217a7f644b9de9d3d5d29b4c5e184edd7f1da58e225089423",
+      "patch_sha256": "6e67f685a62e0920dcc0cd40ba0f8084304a9823f86f0dd83f9b290c07f714a8"
+    },
+    "images/strapb_640x480_english_eu.iwi": {
+      "source_sha256": "a55e3afc745ea55217a7f644b9de9d3d5d29b4c5e184edd7f1da58e225089423",
+      "patch_sha256": "6e67f685a62e0920dcc0cd40ba0f8084304a9823f86f0dd83f9b290c07f714a8"
+    }
+  }
+}

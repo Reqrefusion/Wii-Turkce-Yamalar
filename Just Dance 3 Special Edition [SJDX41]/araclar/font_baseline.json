@@ -1,0 +1,36 @@
+{
+  "size": 150697652,
+  "sha": "0d2f4235c4811d874cd1f7ddd0f1a111b969301fd8600a5a3ea97f4d1a3fc53c",
+  "entries": {
+    "fff19953.bin": {
+      "meta": {
+        "nm": "fff19953.bin",
+        "rec": 138148,
+        "folder": 0,
+        "encap": 217691,
+        "off": 11637360,
+        "size": 929038
+      },
+      "record": "66666631393935332e62696e00aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa00aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa00000000970200005b520300fe4bd67ad36ecc015399f1ff000000007092b100000a00000e2d0e000000010000000000000000000000000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sha": "56d07ee9117dac5ee38544d0fdfa7380cab604e89120a97405c63700a1a8224f"
+    },
+    "fef19953.bin": {
+      "meta": {
+        "nm": "fef19953.bin",
+        "rec": 138348,
+        "folder": 0,
+        "encap": 109233,
+        "off": 11855052,
+        "size": 282934
+      },
+      "record": "66656631393935332e62696e00aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa00aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa0000000098020000b1aa01001fe4d87ad36ecc015399f1fe00000000cce4b400000a0000365104000000010000000000000000000000000000aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sha": "a3645488e6af2cc5978db1de27f655087e757fa7989b2332d896d26e20e0428a"
+    }
+  },
+  "other_targets": {
+    "logos/strap/noe/strap_en_169_0.tpl": "8ad373e86a024205408391d093fd609ad58414b44c96e4e1ed59b723f94e4c07",
+    "logos/strap/noe/strap_en_43_0.tpl": "fc45d3ffc4530740ad35f0811be7a90fc02926a6c478c232d8ef40c72741758b",
+    "logos/strap/noe/strap_en_MP_169_0.tpl": "5fdb91383431ef0f2d1886fe576318c3e97de88a551013e0bfa8ba945e2090b1",
+    "logos/strap/noe/strap_en_MP_43_0.tpl": "9dfd608142b0901ce6db6a269712ac9e5156447737417af98ec85274542e81fe"
+  }
+}

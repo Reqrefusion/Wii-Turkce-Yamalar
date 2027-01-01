@@ -1,0 +1,4792 @@
+{
+  "title": "RFEP01",
+  "graphics": {
+    "title#window/title/e_ch0101.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0101.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "142d213b55f665a1100c12ead878ca4b978845aa51f61422566dc33ed8bd8af8",
+        "texture_sha256": "b229f43699c3fc52e9ec99af4f360f48401b3d3597cd2ce3ff7cfb5c0967e508",
+        "EN": "Prologue\nUnder Gray Skies"
+      },
+      "TR": "Önsöz\nGri Gökyüzü Altında",
+      "source_archive_sha256": "142d213b55f665a1100c12ead878ca4b978845aa51f61422566dc33ed8bd8af8",
+      "source_texture_sha256": "b229f43699c3fc52e9ec99af4f360f48401b3d3597cd2ce3ff7cfb5c0967e508",
+      "baseline_target_native_sha256": "dfc9aefd2b57fc1af0e1ee9c387ec32db377986f0679b95e9d27d2700d242502",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        88,
+        29,
+        392,
+        137
+      ],
+      "png": "label_480x160_e6fa604a01bae7266fb4.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "e6fa604a01bae7266fb498f2a59397b039115d7e575c6e9358ce43f7409d2e17"
+    },
+    "title#window/title/e_ch0102.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0102.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "07ed68bcc8d1e9c6bcc904b23339223362f3eb552ce3ec2301810f688d6ab924",
+        "texture_sha256": "1c93ae8920fd1ade4d63debd18f1c7086f0f41ab7b5a577d67caa00da4736bae",
+        "EN": "Ch 1\nMaiden of Miracles"
+      },
+      "TR": "Bölüm 1\nMucizeler Bakiresi",
+      "source_archive_sha256": "07ed68bcc8d1e9c6bcc904b23339223362f3eb552ce3ec2301810f688d6ab924",
+      "source_texture_sha256": "1c93ae8920fd1ade4d63debd18f1c7086f0f41ab7b5a577d67caa00da4736bae",
+      "baseline_target_native_sha256": "ea34c9170c2e03f850bf8c06286e3f2b083ef2598e67af3ded0e00c3fffa1906",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        71,
+        28,
+        406,
+        132
+      ],
+      "png": "label_480x160_47f94cb47583c28b606f.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "47f94cb47583c28b606f252e26e2cc3813c86288a500ade037ddd7e914a47e84"
+    },
+    "title#window/title/e_ch0103.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0103.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "4117f6d593c993a3245a4fefdd897b00112bb747382ef82c2a4280f40dc11fb3",
+        "texture_sha256": "805ec4b55f59ab86fc854c327cece0797cf48a9694438fed49f36c107b7f316d",
+        "EN": "Ch 2\nThe Dispossessed"
+      },
+      "TR": "Bölüm 2\nMülksüzler",
+      "source_archive_sha256": "4117f6d593c993a3245a4fefdd897b00112bb747382ef82c2a4280f40dc11fb3",
+      "source_texture_sha256": "805ec4b55f59ab86fc854c327cece0797cf48a9694438fed49f36c107b7f316d",
+      "baseline_target_native_sha256": "b65509569e371a1a616da3269426d0ad0202c824b090f340e7dbedd5efd5ccc6",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        90,
+        28,
+        388,
+        137
+      ],
+      "png": "label_480x160_e8006c93059bd6124d38.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "e8006c93059bd6124d380414fdf7216a3a66b3a77284b0ee6fb691a850ca9c42"
+    },
+    "title#window/title/e_ch0104.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0104.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "2a1b3f62ef9e6163736ee9a2b04139ce121c123c1f9036323264beacca60cd89",
+        "texture_sha256": "f0e9ee87f931738ac3ea96b37f73659879cc4416490a431a00ef288b8e661866",
+        "EN": "Ch 3\nA Faint Light"
+      },
+      "TR": "Bölüm 3\nSönük Bir Işık",
+      "source_archive_sha256": "2a1b3f62ef9e6163736ee9a2b04139ce121c123c1f9036323264beacca60cd89",
+      "source_texture_sha256": "f0e9ee87f931738ac3ea96b37f73659879cc4416490a431a00ef288b8e661866",
+      "baseline_target_native_sha256": "5fd9ae2ab4e10b88f6871288eab02dc2b1412ad6735146f177fd6729e883f9e8",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        121,
+        28,
+        357,
+        137
+      ],
+      "png": "label_480x160_3babb7cf31252a3d7e91.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "3babb7cf31252a3d7e91a1532f27f881d4859517b8bd73b711702b811ea13b22"
+    },
+    "title#window/title/e_ch0105.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0105.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "2a934c0503a09167c3544268e1f6cbe61a2871c9624d0b98f43eb8dd8c768b05",
+        "texture_sha256": "8660300912a27e07c566d31b9bc77b16e77645ed8b9377500451b56c9a005b03",
+        "EN": "Ch 4\nA Distant Voice"
+      },
+      "TR": "Bölüm 4\nUzak Bir Ses",
+      "source_archive_sha256": "2a934c0503a09167c3544268e1f6cbe61a2871c9624d0b98f43eb8dd8c768b05",
+      "source_texture_sha256": "8660300912a27e07c566d31b9bc77b16e77645ed8b9377500451b56c9a005b03",
+      "baseline_target_native_sha256": "c2967bf007533a404340077323accee5c805dcca8c45622d8b9616828c5565da",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        103,
+        28,
+        376,
+        132
+      ],
+      "png": "label_480x160_19385724a962268243a3.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "19385724a962268243a33433944cd300267c09c4fc3b66fdb2878db8b95129cc"
+    },
+    "title#window/title/e_ch0106.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0106.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "44e1d355fa96f51c1f5eb809c358faa9f924df6a168b044ba20295608475fa17",
+        "texture_sha256": "f9762af38e6858b0082bb5c5cfd767d99c130d49d0b99a35587ad5eab7e787f0",
+        "EN": "Ch 5\nThe Lost Heir"
+      },
+      "TR": "Bölüm 5\nKayıp Vâris",
+      "source_archive_sha256": "44e1d355fa96f51c1f5eb809c358faa9f924df6a168b044ba20295608475fa17",
+      "source_texture_sha256": "f9762af38e6858b0082bb5c5cfd767d99c130d49d0b99a35587ad5eab7e787f0",
+      "baseline_target_native_sha256": "b2c1b4b02c3061954c453dbc7c9ad1f79cb3ce60150b49271127d69ad7d24dce",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        116,
+        28,
+        362,
+        132
+      ],
+      "png": "label_480x160_f3da5f99b7963818e0a0.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "f3da5f99b7963818e0a02c9ca92a04b91ec853d68f8eea35a955d12f8ae031fb"
+    },
+    "title#window/title/e_ch0107.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0107.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "66835efb0ddf68d7589754f3960596c89e9e8857f8d276a197a67e493359bb85",
+        "texture_sha256": "012b31a7d0b6ddbc31deda94251a3002ceecd4014a2c403d8b091080a83b683f",
+        "EN": "Ch 6\nRaise the Standard"
+      },
+      "TR": "Bölüm 6\nSancağı Kaldır",
+      "source_archive_sha256": "66835efb0ddf68d7589754f3960596c89e9e8857f8d276a197a67e493359bb85",
+      "source_texture_sha256": "012b31a7d0b6ddbc31deda94251a3002ceecd4014a2c403d8b091080a83b683f",
+      "baseline_target_native_sha256": "1e6b8517a07cce62299be3e03da3c34c3d2015200bcf124e96ec93ebbe3c469d",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        76,
+        28,
+        402,
+        132
+      ],
+      "png": "label_480x160_f07581e2ce4f1720f6b9.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "f07581e2ce4f1720f6b9d242e3550c67dde42dd8519b56d174f9b0664a93dfd3"
+    },
+    "title#window/title/e_ch0108.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0108.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "c771198810a5e5eee801937ae3fd6b57802d84ef33524243ef5f78ca53364b2e",
+        "texture_sha256": "9abba979fccc92f7305f8770660fc88b3c9e633d36e587e92ea15d793023d767",
+        "EN": "Ch 7\nA Gathering Hope"
+      },
+      "TR": "Bölüm 7\nYeşeren Umut",
+      "source_archive_sha256": "c771198810a5e5eee801937ae3fd6b57802d84ef33524243ef5f78ca53364b2e",
+      "source_texture_sha256": "9abba979fccc92f7305f8770660fc88b3c9e633d36e587e92ea15d793023d767",
+      "baseline_target_native_sha256": "f2ba4a40341af02faf3c844273f496d5673a56c34e365b1351624fb3b3e52295",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        81,
+        28,
+        396,
+        137
+      ],
+      "png": "label_480x160_14e8d1ea918ae2ad7442.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "14e8d1ea918ae2ad74427d1125d153af47c7192399195f12443b5b6d57c1b005"
+    },
+    "title#window/title/e_ch0109.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0109.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "39dbe6c610bfd14eef4abfa4ebfa466d4a1afa0e914974fe6ce04e37337e42b2",
+        "texture_sha256": "319e70e63512d82e1ec2b34f9e05e9ad08d4eec49421996dc4e1741823f03f50",
+        "EN": "Ch 8\nGlory Unwanted"
+      },
+      "TR": "Bölüm 8\nİstenmeyen Şan",
+      "source_archive_sha256": "39dbe6c610bfd14eef4abfa4ebfa466d4a1afa0e914974fe6ce04e37337e42b2",
+      "source_texture_sha256": "319e70e63512d82e1ec2b34f9e05e9ad08d4eec49421996dc4e1741823f03f50",
+      "baseline_target_native_sha256": "22388a29bbb43377e2c950bdc85c1d9443ea38248b2fc4c878e7ea290ca53d46",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        98,
+        28,
+        381,
+        137
+      ],
+      "png": "label_480x160_cef351ec3a7e6bbf3291.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "cef351ec3a7e6bbf32914cbfe91748dca9c1ac04924f1b4f349f446ae5c5cb54"
+    },
+    "title#window/title/e_ch0110.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0110.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "aa716a609903ff4925f185e38b5db91f3bddd93ddcae96906b211fad477281fd",
+        "texture_sha256": "42efb7d2f123f2416cf2fda0436f001b4c6536daa797958b6822ea4f29622432",
+        "EN": "Ch 9\nOne Survives"
+      },
+      "TR": "Bölüm 9\nBiri Sağ Kalır",
+      "source_archive_sha256": "aa716a609903ff4925f185e38b5db91f3bddd93ddcae96906b211fad477281fd",
+      "source_texture_sha256": "42efb7d2f123f2416cf2fda0436f001b4c6536daa797958b6822ea4f29622432",
+      "baseline_target_native_sha256": "1f4e04ce81a935ce796e56ed24758bd8e2e71066272fc7e0964363489d9c68c1",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        127,
+        28,
+        351,
+        132
+      ],
+      "png": "label_480x160_d6b6a2895314a779baf6.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "d6b6a2895314a779baf6ffabc9e3d51384db888af651f0c772c3d0767096f091"
+    },
+    "title#window/title/e_ch0111.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0111.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "da18022ea446b365854c065230ede1f8bca5b0a81fb8c9627fcd8f4e2ee09ed3",
+        "texture_sha256": "5033698bdb48d82cb37d6a04d86c322ffa8d9aec42c967fc4ba88caeede4ec8a",
+        "EN": "Endgame\nDaein, Arise!"
+      },
+      "TR": "Final\nAyağa Kalk, Daein!",
+      "source_archive_sha256": "da18022ea446b365854c065230ede1f8bca5b0a81fb8c9627fcd8f4e2ee09ed3",
+      "source_texture_sha256": "5033698bdb48d82cb37d6a04d86c322ffa8d9aec42c967fc4ba88caeede4ec8a",
+      "baseline_target_native_sha256": "41c3ac3b7e0e2a13822c49a7229be53fc609127bdbd6025a253b5b873f771e27",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        129,
+        27,
+        350,
+        135
+      ],
+      "png": "label_480x160_35e96fd1d24789118fea.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "35e96fd1d24789118fea59fb216c0e4f324e5a38b7873936c6efc130702e7f34"
+    },
+    "title#window/title/e_ch0201.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0201.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "ab63425683805a16ab7da884aa1fed2004ac384b3e1e540086f866b8a986a0a5",
+        "texture_sha256": "d35b42f954ffc05a499df5459c550dc8136bcbf0444af4dc415edc1109884ed0",
+        "EN": "Prologue\nOn Drifting Clouds"
+      },
+      "TR": "Önsöz\nSüzülen Bulutlar Üzerinde",
+      "source_archive_sha256": "ab63425683805a16ab7da884aa1fed2004ac384b3e1e540086f866b8a986a0a5",
+      "source_texture_sha256": "d35b42f954ffc05a499df5459c550dc8136bcbf0444af4dc415edc1109884ed0",
+      "baseline_target_native_sha256": "935e5e4e319eda9a3ca6a10dbc0b658062c00e195902dd25739d4a7f623488e9",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        77,
+        29,
+        402,
+        137
+      ],
+      "png": "label_480x160_4e18e3f8c948fa2880a5.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "4e18e3f8c948fa2880a54916a6d1f2129d171dca4fb76e7b9a99e2173ddd5a0e"
+    },
+    "title#window/title/e_ch0202.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0202.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "d3b7936e78f62bc51b51707a1aec6d9b4597614dbe27d868dec89c656b5e0fdc",
+        "texture_sha256": "873708a1f84eb653b63dd2e3b8679867df370ece54b22a2097b5ef808148c4e1",
+        "EN": "Ch 1\nWinds of Rebellion"
+      },
+      "TR": "Bölüm 1\nİsyan Rüzgârları",
+      "source_archive_sha256": "d3b7936e78f62bc51b51707a1aec6d9b4597614dbe27d868dec89c656b5e0fdc",
+      "source_texture_sha256": "873708a1f84eb653b63dd2e3b8679867df370ece54b22a2097b5ef808148c4e1",
+      "baseline_target_native_sha256": "c525a806880f4c65b386a054e72854a4d58df3c3b7ec045871da47b358d88503",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        76,
+        28,
+        402,
+        132
+      ],
+      "png": "label_480x160_78ca038dd3b47e9642df.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "78ca038dd3b47e9642dfd1f6443d4b71970a67a4b02df1afb76ac88466ef35b9"
+    },
+    "title#window/title/e_ch0203.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0203.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "542e6a66155bae0fe7a4c4f23165cd89050240c4b2944ce863e7d2a8a8af829a",
+        "texture_sha256": "ded0162a0daccf5f90f6cfb322a9532e904073ed4b215c306dd38342fe8719ab",
+        "EN": "Ch 2\nTides of Intrigue"
+      },
+      "TR": "Bölüm 2\nEntrika Dalgaları",
+      "source_archive_sha256": "542e6a66155bae0fe7a4c4f23165cd89050240c4b2944ce863e7d2a8a8af829a",
+      "source_texture_sha256": "ded0162a0daccf5f90f6cfb322a9532e904073ed4b215c306dd38342fe8719ab",
+      "baseline_target_native_sha256": "a3d38fc577614736654a23cc8e81150ff11615adc654e6c253f9996577841b00",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        91,
+        28,
+        386,
+        137
+      ],
+      "png": "label_480x160_d0b8d70f926324f98509.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "d0b8d70f926324f985094b95d501dbaa31727ad9a440fa682bd1d02a30ae7ad8"
+    },
+    "title#window/title/e_ch0204.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0204.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "1d4b90c04b3a2650603e52228954d492a83d17daf6b1ed0f0f0f543b6ec5c8cf",
+        "texture_sha256": "60d9ad309570596682cc019f8b874c042e07ce5db5baf62298024fe869fa9c9e",
+        "EN": "Ch 3\nGeoffrey's Charge"
+      },
+      "TR": "Bölüm 3\nGeoffrey'nin Hücumu",
+      "source_archive_sha256": "1d4b90c04b3a2650603e52228954d492a83d17daf6b1ed0f0f0f543b6ec5c8cf",
+      "source_texture_sha256": "60d9ad309570596682cc019f8b874c042e07ce5db5baf62298024fe869fa9c9e",
+      "baseline_target_native_sha256": "46f12e8573d77c84c37397ad3cb35ff4ded68de4a8f77c98a7aa0468c3ab4c45",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        85,
+        28,
+        393,
+        137
+      ],
+      "png": "label_480x160_7b6519b36b43cb5ab8fd.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "7b6519b36b43cb5ab8fdd19f357316d47d110d370299cc9e1a1a9f5b41d6775d"
+    },
+    "title#window/title/e_ch0205.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0205.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "00ce9c7039ed0b3a6b6c06a395fdcd6c062ed887c35ba216390a67ec2ea24bef",
+        "texture_sha256": "43ef20540ad109d7e9f3eb2fbd6ac08c74becc2894d0217d69a47f6c62a8b4e1",
+        "EN": "Endgame\nElincia's Gambit"
+      },
+      "TR": "Final\nElincia'nın Hamlesi",
+      "source_archive_sha256": "00ce9c7039ed0b3a6b6c06a395fdcd6c062ed887c35ba216390a67ec2ea24bef",
+      "source_texture_sha256": "43ef20540ad109d7e9f3eb2fbd6ac08c74becc2894d0217d69a47f6c62a8b4e1",
+      "baseline_target_native_sha256": "acfc0f056dcf2e825e837bba29fab36d747f424442f8dc6f2999e68ef19298dd",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        99,
+        28,
+        379,
+        132
+      ],
+      "png": "label_480x160_93d106265f1fd094dc9a.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "93d106265f1fd094dc9ac9bb9cca2dc60e91593d1d8e5e7dfab8c4af255b8310"
+    },
+    "title#window/title/e_ch0301.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0301.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "f837d76e310966032fd2c1ee6a7a1df39349f0bed34377757ed0f0071643b589",
+        "texture_sha256": "10564a42c6607aa5407e4d3a0e6929ff87cb74992f653e7285fca8efdc53f691",
+        "EN": "Prologue\nThe Great Advance"
+      },
+      "TR": "Önsöz\nBüyük İlerleyiş",
+      "source_archive_sha256": "f837d76e310966032fd2c1ee6a7a1df39349f0bed34377757ed0f0071643b589",
+      "source_texture_sha256": "10564a42c6607aa5407e4d3a0e6929ff87cb74992f653e7285fca8efdc53f691",
+      "baseline_target_native_sha256": "35d14bef4492cd01d816f36d7086c67461048b37e1fbad7e8e88fb02837c257c",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        69,
+        29,
+        409,
+        132
+      ],
+      "png": "label_480x160_4c2a3c3cfe9317428628.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "4c2a3c3cfe93174286283327f5484fc4aa3b1b366c0cfb1493f63fde1bd1ddbc"
+    },
+    "title#window/title/e_ch0302.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0302.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "5109d74e8e293409b77d7510696d4458849485b484edd63e1700fbcf517f470b",
+        "texture_sha256": "93fae325e0616e0dba2995ac303df184438f39c1264bc3317523df66fa453ce5",
+        "EN": "Ch 1\nLaguz and Beorc"
+      },
+      "TR": "Bölüm 1\nLaguz ve Beorc",
+      "source_archive_sha256": "5109d74e8e293409b77d7510696d4458849485b484edd63e1700fbcf517f470b",
+      "source_texture_sha256": "93fae325e0616e0dba2995ac303df184438f39c1264bc3317523df66fa453ce5",
+      "baseline_target_native_sha256": "9cae7c625faad1d19ff53277a6f7d9ed050025b8e4eccfa8df52c6d45c66b350",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        91,
+        28,
+        386,
+        137
+      ],
+      "png": "label_480x160_e533c401f0abcf6c9aa9.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "e533c401f0abcf6c9aa9b11df87abbd9f202624ba4d215858349c150ed1aee96"
+    },
+    "title#window/title/e_ch0303.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0303.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "cb0f44bbe7bdf91590836e6ab8b2a928afe82c7689bb3e66a46da7c436283ef5",
+        "texture_sha256": "2e1983d180825e3f641e286888c70bfe73bbee59689cb640850795ade0c9939f",
+        "EN": "Ch 2\nStormclouds"
+      },
+      "TR": "Bölüm 2\nFırtına Bulutları",
+      "source_archive_sha256": "cb0f44bbe7bdf91590836e6ab8b2a928afe82c7689bb3e66a46da7c436283ef5",
+      "source_texture_sha256": "2e1983d180825e3f641e286888c70bfe73bbee59689cb640850795ade0c9939f",
+      "baseline_target_native_sha256": "46555a11e029bcc67f97d45a6972585073f58302fb0c7ac50d82f5339e8e5953",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        132,
+        28,
+        345,
+        132
+      ],
+      "png": "label_480x160_9db043402baf67351910.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "9db043402baf673519105a953097611dcc53e322de5a57596bc56bb2eaaaed9b"
+    },
+    "title#window/title/e_ch0304.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0304.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "0db78a6031f98e45c542538454d45eb24c9771abdc771487c1fa3eb34bb439ab",
+        "texture_sha256": "48097e8332b54a643c7e33fcabf29113c6aba4c3c379bfee7857b2ce05c518e6",
+        "EN": "Ch 3\nRiver Crossing"
+      },
+      "TR": "Bölüm 3\nNehir Geçişi",
+      "source_archive_sha256": "0db78a6031f98e45c542538454d45eb24c9771abdc771487c1fa3eb34bb439ab",
+      "source_texture_sha256": "48097e8332b54a643c7e33fcabf29113c6aba4c3c379bfee7857b2ce05c518e6",
+      "baseline_target_native_sha256": "20aa15eed0f85828a0eefed13e0934db0b8d447d7183aff17553072a399982cd",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        111,
+        28,
+        369,
+        137
+      ],
+      "png": "label_480x160_936907c3288605195484.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "936907c3288605195484cc1c7ccd86b148a6c599bb0edbde7dbc357fefabe31c"
+    },
+    "title#window/title/e_ch0305.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0305.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "b9cadd1e057a44cc27f82236f228f0a41a3341156ceab6caf18207ca6dd36f36",
+        "texture_sha256": "03af51a49f1c8be57a968037b84db37ad0ce2ffe1f8a4477bd013eb0149efa27",
+        "EN": "Ch 4\nThe General's Hand"
+      },
+      "TR": "Bölüm 4\nGeneralin Eli",
+      "source_archive_sha256": "b9cadd1e057a44cc27f82236f228f0a41a3341156ceab6caf18207ca6dd36f36",
+      "source_texture_sha256": "03af51a49f1c8be57a968037b84db37ad0ce2ffe1f8a4477bd013eb0149efa27",
+      "baseline_target_native_sha256": "16cf51e233eca59a994a8c41798dad56d0286a6f3649a88056a53733cd0da508",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        67,
+        28,
+        411,
+        132
+      ],
+      "png": "label_480x160_6629bfc813552068da14.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "6629bfc813552068da148f1c92c86a1de61e8acaa16315a6bfc3bf514ccef643"
+    },
+    "title#window/title/e_ch0306.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0306.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "16059594c54d9cc267d5f9d19ed970f349ebe335f433bbbeb3ad62160e27776e",
+        "texture_sha256": "a60e192f04090775963c56269a2bdcae5c9065aa71ecdf8c985345e06e72893f",
+        "EN": "Ch 5\nRetreat!"
+      },
+      "TR": "Bölüm 5\nGeri Çekil!",
+      "source_archive_sha256": "16059594c54d9cc267d5f9d19ed970f349ebe335f433bbbeb3ad62160e27776e",
+      "source_texture_sha256": "a60e192f04090775963c56269a2bdcae5c9065aa71ecdf8c985345e06e72893f",
+      "baseline_target_native_sha256": "c563bf57a7821d048827da6964afd5905eaa8b0fc0f43ef8f75eda7edb25d01d",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        170,
+        28,
+        307,
+        132
+      ],
+      "png": "label_480x160_4e9ad6d6a1fb5a81bd2a.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "4e9ad6d6a1fb5a81bd2a9c50715636edb7f4c993256f6916ef4c25e17d87d311"
+    },
+    "title#window/title/e_ch0307.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0307.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "d1a9e1ffc6a813db4260c1ecf53ad35d94316b152b4f237a3bbc1e146e954fba",
+        "texture_sha256": "ff93cf33790718960697e12f6bca8288253ab664cad5d09c8c43ba8955091faa",
+        "EN": "Ch 6\nA Reason to Fight"
+      },
+      "TR": "Bölüm 6\nSavaşmak İçin Bir Neden",
+      "source_archive_sha256": "d1a9e1ffc6a813db4260c1ecf53ad35d94316b152b4f237a3bbc1e146e954fba",
+      "source_texture_sha256": "ff93cf33790718960697e12f6bca8288253ab664cad5d09c8c43ba8955091faa",
+      "baseline_target_native_sha256": "f5b76f7dc65705a642ec5767c12ab0ee3b2ce0e5bde534f97a90c39aa2d8d26b",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        81,
+        28,
+        397,
+        137
+      ],
+      "png": "label_480x160_fcca48942e77e1ca3f3b.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "fcca48942e77e1ca3f3b9733aa320a8a27e38708bed5cdeddd3a2dd31bcac6d6"
+    },
+    "title#window/title/e_ch0308.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0308.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "756fa7028adfda7fb90bcfa1988f6842e2f66117e8b0673847df6250b1cab292",
+        "texture_sha256": "2109771aca250bb5b98566c493f4ba1b47736c548c897ad464e689348652d14d",
+        "EN": "Ch 7\nRivals Collide"
+      },
+      "TR": "Bölüm 7\nRakipler Çarpışıyor",
+      "source_archive_sha256": "756fa7028adfda7fb90bcfa1988f6842e2f66117e8b0673847df6250b1cab292",
+      "source_texture_sha256": "2109771aca250bb5b98566c493f4ba1b47736c548c897ad464e689348652d14d",
+      "baseline_target_native_sha256": "dccdbef716b2d3adb4410dc1df18bb0c861b11ba5be5ef2bf7cfe7fbe154207b",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        120,
+        28,
+        357,
+        132
+      ],
+      "png": "label_480x160_ab71f67d445a26548213.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "ab71f67d445a2654821311f7204a0e9ce297d214b01db4c4e6cf273423883a8a"
+    },
+    "title#window/title/e_ch0309.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0309.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "801139c2f91d35a3e2c605ad75cee1d84349553bcb85262aa266503100036874",
+        "texture_sha256": "7292ebaa62423a84395138d3c1bc34f01bd3bbd4a15245d128074881361686a8",
+        "EN": "Ch 8\nIncandescent Glow"
+      },
+      "TR": "Bölüm 8\nKor Halindeki Parıltı",
+      "source_archive_sha256": "801139c2f91d35a3e2c605ad75cee1d84349553bcb85262aa266503100036874",
+      "source_texture_sha256": "7292ebaa62423a84395138d3c1bc34f01bd3bbd4a15245d128074881361686a8",
+      "baseline_target_native_sha256": "2af38a7db64a52715a2eee4499443a3567aef417f6e96b1f11dd13b636fb7bd8",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        78,
+        28,
+        401,
+        132
+      ],
+      "png": "label_480x160_e28aa5ea0f5ba61e1747.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "e28aa5ea0f5ba61e17472d5890e5e1c8e9b95a6dbe5542bc20358b0a3a6d4e4f"
+    },
+    "title#window/title/e_ch0310.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0310.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "75f09aa2346bd867db25132f4f646d14fc7c252872d8b4c3554689315a5ac0bd",
+        "texture_sha256": "ca9d4bd8118d3665d3ab77395eb301a21860f50b3c2527792d9a273bb787b736",
+        "EN": "Ch 9\nMarauders"
+      },
+      "TR": "Bölüm 9\nYağmacılar",
+      "source_archive_sha256": "75f09aa2346bd867db25132f4f646d14fc7c252872d8b4c3554689315a5ac0bd",
+      "source_texture_sha256": "ca9d4bd8118d3665d3ab77395eb301a21860f50b3c2527792d9a273bb787b736",
+      "baseline_target_native_sha256": "98bab39ac7279ad9a200facf7733a45bb00e091df23392081d05f761c8f15457",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        144,
+        28,
+        333,
+        132
+      ],
+      "png": "label_480x160_52f88a21247ad0f3c214.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "52f88a21247ad0f3c214610678e0486d8674b6a67d5fc757d645c6941c2ff079"
+    },
+    "title#window/title/e_ch0311.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0311.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "5ca31b796d9decaca4cc006540234ac87f916b0cdc4e7c20cf7238bb88241090",
+        "texture_sha256": "4cc7679ce6e21c3eb6a6164b29d78b10865e9b4f40c1a09339d8671a58ecfe9b",
+        "EN": "Ch 10\nThe Heart of Crimea"
+      },
+      "TR": "Bölüm 10\nCrimea'nın Kalbi",
+      "source_archive_sha256": "5ca31b796d9decaca4cc006540234ac87f916b0cdc4e7c20cf7238bb88241090",
+      "source_texture_sha256": "4cc7679ce6e21c3eb6a6164b29d78b10865e9b4f40c1a09339d8671a58ecfe9b",
+      "baseline_target_native_sha256": "034f8cedff4ad9a02a3118649a3131acb666b3bc48156acfe3e0b3bf4113fa0d",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        55,
+        28,
+        423,
+        132
+      ],
+      "png": "label_480x160_dd22550b968aa5362c6f.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "dd22550b968aa5362c6f19362f5a77cba306a8d418df07ddbd8d0033d4d6cc05"
+    },
+    "title#window/title/e_ch0312.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0312.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "7d90e7540e8778f2946af36e4ce5cb5048442b87261c8d6c1c34d22218c944c3",
+        "texture_sha256": "30ea7b4f6d468d64b6cb681862f52173e635118f334168c21d08549c4ae92de1",
+        "EN": "Ch 11\nJust Cause"
+      },
+      "TR": "Bölüm 11\nHaklı Dava",
+      "source_archive_sha256": "7d90e7540e8778f2946af36e4ce5cb5048442b87261c8d6c1c34d22218c944c3",
+      "source_texture_sha256": "30ea7b4f6d468d64b6cb681862f52173e635118f334168c21d08549c4ae92de1",
+      "baseline_target_native_sha256": "e0b4722b4c3ccd546e1d35c58aaf8e8a75c4d4226be1a9ffdff39d97f2c68e9c",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        147,
+        28,
+        329,
+        137
+      ],
+      "png": "label_480x160_382c079ad94b35e96da9.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "382c079ad94b35e96da97fd4d48eedcd40e2737cee8ea0dab6c29ad6d214198f"
+    },
+    "title#window/title/e_ch0313.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0313.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "b215769c97ea6c0fb3879c6cc090ccf74bce9f7c00f8d31fdbd7dd41bb2bbf41",
+        "texture_sha256": "54300a0933281aad20a18eaf39df799d78e1131df5fce41d136ba51216a89fa6",
+        "EN": "Ch 12\nThe Price"
+      },
+      "TR": "Bölüm 12\nBedel",
+      "source_archive_sha256": "b215769c97ea6c0fb3879c6cc090ccf74bce9f7c00f8d31fdbd7dd41bb2bbf41",
+      "source_texture_sha256": "54300a0933281aad20a18eaf39df799d78e1131df5fce41d136ba51216a89fa6",
+      "baseline_target_native_sha256": "f59d8fb40fa5423e1eaf2ed123ee9cbf60a2e9aec8ec0f56f71cdcc24fb1e65e",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        153,
+        28,
+        324,
+        132
+      ],
+      "png": "label_480x160_8b98b48b4b08fc216b96.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "8b98b48b4b08fc216b9672b587f0718db3292948c0bed5b8c581eecafe08e426"
+    },
+    "title#window/title/e_ch0314.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0314.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "f4cba438e0795f753cc404c1709fca9f023d50f464c878c33c93dd3c2d398654",
+        "texture_sha256": "0d5e961e10770bbd3bed1cdb72911c25083408d3971f90a47b7bd8d790884aa6",
+        "EN": "Ch 13\nBlood Contract"
+      },
+      "TR": "Bölüm 13\nKan Sözleşmesi",
+      "source_archive_sha256": "f4cba438e0795f753cc404c1709fca9f023d50f464c878c33c93dd3c2d398654",
+      "source_texture_sha256": "0d5e961e10770bbd3bed1cdb72911c25083408d3971f90a47b7bd8d790884aa6",
+      "baseline_target_native_sha256": "951d50dbbbeae52db81c288fe784efba5c075a004ff5631c8ffaab34c0d45c1f",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        107,
+        28,
+        371,
+        132
+      ],
+      "png": "label_480x160_557536654370af11b11f.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "557536654370af11b11f6b3718bc5058145994164a5ae3d9fc5489c6637539dd"
+    },
+    "title#window/title/e_ch0315.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0315.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "fb7da99f0d0be139a0d1c604aaa8f1b276ac2c1bdbe8161ca21a74658f087ffe",
+        "texture_sha256": "2c2523e67005a25d9c2388b5ddd6b03120543636d6679a4157428dbc22ef7910",
+        "EN": "Endgame\nFrom Pain, Awakening"
+      },
+      "TR": "Final\nAcıdan Doğan Uyanış",
+      "source_archive_sha256": "fb7da99f0d0be139a0d1c604aaa8f1b276ac2c1bdbe8161ca21a74658f087ffe",
+      "source_texture_sha256": "2c2523e67005a25d9c2388b5ddd6b03120543636d6679a4157428dbc22ef7910",
+      "baseline_target_native_sha256": "6a9346a7a2faaf16a4a4b99f695a3d51e3e89743fe6899535c49fdc6acbbe2d5",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        40,
+        28,
+        441,
+        137
+      ],
+      "png": "label_480x160_256126256fff5f899012.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "256126256fff5f8990128d4a7f84bd56a04ea3120debde41b58a13dc0c76aef9"
+    },
+    "title#window/title/e_ch0401.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0401.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "6079840e9cc90e67481673902a41bf4d44e248619d8366f015ba039297377d48",
+        "texture_sha256": "fbe391a6727ad16aee76c39747bc9d7e2ea37dc79769c1cf0930f4d752059137",
+        "EN": "Prologue\nChaos Named"
+      },
+      "TR": "Önsöz\nKaosun Adı",
+      "source_archive_sha256": "6079840e9cc90e67481673902a41bf4d44e248619d8366f015ba039297377d48",
+      "source_texture_sha256": "fbe391a6727ad16aee76c39747bc9d7e2ea37dc79769c1cf0930f4d752059137",
+      "baseline_target_native_sha256": "c6425ecf14261d1c080b31d718c50cda7bfc1eb640c316d2afdfea80935fc4ed",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        122,
+        29,
+        358,
+        132
+      ],
+      "png": "label_480x160_54f618d3df1f6d357b34.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "54f618d3df1f6d357b3445e08984e078a61c342d769c856e7e2dc902a9f71a9e"
+    },
+    "title#window/title/e_ch0402.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0402.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "e79d2339d060656023e9354dad4284cb17c8a7f02e05dd62a3ed9b0be4cd1752",
+        "texture_sha256": "fe42db2352a99e840b13d00a5e3def812e253c029e4941b4cf13046605aab124",
+        "EN": "Ch 1\nRoad to the Empire"
+      },
+      "TR": "Bölüm 1\nİmparatorluğa Giden Yol",
+      "source_archive_sha256": "e79d2339d060656023e9354dad4284cb17c8a7f02e05dd62a3ed9b0be4cd1752",
+      "source_texture_sha256": "fe42db2352a99e840b13d00a5e3def812e253c029e4941b4cf13046605aab124",
+      "baseline_target_native_sha256": "4e705e7db3247aab20da3b3dc45b3128db99abf25c60a37a02277c8dad8d5754",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        69,
+        28,
+        406,
+        137
+      ],
+      "png": "label_480x160_0b8f017fc25269dbb691.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "0b8f017fc25269dbb691da0f4559ce1e01cba69c57a9e08660950923f955a0ae"
+    },
+    "title#window/title/e_ch0403.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0403.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "df27398b5de14f849b6168771b9ec1c4a2d073b911f8b317ed904a2ba51c80ea",
+        "texture_sha256": "f93149bedc6dc9ea86a3703987389718e74ccd48bc5b8ae2417827f84dc4e89b",
+        "EN": "Ch 2\nSilent World"
+      },
+      "TR": "Bölüm 2\nSessiz Dünya",
+      "source_archive_sha256": "df27398b5de14f849b6168771b9ec1c4a2d073b911f8b317ed904a2ba51c80ea",
+      "source_texture_sha256": "f93149bedc6dc9ea86a3703987389718e74ccd48bc5b8ae2417827f84dc4e89b",
+      "baseline_target_native_sha256": "f12b1642e025b5a92a64643a0f689ed2e8a90bbfae3e1e09ec98020aa959f061",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        131,
+        28,
+        347,
+        132
+      ],
+      "png": "label_480x160_890195479f34ef1241ec.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "890195479f34ef1241ec853bef6360291b286418b345be213040b0b8695fc143"
+    },
+    "title#window/title/e_ch0404.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0404.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "a45e0b625962cc7467e39669f533afd4dac406c098e6434ceb6a46006c6bbeee",
+        "texture_sha256": "dab3898189958771b0b928ff9a3f811f4ab1c523bb2bd460c8b54d7bead9b03d",
+        "EN": "Ch 3\nDistortions"
+      },
+      "TR": "Bölüm 3\nÇarpıtmalar",
+      "source_archive_sha256": "a45e0b625962cc7467e39669f533afd4dac406c098e6434ceb6a46006c6bbeee",
+      "source_texture_sha256": "dab3898189958771b0b928ff9a3f811f4ab1c523bb2bd460c8b54d7bead9b03d",
+      "baseline_target_native_sha256": "73c2756f188901ea85a1c44b05c99b192067e2f29d269957a45850cb8398cf00",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        144,
+        28,
+        333,
+        132
+      ],
+      "png": "label_480x160_4a31ac01064ad6a7388e.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "4a31ac01064ad6a7388e20977507f92bcf22ba536ba4858ebdc9c9b5eb1e96fc"
+    },
+    "title#window/title/e_ch0405.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0405.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "6db27358cb8eb66637f13cdc0a09965c8fba962bf12414e87bf56d1d5fe20d34",
+        "texture_sha256": "5949929ffd096841dc0cef4fff0e2424f3cd5207b3e8584561e4de6e48583cbd",
+        "EN": "Ch 4\nRevelations"
+      },
+      "TR": "Bölüm 4\nAçığa Çıkanlar",
+      "source_archive_sha256": "6db27358cb8eb66637f13cdc0a09965c8fba962bf12414e87bf56d1d5fe20d34",
+      "source_texture_sha256": "5949929ffd096841dc0cef4fff0e2424f3cd5207b3e8584561e4de6e48583cbd",
+      "baseline_target_native_sha256": "7557fbdfcf575e9989d14cbd516e038454895d68139fc97bee9f26274367b4b9",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        139,
+        28,
+        338,
+        132
+      ],
+      "png": "label_480x160_474555a98133e67bbd5f.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "474555a98133e67bbd5f60949052069c82697f8a0e470505cb6dfa1735d20b14"
+    },
+    "title#window/title/e_ch0406.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0406.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "195584308e0651991508ea57de92598b0b73b83f7b813c75fe3c9e826bfe78a3",
+        "texture_sha256": "68e77545931eaad0262d9472e6e09d1e00d39839c5d49362cc524190c5599c45",
+        "EN": "Ch 5\nUnforgivable Sin"
+      },
+      "TR": "Bölüm 5\nAffedilmez Günah",
+      "source_archive_sha256": "195584308e0651991508ea57de92598b0b73b83f7b813c75fe3c9e826bfe78a3",
+      "source_texture_sha256": "68e77545931eaad0262d9472e6e09d1e00d39839c5d49362cc524190c5599c45",
+      "baseline_target_native_sha256": "44c568e30c37608aeec5c5ead6098b418f09b3a922eddc364ab934a3983f90a7",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        94,
+        28,
+        386,
+        137
+      ],
+      "png": "label_480x160_c308a5fc886a2db5bfd7.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "c308a5fc886a2db5bfd7b42a7f4426ba9fe4e5f583a47576c6cca62375e8456e"
+    },
+    "title#window/title/e_ch0407a.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0407a.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "55ea09b151926985f06f918af79fddb2bbebed1e35866370e9e579042ffd4d66",
+        "texture_sha256": "6a52fa4eb2b6d9776cc3ccf03064163b4f7d3d4bfbe9d48e3913ff4afd0325e5",
+        "EN": "Endgame\nRebirth"
+      },
+      "TR": "Final\nYeniden Doğuş",
+      "source_archive_sha256": "55ea09b151926985f06f918af79fddb2bbebed1e35866370e9e579042ffd4d66",
+      "source_texture_sha256": "6a52fa4eb2b6d9776cc3ccf03064163b4f7d3d4bfbe9d48e3913ff4afd0325e5",
+      "baseline_target_native_sha256": "1622bf88a804c52b0db89595e2b79ceacb468ee49b0f4cc4c451b2dec63aa267",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        160,
+        28,
+        319,
+        132
+      ],
+      "png": "label_480x160_7b1cfefbe0e1d7630da5.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "7b1cfefbe0e1d7630da5c72b25381f071d88d030b1deaccf53fb04a6d4a409b2"
+    },
+    "title#window/title/e_ch0407b.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0407b.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "55ea09b151926985f06f918af79fddb2bbebed1e35866370e9e579042ffd4d66",
+        "texture_sha256": "6a52fa4eb2b6d9776cc3ccf03064163b4f7d3d4bfbe9d48e3913ff4afd0325e5",
+        "EN": "Endgame\nRebirth"
+      },
+      "TR": "Final\nYeniden Doğuş",
+      "source_archive_sha256": "55ea09b151926985f06f918af79fddb2bbebed1e35866370e9e579042ffd4d66",
+      "source_texture_sha256": "6a52fa4eb2b6d9776cc3ccf03064163b4f7d3d4bfbe9d48e3913ff4afd0325e5",
+      "baseline_target_native_sha256": "1622bf88a804c52b0db89595e2b79ceacb468ee49b0f4cc4c451b2dec63aa267",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        160,
+        28,
+        319,
+        132
+      ],
+      "png": "label_480x160_7b1cfefbe0e1d7630da5.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "7b1cfefbe0e1d7630da5c72b25381f071d88d030b1deaccf53fb04a6d4a409b2"
+    },
+    "title#window/title/e_ch0407c.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0407c.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "55ea09b151926985f06f918af79fddb2bbebed1e35866370e9e579042ffd4d66",
+        "texture_sha256": "6a52fa4eb2b6d9776cc3ccf03064163b4f7d3d4bfbe9d48e3913ff4afd0325e5",
+        "EN": "Endgame\nRebirth"
+      },
+      "TR": "Final\nYeniden Doğuş",
+      "source_archive_sha256": "55ea09b151926985f06f918af79fddb2bbebed1e35866370e9e579042ffd4d66",
+      "source_texture_sha256": "6a52fa4eb2b6d9776cc3ccf03064163b4f7d3d4bfbe9d48e3913ff4afd0325e5",
+      "baseline_target_native_sha256": "1622bf88a804c52b0db89595e2b79ceacb468ee49b0f4cc4c451b2dec63aa267",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        160,
+        28,
+        319,
+        132
+      ],
+      "png": "label_480x160_7b1cfefbe0e1d7630da5.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "7b1cfefbe0e1d7630da5c72b25381f071d88d030b1deaccf53fb04a6d4a409b2"
+    },
+    "title#window/title/e_ch0407d.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0407d.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "55ea09b151926985f06f918af79fddb2bbebed1e35866370e9e579042ffd4d66",
+        "texture_sha256": "6a52fa4eb2b6d9776cc3ccf03064163b4f7d3d4bfbe9d48e3913ff4afd0325e5",
+        "EN": "Endgame\nRebirth"
+      },
+      "TR": "Final\nYeniden Doğuş",
+      "source_archive_sha256": "55ea09b151926985f06f918af79fddb2bbebed1e35866370e9e579042ffd4d66",
+      "source_texture_sha256": "6a52fa4eb2b6d9776cc3ccf03064163b4f7d3d4bfbe9d48e3913ff4afd0325e5",
+      "baseline_target_native_sha256": "1622bf88a804c52b0db89595e2b79ceacb468ee49b0f4cc4c451b2dec63aa267",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        160,
+        28,
+        319,
+        132
+      ],
+      "png": "label_480x160_7b1cfefbe0e1d7630da5.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "7b1cfefbe0e1d7630da5c72b25381f071d88d030b1deaccf53fb04a6d4a409b2"
+    },
+    "title#window/title/e_ch0407e.cms#0": {
+      "row": {
+        "path": "window/title/e_ch0407e.cms",
+        "index": "0",
+        "kind": "chapter",
+        "width": "480",
+        "height": "160",
+        "source_sha256": "55ea09b151926985f06f918af79fddb2bbebed1e35866370e9e579042ffd4d66",
+        "texture_sha256": "6a52fa4eb2b6d9776cc3ccf03064163b4f7d3d4bfbe9d48e3913ff4afd0325e5",
+        "EN": "Endgame\nRebirth"
+      },
+      "TR": "Final\nYeniden Doğuş",
+      "source_archive_sha256": "55ea09b151926985f06f918af79fddb2bbebed1e35866370e9e579042ffd4d66",
+      "source_texture_sha256": "6a52fa4eb2b6d9776cc3ccf03064163b4f7d3d4bfbe9d48e3913ff4afd0325e5",
+      "baseline_target_native_sha256": "1622bf88a804c52b0db89595e2b79ceacb468ee49b0f4cc4c451b2dec63aa267",
+      "geometry": {
+        "index": 0,
+        "width": 480,
+        "height": 160,
+        "format": 5,
+        "offset": 64,
+        "length": 153600
+      },
+      "source_alpha_bbox": [
+        160,
+        28,
+        319,
+        132
+      ],
+      "png": "label_480x160_7b1cfefbe0e1d7630da5.png",
+      "mode": "RGBA",
+      "size": [
+        480,
+        160
+      ],
+      "baseline_pixels_sha256": "7b1cfefbe0e1d7630da5c72b25381f071d88d030b1deaccf53fb04a6d4a409b2"
+    },
+    "title#window/filemenu/filemenu_en.cms#14": {
+      "row": {
+        "path": "window/filemenu/filemenu_en.cms",
+        "index": "14",
+        "kind": "menu",
+        "width": "40",
+        "height": "16",
+        "source_sha256": "def02bdcda36576c05d630040759581fa097cf7e4964ed290f25b97cdb3367fd",
+        "texture_sha256": "dc8dbeebadc2610074570a8f2b02a48e5ba56b1fb0e5a1d6a14818381ea71c25",
+        "EN": "Time"
+      },
+      "TR": "Süre",
+      "source_archive_sha256": "def02bdcda36576c05d630040759581fa097cf7e4964ed290f25b97cdb3367fd",
+      "source_texture_sha256": "dc8dbeebadc2610074570a8f2b02a48e5ba56b1fb0e5a1d6a14818381ea71c25",
+      "baseline_target_native_sha256": "40246fa977a3a4f1c67962bbd67547290b9ee2a2fec17b05c7e6758ab98fc281",
+      "geometry": {
+        "index": 14,
+        "width": 40,
+        "height": 16,
+        "format": 5,
+        "offset": 552896,
+        "length": 1280
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        40,
+        13
+      ],
+      "png": "label_40x16_e58dccdc209c57b1fb97.png",
+      "mode": "RGBA",
+      "size": [
+        40,
+        16
+      ],
+      "baseline_pixels_sha256": "e58dccdc209c57b1fb976868e55ef293e5079291b491b95bfd81ced8518cc8fe"
+    },
+    "title#window/filemenu/filemenu_en.cms#15": {
+      "row": {
+        "path": "window/filemenu/filemenu_en.cms",
+        "index": "15",
+        "kind": "menu",
+        "width": "64",
+        "height": "16",
+        "source_sha256": "def02bdcda36576c05d630040759581fa097cf7e4964ed290f25b97cdb3367fd",
+        "texture_sha256": "0b6b0d2fd1c10abf8aad75d624ab442eb411535cb55a928a157afe5c9551eb63",
+        "EN": "Clear"
+      },
+      "TR": "Tamamlandı",
+      "source_archive_sha256": "def02bdcda36576c05d630040759581fa097cf7e4964ed290f25b97cdb3367fd",
+      "source_texture_sha256": "0b6b0d2fd1c10abf8aad75d624ab442eb411535cb55a928a157afe5c9551eb63",
+      "baseline_target_native_sha256": "d5fa0c2f60c47b1a726b77a70068bae9ff1290c134c522ca26e4b96a91253db4",
+      "geometry": {
+        "index": 15,
+        "width": 64,
+        "height": 16,
+        "format": 5,
+        "offset": 554176,
+        "length": 2048
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        48,
+        13
+      ],
+      "png": "label_64x16_37beb20ce964f0fccd73.png",
+      "mode": "RGBA",
+      "size": [
+        64,
+        16
+      ],
+      "baseline_pixels_sha256": "37beb20ce964f0fccd732dcd7fd712fd45d3f632b34cde92b1cb6b07b8e18adb"
+    },
+    "title#window/filemenu/filemenu_en_w.cms#14": {
+      "row": {
+        "path": "window/filemenu/filemenu_en_w.cms",
+        "index": "14",
+        "kind": "menu",
+        "width": "40",
+        "height": "16",
+        "source_sha256": "9e2b4b5cfc0ca438483c3e25f2386e7d0dc460fea6347a0639c40abdf4439f2a",
+        "texture_sha256": "dc8dbeebadc2610074570a8f2b02a48e5ba56b1fb0e5a1d6a14818381ea71c25",
+        "EN": "Time"
+      },
+      "TR": "Süre",
+      "source_archive_sha256": "9e2b4b5cfc0ca438483c3e25f2386e7d0dc460fea6347a0639c40abdf4439f2a",
+      "source_texture_sha256": "dc8dbeebadc2610074570a8f2b02a48e5ba56b1fb0e5a1d6a14818381ea71c25",
+      "baseline_target_native_sha256": "40246fa977a3a4f1c67962bbd67547290b9ee2a2fec17b05c7e6758ab98fc281",
+      "geometry": {
+        "index": 14,
+        "width": 40,
+        "height": 16,
+        "format": 5,
+        "offset": 552896,
+        "length": 1280
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        40,
+        13
+      ],
+      "png": "label_40x16_e58dccdc209c57b1fb97.png",
+      "mode": "RGBA",
+      "size": [
+        40,
+        16
+      ],
+      "baseline_pixels_sha256": "e58dccdc209c57b1fb976868e55ef293e5079291b491b95bfd81ced8518cc8fe"
+    },
+    "title#window/filemenu/filemenu_en_w.cms#15": {
+      "row": {
+        "path": "window/filemenu/filemenu_en_w.cms",
+        "index": "15",
+        "kind": "menu",
+        "width": "64",
+        "height": "16",
+        "source_sha256": "9e2b4b5cfc0ca438483c3e25f2386e7d0dc460fea6347a0639c40abdf4439f2a",
+        "texture_sha256": "0b6b0d2fd1c10abf8aad75d624ab442eb411535cb55a928a157afe5c9551eb63",
+        "EN": "Clear"
+      },
+      "TR": "Tamamlandı",
+      "source_archive_sha256": "9e2b4b5cfc0ca438483c3e25f2386e7d0dc460fea6347a0639c40abdf4439f2a",
+      "source_texture_sha256": "0b6b0d2fd1c10abf8aad75d624ab442eb411535cb55a928a157afe5c9551eb63",
+      "baseline_target_native_sha256": "d5fa0c2f60c47b1a726b77a70068bae9ff1290c134c522ca26e4b96a91253db4",
+      "geometry": {
+        "index": 15,
+        "width": 64,
+        "height": 16,
+        "format": 5,
+        "offset": 554176,
+        "length": 2048
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        48,
+        13
+      ],
+      "png": "label_64x16_37beb20ce964f0fccd73.png",
+      "mode": "RGBA",
+      "size": [
+        64,
+        16
+      ],
+      "baseline_pixels_sha256": "37beb20ce964f0fccd732dcd7fd712fd45d3f632b34cde92b1cb6b07b8e18adb"
+    },
+    "extra1#window/achieve/achieve_en.cms#2": {
+      "row": {
+        "path": "window/achieve/achieve_en.cms",
+        "index": "2",
+        "EN": "All Exp:",
+        "style": "experience",
+        "width": "96",
+        "height": "40",
+        "format": "6",
+        "offset": "220352",
+        "length": "15360",
+        "source_sha256": "a3720cdf36e0de69544d625f06dd731c4f8beba7d68d7f1209df27256487298f",
+        "texture_sha256": "41f3c73dc3f5419fad4927599f35da3a3045fbf32fb3e96087189c622ce3638b"
+      },
+      "TR": "Toplam Den:",
+      "source_archive_sha256": "a3720cdf36e0de69544d625f06dd731c4f8beba7d68d7f1209df27256487298f",
+      "source_texture_sha256": "41f3c73dc3f5419fad4927599f35da3a3045fbf32fb3e96087189c622ce3638b",
+      "baseline_target_native_sha256": "df975e70506234b5aa5348022772d6952f4ec9341a5e025bc31590e3eff2a0b4",
+      "geometry": {
+        "index": 2,
+        "width": 96,
+        "height": 40,
+        "format": 6,
+        "offset": 220352,
+        "length": 15360
+      },
+      "source_alpha_bbox": [
+        2,
+        1,
+        96,
+        39
+      ],
+      "png": "label_96x40_501a642752a1f417bf85.png",
+      "mode": "RGBA",
+      "size": [
+        96,
+        40
+      ],
+      "baseline_pixels_sha256": "501a642752a1f417bf852c42cdf9f2d8e0da7664958d86996f59bf91545cd326"
+    },
+    "extra1#window/achieve/achieve_en_w.cms#2": {
+      "row": {
+        "path": "window/achieve/achieve_en_w.cms",
+        "index": "2",
+        "EN": "All Exp:",
+        "style": "experience",
+        "width": "96",
+        "height": "40",
+        "format": "6",
+        "offset": "220352",
+        "length": "15360",
+        "source_sha256": "877055b1a3488889476a73b7b51d2c4eae7f170abf543608749aa13bdc6bd25d",
+        "texture_sha256": "41f3c73dc3f5419fad4927599f35da3a3045fbf32fb3e96087189c622ce3638b"
+      },
+      "TR": "Toplam Den:",
+      "source_archive_sha256": "877055b1a3488889476a73b7b51d2c4eae7f170abf543608749aa13bdc6bd25d",
+      "source_texture_sha256": "41f3c73dc3f5419fad4927599f35da3a3045fbf32fb3e96087189c622ce3638b",
+      "baseline_target_native_sha256": "df975e70506234b5aa5348022772d6952f4ec9341a5e025bc31590e3eff2a0b4",
+      "geometry": {
+        "index": 2,
+        "width": 96,
+        "height": 40,
+        "format": 6,
+        "offset": 220352,
+        "length": 15360
+      },
+      "source_alpha_bbox": [
+        2,
+        1,
+        96,
+        39
+      ],
+      "png": "label_96x40_501a642752a1f417bf85.png",
+      "mode": "RGBA",
+      "size": [
+        96,
+        40
+      ],
+      "baseline_pixels_sha256": "501a642752a1f417bf852c42cdf9f2d8e0da7664958d86996f59bf91545cd326"
+    },
+    "extra1#window/clearrecord/clearrecord_en.cms#7": {
+      "row": {
+        "path": "window/clearrecord/clearrecord_en.cms",
+        "index": "7",
+        "EN": "Time",
+        "style": "record",
+        "width": "40",
+        "height": "16",
+        "format": "5",
+        "offset": "168032",
+        "length": "1280",
+        "source_sha256": "f54f7223b472917cf8438cfcee4721a16de4bfd21b544f21b649c17f629a9636",
+        "texture_sha256": "dc8dbeebadc2610074570a8f2b02a48e5ba56b1fb0e5a1d6a14818381ea71c25"
+      },
+      "TR": "Süre",
+      "source_archive_sha256": "f54f7223b472917cf8438cfcee4721a16de4bfd21b544f21b649c17f629a9636",
+      "source_texture_sha256": "dc8dbeebadc2610074570a8f2b02a48e5ba56b1fb0e5a1d6a14818381ea71c25",
+      "baseline_target_native_sha256": "84b0a26dfda0447a984916e8d3728db94a580a1f1f6a16a6ed6fddac1820d613",
+      "geometry": {
+        "index": 7,
+        "width": 40,
+        "height": 16,
+        "format": 5,
+        "offset": 168032,
+        "length": 1280
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        40,
+        13
+      ],
+      "png": "label_40x16_0a51d89d98325cd83a53.png",
+      "mode": "RGBA",
+      "size": [
+        40,
+        16
+      ],
+      "baseline_pixels_sha256": "0a51d89d98325cd83a53dd6fd6485a7a2b25d289bed146b00dfe6270db291db7"
+    },
+    "extra1#window/clearrecord/clearrecord_en_w.cms#7": {
+      "row": {
+        "path": "window/clearrecord/clearrecord_en_w.cms",
+        "index": "7",
+        "EN": "Time",
+        "style": "record",
+        "width": "40",
+        "height": "16",
+        "format": "5",
+        "offset": "168032",
+        "length": "1280",
+        "source_sha256": "3cd51deb834ba608a5e97ff14a551827c54a68bf2881cc5e59b55ae475a5794e",
+        "texture_sha256": "dc8dbeebadc2610074570a8f2b02a48e5ba56b1fb0e5a1d6a14818381ea71c25"
+      },
+      "TR": "Süre",
+      "source_archive_sha256": "3cd51deb834ba608a5e97ff14a551827c54a68bf2881cc5e59b55ae475a5794e",
+      "source_texture_sha256": "dc8dbeebadc2610074570a8f2b02a48e5ba56b1fb0e5a1d6a14818381ea71c25",
+      "baseline_target_native_sha256": "84b0a26dfda0447a984916e8d3728db94a580a1f1f6a16a6ed6fddac1820d613",
+      "geometry": {
+        "index": 7,
+        "width": 40,
+        "height": 16,
+        "format": 5,
+        "offset": 168032,
+        "length": 1280
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        40,
+        13
+      ],
+      "png": "label_40x16_0a51d89d98325cd83a53.png",
+      "mode": "RGBA",
+      "size": [
+        40,
+        16
+      ],
+      "baseline_pixels_sha256": "0a51d89d98325cd83a53dd6fd6485a7a2b25d289bed146b00dfe6270db291db7"
+    },
+    "extra1#window/clearrecord/clearrecord_en.cms#8": {
+      "row": {
+        "path": "window/clearrecord/clearrecord_en.cms",
+        "index": "8",
+        "EN": "Turns",
+        "style": "record",
+        "width": "48",
+        "height": "16",
+        "format": "5",
+        "offset": "169312",
+        "length": "1536",
+        "source_sha256": "f54f7223b472917cf8438cfcee4721a16de4bfd21b544f21b649c17f629a9636",
+        "texture_sha256": "69e0f80d3263a1ce1bada7a12a6da4c4e1efc929150bdb033a88dfed65496c1c"
+      },
+      "TR": "Turlar",
+      "source_archive_sha256": "f54f7223b472917cf8438cfcee4721a16de4bfd21b544f21b649c17f629a9636",
+      "source_texture_sha256": "69e0f80d3263a1ce1bada7a12a6da4c4e1efc929150bdb033a88dfed65496c1c",
+      "baseline_target_native_sha256": "073cd2d79cf9079613ec5e977604b528008566d647f349535d021e2c05c38c8d",
+      "geometry": {
+        "index": 8,
+        "width": 48,
+        "height": 16,
+        "format": 5,
+        "offset": 169312,
+        "length": 1536
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        47,
+        13
+      ],
+      "png": "label_48x16_3899f0d08adec4a00cc1.png",
+      "mode": "RGBA",
+      "size": [
+        48,
+        16
+      ],
+      "baseline_pixels_sha256": "3899f0d08adec4a00cc1f5f14dca7674b87bc5a13fd96f3754fb4f69a015c34b"
+    },
+    "extra1#window/clearrecord/clearrecord_en_w.cms#8": {
+      "row": {
+        "path": "window/clearrecord/clearrecord_en_w.cms",
+        "index": "8",
+        "EN": "Turns",
+        "style": "record",
+        "width": "48",
+        "height": "16",
+        "format": "5",
+        "offset": "169312",
+        "length": "1536",
+        "source_sha256": "3cd51deb834ba608a5e97ff14a551827c54a68bf2881cc5e59b55ae475a5794e",
+        "texture_sha256": "69e0f80d3263a1ce1bada7a12a6da4c4e1efc929150bdb033a88dfed65496c1c"
+      },
+      "TR": "Turlar",
+      "source_archive_sha256": "3cd51deb834ba608a5e97ff14a551827c54a68bf2881cc5e59b55ae475a5794e",
+      "source_texture_sha256": "69e0f80d3263a1ce1bada7a12a6da4c4e1efc929150bdb033a88dfed65496c1c",
+      "baseline_target_native_sha256": "073cd2d79cf9079613ec5e977604b528008566d647f349535d021e2c05c38c8d",
+      "geometry": {
+        "index": 8,
+        "width": 48,
+        "height": 16,
+        "format": 5,
+        "offset": 169312,
+        "length": 1536
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        47,
+        13
+      ],
+      "png": "label_48x16_3899f0d08adec4a00cc1.png",
+      "mode": "RGBA",
+      "size": [
+        48,
+        16
+      ],
+      "baseline_pixels_sha256": "3899f0d08adec4a00cc1f5f14dca7674b87bc5a13fd96f3754fb4f69a015c34b"
+    },
+    "extra1#window/jyokyo/jyokyo_en.cms#3": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en.cms",
+        "index": "3",
+        "EN": "Victory",
+        "style": "status",
+        "width": "64",
+        "height": "24",
+        "format": "6",
+        "offset": "600000",
+        "length": "6144",
+        "source_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+        "texture_sha256": "398902a5d16770bbd8b985dd862c39afcaed06f7e9335399def13d5a889fcbbb"
+      },
+      "TR": "Zafer",
+      "source_archive_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+      "source_texture_sha256": "398902a5d16770bbd8b985dd862c39afcaed06f7e9335399def13d5a889fcbbb",
+      "baseline_target_native_sha256": "98df56bae4a0a6659ed144db432544758f2b5db64484b8e428943234bb673ee6",
+      "geometry": {
+        "index": 3,
+        "width": 64,
+        "height": 24,
+        "format": 6,
+        "offset": 600000,
+        "length": 6144
+      },
+      "source_alpha_bbox": [
+        0,
+        1,
+        56,
+        19
+      ],
+      "png": "label_64x24_e38a5c06cb39f88f88a2.png",
+      "mode": "RGBA",
+      "size": [
+        64,
+        24
+      ],
+      "baseline_pixels_sha256": "e38a5c06cb39f88f88a2d97416c35caded509e2a99e413b5bf9939f02f540e16"
+    },
+    "extra1#window/jyokyo/jyokyo_en_w.cms#3": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en_w.cms",
+        "index": "3",
+        "EN": "Victory",
+        "style": "status",
+        "width": "64",
+        "height": "24",
+        "format": "6",
+        "offset": "600000",
+        "length": "6144",
+        "source_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+        "texture_sha256": "398902a5d16770bbd8b985dd862c39afcaed06f7e9335399def13d5a889fcbbb"
+      },
+      "TR": "Zafer",
+      "source_archive_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+      "source_texture_sha256": "398902a5d16770bbd8b985dd862c39afcaed06f7e9335399def13d5a889fcbbb",
+      "baseline_target_native_sha256": "98df56bae4a0a6659ed144db432544758f2b5db64484b8e428943234bb673ee6",
+      "geometry": {
+        "index": 3,
+        "width": 64,
+        "height": 24,
+        "format": 6,
+        "offset": 600000,
+        "length": 6144
+      },
+      "source_alpha_bbox": [
+        0,
+        1,
+        56,
+        19
+      ],
+      "png": "label_64x24_e38a5c06cb39f88f88a2.png",
+      "mode": "RGBA",
+      "size": [
+        64,
+        24
+      ],
+      "baseline_pixels_sha256": "e38a5c06cb39f88f88a2d97416c35caded509e2a99e413b5bf9939f02f540e16"
+    },
+    "extra1#window/jyokyo/jyokyo_en.cms#4": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en.cms",
+        "index": "4",
+        "EN": "Defeat",
+        "style": "status",
+        "width": "64",
+        "height": "24",
+        "format": "6",
+        "offset": "606144",
+        "length": "6144",
+        "source_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+        "texture_sha256": "2c4e35f87d4ce1db5f222b46de03b2d34c1e513076bc2b4579731d491e564e06"
+      },
+      "TR": "Yenilgi",
+      "source_archive_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+      "source_texture_sha256": "2c4e35f87d4ce1db5f222b46de03b2d34c1e513076bc2b4579731d491e564e06",
+      "baseline_target_native_sha256": "e714f21c65f308d5484891cf6bf80c7b1622c64040aae39458535f0031fe0124",
+      "geometry": {
+        "index": 4,
+        "width": 64,
+        "height": 24,
+        "format": 6,
+        "offset": 606144,
+        "length": 6144
+      },
+      "source_alpha_bbox": [
+        0,
+        1,
+        51,
+        16
+      ],
+      "png": "label_64x24_799607173809aa4e9d78.png",
+      "mode": "RGBA",
+      "size": [
+        64,
+        24
+      ],
+      "baseline_pixels_sha256": "799607173809aa4e9d785f2f7d42a57e228a3e93e9dd9921ad1deb37a25fc181"
+    },
+    "extra1#window/jyokyo/jyokyo_en_w.cms#4": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en_w.cms",
+        "index": "4",
+        "EN": "Defeat",
+        "style": "status",
+        "width": "64",
+        "height": "24",
+        "format": "6",
+        "offset": "606144",
+        "length": "6144",
+        "source_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+        "texture_sha256": "2c4e35f87d4ce1db5f222b46de03b2d34c1e513076bc2b4579731d491e564e06"
+      },
+      "TR": "Yenilgi",
+      "source_archive_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+      "source_texture_sha256": "2c4e35f87d4ce1db5f222b46de03b2d34c1e513076bc2b4579731d491e564e06",
+      "baseline_target_native_sha256": "e714f21c65f308d5484891cf6bf80c7b1622c64040aae39458535f0031fe0124",
+      "geometry": {
+        "index": 4,
+        "width": 64,
+        "height": 24,
+        "format": 6,
+        "offset": 606144,
+        "length": 6144
+      },
+      "source_alpha_bbox": [
+        0,
+        1,
+        51,
+        16
+      ],
+      "png": "label_64x24_799607173809aa4e9d78.png",
+      "mode": "RGBA",
+      "size": [
+        64,
+        24
+      ],
+      "baseline_pixels_sha256": "799607173809aa4e9d785f2f7d42a57e228a3e93e9dd9921ad1deb37a25fc181"
+    },
+    "extra1#window/jyokyo/jyokyo_en.cms#18": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en.cms",
+        "index": "18",
+        "EN": "Commander",
+        "style": "plain",
+        "width": "104",
+        "height": "16",
+        "format": "5",
+        "offset": "647936",
+        "length": "3328",
+        "source_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+        "texture_sha256": "284374fbd18774b242a1a5d3a41dbcbaaf743e029c76e90a2cc2bd80571ecff0"
+      },
+      "TR": "Komutan",
+      "source_archive_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+      "source_texture_sha256": "284374fbd18774b242a1a5d3a41dbcbaaf743e029c76e90a2cc2bd80571ecff0",
+      "baseline_target_native_sha256": "82762ba423a1861a54a2c79e19480f2ccd79bf42482d71afe8bf490df21e4681",
+      "geometry": {
+        "index": 18,
+        "width": 104,
+        "height": 16,
+        "format": 5,
+        "offset": 647936,
+        "length": 3328
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        91,
+        11
+      ],
+      "png": "label_104x16_11f7a86676f93d7ebae9.png",
+      "mode": "RGBA",
+      "size": [
+        104,
+        16
+      ],
+      "baseline_pixels_sha256": "11f7a86676f93d7ebae95392ed4f71141dc26c1ab18129a72d7d50bf6d83bfc5"
+    },
+    "extra1#window/jyokyo/jyokyo_en_w.cms#18": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en_w.cms",
+        "index": "18",
+        "EN": "Commander",
+        "style": "plain",
+        "width": "104",
+        "height": "16",
+        "format": "5",
+        "offset": "647936",
+        "length": "3328",
+        "source_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+        "texture_sha256": "284374fbd18774b242a1a5d3a41dbcbaaf743e029c76e90a2cc2bd80571ecff0"
+      },
+      "TR": "Komutan",
+      "source_archive_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+      "source_texture_sha256": "284374fbd18774b242a1a5d3a41dbcbaaf743e029c76e90a2cc2bd80571ecff0",
+      "baseline_target_native_sha256": "82762ba423a1861a54a2c79e19480f2ccd79bf42482d71afe8bf490df21e4681",
+      "geometry": {
+        "index": 18,
+        "width": 104,
+        "height": 16,
+        "format": 5,
+        "offset": 647936,
+        "length": 3328
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        91,
+        11
+      ],
+      "png": "label_104x16_11f7a86676f93d7ebae9.png",
+      "mode": "RGBA",
+      "size": [
+        104,
+        16
+      ],
+      "baseline_pixels_sha256": "11f7a86676f93d7ebae95392ed4f71141dc26c1ab18129a72d7d50bf6d83bfc5"
+    },
+    "extra1#window/unitranking/unitranking_en.cms#7": {
+      "row": {
+        "path": "window/unitranking/unitranking_en.cms",
+        "index": "7",
+        "EN": "1st",
+        "style": "ordinal",
+        "width": "100",
+        "height": "56",
+        "format": "6",
+        "offset": "573696",
+        "length": "22400",
+        "source_sha256": "6f42a61f8fa03146d2bced111150548f71ace0a022bd3cc3a4983cb252b13840",
+        "texture_sha256": "03dd87e90eea5ad63c0a4f9175cf7d53c1a84e489cf283ce2aff7af8cab410bf"
+      },
+      "TR": "1.",
+      "source_archive_sha256": "6f42a61f8fa03146d2bced111150548f71ace0a022bd3cc3a4983cb252b13840",
+      "source_texture_sha256": "03dd87e90eea5ad63c0a4f9175cf7d53c1a84e489cf283ce2aff7af8cab410bf",
+      "baseline_target_native_sha256": "a08a95e93ba12a397562b5b2eea9cc407217167873c001b28da033cc936a8cdd",
+      "geometry": {
+        "index": 7,
+        "width": 100,
+        "height": 56,
+        "format": 6,
+        "offset": 573696,
+        "length": 22400
+      },
+      "source_alpha_bbox": [
+        7,
+        0,
+        92,
+        52
+      ],
+      "png": "label_100x56_cd2aec9ebee21f990237.png",
+      "mode": "RGBA",
+      "size": [
+        100,
+        56
+      ],
+      "baseline_pixels_sha256": "cd2aec9ebee21f9902372eb319b2f1cb45c684f4369b46e49552a128274bfc54"
+    },
+    "extra1#window/unitranking/unitranking_en_w.cms#7": {
+      "row": {
+        "path": "window/unitranking/unitranking_en_w.cms",
+        "index": "7",
+        "EN": "1st",
+        "style": "ordinal",
+        "width": "100",
+        "height": "56",
+        "format": "6",
+        "offset": "573696",
+        "length": "22400",
+        "source_sha256": "a5a62b3d96d42d74771f1b4a54cd3e5fb945a2143802b53a03362579f693b560",
+        "texture_sha256": "03dd87e90eea5ad63c0a4f9175cf7d53c1a84e489cf283ce2aff7af8cab410bf"
+      },
+      "TR": "1.",
+      "source_archive_sha256": "a5a62b3d96d42d74771f1b4a54cd3e5fb945a2143802b53a03362579f693b560",
+      "source_texture_sha256": "03dd87e90eea5ad63c0a4f9175cf7d53c1a84e489cf283ce2aff7af8cab410bf",
+      "baseline_target_native_sha256": "a08a95e93ba12a397562b5b2eea9cc407217167873c001b28da033cc936a8cdd",
+      "geometry": {
+        "index": 7,
+        "width": 100,
+        "height": 56,
+        "format": 6,
+        "offset": 573696,
+        "length": 22400
+      },
+      "source_alpha_bbox": [
+        7,
+        0,
+        92,
+        52
+      ],
+      "png": "label_100x56_cd2aec9ebee21f990237.png",
+      "mode": "RGBA",
+      "size": [
+        100,
+        56
+      ],
+      "baseline_pixels_sha256": "cd2aec9ebee21f9902372eb319b2f1cb45c684f4369b46e49552a128274bfc54"
+    },
+    "extra1#window/unitranking/unitranking_en.cms#8": {
+      "row": {
+        "path": "window/unitranking/unitranking_en.cms",
+        "index": "8",
+        "EN": "2nd",
+        "style": "ordinal",
+        "width": "100",
+        "height": "56",
+        "format": "6",
+        "offset": "596096",
+        "length": "22400",
+        "source_sha256": "6f42a61f8fa03146d2bced111150548f71ace0a022bd3cc3a4983cb252b13840",
+        "texture_sha256": "d1dfc945ce20e83a2102327f2e0d72ed74ecf561902a087750883d678ce5561c"
+      },
+      "TR": "2.",
+      "source_archive_sha256": "6f42a61f8fa03146d2bced111150548f71ace0a022bd3cc3a4983cb252b13840",
+      "source_texture_sha256": "d1dfc945ce20e83a2102327f2e0d72ed74ecf561902a087750883d678ce5561c",
+      "baseline_target_native_sha256": "6f41898c6a4f315917fe977754216594809eea64aaf718214f000fdfe6e2c4ed",
+      "geometry": {
+        "index": 8,
+        "width": 100,
+        "height": 56,
+        "format": 6,
+        "offset": 596096,
+        "length": 22400
+      },
+      "source_alpha_bbox": [
+        4,
+        0,
+        100,
+        53
+      ],
+      "png": "label_100x56_43fff09ecbb5a90e0207.png",
+      "mode": "RGBA",
+      "size": [
+        100,
+        56
+      ],
+      "baseline_pixels_sha256": "43fff09ecbb5a90e0207767495c4350d780ed91b0205c144b29063026c69ab27"
+    },
+    "extra1#window/unitranking/unitranking_en_w.cms#8": {
+      "row": {
+        "path": "window/unitranking/unitranking_en_w.cms",
+        "index": "8",
+        "EN": "2nd",
+        "style": "ordinal",
+        "width": "100",
+        "height": "56",
+        "format": "6",
+        "offset": "596096",
+        "length": "22400",
+        "source_sha256": "a5a62b3d96d42d74771f1b4a54cd3e5fb945a2143802b53a03362579f693b560",
+        "texture_sha256": "d1dfc945ce20e83a2102327f2e0d72ed74ecf561902a087750883d678ce5561c"
+      },
+      "TR": "2.",
+      "source_archive_sha256": "a5a62b3d96d42d74771f1b4a54cd3e5fb945a2143802b53a03362579f693b560",
+      "source_texture_sha256": "d1dfc945ce20e83a2102327f2e0d72ed74ecf561902a087750883d678ce5561c",
+      "baseline_target_native_sha256": "6f41898c6a4f315917fe977754216594809eea64aaf718214f000fdfe6e2c4ed",
+      "geometry": {
+        "index": 8,
+        "width": 100,
+        "height": 56,
+        "format": 6,
+        "offset": 596096,
+        "length": 22400
+      },
+      "source_alpha_bbox": [
+        4,
+        0,
+        100,
+        53
+      ],
+      "png": "label_100x56_43fff09ecbb5a90e0207.png",
+      "mode": "RGBA",
+      "size": [
+        100,
+        56
+      ],
+      "baseline_pixels_sha256": "43fff09ecbb5a90e0207767495c4350d780ed91b0205c144b29063026c69ab27"
+    },
+    "extra1#window/unitranking/unitranking_en.cms#9": {
+      "row": {
+        "path": "window/unitranking/unitranking_en.cms",
+        "index": "9",
+        "EN": "3rd",
+        "style": "ordinal",
+        "width": "100",
+        "height": "56",
+        "format": "6",
+        "offset": "618496",
+        "length": "22400",
+        "source_sha256": "6f42a61f8fa03146d2bced111150548f71ace0a022bd3cc3a4983cb252b13840",
+        "texture_sha256": "dda9c7a393635b0eaf1ad995efe31c0a88c14d820eaebf6a44b1497139ee73b0"
+      },
+      "TR": "3.",
+      "source_archive_sha256": "6f42a61f8fa03146d2bced111150548f71ace0a022bd3cc3a4983cb252b13840",
+      "source_texture_sha256": "dda9c7a393635b0eaf1ad995efe31c0a88c14d820eaebf6a44b1497139ee73b0",
+      "baseline_target_native_sha256": "76cdba21fa94e574139f5501de113b2498ecc9ed93b8f44ae9b6dc32f26921c3",
+      "geometry": {
+        "index": 9,
+        "width": 100,
+        "height": 56,
+        "format": 6,
+        "offset": 618496,
+        "length": 22400
+      },
+      "source_alpha_bbox": [
+        4,
+        0,
+        96,
+        54
+      ],
+      "png": "label_100x56_c07995a39550b78a7761.png",
+      "mode": "RGBA",
+      "size": [
+        100,
+        56
+      ],
+      "baseline_pixels_sha256": "c07995a39550b78a7761b9b6bcc8b9ae08325e67667a65b28a5fa1f669f1817d"
+    },
+    "extra1#window/unitranking/unitranking_en_w.cms#9": {
+      "row": {
+        "path": "window/unitranking/unitranking_en_w.cms",
+        "index": "9",
+        "EN": "3rd",
+        "style": "ordinal",
+        "width": "100",
+        "height": "56",
+        "format": "6",
+        "offset": "618496",
+        "length": "22400",
+        "source_sha256": "a5a62b3d96d42d74771f1b4a54cd3e5fb945a2143802b53a03362579f693b560",
+        "texture_sha256": "dda9c7a393635b0eaf1ad995efe31c0a88c14d820eaebf6a44b1497139ee73b0"
+      },
+      "TR": "3.",
+      "source_archive_sha256": "a5a62b3d96d42d74771f1b4a54cd3e5fb945a2143802b53a03362579f693b560",
+      "source_texture_sha256": "dda9c7a393635b0eaf1ad995efe31c0a88c14d820eaebf6a44b1497139ee73b0",
+      "baseline_target_native_sha256": "76cdba21fa94e574139f5501de113b2498ecc9ed93b8f44ae9b6dc32f26921c3",
+      "geometry": {
+        "index": 9,
+        "width": 100,
+        "height": 56,
+        "format": 6,
+        "offset": 618496,
+        "length": 22400
+      },
+      "source_alpha_bbox": [
+        4,
+        0,
+        96,
+        54
+      ],
+      "png": "label_100x56_c07995a39550b78a7761.png",
+      "mode": "RGBA",
+      "size": [
+        100,
+        56
+      ],
+      "baseline_pixels_sha256": "c07995a39550b78a7761b9b6bcc8b9ae08325e67667a65b28a5fa1f669f1817d"
+    },
+    "extra1#window/unitranking/unitranking_en.cms#10": {
+      "row": {
+        "path": "window/unitranking/unitranking_en.cms",
+        "index": "10",
+        "EN": "4th",
+        "style": "ordinal",
+        "width": "100",
+        "height": "56",
+        "format": "6",
+        "offset": "640896",
+        "length": "22400",
+        "source_sha256": "6f42a61f8fa03146d2bced111150548f71ace0a022bd3cc3a4983cb252b13840",
+        "texture_sha256": "ad73c84a16b569410570ca45b7a8958940c3a8de688544a4ddcb5d2f10874b62"
+      },
+      "TR": "4.",
+      "source_archive_sha256": "6f42a61f8fa03146d2bced111150548f71ace0a022bd3cc3a4983cb252b13840",
+      "source_texture_sha256": "ad73c84a16b569410570ca45b7a8958940c3a8de688544a4ddcb5d2f10874b62",
+      "baseline_target_native_sha256": "d3e492a3d10ff92754a0c55fe0f7856fcc7a45be9d07c7421573fe01dc468835",
+      "geometry": {
+        "index": 10,
+        "width": 100,
+        "height": 56,
+        "format": 6,
+        "offset": 640896,
+        "length": 22400
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        96,
+        54
+      ],
+      "png": "label_100x56_75092dbba7e5014c546d.png",
+      "mode": "RGBA",
+      "size": [
+        100,
+        56
+      ],
+      "baseline_pixels_sha256": "75092dbba7e5014c546d55185c8cc641c2da3717a6a96f7733fa7501237c10d5"
+    },
+    "extra1#window/unitranking/unitranking_en_w.cms#10": {
+      "row": {
+        "path": "window/unitranking/unitranking_en_w.cms",
+        "index": "10",
+        "EN": "4th",
+        "style": "ordinal",
+        "width": "100",
+        "height": "56",
+        "format": "6",
+        "offset": "640896",
+        "length": "22400",
+        "source_sha256": "a5a62b3d96d42d74771f1b4a54cd3e5fb945a2143802b53a03362579f693b560",
+        "texture_sha256": "ad73c84a16b569410570ca45b7a8958940c3a8de688544a4ddcb5d2f10874b62"
+      },
+      "TR": "4.",
+      "source_archive_sha256": "a5a62b3d96d42d74771f1b4a54cd3e5fb945a2143802b53a03362579f693b560",
+      "source_texture_sha256": "ad73c84a16b569410570ca45b7a8958940c3a8de688544a4ddcb5d2f10874b62",
+      "baseline_target_native_sha256": "d3e492a3d10ff92754a0c55fe0f7856fcc7a45be9d07c7421573fe01dc468835",
+      "geometry": {
+        "index": 10,
+        "width": 100,
+        "height": 56,
+        "format": 6,
+        "offset": 640896,
+        "length": 22400
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        96,
+        54
+      ],
+      "png": "label_100x56_75092dbba7e5014c546d.png",
+      "mode": "RGBA",
+      "size": [
+        100,
+        56
+      ],
+      "baseline_pixels_sha256": "75092dbba7e5014c546d55185c8cc641c2da3717a6a96f7733fa7501237c10d5"
+    },
+    "extra1#window/unitranking/unitranking_en.cms#11": {
+      "row": {
+        "path": "window/unitranking/unitranking_en.cms",
+        "index": "11",
+        "EN": "5th",
+        "style": "ordinal",
+        "width": "100",
+        "height": "56",
+        "format": "6",
+        "offset": "663296",
+        "length": "22400",
+        "source_sha256": "6f42a61f8fa03146d2bced111150548f71ace0a022bd3cc3a4983cb252b13840",
+        "texture_sha256": "7f100f5246365152266d66dc0fbd1262cbb793167dc41f2e71230020312c4e13"
+      },
+      "TR": "5.",
+      "source_archive_sha256": "6f42a61f8fa03146d2bced111150548f71ace0a022bd3cc3a4983cb252b13840",
+      "source_texture_sha256": "7f100f5246365152266d66dc0fbd1262cbb793167dc41f2e71230020312c4e13",
+      "baseline_target_native_sha256": "f4e23c3d996e4942319d3770113cee3a62032a4922a63d4f4958f1184848aa60",
+      "geometry": {
+        "index": 11,
+        "width": 100,
+        "height": 56,
+        "format": 6,
+        "offset": 663296,
+        "length": 22400
+      },
+      "source_alpha_bbox": [
+        2,
+        0,
+        96,
+        52
+      ],
+      "png": "label_100x56_d4decaa3040609e5449e.png",
+      "mode": "RGBA",
+      "size": [
+        100,
+        56
+      ],
+      "baseline_pixels_sha256": "d4decaa3040609e5449e1d2be216d4de5dbfb5f6e1a0f4f3b981bd02d44b32e6"
+    },
+    "extra1#window/unitranking/unitranking_en_w.cms#11": {
+      "row": {
+        "path": "window/unitranking/unitranking_en_w.cms",
+        "index": "11",
+        "EN": "5th",
+        "style": "ordinal",
+        "width": "100",
+        "height": "56",
+        "format": "6",
+        "offset": "663296",
+        "length": "22400",
+        "source_sha256": "a5a62b3d96d42d74771f1b4a54cd3e5fb945a2143802b53a03362579f693b560",
+        "texture_sha256": "7f100f5246365152266d66dc0fbd1262cbb793167dc41f2e71230020312c4e13"
+      },
+      "TR": "5.",
+      "source_archive_sha256": "a5a62b3d96d42d74771f1b4a54cd3e5fb945a2143802b53a03362579f693b560",
+      "source_texture_sha256": "7f100f5246365152266d66dc0fbd1262cbb793167dc41f2e71230020312c4e13",
+      "baseline_target_native_sha256": "f4e23c3d996e4942319d3770113cee3a62032a4922a63d4f4958f1184848aa60",
+      "geometry": {
+        "index": 11,
+        "width": 100,
+        "height": 56,
+        "format": 6,
+        "offset": 663296,
+        "length": 22400
+      },
+      "source_alpha_bbox": [
+        2,
+        0,
+        96,
+        52
+      ],
+      "png": "label_100x56_d4decaa3040609e5449e.png",
+      "mode": "RGBA",
+      "size": [
+        100,
+        56
+      ],
+      "baseline_pixels_sha256": "d4decaa3040609e5449e1d2be216d4de5dbfb5f6e1a0f4f3b981bd02d44b32e6"
+    },
+    "extra1#window/xinfo/xinfo_en.cms#24": {
+      "row": {
+        "path": "window/xinfo/xinfo_en.cms",
+        "index": "24",
+        "EN": "Items",
+        "style": "detail",
+        "width": "56",
+        "height": "24",
+        "format": "5",
+        "offset": "214368",
+        "length": "2688",
+        "source_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+        "texture_sha256": "f4ffc183cfe889173dbf34b2c8307e4ecc7b23eac591338767bb9b0f1dde9524"
+      },
+      "TR": "Eşyalar",
+      "source_archive_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+      "source_texture_sha256": "f4ffc183cfe889173dbf34b2c8307e4ecc7b23eac591338767bb9b0f1dde9524",
+      "baseline_target_native_sha256": "0893351ef35cde838e6460f99aa97f0be9f6aaf532993d7b50e452e958b677d7",
+      "geometry": {
+        "index": 24,
+        "width": 56,
+        "height": 24,
+        "format": 5,
+        "offset": 214368,
+        "length": 2688
+      },
+      "source_alpha_bbox": [
+        0,
+        1,
+        49,
+        17
+      ],
+      "png": "label_56x24_6de1feeb96dfdc7c6205.png",
+      "mode": "RGBA",
+      "size": [
+        56,
+        24
+      ],
+      "baseline_pixels_sha256": "6de1feeb96dfdc7c62050cf6d5db26194ce78cfc42f385c02d41e5b917bea19b"
+    },
+    "extra1#window/xinfo/xinfo_en_w.cms#24": {
+      "row": {
+        "path": "window/xinfo/xinfo_en_w.cms",
+        "index": "24",
+        "EN": "Items",
+        "style": "detail",
+        "width": "56",
+        "height": "24",
+        "format": "5",
+        "offset": "214368",
+        "length": "2688",
+        "source_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+        "texture_sha256": "f4ffc183cfe889173dbf34b2c8307e4ecc7b23eac591338767bb9b0f1dde9524"
+      },
+      "TR": "Eşyalar",
+      "source_archive_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+      "source_texture_sha256": "f4ffc183cfe889173dbf34b2c8307e4ecc7b23eac591338767bb9b0f1dde9524",
+      "baseline_target_native_sha256": "0893351ef35cde838e6460f99aa97f0be9f6aaf532993d7b50e452e958b677d7",
+      "geometry": {
+        "index": 24,
+        "width": 56,
+        "height": 24,
+        "format": 5,
+        "offset": 214368,
+        "length": 2688
+      },
+      "source_alpha_bbox": [
+        0,
+        1,
+        49,
+        17
+      ],
+      "png": "label_56x24_6de1feeb96dfdc7c6205.png",
+      "mode": "RGBA",
+      "size": [
+        56,
+        24
+      ],
+      "baseline_pixels_sha256": "6de1feeb96dfdc7c62050cf6d5db26194ce78cfc42f385c02d41e5b917bea19b"
+    },
+    "extra1#window/xinfo/xinfo_en.cms#25": {
+      "row": {
+        "path": "window/xinfo/xinfo_en.cms",
+        "index": "25",
+        "EN": "Ability",
+        "style": "detail",
+        "width": "64",
+        "height": "24",
+        "format": "5",
+        "offset": "217056",
+        "length": "3072",
+        "source_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+        "texture_sha256": "2fcd7d9dd4e61c54ec8bb21677977c3d8646bdad896ab9ceac59716d8b2cf049"
+      },
+      "TR": "Yetenek",
+      "source_archive_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+      "source_texture_sha256": "2fcd7d9dd4e61c54ec8bb21677977c3d8646bdad896ab9ceac59716d8b2cf049",
+      "baseline_target_native_sha256": "47cb43536d3d351c616714fff4b3331943d09b84bad8bd2bd3956df79c6a6001",
+      "geometry": {
+        "index": 25,
+        "width": 64,
+        "height": 24,
+        "format": 5,
+        "offset": 217056,
+        "length": 3072
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        61,
+        20
+      ],
+      "png": "label_64x24_7bd6bf69e5b2f504c826.png",
+      "mode": "RGBA",
+      "size": [
+        64,
+        24
+      ],
+      "baseline_pixels_sha256": "7bd6bf69e5b2f504c826702045c01273b587ac35083f6fd45ea3dd1c7bfac322"
+    },
+    "extra1#window/xinfo/xinfo_en_w.cms#25": {
+      "row": {
+        "path": "window/xinfo/xinfo_en_w.cms",
+        "index": "25",
+        "EN": "Ability",
+        "style": "detail",
+        "width": "64",
+        "height": "24",
+        "format": "5",
+        "offset": "217056",
+        "length": "3072",
+        "source_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+        "texture_sha256": "2fcd7d9dd4e61c54ec8bb21677977c3d8646bdad896ab9ceac59716d8b2cf049"
+      },
+      "TR": "Yetenek",
+      "source_archive_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+      "source_texture_sha256": "2fcd7d9dd4e61c54ec8bb21677977c3d8646bdad896ab9ceac59716d8b2cf049",
+      "baseline_target_native_sha256": "47cb43536d3d351c616714fff4b3331943d09b84bad8bd2bd3956df79c6a6001",
+      "geometry": {
+        "index": 25,
+        "width": 64,
+        "height": 24,
+        "format": 5,
+        "offset": 217056,
+        "length": 3072
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        61,
+        20
+      ],
+      "png": "label_64x24_7bd6bf69e5b2f504c826.png",
+      "mode": "RGBA",
+      "size": [
+        64,
+        24
+      ],
+      "baseline_pixels_sha256": "7bd6bf69e5b2f504c826702045c01273b587ac35083f6fd45ea3dd1c7bfac322"
+    },
+    "extra1#window/xinfo/xinfo_en.cms#27": {
+      "row": {
+        "path": "window/xinfo/xinfo_en.cms",
+        "index": "27",
+        "EN": "Transform Gauge",
+        "style": "detail",
+        "width": "168",
+        "height": "24",
+        "format": "5",
+        "offset": "226272",
+        "length": "8064",
+        "source_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+        "texture_sha256": "8360ba167a3b514a38d6496c9999e14fa1ebb9584cc28eae4d3c5cea11cb4fcd"
+      },
+      "TR": "Dönüşüm Göstergesi",
+      "source_archive_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+      "source_texture_sha256": "8360ba167a3b514a38d6496c9999e14fa1ebb9584cc28eae4d3c5cea11cb4fcd",
+      "baseline_target_native_sha256": "1a997ac76d5109be71557bc45e7096c1b73647d9518fcc1533f1ebf6ad330cef",
+      "geometry": {
+        "index": 27,
+        "width": 168,
+        "height": 24,
+        "format": 5,
+        "offset": 226272,
+        "length": 8064
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        161,
+        20
+      ],
+      "png": "label_168x24_a025a1c0110e4e0007f0.png",
+      "mode": "RGBA",
+      "size": [
+        168,
+        24
+      ],
+      "baseline_pixels_sha256": "a025a1c0110e4e0007f0445787f7e0a8606c653e87bdbcde52960f4bda12f930"
+    },
+    "extra1#window/xinfo/xinfo_en_w.cms#27": {
+      "row": {
+        "path": "window/xinfo/xinfo_en_w.cms",
+        "index": "27",
+        "EN": "Transform Gauge",
+        "style": "detail",
+        "width": "168",
+        "height": "24",
+        "format": "5",
+        "offset": "226272",
+        "length": "8064",
+        "source_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+        "texture_sha256": "8360ba167a3b514a38d6496c9999e14fa1ebb9584cc28eae4d3c5cea11cb4fcd"
+      },
+      "TR": "Dönüşüm Göstergesi",
+      "source_archive_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+      "source_texture_sha256": "8360ba167a3b514a38d6496c9999e14fa1ebb9584cc28eae4d3c5cea11cb4fcd",
+      "baseline_target_native_sha256": "1a997ac76d5109be71557bc45e7096c1b73647d9518fcc1533f1ebf6ad330cef",
+      "geometry": {
+        "index": 27,
+        "width": 168,
+        "height": 24,
+        "format": 5,
+        "offset": 226272,
+        "length": 8064
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        161,
+        20
+      ],
+      "png": "label_168x24_a025a1c0110e4e0007f0.png",
+      "mode": "RGBA",
+      "size": [
+        168,
+        24
+      ],
+      "baseline_pixels_sha256": "a025a1c0110e4e0007f0445787f7e0a8606c653e87bdbcde52960f4bda12f930"
+    },
+    "extra1#window/xinfo/xinfo_en.cms#28": {
+      "row": {
+        "path": "window/xinfo/xinfo_en.cms",
+        "index": "28",
+        "EN": "Skills",
+        "style": "detail",
+        "width": "56",
+        "height": "24",
+        "format": "5",
+        "offset": "234336",
+        "length": "2688",
+        "source_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+        "texture_sha256": "d5a3a7bc4408175314975c2629ad06ee7bb56c274be3e5feca67f9f441a1816a"
+      },
+      "TR": "Beceriler",
+      "source_archive_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+      "source_texture_sha256": "d5a3a7bc4408175314975c2629ad06ee7bb56c274be3e5feca67f9f441a1816a",
+      "baseline_target_native_sha256": "e5a8755a3b6b1cc4be332c4181eabbcf5b890e8984a14079a6540070b451c70b",
+      "geometry": {
+        "index": 28,
+        "width": 56,
+        "height": 24,
+        "format": 5,
+        "offset": 234336,
+        "length": 2688
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        49,
+        17
+      ],
+      "png": "label_56x24_2f39a67016fb18ae95a6.png",
+      "mode": "RGBA",
+      "size": [
+        56,
+        24
+      ],
+      "baseline_pixels_sha256": "2f39a67016fb18ae95a6f8273dd4a0e0a0233e2616817b09c26d20560737ee66"
+    },
+    "extra1#window/xinfo/xinfo_en_w.cms#28": {
+      "row": {
+        "path": "window/xinfo/xinfo_en_w.cms",
+        "index": "28",
+        "EN": "Skills",
+        "style": "detail",
+        "width": "56",
+        "height": "24",
+        "format": "5",
+        "offset": "234336",
+        "length": "2688",
+        "source_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+        "texture_sha256": "d5a3a7bc4408175314975c2629ad06ee7bb56c274be3e5feca67f9f441a1816a"
+      },
+      "TR": "Beceriler",
+      "source_archive_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+      "source_texture_sha256": "d5a3a7bc4408175314975c2629ad06ee7bb56c274be3e5feca67f9f441a1816a",
+      "baseline_target_native_sha256": "e5a8755a3b6b1cc4be332c4181eabbcf5b890e8984a14079a6540070b451c70b",
+      "geometry": {
+        "index": 28,
+        "width": 56,
+        "height": 24,
+        "format": 5,
+        "offset": 234336,
+        "length": 2688
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        49,
+        17
+      ],
+      "png": "label_56x24_2f39a67016fb18ae95a6.png",
+      "mode": "RGBA",
+      "size": [
+        56,
+        24
+      ],
+      "baseline_pixels_sha256": "2f39a67016fb18ae95a6f8273dd4a0e0a0233e2616817b09c26d20560737ee66"
+    },
+    "extra1#window/xinfo/xinfo_en.cms#29": {
+      "row": {
+        "path": "window/xinfo/xinfo_en.cms",
+        "index": "29",
+        "EN": "Support",
+        "style": "detail",
+        "width": "80",
+        "height": "24",
+        "format": "5",
+        "offset": "237024",
+        "length": "3840",
+        "source_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+        "texture_sha256": "0ee425580692a2d1dce25ae1a8a3b49469a8303a9a717b679a8a462b1912c7eb"
+      },
+      "TR": "Destek",
+      "source_archive_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+      "source_texture_sha256": "0ee425580692a2d1dce25ae1a8a3b49469a8303a9a717b679a8a462b1912c7eb",
+      "baseline_target_native_sha256": "3457f6197cf02919ec964540075acacd4b05af34f1fcd852149dcea8aeabc435",
+      "geometry": {
+        "index": 29,
+        "width": 80,
+        "height": 24,
+        "format": 5,
+        "offset": 237024,
+        "length": 3840
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        75,
+        21
+      ],
+      "png": "label_80x24_f36ca2227dc2f79aa8a7.png",
+      "mode": "RGBA",
+      "size": [
+        80,
+        24
+      ],
+      "baseline_pixels_sha256": "f36ca2227dc2f79aa8a74cb60be1ceab549a1510d9e089111a1f33f126acf962"
+    },
+    "extra1#window/xinfo/xinfo_en_w.cms#29": {
+      "row": {
+        "path": "window/xinfo/xinfo_en_w.cms",
+        "index": "29",
+        "EN": "Support",
+        "style": "detail",
+        "width": "80",
+        "height": "24",
+        "format": "5",
+        "offset": "237024",
+        "length": "3840",
+        "source_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+        "texture_sha256": "0ee425580692a2d1dce25ae1a8a3b49469a8303a9a717b679a8a462b1912c7eb"
+      },
+      "TR": "Destek",
+      "source_archive_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+      "source_texture_sha256": "0ee425580692a2d1dce25ae1a8a3b49469a8303a9a717b679a8a462b1912c7eb",
+      "baseline_target_native_sha256": "3457f6197cf02919ec964540075acacd4b05af34f1fcd852149dcea8aeabc435",
+      "geometry": {
+        "index": 29,
+        "width": 80,
+        "height": 24,
+        "format": 5,
+        "offset": 237024,
+        "length": 3840
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        75,
+        21
+      ],
+      "png": "label_80x24_f36ca2227dc2f79aa8a7.png",
+      "mode": "RGBA",
+      "size": [
+        80,
+        24
+      ],
+      "baseline_pixels_sha256": "f36ca2227dc2f79aa8a74cb60be1ceab549a1510d9e089111a1f33f126acf962"
+    },
+    "extra1#window/xinfo/xinfo_en.cms#30": {
+      "row": {
+        "path": "window/xinfo/xinfo_en.cms",
+        "index": "30",
+        "EN": "Bonuses",
+        "style": "detail",
+        "width": "80",
+        "height": "24",
+        "format": "5",
+        "offset": "240864",
+        "length": "3840",
+        "source_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+        "texture_sha256": "25c602dc9fe494095b8f8fb290ee50fd219906968062058552ffaf47a0255511"
+      },
+      "TR": "Bonuslar",
+      "source_archive_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+      "source_texture_sha256": "25c602dc9fe494095b8f8fb290ee50fd219906968062058552ffaf47a0255511",
+      "baseline_target_native_sha256": "b9f38f5680468e2e808c31145b3b71bf0b8782fb4605a6be0fc5bd2a20f1d4be",
+      "geometry": {
+        "index": 30,
+        "width": 80,
+        "height": 24,
+        "format": 5,
+        "offset": 240864,
+        "length": 3840
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        76,
+        16
+      ],
+      "png": "label_80x24_d0c181c459088e99b8f2.png",
+      "mode": "RGBA",
+      "size": [
+        80,
+        24
+      ],
+      "baseline_pixels_sha256": "d0c181c459088e99b8f2f31c99f63bcc294fbd8f4ecce32d8b0fd22b9c4ad3c7"
+    },
+    "extra1#window/xinfo/xinfo_en_w.cms#30": {
+      "row": {
+        "path": "window/xinfo/xinfo_en_w.cms",
+        "index": "30",
+        "EN": "Bonuses",
+        "style": "detail",
+        "width": "80",
+        "height": "24",
+        "format": "5",
+        "offset": "240864",
+        "length": "3840",
+        "source_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+        "texture_sha256": "25c602dc9fe494095b8f8fb290ee50fd219906968062058552ffaf47a0255511"
+      },
+      "TR": "Bonuslar",
+      "source_archive_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+      "source_texture_sha256": "25c602dc9fe494095b8f8fb290ee50fd219906968062058552ffaf47a0255511",
+      "baseline_target_native_sha256": "b9f38f5680468e2e808c31145b3b71bf0b8782fb4605a6be0fc5bd2a20f1d4be",
+      "geometry": {
+        "index": 30,
+        "width": 80,
+        "height": 24,
+        "format": 5,
+        "offset": 240864,
+        "length": 3840
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        76,
+        16
+      ],
+      "png": "label_80x24_d0c181c459088e99b8f2.png",
+      "mode": "RGBA",
+      "size": [
+        80,
+        24
+      ],
+      "baseline_pixels_sha256": "d0c181c459088e99b8f2f31c99f63bcc294fbd8f4ecce32d8b0fd22b9c4ad3c7"
+    },
+    "extra1#window/xinfo/xinfo_en.cms#31": {
+      "row": {
+        "path": "window/xinfo/xinfo_en.cms",
+        "index": "31",
+        "EN": "Personal Data",
+        "style": "detail",
+        "width": "136",
+        "height": "24",
+        "format": "5",
+        "offset": "244704",
+        "length": "6528",
+        "source_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+        "texture_sha256": "3a4a36e595f613354ba62d835b0a6388f730bc440f827b811c3359179bc34bf8"
+      },
+      "TR": "Kişisel Bilgiler",
+      "source_archive_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+      "source_texture_sha256": "3a4a36e595f613354ba62d835b0a6388f730bc440f827b811c3359179bc34bf8",
+      "baseline_target_native_sha256": "ad6f93120a9dbd5b6063a6e698ff370fe7dffbb7ec64d0fac82044e471131a49",
+      "geometry": {
+        "index": 31,
+        "width": 136,
+        "height": 24,
+        "format": 5,
+        "offset": 244704,
+        "length": 6528
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        130,
+        17
+      ],
+      "png": "label_136x24_15215ecb243bfe526fe6.png",
+      "mode": "RGBA",
+      "size": [
+        136,
+        24
+      ],
+      "baseline_pixels_sha256": "15215ecb243bfe526fe6477cb43628560350de18debb4a57825c49c4969d1c3d"
+    },
+    "extra1#window/xinfo/xinfo_en_w.cms#31": {
+      "row": {
+        "path": "window/xinfo/xinfo_en_w.cms",
+        "index": "31",
+        "EN": "Personal Data",
+        "style": "detail",
+        "width": "136",
+        "height": "24",
+        "format": "5",
+        "offset": "244704",
+        "length": "6528",
+        "source_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+        "texture_sha256": "3a4a36e595f613354ba62d835b0a6388f730bc440f827b811c3359179bc34bf8"
+      },
+      "TR": "Kişisel Bilgiler",
+      "source_archive_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+      "source_texture_sha256": "3a4a36e595f613354ba62d835b0a6388f730bc440f827b811c3359179bc34bf8",
+      "baseline_target_native_sha256": "ad6f93120a9dbd5b6063a6e698ff370fe7dffbb7ec64d0fac82044e471131a49",
+      "geometry": {
+        "index": 31,
+        "width": 136,
+        "height": 24,
+        "format": 5,
+        "offset": 244704,
+        "length": 6528
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        130,
+        17
+      ],
+      "png": "label_136x24_15215ecb243bfe526fe6.png",
+      "mode": "RGBA",
+      "size": [
+        136,
+        24
+      ],
+      "baseline_pixels_sha256": "15215ecb243bfe526fe6477cb43628560350de18debb4a57825c49c4969d1c3d"
+    },
+    "extra1#window/xinfo/xinfo_en.cms#32": {
+      "row": {
+        "path": "window/xinfo/xinfo_en.cms",
+        "index": "32",
+        "EN": "Biorhythm",
+        "style": "detail",
+        "width": "96",
+        "height": "24",
+        "format": "5",
+        "offset": "251232",
+        "length": "4608",
+        "source_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+        "texture_sha256": "9a16dfd066900ddb0f9b1226c0fbbc6417e18f11055df2a02a6cc8a33500ce83"
+      },
+      "TR": "Biyoritim",
+      "source_archive_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+      "source_texture_sha256": "9a16dfd066900ddb0f9b1226c0fbbc6417e18f11055df2a02a6cc8a33500ce83",
+      "baseline_target_native_sha256": "1fb7bd209859bd857fe0e2853dff24c0afbf3bd882f0c50480e940b8ec89680a",
+      "geometry": {
+        "index": 32,
+        "width": 96,
+        "height": 24,
+        "format": 5,
+        "offset": 251232,
+        "length": 4608
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        93,
+        19
+      ],
+      "png": "label_96x24_14935edaab6045aa5faf.png",
+      "mode": "RGBA",
+      "size": [
+        96,
+        24
+      ],
+      "baseline_pixels_sha256": "14935edaab6045aa5faf75772a6beb03c4b3ae89218574731c5c1c6ab36b2981"
+    },
+    "extra1#window/xinfo/xinfo_en_w.cms#32": {
+      "row": {
+        "path": "window/xinfo/xinfo_en_w.cms",
+        "index": "32",
+        "EN": "Biorhythm",
+        "style": "detail",
+        "width": "96",
+        "height": "24",
+        "format": "5",
+        "offset": "251232",
+        "length": "4608",
+        "source_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+        "texture_sha256": "9a16dfd066900ddb0f9b1226c0fbbc6417e18f11055df2a02a6cc8a33500ce83"
+      },
+      "TR": "Biyoritim",
+      "source_archive_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+      "source_texture_sha256": "9a16dfd066900ddb0f9b1226c0fbbc6417e18f11055df2a02a6cc8a33500ce83",
+      "baseline_target_native_sha256": "1fb7bd209859bd857fe0e2853dff24c0afbf3bd882f0c50480e940b8ec89680a",
+      "geometry": {
+        "index": 32,
+        "width": 96,
+        "height": 24,
+        "format": 5,
+        "offset": 251232,
+        "length": 4608
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        93,
+        19
+      ],
+      "png": "label_96x24_14935edaab6045aa5faf.png",
+      "mode": "RGBA",
+      "size": [
+        96,
+        24
+      ],
+      "baseline_pixels_sha256": "14935edaab6045aa5faf75772a6beb03c4b3ae89218574731c5c1c6ab36b2981"
+    },
+    "extra1#window/xinfo/xinfo_en.cms#33": {
+      "row": {
+        "path": "window/xinfo/xinfo_en.cms",
+        "index": "33",
+        "EN": "Associations",
+        "style": "detail",
+        "width": "128",
+        "height": "24",
+        "format": "5",
+        "offset": "255840",
+        "length": "6144",
+        "source_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+        "texture_sha256": "dc2dae19548e9acd78fdf27b2e9f0fff61587edd775a9d4730f82df67bbe7353"
+      },
+      "TR": "Bağlar",
+      "source_archive_sha256": "e52d42704cfe735e6fabea663f2b23e74f1ade056ac452c7081a283383fde946",
+      "source_texture_sha256": "dc2dae19548e9acd78fdf27b2e9f0fff61587edd775a9d4730f82df67bbe7353",
+      "baseline_target_native_sha256": "157055239952d5ceb87eaeeffe178dd08130d8f4de7ab71074e6a536533a06cf",
+      "geometry": {
+        "index": 33,
+        "width": 128,
+        "height": 24,
+        "format": 5,
+        "offset": 255840,
+        "length": 6144
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        122,
+        17
+      ],
+      "png": "label_128x24_41546591b9a071253f0b.png",
+      "mode": "RGBA",
+      "size": [
+        128,
+        24
+      ],
+      "baseline_pixels_sha256": "41546591b9a071253f0b2dc26a6cf4bdecd19b023d9c1511cfb37eb235c3d739"
+    },
+    "extra1#window/xinfo/xinfo_en_w.cms#33": {
+      "row": {
+        "path": "window/xinfo/xinfo_en_w.cms",
+        "index": "33",
+        "EN": "Associations",
+        "style": "detail",
+        "width": "128",
+        "height": "24",
+        "format": "5",
+        "offset": "255840",
+        "length": "6144",
+        "source_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+        "texture_sha256": "dc2dae19548e9acd78fdf27b2e9f0fff61587edd775a9d4730f82df67bbe7353"
+      },
+      "TR": "Bağlar",
+      "source_archive_sha256": "e1679c351a20593d609d84f7c064b88ecd0174fac05f19d25fef580c87ea2543",
+      "source_texture_sha256": "dc2dae19548e9acd78fdf27b2e9f0fff61587edd775a9d4730f82df67bbe7353",
+      "baseline_target_native_sha256": "157055239952d5ceb87eaeeffe178dd08130d8f4de7ab71074e6a536533a06cf",
+      "geometry": {
+        "index": 33,
+        "width": 128,
+        "height": 24,
+        "format": 5,
+        "offset": 255840,
+        "length": 6144
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        122,
+        17
+      ],
+      "png": "label_128x24_41546591b9a071253f0b.png",
+      "mode": "RGBA",
+      "size": [
+        128,
+        24
+      ],
+      "baseline_pixels_sha256": "41546591b9a071253f0b2dc26a6cf4bdecd19b023d9c1511cfb37eb235c3d739"
+    },
+    "extra2#window/base_en.cms#0": {
+      "row": {
+        "path": "window/base_en.cms",
+        "index": "0",
+        "EN": "Base Menu",
+        "style": "base",
+        "width": "120",
+        "height": "16",
+        "format": "2",
+        "offset": "8448",
+        "length": "1920",
+        "source_sha256": "f2add0e4cf29044e5eac6aa1ff4547d6a7105afc73beb95a7bc9aa660b9a2ce6",
+        "texture_sha256": "62a194f4521829159af3f3da3581b501bc9625dcfcbe582ee80b532570358d42"
+      },
+      "TR": "Üs Menüsü",
+      "source_archive_sha256": "f2add0e4cf29044e5eac6aa1ff4547d6a7105afc73beb95a7bc9aa660b9a2ce6",
+      "source_texture_sha256": "62a194f4521829159af3f3da3581b501bc9625dcfcbe582ee80b532570358d42",
+      "baseline_target_native_sha256": "9a60723b206887c9c0842764846679586967ef2b271ceb747b7a8af522106168",
+      "geometry": {
+        "index": 0,
+        "width": 120,
+        "height": 16,
+        "format": 2,
+        "offset": 8448,
+        "length": 1920
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        120,
+        16
+      ],
+      "png": "label_120x16_1e5654a9d3cb4f3597d0.png",
+      "mode": "RGBA",
+      "size": [
+        120,
+        16
+      ],
+      "baseline_pixels_sha256": "1e5654a9d3cb4f3597d0dbdd036f98f01d00a1aaf108d8c8c019051322d48c5f"
+    },
+    "extra2#window/base_en_w.cms#0": {
+      "row": {
+        "path": "window/base_en_w.cms",
+        "index": "0",
+        "EN": "Base Menu",
+        "style": "base",
+        "width": "120",
+        "height": "16",
+        "format": "2",
+        "offset": "8448",
+        "length": "1920",
+        "source_sha256": "3849bacb5dc5e3ca0c56c4073cbe2191c6fd0535882f07968ffa9900b3cd58ad",
+        "texture_sha256": "62a194f4521829159af3f3da3581b501bc9625dcfcbe582ee80b532570358d42"
+      },
+      "TR": "Üs Menüsü",
+      "source_archive_sha256": "3849bacb5dc5e3ca0c56c4073cbe2191c6fd0535882f07968ffa9900b3cd58ad",
+      "source_texture_sha256": "62a194f4521829159af3f3da3581b501bc9625dcfcbe582ee80b532570358d42",
+      "baseline_target_native_sha256": "9a60723b206887c9c0842764846679586967ef2b271ceb747b7a8af522106168",
+      "geometry": {
+        "index": 0,
+        "width": 120,
+        "height": 16,
+        "format": 2,
+        "offset": 8448,
+        "length": 1920
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        120,
+        16
+      ],
+      "png": "label_120x16_1e5654a9d3cb4f3597d0.png",
+      "mode": "RGBA",
+      "size": [
+        120,
+        16
+      ],
+      "baseline_pixels_sha256": "1e5654a9d3cb4f3597d0dbdd036f98f01d00a1aaf108d8c8c019051322d48c5f"
+    },
+    "extra2#window/base_en.cms#115": {
+      "row": {
+        "path": "window/base_en.cms",
+        "index": "115",
+        "EN": "Exp",
+        "style": "expglow",
+        "width": "48",
+        "height": "40",
+        "format": "3",
+        "offset": "652608",
+        "length": "3840",
+        "source_sha256": "f2add0e4cf29044e5eac6aa1ff4547d6a7105afc73beb95a7bc9aa660b9a2ce6",
+        "texture_sha256": "de9df0bbda843acf8c39dbc6174619a0d18c3061f0ae43ea56289a7f42fe835f"
+      },
+      "TR": "Den",
+      "source_archive_sha256": "f2add0e4cf29044e5eac6aa1ff4547d6a7105afc73beb95a7bc9aa660b9a2ce6",
+      "source_texture_sha256": "de9df0bbda843acf8c39dbc6174619a0d18c3061f0ae43ea56289a7f42fe835f",
+      "baseline_target_native_sha256": "24a588a22ecc9ca4aef5c3a07643598112b192b7304d29d9a13c6b750b124edc",
+      "geometry": {
+        "index": 115,
+        "width": 48,
+        "height": 40,
+        "format": 3,
+        "offset": 652608,
+        "length": 3840
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        48,
+        40
+      ],
+      "png": "label_48x40_9c1cd03f9eb6a32c5db5.png",
+      "mode": "RGBA",
+      "size": [
+        48,
+        40
+      ],
+      "baseline_pixels_sha256": "9c1cd03f9eb6a32c5db532675404a4bd1c438c3f5bbfa4fbe3c7e49847e12902"
+    },
+    "extra2#window/base_en_w.cms#115": {
+      "row": {
+        "path": "window/base_en_w.cms",
+        "index": "115",
+        "EN": "Exp",
+        "style": "expglow",
+        "width": "48",
+        "height": "40",
+        "format": "3",
+        "offset": "652608",
+        "length": "3840",
+        "source_sha256": "3849bacb5dc5e3ca0c56c4073cbe2191c6fd0535882f07968ffa9900b3cd58ad",
+        "texture_sha256": "de9df0bbda843acf8c39dbc6174619a0d18c3061f0ae43ea56289a7f42fe835f"
+      },
+      "TR": "Den",
+      "source_archive_sha256": "3849bacb5dc5e3ca0c56c4073cbe2191c6fd0535882f07968ffa9900b3cd58ad",
+      "source_texture_sha256": "de9df0bbda843acf8c39dbc6174619a0d18c3061f0ae43ea56289a7f42fe835f",
+      "baseline_target_native_sha256": "24a588a22ecc9ca4aef5c3a07643598112b192b7304d29d9a13c6b750b124edc",
+      "geometry": {
+        "index": 115,
+        "width": 48,
+        "height": 40,
+        "format": 3,
+        "offset": 652608,
+        "length": 3840
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        48,
+        40
+      ],
+      "png": "label_48x40_9c1cd03f9eb6a32c5db5.png",
+      "mode": "RGBA",
+      "size": [
+        48,
+        40
+      ],
+      "baseline_pixels_sha256": "9c1cd03f9eb6a32c5db532675404a4bd1c438c3f5bbfa4fbe3c7e49847e12902"
+    },
+    "extra2#window/fukidasi/fukidasi_en.cms#6": {
+      "row": {
+        "path": "window/fukidasi/fukidasi_en.cms",
+        "index": "6",
+        "EN": "Lv",
+        "style": "speech",
+        "width": "32",
+        "height": "24",
+        "format": "2",
+        "offset": "183264",
+        "length": "768",
+        "source_sha256": "25fbefb66ac8dd26a59dfe04bccccf44f54ccd79c187547869b23acb397bcb77",
+        "texture_sha256": "0941cd13c30271cca3fce01d807e6554b5b89f0a229c9b07ac3ebb925919e8c1"
+      },
+      "TR": "Sv",
+      "source_archive_sha256": "25fbefb66ac8dd26a59dfe04bccccf44f54ccd79c187547869b23acb397bcb77",
+      "source_texture_sha256": "0941cd13c30271cca3fce01d807e6554b5b89f0a229c9b07ac3ebb925919e8c1",
+      "baseline_target_native_sha256": "9e5bf2e3f93c521c89d2779556428b076502f5b678baced2941b249ffdbf10d2",
+      "geometry": {
+        "index": 6,
+        "width": 32,
+        "height": 24,
+        "format": 2,
+        "offset": 183264,
+        "length": 768
+      },
+      "source_alpha_bbox": [
+        0,
+        2,
+        26,
+        17
+      ],
+      "png": "label_32x24_c46a3e173b23d16c6a15.png",
+      "mode": "RGBA",
+      "size": [
+        32,
+        24
+      ],
+      "baseline_pixels_sha256": "c46a3e173b23d16c6a159a6f4f5bb2a3655dff6c9ba6b74093c79be83c38330e"
+    },
+    "extra2#window/fukidasi/fukidasi_en_w.cms#6": {
+      "row": {
+        "path": "window/fukidasi/fukidasi_en_w.cms",
+        "index": "6",
+        "EN": "Lv",
+        "style": "speech",
+        "width": "32",
+        "height": "24",
+        "format": "2",
+        "offset": "183264",
+        "length": "768",
+        "source_sha256": "f22075f1642c88b9903b0e2cbd41f8fe59aca04f92a8e305d7cbe2be220e93ca",
+        "texture_sha256": "b076f14eba762d96162194c08de652fd6ef5484e60f95be767cc70b770bd9869"
+      },
+      "TR": "Sv",
+      "source_archive_sha256": "f22075f1642c88b9903b0e2cbd41f8fe59aca04f92a8e305d7cbe2be220e93ca",
+      "source_texture_sha256": "b076f14eba762d96162194c08de652fd6ef5484e60f95be767cc70b770bd9869",
+      "baseline_target_native_sha256": "c8fba5984f1d979e32510332a655bcc95e71f45bcbc2ab0d01c8007c0620d361",
+      "geometry": {
+        "index": 6,
+        "width": 32,
+        "height": 24,
+        "format": 2,
+        "offset": 183264,
+        "length": 768
+      },
+      "source_alpha_bbox": [
+        3,
+        2,
+        23,
+        17
+      ],
+      "png": "label_32x24_c46a3e173b23d16c6a15.png",
+      "mode": "RGBA",
+      "size": [
+        32,
+        24
+      ],
+      "baseline_pixels_sha256": "c46a3e173b23d16c6a159a6f4f5bb2a3655dff6c9ba6b74093c79be83c38330e"
+    },
+    "extra2#window/fukidasi/fukidasi_en.cms#7": {
+      "row": {
+        "path": "window/fukidasi/fukidasi_en.cms",
+        "index": "7",
+        "EN": "HP",
+        "style": "speech",
+        "width": "32",
+        "height": "24",
+        "format": "2",
+        "offset": "184032",
+        "length": "768",
+        "source_sha256": "25fbefb66ac8dd26a59dfe04bccccf44f54ccd79c187547869b23acb397bcb77",
+        "texture_sha256": "992461908e6d2e3d7a6cdec8bd3a928eca7e3b1224dc2c3b4afcbd852c6310f6"
+      },
+      "TR": "CP",
+      "source_archive_sha256": "25fbefb66ac8dd26a59dfe04bccccf44f54ccd79c187547869b23acb397bcb77",
+      "source_texture_sha256": "992461908e6d2e3d7a6cdec8bd3a928eca7e3b1224dc2c3b4afcbd852c6310f6",
+      "baseline_target_native_sha256": "ca505d8ac9293c81544d5f3a31ae4eebc938cfed8ef47966b36566795ef2a7a3",
+      "geometry": {
+        "index": 7,
+        "width": 32,
+        "height": 24,
+        "format": 2,
+        "offset": 184032,
+        "length": 768
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        32,
+        16
+      ],
+      "png": "label_32x24_e5ef00b9df8533cc1c5e.png",
+      "mode": "RGBA",
+      "size": [
+        32,
+        24
+      ],
+      "baseline_pixels_sha256": "e5ef00b9df8533cc1c5e42dad45c4a085ebb38b88c072209128d475ab64b6492"
+    },
+    "extra2#window/fukidasi/fukidasi_en_w.cms#7": {
+      "row": {
+        "path": "window/fukidasi/fukidasi_en_w.cms",
+        "index": "7",
+        "EN": "HP",
+        "style": "speech",
+        "width": "32",
+        "height": "24",
+        "format": "2",
+        "offset": "184032",
+        "length": "768",
+        "source_sha256": "f22075f1642c88b9903b0e2cbd41f8fe59aca04f92a8e305d7cbe2be220e93ca",
+        "texture_sha256": "981eb63ba126a5f99ee4155b07527160e56cc3fb9e28f28752e81cfb93dfdabc"
+      },
+      "TR": "CP",
+      "source_archive_sha256": "f22075f1642c88b9903b0e2cbd41f8fe59aca04f92a8e305d7cbe2be220e93ca",
+      "source_texture_sha256": "981eb63ba126a5f99ee4155b07527160e56cc3fb9e28f28752e81cfb93dfdabc",
+      "baseline_target_native_sha256": "3a96248e5824d1dd11199c649e4cb88b139124cf806a0a92a082835704ba101f",
+      "geometry": {
+        "index": 7,
+        "width": 32,
+        "height": 24,
+        "format": 2,
+        "offset": 184032,
+        "length": 768
+      },
+      "source_alpha_bbox": [
+        4,
+        0,
+        28,
+        16
+      ],
+      "png": "label_32x24_e5ef00b9df8533cc1c5e.png",
+      "mode": "RGBA",
+      "size": [
+        32,
+        24
+      ],
+      "baseline_pixels_sha256": "e5ef00b9df8533cc1c5e42dad45c4a085ebb38b88c072209128d475ab64b6492"
+    },
+    "extra2#window/fukidasi/fukidasi_en.cms#8": {
+      "row": {
+        "path": "window/fukidasi/fukidasi_en.cms",
+        "index": "8",
+        "EN": "Exp",
+        "style": "speech",
+        "width": "40",
+        "height": "24",
+        "format": "2",
+        "offset": "184800",
+        "length": "960",
+        "source_sha256": "25fbefb66ac8dd26a59dfe04bccccf44f54ccd79c187547869b23acb397bcb77",
+        "texture_sha256": "ecb3f28847e20a8f89c09fdd97a13d8cc9aa652237ba5fdffe2001830e3e7a36"
+      },
+      "TR": "Den",
+      "source_archive_sha256": "25fbefb66ac8dd26a59dfe04bccccf44f54ccd79c187547869b23acb397bcb77",
+      "source_texture_sha256": "ecb3f28847e20a8f89c09fdd97a13d8cc9aa652237ba5fdffe2001830e3e7a36",
+      "baseline_target_native_sha256": "e9df809d48c7e2956aaf81274d6018afdcee10f9fb83dc55f33880a3aa07e16e",
+      "geometry": {
+        "index": 8,
+        "width": 40,
+        "height": 24,
+        "format": 2,
+        "offset": 184800,
+        "length": 960
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        37,
+        21
+      ],
+      "png": "label_40x24_e00e530229cff6ce84db.png",
+      "mode": "RGBA",
+      "size": [
+        40,
+        24
+      ],
+      "baseline_pixels_sha256": "e00e530229cff6ce84db70eaaa6a6cc3d8522d7cd727f5ed0955dc427efde7c8"
+    },
+    "extra2#window/fukidasi/fukidasi_en_w.cms#8": {
+      "row": {
+        "path": "window/fukidasi/fukidasi_en_w.cms",
+        "index": "8",
+        "EN": "Exp",
+        "style": "speech",
+        "width": "40",
+        "height": "24",
+        "format": "2",
+        "offset": "184800",
+        "length": "960",
+        "source_sha256": "f22075f1642c88b9903b0e2cbd41f8fe59aca04f92a8e305d7cbe2be220e93ca",
+        "texture_sha256": "c93fdd4e95f6c6a35b80f9fb50e138aae3bb6fa5c386c35888133d2a9a9269cb"
+      },
+      "TR": "Den",
+      "source_archive_sha256": "f22075f1642c88b9903b0e2cbd41f8fe59aca04f92a8e305d7cbe2be220e93ca",
+      "source_texture_sha256": "c93fdd4e95f6c6a35b80f9fb50e138aae3bb6fa5c386c35888133d2a9a9269cb",
+      "baseline_target_native_sha256": "fdf3e10b176b86f98fd3ac9876fc946ef52f58ec6b03a1a7b33db9fbcbd75d37",
+      "geometry": {
+        "index": 8,
+        "width": 40,
+        "height": 24,
+        "format": 2,
+        "offset": 184800,
+        "length": 960
+      },
+      "source_alpha_bbox": [
+        4,
+        0,
+        33,
+        21
+      ],
+      "png": "label_40x24_e00e530229cff6ce84db.png",
+      "mode": "RGBA",
+      "size": [
+        40,
+        24
+      ],
+      "baseline_pixels_sha256": "e00e530229cff6ce84db70eaaa6a6cc3d8522d7cd727f5ed0955dc427efde7c8"
+    },
+    "extra2#window/ranking/ranking_en.cms#5": {
+      "row": {
+        "path": "window/ranking/ranking_en.cms",
+        "index": "5",
+        "EN": "Turns",
+        "style": "record",
+        "width": "48",
+        "height": "16",
+        "format": "14",
+        "offset": "424512",
+        "length": "384",
+        "source_sha256": "a2196d25978a3e2d226346afd26010985065c892073f122de0e31d8fc5e036b8",
+        "texture_sha256": "de8e20a9fc104eceedb37acb59d88bd9bbbbf1d0dda80a18376ab00af33fb698"
+      },
+      "TR": "Turlar",
+      "source_archive_sha256": "a2196d25978a3e2d226346afd26010985065c892073f122de0e31d8fc5e036b8",
+      "source_texture_sha256": "de8e20a9fc104eceedb37acb59d88bd9bbbbf1d0dda80a18376ab00af33fb698",
+      "baseline_target_native_sha256": "9ba05ce9d6189c6564bcb6b2f9949c6364e642545fb0535fead7eaf19650369b",
+      "geometry": {
+        "index": 5,
+        "width": 48,
+        "height": 16,
+        "format": 14,
+        "offset": 424512,
+        "length": 384
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        48,
+        13
+      ],
+      "png": "label_48x16_a8ea568cf077cfe2d3a7.png",
+      "mode": "RGBA",
+      "size": [
+        48,
+        16
+      ],
+      "baseline_pixels_sha256": "a8ea568cf077cfe2d3a76911c495542ad0637363b22b27e229f3f55064677951"
+    },
+    "extra2#window/ranking/ranking_en_w.cms#5": {
+      "row": {
+        "path": "window/ranking/ranking_en_w.cms",
+        "index": "5",
+        "EN": "Turns",
+        "style": "record",
+        "width": "48",
+        "height": "16",
+        "format": "14",
+        "offset": "424512",
+        "length": "384",
+        "source_sha256": "e236a738a50dfa139e3fcd3fd0ddcba8cc08f5faf911c7c10565dab1f40cbab5",
+        "texture_sha256": "de8e20a9fc104eceedb37acb59d88bd9bbbbf1d0dda80a18376ab00af33fb698"
+      },
+      "TR": "Turlar",
+      "source_archive_sha256": "e236a738a50dfa139e3fcd3fd0ddcba8cc08f5faf911c7c10565dab1f40cbab5",
+      "source_texture_sha256": "de8e20a9fc104eceedb37acb59d88bd9bbbbf1d0dda80a18376ab00af33fb698",
+      "baseline_target_native_sha256": "9ba05ce9d6189c6564bcb6b2f9949c6364e642545fb0535fead7eaf19650369b",
+      "geometry": {
+        "index": 5,
+        "width": 48,
+        "height": 16,
+        "format": 14,
+        "offset": 424512,
+        "length": 384
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        48,
+        13
+      ],
+      "png": "label_48x16_a8ea568cf077cfe2d3a7.png",
+      "mode": "RGBA",
+      "size": [
+        48,
+        16
+      ],
+      "baseline_pixels_sha256": "a8ea568cf077cfe2d3a76911c495542ad0637363b22b27e229f3f55064677951"
+    },
+    "extra2#window/ranking/ranking_en.cms#6": {
+      "row": {
+        "path": "window/ranking/ranking_en.cms",
+        "index": "6",
+        "EN": "Time",
+        "style": "record",
+        "width": "40",
+        "height": "16",
+        "format": "14",
+        "offset": "424896",
+        "length": "320",
+        "source_sha256": "a2196d25978a3e2d226346afd26010985065c892073f122de0e31d8fc5e036b8",
+        "texture_sha256": "50502a98f39038725c01057148a1ad9dc6f4076df17ccbf6d6b1d811e46802ed"
+      },
+      "TR": "Süre",
+      "source_archive_sha256": "a2196d25978a3e2d226346afd26010985065c892073f122de0e31d8fc5e036b8",
+      "source_texture_sha256": "50502a98f39038725c01057148a1ad9dc6f4076df17ccbf6d6b1d811e46802ed",
+      "baseline_target_native_sha256": "582cf7ba5fb828b0e844e37430f5a07496b3680942f790c822cbac70a52331b5",
+      "geometry": {
+        "index": 6,
+        "width": 40,
+        "height": 16,
+        "format": 14,
+        "offset": 424896,
+        "length": 320
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        40,
+        13
+      ],
+      "png": "label_40x16_9e9c0ab5756ebf572c57.png",
+      "mode": "RGBA",
+      "size": [
+        40,
+        16
+      ],
+      "baseline_pixels_sha256": "9e9c0ab5756ebf572c572bbef9f5402c98b4019e056b7d44b1531ba109097b40"
+    },
+    "extra2#window/ranking/ranking_en_w.cms#6": {
+      "row": {
+        "path": "window/ranking/ranking_en_w.cms",
+        "index": "6",
+        "EN": "Time",
+        "style": "record",
+        "width": "40",
+        "height": "16",
+        "format": "14",
+        "offset": "424896",
+        "length": "320",
+        "source_sha256": "e236a738a50dfa139e3fcd3fd0ddcba8cc08f5faf911c7c10565dab1f40cbab5",
+        "texture_sha256": "50502a98f39038725c01057148a1ad9dc6f4076df17ccbf6d6b1d811e46802ed"
+      },
+      "TR": "Süre",
+      "source_archive_sha256": "e236a738a50dfa139e3fcd3fd0ddcba8cc08f5faf911c7c10565dab1f40cbab5",
+      "source_texture_sha256": "50502a98f39038725c01057148a1ad9dc6f4076df17ccbf6d6b1d811e46802ed",
+      "baseline_target_native_sha256": "582cf7ba5fb828b0e844e37430f5a07496b3680942f790c822cbac70a52331b5",
+      "geometry": {
+        "index": 6,
+        "width": 40,
+        "height": 16,
+        "format": 14,
+        "offset": 424896,
+        "length": 320
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        40,
+        13
+      ],
+      "png": "label_40x16_9e9c0ab5756ebf572c57.png",
+      "mode": "RGBA",
+      "size": [
+        40,
+        16
+      ],
+      "baseline_pixels_sha256": "9e9c0ab5756ebf572c572bbef9f5402c98b4019e056b7d44b1531ba109097b40"
+    },
+    "extra2#window/onbtlwin_en.cms#28": {
+      "row": {
+        "path": "window/onbtlwin_en.cms",
+        "index": "28",
+        "EN": "No damage",
+        "style": "result",
+        "width": "128",
+        "height": "24",
+        "format": "14",
+        "offset": "182400",
+        "length": "1536",
+        "source_sha256": "08b0d8e4a9ee9080097d5ef8c382abf9e0cb027952ae78a535d3a9b09402ba88",
+        "texture_sha256": "54196b3093fb2e635ff8a51b34a38a42e2beeea33088578961aeb91e89f8afeb"
+      },
+      "TR": "Hasar yok",
+      "source_archive_sha256": "08b0d8e4a9ee9080097d5ef8c382abf9e0cb027952ae78a535d3a9b09402ba88",
+      "source_texture_sha256": "54196b3093fb2e635ff8a51b34a38a42e2beeea33088578961aeb91e89f8afeb",
+      "baseline_target_native_sha256": "8d061d32612acf847e6be7c6d2d131265f05ffcca0b7461442a07948d2688270",
+      "geometry": {
+        "index": 28,
+        "width": 128,
+        "height": 24,
+        "format": 14,
+        "offset": 182400,
+        "length": 1536
+      },
+      "source_alpha_bbox": [
+        15,
+        4,
+        112,
+        24
+      ],
+      "png": "label_128x24_1336744ea8ad817f5be0.png",
+      "mode": "RGBA",
+      "size": [
+        128,
+        24
+      ],
+      "baseline_pixels_sha256": "1336744ea8ad817f5be084793fc129d19edac5a35e7f215063189f0ed47879cf"
+    },
+    "extra2#window/onbtlwin_en.cms#29": {
+      "row": {
+        "path": "window/onbtlwin_en.cms",
+        "index": "29",
+        "EN": "Miss",
+        "style": "result",
+        "width": "80",
+        "height": "24",
+        "format": "14",
+        "offset": "183936",
+        "length": "960",
+        "source_sha256": "08b0d8e4a9ee9080097d5ef8c382abf9e0cb027952ae78a535d3a9b09402ba88",
+        "texture_sha256": "020b2a6e553dcea491e1ac14a96ef2e3f2f6f7b3e181397917b13fb7b51347e1"
+      },
+      "TR": "Iska",
+      "source_archive_sha256": "08b0d8e4a9ee9080097d5ef8c382abf9e0cb027952ae78a535d3a9b09402ba88",
+      "source_texture_sha256": "020b2a6e553dcea491e1ac14a96ef2e3f2f6f7b3e181397917b13fb7b51347e1",
+      "baseline_target_native_sha256": "05c3c0591b32f95b9a9930594b08d8b390b42cfe239525519b5a8c24df477d19",
+      "geometry": {
+        "index": 29,
+        "width": 80,
+        "height": 24,
+        "format": 14,
+        "offset": 183936,
+        "length": 960
+      },
+      "source_alpha_bbox": [
+        19,
+        4,
+        60,
+        21
+      ],
+      "png": "label_80x24_9ea7bc9d7130b53d4a6a.png",
+      "mode": "RGBA",
+      "size": [
+        80,
+        24
+      ],
+      "baseline_pixels_sha256": "9ea7bc9d7130b53d4a6a920a914806431dc40b906cdc0ca65e0664524200bcfa"
+    },
+    "extra3#window/jyokyo/jyokyo_en.cms#7": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en.cms",
+        "index": "7",
+        "EN": "Player",
+        "width": "56",
+        "height": "16",
+        "format": "14",
+        "offset": "616896",
+        "length": "448",
+        "source_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+        "texture_sha256": "83bf608540a8fd528521783eca38537ea65461e5cf48634fb35c5a65edc3e559"
+      },
+      "TR": "Oyuncu",
+      "source_archive_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+      "source_texture_sha256": "83bf608540a8fd528521783eca38537ea65461e5cf48634fb35c5a65edc3e559",
+      "baseline_target_native_sha256": "dc18213ce144f84235dc291b933022e84a4cf1986443964dfd9e6500990d87d7",
+      "geometry": {
+        "index": 7,
+        "width": 56,
+        "height": 16,
+        "format": 14,
+        "offset": 616896,
+        "length": 448
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        40,
+        13
+      ],
+      "png": "label_56x16_3f68379d53714f1a56d7.png",
+      "mode": "RGBA",
+      "size": [
+        56,
+        16
+      ],
+      "baseline_pixels_sha256": "3f68379d53714f1a56d7c0081dfbcf3e13a8a88acd7e93b411a47f4e6a76e046"
+    },
+    "extra3#window/jyokyo/jyokyo_en.cms#8": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en.cms",
+        "index": "8",
+        "EN": "Enemy",
+        "width": "56",
+        "height": "16",
+        "format": "14",
+        "offset": "617344",
+        "length": "448",
+        "source_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+        "texture_sha256": "90e300e6760a3ebf5f217d2ad303bc10c427651d0c6ea4476bb3c0d71f2bb3dd"
+      },
+      "TR": "Düşman",
+      "source_archive_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+      "source_texture_sha256": "90e300e6760a3ebf5f217d2ad303bc10c427651d0c6ea4476bb3c0d71f2bb3dd",
+      "baseline_target_native_sha256": "f4548dd5b211a94994928e0dfc38e8e4422fa061dd5a2469719128952fa1069f",
+      "geometry": {
+        "index": 8,
+        "width": 56,
+        "height": 16,
+        "format": 14,
+        "offset": 617344,
+        "length": 448
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        42,
+        13
+      ],
+      "png": "label_56x16_be4701e9426606574683.png",
+      "mode": "RGBA",
+      "size": [
+        56,
+        16
+      ],
+      "baseline_pixels_sha256": "be4701e94266065746837bb5629558d86adcdbfb23b58ca31037a2ac8a23c6fe"
+    },
+    "extra3#window/jyokyo/jyokyo_en.cms#9": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en.cms",
+        "index": "9",
+        "EN": "Other",
+        "width": "48",
+        "height": "16",
+        "format": "14",
+        "offset": "617792",
+        "length": "384",
+        "source_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+        "texture_sha256": "b94013f422965574497ac6c5ef44a7aea324188a12d7c28235b15b683f229e9b"
+      },
+      "TR": "Diğer",
+      "source_archive_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+      "source_texture_sha256": "b94013f422965574497ac6c5ef44a7aea324188a12d7c28235b15b683f229e9b",
+      "baseline_target_native_sha256": "c8c157b03ed5e14b756aaf3b162ad7d207d057a566c5fcbcaea5be9b206eefea",
+      "geometry": {
+        "index": 9,
+        "width": 48,
+        "height": 16,
+        "format": 14,
+        "offset": 617792,
+        "length": 384
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        36,
+        12
+      ],
+      "png": "label_48x16_c9f394e812c5fda7a5e3.png",
+      "mode": "RGBA",
+      "size": [
+        48,
+        16
+      ],
+      "baseline_pixels_sha256": "c9f394e812c5fda7a5e356ea5950b055719fe57330ddad8a4179f2f9f2e74f4e"
+    },
+    "extra3#window/jyokyo/jyokyo_en.cms#10": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en.cms",
+        "index": "10",
+        "EN": "Partner",
+        "width": "64",
+        "height": "16",
+        "format": "14",
+        "offset": "618176",
+        "length": "512",
+        "source_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+        "texture_sha256": "cede020dd0366b41f01bdd4bf9e9548c5970f43f8d440048f6f863e6d3d6f729"
+      },
+      "TR": "Müttefik",
+      "source_archive_sha256": "7b422aeae15329d83a3b25aa8836661e9ebb19074207b26a692a441f377a0b2b",
+      "source_texture_sha256": "cede020dd0366b41f01bdd4bf9e9548c5970f43f8d440048f6f863e6d3d6f729",
+      "baseline_target_native_sha256": "db2bb41723490cf2e53697b5db0e2cc8400ddd9ad8ccf19d2b4bac667667c7ee",
+      "geometry": {
+        "index": 10,
+        "width": 64,
+        "height": 16,
+        "format": 14,
+        "offset": 618176,
+        "length": 512
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        47,
+        12
+      ],
+      "png": "label_64x16_1d0389b9aa4b49451441.png",
+      "mode": "RGBA",
+      "size": [
+        64,
+        16
+      ],
+      "baseline_pixels_sha256": "1d0389b9aa4b494514416d0399ff5c26387be35e9ef6a6e0b48973d5994ec5a0"
+    },
+    "extra3#window/jyokyo/jyokyo_en_w.cms#7": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en_w.cms",
+        "index": "7",
+        "EN": "Player",
+        "width": "56",
+        "height": "16",
+        "format": "14",
+        "offset": "616896",
+        "length": "448",
+        "source_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+        "texture_sha256": "83bf608540a8fd528521783eca38537ea65461e5cf48634fb35c5a65edc3e559"
+      },
+      "TR": "Oyuncu",
+      "source_archive_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+      "source_texture_sha256": "83bf608540a8fd528521783eca38537ea65461e5cf48634fb35c5a65edc3e559",
+      "baseline_target_native_sha256": "dc18213ce144f84235dc291b933022e84a4cf1986443964dfd9e6500990d87d7",
+      "geometry": {
+        "index": 7,
+        "width": 56,
+        "height": 16,
+        "format": 14,
+        "offset": 616896,
+        "length": 448
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        40,
+        13
+      ],
+      "png": "label_56x16_3f68379d53714f1a56d7.png",
+      "mode": "RGBA",
+      "size": [
+        56,
+        16
+      ],
+      "baseline_pixels_sha256": "3f68379d53714f1a56d7c0081dfbcf3e13a8a88acd7e93b411a47f4e6a76e046"
+    },
+    "extra3#window/jyokyo/jyokyo_en_w.cms#8": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en_w.cms",
+        "index": "8",
+        "EN": "Enemy",
+        "width": "56",
+        "height": "16",
+        "format": "14",
+        "offset": "617344",
+        "length": "448",
+        "source_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+        "texture_sha256": "90e300e6760a3ebf5f217d2ad303bc10c427651d0c6ea4476bb3c0d71f2bb3dd"
+      },
+      "TR": "Düşman",
+      "source_archive_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+      "source_texture_sha256": "90e300e6760a3ebf5f217d2ad303bc10c427651d0c6ea4476bb3c0d71f2bb3dd",
+      "baseline_target_native_sha256": "f4548dd5b211a94994928e0dfc38e8e4422fa061dd5a2469719128952fa1069f",
+      "geometry": {
+        "index": 8,
+        "width": 56,
+        "height": 16,
+        "format": 14,
+        "offset": 617344,
+        "length": 448
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        42,
+        13
+      ],
+      "png": "label_56x16_be4701e9426606574683.png",
+      "mode": "RGBA",
+      "size": [
+        56,
+        16
+      ],
+      "baseline_pixels_sha256": "be4701e94266065746837bb5629558d86adcdbfb23b58ca31037a2ac8a23c6fe"
+    },
+    "extra3#window/jyokyo/jyokyo_en_w.cms#9": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en_w.cms",
+        "index": "9",
+        "EN": "Other",
+        "width": "48",
+        "height": "16",
+        "format": "14",
+        "offset": "617792",
+        "length": "384",
+        "source_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+        "texture_sha256": "b94013f422965574497ac6c5ef44a7aea324188a12d7c28235b15b683f229e9b"
+      },
+      "TR": "Diğer",
+      "source_archive_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+      "source_texture_sha256": "b94013f422965574497ac6c5ef44a7aea324188a12d7c28235b15b683f229e9b",
+      "baseline_target_native_sha256": "c8c157b03ed5e14b756aaf3b162ad7d207d057a566c5fcbcaea5be9b206eefea",
+      "geometry": {
+        "index": 9,
+        "width": 48,
+        "height": 16,
+        "format": 14,
+        "offset": 617792,
+        "length": 384
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        36,
+        12
+      ],
+      "png": "label_48x16_c9f394e812c5fda7a5e3.png",
+      "mode": "RGBA",
+      "size": [
+        48,
+        16
+      ],
+      "baseline_pixels_sha256": "c9f394e812c5fda7a5e356ea5950b055719fe57330ddad8a4179f2f9f2e74f4e"
+    },
+    "extra3#window/jyokyo/jyokyo_en_w.cms#10": {
+      "row": {
+        "path": "window/jyokyo/jyokyo_en_w.cms",
+        "index": "10",
+        "EN": "Partner",
+        "width": "64",
+        "height": "16",
+        "format": "14",
+        "offset": "618176",
+        "length": "512",
+        "source_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+        "texture_sha256": "cede020dd0366b41f01bdd4bf9e9548c5970f43f8d440048f6f863e6d3d6f729"
+      },
+      "TR": "Müttefik",
+      "source_archive_sha256": "3eb79a7a407bc5d45357e88e9742bba5714e3625cfd5f07bea98bd28d636ed64",
+      "source_texture_sha256": "cede020dd0366b41f01bdd4bf9e9548c5970f43f8d440048f6f863e6d3d6f729",
+      "baseline_target_native_sha256": "db2bb41723490cf2e53697b5db0e2cc8400ddd9ad8ccf19d2b4bac667667c7ee",
+      "geometry": {
+        "index": 10,
+        "width": 64,
+        "height": 16,
+        "format": 14,
+        "offset": 618176,
+        "length": 512
+      },
+      "source_alpha_bbox": [
+        0,
+        0,
+        47,
+        12
+      ],
+      "png": "label_64x16_1d0389b9aa4b49451441.png",
+      "mode": "RGBA",
+      "size": [
+        64,
+        16
+      ],
+      "baseline_pixels_sha256": "1d0389b9aa4b494514416d0399ff5c26387be35e9ef6a6e0b48973d5994ec5a0"
+    }
+  },
+  "home_labels": {
+    "/arc/timg/tx_btn_00.tpl": {
+      "TR": "Kapat",
+      "source_sha256": "5a8c524a017d673242a0c1b47c659577aa4f34126196777d71ae25e0dea53437",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "0872024df9cf414b0cadec9bd1fbce5d6f978fd2358fbf3a556e47e5e42670be",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_136x40_69ed38b5c32800a0f652.png",
+      "mode": "L",
+      "size": [
+        136,
+        40
+      ],
+      "baseline_pixels_sha256": "69ed38b5c32800a0f652acf61a7fdc77185cd1a5ab813d88283f6921e6827398"
+    },
+    "/arc/timg/tx_btn_L_00.tpl": {
+      "TR": "Wii Menüsü",
+      "source_sha256": "27da962aa79481920b4840e6b9020d71f2caf0fbbfdaecfa5dc28e3ad9a82e70",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "344d7b19403b60dc17003e92cef2ae379736fe721cf7b2fc32c0335943ed85fe",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_240x64_7d44b2e211aa7581280b.png",
+      "mode": "L",
+      "size": [
+        240,
+        64
+      ],
+      "baseline_pixels_sha256": "7d44b2e211aa7581280b955e4b577fb670bbbc802b9bdcbf2c0fac7b431030ba"
+    },
+    "/arc/timg/tx_btn_L_11.tpl": {
+      "TR": "Sıfırla",
+      "source_sha256": "216c1ed91e78e7affcbe7f1e27ebcf585fbe430f04c77933665afc21881b510c",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "8de529bacd0aaf06035211fa916e23c28883440f79b51ed9174b35beef18dcc0",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_240x64_81db3a285d05047648ae.png",
+      "mode": "L",
+      "size": [
+        240,
+        64
+      ],
+      "baseline_pixels_sha256": "81db3a285d05047648aea27ab45290fa665a0d8e8ec033fa2c23e4630cca3e93"
+    },
+    "/arc/timg/tx_cntrl_00.tpl": {
+      "TR": "Wii Remote Ayarları",
+      "source_sha256": "4c5739dd35a077b482db56651579045b2e8e799fc8bca79bee7d54c990febb86",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "3436ee85ff30baeab427596bb4a2f1b30fcafa567ddf483720fdeb21d7a28848",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_424x32_da39b496945b9228024f.png",
+      "mode": "L",
+      "size": [
+        424,
+        32
+      ],
+      "baseline_pixels_sha256": "da39b496945b9228024faea743fddae70e574c17475faaea4978e8a9841a1465"
+    },
+    "/arc/timg/tx_cntrl_01.tpl": {
+      "TR": "Wii Remote Ayarlarını Kapat",
+      "source_sha256": "3b93a743efeac0aa9620fedb5f8f08252e94153a3469abb2932bde9ccb5dfced",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "37a3e84853de58a28d7da42e87e7afe5055d391c1f29d544502d653978414715",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_424x32_e6f64388eeae2b669e4b.png",
+      "mode": "L",
+      "size": [
+        424,
+        32
+      ],
+      "baseline_pixels_sha256": "e6f64388eeae2b669e4bcb5622c0834698b169ffda6594a7eb129741d9a48a18"
+    },
+    "/arc/timg/tx_msgBtn_00.tpl": {
+      "TR": "Evet",
+      "source_sha256": "583ac3fe5e92c7bf6e15c982d87554ab11728ce9fb925c6b1d7a497d3c32117d",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "9031127ed829d033286c9f2d35ebe40baff2643a3968d2a56472f957d4ce6d94",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_200x32_d1dee8438fa05c7bcf45.png",
+      "mode": "L",
+      "size": [
+        200,
+        32
+      ],
+      "baseline_pixels_sha256": "d1dee8438fa05c7bcf452d6b4e287180c6954a25edbde86f4e7c38266e7e9490"
+    },
+    "/arc/timg/tx_msgBtn_01.tpl": {
+      "TR": "Hayır",
+      "source_sha256": "ecddd01d93f3907ed46c7285a594bcf29fc3a443cccab86ad8935a81bd751dff",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "e60a1ccbf3191d45614187daeac6e57fc4991644d1cab97d0e7efc9065aacf05",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_200x32_77650c6c25c860818cb2.png",
+      "mode": "L",
+      "size": [
+        200,
+        32
+      ],
+      "baseline_pixels_sha256": "77650c6c25c860818cb2f4f04c06aa29f66bd61b4d787a897226b1480a788956"
+    },
+    "/arc/timg/tx_optnBtn_10.tpl": {
+      "TR": "Açık",
+      "source_sha256": "a11c2468049f393b1ff56c990268a0681875a7e0d8e902b93ee83113f19a0f42",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "feaaadfd46697161cce3c54796c307bde09bd63218eaa6b6a29914394d8405ac",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_128x64_6ef11c996b4108cd8a97.png",
+      "mode": "L",
+      "size": [
+        128,
+        64
+      ],
+      "baseline_pixels_sha256": "6ef11c996b4108cd8a970459304083ea052840408ed6b2eb34da87b5f62d221f"
+    },
+    "/arc/timg/tx_optnBtn_11.tpl": {
+      "TR": "Kapalı",
+      "source_sha256": "7fca0366d3aa6f44ef2520f0d2df61380599d4bd9153a0585711582de4502b11",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "7c10193644628cf863417e88905f0bf8521df8a43bc437d93629fb0ecbe6e300",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_128x64_24494da037cb5c399c21.png",
+      "mode": "L",
+      "size": [
+        128,
+        64
+      ],
+      "baseline_pixels_sha256": "24494da037cb5c399c2184e10cb6a16291d4cd0e6d0091b08fd06381e2b36294"
+    },
+    "/arc/timg/tx_optnBtn_20.tpl": {
+      "TR": "Yeniden Bağlan",
+      "source_sha256": "7b08ade5db17cbbfe8afef5e4ec40be84edbd47debb33930e5198cc7b76a6f5e",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "89a4dfc9b13e4b4e3b032bfac6b1fb2bb1ea2a17a5fa1c8e527e3ff8d5080fb3",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_320x64_43e3d9eea8c9543bb384.png",
+      "mode": "L",
+      "size": [
+        320,
+        64
+      ],
+      "baseline_pixels_sha256": "43e3d9eea8c9543bb3846d9894539e2ae3c98c2ffc3f34ba9e35dbef0654bbec"
+    },
+    "/arc/timg/tx_optn_00.tpl": {
+      "TR": "Ses",
+      "source_sha256": "58d2a23a096f4f672659c4b480c91015658381d0ca4870c03e6fcd32207f0504",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "d1406fe0fe8f53c419e1a62703adb0cecb23b822ffaa5bfa56c064c14a05a023",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_112x64_db3801156241587783b8.png",
+      "mode": "L",
+      "size": [
+        112,
+        64
+      ],
+      "baseline_pixels_sha256": "db3801156241587783b8dc6b0079b4a4ba1b28a03864612b15bb0425edf7b75d"
+    },
+    "/arc/timg/tx_optn_10.tpl": {
+      "TR": "Titreşim",
+      "source_sha256": "534b6707db002d7759a497b581bcc684163f6aee78955adb14d169058ce98362",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "d3fef5048b6c3a35097677832edfd52cf698c5c459238845d6e32b71cf76d2eb",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_112x64_4a1ca6f93cd61a8e6078.png",
+      "mode": "L",
+      "size": [
+        112,
+        64
+      ],
+      "baseline_pixels_sha256": "4a1ca6f93cd61a8e6078ea751c966c998cb5b720ed27fa955beecc390632066e"
+    },
+    "/arc/timg/tx_optn_20.tpl": {
+      "TR": "Bağlantı",
+      "source_sha256": "9bc86eab38131b11c5853b53600d34ff0ce80b462f8cb53e7779f1600745cd7f",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "bab3715fe81d58f149063275bfd3afb94c91d27d0c2b3afb90193a8da60bd302",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_112x64_e01dc387713c8bf67bf0.png",
+      "mode": "L",
+      "size": [
+        112,
+        64
+      ],
+      "baseline_pixels_sha256": "e01dc387713c8bf67bf00db6ae9b8daefe2045f55f5d91865d71c7080a49d743"
+    },
+    "/arc/timg/tx_ttl_wrd_a.tpl": {
+      "TR": "HOME Menüsü",
+      "source_sha256": "88da8829e80d9361dc3f6adfb787b7721b9143eec6cb0837eb6b63dfee9406d3",
+      "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+      "target_native_sha256": "3e1ed306072abea94bbbec5e0b0ed250c6ef53cd487996519d82b85605262b37",
+      "native_offset": 64,
+      "format": 0,
+      "png": "home_label_368x40_68d8e2cead923d614da7.png",
+      "mode": "L",
+      "size": [
+        368,
+        40
+      ],
+      "baseline_pixels_sha256": "68d8e2cead923d614da7eb37ffbc02607d00ce873418de76fab5dfc43050c20a"
+    }
+  },
+  "home_font": {
+    "member": "/arc/font/RevoIpl_UtrilloProGrecoStd_M_32_I4.brfnt",
+    "source_arc_sha256": "9e792bc11935e79cb94a7d036e00225ac911e33f8c213409d2d2b02e624df6c2",
+    "source_sha256": "fe2e0d0e83b588f01a682dea0fa880934642712ec78823c98f49d07037ece6cb",
+    "target_sha256": "efb87d187721fce6248d0770fdfcb9aef7f54610980f1edba1d34e1555b60251",
+    "source_geometry": [
+      29,
+      31,
+      25,
+      30,
+      4096,
+      14,
+      0,
+      1,
+      8,
+      32,
+      256,
+      96
+    ],
+    "glyphs": {
+      "75": {
+        "codepoint": 75,
+        "gid": 108,
+        "metric": [
+          0,
+          18,
+          17
+        ],
+        "roi": [
+          13,
+          1,
+          129,
+          29,
+          31
+        ],
+        "png": "home_glyph_29x31_3cdeed672fa78a7fce13.png",
+        "mode": "L",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_pixels_sha256": "3cdeed672fa78a7fce1362fa4f8e2099d9be5623cc996b5913c66c836f5de27c"
+      },
+      "89": {
+        "codepoint": 89,
+        "gid": 109,
+        "metric": [
+          0,
+          18,
+          17
+        ],
+        "roi": [
+          13,
+          1,
+          161,
+          29,
+          31
+        ],
+        "png": "home_glyph_29x31_136c193c77ad7786622d.png",
+        "mode": "L",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_pixels_sha256": "136c193c77ad7786622da57d9ed3450afc0a0da54a73eb97fec3c9b6af85a4bc"
+      },
+      "199": {
+        "codepoint": 199,
+        "gid": 110,
+        "metric": [
+          0,
+          19,
+          19
+        ],
+        "roi": [
+          13,
+          1,
+          193,
+          29,
+          31
+        ],
+        "png": "home_glyph_29x31_850fb09c33216edf0ded.png",
+        "mode": "L",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_pixels_sha256": "850fb09c33216edf0dedd7b2f824e966ffa85c1350b17a71de70e60e5a2d7551"
+      },
+      "214": {
+        "codepoint": 214,
+        "gid": 111,
+        "metric": [
+          0,
+          20,
+          20
+        ],
+        "roi": [
+          13,
+          1,
+          225,
+          29,
+          31
+        ],
+        "png": "home_glyph_29x31_bc0b66522f072ac4c86a.png",
+        "mode": "L",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_pixels_sha256": "bc0b66522f072ac4c86ab5d12de218b8528a0632cbb23fe4896f55a9e8b34b5f"
+      },
+      "220": {
+        "codepoint": 220,
+        "gid": 112,
+        "metric": [
+          0,
+          19,
+          19
+        ],
+        "roi": [
+          14,
+          1,
+          1,
+          29,
+          31
+        ],
+        "png": "home_glyph_29x31_e475d92e167b42ed856b.png",
+        "mode": "L",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_pixels_sha256": "e475d92e167b42ed856b5b0db378980890b35bfe1056e59a8f4d171c05b4d5db"
+      },
+      "231": {
+        "codepoint": 231,
+        "gid": 113,
+        "metric": [
+          0,
+          13,
+          13
+        ],
+        "roi": [
+          14,
+          1,
+          33,
+          29,
+          31
+        ],
+        "png": "home_glyph_29x31_b3e9362036ef0ac0a860.png",
+        "mode": "L",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_pixels_sha256": "b3e9362036ef0ac0a8607dc723a9112d665226346417143d2f74ede6dbbcf67f"
+      },
+      "246": {
+        "codepoint": 246,
+        "gid": 114,
+        "metric": [
+          0,
+          14,
+          14
+        ],
+        "roi": [
+          14,
+          1,
+          65,
+          29,
+          31
+        ],
+        "png": "home_glyph_29x31_d796d0fc37d3a549e32f.png",
+        "mode": "L",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_pixels_sha256": "d796d0fc37d3a549e32f14c8d4cd76a57bbaa796e504dc0453ecf2f75c9126b4"
+      },
+      "286": {
+        "codepoint": 286,
+        "gid": 115,
+        "metric": [
+          0,
+          20,
+          20
+        ],
+        "roi": [
+          14,
+          1,
+          97,
+          29,
+          31
+        ],
+        "png": "home_glyph_29x31_382e8c55a13a284d1cc9.png",
+        "mode": "L",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_pixels_sha256": "382e8c55a13a284d1cc9c8e50fe40c5a84178e408dc34f2f66197bce63b5d964"
+      },
+      "287": {
+        "codepoint": 287,
+        "gid": 116,
+        "metric": [
+          0,
+          14,
+          14
+        ],
+        "roi": [
+          14,
+          1,
+          129,
+          29,
+          31
+        ],
+        "png": "home_glyph_29x31_1b8dbe016b9485fe0bca.png",
+        "mode": "L",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_pixels_sha256": "1b8dbe016b9485fe0bca4cd0d0f0affc0d93df7682e74a0f22dcd3a85e6966a1"
+      },
+      "304": {
+        "codepoint": 304,
+        "gid": 117,
+        "metric": [
+          0,
+          7,
+          7
+        ],
+        "roi": [
+          14,
+          1,
+          161,
+          29,
+          31
+        ],
+        "png": "home_glyph_29x31_cc47e1f25cac3fd49670.png",
+        "mode": "L",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_pixels_sha256": "cc47e1f25cac3fd496703599ec2456b4cde54a1fedb46532d041750c98fbf48e"
+      },
+      "305": {
+        "codepoint": 305,
+        "gid": 118,
+        "metric": [
+          0,
+          7,
+          7
+        ],
+        "roi": [
+          14,
+          1,
+          193,
+          29,
+          31
+        ],
+        "png": "home_glyph_29x31_662c6584b8ba8d871f04.png",
+        "mode": "L",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_pixels_sha256": "662c6584b8ba8d871f043b988ad7ea1aeb3933e1e6faebc845db8a4fb669ceb8"
+      },
+      "350": {
+        "codepoint": 350,
+        "gid": 119,
+        "metric": [
+          0,
+          17,
+          17
+        ],
+        "roi": [
+          14,
+          1,
+          225,
+          29,
+          31
+        ],
+        "png": "home_glyph_29x31_90b6d320831629b5871c.png",
+        "mode": "L",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_pixels_sha256": "90b6d320831629b5871cbe09a5a60fe178960ae081f3116a650e6a89ecdba5a5"
+      },
+      "351": {
+        "codepoint": 351,
+        "gid": 120,
+        "metric": [
+          0,
+          13,
+          13
+        ],
+        "roi": [
+          15,
+          1,
+          1,
+          29,
+          31
+        ],
+        "png": "home_glyph_29x31_3204d2ac51c440ddda56.png",
+        "mode": "L",
+        "size": [
+          29,
+          31
+        ],
+        "baseline_pixels_sha256": "3204d2ac51c440ddda56b9591fd368eebd9b474615e985daae9dd19caf3f781c"
+      }
+    }
+  }
+}

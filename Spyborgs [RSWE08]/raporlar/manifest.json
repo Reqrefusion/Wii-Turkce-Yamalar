@@ -1,0 +1,392 @@
+{
+  "files": {
+    "american.lcl": {
+      "source_size": 75663,
+      "source_sha256": "61d4ff2b223d78fff7974793e9255251910e408155014f1209125271dd0f5168",
+      "size": 79467,
+      "sha256": "bb109dbfc2196baa953c6d1bb2f54b7205a01705b3ce018321d38e5e39dad0ff"
+    },
+    "Global/american.wad": {
+      "source_size": 2338624,
+      "source_sha256": "4872ea595b982c475f632ba9e00e9b6049ddd1787a4405170d8b3d5a1a419d71",
+      "size": 2409024,
+      "sha256": "c36340480d9b98115ebf2a1d858d816348462186ee6362b9c6a60bd23738ecde"
+    },
+    "english.lcl": {
+      "source_size": 75634,
+      "source_sha256": "6360481c13d17cf81fdb898ae629fcc89bea905304e13fb89f1fc09d44c7a09b",
+      "size": 79469,
+      "sha256": "f03d2570aa366f291668ba51d37f785cdb59090843c0f842b71cbbcc0d5c1c93"
+    },
+    "Global/english.wad": {
+      "source_size": 2338592,
+      "source_sha256": "ed6724a21345461cf384e9cfc9a16dfd00b1a198737f8cc2864b74b4c8151c2d",
+      "size": 2409024,
+      "sha256": "0d24507a677411a2cf480791bf9f38575810fb0dd431bd53753b7f42ea619c5e"
+    },
+    "Global/Globals.mem1": {
+      "source_size": 4172992,
+      "source_sha256": "aaa5d966387ac1ba88b22bc81090f9773ea71e1f2457bf7e8ff5572c4bfffd63",
+      "size": 4173312,
+      "sha256": "c3022c3f41acd4fbc9cbe6fb3342b9200b5e4d9728089d9c413ebd88acfe0b41"
+    },
+    "Global/Globals.mem2": {
+      "source_size": 14259968,
+      "source_sha256": "3d39f91d02fd69f5bebcc469da17eb05a5835b9d9618c50f8bdd1a2f09573c4c",
+      "size": 14259968,
+      "sha256": "67e4ca3a56f2881683e04245715d95809118f5319836d280dce96258fe6db594"
+    }
+  },
+  "fonts": {
+    "Global/Fonts/latin_charset.wmt": {
+      "tex": 266,
+      "hash": 3512550380,
+      "format": 1,
+      "member": 1,
+      "glyphs": [
+        {
+          "char": "Ğ",
+          "base": "G",
+          "gid": 156,
+          "box": [
+            2,
+            429,
+            25,
+            25
+          ],
+          "pixels_sha256": "9d680f1ee0ea172d44f88c5d16c652aa005ebf6266cebd91984144e8cd8205b4"
+        },
+        {
+          "char": "İ",
+          "base": "I",
+          "gid": 157,
+          "box": [
+            31,
+            429,
+            3,
+            25
+          ],
+          "pixels_sha256": "a8c370f425b97c87eae18758081e6d775357bd08b6cea8259a2f1cff1ec41526"
+        },
+        {
+          "char": "Ö",
+          "base": "O",
+          "gid": 158,
+          "box": [
+            38,
+            429,
+            26,
+            25
+          ],
+          "pixels_sha256": "0b240d9f4aeea1e8705e0e06e09602e9e90bccd264a6c2b04f21268ddcb1d2f5"
+        },
+        {
+          "char": "Ş",
+          "base": "S",
+          "gid": 159,
+          "box": [
+            68,
+            429,
+            24,
+            25
+          ],
+          "pixels_sha256": "74226b17cef1445670a4db7633245393b6ce1689b26756c7fd10f59412aa3a93"
+        },
+        {
+          "char": "ğ",
+          "base": "g",
+          "gid": 160,
+          "box": [
+            96,
+            429,
+            17,
+            25
+          ],
+          "pixels_sha256": "3a39ba81b66e2f4198d4b0fb8220fa1ac99396a57d7ff066b923e032750ae8d5"
+        },
+        {
+          "char": "ı",
+          "base": "i",
+          "gid": 161,
+          "box": [
+            117,
+            429,
+            3,
+            25
+          ],
+          "pixels_sha256": "0d035102f0056514af14239cf1568263a21814823d7c3d9baae929eb4eebad23"
+        },
+        {
+          "char": "ş",
+          "base": "s",
+          "gid": 162,
+          "box": [
+            124,
+            429,
+            16,
+            25
+          ],
+          "pixels_sha256": "39f8bd930687072b445e593aea4728545b7025df5385a711fabc6f87e53b7894"
+        }
+      ],
+      "old_count": 156,
+      "new_count": 163
+    },
+    "Global/Fonts/latinsmall_charset.wmt": {
+      "tex": 265,
+      "hash": 3326375043,
+      "format": 1,
+      "member": 2,
+      "glyphs": [
+        {
+          "char": "Ğ",
+          "base": "G",
+          "gid": 156,
+          "box": [
+            2,
+            273,
+            20,
+            19
+          ],
+          "pixels_sha256": "f34e2c5d9dbf810d2bf8bba71d1195a997bb5112ef3e255056dcea38f059cc2e"
+        },
+        {
+          "char": "İ",
+          "base": "I",
+          "gid": 157,
+          "box": [
+            26,
+            273,
+            4,
+            19
+          ],
+          "pixels_sha256": "8fd4e099be488fb4a30f8af9e9f49502812f34401e8cef151af4ac7210805092"
+        },
+        {
+          "char": "Ö",
+          "base": "O",
+          "gid": 158,
+          "box": [
+            34,
+            273,
+            21,
+            19
+          ],
+          "pixels_sha256": "53b20e09feac3342a41faabc3a7d4e51d7571a9e8ae80286a2995f89aa34e98a"
+        },
+        {
+          "char": "Ş",
+          "base": "S",
+          "gid": 159,
+          "box": [
+            59,
+            273,
+            20,
+            19
+          ],
+          "pixels_sha256": "526d8fe41f5eff46de5e2772bc5f78413388fc597afdf2611c39f5eaa4464ca2"
+        },
+        {
+          "char": "ğ",
+          "base": "g",
+          "gid": 160,
+          "box": [
+            83,
+            273,
+            14,
+            19
+          ],
+          "pixels_sha256": "f488030518ed0d6f606ca407583019d6cc554c552236bc2732b93e198927dc35"
+        },
+        {
+          "char": "ı",
+          "base": "i",
+          "gid": 161,
+          "box": [
+            101,
+            273,
+            4,
+            19
+          ],
+          "pixels_sha256": "2ef1396f46c2694457d39dae42b09e63fa0669c7538479ab6f3bf64b0acc9b5e"
+        },
+        {
+          "char": "ş",
+          "base": "s",
+          "gid": 162,
+          "box": [
+            109,
+            273,
+            13,
+            19
+          ],
+          "pixels_sha256": "94ea4b71dfb6523d29076f7a3ffe35c7b4d222ca4d8d355937f127f3d810a355"
+        }
+      ],
+      "old_count": 156,
+      "new_count": 163
+    },
+    "Global/Fonts/combo_charset.wmt": {
+      "tex": 240,
+      "hash": 3029027847,
+      "format": 6,
+      "member": 3,
+      "glyphs": [
+        {
+          "char": "Ç",
+          "base": "C",
+          "gid": 100,
+          "box": [
+            2,
+            297,
+            18,
+            40
+          ],
+          "pixels_sha256": "10bf9640c1d157b56cd6f3f04fc9fd98e6e8d4f33b2cf5e2392d3a4771b75889"
+        },
+        {
+          "char": "Ğ",
+          "base": "G",
+          "gid": 135,
+          "box": [
+            24,
+            297,
+            20,
+            40
+          ],
+          "pixels_sha256": "305ba82ca485f1f446aca0843cba7401f48e82da010751a8f8bea191c641b356"
+        },
+        {
+          "char": "İ",
+          "base": "I",
+          "gid": 136,
+          "box": [
+            48,
+            297,
+            11,
+            40
+          ],
+          "pixels_sha256": "4e583eff9cf37646a4575a8b16dc745eeb2563c02d4557ab76ac5892b9800687"
+        },
+        {
+          "char": "Ö",
+          "base": "O",
+          "gid": 137,
+          "box": [
+            63,
+            297,
+            20,
+            40
+          ],
+          "pixels_sha256": "b47613de26f6ecc1a883d409ba60d59778d87ae3c243475b82e7d8fe1a11e778"
+        },
+        {
+          "char": "Ş",
+          "base": "S",
+          "gid": 138,
+          "box": [
+            87,
+            297,
+            17,
+            40
+          ],
+          "pixels_sha256": "d795b5c4bef89b531b37caa7b065a8ff5feedb596a8f75c034a3bdc7307180bb"
+        },
+        {
+          "char": "Ü",
+          "base": "U",
+          "gid": 104,
+          "box": [
+            108,
+            297,
+            19,
+            40
+          ],
+          "pixels_sha256": "655f316f1a56147baaa491252bc8ad107d051f393e049a2e988686b2bc1cd3c4"
+        },
+        {
+          "char": "ç",
+          "base": "c",
+          "gid": 110,
+          "box": [
+            131,
+            297,
+            18,
+            40
+          ],
+          "pixels_sha256": "10bf9640c1d157b56cd6f3f04fc9fd98e6e8d4f33b2cf5e2392d3a4771b75889"
+        },
+        {
+          "char": "ğ",
+          "base": "g",
+          "gid": 139,
+          "box": [
+            153,
+            297,
+            20,
+            40
+          ],
+          "pixels_sha256": "305ba82ca485f1f446aca0843cba7401f48e82da010751a8f8bea191c641b356"
+        },
+        {
+          "char": "ı",
+          "base": "i",
+          "gid": 140,
+          "box": [
+            177,
+            297,
+            11,
+            40
+          ],
+          "pixels_sha256": "2b831779a32679cace582a9c6c15b38abd53b549153858b7014eb3f5e0d0f031"
+        },
+        {
+          "char": "ö",
+          "base": "o",
+          "gid": 122,
+          "box": [
+            192,
+            297,
+            20,
+            40
+          ],
+          "pixels_sha256": "b47613de26f6ecc1a883d409ba60d59778d87ae3c243475b82e7d8fe1a11e778"
+        },
+        {
+          "char": "ş",
+          "base": "s",
+          "gid": 141,
+          "box": [
+            216,
+            297,
+            17,
+            40
+          ],
+          "pixels_sha256": "d795b5c4bef89b531b37caa7b065a8ff5feedb596a8f75c034a3bdc7307180bb"
+        },
+        {
+          "char": "ü",
+          "base": "u",
+          "gid": 126,
+          "box": [
+            2,
+            340,
+            19,
+            40
+          ],
+          "pixels_sha256": "655f316f1a56147baaa491252bc8ad107d051f393e049a2e988686b2bc1cd3c4"
+        }
+      ],
+      "old_count": 135,
+      "new_count": 142
+    }
+  },
+  "csv": {
+    "metin.csv": "c5b7f57afb1de6e31cca7fb4c761bd6cfbef5cd910ba431e3cfaf81dded7c427",
+    "home.csv": "ef5d64882be0046af8e2c10a24313df5cdef2e5e1473d379210ba4a68419d0de",
+    "home_labels.csv": "fbc911614c55c44ff4f1c04463f29dc29ae64177fc1dbf8aedd7e6ba63468482"
+  },
+  "translated": 1225,
+  "physical": 3012,
+  "physical_changed": 2600
+}

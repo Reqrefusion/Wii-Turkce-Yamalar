@@ -1,0 +1,132 @@
+{
+  "scope": "VC system error/notification text only; not a classic game ROM localization",
+  "n64_dol_sha": "4437b5e6d27c434d6c09c929fcba3f7206f36d5b98d5665f2fe5fadb91519165",
+  "source_banks": [
+    {
+      "game": "64_k64",
+      "native_locale": "DE",
+      "source_disc": "/files/vc/64_k64/64_k64.dol",
+      "absolute_offset": 1554560,
+      "length": 4360,
+      "sha256": "ea09b144c5f049772488018c7a31bb7902bf0fbceb1e28cdd6ca51f439ffd2ce",
+      "header_hex": "535431302842c98700234a6170616e657365202853686966742d4a49646510c0"
+    },
+    {
+      "game": "64_k64",
+      "native_locale": "EN",
+      "source_disc": "/files/vc/64_k64/64_k64.dol",
+      "absolute_offset": 1558944,
+      "length": 4076,
+      "sha256": "58ab8def058c2fef79420371fff5ea326e4a7b4014cb3dfb18c1afb211954e7f",
+      "header_hex": "535431302842c98700234a6170616e657365202853686966742d4a49656e10c0"
+    },
+    {
+      "game": "64_k64",
+      "native_locale": "ES",
+      "source_disc": "/files/vc/64_k64/64_k64.dol",
+      "absolute_offset": 1563040,
+      "length": 4288,
+      "sha256": "e056e39e9b2c999c3a990a11aebbd16229c7fee5ec4fc65a370fd1082ee9f932",
+      "header_hex": "535431302842c98700234a6170616e657365202853686966742d4a49657310c0"
+    },
+    {
+      "game": "64_k64",
+      "native_locale": "EU",
+      "source_disc": "/files/vc/64_k64/64_k64.dol",
+      "absolute_offset": 1567328,
+      "length": 3984,
+      "sha256": "729dcb7fc4b1f941f419421ab0d135fffd9e2858cc0573b37239d2e38b5d7de9",
+      "header_hex": "535431302842c98700234a6170616e657365202853686966742d4a49657510c0"
+    },
+    {
+      "game": "64_k64",
+      "native_locale": "FR",
+      "source_disc": "/files/vc/64_k64/64_k64.dol",
+      "absolute_offset": 1571328,
+      "length": 4264,
+      "sha256": "b5509ee1fc5129fd99dc650a2e8755cdd9ed9b2f9b4f83ca34775870dddb6d92",
+      "header_hex": "535431302842c98700234a6170616e657365202853686966742d4a49667210c0"
+    },
+    {
+      "game": "64_k64",
+      "native_locale": "IT",
+      "source_disc": "/files/vc/64_k64/64_k64.dol",
+      "absolute_offset": 1575616,
+      "length": 4184,
+      "sha256": "dc29697c86a6de90ab7529caf556efcf9c744fc506247e2112b7a8d72dac6abc",
+      "header_hex": "535431302842c98700234a6170616e657365202853686966742d4a49697410c0"
+    },
+    {
+      "game": "64_k64",
+      "native_locale": "JP",
+      "source_disc": "/files/vc/64_k64/64_k64.dol",
+      "absolute_offset": 1579808,
+      "length": 3872,
+      "sha256": "52e53bc5036552a59c81affd4b4c5989596b59b13261151c972fc648da390418",
+      "header_hex": "535431302842c98700234a6170616e657365202853686966742d4a496a7010c0"
+    },
+    {
+      "game": "64_k64",
+      "native_locale": "KO",
+      "source_disc": "/files/vc/64_k64/64_k64.dol",
+      "absolute_offset": 1583680,
+      "length": 1824,
+      "sha256": "0cd632fbcbcc97e4f970fa1204a053e2736abc5da93dfdfbe382a6c15e222442",
+      "header_hex": "535431302842c98700234a6170616e657365202853686966742d4a496b6f10c0"
+    },
+    {
+      "game": "64_k64",
+      "native_locale": "NL",
+      "source_disc": "/files/vc/64_k64/64_k64.dol",
+      "absolute_offset": 1585504,
+      "length": 4132,
+      "sha256": "a36be9b64aa8ae29d20785793740dca0ef00ea6652436eacb064224d0a2b3321",
+      "header_hex": "535431302842c98700234a6170616e657365202853686966742d4a496e6c10c0"
+    },
+    {
+      "game": "64_k64",
+      "native_locale": "ZH",
+      "source_disc": "/files/vc/64_k64/64_k64.dol",
+      "absolute_offset": 1589664,
+      "length": 1856,
+      "sha256": "ce8e1e7efd722f244f661547534fcf9b5c878d8481b11ad4125ca3a05434ce67",
+      "header_hex": "535431302842c98700234a6170616e657365202853686966742d4a497a6810c0"
+    },
+    {
+      "game": "GB_kby1",
+      "native_locale": "EN",
+      "source_disc": "/files/vc/GB_kby1/Errors_WTRL_Err_us_en.bin",
+      "absolute_offset": 0,
+      "length": 776,
+      "sha256": "f101d4f2baf6e0bd3401e2067a8805b3ad8a8494f49615125b324558254e5cec",
+      "header_hex": "535431302842c9870006556e69636f646520285554462d3829000000757310c0"
+    },
+    {
+      "game": "GB_kby1",
+      "native_locale": "JP",
+      "source_disc": "/files/vc/GB_kby1/Errors_WTRL_Err_jp.bin",
+      "absolute_offset": 0,
+      "length": 1004,
+      "sha256": "5962ca757e85ed47e67c6e12f5ff359f7a2f6f1e4490c12a43beab34e85dd5ac",
+      "header_hex": "535431302842c9870006556e69636f646520285554462d38290000006a7010c0"
+    },
+    {
+      "game": "GB_kby2",
+      "native_locale": "EN",
+      "source_disc": "/files/vc/GB_kby2/Errors_WTRL_Err_us_en.bin",
+      "absolute_offset": 0,
+      "length": 780,
+      "sha256": "8c6c1a586534db4f05655f444d01c7278ce6a4cdfe5c8ab7834f238bcd295ec3",
+      "header_hex": "535431302842c9870006556e69636f646520285554462d3829000000757310c0"
+    },
+    {
+      "game": "GB_kby2",
+      "native_locale": "JP",
+      "source_disc": "/files/vc/GB_kby2/Errors_WTRL_Err_jp.bin",
+      "absolute_offset": 0,
+      "length": 1004,
+      "sha256": "5962ca757e85ed47e67c6e12f5ff359f7a2f6f1e4490c12a43beab34e85dd5ac",
+      "header_hex": "535431302842c9870006556e69636f646520285554462d38290000006a7010c0"
+    }
+  ]
+}

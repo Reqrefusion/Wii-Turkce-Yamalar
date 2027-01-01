@@ -1,0 +1,7 @@
+# Düzenlenebilir GFAC/GFCP içindeki RFNT I4 glifleri
+
+GameFont1 ve GameFont2 GFA arşivlerindeki gerçek altışar Türkçe glif, toplam 12 PGM P2 maske. Her 0–15 native piksel düzlemi yalnız yeni Türkçe glif hücresini kapsar; özgün atlas veya sıkıştırılmış kaynak kopyası bulunmaz. Plan kaynak GFA/çözülmüş RFNT SHA, gerçek native hücre konumu, GID, CWDH metrikleri, kaynak donor piksellerinin SHA ve donör/eşleme bilgilerini içerir. Başlangıç maskesi SHA geçmiş karşılaştırmasıdır; düzenleme kilidi değildir. PGM boyutu ve 0–15 değer aralığı korunmalıdır.
+
+Önceki yamanın kullanmadığı Japonca noktalama yuvaları U+3000/3001/3002/300C/300D/30FB yeni Türkçe gliflerin yanında eski alias olarak kalır. Önceki altı kullanılmayan tam genişlik eşlemesinin kaldırılması plan içinde açıkça kayıtlıdır. Kullanılan özgün glifler ve hedef dışındaki tüm native metrik/piksel baytları korunur; yeni alias/eşleme değişikliği yapılmaz.
+
+Normal üretici maskeleri varsayılan kullanır: python -B araclar/yama_uret.py. Bağımsız python -B araclar/dogrula.py gerçek GFAC/GFCP/BPE, RFNT blok sayısı, FINF–CMAP fiziksel blokları kapsayan döngüsüz zincir ve sıfır terminal, hedef dışı tüm atlas baytları, glif/alias ve kaynak donor metriklerini denetler. İki sıkıştırılmış GFA önceki yama ile byte-exact; tam 15 hedef / 261.701 B HATA 0. Önceki dil karşılaştırması 140 GFMC / 10 dil, DIL HATA 0. Kaynak veya mevcut yama/çeviri/medya değişmedi; cihaz testi yapılmadı.

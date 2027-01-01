@@ -1,0 +1,200 @@
+[general]
+letter : 91
+fontSize : 24 24
+bitmap : Menu.infEN.bm4
+bitmapSize : 1024 72
+bitmapColor : 16
+pixelFile : MenuEN.bpp
+
+[pallet]   // RGB
+usedColor : 4
+pallet : 0x03 0x03 0x03 // 0
+pallet : 0x80 0x80 0x80 // 1
+pallet : 0xc8 0xc8 0xc8 // 2
+pallet : 0xff 0xff 0xff // 3
+
+[MojiInfoList] // sizeX sizeY centerX centerY
+index :  0  0    0    0
+index :  9 13   12   12
+index : 10 13   36   12
+index :  7 16   60   12
+index :  7 16   84   12
+index : 10 14  108   12
+index :  6 14  132   12
+index :  7 16  156   12
+index :  7 15  180   12
+index :  7 16  204   12
+index :  7 15  228   12
+index :  8 16  252   12
+index :  7 17  276   12
+index :  7 17  300   12
+index :  5 19  324   12
+index :  6 17  348   12
+index :  7 17  372   12
+index :  7 16  396   12
+index :  7 16  420   12
+index :  7 16  444   12
+index :  7 16  468   12
+index :  6 17  492   12
+index :  6 17  516   12
+index :  5 18  540   12
+index :  7 15  564   12
+index :  7 17  588   12
+index :  8 14  612   12
+index : 10 13  636   12
+index :  7 16  660   12
+index :  6 16  684   12
+index :  7 15  708   12
+index :  7 16  732   12
+index :  7 17  756   12
+index :  6 16  780   12
+index :  7 16  804   12
+index :  6 17  828   12
+index :  7 15  852   12
+index :  9 16  876   12
+index :  7 14  900   12
+index : 11 13  924   12
+index :  7 16  948   12
+index :  7 16  972   12
+index :  7 16  996   12
+index :  3 20   12   36
+index :  7 16   36   36
+index :  7 16   60   36
+index :  7 16   84   36
+index :  7 16  108   36
+index :  7 16  132   36
+index :  7 16  156   36
+index :  9 15  180   36
+index : 10 11  204   36
+index :  9 14  228   36
+index : 10 12  252   36
+index :  7 15  276   36
+index :  9 14  300   36
+index :  8 12  324   36
+index : 10 12  348   36
+index :  4 18  372   36
+index :  9 12  396   36
+index :  3  9  420   36
+index :  6 15  444   36
+index :  7 17  468   36
+index :  8 15  492   36
+index :  7 15  516   36
+index :  7 15  540   36
+index :  5 17  564   36
+index :  7 15  588   36
+index :  7 16  612   36
+index :  9 13  636   36
+index : 10 17  660   36
+index : 10 15  684   36
+index :  9 17  708   36
+index :  8 17  732   36
+index :  8 17  756   36
+index :  6 19  780   36
+index : 10 13  804   36
+index :  9 17  828   36
+index :  5 15  852   36
+index :  5 16  876   36
+index :  6 17  900   36
+index :  7 16  924   36
+index :  7 14  948   36
+index :  7 15  972   36
+index :  7 16  996   36
+index :  6 16   12   60
+index :  7 16   36   60
+index : 10 13   60   60
+index : 10 13   84   60
+index :  7 16  108   60
+index : 10 17  132   60
+
+[MojiIndexList]
+indexList : 0x003c 0x0020 
+indexList : 0x003b 0x0021 
+indexList : 0x003a 0x0025 
+indexList : 0x0039 0x0027 
+indexList : 0x0038 0x0028 
+indexList : 0x0037 0x0029 
+indexList : 0x0036 0x002b 
+indexList : 0x0035 0x002c 
+indexList : 0x0034 0x002d 
+indexList : 0x0033 0x002e 
+indexList : 0x0032 0x002f 
+indexList : 0x0031 0x0030 
+indexList : 0x0030 0x0031 
+indexList : 0x002f 0x0032 
+indexList : 0x002e 0x0033 
+indexList : 0x002d 0x0034 
+indexList : 0x002c 0x0035 
+indexList : 0x001c 0x0036 
+indexList : 0x002a 0x0037 
+indexList : 0x0029 0x0038 
+indexList : 0x0028 0x0039 
+indexList : 0x0027 0x003a 
+indexList : 0x0026 0x003c 
+indexList : 0x0025 0x003e 
+indexList : 0x0024 0x003f 
+indexList : 0x0023 0x0041 
+indexList : 0x0022 0x0042 
+indexList : 0x0021 0x0043 
+indexList : 0x0020 0x0044 
+indexList : 0x001f 0x0045 
+indexList : 0x001e 0x0046 
+indexList : 0x001d 0x0047 
+indexList : 0x000d 0x0048 
+indexList : 0x001b 0x0049 
+indexList : 0x001a 0x004a 
+indexList : 0x0019 0x004b 
+indexList : 0x0018 0x004c 
+indexList : 0x0017 0x004d 
+indexList : 0x0016 0x004e 
+indexList : 0x0015 0x004f 
+indexList : 0x0014 0x0050 
+indexList : 0x0013 0x0052 
+indexList : 0x0012 0x0053 
+indexList : 0x0011 0x0054 
+indexList : 0x0010 0x0055 
+indexList : 0x000f 0x0056 
+indexList : 0x000e 0x0057 
+indexList : 0x000c 0x0059 
+indexList : 0x000b 0x005a 
+indexList : 0x000a 0x0061 
+indexList : 0x0009 0x0062 
+indexList : 0x0008 0x0063 
+indexList : 0x0007 0x0064 
+indexList : 0x0006 0x0065 
+indexList : 0x0005 0x0066 
+indexList : 0x0004 0x0067 
+indexList : 0x0003 0x0068 
+indexList : 0x0002 0x0069 
+indexList : 0x0001 0x006a 
+indexList : 0x004d 0x006b 
+indexList : 0x004c 0x006c 
+indexList : 0x004b 0x006d 
+indexList : 0x004a 0x006e 
+indexList : 0x0049 0x006f 
+indexList : 0x0048 0x0070 
+indexList : 0x0047 0x0072 
+indexList : 0x0046 0x0073 
+indexList : 0x0045 0x0074 
+indexList : 0x0044 0x0075 
+indexList : 0x0043 0x0076 
+indexList : 0x0042 0x0077 
+indexList : 0x0041 0x0078 
+indexList : 0x0040 0x0079 
+indexList : 0x003f 0x007a 
+indexList : 0x004e 0x00c7 
+indexList : 0x004f 0x00d6 
+indexList : 0x0050 0x00dc 
+indexList : 0x0051 0x00e2 
+indexList : 0x0052 0x00e7 
+indexList : 0x003d 0x00f4 
+indexList : 0x0053 0x00f6 
+indexList : 0x0054 0x00fc 
+indexList : 0x0055 0x011e 
+indexList : 0x0056 0x011f 
+indexList : 0x0057 0x0130 
+indexList : 0x0058 0x0131 
+indexList : 0x0059 0x015e 
+indexList : 0x005a 0x015f 
+indexList : 0x002b 0x2200 
+indexList : 0x003e 0x266a 
+4bit pixelデータのセーブをしました[..\..\diskimage\message\4_3\MenuEN.bpp]

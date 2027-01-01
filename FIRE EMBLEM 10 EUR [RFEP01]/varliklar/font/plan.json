@@ -1,0 +1,1925 @@
+{
+  "schema": 1,
+  "fonts": {
+    "Fonts/talk.cms": {
+      "source_raw_sha256": "b448208519e35bf0c444aa97641585c6db075c89bded7a42744f0e6c8657a811",
+      "source_cms_sha256": "864bbf6e68981abee025539dc400b1e1065ed63f042088bf87fb6c214677a6ed",
+      "initial_output_cms_sha256": "4d07cbb325436d9747b9d8dfceeee0f417226e6e19b92fdff78e7cf39cf36b69",
+      "initial_output_raw_sha256": "2732d6614eae644e3ac841898dfc2d07570ea83cd0da8919d14c7d1d15d20b47",
+      "geometry": {
+        "texture_offset": 65856,
+        "width": 256,
+        "height": 256,
+        "page_size": 32768,
+        "source_pages": 23
+      },
+      "glyphs": [
+        {
+          "unicode": 286,
+          "native_code": 33197,
+          "source_donor": 71,
+          "source_native_record": [
+            33197,
+            4,
+            251,
+            5,
+            4,
+            4,
+            7,
+            10,
+            18,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            23,
+            2,
+            2,
+            13,
+            23
+          ],
+          "metrics": [
+            1,
+            22,
+            14,
+            0,
+            0,
+            0
+          ],
+          "mask": "talk/U+011E.pgm",
+          "initial_mask_sha256": "19cafd9be6a72a3a2d7f0fd2b46a76a0620e3e9202ed65eb74d767a3a49e697a"
+        },
+        {
+          "unicode": 304,
+          "native_code": 33198,
+          "source_donor": 73,
+          "source_native_record": [
+            33198,
+            4,
+            251,
+            10,
+            4,
+            4,
+            7,
+            10,
+            18,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            23,
+            19,
+            2,
+            3,
+            21
+          ],
+          "metrics": [
+            1,
+            21,
+            6,
+            0,
+            0,
+            0
+          ],
+          "mask": "talk/U+0130.pgm",
+          "initial_mask_sha256": "0f4d3f1d0fb3d11ab82c88d4ac24ab065b02340bd6398b1db9c29b269f52547a"
+        },
+        {
+          "unicode": 350,
+          "native_code": 33199,
+          "source_donor": 83,
+          "source_native_record": [
+            33199,
+            4,
+            251,
+            15,
+            4,
+            4,
+            7,
+            10,
+            18,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            23,
+            26,
+            2,
+            11,
+            24
+          ],
+          "metrics": [
+            1,
+            18,
+            12,
+            0,
+            0,
+            0
+          ],
+          "mask": "talk/U+015E.pgm",
+          "initial_mask_sha256": "a1829970a043a247916f96bb7d8c5ac52b8aa6f9249ecfd54b3e33f10c7872cd"
+        },
+        {
+          "unicode": 287,
+          "native_code": 33201,
+          "source_donor": 103,
+          "source_native_record": [
+            33201,
+            4,
+            250,
+            95,
+            4,
+            4,
+            7,
+            10,
+            18,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            23,
+            41,
+            2,
+            10,
+            22
+          ],
+          "metrics": [
+            1,
+            17,
+            11,
+            0,
+            0,
+            0
+          ],
+          "mask": "talk/U+011F.pgm",
+          "initial_mask_sha256": "1b18cac9edece65e73ad85398afbf0eacd6ac7d0253d44bd5296687372633d8f"
+        },
+        {
+          "unicode": 305,
+          "native_code": 33202,
+          "source_donor": 105,
+          "source_native_record": [
+            33202,
+            4,
+            96,
+            250,
+            4,
+            4,
+            7,
+            10,
+            18,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            23,
+            55,
+            2,
+            3,
+            13
+          ],
+          "metrics": [
+            1,
+            13,
+            5,
+            0,
+            0,
+            0
+          ],
+          "mask": "talk/U+0131.pgm",
+          "initial_mask_sha256": "8baa45c55189c9446354b728d6ca6b506823f436a56f140134d4709fa540f164"
+        },
+        {
+          "unicode": 351,
+          "native_code": 33203,
+          "source_donor": 115,
+          "source_native_record": [
+            33203,
+            4,
+            250,
+            100,
+            4,
+            4,
+            7,
+            10,
+            18,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            23,
+            62,
+            2,
+            10,
+            19
+          ],
+          "metrics": [
+            0,
+            13,
+            10,
+            0,
+            0,
+            0
+          ],
+          "mask": "talk/U+015F.pgm",
+          "initial_mask_sha256": "6ba2f6f9d4a88ce289a02c32b2575c0b3f0a81f4431e95663082abdeddbf638c"
+        }
+      ]
+    },
+    "Fonts/talk_w.cms": {
+      "source_raw_sha256": "7082144154b8608f8c9ff9e3402bee7b8d151e8f2e2f9b7731a5948cfceb7215",
+      "source_cms_sha256": "4589946db3c75458803cb039c570a2243d63f590ad9c3419c9bbd1fef48765c8",
+      "initial_output_cms_sha256": "d5a6c8843b8a133debd8ebe0f33b213c84542a72f01cef659c59c7279f759e48",
+      "initial_output_raw_sha256": "3ca6cbc321fa83271ad6ea08c582fb9bced94fd84ffb8fc463266ebb42d180f7",
+      "geometry": {
+        "texture_offset": 65856,
+        "width": 256,
+        "height": 256,
+        "page_size": 32768,
+        "source_pages": 19
+      },
+      "glyphs": [
+        {
+          "unicode": 286,
+          "native_code": 33197,
+          "source_donor": 71,
+          "source_native_record": [
+            33197,
+            3,
+            252,
+            30,
+            3,
+            4,
+            6,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            19,
+            2,
+            2,
+            11,
+            23
+          ],
+          "metrics": [
+            0,
+            22,
+            11,
+            0,
+            0,
+            0
+          ],
+          "mask": "talk_w/U+011E.pgm",
+          "initial_mask_sha256": "aaf8ead17304e8b77f8b1987df011ff114fdf211df20cd05be7b048eadeaf2c7"
+        },
+        {
+          "unicode": 304,
+          "native_code": 33198,
+          "source_donor": 73,
+          "source_native_record": [
+            33198,
+            3,
+            252,
+            35,
+            3,
+            4,
+            6,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            19,
+            17,
+            2,
+            2,
+            21
+          ],
+          "metrics": [
+            1,
+            21,
+            4,
+            0,
+            0,
+            0
+          ],
+          "mask": "talk_w/U+0130.pgm",
+          "initial_mask_sha256": "255449f76a2f6cb275f53109fe116a79eb244d6ee917741ffacbcee801ef754b"
+        },
+        {
+          "unicode": 350,
+          "native_code": 33199,
+          "source_donor": 83,
+          "source_native_record": [
+            33199,
+            3,
+            252,
+            110,
+            3,
+            4,
+            6,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            19,
+            23,
+            2,
+            9,
+            24
+          ],
+          "metrics": [
+            0,
+            18,
+            10,
+            0,
+            0,
+            0
+          ],
+          "mask": "talk_w/U+015E.pgm",
+          "initial_mask_sha256": "b6b3092ffa243b79dfdbfa6c187700407a08b18bb6d2975689bd42b9cf34d3f7"
+        },
+        {
+          "unicode": 287,
+          "native_code": 33201,
+          "source_donor": 103,
+          "source_native_record": [
+            33201,
+            3,
+            252,
+            120,
+            3,
+            4,
+            6,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            19,
+            36,
+            2,
+            8,
+            22
+          ],
+          "metrics": [
+            0,
+            17,
+            9,
+            0,
+            0,
+            0
+          ],
+          "mask": "talk_w/U+011F.pgm",
+          "initial_mask_sha256": "e69555794e324e22edcfa2ebfc20c6554df493b416fbefd10d1b8cd399f396f7"
+        },
+        {
+          "unicode": 305,
+          "native_code": 33202,
+          "source_donor": 105,
+          "source_native_record": [
+            33202,
+            3,
+            252,
+            125,
+            3,
+            4,
+            6,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            19,
+            48,
+            2,
+            2,
+            13
+          ],
+          "metrics": [
+            1,
+            13,
+            4,
+            0,
+            0,
+            0
+          ],
+          "mask": "talk_w/U+0131.pgm",
+          "initial_mask_sha256": "36f254872026c1d2957f43ed3a3c9a4d56853b93bcb8a31d808c27474a75d594"
+        },
+        {
+          "unicode": 351,
+          "native_code": 33203,
+          "source_donor": 115,
+          "source_native_record": [
+            33203,
+            3,
+            130,
+            251,
+            3,
+            4,
+            6,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            19,
+            54,
+            2,
+            7,
+            19
+          ],
+          "metrics": [
+            0,
+            13,
+            8,
+            0,
+            0,
+            0
+          ],
+          "mask": "talk_w/U+015F.pgm",
+          "initial_mask_sha256": "4c80aaed887119ac26c893750edcee8e1b77573bcba96f5715851ee6d63ed59f"
+        }
+      ]
+    },
+    "Fonts/system.cms": {
+      "source_raw_sha256": "3a7e8390084327802e08c4f3c006f0b555acfe9ccee5f81110f3523baa0f4a68",
+      "source_cms_sha256": "7c5a108d30ef0f629b935b78cb6dc27550bd424dbf6157ddf3b18cdd7e2bf8b0",
+      "initial_output_cms_sha256": "a12f29542d6b0015bb8ba83f6cf998a0a67feccfc6cd9584f15b20a915ac7ae8",
+      "initial_output_raw_sha256": "b52f769874dd0a3df1c7aac1ec7f5826c4dff5df8baec24a145a84aafe4fdd7f",
+      "geometry": {
+        "texture_offset": 65856,
+        "width": 256,
+        "height": 256,
+        "page_size": 32768,
+        "source_pages": 20
+      },
+      "glyphs": [
+        {
+          "unicode": 286,
+          "native_code": 33197,
+          "source_donor": 71,
+          "source_native_record": [
+            33197,
+            3,
+            251,
+            219,
+            4,
+            4,
+            7,
+            10,
+            18,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            20,
+            2,
+            2,
+            13,
+            20
+          ],
+          "metrics": [
+            1,
+            19,
+            15,
+            0,
+            0,
+            0
+          ],
+          "mask": "system/U+011E.pgm",
+          "initial_mask_sha256": "84f3c7c586861da1d275a70d0655392339ebe1b339952cc4b45e13beec78b9bc"
+        },
+        {
+          "unicode": 304,
+          "native_code": 33198,
+          "source_donor": 73,
+          "source_native_record": [
+            33198,
+            3,
+            251,
+            224,
+            4,
+            4,
+            7,
+            10,
+            18,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            20,
+            19,
+            2,
+            3,
+            19
+          ],
+          "metrics": [
+            1,
+            19,
+            6,
+            0,
+            0,
+            0
+          ],
+          "mask": "system/U+0130.pgm",
+          "initial_mask_sha256": "c3a4447a8a0a4d6807751be5154f80d5e2c1c479e834eb48f99aa46dd491afbe"
+        },
+        {
+          "unicode": 350,
+          "native_code": 33199,
+          "source_donor": 83,
+          "source_native_record": [
+            33199,
+            3,
+            251,
+            229,
+            4,
+            4,
+            7,
+            10,
+            18,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            20,
+            26,
+            2,
+            11,
+            21
+          ],
+          "metrics": [
+            0,
+            16,
+            12,
+            0,
+            0,
+            0
+          ],
+          "mask": "system/U+015E.pgm",
+          "initial_mask_sha256": "6608528a3b8b151434fa6f6d58321fc32de510dd5d0436ad11744387a19e63a0"
+        },
+        {
+          "unicode": 287,
+          "native_code": 33201,
+          "source_donor": 103,
+          "source_native_record": [
+            33201,
+            4,
+            251,
+            20,
+            4,
+            4,
+            7,
+            10,
+            18,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            20,
+            41,
+            2,
+            10,
+            19
+          ],
+          "metrics": [
+            0,
+            14,
+            11,
+            0,
+            0,
+            0
+          ],
+          "mask": "system/U+011F.pgm",
+          "initial_mask_sha256": "15bdaac113b8ad0b69e5f930cb2a19badbf30e72ee6b2032db13554900b47bbc"
+        },
+        {
+          "unicode": 305,
+          "native_code": 33202,
+          "source_donor": 105,
+          "source_native_record": [
+            33202,
+            4,
+            251,
+            25,
+            4,
+            4,
+            7,
+            10,
+            18,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            20,
+            55,
+            2,
+            3,
+            11
+          ],
+          "metrics": [
+            1,
+            11,
+            5,
+            0,
+            0,
+            0
+          ],
+          "mask": "system/U+0131.pgm",
+          "initial_mask_sha256": "a2d35bd9af117aa7dbbf2d94622fae3770151c0ecb837b1ef197e0541b67db3e"
+        },
+        {
+          "unicode": 351,
+          "native_code": 33203,
+          "source_donor": 115,
+          "source_native_record": [
+            33203,
+            4,
+            251,
+            30,
+            4,
+            4,
+            7,
+            10,
+            18,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            20,
+            62,
+            2,
+            9,
+            16
+          ],
+          "metrics": [
+            0,
+            11,
+            9,
+            0,
+            0,
+            0
+          ],
+          "mask": "system/U+015F.pgm",
+          "initial_mask_sha256": "f31437d52c14867b3b29fdbfcb3dd4b93ed875a85b958b93bc1ed10888fad74b"
+        }
+      ]
+    },
+    "Fonts/system_w.cms": {
+      "source_raw_sha256": "bb57d57e6bdfdd87244e2efd74f0641a24689e87a0de7833aa2577c157822139",
+      "source_cms_sha256": "57dcfa3e0f53c857bf36587194f4c6361dc06e9dfb1294c3f558d1b1e7c1fc1b",
+      "initial_output_cms_sha256": "2d4194b14e7069441a2b52c782311110bcf7a96e65d95a48f3e8cff578b18de1",
+      "initial_output_raw_sha256": "a8e47fe8e1184a8df541ef4182d51b1ee3094d33f77d770f3694760ed0ddbbd9",
+      "geometry": {
+        "texture_offset": 65856,
+        "width": 256,
+        "height": 256,
+        "page_size": 32768,
+        "source_pages": 17
+      },
+      "glyphs": [
+        {
+          "unicode": 286,
+          "native_code": 33197,
+          "source_donor": 71,
+          "source_native_record": [
+            33197,
+            2,
+            252,
+            180,
+            3,
+            4,
+            6,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            17,
+            2,
+            2,
+            11,
+            20
+          ],
+          "metrics": [
+            0,
+            19,
+            11,
+            0,
+            0,
+            0
+          ],
+          "mask": "system_w/U+011E.pgm",
+          "initial_mask_sha256": "f9bf75c0c642227ed7434bb36e788e7c2f5546529e8ca0f8c0aed70fb854a062"
+        },
+        {
+          "unicode": 304,
+          "native_code": 33198,
+          "source_donor": 73,
+          "source_native_record": [
+            33198,
+            2,
+            252,
+            185,
+            3,
+            4,
+            6,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            17,
+            17,
+            2,
+            3,
+            19
+          ],
+          "metrics": [
+            1,
+            19,
+            4,
+            0,
+            0,
+            0
+          ],
+          "mask": "system_w/U+0130.pgm",
+          "initial_mask_sha256": "48138d1afc67153fed57f7bd1427fa10d6df9d41e9fcc8ed7ca93fae600ec74d"
+        },
+        {
+          "unicode": 350,
+          "native_code": 33199,
+          "source_donor": 83,
+          "source_native_record": [
+            33199,
+            2,
+            252,
+            190,
+            3,
+            4,
+            6,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            17,
+            24,
+            2,
+            9,
+            21
+          ],
+          "metrics": [
+            0,
+            16,
+            9,
+            0,
+            0,
+            0
+          ],
+          "mask": "system_w/U+015E.pgm",
+          "initial_mask_sha256": "ec0ba0d75fb7c2ea76d8061df03206aa9c1b5ecaa579141c07b015d91320f884"
+        },
+        {
+          "unicode": 287,
+          "native_code": 33201,
+          "source_donor": 103,
+          "source_native_record": [
+            33201,
+            2,
+            252,
+            240,
+            3,
+            4,
+            6,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            17,
+            37,
+            2,
+            8,
+            19
+          ],
+          "metrics": [
+            0,
+            14,
+            8,
+            0,
+            0,
+            0
+          ],
+          "mask": "system_w/U+011F.pgm",
+          "initial_mask_sha256": "7263fa6a54a1c78b8c2360d24c1bbc887f0a1217bebb347bef5cc77d51700597"
+        },
+        {
+          "unicode": 305,
+          "native_code": 33202,
+          "source_donor": 105,
+          "source_native_record": [
+            33202,
+            2,
+            252,
+            245,
+            3,
+            4,
+            6,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            17,
+            49,
+            2,
+            3,
+            11
+          ],
+          "metrics": [
+            0,
+            11,
+            4,
+            0,
+            0,
+            0
+          ],
+          "mask": "system_w/U+0131.pgm",
+          "initial_mask_sha256": "6c2293c9bdf61c6dff0a2012e69a3e50baa0c7d2fee7477bc8644fadf7a5762a"
+        },
+        {
+          "unicode": 351,
+          "native_code": 33203,
+          "source_donor": 115,
+          "source_native_record": [
+            33203,
+            2,
+            252,
+            250,
+            3,
+            4,
+            6,
+            10,
+            14,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            17,
+            56,
+            2,
+            7,
+            16
+          ],
+          "metrics": [
+            0,
+            11,
+            7,
+            0,
+            0,
+            0
+          ],
+          "mask": "system_w/U+015F.pgm",
+          "initial_mask_sha256": "ad6b166d2f4e726f5175449c13519a6a15ae5c2ca1cef91630abaeb94f3039af"
+        }
+      ]
+    },
+    "Fonts/alpha.cms": {
+      "source_raw_sha256": "ebf7556adc6476796d538177c82b94770f0377cf2afad149207854718b791ba2",
+      "source_cms_sha256": "12c68c84c720339afb358eb6b3b671fafc7cc37da8aee244184033f06b87b348",
+      "initial_output_cms_sha256": "95d9c0793daee7816a7bb836c9438a7194ec946301f4a9a2b39323b91b6c6318",
+      "initial_output_raw_sha256": "714ece4ae9c4132fec4b589a444f6e88727f576166e5eb56e3019f7271120bd3",
+      "geometry": {
+        "texture_offset": 3648,
+        "width": 256,
+        "height": 256,
+        "page_size": 32768,
+        "source_pages": 1
+      },
+      "glyphs": [
+        {
+          "unicode": 286,
+          "native_code": 33197,
+          "source_donor": 71,
+          "source_native_record": null,
+          "roi": [
+            1,
+            2,
+            2,
+            12,
+            18
+          ],
+          "metrics": [
+            1,
+            17,
+            14,
+            0,
+            0,
+            0
+          ],
+          "mask": "alpha/U+011E.pgm",
+          "initial_mask_sha256": "31dae1cc1d3112f3c4277fca8029da055a3bf0c064969af5e7ae0f63d64ec108"
+        },
+        {
+          "unicode": 304,
+          "native_code": 33198,
+          "source_donor": 73,
+          "source_native_record": null,
+          "roi": [
+            1,
+            18,
+            2,
+            3,
+            18
+          ],
+          "metrics": [
+            1,
+            17,
+            5,
+            0,
+            0,
+            0
+          ],
+          "mask": "alpha/U+0130.pgm",
+          "initial_mask_sha256": "491dae6fdf304fa3edc4145e9483884211a9be95d3ce2b49fd6b71f85ddf6de3"
+        },
+        {
+          "unicode": 350,
+          "native_code": 33199,
+          "source_donor": 83,
+          "source_native_record": null,
+          "roi": [
+            1,
+            25,
+            2,
+            10,
+            17
+          ],
+          "metrics": [
+            1,
+            14,
+            12,
+            0,
+            0,
+            0
+          ],
+          "mask": "alpha/U+015E.pgm",
+          "initial_mask_sha256": "1ca8126d4bf5ed2f0261efdc2736705387cffab4ec0e63b1b4096924cb2e53ee"
+        },
+        {
+          "unicode": 287,
+          "native_code": 33201,
+          "source_donor": 103,
+          "source_native_record": null,
+          "roi": [
+            1,
+            39,
+            2,
+            9,
+            16
+          ],
+          "metrics": [
+            1,
+            13,
+            11,
+            0,
+            0,
+            0
+          ],
+          "mask": "alpha/U+011F.pgm",
+          "initial_mask_sha256": "40e7af26f453dddb9ac1dc962cc58c4bd4fa09ea3da3e5467a3bb178623ea9c4"
+        },
+        {
+          "unicode": 305,
+          "native_code": 33202,
+          "source_donor": 105,
+          "source_native_record": null,
+          "roi": [
+            1,
+            52,
+            2,
+            3,
+            11
+          ],
+          "metrics": [
+            1,
+            10,
+            5,
+            0,
+            0,
+            0
+          ],
+          "mask": "alpha/U+0131.pgm",
+          "initial_mask_sha256": "497ad3f119f3781618f715016de25a9154eb0e7158a0a60a94faaa524af10c1a"
+        },
+        {
+          "unicode": 351,
+          "native_code": 33203,
+          "source_donor": 115,
+          "source_native_record": null,
+          "roi": [
+            1,
+            59,
+            2,
+            9,
+            13
+          ],
+          "metrics": [
+            0,
+            10,
+            9,
+            0,
+            0,
+            0
+          ],
+          "mask": "alpha/U+015F.pgm",
+          "initial_mask_sha256": "800689e6ce5997182c10b6f3e054bc21a455467457283654d791e08fe721b1c7"
+        }
+      ]
+    },
+    "Fonts/alpha_w.cms": {
+      "source_raw_sha256": "7c02503ffa134306caa37fa5a971d299595e67156a2d07325c812ff211d57de8",
+      "source_cms_sha256": "a5aa0136bef1b84bf37513f5ce0b8c65bab884b9719945a48b12543a8d21e5f1",
+      "initial_output_cms_sha256": "fab83421b9f6f2acfb3f657199292bc67f640d7c7cd5b6f00711afb776ec5c9f",
+      "initial_output_raw_sha256": "f999607e73c631b801cbbb1ff903b827b42eaeaaac0b39ee0721a9c621465404",
+      "geometry": {
+        "texture_offset": 3648,
+        "width": 256,
+        "height": 256,
+        "page_size": 32768,
+        "source_pages": 1
+      },
+      "glyphs": [
+        {
+          "unicode": 286,
+          "native_code": 33197,
+          "source_donor": 71,
+          "source_native_record": null,
+          "roi": [
+            1,
+            2,
+            2,
+            10,
+            18
+          ],
+          "metrics": [
+            0,
+            17,
+            11,
+            0,
+            0,
+            0
+          ],
+          "mask": "alpha_w/U+011E.pgm",
+          "initial_mask_sha256": "aad7ac715a733f2e99848af94b6c689d3bb15b9605fd8fae21f02fd3f6f22952"
+        },
+        {
+          "unicode": 304,
+          "native_code": 33198,
+          "source_donor": 73,
+          "source_native_record": null,
+          "roi": [
+            1,
+            16,
+            2,
+            2,
+            18
+          ],
+          "metrics": [
+            1,
+            17,
+            4,
+            0,
+            0,
+            0
+          ],
+          "mask": "alpha_w/U+0130.pgm",
+          "initial_mask_sha256": "022d987165aa1bd13465386a749e627165ece5095d7302e7e88790ef23291abb"
+        },
+        {
+          "unicode": 350,
+          "native_code": 33199,
+          "source_donor": 83,
+          "source_native_record": null,
+          "roi": [
+            1,
+            22,
+            2,
+            8,
+            17
+          ],
+          "metrics": [
+            0,
+            14,
+            9,
+            0,
+            0,
+            0
+          ],
+          "mask": "alpha_w/U+015E.pgm",
+          "initial_mask_sha256": "ee0213c86b7c8359d12a1efd8c890c50b486afb6d4c7d31516a08a2598b946ea"
+        },
+        {
+          "unicode": 287,
+          "native_code": 33201,
+          "source_donor": 103,
+          "source_native_record": null,
+          "roi": [
+            1,
+            34,
+            2,
+            8,
+            16
+          ],
+          "metrics": [
+            0,
+            13,
+            8,
+            0,
+            0,
+            0
+          ],
+          "mask": "alpha_w/U+011F.pgm",
+          "initial_mask_sha256": "00d7bb0ef72a339a9a95f2d582c1e09bba0e4e94ffffb4a11f8255d05a87ec50"
+        },
+        {
+          "unicode": 305,
+          "native_code": 33202,
+          "source_donor": 105,
+          "source_native_record": null,
+          "roi": [
+            1,
+            46,
+            2,
+            2,
+            11
+          ],
+          "metrics": [
+            1,
+            10,
+            4,
+            0,
+            0,
+            0
+          ],
+          "mask": "alpha_w/U+0131.pgm",
+          "initial_mask_sha256": "5eb21daad60bc95bb438fdb9d1c08762e75c176c8643fffeebd8d83796618962"
+        },
+        {
+          "unicode": 351,
+          "native_code": 33203,
+          "source_donor": 115,
+          "source_native_record": null,
+          "roi": [
+            1,
+            52,
+            2,
+            7,
+            13
+          ],
+          "metrics": [
+            0,
+            10,
+            7,
+            0,
+            0,
+            0
+          ],
+          "mask": "alpha_w/U+015F.pgm",
+          "initial_mask_sha256": "db05b0836b29c4cf3607916d2e5d7f8f2e844cbd02f46b30f9663b161f24b01c"
+        }
+      ]
+    },
+    "Fonts/fe_font.cms": {
+      "source_raw_sha256": "27bf539b1ecae082c1d140656d10e25a07c019385a72f9a25193466a50886ce7",
+      "source_cms_sha256": "2dcdbf89ad2be58ab45f234d78c3c1be3fcbf0d1881c59a4fd619c8fcaab1857",
+      "initial_output_cms_sha256": "eb268f03099af120139634e646a74c69dd80be4974166d0fceb71dc5bbc677e5",
+      "initial_output_raw_sha256": "1db0853a3fe0c187e794347e0ab3bf6b5da8f150c811905eaec9ee00fe139746",
+      "geometry": {
+        "texture_offset": 3616,
+        "width": 256,
+        "height": 256,
+        "page_size": 32768,
+        "source_pages": 2
+      },
+      "glyphs": [
+        {
+          "unicode": 286,
+          "native_code": 33197,
+          "source_donor": 71,
+          "source_native_record": null,
+          "roi": [
+            2,
+            2,
+            2,
+            42,
+            33
+          ],
+          "metrics": [
+            0,
+            30,
+            12,
+            0,
+            0,
+            0
+          ],
+          "mask": "fe_font/U+011E.pgm",
+          "initial_mask_sha256": "5acffbe7dd5bf22b56c56db19553de5649eba8d4ba3a2ce86f97963ff9a607ce"
+        },
+        {
+          "unicode": 304,
+          "native_code": 33198,
+          "source_donor": 73,
+          "source_native_record": null,
+          "roi": [
+            2,
+            48,
+            2,
+            42,
+            32
+          ],
+          "metrics": [
+            0,
+            29,
+            11,
+            0,
+            0,
+            0
+          ],
+          "mask": "fe_font/U+0130.pgm",
+          "initial_mask_sha256": "0f0b8d67e8b09e0263da9dddf273dffcda811650c8098bdff8f3097102784b56"
+        },
+        {
+          "unicode": 350,
+          "native_code": 33199,
+          "source_donor": 83,
+          "source_native_record": null,
+          "roi": [
+            2,
+            94,
+            2,
+            42,
+            31
+          ],
+          "metrics": [
+            0,
+            25,
+            12,
+            0,
+            0,
+            0
+          ],
+          "mask": "fe_font/U+015E.pgm",
+          "initial_mask_sha256": "12665c3b3a6f2f814eefac95f7a4841eb9f41c0595115875f90eed540cf109db"
+        },
+        {
+          "unicode": 287,
+          "native_code": 33201,
+          "source_donor": 103,
+          "source_native_record": null,
+          "roi": [
+            2,
+            140,
+            2,
+            13,
+            24
+          ],
+          "metrics": [
+            0,
+            21,
+            7,
+            0,
+            0,
+            0
+          ],
+          "mask": "fe_font/U+011F.pgm",
+          "initial_mask_sha256": "c993bf1777cd6876721dd3f3e9d3bef1c25d37ccddee85c98f0054db74653811"
+        },
+        {
+          "unicode": 305,
+          "native_code": 33202,
+          "source_donor": 105,
+          "source_native_record": null,
+          "roi": [
+            2,
+            157,
+            2,
+            6,
+            6
+          ],
+          "metrics": [
+            0,
+            12,
+            6,
+            0,
+            0,
+            0
+          ],
+          "mask": "fe_font/U+0131.pgm",
+          "initial_mask_sha256": "91ee615e28277954f226132ea3696adbd88ef7159e63c097852f48468155078e"
+        },
+        {
+          "unicode": 351,
+          "native_code": 33203,
+          "source_donor": 115,
+          "source_native_record": null,
+          "roi": [
+            2,
+            167,
+            2,
+            7,
+            18
+          ],
+          "metrics": [
+            -3,
+            12,
+            5,
+            0,
+            0,
+            0
+          ],
+          "mask": "fe_font/U+015F.pgm",
+          "initial_mask_sha256": "65321ae9ba2b7094174647218227bb68f4c13f62a6c0d8c5d875da203f7bd386"
+        }
+      ]
+    },
+    "Fonts/fe_font_w.cms": {
+      "source_raw_sha256": "53a4a4f749d6432cd976a2b934d12027c8d6b5cdc4259e290059ffd197ae2a78",
+      "source_cms_sha256": "9908619f347e4ae0f1764c456af288dcacc239394f44db071c3d84c28797e534",
+      "initial_output_cms_sha256": "1719793c887dd41897d0178c5924542d549580d51be147ec413cc5b1808b22a7",
+      "initial_output_raw_sha256": "e33ff4355152a8a0bdd4c30f6f2e442f2d8abc052cf03cd130bff2d2f6233507",
+      "geometry": {
+        "texture_offset": 3616,
+        "width": 256,
+        "height": 256,
+        "page_size": 32768,
+        "source_pages": 1
+      },
+      "glyphs": [
+        {
+          "unicode": 286,
+          "native_code": 33197,
+          "source_donor": 71,
+          "source_native_record": null,
+          "roi": [
+            1,
+            2,
+            2,
+            32,
+            33
+          ],
+          "metrics": [
+            0,
+            30,
+            9,
+            0,
+            0,
+            0
+          ],
+          "mask": "fe_font_w/U+011E.pgm",
+          "initial_mask_sha256": "97ae7a9ac67f03c4a14e31e2f3df3eb5f6c8280f20911f9326d37ac5e0b06377"
+        },
+        {
+          "unicode": 304,
+          "native_code": 33198,
+          "source_donor": 73,
+          "source_native_record": null,
+          "roi": [
+            1,
+            38,
+            2,
+            32,
+            32
+          ],
+          "metrics": [
+            0,
+            29,
+            9,
+            0,
+            0,
+            0
+          ],
+          "mask": "fe_font_w/U+0130.pgm",
+          "initial_mask_sha256": "a98790615e2504cda9381a927ce9e7be4d83e0787ee7b02786ca09b222eac066"
+        },
+        {
+          "unicode": 350,
+          "native_code": 33199,
+          "source_donor": 83,
+          "source_native_record": null,
+          "roi": [
+            1,
+            74,
+            2,
+            32,
+            31
+          ],
+          "metrics": [
+            0,
+            25,
+            9,
+            0,
+            0,
+            0
+          ],
+          "mask": "fe_font_w/U+015E.pgm",
+          "initial_mask_sha256": "98d11cd801ce5ef41a0fc5cf69e407ed34dcc63d4ee9822e08e6b316260ccaab"
+        },
+        {
+          "unicode": 287,
+          "native_code": 33201,
+          "source_donor": 103,
+          "source_native_record": null,
+          "roi": [
+            1,
+            110,
+            2,
+            10,
+            24
+          ],
+          "metrics": [
+            0,
+            21,
+            5,
+            0,
+            0,
+            0
+          ],
+          "mask": "fe_font_w/U+011F.pgm",
+          "initial_mask_sha256": "31bd4177b884acc25b9850e5d7c3acfadb5181892c6bf8c0cd2067afbbbd416b"
+        },
+        {
+          "unicode": 305,
+          "native_code": 33202,
+          "source_donor": 105,
+          "source_native_record": null,
+          "roi": [
+            1,
+            124,
+            2,
+            5,
+            6
+          ],
+          "metrics": [
+            0,
+            12,
+            5,
+            0,
+            0,
+            0
+          ],
+          "mask": "fe_font_w/U+0131.pgm",
+          "initial_mask_sha256": "24b668ec747a13154a1b868f63c97fc59f795c70d80afe22b60dcae619983286"
+        },
+        {
+          "unicode": 351,
+          "native_code": 33203,
+          "source_donor": 115,
+          "source_native_record": null,
+          "roi": [
+            1,
+            133,
+            2,
+            6,
+            18
+          ],
+          "metrics": [
+            -3,
+            12,
+            4,
+            0,
+            0,
+            0
+          ],
+          "mask": "fe_font_w/U+015F.pgm",
+          "initial_mask_sha256": "d024e4ecf6944100b2bf94f40bcf31d2ff8455e307894cf52c2b689966f06ffd"
+        }
+      ]
+    },
+    "Fonts/ruby.cms": {
+      "source_raw_sha256": "7be0058ae419135762d4d9bf22e15eebdd2e95cf95871db78046d907cc486b19",
+      "source_cms_sha256": "26a8afb2e1c1fb06e258fcd223ea97792e4360da3c4b6011ccaa4c439e39fe44",
+      "initial_output_cms_sha256": "7e78542ec9a26324d19bfeb3e81c1d6d80ed6d182408e601de3ba781462b0721",
+      "initial_output_raw_sha256": "9f14c4696289869195cd024b325124a232187b1648596daeaa62519fd2c66e85",
+      "geometry": {
+        "texture_offset": 2592,
+        "width": 256,
+        "height": 128,
+        "page_size": 16384,
+        "source_pages": 1
+      },
+      "glyphs": [
+        {
+          "unicode": 286,
+          "native_code": 33197,
+          "source_donor": 71,
+          "source_native_record": null,
+          "roi": [
+            1,
+            2,
+            2,
+            9,
+            14
+          ],
+          "metrics": [
+            0,
+            14,
+            11,
+            0,
+            0,
+            0
+          ],
+          "mask": "ruby/U+011E.pgm",
+          "initial_mask_sha256": "5901b431fc15999fd8159f891fc263e8f77c61b377ba552fee62c60e52403467"
+        },
+        {
+          "unicode": 304,
+          "native_code": 33198,
+          "source_donor": 73,
+          "source_native_record": null,
+          "roi": [
+            1,
+            15,
+            2,
+            3,
+            14
+          ],
+          "metrics": [
+            0,
+            14,
+            4,
+            0,
+            0,
+            0
+          ],
+          "mask": "ruby/U+0130.pgm",
+          "initial_mask_sha256": "43036bbd09864b4472bb96e5616eecbf274de54f2f3063be36c84e2336a13656"
+        },
+        {
+          "unicode": 350,
+          "native_code": 33199,
+          "source_donor": 83,
+          "source_native_record": null,
+          "roi": [
+            1,
+            22,
+            2,
+            8,
+            12
+          ],
+          "metrics": [
+            1,
+            11,
+            10,
+            0,
+            0,
+            0
+          ],
+          "mask": "ruby/U+015E.pgm",
+          "initial_mask_sha256": "113f74c5da1ac1e8b32578bf59e9c763658f819592a69047b3c17d554f08ac09"
+        },
+        {
+          "unicode": 287,
+          "native_code": 33201,
+          "source_donor": 103,
+          "source_native_record": null,
+          "roi": [
+            1,
+            34,
+            2,
+            7,
+            12
+          ],
+          "metrics": [
+            0,
+            10,
+            7,
+            0,
+            0,
+            0
+          ],
+          "mask": "ruby/U+011F.pgm",
+          "initial_mask_sha256": "c34a737373cd4d79997c3789d924ecf13cc2a18902c1a24f4491d4367e797296"
+        },
+        {
+          "unicode": 305,
+          "native_code": 33202,
+          "source_donor": 105,
+          "source_native_record": null,
+          "roi": [
+            1,
+            45,
+            2,
+            1,
+            7
+          ],
+          "metrics": [
+            1,
+            7,
+            3,
+            0,
+            0,
+            0
+          ],
+          "mask": "ruby/U+0131.pgm",
+          "initial_mask_sha256": "6edb9414fa3853eab26ecea8c96ef96bc0aa62683ae84399130022d610a60f90"
+        },
+        {
+          "unicode": 351,
+          "native_code": 33203,
+          "source_donor": 115,
+          "source_native_record": null,
+          "roi": [
+            1,
+            50,
+            2,
+            6,
+            10
+          ],
+          "metrics": [
+            0,
+            7,
+            7,
+            0,
+            0,
+            0
+          ],
+          "mask": "ruby/U+015F.pgm",
+          "initial_mask_sha256": "837d0ccd6f006d190ca9d6ec719da442a0fc213c2a06fdc439b61e971bd801b6"
+        }
+      ]
+    },
+    "Fonts/debug.cms": {
+      "source_raw_sha256": "5cf0fc32f12b564c2fe0f1a8ecdec1190a6f39e36a9b81ad8b38243273139498",
+      "source_cms_sha256": "ddf43fee69d317faad5ed010b32a8e48388f433c5efebb457475b4c534532e34",
+      "initial_output_cms_sha256": "19e5a155fdd08140ad782e65129f35f376f02253d96e73e642ba2bf433d2540c",
+      "initial_output_raw_sha256": "b51346cf5c905dee13bef018ac58eb6826d908b601c269ac229468cfbe1af560",
+      "geometry": {
+        "texture_offset": 64832,
+        "width": 256,
+        "height": 256,
+        "page_size": 32768,
+        "source_pages": 14
+      },
+      "glyphs": [
+        {
+          "unicode": 286,
+          "native_code": 33197,
+          "source_donor": 71,
+          "source_native_record": [
+            33197,
+            7,
+            251,
+            53,
+            4,
+            4,
+            6,
+            8,
+            16,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            14,
+            2,
+            2,
+            8,
+            16
+          ],
+          "metrics": [
+            0,
+            16,
+            8,
+            0,
+            0,
+            0
+          ],
+          "mask": "debug/U+011E.pgm",
+          "initial_mask_sha256": "7eadf903c868b444889127f6cad88459da6fc88c302aebe4465dc7f0208e7110"
+        },
+        {
+          "unicode": 304,
+          "native_code": 33198,
+          "source_donor": 73,
+          "source_native_record": [
+            33198,
+            7,
+            251,
+            58,
+            4,
+            4,
+            6,
+            8,
+            16,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            14,
+            14,
+            2,
+            3,
+            16
+          ],
+          "metrics": [
+            2,
+            16,
+            8,
+            0,
+            0,
+            0
+          ],
+          "mask": "debug/U+0130.pgm",
+          "initial_mask_sha256": "63c42494e3da9adc601fe6fe92cf4173cf69d07e00e4861371d19bdb82ee96e2"
+        },
+        {
+          "unicode": 350,
+          "native_code": 33199,
+          "source_donor": 83,
+          "source_native_record": [
+            33199,
+            7,
+            251,
+            92,
+            4,
+            4,
+            6,
+            8,
+            16,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            14,
+            21,
+            2,
+            8,
+            15
+          ],
+          "metrics": [
+            0,
+            13,
+            8,
+            0,
+            0,
+            0
+          ],
+          "mask": "debug/U+015E.pgm",
+          "initial_mask_sha256": "eaee5823c008f270a074fe6b6d8f0d390d8253ae14e6c4c513cc881471a0546f"
+        },
+        {
+          "unicode": 287,
+          "native_code": 33201,
+          "source_donor": 103,
+          "source_native_record": [
+            33201,
+            7,
+            251,
+            102,
+            4,
+            4,
+            6,
+            8,
+            16,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            14,
+            33,
+            2,
+            8,
+            14
+          ],
+          "metrics": [
+            0,
+            12,
+            8,
+            0,
+            0,
+            0
+          ],
+          "mask": "debug/U+011F.pgm",
+          "initial_mask_sha256": "3f1191e834b6746b3d9ca62f1d6d5b09d3efe40ae145fd458c255418d51c746e"
+        },
+        {
+          "unicode": 305,
+          "native_code": 33202,
+          "source_donor": 105,
+          "source_native_record": [
+            33202,
+            7,
+            251,
+            107,
+            4,
+            4,
+            6,
+            8,
+            16,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            14,
+            45,
+            2,
+            2,
+            9
+          ],
+          "metrics": [
+            3,
+            9,
+            8,
+            0,
+            0,
+            0
+          ],
+          "mask": "debug/U+0131.pgm",
+          "initial_mask_sha256": "57840fe79339450fe5a1425ea17309dda7572536ac347fcf19bad1eed5d5e551"
+        },
+        {
+          "unicode": 351,
+          "native_code": 33203,
+          "source_donor": 115,
+          "source_native_record": [
+            33203,
+            7,
+            251,
+            160,
+            4,
+            4,
+            6,
+            8,
+            16,
+            0,
+            0,
+            0
+          ],
+          "roi": [
+            14,
+            51,
+            2,
+            6,
+            10
+          ],
+          "metrics": [
+            1,
+            9,
+            8,
+            0,
+            0,
+            0
+          ],
+          "mask": "debug/U+015F.pgm",
+          "initial_mask_sha256": "9f5d9fb33e0972728d948059cf9e4f2ff6588849b95b7d17e62a25c75dcd6ea5"
+        }
+      ]
+    }
+  }
+}

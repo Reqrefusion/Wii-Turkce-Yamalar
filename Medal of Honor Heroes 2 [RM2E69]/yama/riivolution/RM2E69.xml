@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RM2E" />
+  <options>
+    <section name="Medal of Honor Heroes 2 Türkçe Yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <!-- LOCL cevirisi + GFN Turkce glifler -->
+    <file disc="/fonts/auxgraph.gfn" external="RM2E69/files/fonts/auxgraph.gfn" />
+    <file disc="/fonts/backend/auxgraph.gfn" external="RM2E69/files/fonts/backend/auxgraph.gfn" />
+    <file disc="/fonts/backend/futurastd_11.gfn" external="RM2E69/files/fonts/backend/futurastd_11.gfn" />
+    <file disc="/fonts/backend/futurastd_13.gfn" external="RM2E69/files/fonts/backend/futurastd_13.gfn" />
+    <file disc="/fonts/backend/futurastdol_11.gfn" external="RM2E69/files/fonts/backend/futurastdol_11.gfn" />
+    <file disc="/fonts/backend/futurastdol_13.gfn" external="RM2E69/files/fonts/backend/futurastdol_13.gfn" />
+    <file disc="/fonts/backend/mainhud.gfn" external="RM2E69/files/fonts/backend/mainhud.gfn" />
+    <file disc="/fonts/backend/online_body.gfn" external="RM2E69/files/fonts/backend/online_body.gfn" />
+    <file disc="/fonts/backend/online_bodydark.gfn" external="RM2E69/files/fonts/backend/online_bodydark.gfn" />
+    <file disc="/fonts/backend/online_headerheavy.gfn" external="RM2E69/files/fonts/backend/online_headerheavy.gfn" />
+    <file disc="/fonts/backend/sbw_sm.gfn" external="RM2E69/files/fonts/backend/sbw_sm.gfn" />
+    <file disc="/fonts/backend/secretservice_13.gfn" external="RM2E69/files/fonts/backend/secretservice_13.gfn" />
+    <file disc="/fonts/backend/secretservice_16.gfn" external="RM2E69/files/fonts/backend/secretservice_16.gfn" />
+    <file disc="/fonts/backend/secretservice_20.gfn" external="RM2E69/files/fonts/backend/secretservice_20.gfn" />
+    <file disc="/fonts/backend/secretservice_26.gfn" external="RM2E69/files/fonts/backend/secretservice_26.gfn" />
+    <file disc="/fonts/backend/secretserviceol_13.gfn" external="RM2E69/files/fonts/backend/secretserviceol_13.gfn" />
+    <file disc="/fonts/backend/secretserviceol_16.gfn" external="RM2E69/files/fonts/backend/secretserviceol_16.gfn" />
+    <file disc="/fonts/backend/stencilstd_12.gfn" external="RM2E69/files/fonts/backend/stencilstd_12.gfn" />
+    <file disc="/fonts/backend/stencilstd_16.gfn" external="RM2E69/files/fonts/backend/stencilstd_16.gfn" />
+    <file disc="/fonts/backend/stencilstd_22.gfn" external="RM2E69/files/fonts/backend/stencilstd_22.gfn" />
+    <file disc="/fonts/futurastd_11.gfn" external="RM2E69/files/fonts/futurastd_11.gfn" />
+    <file disc="/fonts/futurastd_13.gfn" external="RM2E69/files/fonts/futurastd_13.gfn" />
+    <file disc="/fonts/futurastdol_11.gfn" external="RM2E69/files/fonts/futurastdol_11.gfn" />
+    <file disc="/fonts/futurastdol_13.gfn" external="RM2E69/files/fonts/futurastdol_13.gfn" />
+    <file disc="/fonts/mainhud.gfn" external="RM2E69/files/fonts/mainhud.gfn" />
+    <file disc="/fonts/online_body.gfn" external="RM2E69/files/fonts/online_body.gfn" />
+    <file disc="/fonts/online_bodydark.gfn" external="RM2E69/files/fonts/online_bodydark.gfn" />
+    <file disc="/fonts/online_headerheavy.gfn" external="RM2E69/files/fonts/online_headerheavy.gfn" />
+    <file disc="/fonts/sbw_sm.gfn" external="RM2E69/files/fonts/sbw_sm.gfn" />
+    <file disc="/fonts/secretservice_13.gfn" external="RM2E69/files/fonts/secretservice_13.gfn" />
+    <file disc="/fonts/secretservice_16.gfn" external="RM2E69/files/fonts/secretservice_16.gfn" />
+    <file disc="/fonts/secretservice_20.gfn" external="RM2E69/files/fonts/secretservice_20.gfn" />
+    <file disc="/fonts/secretservice_26.gfn" external="RM2E69/files/fonts/secretservice_26.gfn" />
+    <file disc="/fonts/secretserviceol_13.gfn" external="RM2E69/files/fonts/secretserviceol_13.gfn" />
+    <file disc="/fonts/secretserviceol_16.gfn" external="RM2E69/files/fonts/secretserviceol_16.gfn" />
+    <file disc="/fonts/stencilstd_12.gfn" external="RM2E69/files/fonts/stencilstd_12.gfn" />
+    <file disc="/fonts/stencilstd_16.gfn" external="RM2E69/files/fonts/stencilstd_16.gfn" />
+    <file disc="/fonts/stencilstd_22.gfn" external="RM2E69/files/fonts/stencilstd_22.gfn" />
+    <file disc="/locale/eng_us.loc" external="RM2E69/files/locale/eng_us.loc" />
+    <file disc="/locale/trc/eng_us.loc" external="RM2E69/files/locale/trc/eng_us.loc" />
+    <file disc="/netcore/fonts/online_headerheavy.gfn" external="RM2E69/files/netcore/fonts/online_headerheavy.gfn" />
+    <file disc="/netcore/fonts/sbw_bdy.gfn" external="RM2E69/files/netcore/fonts/sbw_bdy.gfn" />
+    <file disc="/netcore/fonts/sbw_hd.gfn" external="RM2E69/files/netcore/fonts/sbw_hd.gfn" />
+    <file disc="/netcore/fonts/sbw_lg.gfn" external="RM2E69/files/netcore/fonts/sbw_lg.gfn" />
+    <file disc="/netcore/fonts/sbw_sm.gfn" external="RM2E69/files/netcore/fonts/sbw_sm.gfn" />
+    <file disc="/netcore/fonts/sbw_tl.gfn" external="RM2E69/files/netcore/fonts/sbw_tl.gfn" />
+    <file disc="/netcore/locale/eng_us.loc" external="RM2E69/files/netcore/locale/eng_us.loc" />
+    <file disc="/data/homebutton2/homebtn_eng.arc" external="RM2E69/files/data/homebutton2/homebtn_eng.arc" />
+  </patch>
+</wiidisc>

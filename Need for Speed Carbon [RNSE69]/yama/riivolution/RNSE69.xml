@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RNSE" developer="69" />
+  <options>
+    <section name="Need for Speed Carbon">
+      <option name="Türkçe yama" id="tr" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/NFS/ZDIR.BIN" external="RNSE69/files/NFS/ZDIR.BIN" />
+    <file disc="/NFS/ZZDATA2.BIN" external="RNSE69/files/NFS/ZZDATA2.BIN.entry_0076d553_597d4" offset="0x2cbea000" length="0x2260" resize="false" />
+    <file disc="/NFS/ZZDATA2.BIN" external="RNSE69/files/NFS/ZZDATA2.BIN.entry_474798c2_59777" offset="0x2cbbb800" length="0x844c" resize="false" />
+    <file disc="/NFS/ZZDATA2.BIN" external="RNSE69/files/NFS/ZZDATA2.BIN.entry_4c815791_e1d1" offset="0x70e8800" length="0x6846c" resize="false" />
+    <file disc="/NFS/ZZDATA2.BIN" external="RNSE69/files/NFS/ZZDATA2.BIN.cache_0" offset="0x7151000" length="0x394" resize="false" />
+    <file disc="/NFS/ZZDATA2.BIN" external="RNSE69/files/NFS/ZZDATA2.BIN.cache_2c35f0" offset="0x74145f0" length="0x25d10" resize="false" />
+    <file disc="/NFS/ZZDATA2.BIN" external="RNSE69/files/NFS/ZZDATA2.BIN.entry_a2f278d3_59788" offset="0x2cbc4000" length="0x25cf8" resize="false" />
+    <file disc="/NFS/ZZDATA2.BIN" external="RNSE69/files/NFS/ZZDATA2.BIN.append" offset="0x31ddf000" length="0x6c000" resize="true" />
+  </patch>
+</wiidisc>

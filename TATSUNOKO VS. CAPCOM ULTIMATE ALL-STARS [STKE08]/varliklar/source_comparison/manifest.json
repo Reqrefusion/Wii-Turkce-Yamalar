@@ -1,0 +1,73 @@
+{
+  "title": "STKE08",
+  "fst_sha256": "14ab885bade942071ad63661b692d6c15647733b0073ee1adf09b3d90d69e8d5",
+  "source_native_game_locale": "en; no aligned secondary lexical SEQ bank found, region USA",
+  "scope": "All FST FPK members inventoried; audio and video untouched, raster locale name not treated as language identity. HOME SDK auxiliary separate.",
+  "stats": {
+    "fst_files": 826,
+    "fpk_files": 654,
+    "non_fpk_extensions": {
+      ".bnr": 1,
+      ".tsb": 57,
+      ".whd": 57,
+      ".srt": 2,
+      ".ssd": 49,
+      ".thp": 6
+    },
+    "member_extensions": {
+      ".mot": 352,
+      ".brplt": 275,
+      ".brres": 2242,
+      ".seq": 614,
+      ".dah": 526,
+      ".breff": 195,
+      ".breft": 195,
+      ".brsca": 176,
+      ".brtex": 1011,
+      ".txt": 1,
+      ".csv": 2,
+      ".arc": 92,
+      ".tpl": 1,
+      ".h": 1,
+      ".bin": 2,
+      ".em": 2
+    },
+    "seq_physical_members": 614,
+    "seq_empty_members": 7,
+    "seq_opcode_rows": 425,
+    "seq_classification": {
+      "canonical_metin": 204,
+      "canonical_kontrol": 212,
+      "source_only_gameplay_proof": 9
+    },
+    "home_fields": 68,
+    "graphic_physical": 340,
+    "jp_named_resources": 24
+  },
+  "files": {
+    "seq_source.csv": {
+      "size": 104026,
+      "sha256": "05e233937f8d671fea84028ec35290cc5b745e212a32b606af5bc28cb857816a"
+    },
+    "seq_inventory.csv": {
+      "size": 122602,
+      "sha256": "64e729213e8ecb86fe5238ee50fe8f461a5252b02403d4e527ca4d4f0c68083a"
+    },
+    "fpk_inventory.csv": {
+      "size": 69696,
+      "sha256": "3c9d9e51c14b70e9f11ed51e9df3c149fbbc4ab09c47d2f34c2bd4dfa3a8cbb7"
+    },
+    "home_source_only.csv": {
+      "size": 18252,
+      "sha256": "702126a2da84534b43554b190ffeef0ad841f49487c8a2caf24de26a93a45f0d"
+    },
+    "graphic_source_proof.csv": {
+      "size": 52075,
+      "sha256": "df7a3c28da89822f1d4b2c3380cf188f014756f1048158ad5678b06ba2afaf8f"
+    },
+    "jp_resource_inventory.csv": {
+      "size": 4582,
+      "sha256": "0dff07b47fb04e314424d4a53fc7124492d287bdc5f30ab93d579b86db4d32e7"
+    }
+  }
+}

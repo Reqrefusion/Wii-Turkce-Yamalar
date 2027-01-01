@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wiidisc version="1" root="/riivolution">
+  <id game="RZZP" />
+  <options>
+    <section name="MadWorld Türkçe yama">
+      <option name="Türkçe yama" id="tr_yama" default="1">
+        <choice name="Açık"><patch id="tr_patch" /></choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/case1/idpac_c103_us.dat" external="RZZP8P/files/case1/idpac_c103_us.dat" />
+    <file disc="/case1/idpac_c104_us.dat" external="RZZP8P/files/case1/idpac_c104_us.dat" />
+    <file disc="/case1/idpac_c105_us.dat" external="RZZP8P/files/case1/idpac_c105_us.dat" />
+    <file disc="/case2/idpac_c201_us.dat" external="RZZP8P/files/case2/idpac_c201_us.dat" />
+    <file disc="/case2/idpac_c202_us.dat" external="RZZP8P/files/case2/idpac_c202_us.dat" />
+    <file disc="/case3/idpac_c301_us.dat" external="RZZP8P/files/case3/idpac_c301_us.dat" />
+    <file disc="/case3/idpac_c302_us.dat" external="RZZP8P/files/case3/idpac_c302_us.dat" />
+    <file disc="/case4/idpac_c401_us.dat" external="RZZP8P/files/case4/idpac_c401_us.dat" />
+    <file disc="/case4/idpac_c402_us.dat" external="RZZP8P/files/case4/idpac_c402_us.dat" />
+    <file disc="/case4/idpac_c404_us.dat" external="RZZP8P/files/case4/idpac_c404_us.dat" />
+    <file disc="/case4/idpac_c405_us.dat" external="RZZP8P/files/case4/idpac_c405_us.dat" />
+    <file disc="/case4/idpac_c406_us.dat" external="RZZP8P/files/case4/idpac_c406_us.dat" />
+    <file disc="/case5/idpac_c501_us.dat" external="RZZP8P/files/case5/idpac_c501_us.dat" />
+    <file disc="/caseE/idpac_ce00_us.dat" external="RZZP8P/files/caseE/idpac_ce00_us.dat" />
+    <file disc="/caseE/idpac_ce01_us.dat" external="RZZP8P/files/caseE/idpac_ce01_us.dat" />
+    <file disc="/hbm/HomeButton2/home.csv" external="RZZP8P/files/hbm/HomeButton2/home.csv" />
+    <file disc="/hbm/HomeButton2/home_nosave.csv" external="RZZP8P/files/hbm/HomeButton2/home_nosave.csv" />
+    <file disc="/hbm/HomeButton2/homeBtn_ENG.arc" external="RZZP8P/files/hbm/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/strap/strap_16_9.tpl" external="RZZP8P/files/strap/strap_16_9.tpl" />
+    <file disc="/strap/strap_16_9_eu.tpl" external="RZZP8P/files/strap/strap_16_9_eu.tpl" />
+    <file disc="/strap/strap_16_9_us.tpl" external="RZZP8P/files/strap/strap_16_9_us.tpl" />
+    <file disc="/strap/strap_4_3.tpl" external="RZZP8P/files/strap/strap_4_3.tpl" />
+    <file disc="/strap/strap_4_3_eu.tpl" external="RZZP8P/files/strap/strap_4_3_eu.tpl" />
+    <file disc="/strap/strap_4_3_us.tpl" external="RZZP8P/files/strap/strap_4_3_us.tpl" />
+    <file disc="/subscr/Messnl_us.msd" external="RZZP8P/files/subscr/Messnl_us.msd" />
+    <file disc="/subscr/MessSubscr002_us.msd" external="RZZP8P/files/subscr/MessSubscr002_us.msd" />
+    <file disc="/subscr/MessSubscr003_us.msd" external="RZZP8P/files/subscr/MessSubscr003_us.msd" />
+    <file disc="/subscr/MessSubscr100_us.msd" external="RZZP8P/files/subscr/MessSubscr100_us.msd" />
+    <file disc="/subscr/MessSubscr200_us.msd" external="RZZP8P/files/subscr/MessSubscr200_us.msd" />
+    <file disc="/subscr/nl_us.mtd" external="RZZP8P/files/subscr/nl_us.mtd" />
+    <file disc="/subscr/subscr000_us.idd" external="RZZP8P/files/subscr/subscr000_us.idd" />
+    <file disc="/subscr/subscr002_us.mtd" external="RZZP8P/files/subscr/subscr002_us.mtd" />
+    <file disc="/subscr/subscr003_us.mtd" external="RZZP8P/files/subscr/subscr003_us.mtd" />
+    <file disc="/subscr/subscr0fe_us.idd" external="RZZP8P/files/subscr/subscr0fe_us.idd" />
+    <file disc="/subscr/subscr100_us.mtd" external="RZZP8P/files/subscr/subscr100_us.mtd" />
+    <file disc="/subscr/subscr200_us.mtd" external="RZZP8P/files/subscr/subscr200_us.mtd" />
+  </patch>
+</wiidisc>

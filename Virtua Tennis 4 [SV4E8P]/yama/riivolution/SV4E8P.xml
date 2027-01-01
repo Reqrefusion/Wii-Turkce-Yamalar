@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SV4E" developer="8P" />
+  <options>
+    <section name="Virtua Tennis 4">
+      <option name="Türkçe metin yaması" id="tr" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/resource.bin" external="SV4E8P/files/resource.bin.tail" offset="0x3e658000" length="0x4ac3a0" resize="true" />
+    <file disc="/sys/mpls_movie/player.dol" external="SV4E8P/files/sys/mpls_movie/player.dol" />
+    <file disc="/sys/mpls_movie/font/en/wbf1_mp.brfnt" external="SV4E8P/files/sys/mpls_movie/font/en/wbf1_mp.brfnt" />
+    <file disc="/sys/mpls_movie/font/en/wbf2_mp.brfnt" external="SV4E8P/files/sys/mpls_movie/font/en/wbf2_mp.brfnt" />
+    <file disc="/sys/mpls_movie/font/us/wbf1_mp.brfnt" external="SV4E8P/files/sys/mpls_movie/font/us/wbf1_mp.brfnt" />
+    <file disc="/sys/mpls_movie/font/us/wbf2_mp.brfnt" external="SV4E8P/files/sys/mpls_movie/font/us/wbf2_mp.brfnt" />
+  </patch>
+</wiidisc>

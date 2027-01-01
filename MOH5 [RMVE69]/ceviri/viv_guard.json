@@ -1,0 +1,144 @@
+{
+  "fonts": {
+    "comicFnt.gfn": {
+      "source_sha256": "ad300f6b215fb830515eb95293edee6c7a2f77d76ef6a06109c9261467fbd845"
+    },
+    "dbfnt.gfn": {
+      "source_sha256": "17371fe51b96c1514268399b27dfced509f11d159b7ca350629d89c04a4dae87"
+    },
+    "objFont.gfn": {
+      "source_sha256": "1c573934e14e9771a95209f1886d90e7a2c00efa00f0ffc75337dd3997a35479"
+    },
+    "subFnt.gfn": {
+      "source_sha256": "1c573934e14e9771a95209f1886d90e7a2c00efa00f0ffc75337dd3997a35479"
+    },
+    "tpro10.gfn": {
+      "source_sha256": "7e9d741cfea99daa97d2c1bd9d5803fb0e7557d0d3b15ac157bc75952e398663"
+    },
+    "tpro10b.gfn": {
+      "source_sha256": "4728dd740ac0199d7a60609393bdd4b055a786ba5a45abbf2ba48010e1fe2dd0"
+    },
+    "tpro12.gfn": {
+      "source_sha256": "2a588b52e4d938a469abd8debb38c381ea92cff1b1e10b4b388f1c090c891e05"
+    },
+    "tpro12b.gfn": {
+      "source_sha256": "ae95c5731353ce58abc3662665938719eb43b405c2c902168baf4ba2f53c0ced"
+    }
+  },
+  "viv": {
+    "1/1_1/strings.viv": {
+      "source_sha256": "b7ae94620a2d8706abee49259270d5a71d1397b7caafd7cd0310b1d0dcf54d7c",
+      "payload_sha256": "ec3a64421a9ddf28b14635b36d69003402d6ad403c08ab2215e8e4ca5cfa92c2",
+      "source_payload_size": 19568,
+      "translated_payload_size": 19334
+    },
+    "1/1_10/strings.viv": {
+      "source_sha256": "5ba6e401a4d5d9e67fe02792ce29efbcc605e4779ccf08c93c9a03098929eb2e",
+      "payload_sha256": "cfd40e2d546094d64a063384da8fce29eb43dd063119450e56545d3c3b969ee4",
+      "source_payload_size": 24140,
+      "translated_payload_size": 23868
+    },
+    "1/1_11/strings.viv": {
+      "source_sha256": "633cfb82c964c155dbbef9c5af53aafd248dcef2f89262a151980b6a2c1874ed",
+      "payload_sha256": "efd18957e280bd96eaf7f3087bffaec2a6bfe9c7485d85c354757c49a40c9c0b",
+      "source_payload_size": 26542,
+      "translated_payload_size": 26512
+    },
+    "1/1_12/strings.viv": {
+      "source_sha256": "cfe6545f0bab89a141d5714b86459269096120fd25c2ff98910810cfb0f3063e",
+      "payload_sha256": "2c8167e43bb767e6c5f96510cdde7e43ee7be8d53b18742cd061d437024651aa",
+      "source_payload_size": 1386,
+      "translated_payload_size": 1408
+    },
+    "1/1_2/strings.viv": {
+      "source_sha256": "6c40f1a5746d7ec0c07745a36e37c3436ca58b48f13604da1bbb44e7a4ff20c4",
+      "payload_sha256": "4bc960620a03eec6e05b97875ff236099da7aeb6c2d05068266ca707c83e3eec",
+      "source_payload_size": 22926,
+      "translated_payload_size": 22488
+    },
+    "1/1_4/strings.viv": {
+      "source_sha256": "334a4f869fdb2d358e729219fde16e58fb806026bbe7be6dec873d89835fbe04",
+      "payload_sha256": "267e3546c611b9c82b93e3b20013a218abb19eba3cb089c69c53fbe7626ca8db",
+      "source_payload_size": 22558,
+      "translated_payload_size": 22510
+    },
+    "1/1_5/strings.viv": {
+      "source_sha256": "c67b02aaa2a74792a9e163843d263fe11bcf27fc29a6ebe864f284f6a05f288c",
+      "payload_sha256": "fd3bc37a6dc2477b6a4cfaba2319a6eae665021ba7753477e4163d9ec0dcff3e",
+      "source_payload_size": 15134,
+      "translated_payload_size": 14934
+    },
+    "1/1_6/strings.viv": {
+      "source_sha256": "d036d56c0bd587f1ea0cb3221487b64ade4030ffc60989a4262718a16fe04264",
+      "payload_sha256": "45f56a3c88fa9dfc76dac7bea2308afd56206c89b9715c51021ecc5011a2c850",
+      "source_payload_size": 26804,
+      "translated_payload_size": 26214
+    },
+    "1/1_7/strings.viv": {
+      "source_sha256": "8cf5ecd0ddda8e9b86fb85f47b425bd492eefec1f826a73edff7d992bed6c805",
+      "payload_sha256": "00ec9f22896c268aa0aeeb9dc61db11b85a401bd3a81d3e9407c8b383bbbc971",
+      "source_payload_size": 15152,
+      "translated_payload_size": 15070
+    },
+    "1/1_8/strings.viv": {
+      "source_sha256": "fd625e3ec6d8de9dab3503d57fa49e82dc89972d8cfbc4fb8408dc33c79ddfac",
+      "payload_sha256": "d064cfcc87a325dd6527ac49b3bbae9838feaee29078981196fcca6dc24a314e",
+      "source_payload_size": 9124,
+      "translated_payload_size": 9020
+    },
+    "1/1_9/strings.viv": {
+      "source_sha256": "a27ce10f3b78020a72ed91f9ef5d500f7477059f976eb3723c34e5c8d5adf26c",
+      "payload_sha256": "13d98e4a237d912958eef19c9a21acd38c3a02b178befccadf1bacf41c6f3bf2",
+      "source_payload_size": 18754,
+      "translated_payload_size": 18466
+    },
+    "1/1_99/strings.viv": {
+      "source_sha256": "9f32d2b21f1abc587b6269d66924be056bee8088bb4826f170516ffa1c894754",
+      "payload_sha256": "d389da8836ce63271cbe14ab75c50b809f9b5498cb46095fd128b231cb8736f1",
+      "source_payload_size": 94476,
+      "translated_payload_size": 94790
+    },
+    "2/2_1/strings.viv": {
+      "source_sha256": "f43f584650cc576b086f365a545279e88335193fe74b0098183c6ca6fccbe3d6",
+      "payload_sha256": "773e8339e0e172613d5a0f00f14111ad062250d4b6bb38192dde9f48a89568b1",
+      "source_payload_size": 328,
+      "translated_payload_size": 328
+    },
+    "2/2_2/strings.viv": {
+      "source_sha256": "f43f584650cc576b086f365a545279e88335193fe74b0098183c6ca6fccbe3d6",
+      "payload_sha256": "773e8339e0e172613d5a0f00f14111ad062250d4b6bb38192dde9f48a89568b1",
+      "source_payload_size": 328,
+      "translated_payload_size": 328
+    },
+    "2/2_3/strings.viv": {
+      "source_sha256": "f43f584650cc576b086f365a545279e88335193fe74b0098183c6ca6fccbe3d6",
+      "payload_sha256": "773e8339e0e172613d5a0f00f14111ad062250d4b6bb38192dde9f48a89568b1",
+      "source_payload_size": 328,
+      "translated_payload_size": 328
+    },
+    "2/2_4/strings.viv": {
+      "source_sha256": "f43f584650cc576b086f365a545279e88335193fe74b0098183c6ca6fccbe3d6",
+      "payload_sha256": "773e8339e0e172613d5a0f00f14111ad062250d4b6bb38192dde9f48a89568b1",
+      "source_payload_size": 328,
+      "translated_payload_size": 328
+    },
+    "2/2_5/strings.viv": {
+      "source_sha256": "f43f584650cc576b086f365a545279e88335193fe74b0098183c6ca6fccbe3d6",
+      "payload_sha256": "773e8339e0e172613d5a0f00f14111ad062250d4b6bb38192dde9f48a89568b1",
+      "source_payload_size": 328,
+      "translated_payload_size": 328
+    },
+    "2/2_6/strings.viv": {
+      "source_sha256": "f43f584650cc576b086f365a545279e88335193fe74b0098183c6ca6fccbe3d6",
+      "payload_sha256": "773e8339e0e172613d5a0f00f14111ad062250d4b6bb38192dde9f48a89568b1",
+      "source_payload_size": 328,
+      "translated_payload_size": 328
+    },
+    "3/3_1/strings.viv": {
+      "source_sha256": "4f636c0e412e3d6fa782c3191ce67a8053e0b51740660164a02031344ce1b4a1",
+      "payload_sha256": "bdcf35d388c26206b9c7af7ead237e2f296deead13c6b27dd1cc6cc545535ca8",
+      "source_payload_size": 4118,
+      "translated_payload_size": 4068
+    }
+  }
+}

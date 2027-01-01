@@ -1,0 +1,1 @@
+5 gerçek düzenlenebilir DefineFont3 native M/L/Q konturu JSON, source/slot/advance/kerning SHA planı. SVG yalnız kontur görünümü, düzenleme kaynağı JSON. SJZP41_FONT_MODE=generated önceki üretim; font_work.py --capture doğrulanmış vektörleri yeniden alır.
