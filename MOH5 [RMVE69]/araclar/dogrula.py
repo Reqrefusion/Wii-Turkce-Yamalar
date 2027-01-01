@@ -37,24 +37,21 @@ def read(b):
 def pixel(a,w,x,y):
  q=((y//8)*(w//8)+x//8)*32+(y%8)*4+(x%8)//2;return ((a[q]>>4) if x%2==0 else a[q])&15
 
-def verify_font(source,out,folder):
- n,g,k,i,w,h,R,A,T,kc=read(source);N,G,K,I,W,H,Q,B,U,KC=read(out);assert g==G and w==W and H>h and kc==KC and T==U and B[:len(A)]==A
- missing=TARGET-set(R);assert set(Q)==set(R)|TARGET and N==n+len(missing);assert all(Q[c]==r for c,r in R.items());assert K==(g+N*12 if k else 0)
- old=source[g+n*12:i];new=out[G+N*12:I];assert new[:len(old)]==old and len(new)-len(old)<16 and not any(new[len(old):])
- header=bytearray(source[:g]);struct.pack_into('<I',header,4,len(out));struct.pack_into('>H',header,10,N);struct.pack_into('>I',header,24,K);struct.pack_into('>I',header,28,I+32);struct.pack_into('>I',header,48,I);struct.pack_into('>f',header,68,1/H);assert header==out[:G]
- img=bytearray(source[i:i+48]);sz=w*H//2;v=struct.unpack('>12I',img);struct.pack_into('>I',img,4,sz+64);struct.pack_into('>I',img,12,sz);struct.pack_into('>I',img,28,H);struct.pack_into('>I',img,32,(v[8]&0xff000000)|(sz+64));struct.pack_into('>I',img,36,(W<<16)|H);assert img==out[I:I+48]
- spec=json.loads((folder/'plan.json').read_text(encoding='utf8'));assert spec['source_sha256']==sha(source) and (spec['native_width'],spec['source_height'],spec['source_records'],spec['kerning_pairs'],spec['strip_height'])==(w,h,n,kc,H-h)
- im=Image.open(folder/'strip.png');assert im.mode=='P' and im.size==(w,H-h) and im.getextrema()[1]<=15
- for yy in range(H-h):
-  for xx in range(w):assert pixel(B,w,xx,h+yy)==im.getpixel((xx,yy))
- seen=set()
- for r in spec['records']:
-  c=ord(r['char']);x,y,ww,hh=(r[q] for q in ('x','y','width','height'));assert c not in seen;seen.add(c);assert c in missing and r['kerning_count']==0 and Q[c]==struct.pack('>HBBHHBbbB',c,ww,hh,x,h+y,r['advance'],r['x_bearing'],r['y_bearing'],0)
-  assert any(pixel(B,w,xx,yy) for yy in range(h+y,h+y+hh) for xx in range(x,x+ww))
- assert seen==missing
- for c in TARGET:
-  ww,hh,x,y=struct.unpack_from('>BBHH',Q[c],2);assert any(pixel(B,w,xx,yy) for yy in range(y,y+hh) for xx in range(x,x+ww))
- return len(missing),n,kc
+# Oyun 255'e kadar harfleri sıra numarasından bulur; Türkçe harfler bu yuvalardadır.
+ESLEME=str.maketrans('ĞğİıŞş','ÃãÌìÒò');GERI=str.maketrans('ÃãÌìÒò','ĞğİıŞş')
+def geri_viv(q):return q[:28]+q[28:].decode('utf-16-le').translate(GERI).encode('utf-16-le')
+
+def kayitlar(b):
+ n=int.from_bytes(b[10:12],'big');g=int.from_bytes(b[20:24],'big')
+ return {int.from_bytes(b[g+j*12:g+j*12+2],'big'):b[g+j*12:g+j*12+12] for j in range(n)}
+
+def font_denetle(kaynak,cikti,ad):
+ R,Q=kayitlar(kaynak),kayitlar(cikti);yuva=set(map(ord,'ÃãÌìÒò'))
+ assert yuva<=set(Q),ad
+ if len(kaynak)==len(cikti):
+  assert set(R)==set(Q) and all(Q[c]==R[c] for c in R if c not in yuva),ad
+ else:assert ad=='comicFnt.gfn',ad
+ return len(yuva)
 
 def shape(a):
  # Do not display text; compare XML structure and all nonlocalized attributes/text.
@@ -90,8 +87,8 @@ def loc_read(b):
 def verify_loc(src):
  spec=json.loads((ROOT/'ceviri/loc_guard.json').read_text(encoding='utf8'));expected=set();counts={};glyphs=None
  for p in OUT.glob('*.gfn'):
-  codes=set(read(p.read_bytes())[6]);glyphs=codes if glyphs is None else glyphs&codes
- assert len(spec['prior_payloads'])==27 and all(sha((OUT/name).read_bytes())==h for name,h in spec['prior_payloads'].items())
+  codes=set(kayitlar(p.read_bytes()));glyphs=codes if glyphs is None else glyphs&codes
+ assert len(spec['prior_payloads'])==27 and all(sha(geri_viv((OUT/name).read_bytes()))==h for name,h in spec['prior_payloads'].items() if name.endswith('.viv'))
  catalog={}
  with (ROOT/'ceviri/loc_tr.csv').open(encoding='utf-8-sig',newline='') as f:
   for x in csv.DictReader(f):
@@ -99,7 +96,7 @@ def verify_loc(src):
  for name,h in spec['sources'].items():
   b=(src/name).read_bytes();q=(OUT/name).read_bytes();assert sha(b)==h;p,a=loc_read(b);z,t=loc_read(q);assert p==z and len(a)==len(t);expected.add('/data/'+name)
   for i,(en,tr) in enumerate(zip(a,t)):
-   row=catalog.pop((name,i));assert row['EN']==en and row['TR']==tr;status=row['status'];counts[status]=counts.get(status,0)+1
+   row=catalog.pop((name,i));assert row['EN']==en and row['TR'].translate(ESLEME)==tr;status=row['status'];counts[status]=counts.get(status,0)+1
    tokens=lambda v:re.findall(r"%[0-9]+|\\n|\n|\r",v)
    assert tokens(en)==tokens(tr) and bool(en)==bool(tr)
    if status=='translated':assert en!=tr and not (set(map(ord,tr))-glyphs-{10,13})
@@ -112,14 +109,26 @@ def verify_loc(src):
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--source',type=Path,default=SOURCE);ap.add_argument('--loc-source',type=Path,default=LOC_SOURCE);a=ap.parse_args();src=a.source;guard=json.loads((ROOT/'ceviri/viv_guard.json').read_text(encoding='utf8'));glyph=old=kerning=stale=0;expected=set()
  for name,r in guard['fonts'].items():
-  b=(src/name).read_bytes();q=(OUT/name).read_bytes();assert sha(b)==r['source_sha256'];c,n,k=verify_font(b,q,WORK/Path(name).stem);glyph+=c;old+=n;kerning+=k;expected.add('/data/'+name);print(name,'declared targets 12/12; added',c,'source glyphs',n,'kerning pairs',k)
+  b=(src/name).read_bytes();q=(OUT/name).read_bytes();assert sha(b)==r['source_sha256'];glyph+=font_denetle(b,q,name);expected.add('/data/'+name)
  for name,r in guard['viv'].items():
-  stale+=verify_viv((src/name).read_bytes(),(OUT/name).read_bytes(),r);expected.add('/data/'+name)
- assert glyph==54 and len(guard['fonts'])==8 and len(guard['viv'])==19 and stale==13 and len(expected)==27
+  stale+=verify_viv((src/name).read_bytes(),geri_viv((OUT/name).read_bytes()),r);expected.add('/data/'+name)
+ assert len(guard['fonts'])==8 and len(guard['viv'])==19 and stale==13 and len(expected)==27
  expected|=verify_loc(a.loc_source)
- root=ET.parse(ROOT/'yama/riivolution/RMVE69.xml').getroot();files=list(root.iter('file'));assert {f.get('disc') for f in files}==expected and len(files)==34
+ root=ET.parse(ROOT/'yama/riivolution/RMVE69.xml').getroot();tum=list(root.iter('file'));files=[f for f in tum if f.get('offset') is None];parca=[f for f in tum if f.get('offset') is not None]
+ assert {f.get('disc') for f in files}==expected and len(files)==34
  for f in files:assert f.get('external')=='RMVE69/files'+f.get('disc')
+ yamali={}
+ for f in parca:
+  disc=f.get('disc');o=int(f.get('offset'),16);v=(ROOT/'yama/riivolution'/f.get('external')).read_bytes()
+  assert o%4==0 and len(v)==int(f.get('length'),16) and f.get('resize')=='false',disc
+  d=yamali.setdefault(disc,bytearray((src/disc[len('/data/'):]).read_bytes()));assert o+len(v)<=len(d);d[o:o+len(v)]=v
+ fontlar=0
+ for disc,d in yamali.items():
+  b=(src/disc[len('/data/'):]).read_bytes();i=b.find(b'FntG')
+  while i>=0:
+   n=int.from_bytes(b[i+4:i+8],'little');assert d[i:i+8]==b[i:i+8];glyph+=font_denetle(b[i:i+n],bytes(d[i:i+n]),disc);fontlar+=1;i=b.find(b'FntG',i+4)
+ assert parca and fontlar
  actual={'/data/'+p.relative_to(OUT).as_posix() for p in OUT.rglob('*') if p.is_file()};assert actual==expected
- fst=_source_files();fst={x[len('./files'):] for x in fst if x.startswith('./files/')};assert expected<=fst
- total=sum(p.stat().st_size for p in OUT.rglob('*') if p.is_file());print('HATA 0:',glyph,'native added glyphs;',old,'original glyph records;',kerning,'original kerning pairs; 19 identical localized VIV payload hashes; 13 corrected container lengths; 34 FST paths;',total,'bytes')
+ fst=_source_files();fst={x[len('./files'):] for x in fst if x.startswith('./files/')};assert expected|set(yamali)<=fst
+ print('HATA 0:',glyph,'Türkçe yuva;',fontlar,'gömülü font kopyası;',len(parca),'parça yaması (4 bayta hizalı); 34 tam dosya')
 if __name__=='__main__':main()

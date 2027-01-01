@@ -395,3 +395,14 @@ python -X utf8 araclar/statik_tara.py
 ## Gömülü fontlar: `main.dol` (02.01.2027)
 
 Bir Türkçe harf yalnız açılış ekranında boş çıkıyorsa ve oyun fontuna eklenmişse, ekran `main.dol` içindeki ikinci font kopyasını kullanıyor olabilir. Denemek için yamadaki glif kaydını değiştirin; ekran değişmiyorsa `main.dol` içinde font verisini arayın. Örnek çözüm: `Crash 2008 [RC8E7D]/araclar/dol_font.py` (Riivolution `<memory>` yaması, `main.dol` dağıtılmaz).
+
+## gfn_yerinde.py — EA `FntG` fontlarına yerinde Türkçe harf (02.01.2027)
+
+Bazı EA oyunları (MoH Vanguard) büyütülen atlası ve yeni kayıtları göstermiyor. Bu modül dosya boyunu ve kayıt sırasını koruyarak kullanılmayan aksanlı yuvalara `Ğ ğ İ ı Ş ş` çizer.
+
+- `kodla(metin)`: metindeki Türkçe harfleri yuva harflerine çevirir (oyuna yazılan her metne uygulanır).
+- `font_yamala(font, dolu, new_glyph)`: tek bir 12 bayt kayıtlı fontu yamalar; `dolu` metinlerde geçen, üzerine yazılmaması gereken harflerdir.
+- `xml_ekle(...)`: arşivlerin (`.viv`, `.str`) içindeki gömülü fontlar için parça dosyaları yazar ve XML'e ekler.
+
+**Dikkat:** Riivolution `offset` değerinin son iki bitini yok sayar (Dolphin de böyle davranır). Parça yamaları her zaman 4 baytın katından başlamalıdır; aksi halde veri kayar ve oyun yüklemede takılabilir.
+
