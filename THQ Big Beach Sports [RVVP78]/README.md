@@ -31,3 +31,10 @@ varliklar/source_comparison/ 9 FST locale (de/en/en-us/es/es-us/fr/fr-us/it/nl),
 - Amerikan futbolunda topun el değiştirmesi, pas arası ve pasla touchdown hedefi; krikette 4/6 koşu puanı, kalenin vurulup elenme anlamı; petankta hedef topa temas ve puanlama; futbolun bir sonraki golüyle kazanma koşulu ve doğal Türkçe yönergeler netleştirildi. Özgün İngilizce kontrol kartı (ID 153: A) ile öğretici (ID 2245: B) pas arası düğmesi konusunda farklı; cihaz kanıtı olmadan bu özgün ayrım korunmuştur.
 - Üretici içindeki işlevsiz `assert ... or True` kaldırıldı. Özgün 671 glif kaydından 355'i hedeflerdeki kapsayıcı sağ koordinat formülünü kullanmıyor; bu nedenle yalnız 84 yeni Türkçe glifin birebir kod/alias eşlemesi, x/y sınırı, genişlik, gerçek dolu pikseller ve çakışmayan hücreleri iki ayrı doğrulayıcı denetler. Özgün glif geometrisi değişmedi. `araclar/test_font_geometry.py` geçerli fontu ve bellek içi genişlik, çakışma, boş hücre bozukluklarını ayrı ayrı sınar; üç bozukluk her iki doğrulayıcı tarafından reddedilir.
 - Güncel yama: 9 dilde 18 FST dosyası, 8.733.069 B; stringTable.asset 25.948 B, fontimages.asset 944.393 B. Dokuz font dosyası, XML, kaynak arşivi ve düzenlenebilir PNG girdileri önceki sürümle byte düzeyinde aynı. `araclar/dogrula.py` **HATA 0**, 4.626 gerçek metin kaydı, 510 havuz ofseti, 84 Türkçe glif. `araclar/source_comparison.py` **HATA 0**, 4.626 eşlenen ve 0 eşlenmeyen. `araclar/font_work.py` byte-exact **HATA 0**. Cihaz/Dolphin testi yapılmadı.
+
+## 02.01.2027 Dolphin düzeltmesi
+
+- Oyun ASCII dışı harfleri kendi karma tablosundan arıyor; eklenen kayıtlar bulunamadığı için Türkçe harfler boş çıkıyordu. Artık metne, Türkçe glifin çizildiği ASCII kaydının kodu yazılıyor (font dosyası değişmedi).
+- Açılıştaki telif ekranı yamalanamayan ayrı bir font kullandığından o tek metin ASCII (noktasız/işaretsiz) yazılır.
+- Dolphin'de kayıt uyarısı Türkçe harflerle doğru göründü. Bileklik kayışı ekranı hâlâ İngilizce.
+

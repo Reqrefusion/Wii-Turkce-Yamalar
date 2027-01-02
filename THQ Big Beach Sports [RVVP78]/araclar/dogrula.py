@@ -79,7 +79,7 @@ def main():
         assert re.match(r"^\s*",r["EN"]).group()==re.match(r"^\s*",r["TR"]).group()
         assert re.search(r"\s*$",r["EN"]).group()==re.search(r"\s*$",r["TR"]).group()
     fst=(SRC/"sys/fst.bin").read_bytes(); assert digest(fst)==FST_SHA; paths=fst_paths(fst)
-    xml=ET.parse(OUT/"RVVP78.xml"); nodes=xml.findall(".//file"); assert len(nodes)==18
+    xml=ET.parse(OUT/"RVVP78.xml"); nodes=[n for n in xml.findall(".//file") if not n.attrib["disc"].startswith("/hbm/")]; assert len(nodes)==18  # HOME menusu home_aktar.py ile ayrica eklenir
     expected={"/locale/"+loc+"/"+name for loc in LOCS for name in ("stringtable/stringTable.asset","fontimages/fontimages.asset")}
     assert {n.attrib["disc"] for n in nodes}==expected and expected<=paths.keys()
     total=0; base_font=(SRC/"files/locale/en/fontimages/fontimages.asset").read_bytes(); font_proven=False
@@ -88,7 +88,7 @@ def main():
         native=(SRC/f"files/locale/{loc}/stringtable/stringTable.asset").read_bytes()
         orig,ne,nt=table(native); assert [x[0] for x in orig]==[x[0] for x in base] and nt==tail
         d=OUT/f"RVVP78/files/locale/{loc}"; b=(d/"stringtable/stringTable.asset").read_bytes(); f=(d/"fontimages/fontimages.asset").read_bytes(); total+=len(b)+len(f)
-        entries,e,t=table(b); assert [(i,s) for i,o,s,q in entries]==[(r["ID"],r["TR"]) for r in rows] and t==tail
+        entries,e,t=table(b); assert [(i,s) for i,o,s,q in entries]==[(r["ID"],r["TR"].translate(str.maketrans("ÇçÖöÜüĞğİıŞş","CcOoUuGgIiSs") if "Lua.org" in r["TR"] else {c:i+32 for c,i in TURKISH.items()})) for r in rows] and t==tail
         assert b[:20]==source[:20] and b[24:36]==source[24:36] and b[40:56]==source[40:56]
         old_new={}; new_old={}
         for i,o,s,q in entries:
@@ -104,7 +104,7 @@ def main():
             font_proven=True;reference_font=f
         else:assert f==reference_font
         assert all(n.attrib["external"]=="RVVP78/files"+n.attrib["disc"] for n in nodes)
-    actual={str(p.relative_to(OUT)).replace("\\","/") for p in (OUT/"RVVP78").rglob("*") if p.is_file()}
+    actual={str(p.relative_to(OUT)).replace("\\","/") for p in (OUT/"RVVP78").rglob("*") if p.is_file() and "hbm" not in p.parts}
     assert actual=={n.attrib["external"] for n in nodes}
     print(f"HATA 0 | 514 rows x 9 locales = 4626 | 510 pool offsets | 84 Turkish glyph mappings | 18 native FST files | {total} bytes")
 if __name__=="__main__":main()

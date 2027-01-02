@@ -10,6 +10,7 @@
   </options>
   <patch id="tr_patch">
     <!-- XGSL stringTable cevirisi + Images fontlarina Turkce glifler -->
+    <file disc="/hbm/HomeButton2/homeBtn_ENG.arc" external="RVVP78/files/hbm/HomeButton2/homeBtn_ENG.arc" />
     <file disc="/locale/de/fontimages/fontimages.asset" external="RVVP78/files/locale/de/fontimages/fontimages.asset" />
     <file disc="/locale/de/stringtable/stringTable.asset" external="RVVP78/files/locale/de/stringtable/stringTable.asset" />
     <file disc="/locale/en/fontimages/fontimages.asset" external="RVVP78/files/locale/en/fontimages/fontimages.asset" />
@@ -28,6 +29,5 @@
     <file disc="/locale/it/stringtable/stringTable.asset" external="RVVP78/files/locale/it/stringtable/stringTable.asset" />
     <file disc="/locale/nl/fontimages/fontimages.asset" external="RVVP78/files/locale/nl/fontimages/fontimages.asset" />
     <file disc="/locale/nl/stringtable/stringTable.asset" external="RVVP78/files/locale/nl/stringtable/stringTable.asset" />
-    <file disc="/hbm/HomeButton2/homeBtn_ENG.arc" external="RVVP78/files/hbm/HomeButton2/homeBtn_ENG.arc" />
   </patch>
 </wiidisc>

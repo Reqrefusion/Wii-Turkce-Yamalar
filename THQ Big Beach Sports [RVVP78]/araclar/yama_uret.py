@@ -23,6 +23,16 @@ YAMA = OYUN / "yama"
 LOCALELER = ["de", "en", "en-us", "es", "es-us", "fr", "fr-us", "it", "nl"]
 TH = 1500
 
+# Oyun ASCII disi harfleri karma tablosundan arar; eklenen kayitlar orada bulunamiyor.
+# Bu yuzden metne, glifin cizildigi ASCII kaydinin kodu yazilir.
+TURKCE = "ÇçÖöÜüĞğİıŞş"
+ALIAS = str.maketrans(TURKCE, "#$&*<>@[\\]^_")
+# Acilistaki telif ekrani yamalanamayan ayri bir font kullanir; o metin ASCII yazilir.
+ASCII = str.maketrans(TURKCE, "CcOoUuGgIiSs")
+
+def yaz(tr):
+    return tr.translate(ASCII if "Lua.org" in tr else ALIAS)
+
 # ---------------- stringTable.asset ----------------
 def stringtable_oku():
     b = (K / "stringtable/stringTable.asset").read_bytes()
@@ -57,10 +67,10 @@ def stringtable_yaz():
     for i, oldoff, sid, en in ents:
         if oldoff not in yeni_ofset:
             yeni_ofset[oldoff] = 0x1014 + len(pool)
-            s = tr_by_id[sid]
+            s = yaz(tr_by_id[sid])
             pool += s.encode("utf-8") + b"\0"
     extra_off = 0x1014 + len(pool)
-    pool += tr_extra.encode("utf-8") + b"\0"
+    pool += tr_extra.translate(ALIAS).encode("utf-8") + b"\0"
     E_yeni = 0x1014 + len(pool)
     hdr = bytearray(b[:0x38])
     struct.pack_into(">I", hdr, 0x14, E_yeni)
@@ -78,10 +88,10 @@ def stringtable_yaz():
         off, sid2 = struct.unpack_from(">II", nb, 0x38 + 8 * i)
         assert sid2 == sid
         p = 0x30 + off; q = nb.index(0, p)
-        assert nb[p:q].decode("utf-8") == tr_by_id[sid], (sid, nb[p:q])
+        assert nb[p:q].decode("utf-8") == yaz(tr_by_id[sid]), (sid, nb[p:q])
     eo = struct.unpack_from(">I", nb, 0x1040)[0]
     p = 0x30 + eo; q = nb.index(0, p)
-    assert nb[p:q].decode("utf-8") == tr_extra
+    assert nb[p:q].decode("utf-8") == tr_extra.translate(ALIAS)
     return nb, tr_by_id, tr_extra
 
 # ---------------- fontimages.asset ----------------
