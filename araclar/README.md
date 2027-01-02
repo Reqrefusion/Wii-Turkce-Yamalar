@@ -406,3 +406,13 @@ Bazı EA oyunları (MoH Vanguard) büyütülen atlası ve yeni kayıtları göst
 
 **Dikkat:** Riivolution `offset` değerinin son iki bitini yok sayar (Dolphin de böyle davranır). Parça yamaları her zaman 4 baytın katından başlamalıdır; aksi halde veri kayar ve oyun yüklemede takılabilir.
 
+## kayis_ciz.py — beyaz zeminli güvenlik ekranları (02.01.2027)
+
+Görseli aynen bırakır, yalnız İngilizce yazı kutularını beyaza boyayıp Türkçesini yazar. Doku konumu, boyutu ve kutular betiğin `OYUNLAR` tablosundadır; yeni oyun için bir satır eklenir.
+
+```powershell
+python -X utf8 araclar/kayis_ciz.py --id RM4P41 --onizle <klasör>
+```
+
+Şu an: RM4P41 (TPL), RLGP64 (CTX). Dolphin'de doğrulandı.
+
