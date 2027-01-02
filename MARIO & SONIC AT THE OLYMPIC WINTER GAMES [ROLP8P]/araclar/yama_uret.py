@@ -62,6 +62,9 @@ def main():
             stagefile(path,old,new,'header_native',labels=labels,pixels=pixels)
         for path,old,new,labels,pixels in competition_native.patches():
             stagefile(path,old,new,'competition_native',labels=labels,pixels=pixels)
+        import kayis
+        for path,old,new in kayis.patches():
+            stagefile(path,old,new,'strap')
         assert all(sha(p.read_bytes())==v for p,v in inputs.items()),'CSV changed while producing'
         mf=target.parent/'manifest.json';dst=target/ID/'files';dst.mkdir(parents=True,exist_ok=True)
         if mf.exists():

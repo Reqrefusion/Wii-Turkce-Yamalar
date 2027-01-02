@@ -1279,6 +1279,20 @@
       "size": 560000,
       "labels": 2,
       "pixels": 2441
+    },
+    {
+      "path": "csd/textures/pretitle.tls",
+      "kind": "strap",
+      "source": "558625086e6f3a183d57e33eb685744daaa61458128b694689d82547f975847c",
+      "output": "7354efc65723c57d0f6185e425f67d36c2e0450c7215017cf1f7f9c034c0e2c5",
+      "size": 1027456
+    },
+    {
+      "path": "csd/textures/pretitleus.tls",
+      "kind": "strap",
+      "source": "417499399658e720b4a7b865e9a3bf64c077c9fdbb586d2a87ac638d9f49c066",
+      "output": "f6ae4316c63f4034fe2d88837fd2965d191e3b682d8ff82aa268a0e2dc0f2df0",
+      "size": 1027456
     }
   ]
 }

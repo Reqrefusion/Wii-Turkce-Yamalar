@@ -197,6 +197,9 @@ def main():
         labels,pixels=competitioncheck.verify(path,old,new,rr);assert files[path]['kind']=='competition_native' and files[path]['labels']==labels and files[path]['pixels']==pixels
         ls+=labels;px+=pixels;seen.add(path)
     assert ls==104
+    import kayis
+    for path,old,new in kayis.patches():
+        assert files[path]['kind']=='strap' and patched(path,old)==new;seen.add(path)
     print('TLS native labels',ls,'native pixels changed',px)
     assert seen==set(files) and counter==counts and (rt,ch,ng,len(rows))==(manifest['runtime'],manifest['changed'],manifest['glyphs'],manifest['unique'])
     print('HOME 8 prompts + 14 bitmap labels; runtime',rt,'changed',ch,'unique',len(rows),'glyphs',ng,'files',len(files),'HATA 0')
