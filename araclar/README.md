@@ -436,3 +436,16 @@ $env:DOL_EXE="$env:TEMP\opencode\wii\dolphin-felk\Dolphin.exe"; $env:DOL_SPEED="
 ```
 
 `saniye:tuş` 8 kare basar (`A B One Two Plus Minus Home Up Down Left Right`); `saniye:@x,y` imleci (-1..1) orada tutar.
+
+## kayis_ciz.py: ekrana özel üreticiler
+
+`python -X utf8 -B araclar/kayis_ciz.py --id <ID6> [--onizle <klasör>]`
+
+Standart dosya/doku tablosuna sığmayan oyunların ayrı üreticisi vardır (`main` içindeki `uretici` sözlüğü):
+`main.dol` içindeki sıkıştırılmış dokular bellek yaması olur (Angry Birds, NFS Nitro/Carbon/ProStreet/Hot Pursuit, Cars);
+Cars 2 ve Lernerfolg için XML de bu araçla oluşturulur. Bir oyunun `yama_uret.py`'si XML'i yeniden yazarsa
+`kayis_ciz.py` ardından yeniden çalıştırılmalıdır.
+
+- Carbon geniş ekranda ayrı, HUFF sıkıştırılmış bir kopya gösterir (`0x59CEE4`).
+- Lernerfolg görselleri tek dosyalardan değil `precache/startup.pak(b)` içinden okur.
+- Bir doku beklenen yerde değişmiyorsa Dolphin doku dökümüyle ekrandaki kopyayı karşılaştırın.

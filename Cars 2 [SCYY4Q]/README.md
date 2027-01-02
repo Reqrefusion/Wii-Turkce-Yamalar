@@ -24,3 +24,9 @@ Oyunun kendi dil menüsünden Türkçe seçilebiliyorsa ek yama gerekmez. Cihaz/
 
 ### Resmi özgün dil arşivi
 Orijinal lang.zip içindeki 19 gerçek dil/varyant (resmi TR dahil), RVL 2766 native anahtar/52554 fiziksel kaynak; Win32Wii 7352 native anahtar/139688 fiziksel kaynak. İki StringIDs banka (10118 yardımcı kayıt) ayrı, dil olarak gösterilmez. 40 DICT üyesinin tüm özgün byte değerleri, native header/offset/UTF8 ve ZIP CRC/SHA doğrulandı. `python -B araclar/dil_karsilastirma.py --check` DIL HATA 0. Resmi Türkçe oyun kaynağı değişmedi; ek yama üretilmedi.
+
+## Açılış kayış ekranı yaması (02.01.2027)
+
+Wii'de Türkçe sistem dili olmadığı için oyunun açılıştaki bilek kayışı ekranı İngilizce geliyordu.
+`yama/riivolution/SCYY4Q.xml` yalnız bu ekranı Türkçeleştirir (Dolphin'de görüldü); oyunun metinleri için resmî Türkçe kullanılır.
+Yeniden üretmek: `python -X utf8 -B araclar/kayis_ciz.py --id SCYY4Q`.

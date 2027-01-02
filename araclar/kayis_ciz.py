@@ -1294,15 +1294,152 @@ def hotpursuit_uret(id6: str, onizle: Path | None = None) -> int:
     return _bellek_yaz(id6, dol, yamalar)
 
 
+def _lz11_ac(b: bytes) -> bytes:
+    assert b[0] == 0x11
+    n, o, p = int.from_bytes(b[1:4], 'little'), bytearray(), 4
+    while len(o) < n:
+        bayrak = b[p]
+        p += 1
+        for bit in range(7, -1, -1):
+            if len(o) >= n:
+                break
+            if not bayrak >> bit & 1:
+                o.append(b[p])
+                p += 1
+                continue
+            t = b[p] >> 4
+            if t == 0:
+                u = ((b[p] & 15) << 4 | b[p + 1] >> 4) + 0x11
+                p += 1
+            elif t == 1:
+                u = ((b[p] & 15) << 12 | b[p + 1] << 4 | b[p + 2] >> 4) + 0x111
+                p += 2
+            else:
+                u = t + 1
+            d = ((b[p] & 15) << 8 | b[p + 1]) + 1
+            p += 2
+            for _ in range(u):
+                o.append(o[-d])
+    return bytes(o)
+
+
+def _lz11_sik(veri: bytes) -> bytes:
+    n, son, o, i = len(veri), {}, bytearray(b'\x11' + len(veri).to_bytes(3, 'little')), 0
+    while i < n:
+        bp, bayrak = len(o), 0
+        o.append(0)
+        for bit in range(7, -1, -1):
+            if i >= n:
+                break
+            boy, uzak = 0, 0
+            for j in reversed(son.get(veri[i:i + 3], ())):
+                if i - j > 4096:
+                    break
+                u, sinir = 0, min(n - i, 4096)
+                while u < sinir and veri[j + u] == veri[i + u]:
+                    u += 1
+                if u > boy:
+                    boy, uzak = u, i - j
+                    if u == sinir:
+                        break
+            if boy < 3:
+                boy = 1
+                o.append(veri[i])
+            else:
+                bayrak |= 1 << bit
+                d = uzak - 1
+                if boy <= 16:
+                    o += bytes(((boy - 1) << 4 | d >> 8, d & 255))
+                elif boy <= 0x110:
+                    v = boy - 0x11
+                    o += bytes((v >> 4, (v & 15) << 4 | d >> 8, d & 255))
+                else:
+                    v = boy - 0x111
+                    o += bytes((0x10 | v >> 12, v >> 4 & 255, (v & 15) << 4 | d >> 8, d & 255))
+            for k in range(i, i + min(boy, 32)):
+                z = son.setdefault(veri[k:k + 3], [])
+                z.append(k)
+                del z[:-24]
+            i += boy
+        o[bp] = bayrak
+    return bytes(o)
+
+
+def resmi_tr_uret(id6: str, onizle: Path | None = None) -> int:
+    """Resmî Türkçeli oyunlar (yaması yok): yalnız açılış kayış ekranı. Wii'de Türkçe sistem dili
+    olmadığından bu ekran İngilizce açılıyor. XML yoksa oluşturulur."""
+    riivo = s.oyun_klasoru(id6) / 'yama/riivolution'
+    ciktilar, asil = {}, {}
+    with tempfile.TemporaryDirectory() as gecici:
+        if id6 == 'SCYY4Q':                       # TPL: iki 640x480 RGB565 görsel
+            disc = '/data_wii/WristStrap/WristStrapEnglish.tpl'
+            tam = s._ozgun(id6, disc, Path(gecici))
+            assert len(tam) == 1228928
+            for tur, ofs in (('A', 0x80), ('B', 0x96080)):
+                veri = tam[ofs:ofs + 614400]
+                im = g.ac(veri, 640, 480, 4, None).convert('RGBA')
+                maske = Image.new('L', im.size)
+                for kutu in _sablon(tur, True):
+                    ciz(im, 1.0, kutu)
+                    maske.paste(255, tuple(kutu[0]))
+                if onizle:
+                    im.save(Path(onizle) / f'{id6}_{tur}.png')
+                tam = tam[:ofs] + g.kodla(im, veri, 4, None, maske) + tam[ofs + 614400:]
+            ciktilar[disc] = tam
+        else:                                     # NIMG: LZ11 sıkıştırılmış düz RGBA 640x480
+            for tur in 'AB':
+                disc = f'/title_screen/images/strap/strap{tur}_en.img'
+                kaynak = s._ozgun(id6, disc, Path(gecici))
+                i = kaynak.index(b'CPXL')
+                assert kaynak[:4] == b'NIMG' and struct.unpack_from('<I', kaynak, i + 4)[0] == len(kaynak) - i - 8
+                ham = _lz11_ac(kaynak[i + 8:])
+                im = Image.frombytes('RGBA', (640, 480), ham)
+                for kutu in _sablon(tur, True):
+                    ciz(im, 1.0, kutu)
+                if onizle:
+                    im.save(Path(onizle) / f'{id6}_{tur}.png')
+                sik = _lz11_sik(im.tobytes())
+                assert _lz11_ac(sik) == im.tobytes() and len(sik) <= len(kaynak) - i - 8, (len(sik), len(kaynak) - i - 8)
+                ciktilar[disc] = kaynak[:i + 8] + sik.ljust(len(kaynak) - i - 8, b'\0')
+                asil[disc] = kaynak
+        yazilacak = []                            # (disk yolu, dış yol, ek öznitelik, veri)
+        if asil:                                  # oyun görselleri tek dosyadan değil precache paketinden okuyor
+            for paket in ('/precache/startup.pak', '/precache/startup.pakb'):
+                tam = s._ozgun(id6, paket, Path(gecici))
+                for disc, kaynak in asil.items():
+                    o = tam.index(kaynak)
+                    assert tam.find(kaynak, o + 1) < 0
+                    ad = f'{paket}.{Path(disc).stem}'
+                    o0 = o & ~3           # Dolphin hizasız başlangıcı aşağı yuvarlıyor
+                    veri = tam[o0:o] + ciktilar[disc]
+                    yazilacak.append((paket, ad, f' offset="0x{o0:x}" length="0x{len(veri):x}" resize="false"', veri))
+        else:
+            yazilacak = [(d, d, '', v) for d, v in ciktilar.items()]
+    for _, ad, _, veri in yazilacak:
+        hedef = riivo / id6 / 'files' / ad.lstrip('/')
+        hedef.parent.mkdir(parents=True, exist_ok=True)
+        hedef.write_bytes(veri)
+    ad = s.oyun_klasoru(id6).name.rsplit(' [', 1)[0]
+    satirlar = ''.join(f'    <file disc="{d}" external="{id6}/files{a}"{ek} />\r\n' for d, a, ek, _ in yazilacak)
+    (riivo / f'{id6}.xml').write_bytes(
+        ("<?xml version='1.0' encoding='utf-8'?>\r\n<wiidisc version=\"1\" root=\"/riivolution\">\r\n"
+         f'  <id game="{id6[:4]}" developer="{id6[4:]}" />\r\n  <options>\r\n    <section name="{ad}">\r\n'
+         '      <option name="Türkçe yama" id="tr" default="1">\r\n        <choice name="Açık">\r\n'
+         '          <patch id="tr_patch" />\r\n        </choice>\r\n      </option>\r\n    </section>\r\n'
+         f'  </options>\r\n  <patch id="tr_patch">\r\n{satirlar}  </patch>\r\n</wiidisc>\r\n').encode('utf-8'))
+    return len(ciktilar)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--id', action='append')
     ap.add_argument('--onizle', type=Path)
     a = ap.parse_args()
-    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99', 'SF8P01', 'R8PP01', 'STKE08', 'S7DP52', 'R7XE69', 'R6OP78', 'RNSE69', 'RNPE69', 'SNHE69']:
+    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99', 'SF8P01', 'R8PP01', 'STKE08', 'S7DP52', 'R7XE69', 'R6OP78', 'RNSE69', 'RNPE69', 'SNHE69', 'SCYY4Q', 'SD5PTV', 'SD6PTV', 'SD7PTV']:
         uretici = {'RSFP99': muramasa_uret, 'SF8P01': donkey_kong_uret, 'R8PP01': paper_mario_uret, 'STKE08': tatsunoko_uret, 'S7DP52': angry_birds_uret, 'R7XE69': nitro_uret, 'R6OP78': cars_uret,
                    'RNSE69': nfs_ci8_uret, 'RNPE69': nfs_ci8_uret,
-                   'SNHE69': hotpursuit_uret}.get(id6) or (dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret)
+                   'SNHE69': hotpursuit_uret,
+                   **dict.fromkeys(('SCYY4Q', 'SD5PTV', 'SD6PTV', 'SD7PTV'), resmi_tr_uret)}.get(id6) or (dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret)
         adet = uretici(id6, a.onizle)
         print(id6, adet, 'ekran/doku yazıldı')
 

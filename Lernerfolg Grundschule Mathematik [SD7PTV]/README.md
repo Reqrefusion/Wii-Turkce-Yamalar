@@ -15,3 +15,9 @@ Oyun içi dil menüsünde Türkçe bayrağı/seçeneği bulunduğundan ek çevir
 - Altı global kaynak dosyanın SHA256 değerleri SD5PTV, SD6PTV ve SD7PTV disklerinden ayrı ayrı çıkarılıp doğrulandı; dilleri her üç diskte de birebir aynı. Her oyun kendi kaynak SHA manifestine sahiptir. Her altı dilde Türkçe seçim anahtarı `FLAG_TU;Türkçe` ve FST'de Türkçe bayrak/telif yolu doğrulanmıştır.
 - Ek alıştırma yerelleştirmeleri: 122 native banka, 3036 fiziksel satır; `dil_alistirma_karsilastirma.csv` gerçek kaynak metinleri ve değişmez ses/scene referansı *yalnız metadata* olarak saklar. Benzersiz, eşleşen metadata anahtarı olan satırlar karşılaştırılır; boş, farklı, belirsiz veya biçimi bozuk metadata satırları ayrı işaretlenir ve ham satırları korunur. Kaynak ses, görseller ve oyun içeriği kopyalanmadı.
 - `python -B araclar/dil_karsilastirma.py --extract --export` seçilmiş native TXT/CSV dosyalarını geçici klasöre tekrar çıkarır ve tabloları üretir; `--check` mevcut kaynaklarla byte eşit rekonstrüksiyon ve SHA256 doğrular. DIL HATA 0. Resmi Türkçe için ek Riivolution yaması oluşturulmadı; telif/yasal içerik değiştirilmedi.
+
+## Açılış kayış ekranı yaması (02.01.2027)
+
+Wii'de Türkçe sistem dili olmadığı için oyunun açılıştaki bilek kayışı ekranı İngilizce geliyordu.
+`yama/riivolution/SD7PTV.xml` yalnız bu ekranı Türkçeleştirir (Dolphin'de görüldü); oyunun metinleri için resmî Türkçe kullanılır.
+Yeniden üretmek: `python -X utf8 -B araclar/kayis_ciz.py --id SD7PTV`.

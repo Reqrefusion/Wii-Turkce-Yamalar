@@ -60,3 +60,8 @@ Her oyunun yalnız ilk 75 saniyesi görüldü; menü ve hikâye içi taranmadı.
 - R8PP01, RWLP01 ve RDKE01'de görsel henüz bulunamadı: tarananlar arasında kayış dokusu çıkmadı.
 - **Diğer İngilizce, açık:** STKE08 kayıt uyarısı, RTZP08 "Press A Button", RSVP8P kumanda uyarısı, RZZP8P Nunchuk uyarısı, Wii Zapper ekranları (RZJP69, SAJP52, RVYP52), RMVE69 "LOADING".
 
+### Kayış ekranlarında son durum (02.01.2027, akşam)
+
+Yukarıdaki "açık" kayış listeleri eskidir. Kayış commit'i olmayan oyunlar tek tek açılıp kontrol edildi;
+Carbon, ProStreet, Hot Pursuit, Cars 2 ve üç Lernerfolg oyunu eklendi.
+Açık kalan tek kayış ekranı **RJ2E52**: ekranlar Bink video (`strap640_eng.bik`) içinde, elde Bink kodlayıcı yok.

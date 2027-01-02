@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<wiidisc version="1" root="/riivolution">
+  <id game="SD6P" developer="TV" />
+  <options>
+    <section name="Lernerfolg Grundschule Englisch">
+      <option name="Türkçe yama" id="tr" default="1">
+        <choice name="Açık">
+          <patch id="tr_patch" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="tr_patch">
+    <file disc="/precache/startup.pak" external="SD6PTV/files/precache/startup.pak.strapA_en" offset="0x477c64" length="0x19a92" resize="false" />
+    <file disc="/precache/startup.pak" external="SD6PTV/files/precache/startup.pak.strapB_en" offset="0x528050" length="0x1eb37" resize="false" />
+    <file disc="/precache/startup.pakb" external="SD6PTV/files/precache/startup.pakb.strapA_en" offset="0x477c68" length="0x19a8f" resize="false" />
+    <file disc="/precache/startup.pakb" external="SD6PTV/files/precache/startup.pakb.strapB_en" offset="0x528050" length="0x1eb38" resize="false" />
+  </patch>
+</wiidisc>
