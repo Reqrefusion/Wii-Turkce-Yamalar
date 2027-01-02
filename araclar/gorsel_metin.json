@@ -621,6 +621,15 @@
    },
    "d24ab36b1bfe6815fdf303c5aa7f09912b1861dd34ebbb47a2c4238d0d1fb2dc": {
     "tr": "KÖTÜ"
+   },
+   "b0495b63c33110a8c1b4a6903f19bc60e1179753aab3235adbdec6dbe11c3970": {
+    "tr": "Iska"
+   },
+   "922fe53753301deb737d887c9568771b70b9cac66aca0637e03b9648eb13916b": {
+    "tr": "Süre Doldu"
+   },
+   "ae50d6bfacd2793bce99af770cf636b3a62e10ae8928a49e6f74a62625954304": {
+    "tr": "Son"
    }
   },
   "dosyalar": {
@@ -628,13 +637,17 @@
     "kaynak": "073474e30774db07a27ba36e51329f5ffcf6419a506c9aea388c70dab84105f2",
     "cikti": "70c40f0cc5eddae30da8e06e523faedc1625b8c6cdd45dfa46ac7b3902858df7"
    },
+   "/boss/boss_score.en.cmparc": {
+    "kaynak": "a8dd057cf179d0898f5e1eebf46d496cf970df95e992084c14f7b278be6fd816",
+    "cikti": "6abe7af0581d62e465a00ece3a1ad6f39b5387ff92e7986f68d55865af442791"
+   },
    "/event/ending.en.cmparc": {
     "kaynak": "9dfd39b8f5ef113bd1add271ec7732ad1581cb8fa311f706aa15dac0244d2861",
     "cikti": "a92a0983a71f7a0b7ff1f60f84ebc3b1672d6a69f458feef788eedb8f219a123"
    },
    "/event/ending_ep.en.cmparc": {
     "kaynak": "73c2176abec3f233b562361089d4b42ac8871f7c7ce3eec7624dd497b1b2111e",
-    "cikti": "e542dd453cb8ea3a0ba43ca5ac380d9990057ad7e85c61c2be800f5c962035c5"
+    "cikti": "2727f0ac6bf18a792c2ff2fb3de33cd4a8b45e7a1365df7e8cd708fdb940610b"
    },
    "/event/ending_sp.en.cmparc": {
     "kaynak": "916eeae17f314cb8f8efe1c45944508acfe2aff82906a4b1b25ff05ec1501366",
@@ -726,7 +739,7 @@
    },
    "/game/level_disp.en.cmparc": {
     "kaynak": "c7a75b808d260b86861206fe9d13765a1ce8baedebe380dd3a71b07f337ea7a5",
-    "cikti": "aadd19328d211c0df633cbd77bc426b93ef6b2077b64cfab200dcabcacb67c7a"
+    "cikti": "8904bbeac451c29acb0c61c92683b4aa5394d8d545ad4948a0b253fd890a2625"
    },
    "/game/magnet.en.brres": {
     "kaynak": "3523aa208dd667b3964423a7186eb77f6909f70442961c2a4106638a3f4059c5",
@@ -834,11 +847,11 @@
    },
    "/game/score_l.en.cmparc": {
     "kaynak": "d0c3dc50b8d7832d3b66bc18f88648093b97022e19eb35bb9c6d42ac07ed1e01",
-    "cikti": "b214fe03c028b39423a53000683f3b8c0f52a90d1965cded0195c81a6c9841cd"
+    "cikti": "d2d08946ff7469000f3756b8604529bef818c4c72497e4487649d59d99c222f8"
    },
    "/game/score_r.en.cmparc": {
     "kaynak": "a470d53945439811f7c770614aa5968ee08b5af5ffa61ef9cda3a63eb117aec2",
-    "cikti": "84c9bd37a5286b6ad55bce67dc777c5329359b4566fa8bdffe37226403183e32"
+    "cikti": "e206353f704681b97c73185006d19a5715076504407345d61901271f17589024"
    },
    "/game/squash.en.cmparc": {
     "kaynak": "4958f0bff7adad22478fa01ac7dc66d6ead1b072413f1feb7cae5cef6259c48f",
