@@ -1,15 +1,15 @@
 ﻿file,offset,EN,TR,max_bytes
 main.dol,0x1a2a13,WII:Please insert the %s Game Disc.,WII:%s oyun diskini tak.,35
-main.dol,0x1a2a4c,WII:The Game Disc could not be read. Please read the Wii Operations Manual for more information.,WII:Oyun diski okunamadı. Ayrıntılar için Wii kullanım kılavuzuna bak.,96
+main.dol,0x1a2a4c,WII:The Game Disc could not be read. Please read the Wii Operations Manual for more information.,WII:Oyun diski okunamadi. Ayrintilar için Wii kullanim kilavuzuna bak.,96
 main.dol,0x1a2aad,"WII:An error has occurred.
 
-Press the Eject Button, remove the Game Disc, and turn the power OFF. Please read the Wii Operations Manual for more information.","WII:Bir hata oluştu.
+Press the Eject Button, remove the Game Disc, and turn the power OFF. Please read the Wii Operations Manual for more information.","WII:Bir hata olustu.
 
-EJECT düğmesine bas, oyun diskini çıkar ve konsolu kapat. Ayrıntılar için Wii kullanım kılavuzuna bak.",157
+EJECT dügmesine bas, oyun diskini çikar ve konsolu kapat. Ayrintilar için Wii kullanim kilavuzuna bak.",157
 main.dol,0x1a2c23,(A Button),(A Tuşu),10
 main.dol,0x1a2c2e,Enter,Giriş,5
 main.dol,0x1a2dbe,Loading...,Yükleniyor,10
-main.dol,0x1a3913,WII:Licensed by Nintendo,WII:Nintendo lisanslı,24
+main.dol,0x1a3913,WII:Licensed by Nintendo,WII:Lisans: Nintendo,24
 main.dol,0x1a3c1c,You earned %d token(s).,%d jeton kazandın.,23
 main.dol,0x1a3c34,Loading...,Yükleniyor,10
 main.dol,0x1a3c47,(A Button),(A Tuşu),10
@@ -118,9 +118,9 @@ main.dol,0x1a5b37,L Button,L Tuşu,8
 main.dol,0x1a5b40,R Button,R Tuşu,8
 main.dol,0x1a5b49,Press the new button for ,Yeni tuşa bas: ,25
 main.dol,0x1a5b7a,Change,Değiş,6
-main.dol,0x1a5b81,WII:Connect the Nunchuk to the Wii Remote.,WII:Nunchuk'u Wii kumandasına bağla.,42
+main.dol,0x1a5b81,WII:Connect the Nunchuk to the Wii Remote.,WII:Nunchuk'u Wii kumandasina bagla.,42
 main.dol,0x1a5bac,Select Another Controller Configuration,Başka bir kumanda düzeni seç,39
-main.dol,0x1a5bd4,WII:Connect a Nintendo GameCube Controller to Nintendo GameCube Controller Socket %d.,WII:Nintendo GameCube kumandasını %d numaralı GameCube kumanda yuvasına bağla.,85
+main.dol,0x1a5bd4,WII:Connect a Nintendo GameCube Controller to Nintendo GameCube Controller Socket %d.,WII:Nintendo GameCube kumandasini %d numarali GameCube kumanda yuvasina bagla.,85
 main.dol,0x1a5c2a,Single Player Game,Tek Kişilik Oyun,18
 main.dol,0x1a5c3d,Host Network Game,Ağ Oyunu Kur,17
 main.dol,0x1a5c4f,Join Network Game,Ağ Oyununa Katıl,17
@@ -133,7 +133,7 @@ main.dol,0x1a638c,Error trying to save!,Kayıt hatası!,21
 main.dol,0x1a63a2,WII:Continue without saving,WII:Kaydetmeden devam et,27
 main.dol,0x1a63be,WII:Return to the Wii Menu Screen,WII:Wii Menüsüne Dön,33
 main.dol,0x1a6407,WII:Continue without loading,WII:Yüklemeden devam et,28
-main.dol,0x1a6424,WII:Delete file,WII:Dosyayı Sil,15
+main.dol,0x1a6424,WII:Delete file,WII:Dosyayi Sil,15
 main.dol,0x1a69e7,Nunchuk Control Stick,Nunchuk Yön Çubuğu,21
 main.dol,0x1a6a04,Nunchuk Only,Tek Nunchuk,12
 main.dol,0x1a6a11,Tilt Wii Remote (RH),Wii Kum. Eğ (Sağ),20
@@ -141,7 +141,7 @@ main.dol,0x1a6a26,Tilt Wii Remote (LH),Wii Kum. Eğ (Sol),20
 main.dol,0x1a6a3b,Wii Remote (RH),Wii Kum. (Sağ),15
 main.dol,0x1a6a4b,Wii Remote (LH),Wii Kum. (Sol),15
 main.dol,0x1a6a5b,GameCube Controller,GameCube Kumandası,19
-main.dol,0x1a6a8a,WII:Communications with the Wii Remote have been interrupted.,WII:Wii kumandasıyla bağlantı kesildi.,61
+main.dol,0x1a6a8a,WII:Communications with the Wii Remote have been interrupted.,WII:Wii kumandasiyla baglanti kesildi.,61
 main.dol,0x1a6ac8,Try Again,Yine Dene,9
 main.dol,0x1a6ad2,Select Another Controller Configuration,Başka bir kumanda düzeni seç,39
 main.dol,0x1a6afa,Return to Main Menu,Ana Menüye Dön,19
@@ -150,23 +150,23 @@ You will lose any unsaved progress.","Oyundan çıkmak istiyor musun?
 Kaydedilmemiş ilerleme silinecek.",65
 main.dol,0x1a6b50,No,H,2
 main.dol,0x1a6b53,Yes,Evt,3
-main.dol,0x1a6b57,WII:Connect the Nunchuk to the Wii Remote.,WII:Nunchuk'u Wii kumandasına bağla.,42
-main.dol,0x1a6b85,WII:Connect a Nintendo GameCube Controller to Nintendo GameCube Controller Socket %d.,WII:Nintendo GameCube kumandasını %d numaralı GameCube kumanda yuvasına bağla.,85
+main.dol,0x1a6b57,WII:Connect the Nunchuk to the Wii Remote.,WII:Nunchuk'u Wii kumandasina bagla.,42
+main.dol,0x1a6b85,WII:Connect a Nintendo GameCube Controller to Nintendo GameCube Controller Socket %d.,WII:Nintendo GameCube kumandasini %d numarali GameCube kumanda yuvasina bagla.,85
 main.dol,0x1a70b8,Autofire,Oto Ateş,8
 main.dol,0x1a932a,Music,Müzik,5
-main.dol,0x1a9860,WII:The Wii system memory has been damaged. Refer to the Wii Operations Manual for further instructions.,WII:Wii sistem belleği hasarlı. Bilgi için Wii kullanım kılavuzuna bak.,104
+main.dol,0x1a9860,WII:The Wii system memory has been damaged. Refer to the Wii Operations Manual for further instructions.,WII:Wii sistem bellegi hasarli. Bilgi için Wii kullanim kilavuzuna bak.,104
 main.dol,0x1a9ae1,Corrupt File,Bozuk Dosya,12
 main.dol,0x1a9ba8,WII:Continue without saving,WII:Kaydetmeden devam et,27
 main.dol,0x1a9bc4,WII:Return to the Wii Menu Screen,WII:Wii Menüsüne Dön,33
-main.dol,0x1a9be6,WII:Internal Flash Memory,WII:Dahili flaş bellek,25
+main.dol,0x1a9be6,WII:Internal Flash Memory,WII:Dahili flas bellek,25
 main.dol,0x1a9c00,WII:%d blocks,WII:%d blok,13
 main.dol,0x1a9c0e,WII:1 block,WII:1 blok,11
 main.dol,0x1a9c92,WII:Loading. Do not turn off the power.,WII:Yükleniyor. Konsolu kapatma.,39
 main.dol,0x1a9cba,WII:Saving. Do not turn off the power.,WII:Kaydediliyor. Konsolu kapatma.,38
 main.dol,0x1a9ce1,WII:Deleting. Do not turn off the power.,WII:Siliniyor. Konsolu kapatma.,40
-main.dol,0x1a9d0a,WII:There is not enough available space in Wii system memory. Create %s of free space by either moving files to an SD Card or deleting files in the Data Management Screen.,WII:Wii sistem belleğinde yeterli yer yok. Dosyaları SD karta taşıyarak veya Veri Yönetimi ekranından silerek %s boş alan aç.,171
-main.dol,0x1a9db6,WII:There is not enough available space in Wii system memory. Either move files to an SD Card or delete files on the Data Management Screen.,WII:Wii sistem belleğinde yeterli yer yok. Dosyaları SD karta taşı veya Veri Yönetimi ekranından dosya sil.,140
-main.dol,0x1a9e43,WII:This file cannot be used because the data is corrupted.,"WII:Bu dosya, verileri bozuk olduğu için kullanılamaz.",59
+main.dol,0x1a9d0a,WII:There is not enough available space in Wii system memory. Create %s of free space by either moving files to an SD Card or deleting files in the Data Management Screen.,WII:Wii sistem belleginde yeterli yer yok. Dosyalari SD karta tasiyarak veya Veri Yönetimi ekranindan silerek %s bos alan aç.,171
+main.dol,0x1a9db6,WII:There is not enough available space in Wii system memory. Either move files to an SD Card or delete files on the Data Management Screen.,WII:Wii sistem belleginde yeterli yer yok. Dosyalari SD karta tasi veya Veri Yönetimi ekranindan dosya sil.,140
+main.dol,0x1a9e43,WII:This file cannot be used because the data is corrupted.,"WII:Bu dosya, verileri bozuk oldugu için kullanilamaz.",59
 main.dol,0x1a9e7f,WII:Unknown error,WII:Bilinm. hata,17
 ms6.dol,0x2e659f,(A Button),(A Tuşu),10
 ms6.dol,0x2e65b0,Enter,Giriş,5
@@ -179,27 +179,27 @@ ms6.dol,0x2e6608,No,H,2
 ms6.dol,0x2e660b,Save successful,Kayıt başarılı,15
 ms6.dol,0x2e661e,Return to Main Menu,Ana Menüye Dön,19
 ms6.dol,0x2e6703,Loading...,Yükleniyor,10
-ms6.dol,0x2e8d60,WII:The Wii system memory has been damaged. Refer to the Wii Operations Manual for further instructions.,WII:Wii sistem belleği hasarlı. Bilgi için Wii kullanım kılavuzuna bak.,104
+ms6.dol,0x2e8d60,WII:The Wii system memory has been damaged. Refer to the Wii Operations Manual for further instructions.,WII:Wii sistem bellegi hasarli. Bilgi için Wii kullanim kilavuzuna bak.,104
 ms6.dol,0x2e8fe1,Corrupt File,Bozuk Dosya,12
 ms6.dol,0x2e90a8,WII:Continue without saving,WII:Kaydetmeden devam et,27
 ms6.dol,0x2e90c4,WII:Return to the Wii Menu Screen,WII:Wii Menüsüne Dön,33
-ms6.dol,0x2e90e6,WII:Internal Flash Memory,WII:Dahili flaş bellek,25
+ms6.dol,0x2e90e6,WII:Internal Flash Memory,WII:Dahili flas bellek,25
 ms6.dol,0x2e9100,WII:%d blocks,WII:%d blok,13
 ms6.dol,0x2e910e,WII:1 block,WII:1 blok,11
 ms6.dol,0x2e9192,WII:Loading. Do not turn off the power.,WII:Yükleniyor. Konsolu kapatma.,39
 ms6.dol,0x2e91ba,WII:Saving. Do not turn off the power.,WII:Kaydediliyor. Konsolu kapatma.,38
 ms6.dol,0x2e91e1,WII:Deleting. Do not turn off the power.,WII:Siliniyor. Konsolu kapatma.,40
-ms6.dol,0x2e920a,WII:There is not enough available space in Wii system memory. Create %s of free space by either moving files to an SD Card or deleting files in the Data Management Screen.,WII:Wii sistem belleğinde yeterli yer yok. Dosyaları SD karta taşıyarak veya Veri Yönetimi ekranından silerek %s boş alan aç.,171
-ms6.dol,0x2e92b6,WII:There is not enough available space in Wii system memory. Either move files to an SD Card or delete files on the Data Management Screen.,WII:Wii sistem belleğinde yeterli yer yok. Dosyaları SD karta taşı veya Veri Yönetimi ekranından dosya sil.,140
-ms6.dol,0x2e9343,WII:This file cannot be used because the data is corrupted.,"WII:Bu dosya, verileri bozuk olduğu için kullanılamaz.",59
+ms6.dol,0x2e920a,WII:There is not enough available space in Wii system memory. Create %s of free space by either moving files to an SD Card or deleting files in the Data Management Screen.,WII:Wii sistem belleginde yeterli yer yok. Dosyalari SD karta tasiyarak veya Veri Yönetimi ekranindan silerek %s bos alan aç.,171
+ms6.dol,0x2e92b6,WII:There is not enough available space in Wii system memory. Either move files to an SD Card or delete files on the Data Management Screen.,WII:Wii sistem belleginde yeterli yer yok. Dosyalari SD karta tasi veya Veri Yönetimi ekranindan dosya sil.,140
+ms6.dol,0x2e9343,WII:This file cannot be used because the data is corrupted.,"WII:Bu dosya, verileri bozuk oldugu için kullanilamaz.",59
 ms6.dol,0x2e937f,WII:Unknown error,WII:Bilinm. hata,17
 ms6.dol,0x2e9a23,WII:Please insert the %s Game Disc.,WII:%s oyun diskini tak.,35
-ms6.dol,0x2e9a5c,WII:The Game Disc could not be read. Please read the Wii Operations Manual for more information.,WII:Oyun diski okunamadı. Ayrıntılar için Wii kullanım kılavuzuna bak.,96
+ms6.dol,0x2e9a5c,WII:The Game Disc could not be read. Please read the Wii Operations Manual for more information.,WII:Oyun diski okunamadi. Ayrintilar için Wii kullanim kilavuzuna bak.,96
 ms6.dol,0x2e9abd,"WII:An error has occurred.
 
-Press the Eject Button, remove the Game Disc, and turn the power OFF. Please read the Wii Operations Manual for more information.","WII:Bir hata oluştu.
+Press the Eject Button, remove the Game Disc, and turn the power OFF. Please read the Wii Operations Manual for more information.","WII:Bir hata olustu.
 
-EJECT düğmesine bas, oyun diskini çıkar ve konsolu kapat. Ayrıntılar için Wii kullanım kılavuzuna bak.",157
+EJECT dügmesine bas, oyun diskini çikar ve konsolu kapat. Ayrintilar için Wii kullanim kilavuzuna bak.",157
 ms6.dol,0x2e9c33,(A Button),(A Tuşu),10
 ms6.dol,0x2e9c3e,Enter,Giriş,5
 ms6.dol,0x2e9dce,Loading...,Yükleniyor,10
@@ -210,7 +210,7 @@ ms6.dol,0x34b08e,Tilt Wii Remote (LH),Wii Kum. Eğ (Sol),20
 ms6.dol,0x34b0a3,Wii Remote (RH),Wii Kum. (Sağ),15
 ms6.dol,0x34b0b3,Wii Remote (LH),Wii Kum. (Sol),15
 ms6.dol,0x34b0c3,GameCube Controller,GameCube Kumandası,19
-ms6.dol,0x34b0f2,WII:Communications with the Wii Remote have been interrupted.,WII:Wii kumandasıyla bağlantı kesildi.,61
+ms6.dol,0x34b0f2,WII:Communications with the Wii Remote have been interrupted.,WII:Wii kumandasiyla baglanti kesildi.,61
 ms6.dol,0x34b130,Try Again,Yine Dene,9
 ms6.dol,0x34b13a,Select Another Controller Configuration,Başka bir kumanda düzeni seç,39
 ms6.dol,0x34b162,Return to Main Menu,Ana Menüye Dön,19
@@ -219,8 +219,8 @@ You will lose any unsaved progress.","Oyundan çıkmak istiyor musun?
 Kaydedilmemiş ilerleme silinecek.",65
 ms6.dol,0x34b1b8,No,H,2
 ms6.dol,0x34b1bb,Yes,Evt,3
-ms6.dol,0x34b1bf,WII:Connect the Nunchuk to the Wii Remote.,WII:Nunchuk'u Wii kumandasına bağla.,42
-ms6.dol,0x34b1ed,WII:Connect a Nintendo GameCube Controller to Nintendo GameCube Controller Socket %d.,WII:Nintendo GameCube kumandasını %d numaralı GameCube kumanda yuvasına bağla.,85
+ms6.dol,0x34b1bf,WII:Connect the Nunchuk to the Wii Remote.,WII:Nunchuk'u Wii kumandasina bagla.,42
+ms6.dol,0x34b1ed,WII:Connect a Nintendo GameCube Controller to Nintendo GameCube Controller Socket %d.,WII:Nintendo GameCube kumandasini %d numarali GameCube kumanda yuvasina bagla.,85
 ms6.dol,0x34b830,(A Button),(A Tuşu),10
 ms6.dol,0x34b83b,(B Button),(B Tuşu),10
 ms6.dol,0x34b846,(1 Button),(1 Tuşu),10
@@ -267,9 +267,9 @@ ms6.dol,0x34bd98,R Button,R Tuşu,8
 ms6.dol,0x34bda1,Press the new button for ,Yeni tuşa bas: ,25
 ms6.dol,0x34bdbb,Player %d Control Options,%d. Oyuncu Kumanda Ayarı,25
 ms6.dol,0x34bdec,Change,Değiş,6
-ms6.dol,0x34bdf6,WII:Connect the Nunchuk to the Wii Remote.,WII:Nunchuk'u Wii kumandasına bağla.,42
+ms6.dol,0x34bdf6,WII:Connect the Nunchuk to the Wii Remote.,WII:Nunchuk'u Wii kumandasina bagla.,42
 ms6.dol,0x34be21,Select Another Controller Configuration,Başka bir kumanda düzeni seç,39
-ms6.dol,0x34be49,WII:Connect a Nintendo GameCube Controller to Nintendo GameCube Controller Socket %d.,WII:Nintendo GameCube kumandasını %d numaralı GameCube kumanda yuvasına bağla.,85
+ms6.dol,0x34be49,WII:Connect a Nintendo GameCube Controller to Nintendo GameCube Controller Socket %d.,WII:Nintendo GameCube kumandasini %d numarali GameCube kumanda yuvasina bagla.,85
 ms6.dol,0x34be9f,Single Player Game,Tek Kişilik Oyun,18
 ms6.dol,0x34beb2,Host Network Game,Ağ Oyunu Kur,17
 ms6.dol,0x34bec4,Join Network Game,Ağ Oyununa Katıl,17
@@ -282,4 +282,4 @@ ms6.dol,0x34c6fc,Error trying to save!,Kayıt hatası!,21
 ms6.dol,0x34c712,WII:Continue without saving,WII:Kaydetmeden devam et,27
 ms6.dol,0x34c72e,WII:Return to the Wii Menu Screen,WII:Wii Menüsüne Dön,33
 ms6.dol,0x34c777,WII:Continue without loading,WII:Yüklemeden devam et,28
-ms6.dol,0x34c794,WII:Delete file,WII:Dosyayı Sil,15
+ms6.dol,0x34c794,WII:Delete file,WII:Dosyayi Sil,15
