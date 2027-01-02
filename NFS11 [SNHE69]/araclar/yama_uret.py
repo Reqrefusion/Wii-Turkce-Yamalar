@@ -93,17 +93,17 @@ def twi_idx(path):
     dsz = struct.unpack_from(">I", b, 0x1c)[0]
     d = b[0x20 + 2 * pal_n:0x20 + 2 * pal_n + dsz]
     t = np.frombuffer(d[:w * h // 2], dtype=np.uint8).reshape(h // 8, w // 8, 8, 4)
-    pix = np.stack([t & 15, t >> 4], axis=-1).reshape(h // 8, w // 8, 8, 8).transpose(0, 2, 1, 3).reshape(h, w).copy()
+    pix = np.stack([t >> 4, t & 15], axis=-1).reshape(h // 8, w // 8, 8, 8).transpose(0, 2, 1, 3).reshape(h, w).copy()
     return pix, bytearray(b), w, h, 0x20 + 2 * pal_n
 
 def twi_yaz(pix, b, w, h, data_off):
     p = pix.reshape(h // 8, 8, w // 8, 8).transpose(0, 2, 1, 3).reshape(h // 8, w // 8, 8, 8)
-    byte = (p[..., 0::2] | (p[..., 1::2] << 4)).astype(np.uint8).reshape(h // 8, w // 8, 8, 4)
+    byte = ((p[..., 0::2] << 4) | p[..., 1::2]).astype(np.uint8).reshape(h // 8, w // 8, 8, 4)
     raw = byte.tobytes()
     b[data_off:data_off + len(raw)] = raw
     # dogrula
     t = np.frombuffer(raw, dtype=np.uint8).reshape(h // 8, w // 8, 8, 4)
-    back = np.stack([t & 15, t >> 4], axis=-1).reshape(h // 8, w // 8, 8, 8).transpose(0, 2, 1, 3).reshape(h, w)
+    back = np.stack([t >> 4, t & 15], axis=-1).reshape(h // 8, w // 8, 8, 8).transpose(0, 2, 1, 3).reshape(h, w)
     assert np.array_equal(back, pix)
     return bytes(b)
 
@@ -281,8 +281,18 @@ def main():
         (HEDEF / f"FE/Fonts/{ad}.FNT").write_bytes(fnt)
         for fn, tb in twiler.items(): (HEDEF / "FE/Fonts" / fn).write_bytes(tb)
         print(ad, "FNT", len(fnt), "+", len(recs), "kayit", [(hex(r[1]), r[0], r[2], r[3]) for r in recs])
+    # Gömülü font parçaları ID klasörünün dışında tutulur; eski <memory> satırları önce kaldırılır.
+    eski = YAMA / "riivolution" / f"{ID6}.xml"
+    if eski.exists():
+        eski.write_text("".join(l for l in eski.read_text(encoding="utf-8").splitlines(True) if "<memory" not in l),
+                        encoding="utf-8", newline="\n")
     xml = riivolution_xml.uret(ID6, YAMA, "Need for Speed: Hot Pursuit Türkçe Yama",
                                "XLC metin cevirisi + TWI/XGSF fontlara Turkce glifler")
+    import dol_font
+    parcalar = dol_font.dol_font_yamalari(K.parents[1] / "sys/main.dol", HEDEF / "FE/Fonts/ProLamina.FNT",
+                                          HEDEF / "FE/Fonts/ProLamina_02.twi", YAMA / "riivolution" / f"{ID6}_font")
+    dol_font.xml_ekle(Path(xml), parcalar, f"{ID6}_font")
+    print("gömülü font", [(hex(a), len(v)) for a, _, v, _ in parcalar])
     nd = sum(1 for p in (YAMA / "riivolution" / ID6).rglob("*") if p.is_file())
     print("XML", xml, "dosya", nd)
 

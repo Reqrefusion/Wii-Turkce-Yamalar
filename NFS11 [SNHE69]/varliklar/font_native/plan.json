@@ -104,11 +104,11 @@
                 27,
                 41
               ],
-              "roi_sha256": "abd69c991c6a2e7d81624992f01f62423dd71410201ed879afda293e41639806"
+              "roi_sha256": "ea977866f05afb56ec73cd4ff0dd4ba9504036e733024d031f4b68546c334907"
             }
           ],
           "source_roi_sha256": "f440737f36c9a57bb9f65a6270d7df06458f71934ab125e236a61bb2adcb01e6",
-          "baseline_roi_sha256": "e85a5914e2d213ec7201e9925a542d1eaf89b07ff63db376965a97954c3637b6"
+          "baseline_roi_sha256": "434a9060ce0acb98c2625a4340c765da7637437bcfe784e8e9a088fa6b5bea00"
         },
         {
           "record": [
@@ -130,11 +130,11 @@
                 22,
                 41
               ],
-              "roi_sha256": "d999424ce43fbf410c977f0bf2b294ba859fb9bf078b3ed7d5f20f0b61dde446"
+              "roi_sha256": "6b372a0a3dcc35c96f5b5ead6248b599d918f126070eb16d2b3a3aaf7c0ea849"
             }
           ],
           "source_roi_sha256": "8e1b2f3c38d9583ec30e0f44459700b5d81f4b6a2b2eefe88198c9230ec408ec",
-          "baseline_roi_sha256": "c351347ea36f3e47749a6c2424ca348648ec735b21fa3a7d7bd1dcf10f2c05db"
+          "baseline_roi_sha256": "83a20722f958e6758cfd3d245c5e37b683f90534bdf7f03413ab81b891e79985"
         },
         {
           "record": [
@@ -156,7 +156,7 @@
                 10,
                 41
               ],
-              "roi_sha256": "c950d81bbecab885996c68050c62178e4fb3dd6e2ac679a11b085348c41f6f18"
+              "roi_sha256": "2d2562082183ae46a0a3515e88fb1556356151b8f81b6fdca11f6684093970c9"
             },
             {
               "record": [
@@ -167,11 +167,11 @@
                 10,
                 41
               ],
-              "roi_sha256": "26d7a1752707428b476c1b0fdb0a258c6abb7d9cb5336b2511d48ebf064df058"
+              "roi_sha256": "fb95f6cca92349c8e05cf6139bba04883958954d99a2c7443c283a5f9b49694b"
             }
           ],
           "source_roi_sha256": "69609dc1dbcade8177a4518bd189503ae36f8eb041f1c7e4eff3800c3f98b48a",
-          "baseline_roi_sha256": "41268fcf054eb4fcd7704b44d5cfca39c0a61723a487d214bb1a8480f1b76405"
+          "baseline_roi_sha256": "6a232717c86308d6422aba383537b38100fecb56a955b2519a6991980745ee35"
         },
         {
           "record": [
@@ -193,11 +193,11 @@
                 10,
                 41
               ],
-              "roi_sha256": "26d7a1752707428b476c1b0fdb0a258c6abb7d9cb5336b2511d48ebf064df058"
+              "roi_sha256": "fb95f6cca92349c8e05cf6139bba04883958954d99a2c7443c283a5f9b49694b"
             }
           ],
           "source_roi_sha256": "69609dc1dbcade8177a4518bd189503ae36f8eb041f1c7e4eff3800c3f98b48a",
-          "baseline_roi_sha256": "a14e9b7336ba84b50081f0383a5a9d7d3ee8fcddf22a89e3589739584664121d"
+          "baseline_roi_sha256": "ce537a97f6b62158aefd5c6f28a1a9cf3e1d646fb28f39f90a690c9acf9ae496"
         },
         {
           "record": [
@@ -219,11 +219,11 @@
                 20,
                 41
               ],
-              "roi_sha256": "da502d70d99adbe6230d766442882eb313c511444a27eeab923a2d75328a5467"
+              "roi_sha256": "f70adbc1db4816728fa7983203ad8bc76e6dc02941c7dd84dd15949c1da40643"
             }
           ],
           "source_roi_sha256": "0d14e0beea945b6197f9da01278f8fe5ab9db98f50dda9761b68555e332837a1",
-          "baseline_roi_sha256": "66ee447e28888fe6c1b995cf80658ac414e3ea689a6691a5f64c2b039dab896d"
+          "baseline_roi_sha256": "936c7451beaa8e2252d6858ca4220ea8c2b1907d551eff19c2f79e1338090b10"
         },
         {
           "record": [
@@ -245,16 +245,16 @@
                 16,
                 41
               ],
-              "roi_sha256": "766fd0363bbd05e9281d2c2076654382aa7104561c19af29a5befd66a5f3e899"
+              "roi_sha256": "87141881c807cac4114aeb73f572d591b21171b3bfdf113110c9d3f48fd59658"
             }
           ],
           "source_roi_sha256": "e06e79cdfedfc6d6107b945613e65b2de3a209e40115b9b00ab048d2b91cd7d5",
-          "baseline_roi_sha256": "2f6ea7251b71a636dcc63b10225cb394ffc6e4138aed78043520fdb58bb2dbe7"
+          "baseline_roi_sha256": "b5cd03c1ca277961d7254dc25104d6d819508a746ee506eb820c13e4fb2a3d65"
         }
       ],
       "baseline_fnt_sha256": "924b26734fd0826702ca885363b96ee740534781ae4e97ab3d177803e0d5273f",
       "baseline_twi_sha256": {
-        "KarnivoreBlack_05.twi": "aa8400a74872f4bc8b09c706da92cf8329da332aa5f7fc47d27eb9ff5a2cf23e"
+        "KarnivoreBlack_05.twi": "7b515ac55565120eb43ee98b0aec45a704d648cd0bd19ff6691fef9bc296ef07"
       }
     },
     {
@@ -324,11 +324,11 @@
                 18,
                 28
               ],
-              "roi_sha256": "1ced5b8dc07174e82bd7eeff850756de0dc238ac73006ed84fdb9e4564c2a1bb"
+              "roi_sha256": "483a9cf847879d9afc22d46629c7f22b0edfa0d701c5cdad86b856f0078fe7f1"
             }
           ],
           "source_roi_sha256": "696bda342649ec9268da57b6a279df6f24b0e857d5e6d0605fd25af95adc3cee",
-          "baseline_roi_sha256": "8a49a2446e9f611262f0e2f35c9b7f7bb01485ea3f83d9f1ab06dd5d770acf14"
+          "baseline_roi_sha256": "962d72c756b6a8cdfeafe3ec0bf819f1820403fbf9f5dca12ced4312c7a4f226"
         },
         {
           "record": [
@@ -350,11 +350,11 @@
                 14,
                 28
               ],
-              "roi_sha256": "b4aad05de51e52fb531fd4e47f299ff66d0a3b2ab6231ec67db682bb29df17cd"
+              "roi_sha256": "8f33fc3d24323221e608e2dcb151088f39101973ca2897e765874f1590027aac"
             }
           ],
           "source_roi_sha256": "3eefc4790b52024832ea4c03c6e7a781f3ef9416866a959b2777fce101ad9d61",
-          "baseline_roi_sha256": "a92cd4d90bbbf9650b3ac47d048dedbca439ca2e1f7675bbdca951cffed531e7"
+          "baseline_roi_sha256": "5c0564fe19add9a086c22e5e4026e9dde1bcf24988a0c67d0f73e41ec63819ad"
         },
         {
           "record": [
@@ -376,7 +376,7 @@
                 7,
                 28
               ],
-              "roi_sha256": "eb04609452ed4e08854c724f0bbd439ac88a5921c7443defbcf8843349a16e88"
+              "roi_sha256": "f42eaa1b8eb4152abbdaba3fea0bd8b8d1bd0a43071127d0fdc3dc3c71a42da4"
             },
             {
               "record": [
@@ -387,11 +387,11 @@
                 6,
                 28
               ],
-              "roi_sha256": "e19ede7be1a6a8853aa16c51539bd6d2cec02c8cbadf7a9d76757bb7d915c6c6"
+              "roi_sha256": "2a7e554a41560656a17f9b32ba35e148be24a39b437fef1eda0ff3747252ed69"
             }
           ],
           "source_roi_sha256": "d904e1f1e028ba9058a128a6fd724f0f9892ae8fe49c8f7dc2613183f7f8bbca",
-          "baseline_roi_sha256": "1e981ffe75b7414db407e4313b5c875393b0a0a0c2fb7fa22410ae97f4d2aee3"
+          "baseline_roi_sha256": "7068fd8fb465a1c9497afe1e7389aa63167187196a7cdc774e7ecd58471556ab"
         },
         {
           "record": [
@@ -413,11 +413,11 @@
                 6,
                 28
               ],
-              "roi_sha256": "e19ede7be1a6a8853aa16c51539bd6d2cec02c8cbadf7a9d76757bb7d915c6c6"
+              "roi_sha256": "2a7e554a41560656a17f9b32ba35e148be24a39b437fef1eda0ff3747252ed69"
             }
           ],
           "source_roi_sha256": "e3c2af35d1dfc500e16f826a071cc311bf55003a3de77de7ea3376c6b6fa2857",
-          "baseline_roi_sha256": "3cc7725c421f9cc4fb835998ad8ecbd59e8626a67852f416374fab7e87c21846"
+          "baseline_roi_sha256": "2f57df4f6c2572b267ce0838a4d147b64439c387c11a84038e3fadb72e3cbe84"
         },
         {
           "record": [
@@ -439,11 +439,11 @@
                 13,
                 28
               ],
-              "roi_sha256": "828ec393457d16a233a271c76033ddf7b5cd29ca70886fb4d7ea39ba2ec9b25f"
+              "roi_sha256": "9f3e291b10afe628c3eab3ae23cf5a77d105f8ecc32986bdc24f40ac03602bae"
             }
           ],
           "source_roi_sha256": "47f0149b43961165c5fa224dbd2d1e956cf0a26b86d15ee3e12652c2a6e013ca",
-          "baseline_roi_sha256": "c39f2f22e55b2738347b7360c7dc35062d47a5bb3ffcc26c10b1483e00de06c6"
+          "baseline_roi_sha256": "8f5266928339c5d65f56dfaa06dedbe0724f7130846ccf6677785901defd2d0f"
         },
         {
           "record": [
@@ -465,16 +465,16 @@
                 11,
                 28
               ],
-              "roi_sha256": "e06a667a978392a3348f305978b6b58138b9d2b1772d2b74b800ec3043031ce2"
+              "roi_sha256": "0f4df95eae16bc2a1a6d0647f5d4691f53a13e8e7c12353172c80ed5457e5999"
             }
           ],
           "source_roi_sha256": "9575b2125169377b2ade7b401ea36c81228331d971f49664d9648d4f255d4868",
-          "baseline_roi_sha256": "1c33e552d6e423120fc1844995ace6fa40bd91aa1a1115faa14e3ed2ca95b432"
+          "baseline_roi_sha256": "f6bdddf84b13b64cd278dff771d9c14c9925be32ff3c9a5d2ffe1df89137681e"
         }
       ],
       "baseline_fnt_sha256": "b7249fb9ccd51b4575300d98b95a56d58156cf987d9d3e2dcc98af3f2e5b9480",
       "baseline_twi_sha256": {
-        "ProLamina_02.twi": "ffa535c56fb00ab746d5070f2a9976f12a6de50625d8627be38f3e6023d051e1"
+        "ProLamina_02.twi": "ebc6ef4be9fb4b08700b6619108dc7442f9225e27a89d969e9081ea9cf37fc47"
       }
     },
     {
@@ -532,11 +532,11 @@
                 9,
                 22
               ],
-              "roi_sha256": "465f3543dfeaa07c8fa8d27b168e006fac5973d93a4dda0b0ea597ebf160c444"
+              "roi_sha256": "8f7a4dc0eadbcbd865e637350ad4ad95515e8fcd3026b8cb7dd70b698a630d3a"
             }
           ],
           "source_roi_sha256": "a6eab4025a7c9c0877549f6e5d790f66af88ee7f2320e814954e638d8051f812",
-          "baseline_roi_sha256": "27fccb72c0259ee3afbcfb6dc8175caaa6d5173536841863134943dc845759e1"
+          "baseline_roi_sha256": "ddb2c889dc5baf75c5bd1b6a9ae660dc3c670c3c14e67696bac9b7312a42819a"
         },
         {
           "record": [
@@ -558,11 +558,11 @@
                 8,
                 22
               ],
-              "roi_sha256": "2b60ef34f38982cb80553393bc65fa708b28664a6b84fa1eb2bee90b65a1e043"
+              "roi_sha256": "dbcda4e585a667bd39c6085135ad65cbe48fca5296734769b47cf97a37dbc3e1"
             }
           ],
           "source_roi_sha256": "86d2cf5b090f43ee54d8f7c1dcf746a853951191457ff6dac96269a9d24860b9",
-          "baseline_roi_sha256": "5b01d89da3dd658696d8b0104903c3bad56ec3d65a23992bcf9f2a950b47cf6e"
+          "baseline_roi_sha256": "8043f51e7a334793798b2553e343d292e9cbb7d812bc53c2e06b895245563ce6"
         },
         {
           "record": [
@@ -584,7 +584,7 @@
                 4,
                 22
               ],
-              "roi_sha256": "4f372fa16f0ff714a25e5b448599642bfcae1da4c11fb40d9fdc8dbdd73e08c6"
+              "roi_sha256": "5568944a83a4200a7641782ca03d7b30ca719bdd3cbd6a468633d3ce214daaf8"
             },
             {
               "record": [
@@ -595,11 +595,11 @@
                 4,
                 22
               ],
-              "roi_sha256": "8a055c8578c1e4055ea746798c4e13ae720c44697451587c1ae10dc8c68f1fe9"
+              "roi_sha256": "00fcdc412ceb57bc07344e70ff602850933cc4701e0f4a206c82d8b739296f0d"
             }
           ],
           "source_roi_sha256": "10eef285deef7a4b7c82b22aa53589b7833df29de3814649c772bbd5c832f365",
-          "baseline_roi_sha256": "bd5e8b23b9585a8b5661bc885e955cd58cad39bd30971131a39b5e8745e63973"
+          "baseline_roi_sha256": "cf8a8f825318b74cede9dff78e324540e484ebdb521a851fc597960951199d1f"
         },
         {
           "record": [
@@ -621,11 +621,11 @@
                 4,
                 22
               ],
-              "roi_sha256": "8a055c8578c1e4055ea746798c4e13ae720c44697451587c1ae10dc8c68f1fe9"
+              "roi_sha256": "00fcdc412ceb57bc07344e70ff602850933cc4701e0f4a206c82d8b739296f0d"
             }
           ],
           "source_roi_sha256": "10eef285deef7a4b7c82b22aa53589b7833df29de3814649c772bbd5c832f365",
-          "baseline_roi_sha256": "5cfc37e5aee63b7fbce5f95f38abf893c070308e015b0a24402fd764f5b99ac3"
+          "baseline_roi_sha256": "dfebad6e8fcd9792e163aa9f9d1a9b53fb3cc4e8c6fa7fb6fb307febf516e8cd"
         },
         {
           "record": [
@@ -647,11 +647,11 @@
                 7,
                 22
               ],
-              "roi_sha256": "abe88c056fadde3fc385814351c61bb2c41d69f0aab30cd5a573d3a802e9b90e"
+              "roi_sha256": "7568724b133b94e832b8451ee4dd8fda256329318d2184fccdc8a6ecc7ca55a9"
             }
           ],
           "source_roi_sha256": "f911d00c6d988eeb76aa722c8c01f0c9b77d90f0bd23da5dc056f4dab1860896",
-          "baseline_roi_sha256": "12677205bec56ebe57c1a0777912b1b3c03447b17676661157db11beeea007f3"
+          "baseline_roi_sha256": "d097f850bb4a20a8d4f938b96a4d2875bad7fde20751b737bfd82ed1fa99e98f"
         },
         {
           "record": [
@@ -673,16 +673,16 @@
                 5,
                 22
               ],
-              "roi_sha256": "6d60d21a8b5a96f616a3ec20fc7b15e05098f719c5283af63d3aee750a0537bb"
+              "roi_sha256": "4f8cb2bd16d5d5508b126806841b8905bebe178c845e40eed90344b337ba1079"
             }
           ],
           "source_roi_sha256": "f23391587f1c9fc48eabd1e95f4caf16f585ef09941b7bc24f023d228e81ccd5",
-          "baseline_roi_sha256": "fb2c02e281967fd189fc2eddca805515c783f51f45f15d44a6e3ed7097f5c1af"
+          "baseline_roi_sha256": "ee38a4e0f3072bdbbc6c1d0b45b4cd2edacca837c594cc3a827eb61937e298c6"
         }
       ],
       "baseline_fnt_sha256": "3a0ea03ea98cc55ca6fb0054612e3a77fbf2900d0aecdbc43a448325345a949e",
       "baseline_twi_sha256": {
-        "YanoneKaffeesatz-Small_01.twi": "d85e73aa1b223f1c21c61813c9dd192a94cd5f21bfb6ac6c9ee9b0c0522a53bf"
+        "YanoneKaffeesatz-Small_01.twi": "9520393ecdcbab58b041fbad13f598d6493c7cf1913b351e2c8e888c43e3b77b"
       }
     }
   ]

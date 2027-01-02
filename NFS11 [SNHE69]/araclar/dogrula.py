@@ -50,7 +50,7 @@ def twi(b):
     for y in range(h):
       for x in range(w):
         addr=start+((y//8)*(w//8)+x//8)*32+(y%8)*4+(x%8)//2
-        p[y*w+x]=(b[addr]>>(4*(x%2)))&15
+        p[y*w+x]=(b[addr]>>(4*(1-x%2)))&15
     return p,start,start+w*h//2
 
 def region(p,x,y,w,h):
@@ -129,11 +129,21 @@ def main():
     used-=set('\n\r\t')
     paths={rel}
     for name in FONTS:paths|=verifyfont(src,pat,name,used)
-    assert {p.relative_to(pat).as_posix() for p in pat.rglob('*') if p.is_file()}==paths
-    tree=ET.parse(ROOT/'yama/riivolution/SNHE69.xml').getroot();nodes=tree.findall('.//file')
+    assert {p.relative_to(pat).as_posix() for p in pat.rglob('*') if p.is_file() and 'HomeButton2' not in p.parts}==paths  # HOME menüsü home_aktar.py ile ayrıca eklenir
+    tree=ET.parse(ROOT/'yama/riivolution/SNHE69.xml').getroot();nodes=[n for n in tree.findall('.//file') if 'HomeButton2' not in n.attrib['disc']]
     assert tree.find('id').attrib['game']=='SNHE'
     assert {x.attrib['disc'] for x in nodes}=={'/Data/'+x for x in paths}
     assert all(x.attrib['external']=='SNHE69/files'+x.attrib['disc'] for x in nodes)
     assert {'/Data/'+x for x in paths}<=fst(args.fst.read_bytes())
+    # gömülü ProLamina: <memory> parçaları özgün baytlarla eşleşmeli ve açılınca altı Türkçe harfi içermeli
+    import zlib
+    dol=(src.parents[1]/'sys/main.dol').read_bytes();bellek=tree.findall('.//memory');assert len(bellek)==2
+    for m in bellek:
+        eski=bytes.fromhex(m.attrib['original']);yeni=(ROOT/'yama/riivolution'/m.attrib['valuefile']).read_bytes()
+        assert dol.count(eski)==1 and len(yeni)<=len(eski)
+        acik=zlib.decompress(yeni)
+        if acik[:4]==b'XGSF':
+            n=int.from_bytes(acik[8:12],'little');assert len(acik)==16+12*n
+            assert set(map(ord,'ĞğİıŞş'))<={int.from_bytes(acik[18+12*i:20+12*i],'little') for i in range(n)}
     print('HATA 0 |',len(rows),'CSV,',7*len(rows),'dil hücresi,',protected*7,'özgün metadata,',changed,'kaynağa göre değişik, 7 FST',sum((pat/x).stat().st_size for x in paths),'B')
 if __name__=='__main__':main()

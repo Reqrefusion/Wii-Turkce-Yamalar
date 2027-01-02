@@ -78,7 +78,7 @@ def verify_saved(ad,src,patched_fnt,patched_twi):
   for j in range(yy,yy+h):
    for i in range(x,x+w):
     q=offset+((j//8)*64+i//8)*32+(j%8)*4+(i%8)//2
-    v.append((patched_twi[q]>>(4*(i%2)))&15)
+    v.append((patched_twi[q]>>(4*(1-i%2)))&15)
   assert bytes(v)==m.tobytes(),(ad,cp)
  return len(added)
 def check():
