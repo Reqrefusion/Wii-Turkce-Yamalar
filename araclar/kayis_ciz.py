@@ -459,6 +459,34 @@ HATIRLATMA = [((48, 40, 612, 100), KALIN, [[('Uyarı:', MAVI)], [('Bilek kayış
 OYUNLAR['RODP01'] = [('/Menu/TitleStrap_us.tpx', 0x80, 640, 480, 14, 1.0, HATIRLATMA)]
 
 
+def _wii_fit(oku, onizle) -> dict:
+    """RFPP01: Yaz0'lı düzen arşivinde, dil başına ayrı yazı dokuları (İngilizce = _U)."""
+    disc = '/LayoutCommon/RPHealthTitle/common.carc'
+    kaynak = oku(disc)
+    u = bytearray(s.yaz0_ac(kaynak))
+    dokular = [
+        (0x1345C0, 608, 112, 5, [((18, 20, 604, 108), KALIN, TUT + [[('Wii Kumandası kılıfını kullanın.', MAVI)]])]),
+        (0x19F9C0, 368, 112, 14, [((38, 10, 366, 110), DUZ, KANCA[2])]),
+        (0x1E12C0, 368, 112, 14, [((14, 8, 366, 80), DUZ, ALAN)]),
+    ]
+    for n, (tpl, w, h, fmt, kutular) in enumerate(dokular):
+        ofs, boy = s._tpl_dokusu(u, tpl)
+        assert boy == s._doku_boyu(w, h, fmt), hex(tpl)
+        veri = bytes(u[ofs:ofs + boy])
+        im = g.ac(veri, w, h, fmt, None)
+        maske = Image.new('L', im.size)
+        for kutu in kutular:
+            ciz(im, 1.0, kutu)
+            maske.paste(255, tuple(kutu[0]))
+        u[ofs:ofs + boy] = g.kodla(im, veri, fmt, None, maske)
+        if onizle:
+            g.ac(bytes(u[ofs:ofs + boy]), w, h, fmt, None).save(onizle / f'RFPP01_{n}.png')
+    return {disc: s.yaz0_sikistir(bytes(u), kaynak[:16])}
+
+
+OZEL['RFPP01'] = _wii_fit
+
+
 def ciz(im: Image.Image, sx: float, kutu) -> None:
     (x0, y0, x1, y1), yazi_tipi, satirlar = kutu[:3]
     orta = "orta" in kutu[3:]
