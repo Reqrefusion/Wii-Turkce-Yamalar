@@ -1060,13 +1060,42 @@ def angry_birds_uret(id6: str, onizle: Path | None = None) -> int:
     return _bellek_yaz(id6, dol, yamalar)
 
 
+def nitro_uret(id6: str, onizle: Path | None = None) -> int:
+    """R7XE69: main.dol içinde JDLZ'li TPL (64 bayt başlık + 640x480 CMPR); İngilizce iki A/B çifti."""
+    import importlib.util
+    yol = s.oyun_klasoru(id6) / 'araclar/yama_uret.py'
+    spec = importlib.util.spec_from_file_location('nitro_yama', yol)
+    nitro = importlib.util.module_from_spec(spec)
+    sys.path.insert(0, str(yol.parent))
+    spec.loader.exec_module(nitro)
+    dol = _dol_oku(id6)
+    yamalar = []
+    for i, (tur, ofs) in enumerate((('A', 0x581F98), ('B', 0x588BA0), ('A', 0x5AFED0), ('B', 0x5B6AD8))):
+        uz = struct.unpack_from('<I', dol, ofs + 12)[0]
+        ham = nitro.jdlz_ac(dol[ofs:ofs + uz])
+        assert len(ham) == 64 + 153600
+        veri = ham[64:]
+        im = g.ac(veri, 640, 480, 14, None).convert('RGBA')
+        maske = Image.new('L', im.size)
+        for kutu in _sablon(tur, True):
+            ciz(im, 1.0, kutu)
+            maske.paste(255, tuple(kutu[0]))
+        if onizle:
+            im.save(Path(onizle) / f'{id6}_{i}.png')
+        duz = ham[:64] + g.kodla(im, veri, 14, None, maske)
+        yeni = nitro.jdlz_sik(duz)
+        assert nitro.jdlz_ac(yeni) == duz and len(yeni) <= uz, (ofs, len(yeni), uz)
+        yamalar.append((ofs, yeni[:12] + struct.pack('<I', uz) + yeni[16:] + bytes(uz - len(yeni)), f'strap{i}'))
+    return _bellek_yaz(id6, dol, yamalar)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--id', action='append')
     ap.add_argument('--onizle', type=Path)
     a = ap.parse_args()
-    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99', 'SF8P01', 'R8PP01', 'STKE08', 'S7DP52']:
-        uretici = {'RSFP99': muramasa_uret, 'SF8P01': donkey_kong_uret, 'R8PP01': paper_mario_uret, 'STKE08': tatsunoko_uret, 'S7DP52': angry_birds_uret}.get(id6) or (dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret)
+    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99', 'SF8P01', 'R8PP01', 'STKE08', 'S7DP52', 'R7XE69']:
+        uretici = {'RSFP99': muramasa_uret, 'SF8P01': donkey_kong_uret, 'R8PP01': paper_mario_uret, 'STKE08': tatsunoko_uret, 'S7DP52': angry_birds_uret, 'R7XE69': nitro_uret}.get(id6) or (dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret)
         adet = uretici(id6, a.onizle)
         print(id6, adet, 'ekran/doku yazıldı')
 
