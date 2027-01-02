@@ -5,6 +5,7 @@ from colours_codec import *
 from metin_parcala import ROOT,SOURCE,scan
 sys.path.insert(0,str(ROOT.parent/'araclar'))
 import brfnt_tr as BT
+import font_arama_dogrula
 import sonic_ui as UI
 import kayis
 def align(n,a=32):return (n+a-1)//a*a
@@ -82,7 +83,10 @@ def main():
         digest=(n,hashlib.sha256(original).digest()) if n in ui or n=='hint_stg_x.arc' else hashlib.sha256(original).digest()
         if digest not in cache:
             if n=='font.brfnt':
-                font=BT.Font(original);new,rep=BT.font_isle(original,{chr(k) for k in font.cmap});newfont=BT.Font(new)
+                font=BT.Font(original);new,rep=BT.font_isle(original,{chr(k) for k in font.cmap})
+                # oyun koda uyan ilk CMAP bloğuna bakar; ek blok gölgede kalmasın
+                if font_arama_dogrula.golgede(new):new=font_arama_dogrula.onar(new)
+                newfont=BT.Font(new)
                 assert all(newfont.cmap[k]==v for k,v in font.cmap.items()) and all(ord(c) in newfont.cmap for c in 'ÇçĞğİıÖöŞşÜü')
                 print('FONT',rep,flush=True);changed=0
             elif n in ui:new,changed=UI.patch_archive(original,n,ui)
