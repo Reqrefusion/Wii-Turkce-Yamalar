@@ -362,6 +362,8 @@ def ekle(id6: str) -> int:
                 toplam += adet
     import aksan_onar  # ç, ö, ü, İ biçim onarımı
     aksan_onar.oyun_onar(id6, True)
+    import nokta_onar  # ı / İ noktası
+    nokta_onar.oyun(id6)
     return toplam
 
 

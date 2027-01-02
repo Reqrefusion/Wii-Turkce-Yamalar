@@ -210,7 +210,7 @@ python -X utf8 araclar/dolphin_test.py 30 k1 SC8P01 SUKP01
 - Pencere ekranın dışında açılır ve odağı almaz; başka işle uğraşırken test sürebilir. Görmek için `DOL_GORUNUR=1`.
 - `DOL_DOKU=1` oyunun yüklediği dokuları `user/Dump/Textures/<ID6>` içine döker (ekrandaki bir yazının hangi dokuda olduğunu bulmak için).
 - Parça yaması (`offset`/`length`) yazarken `resize="false"` ekle: yoksa Dolphin dosyayı parçanın bittiği yerden keser.
-- Çıktı: `%TEMP%\opencode\wii\dt\<ID6>_<etiket>\` içinde `NN_*.png` ve `user\Logs\dolphin.log`.
+- Çıktı: `%TEMP%\opencode\wii\dt\<ID6>_<etiket>` içinde `NN_*.png` ve `user\Logs\dolphin.log`.
   **Aynı etiketle yeniden çalıştırmak bu klasörü siler**; görüntü saklanacaksa yeni etiket verin.
 - Varsayılan olarak Wii Remote'un A tuşu düzenli aralıkla basılır.
 
@@ -473,3 +473,15 @@ kullanılmayan aksanlı harflerin yerine eksik Türkçe harfleri koyar:
 
 MotoGP notu: HomeButton2 csv dosyaları XML'e eklenince oyun Dolphin'de kararıyor; yalnız HomeButton3
 csv dosyaları bağlıdır.
+
+## nokta_onar.py
+
+`ı` noktalı ya da `İ` noktasız çizilen fontları denetler: `python araclar/nokta_onar.py`.
+`--yaz` bilinen iki kusuru (Wii Sports Resort, Smash Bros. Brawl) onarır; bu iki oyunun
+üretici betikleri bunu kendiliğinden yapar.
+
+## mpls.py
+
+Wii MotionPlus tanıtım videosu oynatıcısını (`sys/mpls_movie`) çevirir. Diskten yalnız
+`player.dol` ve `font/` çıkarılır: `python araclar/mpls.py <ID6> <mpls_movie klasörü>`.
+Çeviriler Virtua Tennis 4 tablosundan ve `araclar/mpls_ek.csv` dosyasından gelir.

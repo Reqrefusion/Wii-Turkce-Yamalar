@@ -534,5 +534,8 @@
     <file disc="/99_99.gcs" external="SC2E8P/files/99_99.gcs.part000" offset="0x84" length="0x10" resize="false" />
     <file disc="/99_99.gcs" external="SC2E8P/files/99_99.gcs.part001" offset="0x2c98" length="0x18b7b4" resize="false" />
     <file disc="/HomeButton2/homeBtn_ENG.arc" external="SC2E8P/files/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/sys/mpls_movie/player.dol" external="SC2E8P/files/sys/mpls_movie/player.dol" />
+    <file disc="/sys/mpls_movie/font/us/wbf1_mp.brfnt" external="SC2E8P/files/sys/mpls_movie/font/us/wbf1_mp.brfnt" />
+    <file disc="/sys/mpls_movie/font/us/wbf2_mp.brfnt" external="SC2E8P/files/sys/mpls_movie/font/us/wbf2_mp.brfnt" />
   </patch>
 </wiidisc>

@@ -41,5 +41,8 @@
     <file disc="/rels.arc" external="SOUP01/klavye/More.bin" offset="0xaded48" length="0xc" resize="false" />
     <file disc="/rels.arc" external="SOUP01/klavye/Space.bin" offset="0xaded90" length="0xe" resize="false" />
     <file disc="/rels.arc" external="SOUP01/klavye/Back.bin" offset="0xadeda8" length="0xa" resize="false" />
+    <file disc="/sys/mpls_movie/player.dol" external="SOUP01/files/sys/mpls_movie/player.dol" />
+    <file disc="/sys/mpls_movie/font/en/wbf1_mp.brfnt" external="SOUP01/files/sys/mpls_movie/font/en/wbf1_mp.brfnt" />
+    <file disc="/sys/mpls_movie/font/en/wbf2_mp.brfnt" external="SOUP01/files/sys/mpls_movie/font/en/wbf2_mp.brfnt" />
   </patch>
 </wiidisc>

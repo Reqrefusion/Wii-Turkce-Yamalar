@@ -306,6 +306,8 @@ def main(check=False):
         ID6, YAMA, "Super Smash Bros. Brawl Türkçe Yama",
         "Türkçe yerelleştirme (menu/msg/*_en.msbin) + 5 native RFNT Türkçe glifleri",
     )
+    import nokta_onar  # İ noktası (araclar/)
+    nokta_onar.oyun(ID6)
     fs = sorted(x for x in RI_KLASOR.rglob("*") if x.is_file())
     print(f"{len(fs)} dosya, {sum(x.stat().st_size for x in fs) / 1024 / 1024:.2f} MB -> {RI_KLASOR}")
 
