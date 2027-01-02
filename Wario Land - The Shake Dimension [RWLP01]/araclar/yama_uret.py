@@ -125,6 +125,7 @@ def main() -> int:
                 # oyun koda uyan ilk CMAP bloğuna bakar; ek blok gölgede kalmasın
                 if font_arama_dogrula.golgede(yeni):
                     yeni=font_arama_dogrula.onar(yeni)
+                yeni=font_arama_dogrula.cizgi_onar(yeni)
                 f2=brfnt_tr.Font(yeni)
                 assert all(f2.cmap.get(c)==gid for c,gid in f0.cmap.items())
                 assert all(ord(c) in f2.cmap for c in "\u011f\u011e\u0131\u0130\u015f\u015e\u00e7\u00c7\u00f6\u00d6\u00fc\u00dc")
