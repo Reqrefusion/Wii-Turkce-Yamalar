@@ -122,3 +122,5 @@ Normal üreticiler düzenlenebilir maskeleri tüketir. python -B araclar/native_
 `araclar/resim_el.py` kılavuz sayfalarını (`SS/eng/f0*.tpl`) ve beş bölüm kartını (`f5*.tpl`) Türkçe çizer. Fotoğrafların içindeki küçük oyun arayüzü yazıları özgün kaldı. Oyun içinde henüz görülmedi.
 
 `araclar/etiket_el.py` sonuç ekranı, sonraki bölüm şeridi, görev başlangıcı, kamera ipuçları ve dükkân düğmelerini Türkçe çizer. STEREO ve Dolby Pro Logic II adları özgün bırakıldı. Oyun içinde henüz görülmedi.
+
+`yama_uret.py` XML'i baştan yazar; çalıştırdıktan sonra `resim_el.py` ve `etiket_el.py` de yeniden çalıştırılmalıdır (bu iki adımdan sonra `yama_uret.py --check` birebir eşleşmez).
