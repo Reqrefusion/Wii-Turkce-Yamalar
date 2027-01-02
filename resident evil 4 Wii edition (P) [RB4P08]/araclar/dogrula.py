@@ -158,7 +158,7 @@ def main() -> int:
     if xmlp.is_file():
         kok = ET.parse(xmlp).getroot()
         chk(kok.find("id").get("game") == "RB4P", "XML oyun kimliği RB4P değil")
-        nodes = list(kok.iter("file"))
+        nodes = [e for e in kok.iter("file") if "HomeButton2" not in e.get("disc")]  # HOME: home_dogrula.py
         dosyalar = [e.get("disc") for e in nodes if e.get("offset") is None]
         chk(len(nodes) == 167, f"XML toplam FST hedefi {len(nodes)} != 167")
         external = [e.get("external", "").removeprefix(Y.ID6 + "/") for e in nodes]
