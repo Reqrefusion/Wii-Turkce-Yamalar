@@ -91,3 +91,5 @@ python -X utf8 -B araclar/dogrula.py
 Büyük başlık etiketleri (YÜKLENİYOR, BİTİR!, mod adları vb.) `araclar/baslik_harf.py` ile oyunun kendi İngilizce etiketlerinden kesilen harflerle dizilir; ayrı yazı tipi kullanılmaz. Oyun içinde bu ekranlar henüz görülmedi.
 
 Dövüş arayüzündeki yazılar (SON DARBE!, ŞİDDET FIRSATI, DOLDUR! vb.) `araclar/hud_yazi.py` ile `etc/core2_us.dat` içindeki atlas dokusuna yazılır; yalnız doku parça olarak yamalanır. Bu yazılar oyun içinde henüz görülmedi.
+
+Duraklatma ve ayar menüsü dokuları (`subscr/nl_us.idd`, `subscr/subscr000_us.idd`) `araclar/menu_yazi.py` ile Türkçeleştirilir: kalın yazılar oyunun kendi harfleriyle, ince yazılar Electrolize ile; V ve Z aynı üslupta çizilir. Oyun içinde henüz görülmedi.

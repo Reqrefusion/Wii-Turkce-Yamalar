@@ -47,5 +47,7 @@
     <file disc="/subscr/subscr200_us.mtd" external="RZZP8P/files/subscr/subscr200_us.mtd" />
     <file disc="/etc/core_us.idd" external="RZZP8P/files/etc/core_us.idd" />
     <file disc="/etc/core2_us.dat" external="RZZP8P/files/etc/core2_us_hud.bin" offset="0x589840" length="0x100000" />
+    <file disc="/subscr/subscr000_us.idd" external="RZZP8P/files/subscr/subscr000_us_menu.bin" offset="0x14a0" length="0x80000" />
+    <file disc="/subscr/nl_us.idd" external="RZZP8P/files/subscr/nl_us.idd" />
   </patch>
 </wiidisc>

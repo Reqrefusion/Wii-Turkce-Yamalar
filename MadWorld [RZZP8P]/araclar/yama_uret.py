@@ -25,7 +25,7 @@ def main(check=False):
  xml=ROOT/'yama/riivolution'/f'{ID}.xml'
  if check:
   plan=json.loads((ROOT/'varliklar/ui_native/ui_plan.json').read_text(encoding='utf8'));assert hashlib.sha256(xml.read_bytes()).hexdigest()==plan['baseline_xml_sha256'];nodes=[n for n in ET.parse(xml).findall('./patch/file') if not n.get('offset')];  # parça: hud_yazi.py
-  assert {(n.get('disc'),n.get('external')) for n in nodes}=={('/'+r.removeprefix('files/'),ID+'/'+r) for r in [*result,'files/etc/core_us.idd']}
+  assert {(n.get('disc'),n.get('external')) for n in nodes}=={('/'+r.removeprefix('files/'),ID+'/'+r) for r in [*result,'files/etc/core_us.idd','files/subscr/nl_us.idd']}
  else:xml=uret(ID,ROOT/'yama','MadWorld Türkçe yama')
  print('NATIVE',stats,'HOME',hs,'files',len(result),'bytes',sum(map(len,result.values())))
 if __name__=='__main__':

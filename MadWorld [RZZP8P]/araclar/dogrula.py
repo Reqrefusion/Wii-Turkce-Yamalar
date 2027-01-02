@@ -68,13 +68,17 @@ def main():
  targets.update(verify_idd(ROOT,SOURCE,OUT))
  assert (OUT/'files/etc/core_us.idd').stat().st_size==3050208;targets.add('files/etc/core_us.idd')  # atlas_kutu.py
  actual={p.relative_to(OUT).as_posix() for p in OUT.rglob('*') if p.is_file()}
- PARCA='files/etc/core2_us_hud.bin'  # hud_yazi.py: core2_us.dat içine parça
- assert targets|{PARCA}==actual
+ # hud_yazi.py ve menu_yazi.py: dosya içine parça (disk yolu, parça, konum, boy)
+ PARCALAR=[('etc/core2_us.dat','files/etc/core2_us_hud.bin',0x589840,0x100000),
+           ('subscr/subscr000_us.idd','files/subscr/subscr000_us_menu.bin',0x14a0,0x80000)]
+ targets.add('files/subscr/nl_us.idd')  # menu_yazi.py
+ assert (OUT/'files/subscr/nl_us.idd').stat().st_size==993344
+ assert targets|{p[1] for p in PARCALAR}==actual
  xml=ET.parse(ROOT/'yama/riivolution'/f'{ID}.xml');assert xml.getroot().find('id').get('game')==ID[:4]
  entries=xml.findall('.//patch/file')
  parca=[e for e in entries if e.get('offset')];entries=[e for e in entries if not e.get('offset')]
- assert [(e.get('disc'),e.get('external'),e.get('offset'),e.get('length')) for e in parca]==[('/etc/core2_us.dat',ID+'/'+PARCA,'0x589840','0x100000')]
- assert (OUT/PARCA).stat().st_size==0x100000
+ assert [(e.get('disc'),e.get('external'),int(e.get('offset'),16),int(e.get('length'),16)) for e in parca]==[('/'+d,ID+'/'+f,o,n) for d,f,o,n in PARCALAR]
+ assert all((OUT/f).stat().st_size==n for _,f,_,n in PARCALAR)
  assert {(e.attrib['disc'],e.attrib['external']) for e in entries}=={('/'+r.removeprefix('files/'),ID+'/'+r) for r in targets}
  assert len(entries)==len(targets)
  print('HATA 0',counts,'HOME',hs,'files',len(targets),'bytes',sum((OUT/r).stat().st_size for r in targets))

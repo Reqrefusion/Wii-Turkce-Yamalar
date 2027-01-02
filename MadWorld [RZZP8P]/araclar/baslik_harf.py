@@ -147,7 +147,7 @@ def kutuphane(ims: dict) -> dict:
     return lib
 
 
-def diz(lib: dict, metin: str, cap: float) -> Image.Image:
+def diz(lib: dict, metin: str, cap: float, kirp: bool = True) -> Image.Image:
     """4 kat büyük maske; işaretler için üstte ve altta pay bırakılır."""
     H = cap * 4
     parca, x = [], 0.0
@@ -185,7 +185,8 @@ def diz(lib: dict, metin: str, cap: float) -> Image.Image:
             d.polygon([(orta - 0.05 * H, t - 0.05 * H), (orta + 0.14 * H, t - 0.05 * H),
                        (orta + 0.02 * H, t + 0.2 * H), (orta - 0.2 * H, t + 0.2 * H),
                        (orta - 0.17 * H, t + 0.11 * H), (orta - 0.04 * H, t + 0.11 * H)], fill=255)
-    return out.crop(out.getbbox())
+    b = out.getbbox()
+    return out.crop(b if kirp else (b[0], 0, b[2], out.height))
 
 
 def ciz(ozgun: dict, no: int, yeni: Image.Image, maske: Image.Image, lib: dict) -> list[str]:
