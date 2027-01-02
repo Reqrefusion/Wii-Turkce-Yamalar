@@ -2195,7 +2195,10 @@
    "+/files/locale/en_EU/layout/mr_telop/mr_mii_jong.arc.lz",
    "+/files/locale/en_EU/layout/mr_telop/mr_minigame_bingo.arc.lz",
    "+/files/locale/en_EU/layout/mr_telop/mr_my_feeling.arc.lz",
-   "+/files/locale/en_EU/layout/mr_telop/mr_pair_checker.arc.lz"
+   "+/files/locale/en_EU/layout/mr_telop/mr_pair_checker.arc.lz",
+   "+/files/locale/en_EU/layout/mg_score/mg505.arc.lz",
+   "+/files/locale/en_EU/layout/mg_score/mg506.arc.lz",
+   "+/files/locale/en_EU/layout/mg_score/mg507.arc.lz"
   ],
   "dosyalar": {
    "/locale/en_EU/layout/common.arc.lz": {
@@ -2217,6 +2220,18 @@
    "/locale/en_EU/layout/mg_score/mg504.arc.lz": {
     "kaynak": "8f719917dde3ac9473b75c96c01d645b91be1131dedcab2c5256a627e30be159",
     "cikti": "c0abd7fc002b095ad9232676d974fbb375856f0fd6776cbdb3f2df12b94529d4"
+   },
+   "/locale/en_EU/layout/mg_score/mg505.arc.lz": {
+    "kaynak": "27d0f10dbac0dd7fe8e8f1a259c6c029a6d2beef9c3a15646015609e67458124",
+    "cikti": "cbb85642d5d885d5cbef86dee4f07fae7c3f68a452bed95705619df78d09b2cd"
+   },
+   "/locale/en_EU/layout/mg_score/mg506.arc.lz": {
+    "kaynak": "8f719917dde3ac9473b75c96c01d645b91be1131dedcab2c5256a627e30be159",
+    "cikti": "c0abd7fc002b095ad9232676d974fbb375856f0fd6776cbdb3f2df12b94529d4"
+   },
+   "/locale/en_EU/layout/mg_score/mg507.arc.lz": {
+    "kaynak": "7fad643f3f5814c75938f2dfef7cf7fe51c2efad48d5d3b37591147b57515dba",
+    "cikti": "e8c938459674b70c3b5cde915dcabda52d4a91ef72131b0a1f322981fc6d5eee"
    },
    "/locale/en_EU/layout/mg_select.arc.lz": {
     "kaynak": "392118bb12de22dd894b964e56302c6fd515131fc4722a348694f6a437b64583",
