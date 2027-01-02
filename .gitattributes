@@ -19,3 +19,5 @@
 **/varliklar/**/*.pgm -text
 # Native source/working plans carry recorded byte hashes; retain exact JSON bytes.
 **/varliklar/**/*.json -text
+# Riivolution RAM/dosya parçaları bayt bayt korunur (NUL içermeyenler metin sanılmasın).
+**/yama/**/*.bin -text -diff

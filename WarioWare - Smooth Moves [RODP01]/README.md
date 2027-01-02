@@ -58,3 +58,13 @@ Bütün kaynak scriptler raw hex, gerçek FST adı, byte-exact geri dönüş sa�
 31.12.2026: varliklar/font/ içinde mevcut 9 native TPL I4 hücresinin 32×32 düzenlenebilir PGM maskesi; kaynak paket/atlas SHA, gerçek kod/hücre/ROI, sabit metrik ve donor kaynak özeti planlı. Normal üretici maskeleri kullanır; önceki 1.621.156 B Font.tplp byte-exact, tam 151 FST HATA 0, DIL HATA0. Kaynak/yama/çeviri ve medya değişmedi.
 
 01.01.2027: 26/26 canonical konu (52 paragraf) tek tek EN/TR ve Japonca asli kaynakla okundu. FR/DE/IT/ES/JP karşılaştırmasıyla 4 satırdaki 3 ayrı ifadeyi (beklenmedik yumruk, kanal kanal gezmek, sosyete servis şakası) doğal Türkçeleştirdik. 24 değişen fiziksel dil MSG; diğer 126 MSG, Font.tplp, XML ve kaynak SHA byte-exact. DIL HATA0 150 özgün script/7.627 etiket; native HATA0 150 CRLF MSG/26 konu/32 sütun/9 glif/151 FST 1.719.031 B. Cihaz testi yok.
+
+### 02.01.2027 – program içi metinler (main.dol)
+
+`.msg` dosyaları yalnız form açıklamalarıdır. Hikâye anlatısı, karakter konuşmaları, menüler, bina ve oyun adları, mikro oyun komutları, albüm şarkıları, Mii ve hata iletileri `main.dol` içindedir (önceki "Tamamlandı" durumu bunları kapsamıyordu). Her metin yedi işaretçili tablodadır: `[JP, EN, FR, DE, IT, ES, EN-US]`.
+
+- `ceviri/program_metni.csv`: 1.598 metin (EN/TR). `“ 【 】 ・ ～ ★ ’` oyunun çift baytlı işaretleri, `{xx}` denetim baytıdır.
+- `araclar/program_metni.py`: tabloları bulur, Türkçeyi Batı dillerinin kapladığı yere yazar, 1–6. işaretçileri oraya çevirir; koddan doğrudan başvurulan metinlerin üstüne yazmaz. Çıktı: `yama/riivolution/RODP01_metin/*.bin` ve XML'deki `<memory>` satırları (özgün bayt denetimli).
+- `araclar/font_sayfalar.py`: bu metinler `Font.tplp` 0–4. sayfalarından çizilir; 9 Türkçe glif bu sayfalara da üretilir (1 ve 3 kontur eşidir).
+
+Sınama: Dolphin'de açılış anlatısı Türkçe ve harfleri doğru görüldü. Otomatik girdi başlık ekranını geçemediği için menü ve konuşma ekranları oyunda henüz görülmedi; satır taşması olabilecek yerler elle oynanarak denetlenmeli.

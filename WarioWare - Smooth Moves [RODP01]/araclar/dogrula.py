@@ -43,6 +43,14 @@ def independent_font(a,b):
  packed=a
  a,b=unpack(a),unpack(b);assert len(a)==len(b)==1441024 and a[:4]==b'\x00\x20\xaf\x30'
  n,table=struct.unpack_from('>II',a,4);assert n==8
+ # 0-4. sayfalar font_sayfalar.py çıktısıyla birebir; aşağıdaki denetim 7. sayfayı tek başına sınar
+ from font_varliklari import apply
+ import font_sayfalar
+ assert font_sayfalar.yamala(apply(packed,a))==b
+ b=bytearray(b)
+ for j in (0,1,2,3,4):
+  q=struct.unpack_from('>I',a,table+j*8)[0];qh,qw,_,qs=struct.unpack_from('>HHII',a,q);b[qs:qs+qw*qh//2]=a[qs:qs+qw*qh//2]
+ b=bytes(b)
  hdr,pal=struct.unpack_from('>II',a,table+7*8);h,w,fmt,start=struct.unpack_from('>HHII',a,hdr);assert (h,w,fmt)==(320,1024,0)
  assert a[:start]==b[:start] and a[start+w*h//2:]==b[start+w*h//2:]
  allowed={247,248,249,250,252,253,254,255,256};changes=set();ink=set()
@@ -54,6 +62,16 @@ def independent_font(a,b):
  from font_varliklari import verify as editable_verify
  assert editable_verify(packed,a,b)==len(changes)
  return len(changes)
+
+def program_denetle(xml):
+ """RAM yamaları, diskteki main.dol üzerine uygulanınca program_metni.py'nin çıktısını vermeli."""
+ import program_metni as pm
+ ham=pm.dol_bul();dol,yeni=pm.yamala(ham);sonuc=bytearray(ham)
+ for m in xml.findall('./patch/memory'):
+  if not m.get('valuefile','').startswith(pm.KLASOR+'/'):continue
+  k=dol.dosya(int(m.get('offset'),16));v=(pm.RIIVO/m.get('valuefile')).read_bytes()
+  assert ham[k:k+len(v)]==bytes.fromhex(m.get('original'));sonuc[k:k+len(v)]=v
+ assert bytes(sonuc)==yeni,'program içi metin yaması güncel değil'
 
 def main():
  with y.CSV.open(encoding='utf-8-sig',newline='') as f:rows=list(csv.DictReader(f))
@@ -74,9 +92,10 @@ def main():
   assert k not in seen or seen[k]==data;seen[k]=data;targets.add(rel);maxwidth=max(maxwidth,width);words+=count
  assert set(seen)==set(mapping)
  fonts=independent_font(y.FONT_KAYNAK.read_bytes(),(y.FILES/'Common/Font.tplp').read_bytes());targets.add('Common/Font.tplp')
- xml=ET.parse(y.YAMA/'riivolution/RODP01.xml').getroot();assert xml.find('id').get('game')=='RODP';nodes=xml.findall('./patch/file');env=y.riivolution_xml.disk_envanteri(y.ID6,y.REPO)
- assert len(nodes)==len(targets)==151
- assert {n.get('external') for n in nodes}=={'RODP01/files/'+t for t in targets} and all(n.get('disc')==y.riivolution_xml.disc_yolu(n.get('external').removeprefix('RODP01/'),env) for n in nodes)
- assert {f.relative_to(y.FILES).as_posix() for f in y.FILES.rglob('*') if f.is_file()}==targets
+ xml=ET.parse(y.YAMA/'riivolution/RODP01.xml').getroot();program_denetle(xml);assert xml.find('id').get('game')=='RODP';nodes=xml.findall('./patch/file');env=y.riivolution_xml.disk_envanteri(y.ID6,y.REPO)
+ # HOME menüsü ve kayış ekranı dosyaları başka araçlardan gelir; onlar da XML'de olmalı
+ assert len(targets)==151 and {'RODP01/files/'+t for t in targets}<={n.get('external') for n in nodes}
+ assert all(n.get('disc')==y.riivolution_xml.disc_yolu(n.get('external').removeprefix('RODP01/'),env) for n in nodes)
+ assert {'RODP01/files/'+f.relative_to(y.FILES).as_posix() for f in y.FILES.rglob('*') if f.is_file()}=={n.get('external') for n in nodes}
  print(f'HATA 0: {len(src)} source/target CRLF MSG, {len(rows)} bilingual topics, {words} native word/timing tokens, max {maxwidth} columns; {fonts} native glyph cells; {len(targets)} FST targets')
 if __name__=='__main__':main()

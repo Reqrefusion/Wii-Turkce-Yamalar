@@ -11,7 +11,9 @@
 - Metin: files/Stage/Msg/*.msg (150 dosya; 25 konu + Tet_jp). Çeviri
   ceviri/msg_tr.csv'den alınır, satırlar 32 sütuna sarılır; <speed>, <wait>,
   <br>, <end> ve Türkçe harfler için <code v=0x..> etiketleriyle yazılır.
-- Çıktı: yama/riivolution/RODP01/files/... + RODP01.xml
+- Program içi metin (hikâye, menü, oyun adları): program_metni.py (ceviri/program_metni.csv,
+  main.dol RAM yaması). Bu metinlerin kullandığı font sayfaları (0-4): font_sayfalar.py.
+- Çıktı: yama/riivolution/RODP01/files/... + RODP01_metin/ + RODP01.xml
 """
 from __future__ import annotations
 
@@ -205,8 +207,9 @@ def font_legacy_payload():
 
 def font_payload():
     from font_varliklari import apply
+    import font_sayfalar
     ham=FONT_KAYNAK.read_bytes()
-    return lz10_pakla_literal(apply(ham,lz10_coz(ham)))
+    return lz10_pakla_literal(font_sayfalar.yamala(apply(ham,lz10_coz(ham))))
 
 def font_yamala():
     tplp=font_payload()
@@ -301,6 +304,8 @@ def main():
         ID6, YAMA, "WarioWare: Smooth Moves Türkçe Yama",
         "Türkçe mesajlar + Font.tplp Türkçe glifleri",
     )
+    import program_metni
+    program_metni.main()
     dosyalar = sorted(p for p in RI_KLASOR.rglob("*") if p.is_file())
     toplam = sum(p.stat().st_size for p in dosyalar)
     print(f"{adet} mesaj dosyası; toplam {len(dosyalar)} dosya, {toplam / 1024 / 1024:.2f} MB -> {RI_KLASOR}")
