@@ -83,3 +83,7 @@ python -X utf8 -B araclar/dogrula.py
 ### Tek düzenlenebilir çeviri tablosu (31.12.2026)
 
 `ceviri/metin.csv` eski 5 numaralı yapay parçanın 697 satırını (başlık hariç) aynı alan, sıra, denetim kodu ve dil değerleri ile birleştirir. Üretim ve doğrulama bu tek tabloyu okur. Ayrı kaynaklara ait font ve grafik girdileri değişmedi.
+
+## Arayüz atlası kutu yazıları
+
+`araclar/atlas_kutu.py` `etc/core_us.idd` içindeki beyaz kutu yazılarını (zorluk seçimi, kayıt silme/kopyalama soruları, menü adları) Türkçeleştirir; yazı tipi Electrolize (OFL). Oyunda henüz görülmedi. Kesik uçlu başlık yazıları (NOW LOADING, FINISH, bölüm ve mod adları) için yeterince benzeyen yazı tipi bulunamadığından İngilizce kaldı. Açılıştaki Nunchuk uyarısı ile “PRESS A” da henüz İngilizce.

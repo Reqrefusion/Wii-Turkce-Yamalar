@@ -66,6 +66,7 @@ def main():
  home={'/'+rel:(OUT/rel).read_bytes() for rel in homepaths};hs=verify_home(ROOT,SOURCE,home);targets.update(homepaths)
  targets.update(verify_strap(ROOT,SOURCE,OUT))
  targets.update(verify_idd(ROOT,SOURCE,OUT))
+ assert (OUT/'files/etc/core_us.idd').stat().st_size==3050208;targets.add('files/etc/core_us.idd')  # atlas_kutu.py
  actual={p.relative_to(OUT).as_posix() for p in OUT.rglob('*') if p.is_file()}
  assert targets==actual
  xml=ET.parse(ROOT/'yama/riivolution'/f'{ID}.xml');assert xml.getroot().find('id').get('game')==ID[:4]

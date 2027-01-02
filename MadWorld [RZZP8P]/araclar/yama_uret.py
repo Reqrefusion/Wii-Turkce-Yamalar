@@ -24,7 +24,7 @@ def main(check=False):
   elif not p.exists() or p.read_bytes()!=b:p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(b)
  xml=ROOT/'yama/riivolution'/f'{ID}.xml'
  if check:
-  plan=json.loads((ROOT/'varliklar/ui_native/ui_plan.json').read_text(encoding='utf8'));assert hashlib.sha256(xml.read_bytes()).hexdigest()==plan['baseline_xml_sha256'];nodes=ET.parse(xml).findall('./patch/file');assert {(n.get('disc'),n.get('external')) for n in nodes}=={('/'+r.removeprefix('files/'),ID+'/'+r) for r in result}
+  plan=json.loads((ROOT/'varliklar/ui_native/ui_plan.json').read_text(encoding='utf8'));assert hashlib.sha256(xml.read_bytes()).hexdigest()==plan['baseline_xml_sha256'];nodes=ET.parse(xml).findall('./patch/file');assert {(n.get('disc'),n.get('external')) for n in nodes}=={('/'+r.removeprefix('files/'),ID+'/'+r) for r in [*result,'files/etc/core_us.idd']}
  else:xml=uret(ID,ROOT/'yama','MadWorld Türkçe yama')
  print('NATIVE',stats,'HOME',hs,'files',len(result),'bytes',sum(map(len,result.values())))
 if __name__=='__main__':
