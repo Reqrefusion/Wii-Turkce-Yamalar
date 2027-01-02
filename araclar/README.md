@@ -414,5 +414,7 @@ Görseli aynen bırakır, yalnız İngilizce yazı kutularını beyaza boyayıp 
 python -X utf8 araclar/kayis_ciz.py --id RM4P41 --onizle <klasör>
 ```
 
-Şu an: RM4P41 (TPL), RLGP64 (CTX), RMVE69 (EA .gsh). Dolphin'de doğrulandı.
+Şu an: RM4P41 (TPL), RLGP64 (CTX), RMVE69 (EA .gsh), RSPP01 ve RHAP01 (`DOL_OYUNLAR`: `main.dol` içindeki `strap.arc`, `<memory>` yaması). Dolphin'de doğrulandı.
+
+`riivolution_xml.uret` artık var olan `<memory>` satırlarını yeniden üretimde korur.
 
