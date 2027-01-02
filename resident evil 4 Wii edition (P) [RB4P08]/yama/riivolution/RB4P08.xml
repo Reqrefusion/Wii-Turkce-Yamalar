@@ -197,5 +197,19 @@
     <file disc="/SS/eng/f53a.tpl" external="RB4P08/files/DATA/files/SS/eng/f53a.tpl" />
     <file disc="/SS/eng/f54a.tpl" external="RB4P08/files/DATA/files/SS/eng/f54a.tpl" />
     <file disc="/SS/eng/f55a.tpl" external="RB4P08/files/DATA/files/SS/eng/f55a.tpl" />
+    <file disc="/SS/eng/chap06.dat" external="RB4P08/overlays/ssel_chap06.104a0.bin" offset="0x104a0" length="0xf00" resize="false" />
+    <file disc="/SS/eng/id400.dat" external="RB4P08/overlays/ssel_id400.2b80.bin" offset="0x2b80" length="0x900" resize="false" />
+    <file disc="/SS/eng/id400.dat" external="RB4P08/overlays/ssel_id400.34c0.bin" offset="0x34c0" length="0xa20" resize="false" />
+    <file disc="/SS/eng/ss_shop.dat" external="RB4P08/overlays/ssel_ss_shop.13100.bin" offset="0x13100" length="0x8000" resize="false" />
+    <file disc="/SS/eng/omk_r0.dat" external="RB4P08/overlays/ssel_omk_r0.d9e0.bin" offset="0xd9e0" length="0x1c200" resize="false" />
+    <file disc="/SS/eng/omk_r0.dat" external="RB4P08/overlays/ssel_omk_r0.29c20.bin" offset="0x29c20" length="0x1c200" resize="false" />
+    <file disc="/SS/eng/omk_r0.dat" external="RB4P08/overlays/ssel_omk_r0.45e60.bin" offset="0x45e60" length="0x1c200" resize="false" />
+    <file disc="/SS/eng/omk_r0.dat" external="RB4P08/overlays/ssel_omk_r0.620a0.bin" offset="0x620a0" length="0x1c200" resize="false" />
+    <file disc="/SS/eng/omk_r0.dat" external="RB4P08/overlays/ssel_omk_r0.7e2e0.bin" offset="0x7e2e0" length="0x1c200" resize="false" />
+    <file disc="/SS/eng/omk_r1.dat" external="RB4P08/overlays/ssel_omk_r1.da20.bin" offset="0xda20" length="0x1c200" resize="false" />
+    <file disc="/SS/eng/omk_r1.dat" external="RB4P08/overlays/ssel_omk_r1.29c60.bin" offset="0x29c60" length="0x1c200" resize="false" />
+    <file disc="/SS/eng/omk_r1.dat" external="RB4P08/overlays/ssel_omk_r1.45ea0.bin" offset="0x45ea0" length="0x1c200" resize="false" />
+    <file disc="/SS/eng/omk_r1.dat" external="RB4P08/overlays/ssel_omk_r1.620e0.bin" offset="0x620e0" length="0x1c200" resize="false" />
+    <file disc="/SS/eng/omk_r1.dat" external="RB4P08/overlays/ssel_omk_r1.7e320.bin" offset="0x7e320" length="0x1c200" resize="false" />
   </patch>
 </wiidisc>

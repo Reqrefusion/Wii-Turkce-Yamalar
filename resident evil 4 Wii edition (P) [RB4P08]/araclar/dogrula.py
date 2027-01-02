@@ -160,7 +160,7 @@ def main() -> int:
         chk(kok.find("id").get("game") == "RB4P", "XML oyun kimliği RB4P değil")
         nodes = [e for e in kok.iter("file") if "HomeButton2" not in e.get("disc")]  # HOME: home_dogrula.py
         dosyalar = [e.get("disc") for e in nodes if e.get("offset") is None]
-        chk(len(nodes) == 186, f"XML toplam FST hedefi {len(nodes)} != 186")  # 19 sayfa: resim_el.py
+        chk(len(nodes) == 200, f"XML toplam FST hedefi {len(nodes)} != 200")  # resim_el.py, etiket_el.py
         external = [e.get("external", "").removeprefix(Y.ID6 + "/") for e in nodes]
         chk(len(set(external)) == len(external) and set(external) == {p.relative_to(Y.YAMA).as_posix() for p in Y.YAMA.rglob("*") if p.is_file() and "HomeButton2" not in p.parts}, "XML external dosyaları eşleşmiyor")
         gercek = sorted("/" + p.relative_to(Y.YAMA).as_posix().removeprefix("files/DATA/files/").removeprefix("files/") for p in Y.HEDEF_FILES.rglob("*") if p.is_file() and "HomeButton2" not in p.parts)
@@ -182,7 +182,7 @@ def main() -> int:
         for h in hata[:80]:
             print(" -", h)
         return 1
-    print("Doğrulama tamam: 198 dize (ss_cmmn 67 + ss_file R6-R29 131), 7 .dat, 12 font, XML 186 dosya, güvenlik ekranı; ek 461 benzersiz kayıt ve 35 fiziksel EVD ve 543 fiziksel DAS satırı ayrıca doğrulandı.")
+    print("Doğrulama tamam: 198 dize (ss_cmmn 67 + ss_file R6-R29 131), 7 .dat, 12 font, XML 200 dosya, güvenlik ekranı; ek 461 benzersiz kayıt ve 35 fiziksel EVD ve 543 fiziksel DAS satırı ayrıca doğrulandı.")
     print("HATA 0")
     return 0
 

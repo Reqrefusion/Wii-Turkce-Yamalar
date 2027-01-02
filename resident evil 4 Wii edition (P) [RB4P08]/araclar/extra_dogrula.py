@@ -45,6 +45,7 @@ def expected(Y,text):
  words.append(1);return words
 def nonline(s):return [x for x in re.findall(r'\{[0-9a-fA-F]+(?::[0-9a-fA-F]+)?\}|<U\+[0-9A-Fa-f]{4}>',s) if x!='{03}']
 def verify_extra(Y,kay,root=ROOT):
+ import etiket_el
  ss=kay/'files/SS/eng';total=changed=invariant=0;item_hash=set()
  for (name,i),(catalog,lang) in TARGETS.items():
   src=(ss/name).read_bytes();dst=(Y.HEDEF_FILES/'SS/eng'/name).read_bytes()
@@ -53,7 +54,7 @@ def verify_extra(Y,kay,root=ROOT):
    # Original radio groups are separately verified by dogrula.py
    if (name,j) in ss_inventory_dogrula.TARGETS:
     assert ss_inventory_dogrula.verify_member(src,dst,name,j,root)
-   elif j!=i and not (name=='ss_file.dat' and 6<=j<=29):assert a[j]==b[j],(name,j)
+   elif j!=i and not (name=='ss_file.dat' and 6<=j<=29):assert a[j]==b[j] or etiket_el.yalniz_etiket(a[j],b[j]),(name,j)
   old,new=a[i],b[i];rr=list(csv.DictReader((root/'ceviri'/catalog).open(encoding='utf-8-sig',newline='')))
   assert all(r['source_sha256']==sha(old) and int(r['row'])==j for j,r in enumerate(rr))
   if lang>=0:
