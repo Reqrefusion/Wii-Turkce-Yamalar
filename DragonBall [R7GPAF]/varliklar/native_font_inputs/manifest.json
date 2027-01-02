@@ -1,7 +1,7 @@
 {
   "title": "R7GPAF",
   "source_sha256": "f159ce6b070661c7b73a7961cd60a7f859059a49acad7bc9e527e6bdbb321f40",
-  "baseline_font_sha256": "8fa60a5b3b0632a6280dff616b2f8022557ed77f55d084210a179a092636c3db",
+  "baseline_font_sha256": "fd6cd9b9beb7ec478032c8ec72653499c17f9314adc78ddbd2990c8f159a17d6",
   "source_pages": 7,
   "geometry": [
     3,
@@ -11,7 +11,7 @@
     64,
     256
   ],
-  "format": "GX IA4 binary 00/FF",
+  "format": "GX IA4: 4-level fill, outline = 3x3 dilation",
   "source_compressed_page_sha256": [
     "3b63cb5e7c063ef878c5ab842a237c686029e7794c7a2411cddf2795e1820c1c",
     "261eded4d73a5cdf00c614c43c5bf8fade957f335bd57d8ceb5e20895ee5e501",
@@ -21,7 +21,7 @@
     "a207c330fefd33256678c2881c7d22c9d3c83bee27be04743149bd4d23a43164",
     "726f533454500f11016ab628687d6d30eecc4fcbee3aacaa5934d23ebea164d0"
   ],
-  "baseline_new_page_sha256": "8185a7bbd6b4bc1c313f5f668fcdcc2266face1ed163b7029ab33c8d04240b26",
+  "baseline_new_page_sha256": "6a4100a5cf2091e825405b32f906cfe391e1b5c449d2a91da9dee02a7c4919e2",
   "glyphs": {
     "ğ": {
       "codepoint": "U+011F",
@@ -66,8 +66,8 @@
       ],
       "recipe": "breve from source g geometry",
       "png": "U011F.png",
-      "baseline_pixels_sha256": "ef71146bf30da82ef97b9087adc8fa973a8afe695d26d473f22e7fc7ee884ae8",
-      "baseline_png_sha256": "1e8a00c34dd89822a71616b01fcdd1cf0c3aaccb3bb586a162b647f148843490"
+      "baseline_pixels_sha256": "5c0f0f06c6610a66fa6d875424adde62fc9da1febf283815dcf935568097d487",
+      "baseline_png_sha256": "c43be571527cdac3578fde4d0e1951d73bc1b7c8aa07c6cf2971972b68d03599"
     },
     "Ğ": {
       "codepoint": "U+011E",
@@ -112,8 +112,8 @@
       ],
       "recipe": "breve from source G geometry",
       "png": "U011E.png",
-      "baseline_pixels_sha256": "6127c4a6b770827f3e220cd1d6abac1eb396b49b42170b7d51784542ef89818d",
-      "baseline_png_sha256": "702e3334488d75614f4d5c900011c8f400d465e3eeff00e11304f1dd4a3a1d0f"
+      "baseline_pixels_sha256": "3581c9a0ecdeb17b0a51d7f0badf200cc47b6098f175959478a37134d3eb3fc4",
+      "baseline_png_sha256": "f03fb213fba5ed41c2a9afc34b01c8179cacbea5ee104a387c8a0538d45d923d"
     },
     "ı": {
       "codepoint": "U+0131",
@@ -158,8 +158,8 @@
       ],
       "recipe": "source dotless i",
       "png": "U0131.png",
-      "baseline_pixels_sha256": "9aa0e2f893b508db04a4e8c791c4f6bed8379bd73d63b83fa1536aa492bf99f6",
-      "baseline_png_sha256": "b492e6a1feeb683b78a6295fbf12671b1ecb397afbc21a90e4275239a573a932"
+      "baseline_pixels_sha256": "8ad9f186a9f8b0063dd22f2037d539bbd5c4ae4ada6aa9d651df3f4c789d483a",
+      "baseline_png_sha256": "38bee30ef4a4a109117e3ce4d68653b1e83cc9e47ec8020b3598a533e44be0de"
     },
     "İ": {
       "codepoint": "U+0130",
@@ -204,8 +204,8 @@
       ],
       "recipe": "source I plus dot recipe",
       "png": "U0130.png",
-      "baseline_pixels_sha256": "6c636477394ace82e5a40b4338f77bd4ad272442720118eae3fb361bc9fca883",
-      "baseline_png_sha256": "9d85dd8283751c6019392e9d05115f91504ae6f8e4cceea0c014cb453bbf7ac6"
+      "baseline_pixels_sha256": "6516f6447c145d8951289f95f7d8c22dbf7f5ddb5182d628c33a4cb3d5aa4f4f",
+      "baseline_png_sha256": "e3638b522fbd16359d2a9a2e0d8c05841edca8debcdf2b1486d3bc84edef62ed"
     },
     "ş": {
       "codepoint": "U+015F",
@@ -264,8 +264,8 @@
       ],
       "recipe": "source s plus source cedilla c/ç",
       "png": "U015F.png",
-      "baseline_pixels_sha256": "cbcc67739d3b8c94a97cd218b43f6552b73735813964f5f4b3fe69ddc4277d56",
-      "baseline_png_sha256": "c5dc30ef8029d6ca96e20540457760d95f7f258ced63207c2cd9d4d86d5fc0cf"
+      "baseline_pixels_sha256": "f6668a6d47618b540743aa35f6308ac992b99f1252b8d30895d30eb20b82ebca",
+      "baseline_png_sha256": "6813c37b821d7e2e2aefaa245abf72f302943efb63c2c53b179591e7e834978e"
     },
     "Ş": {
       "codepoint": "U+015E",
@@ -324,8 +324,8 @@
       ],
       "recipe": "source S plus source cedilla C/Ç",
       "png": "U015E.png",
-      "baseline_pixels_sha256": "2638d5955db6472021b573eb24baba472f63b827c5c73950065424e515e4b192",
-      "baseline_png_sha256": "aca0f5684925c8a95dc76a5818b9342b0d25b14a3f0823b55d7140a19d5de32a"
+      "baseline_pixels_sha256": "4576805f70cec6a41d5d3d67df658135603b93ffc81e52b2e3cd8954d0bd5754",
+      "baseline_png_sha256": "81dc6b86d990dfc62da63bb9dc0d71a79cf8395abbe74f50b5ede7afd41116a5"
     },
     "i": {
       "codepoint": "U+0069",
@@ -370,8 +370,8 @@
       ],
       "recipe": "source dotless i plus dot recipe",
       "png": "U0069.png",
-      "baseline_pixels_sha256": "89ccf8053e14fcf30329443e1bfe248f05cca024eb916ceaabd8fe50e8feec0b",
-      "baseline_png_sha256": "29637288051f0d43428c12893a17202616ff9e8b4b91c8a6c068fe08848b5ac0"
+      "baseline_pixels_sha256": "8db2a442f1b724120272cc7210ccfb3a0351022e88c01bad152ee1ae0f0b47e9",
+      "baseline_png_sha256": "8275ff5e9916ec783b08c396fe2ed4aa44f247c4a1ebba29bc49e0e70d0cd9b7"
     }
   }
 }

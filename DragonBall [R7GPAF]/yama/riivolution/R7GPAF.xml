@@ -10,10 +10,10 @@
   </options>
   <patch id="tr_patch">
     <!-- Türkçe yerelleştirme (Resident/SubResident.bin) + Resident.brfna Türkçe glifleri -->
+    <file disc="/B_CMN/HBM/homeBtn_ENG.arc" external="R7GPAF/files/B_CMN/HBM/homeBtn_ENG.arc" />
+    <file disc="/B_ENG/EVNT/MessageFunc.cnut" external="R7GPAF/files/B_ENG/EVNT/MessageFunc.cnut" />
     <file disc="/B_ENG/EVNT/Resident.bin" external="R7GPAF/files/B_ENG/EVNT/Resident.bin" />
     <file disc="/B_ENG/EVNT/SubResident.bin" external="R7GPAF/files/B_ENG/EVNT/SubResident.bin" />
     <file disc="/B_ENG/Font/Resident.brfna" external="R7GPAF/files/B_ENG/Font/Resident.brfna" />
-    <file disc="/B_CMN/HBM/homeBtn_ENG.arc" external="R7GPAF/files/B_CMN/HBM/homeBtn_ENG.arc" />
-    <file disc="/B_ENG/EVNT/MessageFunc.cnut" external="R7GPAF/files/B_ENG/EVNT/MessageFunc.cnut" />
   </patch>
 </wiidisc>

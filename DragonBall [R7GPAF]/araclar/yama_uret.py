@@ -186,22 +186,33 @@ def huff_ac(comp: bytes, out_size: int) -> bytes:
     return bytes(out)
 
 
+SEVIYE = (0, 5, 10, 15)  # alfa ve dolgu için dörder düzey: 16 simge
+
+
+def ia4_hucre(maske: bytes, w: int) -> bytes:
+    """Dolgu maskesinden (0/85/170/255) IA4 hücre: alfa = dolgunun 3x3 genişletilmişi (dış hat)."""
+    h = len(maske) // w
+    dolgu = [v // 17 for v in maske]
+    return bytes(
+        max(dolgu[yy * w + xx] for yy in range(max(0, y - 1), min(h, y + 2))
+            for xx in range(max(0, x - 1), min(w, x + 2))) << 4 | dolgu[y * w + x]
+        for y in range(h) for x in range(w))
+
+
 def huff_sik(pixels: bytes) -> bytes:
-    """2 sembollü (0x00/0xFF) basit ağaçla sayfayı sıkıştırır (8 bit/sembol)."""
-    if any(x not in (0, 0xFF) for x in pixels):
-        raise ValueError("basit ağaç yalnız 0x00/0xFF")
+    """16 simgeli dengeli ağaçla (simge başına 4 bit) sayfayı sıkıştırır."""
+    simgeler = [a << 4 | i for a in SEVIYE for i in SEVIYE]
+    kod = {v: k for k, v in enumerate(simgeler)}
+    if any(x not in kod for x in pixels):
+        raise ValueError("beklenmeyen piksel düzeyi")
+    # genişlik öncelikli ağaç: 15 iç düğüm (son 8'inin iki çocuğu da yaprak), 16 yaprak
+    agac = bytes([15]) + bytes((0xC0 if k >= 7 else 0) | k // 2 for k in range(15)) + bytes(simgeler)
     n = len(pixels)
-    outb = bytearray()
-    cur = 0; nb = 0
-    for x in pixels:
-        cur = (cur << 1) | (1 if x else 0); nb += 1
-        if nb == 8:
-            outb.append(cur); cur = 0; nb = 0
-    if nb:
-        outb.append(cur << (8 - nb))
-    outb += b"\x00" * ((4 - len(outb) % 4) % 4)
+    assert n % 2 == 0
+    outb = bytearray(kod[pixels[i]] << 4 | kod[pixels[i + 1]] for i in range(0, n, 2))
+    outb += bytes(-len(outb) % 4)
     rev = b"".join(outb[i:i + 4][::-1] for i in range(0, len(outb), 4))
-    return bytes([0x28, n & 0xFF, (n >> 8) & 0xFF, (n >> 16) & 0xFF, 1, 0xC0, 0x00, 0xFF]) + rev
+    return bytes([0x28, n & 0xFF, (n >> 8) & 0xFF, (n >> 16) & 0xFF]) + agac + rev
 
 
 # ---------------------------------------------------------------- RFNA font
@@ -322,7 +333,7 @@ def rfna_isle(b: bytes) -> tuple[bytes, dict]:
         col, row = rem % f.rows, rem // f.rows
         x0, y0 = 1 + col * (f.cw + 1), 1 + row * (f.ch + 1)
         sb = sheet_dec(g)
-        return [[f.px(sb, x0 + x, y0 + y) >> 4 for x in range(f.cw)] for y in range(f.ch)]
+        return [[f.px(sb, x0 + x, y0 + y) & 15 for x in range(f.cw)] for y in range(f.ch)]
     def bbox(c):
         ys = [y for y, r in enumerate(c) if max(r) > 1]
         xs = [x for x in range(len(c[0])) if any(r[x] > 1 for r in c)]
@@ -351,7 +362,7 @@ def rfna_isle(b: bytes) -> tuple[bytes, dict]:
         return m
     # i'nin noktası var mı?
     i_c = mat_ch("i")
-    prof = [any(v > 1 for v in r) for r in i_c]
+    prof = [any(v > 7 for v in r) for r in i_c]  # kenar yumuşatma pikselleri boşluğu doldurur
     ys = [y for y, q in enumerate(prof) if q]
     y0 = ys[0]; k = y0
     while k < len(prof) and prof[k]:
@@ -360,11 +371,12 @@ def rfna_isle(b: bytes) -> tuple[bytes, dict]:
     while j < len(prof) and not prof[j]:
         j += 1
     dot_rng = (y0, k - 1) if j < len(prof) else None
+    assert dot_rng, "i noktası ayrılamadı"
     if dot_rng:
         dot_src = [i_c[yy][:] for yy in range(dot_rng[0], dot_rng[1] + 1)]
         dot_m = crop(dot_src, bbox(dot_src))
         i_dotless = [row[:] for row in i_c]
-        for yy in range(dot_rng[0], j):
+        for yy in range(j):  # noktanın üstündeki yumuşatma satırı da silinir
             i_dotless[yy] = [0] * len(i_c[0])
         i_dotted = [row[:] for row in i_c]
     else:
@@ -412,14 +424,14 @@ def rfna_isle(b: bytes) -> tuple[bytes, dict]:
     tmp = bytearray(f.sheet_size)
     from native_font_inputs import editable
     for li, (tr, mat) in enumerate(hedefler):
-        generated=bytes(0xFF if v>=6 else 0 for line in mat for v in line)
-        mask=editable(f,cm,tr,hedef_gid[tr],generated)
+        generated=bytes((v + 2) // 5 * 85 for line in mat for v in line)
+        hucre=ia4_hucre(editable(f,cm,tr,hedef_gid[tr],generated), f.cw)
         col, row = li % f.rows, li // f.rows
         x0, y0 = 1 + col * (f.cw + 1), 1 + row * (f.ch + 1)
         for y in range(f.ch):
             for x in range(f.cw):
                 addr = (((y0 + y) // 4) * (f.w // 8) + (x0 + x) // 8) * 32 + ((y0 + y) % 4) * 8 + ((x0 + x) % 8)
-                tmp[addr] = mask[y*f.cw+x]
+                tmp[addr] = hucre[y*f.cw+x]
     comp = huff_sik(bytes(tmp))
     if huff_ac(comp, f.sheet_size) != bytes(tmp):
         raise ValueError("yeni sayfa Huffman turu basarisiz")

@@ -175,7 +175,7 @@ xml_dosyalar = sorted(e.get('external') for e in root.findall('.//file'))
 chk(dosyalar == xml_dosyalar, 'XML dosya listesi')
 disc = sorted(e.get('disc') for e in root.findall('.//file'))
 chk(disc == sorted('/' + d.split('/', 2)[2] for d in dosyalar), 'XML disc yolları')
-chk(len(xml_dosyalar) == 3, 'XML 3 dosya')
+chk(len(xml_dosyalar) == 5, 'XML 5 dosya')  # mesajlar, font, MessageFunc.cnut, HOME menüsü
 
 print('mesaj dosyaları: 2, toplam dize:', sum(len(v) for v in by.values()))
 print('font:', len(fs), '->', len(fd), 'cmap:', len(cm0), '->', len(cm), 'sayfa:', 8)

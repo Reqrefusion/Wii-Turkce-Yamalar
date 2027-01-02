@@ -420,3 +420,12 @@ python -X utf8 araclar/kayis_ciz.py --id RM4P41 --onizle <klasör>
 
 `riivolution_xml.uret` artık var olan `<memory>` satırlarını yeniden üretimde korur.
 
+## Tuş planlı test (Felk Dolphin)
+
+Stok Dolphin yalnız otomatik A basar. Menüye girmek için [Felk'in Python betikli Dolphin sürümü](https://github.com/Felk/dolphin/releases) (`scripting-preview4`) kullanılır; ayrı klasöre açılır.
+
+```powershell
+$env:DOL_EXE="$env:TEMP\opencode\wii\dolphin-felk\Dolphin.exe"; $env:DOL_SPEED="1.0"; $env:DOL_TUSLAR="14:A 20:Down 22:A 30:@0,0"; python -X utf8 araclar/dolphin_test.py 60 tus R7GPAF
+```
+
+`saniye:tuş` 8 kare basar (`A B One Two Plus Minus Home Up Down Left Right`); `saniye:@x,y` imleci (-1..1) orada tutar.

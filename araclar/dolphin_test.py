@@ -86,6 +86,39 @@ def options_for(xml):
             opts.append({'section-name': s.get('name'), 'option-name': o.get('name'), 'choice': 1 if choices else 0})
     return opts
 
+def tus_betigi(plan, yol):
+    """DOL_TUSLAR="12:A 15:Down 18:A 20:@0,-0.5" -> Felk Dolphin betiği (--script).
+
+    saniye:tuş (A B One Two Plus Minus Home Up Down Left Right) 8 kare basılı kalır;
+    saniye:@x,y o andan sonra kumanda imlecini (-1..1) orada tutar.
+    """
+    adimlar = []
+    for parca in plan.split():
+        sn, ne = parca.split(':', 1)
+        deger = tuple(float(v) for v in ne[1:].split(',')) if ne.startswith('@') else ne
+        adimlar.append((round(float(sn) * 60), deger))
+    iz = (yol.parent / 'tus.log').as_posix()
+    yol.write_text(f'''from dolphin import controller, event
+def iz(*a):
+    with open({iz!r}, 'a', encoding='utf-8') as f:
+        print(*a, file=f)
+iz('basladi')
+ADIMLAR = {adimlar!r}
+kare, imlec = 0, None
+while True:
+    await event.frameadvance()
+    kare += 1
+    for bas, ne in ADIMLAR:
+        if isinstance(ne, tuple):
+            if kare >= bas:
+                imlec = ne
+        elif bas <= kare < bas + 8:
+            controller.set_wiimote_buttons(0, {{ne: True}})
+    if imlec:
+        controller.set_wiimote_pointer(0, *imlec)
+''', 'utf8')
+
+
 def shot(h, path):
     x, y, X, Y = win32gui.GetWindowRect(h)
     a, b = X - x, Y - y
@@ -129,13 +162,17 @@ def run(gid, tag, secs, extra=None):
     (c / 'Dolphin.ini').write_text(DOLPHIN_INI.replace('EmulationSpeed = 0.0', 'EmulationSpeed = ' + os.environ.get('DOL_SPEED', '0.0')), 'utf8')
     (c / 'Logger.ini').write_text(LOGGER_INI, 'utf8')
     wiimote_ini = WIIMOTE_INI
-    if os.environ.get('DOL_NOINPUT') == '1':
+    plan = os.environ.get('DOL_TUSLAR')  # betikli girdi: otomatik A basışı kapanır
+    if plan or os.environ.get('DOL_NOINPUT') == '1':
         wiimote_ini = '[Wiimote1]\nSource = 1\nExtension = Nunchuk\n'
     if os.environ.get('DOL_WIIMOTE'):
         wiimote_ini = os.environ['DOL_WIIMOTE'].replace('\\n', '\n')
     (c / 'WiimoteNew.ini').write_text(wiimote_ini, 'utf8')
     (c / 'GFX.ini').write_text('[Settings]\nShowFPS = False\nShowSpeed = False\n', 'utf8')
     args = [str(DOL), '-b', '-u', str(u), '-e', str(target if target is not None else wbfs)]
+    if plan:
+        tus_betigi(plan, root / 'tuslar.py')
+        args += ['--script', str(root / 'tuslar.py')]
     p = subprocess.Popen(args, cwd=str(DOL.parent), startupinfo=subprocess.STARTUPINFO(dwFlags=subprocess.STARTF_USESHOWWINDOW, wShowWindow=4))
     def windows():
         a = []

@@ -1,4 +1,4 @@
-"""Editable binary IA4 native RFNA glyph masks, source and target provenance."""
+"""Editable 4-level fill masks for the added IA4 RFNA glyphs (outline is derived), with provenance."""
 import hashlib,json,os,struct
 from functools import lru_cache
 from pathlib import Path
@@ -23,7 +23,7 @@ def read_mask(r):
  with Image.open(p) as im:
   assert im.mode=='L' and list(im.size)==r['target_roi'][2:]
   b=im.tobytes()
- assert set(b)<=set([0,255]) and sum(v!=0 for v in b)>10,'binary IA4 mask must remain nonblank'
+ assert set(b)<=set([0,85,170,255]) and sum(v!=0 for v in b)>10,'4-level fill mask must remain nonblank'
  return b
 def editable(f,cm,tr,gid,generated):
  if os.environ.get('R7GPAF_FONT_MODE')=='generated':return generated
@@ -45,11 +45,11 @@ def export():
  DIR.mkdir(parents=True,exist_ok=True);glyphs={};raw=g.sheet_ac(f.sheets)
  for tr,base in BASE.items():
   gid=cm[ord(tr)];page,rect=roi(gid,g.rows,g.cols,g.cw,g.ch);assert page==f.sheets
-  px=crop(raw,g.w,rect);assert set(px)<=set([0,255]);png=f'U{ord(tr):04X}.png';im=Image.frombytes('L',(g.cw,g.ch),px);im.save(DIR/png)
+  cell=crop(raw,g.w,rect);px=bytes((v&15)*17 for v in cell);assert y.ia4_hucre(px,g.cw)==cell;png=f'U{ord(tr):04X}.png';im=Image.frombytes('L',(g.cw,g.ch),px);im.save(DIR/png)
   met=b[g.cwdh+16+gid*3:g.cwdh+16+gid*3+3]
   r=dict(codepoint=f'U+{ord(tr):04X}',gid=gid,target_page=page,target_roi=rect,cwdh_metric_hex=met.hex(),base_source=source_metadata(f,cm0,base),donor_sources=[source_metadata(f,cm0,c) for c in DONORS[tr]],recipe=RECIPE[tr],png=png,baseline_pixels_sha256=sha(px),baseline_png_sha256=sha((DIR/png).read_bytes()))
   assert read_mask(r)==px;glyphs[tr]=r
- m=dict(title='R7GPAF',source_sha256=sha(a),baseline_font_sha256=sha(b),source_pages=f.sheets,geometry=[f.rows,f.cols,f.cw,f.ch,f.w,f.h],format='GX IA4 binary 00/FF',source_compressed_page_sha256=[sha(c) for c in f.raw],baseline_new_page_sha256=sha(raw),glyphs=glyphs)
+ m=dict(title='R7GPAF',source_sha256=sha(a),baseline_font_sha256=sha(b),source_pages=f.sheets,geometry=[f.rows,f.cols,f.cw,f.ch,f.w,f.h],format='GX IA4: 4-level fill, outline = 3x3 dilation',source_compressed_page_sha256=[sha(c) for c in f.raw],baseline_new_page_sha256=sha(raw),glyphs=glyphs)
  (DIR/'manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print('EXPORTED 7 native editable glyph masks')
 def verify(fs,fd,cm0,cm,decs,huff_ac):
@@ -75,8 +75,10 @@ def verify(fs,fd,cm0,cm,decs,huff_ac):
   assert r['base_source']==source_proof(BASE[tr]) and r['donor_sources']==[source_proof(x) for x in DONORS[tr]]
   metric=fd[n_met+16+3*gid:n_met+16+3*gid+3].hex();assert metric==r['cwdh_metric_hex']==r['base_source']['cwdh_metric_hex']
   got=crop(decs[page],w,rect)
-  if os.environ.get('R7GPAF_FONT_MODE')=='generated':assert sha(got)==r['baseline_pixels_sha256']
-  else:assert got==read_mask(r)
+  fill=bytes((v&15)*17 for v in got)
+  if os.environ.get('R7GPAF_FONT_MODE')=='generated':assert sha(fill)==r['baseline_pixels_sha256']
+  else:
+   import yama_uret as y;assert got==y.ia4_hucre(read_mask(r),cw)
   x,y,gw,gh=rect;pix={(xx,yy) for yy in range(y,y+gh) for xx in range(x,x+gw)};assert not used&pix;used|=pix
  assert all(decs[-1][((y//4)*(w//8)+x//8)*32+(y%4)*8+x%8]==0 for y in range(h) for x in range(w) if (x,y) not in used)
  print('EDITABLE RFNA HATA 0: 7 crop masks, source metrics and native Huffman page verified')

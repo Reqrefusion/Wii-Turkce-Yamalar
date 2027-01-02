@@ -53,7 +53,7 @@ Her oyunun yalnız ilk 75 saniyesi görüldü; menü ve hikâye içi taranmadı.
 ### 02.01.2027 sonunda durum
 
 - **Düzeltildi, Dolphin'de görüldü:** RMVE69 (harfler, kayış, Nunchuk), RVVP78 (harfler), SNHE69 (harfler), RC8E7D (harfler), RM4P41 ve RLGP64 (kayış).
-- **Bozuk yazı tipi, açık:** R7GPAF. (RM2E69 düzeltildi, Dolphin'de görüldü.)
+- **Bozuk yazı tipi:** R7GPAF ve RM2E69 düzeltildi, Dolphin'de görüldü. R7GPAF'de açılıştaki kayıt sorusu betikli tuşlarla da geçilemedi (yamasız oyunda da aynı); sonraki ekranlar denenmedi.
 - **İngilizce kayış ekranı, açık:** RSVP8P, RVVP78, SAVX5G, SERP4Q, SF8P01, SNHE69, STKE08, R7PP01, R8PP01, RWLP01, RDKE01, R2KP54, RBBP99, RNSE69, RZJP69. Her birinin doku biçimi ayrı.
 - **Sonradan düzeltildi, Dolphin'de görüldü:** RSPP01 ve RHAP01 (kayış ekranı `main.dol` içindeki Yaz0'lu `strap.arc`).
 - R8PP01, RWLP01 ve RDKE01'de görsel henüz bulunamadı: tarananlar arasında kayış dokusu çıkmadı.
