@@ -9,7 +9,7 @@
 | WBFS klasörü | `Call of Duty Modern Warfare Reflex [RJAP52]` |
 | Kaynak imaj | `E:\wbfs\Call of Duty Modern Warfare Reflex [RJAP52]\RJAP52.wbfs` (4034 MiB) |
 | Veri dosyası sayısı | 413 |
-| Durum | Kısmi — 3.600 özgün metin incelendi ve 3.151 çevrildi; gerçek İngilizce arşivler ve fontlar doğrulandı. |
+| Durum | Metinler çevrildi — 8.161 tekil metnin 6.898'i Türkçe (kalanı özel ad ve teknik değer); oyun içi tam tur atılmadı. |
 | Aday dosyalar | U8 arşivi (.arc): 29, CSV tablo: 5, metin (txt/xml/json/ini): 3 |
 | Dosya listesi | [`raporlar/dosya-listeleri/RJAP52.txt`](../raporlar/dosya-listeleri/RJAP52.txt) |
 <!-- OTOMATİK:SON -->
@@ -29,12 +29,12 @@ Bu projede yalnız ihtiyaç duyulan alt klasörler bulunur:
 
 ## Çalışma notları
 
-**Kısmi Türkçe yama.** İngilizce oyun dili için ilk 3.600 tekil satır incelendi;
-3.151 satır çevrildi, 449 satır (özel isim/teknik değer veya sığmayan kısa ifadeler)
-özgün kaldı. Diğer satırlar henüz tamamlanmadı. 2 ek otomatik değişmez kayıt dahil,
-8.161 tekil metnin 3.602'si doldurulmuş, 4.559'u bekliyor. 13.153 fiziksel satır içi
-değerden 5.424'ü değiştirilerek gerçek yama üretildi. HOME, video üzerindeki gömülü
-yazılar, ses/müzik ve diğer dil dosyaları bu sürüme dahil değildir.
+**Metinler Türkçe.** İngilizce oyun dilindeki 8.161 tekil metnin 6.898'i çevrili;
+kalan 1.263'ü özel ad, silah ve harita adı, teknik anahtar veya İngilizceyle aynı yazılan
+değerdir. 13.153 fiziksel değerden 10.133'ü değiştirilir. Telsiz konuşmaları, eğitim
+yönergeleri ve başarımlar menüdeki oyun içinde henüz baştan sona oynanarak görülmedi;
+Dolphin'de yalnız açılış ekranları doğrulandı. Video üzerindeki gömülü yazılar ve sesler
+İngilizcedir.
 
 - WIT'in özgün İngilizce dizininden çıkarılan 51 FF dosyasının her biri native
   `IWffu100` sürüm `0x1A2`, tek zlib akışı ve 32 bayt sınırındaki sıfır dolgusu
