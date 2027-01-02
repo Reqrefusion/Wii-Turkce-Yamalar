@@ -392,6 +392,67 @@ def _sumo() -> list:  # SAVX5G: PTEX kabında CMPR; 4:3 640x480, geniş ekran 64
 OYUNLAR['SAVX5G'] = _sumo()
 
 
+# Wii Zapper kullanım ekranı (640x480 tasarım)
+ZAPPER = [((43, 50, 218, 74), DUZ, [[('Wii Zapper Kullanımı', GRI)]], 'orta'),
+          ((392, 290, 598, 368), DUZ, [[('Wii Kumandasını', KIRMIZI)], [("Wii Zapper'a tam olarak", KIRMIZI)],
+                                       [('yerleştirin.', KIRMIZI)]]),
+          ((30, 404, 610, 434), DUZ, [[("Wii Zapper'ı iki elinizle sıkıca tutun.", MAVI)]], 'orta')]
+
+
+def _pikmin() -> list:  # R9IP01: 32 bayt başlıklı BTI (CMPR), şablon 13-20 piksel yukarıda
+    liste = []
+    for ad, w, k in (('608x456', 608, -10), ('16_9_832x456', 832, 102)):
+        for t in 'AB':
+            ust = ((260 + k, 209, 594 + k, 259), DUZ, ALAN) if t == 'A' else ((282 + k, 209, 594 + k, 309), DUZ, KANCA[2])
+            alt = ((26 + k, 340, 596 + k, 420), KALIN, TUT + [[('Wii Kumandası kılıfını kullanın.', MAVI)]])
+            liste.append((f'/Wii_Strap_Reminder/eu/bti/strap{t}_{ad}_eng.bti', 32, w, 456, 14, 1.0, [ust, alt]))
+    return liste
+
+
+def _punchout() -> list:  # R7PP01: 512x512 CMPR, 640 genişlik 512'ye sıkıştırılmış
+    alt = ((30, 382, 492, 470), KALIN, TUT + [[('Wii Kumandası kılıfını kullanın.', MAVI)]])
+    return [(f'/art/fe/streaming/eu_strap{t}_english.data', 0x800, 512, 512, 14, 0.8, [ust, alt], 'mip')
+            for t, ust in (('a', ((216, 236, 502, 300), DUZ, ALAN)), ('b', ((232, 236, 502, 350), DUZ, KANCA[2])))]
+
+
+def _mw_reflex() -> list:  # RJAP52: 28 bayt başlıklı IWI (CMPR)
+    liste = [(f'/images/strap{t}_640x480_english{ek}.iwi', 28, 640, 480, 14, 1.0, _sablon(t.upper(), True))
+             for t in 'ab' for ek in ('', '_eu')]
+    return liste + [('/images/zap_bh_english.iwi', 28, 640, 480, 14, 1.0, ZAPPER)]
+
+
+OYUNLAR.update({'R9IP01': _pikmin(), 'R7PP01': _punchout(), 'RJAP52': _mw_reflex()})
+
+
+def _ghost_squad(oku, onizle) -> dict:
+    """RGSP8P: her ekran yan yana iki GVR (512x512 + 128x512 CMPR, 32 bayt başlık)."""
+    ekranlar = [(f'strap{t}_640x480_English', _sablon(t, True)) for t in 'AB']
+    ekranlar += [(f'wii_zapper_640x480_{dil}', ZAPPER) for dil in ('en', 'us')]
+    cikti = {}
+    for ad, kutular in ekranlar:
+        yollar = [f'/strap/{ad}_{j}.gvr' for j in (1, 2)]
+        dosyalar = [oku(y) for y in yollar]
+        genislik = (512, 128)
+        im = Image.new('RGBA', (640, 512))
+        for j, (d, w) in enumerate(zip(dosyalar, genislik)):
+            assert d[16:20] == b'GVRT' and d[27] == 14, yollar[j]
+            im.paste(g.ac(d[32:32 + w * 256], w, 512, 14, None), (512 * j, 0))
+        maske = Image.new('L', im.size)
+        for kutu in kutular:
+            ciz(im, 1.0, kutu)
+            maske.paste(255, tuple(kutu[0]))
+        for j, (yol, d, w) in enumerate(zip(yollar, dosyalar, genislik)):
+            kes = (512 * j, 0, 512 * j + w, 512)
+            veri = d[32:32 + w * 256]
+            cikti[yol] = d[:32] + g.kodla(im.crop(kes), veri, 14, None, maske.crop(kes)) + d[32 + w * 256:]
+        if onizle:
+            im.save(onizle / f'RGSP8P_{ad}.png')
+    return cikti
+
+
+OZEL['RGSP8P'] = _ghost_squad
+
+
 def ciz(im: Image.Image, sx: float, kutu) -> None:
     (x0, y0, x1, y1), yazi_tipi, satirlar = kutu[:3]
     orta = "orta" in kutu[3:]
@@ -436,7 +497,7 @@ def uret(id6: str, onizle: Path | None = None) -> int:
             ciktilar = OZEL[id6](lambda disc: s._ozgun(id6, disc, Path(gecici)), onizle)
         for n, (disc, ofs, w, h, fmt, sx, kutular, *sarma) in enumerate(OYUNLAR.get(id6, [])):
             kaynak = ciktilar.get(disc) or s._ozgun(id6, disc, Path(gecici))
-            tam = zlib.decompressobj().decompress(kaynak[16:]) if sarma else kaynak
+            tam = zlib.decompressobj().decompress(kaynak[16:]) if 'zlib' in sarma else kaynak
             boy = s._doku_boyu(w, h, fmt)
             assert len(tam) >= ofs + boy, disc
             veri = tam[ofs:ofs + boy]
@@ -450,7 +511,16 @@ def uret(id6: str, onizle: Path | None = None) -> int:
                 onizle.mkdir(parents=True, exist_ok=True)
                 g.ac(yeni, w, h, fmt, None).save(onizle / f'{id6}_{n}.png')
             tam = tam[:ofs] + yeni + tam[ofs + boy:]
-            if sarma:  # başlıktaki boy = 16 + zlib akışı; sondaki baytlar korunur
+            if 'mip' in sarma:  # küçültülmüş kopyalar da aynı yazıyı taşımalı (yoksa İngilizcesi hayalet gibi görünür)
+                konum = ofs + boy
+                for bol in (2, 4, 8):
+                    wm, hm = w // bol, h // bol
+                    bm = s._doku_boyu(wm, hm, fmt)
+                    kucuk = im.resize((wm, hm), Image.LANCZOS)
+                    tam = tam[:konum] + g.kodla(kucuk, tam[konum:konum + bm], fmt, None,
+                                                Image.new('L', (wm, hm), 255)) + tam[konum + bm:]
+                    konum += bm
+            if 'zlib' in sarma:  # başlıktaki boy = 16 + zlib akışı; sondaki baytlar korunur
                 d = zlib.decompressobj()
                 d.decompress(kaynak[16:])
                 sik = zlib.compress(tam, 6)
