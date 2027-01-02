@@ -96,3 +96,7 @@ Varsayılan üreticiler kaydedilmiş girdileri kullanır. `python -B araclar/fon
 ### 31.12.2026 kaynak dillerle oyun/menü redaksiyonu
 
 75 kaynak eşleşmesi İngilizce, Almanca, Fransızca, İtalyanca ve İspanyolca karşılıklarıyla incelendi; 62 Türkçe ifade, 206 fiziksel kayıt güncellendi. Örnek: `Board` (Aufspringen, Monter, Sali, Montar) için `Tahta` yerine `Kızağa bin`; `Boss` (Jefe final) kısa sınıf adı `Son Rakip`; bayrak yarışındaki değişim `Patenci değişimi`. 424 numaralı Checker kaynak glif dizisi (2210 karakter) metadata/test kapsamındadır ve özgün bırakıldı. Dört teknik akrobasi adı değiştirilmeden Fransızca karşılıkta kanıtlanan ° işaretine geçirildi. Tüm kaynak dil sütunları, native kontrol kodları/satır sayıları, font pikselleri, TLS grafikler ve XML birebir. 22 native metin ONE değişti; 157 FST / 11,007,034 B, 11498 fiziksel çeviri değişen, 3.417 tekil, 632 glif; tam bağımsız HATA 0, cihaz testi yok.
+
+## Menü ve talimat resimleri
+
+`araclar/resim_yazi.py` `us.tls` dokularında İngilizce kalan düz menü ve talimat yazılarını (54 doku, 40 dosya) Türkçe çizer. Var olan yamalı dosyayı temel alır; `dogrula.py` bu dokuları kapsamaz, `araclar/riivolution_dogrula.py` kapsar. Ekranda henüz denenmedi.
