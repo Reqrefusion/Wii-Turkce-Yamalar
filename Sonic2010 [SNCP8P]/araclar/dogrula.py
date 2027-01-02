@@ -60,7 +60,7 @@ def check():
         used=set();physical=modified=arc_count=font_count=0;deltaP=deltaE=0
         for a,b in zip(old,new):
             assert a['FileName']==b['FileName'] and a['ID']==b['ID'] and a['DirName']==b['DirName']
-            target=bool(re.fullmatch(r'ev\d+_seq\.arc|warning\.arc|hint_stg_[ex]\.arc|font\.brfnt',a['FileName'])) or a['FileName'] in ui
+            target=bool(re.fullmatch(r'ev\d+_seq\.arc|warning\.arc|hint_stg_[ex]\.arc|font\.brfnt|strap_e\.arc',a['FileName'])) or a['FileName'] in ui
             if not target:
                 assert a==b
                 for o,d in patches:assert o+len(d)<=a['offset'] or o>=a['offset']+a['FileSize'],a['FileName']
@@ -69,6 +69,8 @@ def check():
                 off,t=a['_offsets'][k];n=8 if t==6 else 4;expected[off:off+n]=changed_meta[off:off+n]
             deltaP+=b['FileSize']-a['FileSize'];deltaE+=b['ExtractSize']-a['ExtractSize']
             first=read(f,a);second=read(ov,b)
+            if a['FileName']=='strap_e.arc':
+                import kayis;assert second==kayis.uygula(first)!=first;continue
             if a['FileName'] in ui:
                 ui_count+=UIV.check(first,second,a['FileName'],ui);ui_arcs+=1;continue
             if a['FileName']=='font.brfnt':

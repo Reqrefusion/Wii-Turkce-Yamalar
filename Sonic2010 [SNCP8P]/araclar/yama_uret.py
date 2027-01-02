@@ -6,6 +6,7 @@ from metin_parcala import ROOT,SOURCE,scan
 sys.path.insert(0,str(ROOT.parent/'araclar'))
 import brfnt_tr as BT
 import sonic_ui as UI
+import kayis
 def align(n,a=32):return (n+a-1)//a*a
 def translation():
     tabs=sorted((ROOT/'ceviri').glob('metin.csv'));rows=[]
@@ -72,7 +73,7 @@ def main():
         if n=='hint_stg_x.arc' and not variant_started:
             # Preserve prior appended CPK overlay bytes, including its final padding.
             append+=bytes(align(len(append),2048)-len(append));variant_started=True
-        if not re.fullmatch(r'ev\d+_seq\.arc|warning\.arc|hint_stg_[ex]\.arc|font\.brfnt',n) and n not in ui: continue
+        if not re.fullmatch(r'ev\d+_seq\.arc|warning\.arc|hint_stg_[ex]\.arc|font\.brfnt|strap_e\.arc',n) and n not in ui: continue
         original=read(f,r)
         if n=='hint_stg_e.arc':
             from hint_variant import verify_e
@@ -85,6 +86,7 @@ def main():
                 assert all(newfont.cmap[k]==v for k,v in font.cmap.items()) and all(ord(c) in newfont.cmap for c in 'ÇçĞğİıÖöŞşÜü')
                 print('FONT',rep,flush=True);changed=0
             elif n in ui:new,changed=UI.patch_archive(original,n,ui)
+            elif n==kayis.ARSIV:new,changed=kayis.uygula(original),0
             else:new,changed=rebuild_u8(original,tr,variant_rows if n=='hint_stg_x.arc' else None)
             compressed=layla_pack(new,128)
             if len(compressed)>=len(new):compressed=new
@@ -92,7 +94,7 @@ def main():
         new,compressed,changed=cache[digest]
         assert layla(compressed)==new
         if n in ui:ui_count+=changed;ui_arcs+=1
-        else:count+=changed;arc_count+=n!='font.brfnt'
+        else:count+=changed;arc_count+=n not in ('font.brfnt',kayis.ARSIV)
         deltaP+=len(compressed)-r['FileSize'];deltaE+=len(new)-r['ExtractSize']
         if len(compressed)<=limits[r['index']]-r['offset']:
             offset=r['offset'];name=f'cpk_{r["index"]:04}.bin';part.append((offset,name,compressed,False));inplace+=1
