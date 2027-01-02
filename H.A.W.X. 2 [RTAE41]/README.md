@@ -61,3 +61,16 @@ Tango_Charlie_360 RGB5A3 için 63 gerçek 16-bit renk/alfa kelimesi, Tango_Charl
 Normal `araclar/yama_uret.py` üreticisi artık `font_assets.py` içindeki PNG-native palette girdilerini tüketir; eski prosedürel glif üretimi yalnız ilk bootstrap için ayrıdır. `python -B araclar/font_assets.py` mevcut kaynak ve maskelerden her iki fontu bellekte üretip mevcut OFF/TPL ile karşılaştırır. `python -B araclar/test_font_assets.py` üç test: değişmeyen maskelerde byte-birebir, bellekte tek piksel düzenlemesi yalnız doğal hücre byte'larını değiştirir ve bağımsız checker beklenmeyen maskesiz değişikliği reddeder, palette değişikliği reddedilir. Önceki dokuz marker/native alias regresyon testi de geçer. `dogrula.py` doğrudan native tile adreslerinde düzenlenebilir maskeye uyan byte'ları, özgün ordered alias/metrics ve hücre dışındaki tüm byte'ları ayrı kontrol eder; kaynak marker görünürlüğü uyarısı korunur.
 
 Mevcut iki OFF/TPL, kaynak dil tabloları, canonical CSV ve bütün yama/XML dahil 10 dosya SHA-256 birebir; HATA 0. Yeni punctuation glifi eklenmedi, mevcut yama diskine yazılmadı. Cihaz testi yapılmadı.
+
+## Yükleme ekranı resimleri (02.01.2027)
+
+`data/textures/loading_screens` altındaki 76 İngilizce resim (kumanda şemaları `c_`, `cm_`, `cp_`,
+`controller_topmode_e` ve Nunchuk uyarısı `info_e`, geniş ekran eşleriyle) Türkçeleştirildi.
+
+```powershell
+python -X utf8 -B araclar/yukleme_ekranlari.py --onizleme <klasör>
+```
+
+Etiketler kırpıntı kimliğiyle tanınır; tanınmayan yeni bir etiket için `--etiketler sayfa.png` ile
+kutular listelenip `KIMLIK` tablosuna eklenir. Yazı tipi Windows'taki Bahnschrift'tir (yalnız resme çizilir).
+Dolphin'de Nunchuk uyarısı Türkçe görüldü; görev içi kumanda şemaları oyunda henüz görülmedi.

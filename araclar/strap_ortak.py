@@ -653,8 +653,18 @@ def _yerinde(hedef: Path, h: dict, m: dict) -> None:
     hedef.write_bytes(yeni)
 
 
+def _yeniden_cizilen(id6: str, hedefler: dict) -> bool:
+    """Bu oyunun bütün kayış dosyaları artık `kayis_ciz.py` ile mi çiziliyor?"""
+    import kayis_ciz  # kayis_ciz bu modülü içe aktardığından burada yüklenir
+    cizilen = {k[0] for k in kayis_ciz.OYUNLAR.get(id6, [])}
+    return bool(cizilen) and set(hedefler) <= cizilen
+
+
 def ekle(id6: str) -> int:
     m = manifest()
+    if _yeniden_cizilen(id6, m["hedefler"][id6]):
+        import kayis_ciz
+        return kayis_ciz.uret(id6)
     riivo = oyun_klasoru(id6) / "yama/riivolution"
     xml = riivo / f"{id6}.xml"
     metin = xml.read_bytes()
@@ -703,11 +713,14 @@ def dogrula(id6: str) -> int:
     riivo = oyun_klasoru(id6) / "yama/riivolution"
     eslemeler = {n.get("disc"): n.get("external")
                  for n in ET.parse(riivo / f"{id6}.xml").getroot().iter("file")}
+    yeni_cizim = _yeniden_cizilen(id6, m["hedefler"][id6])
     for disc, h in m["hedefler"][id6].items():
         dis = f"{id6}/files{disc}"
         if eslemeler.get(disc) != dis:
             raise ValueError(f"{id6}: XML eşlemesi yok: {disc}")
         veri = (riivo / dis).read_bytes()
+        if yeni_cizim:  # içerik kayis_ciz'e aittir; eski özetlerle karşılaştırılmaz
+            continue
         if "konumlar" in h:
             for tpl, beklenen in zip(h["konumlar"], h["dokular"]):
                 o, z = _tpl_dokusu(veri, tpl)

@@ -124,13 +124,20 @@ strap_ortak.dogrula("RTAE41")
 for yama_dugumu in root.findall("patch"):
     for n in [n for n in yama_dugumu.findall("file") if strap_ortak.strap_mi(n.get("disc"))]:
         yama_dugumu.remove(n)
+# Yükleme ekranı resimleri (yukleme_ekranlari.py) ayrı üretilir; burada yalnız varlıkları denetlenir.
+ekran = lambda ad: '/loading_screens/controls/' in ad or '/loading_screens/info_e' in ad
+for yama_dugumu in root.findall("patch"):
+    for n in [n for n in yama_dugumu.findall("file") if ekran(n.get("disc"))]:
+        chk((RI.parent / n.get("external")).is_file(), f'eksik ekran {n.get("external")}')
+        yama_dugumu.remove(n)
 chk(root.find('.//id').get('game') == 'RTAE', 'XML game id')
-dosyalar = sorted(p.relative_to(RI.parent).as_posix() for p in RI.rglob('*') if p.is_file() and not strap_ortak.strap_mi(p))
+dosyalar = sorted(p.relative_to(RI.parent).as_posix() for p in RI.rglob('*') if p.is_file() and not strap_ortak.strap_mi(p) and not ekran(p.as_posix()))
 xml_dosyalar = sorted(e.get('external') for e in root.findall('.//file'))
 chk(dosyalar == xml_dosyalar, f'XML dosya listesi farkı {len(dosyalar)} {len(xml_dosyalar)}')
 disc = sorted(e.get('disc') for e in root.findall('.//file'))
 chk(disc == sorted('/' + d.split('/', 2)[2] for d in dosyalar), 'XML disc yolları')
-chk(len(xml_dosyalar) == 5, 'XML 5 dosya değil')
+temel = [e for e in xml_dosyalar if e.endswith(('english.ccd', '.off', '.tpl')) and ('/ini/' in e or '/fonts/' in e)]
+chk(len(temel) == 5, 'temel 5 dosya (english.ccd + iki font) eksik')  # kalanlar altyazı ve telsiz dosyaları
 
 print('ccd:', len(src), '->', len(dst), 'kayıt', n, 'dize başı', len(starts))
 print('fontlar: 2 Tango TPL/OFF, yeni kodlar', [hex(x) for x in sorted(TR_BYTES)])
