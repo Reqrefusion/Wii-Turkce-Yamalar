@@ -117,3 +117,11 @@ varliklar/magma_font/ içinde REG/HD iki özgün atlasın altı ayrı yeni glifi
 varliklar/sdk_native/ içinde MotionPlus iki RFNT'nin 51 gerçek yeni glifi (27/24), 27 gerçek yerel dil/komşu font donor kaydının kaynak SHA ve glif/ölçü kanıtı, dört HOME RFNT glifi, 14 HOME I4 etiketi ve 16 RGB5A3 native kelime metin ROI (32 fiziksel) saklanır. MotionPlus hedef RFNT metadata iskeleti mevcut byte değerlerinden çıkarılmıştır; tüm eski atlas kaynak dosyadan okunur ve yalnız ek glif pikselleri yazılır. 708 özgün sıcak tonlu strap kenar pikseli korunur.
 
 Normal üreticiler düzenlenebilir maskeleri okur. python -B araclar/magma_assets.py, python -B araclar/sdk_assets.py, python -B araclar/yama_uret.py --check yazmadan gerçek 24 payload/XML byte-birebir ve tam python -B araclar/dogrula.py HATA 0; ABE 42/9197 öğe, 17 font kaynağı, MotionPlus iki RFNT 12/12 Türkçe, 16 strap fiziksel hedef. Canonical çeviri, mevcut yama, kaynak disk ve medya değişmedi. Cihaz testi yapılmadı.
+
+## Yükleme ipuçları (02.01.2027)
+
+`logos/Splash/Tips_en_0…12.tpl` resimlerindeki İngilizce ipuçları `araclar/ipucu_ekranlari.py` ile
+Türkçeleştirilir (yazı tipi Consolas, özgündeki gibi eş aralıklı küçük büyük harf). `yama_uret.py`
+bunları yamaya kendisi ekler; yalnız önizleme için `--onizleme <klasör>` kullanılır.
+`Tips_en_13` (“THE END” el yazısı çizimi) olduğu gibi bırakıldı: benzer bir yazı tipi yok.
+Oyunda henüz görülmedi (ipuçları bölüm yüklenirken çıkar).

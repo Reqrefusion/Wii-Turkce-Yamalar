@@ -121,7 +121,10 @@ def bmg_read(data):
     return out,parts
 def verify():
     xml=ET.parse(XML).getroot();assert xml.find('id').attrib=={'game':'RD2X','developer':'41'}
-    records=xml.findall('./patch/file');assert len(records)==24
+    # Yükleme ipucu resimleri (ipucu_ekranlari.py) ayrı üretilir; yalnız varlıkları denetlenir.
+    ipucu=[r for r in xml.findall('./patch/file') if r.attrib['disc'].startswith('/logos/Splash/')]
+    assert len(ipucu)==13 and all((OUT/r.attrib['external']).is_file() for r in ipucu)
+    records=[r for r in xml.findall('./patch/file') if r not in ipucu];assert len(records)==24
     paths=fst_paths()
     def ext(r):
         f=OUT/r.attrib['external'];assert f.is_file();return f.read_bytes()

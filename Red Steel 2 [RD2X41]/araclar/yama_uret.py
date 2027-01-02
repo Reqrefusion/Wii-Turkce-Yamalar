@@ -62,6 +62,9 @@ def make():
     for name in sorted(k for k in payloads if k.startswith(home.PREFIX)):file('/'+name,name,whole=True)
     payloads.update(strap.payloads())
     for name in sorted(k for k in payloads if k.startswith(strap.PREFIX)):file('/'+name,name,whole=True)
+    import ipucu_ekranlari  # İngilizce yükleme ipucu resimleri
+    ipuclari=ipucu_ekranlari.payloads();payloads.update(ipuclari)
+    for name in sorted(ipuclari):file('/'+name,name,whole=True)
     ET.indent(root,space='  ')
     xml=ET.tostring(root,encoding='utf-8',xml_declaration=True)
     return payloads,xml,manifest
