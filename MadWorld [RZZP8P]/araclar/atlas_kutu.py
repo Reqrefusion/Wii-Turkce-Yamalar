@@ -19,6 +19,8 @@ from PIL import Image, ImageDraw, ImageFont
 OYUN = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(OYUN.parent / "araclar"))
 import gorsel_metin as G  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import baslik_harf  # noqa: E402
 
 ID6 = "RZZP8P"
 DISK = "etc/core_us.idd"
@@ -105,6 +107,14 @@ def main() -> None:
     _, tab = struct.unpack_from(">II", b, TPL + 4)
     cikti = bytearray(b)
     onizle = []
+    # başlık etiketleri oyunun kendi harfleriyle dizilir; harfler özgün iki atlastan alınır
+    ozgun = {}
+    for no in YAZILAR:
+        h, pl = struct.unpack_from(">II", b, TPL + tab + no * 8)
+        _, _, fmt, off = struct.unpack_from(">HHII", b, TPL + h)
+        ozgun[no] = G.ac(b[TPL + off:TPL + off + 1024 * 1024 // 2], 1024, 1024, fmt,
+                         palet_coz(b, TPL + pl)).convert("RGBA")
+    lib = baslik_harf.kutuphane(ozgun)
     for no, liste in YAZILAR.items():
         h, pl = struct.unpack_from(">II", b, TPL + tab + no * 8)
         boy, en, fmt, off = struct.unpack_from(">HHII", b, TPL + h)
@@ -132,6 +142,7 @@ def main() -> None:
             yeni.paste((0, 0, 0, 255), (px, py), m)
             maske.paste(255, (sol - 2, ust - 1, sag + 2, alt + 1))
             maske.paste(255, (px, py), m.point(lambda v: 255 if v > 20 else 0))
+        baslik_harf.ciz(ozgun, no, yeni, maske, lib)
         kod = G.kodla(yeni, veri, fmt, pal, maske)
         cikti[TPL + off:TPL + off + len(kod)] = kod
         onizle.append((im, G.ac(kod, en, boy, fmt, pal).convert("RGBA")))

@@ -87,3 +87,5 @@ python -X utf8 -B araclar/dogrula.py
 ## Arayüz atlası kutu yazıları
 
 `araclar/atlas_kutu.py` `etc/core_us.idd` içindeki beyaz kutu yazılarını (zorluk seçimi, kayıt silme/kopyalama soruları, menü adları) Türkçeleştirir; yazı tipi Electrolize (OFL). Oyunda henüz görülmedi. Kesik uçlu başlık yazıları (NOW LOADING, FINISH, bölüm ve mod adları) için yeterince benzeyen yazı tipi bulunamadığından İngilizce kaldı. Açılıştaki Nunchuk uyarısı ile “PRESS A” da henüz İngilizce.
+
+Büyük başlık etiketleri (YÜKLENİYOR, BİTİR!, mod adları vb.) `araclar/baslik_harf.py` ile oyunun kendi İngilizce etiketlerinden kesilen harflerle dizilir; ayrı yazı tipi kullanılmaz. Oyun içinde bu ekranlar henüz görülmedi.
