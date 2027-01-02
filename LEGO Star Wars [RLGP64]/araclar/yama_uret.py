@@ -378,6 +378,22 @@ def metin_yamala(tr, entries_font):
     return rapor
 
 
+# main.dol içindeki metinler (dil seçiminden önce görünür): "Nunchuk'u bağlayın" uyarısı ve "English" etiketi.
+# "Türkçe" 8 bayt olup yerine sığmadığından Fransızca uyarının yerine yazılır, etiket işaretçisi oraya çevrilir.
+BELLEK = [
+    '    <memory offset="0x8041cdc8" value="576969204b756d616e64617961204e756e6368756b20656b6c6579696e00" original="436f6e6e65637420746865204e756e6368756b20746f2074686520576969" />',
+    '    <memory offset="0x8041cdf0" value="54c3bc726bc3a76500" original="566575696c6c657a20" />',
+    '    <memory offset="0x806cfff0" value="8041cdf0" original="806cffe8" />',
+]
+
+
+def bellek_ekle(xml):
+    veri = xml.read_bytes()
+    nl = b"\r\n" if b"\r\n" in veri else b"\n"
+    i = veri.rindex(b"\n", 0, veri.index(b"</patch>")) + 1
+    xml.write_bytes(veri[:i] + b"".join(x.encode() + nl for x in BELLEK) + veri[i:])
+
+
 def main():
     if not TEXT_DIR.is_dir():
         raise SystemExit(f"Kaynak bulunamadı: {TEXT_DIR} (önce wii_cek.py ile çıkarın)")
@@ -392,6 +408,7 @@ def main():
     toplam = sum(p.stat().st_size for p in dosyalar)
     print("Değişen satırlar:", rapor)
     print(f"{len(dosyalar)} dosya, {toplam / 1024:.1f} KB -> {RI_KLASOR}")
+    bellek_ekle(YAMA / "riivolution" / (ID6 + ".xml"))
     print(f"XML: {YAMA / 'riivolution' / (ID6 + '.xml')}")
 
 

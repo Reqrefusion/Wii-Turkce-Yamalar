@@ -30,5 +30,8 @@
     <file disc="/Wii/StrapScreens/us/ENGLISH_STRAPA_WS.CTX" external="RLGP64/files/Wii/StrapScreens/us/ENGLISH_STRAPA_WS.CTX" />
     <file disc="/Wii/StrapScreens/us/ENGLISH_STRAPB.CTX" external="RLGP64/files/Wii/StrapScreens/us/ENGLISH_STRAPB.CTX" />
     <file disc="/Wii/StrapScreens/us/ENGLISH_STRAPB_WS.CTX" external="RLGP64/files/Wii/StrapScreens/us/ENGLISH_STRAPB_WS.CTX" />
+    <memory offset="0x8041cdc8" value="576969204b756d616e64617961204e756e6368756b20656b6c6579696e00" original="436f6e6e65637420746865204e756e6368756b20746f2074686520576969" />
+    <memory offset="0x8041cdf0" value="54c3bc726bc3a76500" original="566575696c6c657a20" />
+    <memory offset="0x806cfff0" value="8041cdf0" original="806cffe8" />
   </patch>
 </wiidisc>
