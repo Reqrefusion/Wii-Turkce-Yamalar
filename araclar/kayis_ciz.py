@@ -550,6 +550,127 @@ def donkey_kong_uret(id6: str, onizle: Path | None = None) -> int:
     return _parca_yaz(id6, parcalar)
 
 
+def _dol_oku(id6: str) -> bytes:
+    with tempfile.TemporaryDirectory() as gecici:
+        subprocess.run([str(s.ARAC / 'wit/wit.exe'), 'extract', str(next(s.WBFS.glob(f'*/{id6}.wbfs'))),
+                        '--psel', 'data', '--pmode', 'none', '--files', '+/sys/main.dol', '--dest', gecici + '/x'],
+                       check=True, capture_output=True)
+        return (Path(gecici) / 'x/sys/main.dol').read_bytes()
+
+
+def _bellek_yaz(id6: str, dol: bytes, yamalar: list) -> int:
+    """[(main.dol konumu, yeni bayt, ad)] -> <memory> satırları (özgün bayt denetimli)."""
+    riivo = s.oyun_klasoru(id6) / 'yama/riivolution'
+    xml = riivo / f'{id6}.xml'
+    metin = xml.read_bytes()
+    nl = b'\r\n' if b'\r\n' in metin else b'\n'
+    off, adr, boy = (struct.unpack_from('>18I', dol, i) for i in (0, 0x48, 0x90))
+    (riivo / f'{id6}_strap').mkdir(exist_ok=True)
+    satirlar = []
+    for ofs, veri, ad in yamalar:
+        ram = next(a + ofs - o for o, a, n in zip(off, adr, boy) if o <= ofs < o + n)
+        (riivo / f'{id6}_strap' / f'{ad}.bin').write_bytes(veri)
+        satirlar.append((f'    <memory offset="0x{ram:08x}" valuefile="{id6}_strap/{ad}.bin" '
+                         f'original="{dol[ofs:ofs + len(veri)].hex()}" />').encode() + nl)
+    metin = b''.join(l for l in metin.splitlines(True) if f'{id6}_strap/'.encode() not in l)
+    i = metin.rindex(b'\n', 0,metin.rindex(b'</patch>')) + 1
+    xml.write_bytes(metin[:i] + b''.join(satirlar) + metin[i:])
+    return len(satirlar)
+
+
+def _lz10_ac(d: bytes) -> tuple[bytes, int]:
+    """(açılmış veri, tüketilen bayt sayısı)."""
+    n, i = int.from_bytes(d[1:4], 'little'), 4
+    o = bytearray()
+    while len(o) < n:
+        bayrak, i = d[i], i + 1
+        for bit in range(7, -1, -1):
+            if len(o) >= n:
+                break
+            if bayrak >> bit & 1:
+                uz, geri = (d[i] >> 4) + 3, ((d[i] & 15) << 8 | d[i + 1]) + 1
+                i += 2
+                for _ in range(uz):
+                    o.append(o[-geri])
+            else:
+                o.append(d[i])
+                i += 1
+    return bytes(o), i
+
+
+def _lz10_sikistir(d: bytes) -> bytes:
+    """En iyi ayrıştırmalı LZ10: özgün yuvaya sığsın diye (eşit 9 bit, eşleşme 17 bit)."""
+    n, zincir, eslesme = len(d), {}, []
+    for i in range(n):
+        en, geri, sinir = 0, 0, min(18, n - i)
+        adaylar = zincir.get(d[i:i + 3], [])
+        for p in reversed(adaylar[-256:]):
+            if i - p > 4096:
+                break
+            u = 3
+            while u < sinir and d[p + u] == d[i + u]:
+                u += 1
+            if u > en and u <= sinir:
+                en, geri = u, i - p
+                if u == sinir:
+                    break
+        eslesme.append((en, geri))
+        zincir.setdefault(d[i:i + 3], []).append(i)
+    bedel, secim = [0] * (n + 1), [1] * n
+    for i in range(n - 1, -1, -1):
+        bedel[i] = bedel[i + 1] + 9
+        for u in range(3, eslesme[i][0] + 1):
+            if bedel[i + u] + 17 < bedel[i]:
+                bedel[i], secim[i] = bedel[i + u] + 17, u
+    o, i = bytearray([0x10]) + n.to_bytes(3, 'little'), 0
+    while i < n:
+        yer, bayrak = len(o), 0
+        o.append(0)
+        for bit in range(7, -1, -1):
+            if i >= n:
+                break
+            u = secim[i]
+            if u == 1:
+                o.append(d[i])
+            else:
+                geri = eslesme[i][1] - 1
+                o += bytes([(u - 3) << 4 | geri >> 8, geri & 255])
+                bayrak |= 1 << bit
+            i += u
+        o[yer] = bayrak
+    return bytes(o)
+
+
+def paper_mario_uret(id6: str, onizle: Path | None = None) -> int:
+    """R8PP01: main.dol içinde LZ10'lu TPL'ler (608x456 ve 832x456 İngilizce), aynı yuvaya."""
+    dol = _dol_oku(id6)
+    yamalar = []
+    for ofs, en, k_, ad in ((0x3D9988, 608, 0, 'strap43'), (0x3E2DF0, 832, 112, 'strap169')):
+        duz, yer = _lz10_ac(dol[ofs:])
+        bas, boy = s._tpl_dokusu(duz, 0)
+        assert boy == en * 456 // 2, ad
+        veri = duz[bas:bas + boy]
+        im = g.ac(veri, en, 456, 14, None)
+        maske = Image.new('L', im.size)
+        for kutu in (((256 + k_, 212, 600 + k_, 262), DUZ, ALAN), ((26 + k_, 372, 596 + k_, 424), KALIN, TUT)):
+            ciz(im, 1.0, kutu)
+            maske.paste(255, tuple(kutu[0]))
+        u = bytearray(duz)
+        u[bas:bas + boy] = g.kodla(im, veri, 14, None, maske)
+        yeni = _lz10_sikistir(bytes(u))
+        assert len(yeni) <= yer and _lz10_ac(yeni)[0] == bytes(u), (ad, len(yeni), yer)
+        if onizle:
+            onizle.mkdir(parents=True, exist_ok=True)
+            g.ac(bytes(u[bas:bas + boy]), en, 456, 14, None).save(onizle / f'{id6}_{ad}.png')
+        yamalar.append((ofs, yeni, ad))
+    # "yatay tutun" balonu düz metindir; oyunun font kodlamasında ı = 0x83
+    eski = b'Hold the Wii Remote sideways.\0\0\0'
+    yeni = 'Wii Kumandasını yatay tutun.'.replace('ı', '\x83').encode('latin-1').ljust(len(eski), b'\0')
+    assert dol[0x332154:0x332154 + len(eski)] == eski
+    yamalar.append((0x332154, yeni, 'yatay'))
+    return _bellek_yaz(id6, dol, yamalar)
+
+
 def parca_uret(id6: str, onizle: Path | None = None) -> int:
     riivo = s.oyun_klasoru(id6) / 'yama/riivolution'
     xml = riivo / f'{id6}.xml'
@@ -881,8 +1002,8 @@ def main() -> None:
     ap.add_argument('--id', action='append')
     ap.add_argument('--onizle', type=Path)
     a = ap.parse_args()
-    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99', 'SF8P01']:
-        uretici = {'RSFP99': muramasa_uret, 'SF8P01': donkey_kong_uret}.get(id6) or (dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret)
+    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99', 'SF8P01', 'R8PP01']:
+        uretici = {'RSFP99': muramasa_uret, 'SF8P01': donkey_kong_uret, 'R8PP01': paper_mario_uret}.get(id6) or (dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret)
         adet = uretici(id6, a.onizle)
         print(id6, adet, 'ekran/doku yazıldı')
 
