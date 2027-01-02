@@ -11,12 +11,12 @@
   <patch id="tr_patch">
     <!-- Türkçe yerelleştirme (localisation.itf_language_english.loc8); fontlar TFN Türkçe gliflerini zaten içerir -->
     <file disc="/bundle_wii.ipk" external="S2UP41/files/bundle_wii.ipk" />
+    <file disc="/HomeButton2/homeBtn_ENG.arc" external="S2UP41/files/HomeButton2/homeBtn_ENG.arc" />
     <file disc="/logos/strap/noe/strap_en_169_0.tpl" external="S2UP41/files/logos/strap/noe/strap_en_169_0.tpl" />
     <file disc="/logos/strap/noe/strap_en_169_1.tpl" external="S2UP41/files/logos/strap/noe/strap_en_169_1.tpl" />
     <file disc="/logos/strap/noe/strap_en_43_0.tpl" external="S2UP41/files/logos/strap/noe/strap_en_43_0.tpl" />
     <file disc="/logos/strap/noe/strap_en_43_1.tpl" external="S2UP41/files/logos/strap/noe/strap_en_43_1.tpl" />
     <file disc="/logos/strap/noe/strap_en_MP_169_0.tpl" external="S2UP41/files/logos/strap/noe/strap_en_MP_169_0.tpl" />
     <file disc="/logos/strap/noe/strap_en_MP_43_0.tpl" external="S2UP41/files/logos/strap/noe/strap_en_MP_43_0.tpl" />
-    <file disc="/HomeButton2/homeBtn_ENG.arc" external="S2UP41/files/HomeButton2/homeBtn_ENG.arc" />
   </patch>
 </wiidisc>
