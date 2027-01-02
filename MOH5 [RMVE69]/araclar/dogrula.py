@@ -114,7 +114,8 @@ def main():
   stale+=verify_viv((src/name).read_bytes(),geri_viv((OUT/name).read_bytes()),r);expected.add('/data/'+name)
  assert len(guard['fonts'])==8 and len(guard['viv'])==19 and stale==13 and len(expected)==27
  expected|=verify_loc(a.loc_source)
- root=ET.parse(ROOT/'yama/riivolution/RMVE69.xml').getroot();tum=[f for f in root.iter('file') if not f.get('disc').startswith('/data/strap/')]  # kayis_ciz.py;files=[f for f in tum if f.get('offset') is None];parca=[f for f in tum if f.get('offset') is not None]
+ root=ET.parse(ROOT/'yama/riivolution/RMVE69.xml').getroot();tum=[f for f in root.iter('file') if not f.get('disc').startswith(('/data/strap/','/data/loading/'))]  # kayis_ciz.py ve yukleme_resmi.py satirlari haric
+ files=[f for f in tum if f.get('offset') is None];parca=[f for f in tum if f.get('offset') is not None]
  assert {f.get('disc') for f in files}==expected and len(files)==34
  for f in files:assert f.get('external')=='RMVE69/files'+f.get('disc')
  yamali={}
@@ -128,7 +129,7 @@ def main():
   while i>=0:
    n=int.from_bytes(b[i+4:i+8],'little');assert d[i:i+8]==b[i:i+8];glyph+=font_denetle(b[i:i+n],bytes(d[i:i+n]),disc);fontlar+=1;i=b.find(b'FntG',i+4)
  assert parca and fontlar
- actual={'/data/'+p.relative_to(OUT).as_posix() for p in OUT.rglob('*') if p.is_file() and 'strap' not in p.parts};assert actual==expected
+ actual={'/data/'+p.relative_to(OUT).as_posix() for p in OUT.rglob('*') if p.is_file() and 'strap' not in p.parts and 'loading' not in p.parts};assert actual==expected
  fst=_source_files();fst={x[len('./files'):] for x in fst if x.startswith('./files/')};assert expected|set(yamali)<=fst
  print('HATA 0:',glyph,'Türkçe yuva;',fontlar,'gömülü font kopyası;',len(parca),'parça yaması (4 bayta hizalı); 34 tam dosya')
 if __name__=='__main__':main()
