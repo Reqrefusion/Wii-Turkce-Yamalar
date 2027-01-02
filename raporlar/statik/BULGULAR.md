@@ -99,9 +99,8 @@ Doğrulayıcılar: RE4, Smash `arc_dogrula.py`, MOH `dogrula.py` ve Just Dance (
 Açık kalanlar:
 
 - **RJ2E52 kayış ekranı:** Bink video; kodlayıcı (RAD Video Tools) kurulmadan değiştirilemiyor.
-- **Resim yazısı:** MadWorld mücadele modu adları (ROCKET REAMER, MAN DARTS vb.), RANDOM ve küçük font
-  atlasındaki BEST/TIME/HIGH/KILL/YES/CANCEL gibi sözcükler; RKMP5D kumanda ekranı (dil etiketleri çizimin
-  üstüne biniyor); Bomberman oyun içi grafikleri; RE4 karışık mağaza/sonuç etiketleri; Cars Race-O-Rama
+- **Resim yazısı:** MadWorld mücadele modu adları (ROCKET REAMER, MAN DARTS vb.; özel ad sayıldı); RKMP5D kumanda ekranı (dil etiketleri çizimin
+  üstüne biniyor); Bomberman oyun içi grafikleri; RE4 kılavuz fotoğraflarının içindeki küçük oyun arayüzü yazıları; Cars Race-O-Rama
   küçük "LOADING" simgesi (dosyası bulunamadı).
 - **Kaynağı bulunamadı:** STKE08 "There is no Save Data." ve GameCube kumandası uyarısı. `main.dol` ile
   `fpack` altındaki menu, cmn, game, mini, tcg, eft, story, stg, gallary, chr üyeleri arandı; yalnız chrtex
@@ -122,3 +121,5 @@ Açık kalanlar:
 | Medal of Honor Vanguard | Yükleme ekranındaki "LOADING" → "YÜKLENİYOR" | Ekranda denenmedi |
 | MadWorld | Arayüz atlasındaki 22 soru ve menü kutusu | Kesik uçlu başlık yazıları (NOW LOADING, FINISH, bölüm ve mod adları): yeterince benzer yazı tipi yok. Kutular oyunda görülmedi, yalnız açılış denendi |
 | Pandora's Tower | Başlık ekranı daha önce | "Game Over": dafont korku kategorisinin ilk sayfasında yeterince benzer yazı tipi yok; özgün bırakıldı |
+| MadWorld (küçük font) | BEST/TIME/HIGH/KILL/SCORE/HARD/YES/CANCEL sözcükleri ve RANDOM → "RASTGELE" | Menüler oyunda görülmedi, yalnız açılış denendi |
+| Resident Evil 4 | 19 oyun kılavuzu sayfası ve bölüm kartı (`araclar/resim_el.py`); sonuç ekranı, dükkân düğmeleri, "sıradaki bölüm" şeridi, görev başlangıcı ve kamera ipuçları (`araclar/etiket_el.py`) | STEREO ve Dolby adları özgün; ekranda denenmedi |
