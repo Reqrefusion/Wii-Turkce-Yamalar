@@ -1,5 +1,6 @@
 """Advanced extra UI and gallery text producer; keeps all non-target bytes."""
 from story_uret import *
+from PIL import Image
 from sonic_fco_full import fco_full,pack_full
 def extra_catalog():
  out={}
@@ -65,6 +66,60 @@ def mutate_extra(data,pre,idx,cat,mapping,path,cnt):
  if not repl:return data
  assert len({x[0] for x in entries+extra})==len(entries)+len(extra)
  return pack_one([(n,repl.get(n,d)) for n,d in entries]+extra)
+def lz11_en_iyi(veri,derinlik=400):
+ """En iyi ayrıştırmalı LZ11. Açılış paketinin sıkıştırılmış hali asıldan büyük olursa ekran kararıyor;
+ oyunun açıcısı 1 uzaklığını da kaldırmadığı için en küçük geri uzaklık 2."""
+ n=len(veri);zincir={};boylar=[0]*n;uzaklar=[0]*n
+ for i in range(n-2):
+  anahtar=veri[i:i+3];liste=zincir.setdefault(anahtar,[]);sinir=min(n-i,0x10110);en=0
+  for j in liste[:-derinlik-1:-1]:
+   if i-j>4096:break
+   if i-j<2 or (en and (en>=sinir or veri[j+en]!=veri[i+en])):continue
+   u=3
+   while u<sinir and veri[j+u]==veri[i+u]:u+=1
+   if u>en:
+    en=u;uzaklar[i]=i-j
+    if u==sinir:break
+  boylar[i]=en;liste.append(i)
+ bedel=[0]*(n+1);secim=[1]*n
+ for i in range(n-1,-1,-1):
+  iyi=bedel[i+1]+9;sec=1;en=boylar[i]
+  if en>=3:
+   for ilk,son,agirlik in ((3,16,17),(17,272,25),(273,0x10110,33)):
+    ust=min(son,en)
+    if ust<ilk:break
+    dilim=bedel[i+ilk:i+ust+1] if ust-ilk<300 else bedel[i+ust-299:i+ust+1]
+    taban=ilk if ust-ilk<300 else ust-299
+    m=min(dilim)
+    if m+agirlik<iyi:iyi=m+agirlik;sec=taban+dilim.index(m)
+  bedel[i]=iyi;secim[i]=sec
+ o=bytearray(b'\x11'+n.to_bytes(3,'little'));i=0
+ while i<n:
+  yer=len(o);bayrak=0;o.append(0)
+  for bit in range(7,-1,-1):
+   if i>=n:break
+   boy=secim[i]
+   if boy==1:o.append(veri[i])
+   else:
+    bayrak|=1<<bit;u=uzaklar[i]-1
+    if boy<=16:o+=bytes(((boy-1)<<4|u>>8,u&255))
+    elif boy<=272:
+     v=boy-17;o+=bytes((v>>4,(v&15)<<4|u>>8,u&255))
+    else:
+     v=boy-273;o+=bytes((0x10|v>>12,v>>4&255,(v&15)<<4|u>>8,u&255))
+   i+=boy
+  o[yer]=bayrak
+ return bytes(o)
+def one_wii_kopyasi(root):
+ """Avrupa diski İngilizce açılışta /one_wii/startup_save.onz okuyor. Açılışta belleğe sığması için
+ yalnız öteki dillerin kullandığı ikinci harf dokusu küçültülür (İngilizce hücreler 000 ve tr_ dokularını kullanır)."""
+ d=lz11dec((root/'RSVP8P/files/one_wii_lUS/startup_save.onz').read_bytes());ust=one(d);yeni=[]
+ for n,v in ust:
+  if n=='caution_message.one':
+   v=pack_one([(m,pack_gvr(Image.new('L',(8,8))) if m=='CautionMessage_Caution_001.gvr' else w) for m,w in one(v)])
+  yeni.append((n,v))
+ paket=lz11_en_iyi(pack_one(yeni));assert lz11dec(paket)==pack_one(yeni) and len(paket)<=174919,len(paket)
+ q=root/'RSVP8P/files/one_wii/startup_save.onz';q.parent.mkdir(parents=True,exist_ok=True);q.write_bytes(paket)
 def build_extra(src=DEFAULT):
  cat=extra_catalog();idx=extra_index();rc=collections.Counter(sourcekey(r['EN']) for v in idx.values() for rs in v.values() for r in rs)
  assert set(rc)==set(cat) and all(rc[k]==int(v['adet']) for k,v in cat.items())
@@ -83,6 +138,8 @@ def build_extra(src=DEFAULT):
  for c in list(patch):
   if c.get('disc','').removeprefix('/one_wii_lUS/') in idx:patch.remove(c)
  for p in sorted(manifest):ET.SubElement(patch,'file',disc='/one_wii_lUS/'+p,external='RSVP8P/files/one_wii_lUS/'+p,resize='true')
+ one_wii_kopyasi(ROOT)
+ ET.SubElement(patch,'file',disc='/one_wii/startup_save.onz',external='RSVP8P/files/one_wii/startup_save.onz',resize='true')
  from sonic_home import append_home
  append_home(ROOT,patch)
  from gvr_grafik import append_graphics
