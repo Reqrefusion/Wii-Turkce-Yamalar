@@ -26,7 +26,7 @@ def main():
  prior=json.loads(loc_native.GUARD.read_text(encoding='utf8'))['prior_payloads']
  assert len(outputs)==27 and {p.relative_to(OUT).as_posix():sha(v) for p,v in outputs.items()}==prior
  outputs.update({OUT/name:data for name,data in loc_native.outputs(a.loc_source).items()})
- assert len(outputs)==34 and not [p for p in OUT.rglob('*') if p.is_file() and p not in outputs]
+ assert len(outputs)==34 and not [p for p in OUT.rglob('*') if p.is_file() and p not in outputs and 'strap' not in p.parts]  # strap: araclar/kayis_ciz.py
  # Doğrulamalardan sonra: metinler ve tek dosya fontlar sıra tabanlı harf yuvalarına çevrilir.
  with (ROOT/'ceviri/loc_tr.csv').open(encoding='utf-8-sig',newline='') as f:dolu=set(''.join(tr.values()))|{c for r in csv.DictReader(f) for c in r['TR']}
  for p,data in list(outputs.items()):
