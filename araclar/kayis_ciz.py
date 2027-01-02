@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import struct
 import subprocess
+import io
 import sys
 import tempfile
 import zlib
@@ -531,6 +532,152 @@ def parca_uret(id6: str, onizle: Path | None = None) -> int:
     return len(satirlar)
 
 
+def _kaydir(kutular: list, dy: int) -> list:
+    return [((x0, y0 + dy, x1, y1 + dy), *kalan) for (x0, y0, x1, y1), *kalan in kutular]
+
+
+def _hawx() -> list:  # RTAE41: TPL RGB565; geniş ekran için ayrı 856x480
+    return [(f'/data/textures/loading_screens/wriststrap/{ad}{g_}.tpl', 64, w, 480, 4, 1.0, _sablon(t, True, k=k_))
+            for ad, t in (('wriststrap1_e', 'A'), ('wriststrap_e', 'B')) for g_, w, k_ in (('', 640, 0), ('w', 856, 108))]
+
+
+OYUNLAR.update({'RTAE41': _hawx(), 'RVYP52': _mw_reflex()})
+
+
+def _lzss_ac(d: bytes) -> bytes:
+    """Vanillaware FCMP: 12 bayt başlık + 4 KiB pencereli klasik LZSS."""
+    n, i = int.from_bytes(d[4:8], 'little'), 12
+    o, pencere, r = bytearray(), bytearray(4096), 0xFEE
+    while len(o) < n:
+        bayrak, i = d[i], i + 1
+        for bit in range(8):
+            if len(o) >= n:
+                break
+            if bayrak >> bit & 1:
+                cikan, i = [d[i]], i + 1
+            else:
+                p, uz = d[i] | (d[i + 1] & 0xF0) << 4, (d[i + 1] & 15) + 3
+                i += 2
+                cikan = None
+            for j in range(uz if cikan is None else 1):
+                c = pencere[(p + j) & 4095] if cikan is None else cikan[0]
+                o.append(c)
+                pencere[r] = c
+                r = (r + 1) & 4095
+    return bytes(o)
+
+
+def _lzss_sikistir(d: bytes, baslik: bytes) -> bytes:
+    n, i, zincir = len(d), 0, {}
+    o = bytearray(baslik[:4]) + n.to_bytes(4, 'little') + baslik[8:12]
+
+    def ekle(p):
+        if p + 3 <= n:
+            zincir.setdefault(d[p:p + 3], []).append(p)
+    while i < n:
+        yer, bayrak = len(o), 0
+        o.append(0)
+        for bit in range(8):
+            if i >= n:
+                break
+            en, bas, sinir = 0, 0, min(18, n - i)
+            for p in reversed(zincir.get(d[i:i + 3], [])[-32:]):
+                if i - p > 4000:
+                    break
+                u = 3
+                while u < sinir and d[p + u] == d[i + u]:
+                    u += 1
+                if u > en:
+                    en, bas = u, p
+                    if u == sinir:
+                        break
+            if en < 3:
+                bayrak |= 1 << bit
+                o.append(d[i])
+                ekle(i)
+                i += 1
+                continue
+            konum = (0xFEE + bas) & 4095
+            o += bytes([konum & 255, konum >> 4 & 0xF0 | en - 3])
+            for p in range(i, i + en):
+                ekle(p)
+            i += en
+        o[yer] = bayrak
+    return bytes(o)
+
+
+def muramasa_uret(id6: str, onizle: Path | None = None) -> int:
+    """RSFP99: PAL İngilizce kayışı main.dol içine gömülü FCMP bloğu (diskteki strap_en.ftx okunmuyor)."""
+    ofs, yer = 0x313960, 0x13560
+    riivo = s.oyun_klasoru(id6) / 'yama/riivolution'
+    xml = riivo / f'{id6}.xml'
+    with tempfile.TemporaryDirectory() as gecici:
+        subprocess.run([str(s.ARAC / 'wit/wit.exe'), 'extract', str(next(s.WBFS.glob(f'*/{id6}.wbfs'))),
+                        '--psel', 'data', '--pmode', 'none', '--files', '+/sys/main.dol', '--dest', gecici + '/x'],
+                       check=True, capture_output=True)
+        dol = (Path(gecici) / 'x/sys/main.dol').read_bytes()
+    assert dol[ofs:ofs + 4] == b'FCMP' and dol[ofs + yer:ofs + yer + 4] == b'FCMP'
+    u = bytearray(_lzss_ac(dol[ofs:ofs + yer]))
+    for tur, tpl in (('A', 0xC0), ('B', 0x25980)):
+        bas, boy = s._tpl_dokusu(u, tpl)
+        assert boy == 640 * 480 // 2, hex(tpl)
+        veri = bytes(u[bas:bas + boy])
+        im = g.ac(veri, 640, 480, 14, None)
+        maske = Image.new('L', im.size)
+        for kutu in _sablon(tur, True):
+            ciz(im, 1.0, kutu)
+            maske.paste(255, tuple(kutu[0]))
+        u[bas:bas + boy] = g.kodla(im, veri, 14, None, maske)
+        if onizle:
+            onizle.mkdir(parents=True, exist_ok=True)
+            g.ac(bytes(u[bas:bas + boy]), 640, 480, 14, None).save(onizle / f'{id6}_{tur}.png')
+    yeni = _lzss_sikistir(bytes(u), dol[ofs:ofs + 12])
+    assert len(yeni) <= yer and _lzss_ac(yeni) == bytes(u), ('sığmıyor', len(yeni), yer)
+    off, adr, boyut = (struct.unpack_from('>18I', dol, i) for i in (0, 0x48, 0x90))
+    ram = next(a + ofs - o for o, a, n in zip(off, adr, boyut) if o <= ofs < o + n)
+    hedef = riivo / f'{id6}_strap' / 'strap.bin'
+    hedef.parent.mkdir(parents=True, exist_ok=True)
+    hedef.write_bytes(yeni)
+    metin = xml.read_bytes()
+    nl = b'\r\n' if b'\r\n' in metin else b'\n'
+    metin = b''.join(l for l in metin.splitlines(True)
+                     if f'{id6}_strap/'.encode() not in l and b'strap_en.ftx' not in l)
+    satir = (f'    <memory offset="0x{ram:08x}" valuefile="{id6}_strap/strap.bin" '
+             f'original="{dol[ofs:ofs + len(yeni)].hex()}" />').encode() + nl
+    i = metin.rindex(b'\n', 0, metin.rindex(b'</patch>')) + 1
+    xml.write_bytes(metin[:i] + satir + metin[i:])
+    return 2
+
+
+def _power_maths(oku, onizle) -> dict:
+    """RZAPTV: 854x528 PNG/JPG (kenar paylı), üç klasörde aynı ekranlar."""
+    cikti = {}
+    for klasor in ('data_wii/strapreminder', 'data/strapreminder', 'data/backgrounds/strapreminder'):
+        for tur in 'AB':
+            for uzanti in ('png', 'jpg'):
+                disc = f'/plm/{klasor}/strap{tur}_640x480_en.{uzanti}'
+                try:
+                    kaynak = oku(disc)
+                except (OSError, subprocess.CalledProcessError):
+                    continue
+                ozgun = Image.open(io.BytesIO(kaynak))
+                im = ozgun.convert('RGBA')
+                assert im.size in ((854, 528), (640, 480)), (disc, im.size)
+                genis = im.width == 854
+                for kutu in _kaydir(_sablon(tur, True, k=107 if genis else 0), 24 if genis else 0):
+                    ciz(im, 1.0, kutu)
+                tampon = io.BytesIO()
+                im.convert(ozgun.mode).save(tampon, 'PNG' if uzanti == 'png' else 'JPEG',
+                                            **({} if uzanti == 'png' else {'quality': 95}))
+                cikti[disc] = tampon.getvalue()
+                if onizle and klasor.startswith('data_wii') and uzanti == 'png':
+                    im.save(onizle / f'RZAPTV_{tur}.png')
+    return cikti
+
+
+OZEL['RZAPTV'] = _power_maths
+
+
 def ciz(im: Image.Image, sx: float, kutu) -> None:
     (x0, y0, x1, y1), yazi_tipi, satirlar = kutu[:3]
     orta = "orta" in kutu[3:]
@@ -623,8 +770,8 @@ def main() -> None:
     ap.add_argument('--id', action='append')
     ap.add_argument('--onizle', type=Path)
     a = ap.parse_args()
-    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR]:
-        uretici = dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret
+    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99']:
+        uretici = muramasa_uret if id6 == 'RSFP99' else dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret
         adet = uretici(id6, a.onizle)
         print(id6, adet, 'ekran/doku yazıldı')
 
