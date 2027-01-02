@@ -100,3 +100,5 @@ Varsayılan üreticiler kaydedilmiş girdileri kullanır. `python -B araclar/fon
 ## Menü ve talimat resimleri
 
 `araclar/resim_yazi.py` `us.tls` dokularında İngilizce kalan düz menü ve talimat yazılarını (54 doku, 40 dosya) Türkçe çizer. Var olan yamalı dosyayı temel alır; `dogrula.py` bu dokuları kapsamaz, `araclar/riivolution_dogrula.py` kapsar. Ekranda henüz denenmedi.
+
+`araclar/mario_yazi.py` Mario tarzı başlıkları (79 doku: madalyalar, sonuç bildirimleri, Oyun Bitti, devre/tur yazıları) Türkçe çizer. Yazı tipi: `varliklar/font/NewSuperMarioFontU.ttf` (New Super Mario Font U, Michael B., dafont, "100% Free"). `resim_yazi.py` sonrasında çalıştırılır.
