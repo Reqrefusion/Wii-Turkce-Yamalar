@@ -55,5 +55,6 @@
     <file disc="/caseE/idpac_ce01_us.dat" external="RZZP8P/files/caseE/idpac_ce01_us_t2.bin" offset="0x215740" length="0x44b80" resize="false" />
     <file disc="/caseE/idpac_ce02_us.dat" external="RZZP8P/files/caseE/idpac_ce02_us_t0.bin" offset="0x12e0" length="0xab7e0" resize="false" />
     <file disc="/caseE/idpac_ce03_us.dat" external="RZZP8P/files/caseE/idpac_ce03_us_t0.bin" offset="0x5f6e0" length="0x41c0" resize="false" />
+    <file disc="/etc/core_us.idd" external="RZZP8P/files/etc/core_us_t2.bin" offset="0x10fea0" length="0xea40" resize="false" />
   </patch>
 </wiidisc>

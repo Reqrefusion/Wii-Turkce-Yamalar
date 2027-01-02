@@ -94,4 +94,4 @@ Dövüş arayüzündeki yazılar (SON DARBE!, ŞİDDET FIRSATI, DOLDUR! vb.) `ar
 
 Duraklatma ve ayar menüsü dokuları (`subscr/nl_us.idd`, `subscr/subscr000_us.idd`) `araclar/menu_yazi.py` ile Türkçeleştirilir: kalın yazılar oyunun kendi harfleriyle, ince yazılar Electrolize ile; V ve Z aynı üslupta çizilir. Oyun içinde henüz görülmedi.
 
-Başlık ekranı ve ana menü dokuları (`caseE/idpac_ce0*_us.dat`; Nunchuk uyarısı, televizyon uyarıları, bölüm adları) `araclar/caseE_yazi.py` ile yazılır: menü atlaslarıyla aynı olan parçalar otomatik eşleştirilir. Mücadele modlarının adları (ROCKET REAMER, MAN DARTS vb.) ve RANDOM İngilizce kaldı.
+Başlık ekranı ve ana menü dokuları (`caseE/idpac_ce0*_us.dat`; Nunchuk uyarısı, televizyon uyarıları, bölüm adları) `araclar/caseE_yazi.py` ile yazılır: menü atlaslarıyla aynı olan parçalar otomatik eşleştirilir. Küçük yazı atlasındaki sözcükler (EN İYİ, SÜRE, REKOR, ZOR vb.) de bu araçla yazılır. Mücadele modlarının adları (ROCKET REAMER, MAN DARTS vb.) metin yamasındaki gibi özel ad olarak bırakıldı.

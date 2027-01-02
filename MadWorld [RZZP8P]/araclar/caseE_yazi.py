@@ -73,6 +73,14 @@ ELLE = {
         + liste(845, [(101, ZINDAN), (121, RING), (142, "TESİS")])
         + [ince((916, 76, 1009, 91), "BİLGİ")]
     ),
+    ("core", 2): [  # core_us.idd küçük yazı atlası
+        ((664, 106, 706, 119), "EN İYİ", False, BEYAZ, BOS), ((904, 106, 945, 119), "SÜRE", False, BEYAZ, BOS),
+        ((712, 144, 756, 157), "REKOR", False, BEYAZ, BOS), ince((803, 146, 836, 160), "LEŞ"),
+        ince((847, 143, 890, 156), "SKOR"), ince((955, 143, 993, 154), "ZOR"),
+        ince((248, 154, 273, 166), "EVET"), ince((278, 154, 322, 166), "İPTAL"), ince((471, 154, 495, 166), "HAYIR"),
+        ince((367, 192, 400, 206), "EN İYİ"),
+        ((232, 210, 268, 222), "SÜRE", False, BEYAZ, SIYAH), ((278, 210, 316, 222), "REKOR", False, BEYAZ, SIYAH),
+    ],
     ("ce02", 0): [
         kalin((6, 4, 431, 20), GORUNTU), kalin((442, 159, 769, 174), KONUM), kalin((781, 159, 1016, 174), YALNIZ),
         kalin((7, 197, 264, 215), TV), ince((744, 284, 874, 301), PATRON, SIYAH),
@@ -164,6 +172,26 @@ def ciz(im, anahtar, lib, sablon):
     return yeni, maske, len(isler)
 
 
+# RANDOM -> RASTGELE: aynı atlasın ince serif harfleri (harf: sol, üst, sağ)
+SERIF = {"R": (137, 155, 161), "A": (162, 155, 191), "S": (877, 51, 903), "T": (723, 94, 754),
+         "G": (573, 185, 600), "E": (304, 155, 325), "L": (633, 185, 656)}
+
+
+def rastgele(im, yeni, maske):
+    kutu, cap = (224, 226, 410, 265), 33
+    harfler = [im.crop((x0, y, x1, y + cap)) for x0, y, x1 in (SERIF[c] for c in "RASTGELE")]
+    dizi = Image.new("RGBA", (sum(h.width + 2 for h in harfler) - 2, cap))
+    x = 0
+    for h in harfler:
+        dizi.paste(h, (x, 0))
+        x += h.width + 2
+    if dizi.width > kutu[2] - kutu[0]:
+        dizi = dizi.resize((kutu[2] - kutu[0], cap), Image.Resampling.LANCZOS)
+    yeni.paste(BOS, kutu)
+    yeni.paste(dizi, (kutu[0] + (kutu[2] - kutu[0] - dizi.width) // 2, 227))
+    maske.paste(255, kutu)
+
+
 def atlaslar(b: bytes):
     """Dosyaya gömülü TPL'lerdeki büyük CI atlaslar: (sıra, konum, boy bayt, fmt, palet, en, boy)."""
     p, sira = b.find(bytes.fromhex("0020af30")), 0
@@ -182,7 +210,7 @@ def atlaslar(b: bytes):
 
 def main() -> None:
     with tempfile.TemporaryDirectory() as t:
-        kaynak = ["subscr/subscr000_us.idd", "subscr/nl_us.idd", A.DISK, *DOSYALAR]
+        kaynak = ["subscr/subscr000_us.idd", "subscr/nl_us.idd", A.DISK, *DOSYALAR]  # A.DISK: küçük yazılar
         d = G._cikar(ID6, [f"+/files/{x}" for x in kaynak], Path(t))
         veri = {x: (d / x).read_bytes() for x in kaynak}
     menu = {}
@@ -207,25 +235,29 @@ def main() -> None:
     xml = yama / f"{ID6}.xml"
     s = xml.read_bytes().decode("utf-8")
     nl = "\r\n" if "\r\n" in s else "\n"
-    for dosya in DOSYALAR:
+    for dosya in [*DOSYALAR, A.DISK]:
         b = veri[dosya]
-        kisa = dosya.split("_")[1]
+        kisa = "core" if dosya == A.DISK else dosya.split("_")[1]
         mevcut = yama / ID6 / "files" / dosya  # metin yamasının ürettiği dosya
         hedef_veri = mevcut.read_bytes() if mevcut.exists() else b
         # metin yaması dosyayı büyütüp dokuları kaydırabilir: konum yamalı dosyadan alınır
         hedefler = [x[1] for x in atlaslar(hedef_veri)]
         for sira, bas, boyut, fmt, pal, en, boy in list(atlaslar(b)):
+            if kisa == "core" and (kisa, sira) not in ELLE:  # öteki atlaslar atlas_kutu.py işi
+                continue
             eski, hbas = b[bas:bas + boyut], hedefler[sira]
             assert hedef_veri[hbas:hbas + boyut] == eski, (dosya, "metin yaması dokuyu değiştirmiş")
             im = G.ac(eski, en, boy, fmt, pal).convert("RGBA")
             yeni, maske, adet = ciz(im, (kisa, sira), lib, sablon)
+            if (kisa, sira) == ("ce02", 0):
+                rastgele(im, yeni, maske)
             if not adet:
                 continue
             kod = bytes(G.kodla(yeni, eski, fmt, pal, maske))
             assert len(kod) == boyut
             fark = [i for i in range(0, boyut, 32) if kod[i:i + 32] != eski[i:i + 32]]
             ilk, son = fark[0], fark[-1] + 32
-            parca = f"caseE/idpac_{kisa}_us_t{sira}.bin"
+            parca = f"{Path(dosya).parent.as_posix()}/{Path(dosya).stem}_t{sira}.bin"
             (yama / ID6 / "files" / parca).parent.mkdir(parents=True, exist_ok=True)
             (yama / ID6 / "files" / parca).write_bytes(kod[ilk:son])
             satir = (f'<file disc="/{dosya}" external="{ID6}/files/{parca}" '

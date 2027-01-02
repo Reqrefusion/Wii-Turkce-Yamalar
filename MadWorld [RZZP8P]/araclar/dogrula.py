@@ -77,7 +77,8 @@ def main():
            ('caseE/idpac_ce01_us.dat','files/caseE/idpac_ce01_us_t1.bin',0x17fc60,0x94200),
            ('caseE/idpac_ce01_us.dat','files/caseE/idpac_ce01_us_t2.bin',0x215740,0x44b80),
            ('caseE/idpac_ce02_us.dat','files/caseE/idpac_ce02_us_t0.bin',0x12e0,0xab7e0),
-           ('caseE/idpac_ce03_us.dat','files/caseE/idpac_ce03_us_t0.bin',0x5f6e0,0x41c0)]
+           ('caseE/idpac_ce03_us.dat','files/caseE/idpac_ce03_us_t0.bin',0x5f6e0,0x41c0),
+           ('etc/core_us.idd','files/etc/core_us_t2.bin',0x10fea0,0xea40)]
  targets.add('files/subscr/nl_us.idd')  # menu_yazi.py
  assert (OUT/'files/subscr/nl_us.idd').stat().st_size==993344
  assert targets|{p[1] for p in PARCALAR}==actual
