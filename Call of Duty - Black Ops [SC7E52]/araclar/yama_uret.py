@@ -52,6 +52,9 @@ def build(strict=False):
  for p in staged:os.replace(p,OUT/p.name)
  import strap
  for path in strap.build(OUT):ET.SubElement(pg,'file',disc='/'+path,external='SC7E52/files/'+path)
+ # Wii Zapper uyarısını araclar/kayis_ciz.py üretir; XML yeniden yazılırken korunur
+ zap='images/zap_bh_english.iwi'
+ if (OUT/zap).is_file():ET.SubElement(pg,'file',disc='/'+zap,external='SC7E52/files/'+zap)
  import home
  for path in home.build_home(OUT):ET.SubElement(pg,'file',disc='/'+path,external='SC7E52/files/'+path)
  stage.rmdir();ET.indent(root);tmp=XML.with_suffix('.tmp');tmp.write_bytes(ET.tostring(root,encoding='utf-8',xml_declaration=True));os.replace(tmp,XML)

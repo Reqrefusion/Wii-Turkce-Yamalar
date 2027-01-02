@@ -6245,7 +6245,7 @@ WEAPON_RPK_IR,RPK IR,6,3,common.ff,RPK IR
 WEAPON_RPK_REFLEX,RPK Reflex,10,3,common.ff,RPK Reflex
 WEAPON_RPK_UPGRADETEXTURE,RPK Metal Receiver,18,3,common.ff,RPK Metal Gövde
 WEAPON_RPG,RPG,3,3,common.ff,RPG
-WEAPON_SATCHEL_CHARGE_DESC,The desc that you're looking for is in platform.st.,51,3,common.ff,The desc that you're looking for is in platform.st.
+WEAPON_SATCHEL_CHARGE_DESC,The desc that you're looking for is in platform.st.,51,3,common.ff,Aradığın açıklama platform.st'de.
 WEAPON_SATCHEL_CHARGE_PICKUP,Press and Hold [{+activate}] to Pick Up C4,42,3,common.ff,C4 almak için [{+activate}] basılı tut
 WEAPON_SCRAMBLER,Jammer,6,3,common.ff,Jam.
 WEAPON_SCRAMBLER_DESC,Electronic jamming device that disables nearby enemy radar and equipment.,73,3,common.ff,Yakındaki düşman radarını ve ekipmanını devre dışı bırakan cihaz.
@@ -10994,7 +10994,7 @@ RIVER_VOX_RIV1_S01_132A_WOOD,^1WOODS: ^7What the hell is that?,33,1,river.ff,^1W
 RIVER_VOX_RIV1_S01_133A_MASO,^1MASON: ^7Give it all you got!,31,1,river.ff,^1MASON: ^7Elinden geleni yap!
 RIVER_VOX_RIV1_S01_134A_WOOD,^1WOODS: ^7That was their stronghold. We got them on the run.,61,1,river.ff,^1WOODS: ^7Orası kaleleriydi. Şimdi kaçıyorlar.
 RIVER_VOX_RIV1_S01_135A_WOOD,^1WOODS: ^7Something big's on its way...this is it boys.,56,1,river.ff,^1WOODS: ^7Büyük bir şey geliyor... İşte bu çocuklar.
-RIVER_VOX_RIV1_S01_136A_WOOD,"^1WOODS: ^7NVA! PT boat! Aim for the back, the engine is at the back!",69,1,river.ff,"^1WOODS: ^7NVA! PT boat! Aim for the back, the engine is at the back!"
+RIVER_VOX_RIV1_S01_136A_WOOD,"^1WOODS: ^7NVA! PT boat! Aim for the back, the engine is at the back!",69,1,river.ff,"^1WOODS: ^7NVA! PT botu! Arkaya nişan al, motor arkada!"
 RIVER_VOX_RIV1_S01_137A_BOWM,"^1BOWMAN: ^7Don't just sit there Mason, that thing'll tear us to pieces.",72,1,river.ff,"^1BOWMAN: ^7Öyle durma Mason, o şey bizi parçalayacak."
 RIVER_VOX_RIV1_S01_138A_WOOD,^1WOODS: ^7He's on fire! Keep at it.,36,1,river.ff,^1WOODS: ^7Yanıyor! Devam et.
 RIVER_VOX_RIV1_S01_139A_WOOD,^1WOODS: ^7We hit the engine!,29,1,river.ff,^1WOODS: ^7Motoru vurduk!
@@ -13987,19 +13987,19 @@ MPTIP_SABOTAGE_TIP,Protect the bomb carrier in Sabotage. It takes teamwork to ge
 MPTIP_LOOPING_KILLSTREAK_TIP,Kills earned from Killstreaks do not count toward acquiring new Killstreaks.,76,1,code_post_gfx_mp.ff,Seri ödüllerinden gelen leşler yeni seri ödülü kazanmaya sayılmaz.
 MPTIP_WILLY_PETE_TIP,The Willy Pete Tactical Grenade does damage and creates a smoke screen.,71,1,code_post_gfx_mp.ff,The Willy Pete Tactical Grenade does damage and creates a smoke screen.
 MPTIP_TACTICAL_INSERTION_TIP,Tactical Insertion allows you to mark where you will respawn next.,66,1,code_post_gfx_mp.ff,Taktik Yerleşim sonraki doğacağın yeri işaretlemeni sağlar.
-MPTIP_TOMAHAWK_TIP,You can retrieve your thrown Tomahawk or fired Ballistic Knife blades from where they land.,91,1,code_post_gfx_mp.ff,You can retrieve your thrown Tomahawk or fired Ballistic Knife blades from where they land.
+MPTIP_TOMAHAWK_TIP,You can retrieve your thrown Tomahawk or fired Ballistic Knife blades from where they land.,91,1,code_post_gfx_mp.ff,Attığın Tomahawk ve fırlatılan Balistik Bıçağı düştükleri yerden geri alabilirsin.
 MPTIP_MOTION_SENSOR_TIP,The Motion Sensor reveals nearby enemies on your mini-map.,58,1,code_post_gfx_mp.ff,Hareket Algılayıcı yakın rakipleri mini haritada gösterir.
-MPTIP_C4_OBJECTIVES_TIP,"C4, Claymore mines and other Equipment are often placed near objectives.",72,1,code_post_gfx_mp.ff,"C4, Claymore mines and other Equipment are often placed near objectives."
+MPTIP_C4_OBJECTIVES_TIP,"C4, Claymore mines and other Equipment are often placed near objectives.",72,1,code_post_gfx_mp.ff,"C4, Claymore ve diğer teçhizat çoğu kez hedeflerin yanına kurulur."
 MPTIP_SLEIGHT_OF_HAND_TIP,The Sleight of Hand Perk increases your reload speed.,53,1,code_post_gfx_mp.ff,El Çabukluğu avantajı dolum hızını artırır.
 MPTIP_IRON_LUNGS_TIP,Snipers can use the Scout Perk to hold their breath longer.,59,1,code_post_gfx_mp.ff,Scout avantajı nefes tutma süreni artırır.
 MPTIP_GHILLIE_SUIT_TIP,The Ghost Perk prevents your position from being revealed by enemy Spy Planes and Blackbirds.,93,1,code_post_gfx_mp.ff,"Hayalet avantajı, rakibin Casus Uçağı ve Blackbird'ünün konumunu göstermesini engeller."
 MPTIP_START_MENU_MAP_TIP,The mini-map in the Pause Menu shows a larger view of the battle.,65,1,code_post_gfx_mp.ff,Duraklat menüsünde mini harita savaş alanını büyük gösterir.
-MPTIP_FAST_ADS_WALK_TIP,SMGs and pistols allow you to move faster while Aiming Down the Sights(ADS) than with other weapons.,100,1,code_post_gfx_mp.ff,SMGs and pistols allow you to move faster while Aiming Down the Sights(ADS) than with other weapons.
+MPTIP_FAST_ADS_WALK_TIP,SMGs and pistols allow you to move faster while Aiming Down the Sights(ADS) than with other weapons.,100,1,code_post_gfx_mp.ff,SMG ve tabancayla nişan alırken diğer silahlara göre daha hızlı yürürsün.
 MPTIP_AUTOMATIC_WEAPONS_TIP,Firing automatic weapons in short bursts or single shots improves accuracy.,75,1,code_post_gfx_mp.ff,Firing automatic weapons in short bursts or single shots improves accuracy.
 MPTIP_DEAD_ALLIES_TIP,A skull icon will appear at the location of recently killed friendly players.,77,1,code_post_gfx_mp.ff,Yeni elenen dost oyuncuların konumunda kafatası simgesi görünür.
-MPTIP_EXTENDED_MAGS_TIP,Many weapons have an attachment that increases their clip size.,63,1,code_post_gfx_mp.ff,Many weapons have an attachment that increases their clip size.
-MPTIP_GRENADE_SOUND_TIP,Players make a distinctive sound when they are pulling the pin on a grenade.,76,1,code_post_gfx_mp.ff,Players make a distinctive sound when they are pulling the pin on a grenade.
-MPTIP_NO_COOKING_TIP,Tactical Grenades and Semtex will never explode in your hand while cooking.,75,1,code_post_gfx_mp.ff,Tactical Grenades and Semtex will never explode in your hand while cooking.
+MPTIP_EXTENDED_MAGS_TIP,Many weapons have an attachment that increases their clip size.,63,1,code_post_gfx_mp.ff,Birçok silahta şarjörü büyüten bir eklenti vardır.
+MPTIP_GRENADE_SOUND_TIP,Players make a distinctive sound when they are pulling the pin on a grenade.,76,1,code_post_gfx_mp.ff,Bomba pimi çekerken oyuncular ayırt edilir bir ses çıkarır.
+MPTIP_NO_COOKING_TIP,Tactical Grenades and Semtex will never explode in your hand while cooking.,75,1,code_post_gfx_mp.ff,Taktik bombalar ve Semtex pişirirken asla elinde patlamaz.
 MPTIP_DEEP_IMPACT_TIP,The Hardened Perk enhances your ability to shoot through objects.,65,1,code_post_gfx_mp.ff,Sertlik avantajı nesnelerin ardındaki vuruş özelliğini artırır.
 MPTIP_EXTREME_CARDIO_TIP,The Marathon Perk increases the amount of distance you can sprint.,66,1,code_post_gfx_mp.ff,Maraton avantajı depar mesafeni artırır.
 MPTIP_GROUND_WEAPONS_TIP,You can replace your primary or secondary weapon with weapons you find on the ground.,85,1,code_post_gfx_mp.ff,Yerde bulduğun silahlarla birincil veya ikincil silahını değiştirebilirsin.
@@ -14008,20 +14008,20 @@ MPTIP_KILLSTREAKS_STAY_TIP,"Killstreak rewards do not go away until used, even b
 MPTIP_TRANSPORT_HELI_TIP,Helicopters bringing Care Packages and other Killstreak crates appear on everyone's mini-map.,93,1,code_post_gfx_mp.ff,İkmal Paketi ve diğer seri sandıklarını getiren heliler herkesin mini haritasında görünür.
 MPTIP_PISTOL_TIP,Switching to a pistol is faster than switching to any other type of weapon.,75,1,code_post_gfx_mp.ff,Switching to a pistol is faster than switching to any other type of weapon.
 MPTIP_LOCK_ON_TIP,The Strela-3 launcher can lock on to Spy Planes and helicopters.,64,1,code_post_gfx_mp.ff,The Strela-3 launcher can lock on to Spy Planes and helicopters.
-MPTIP_SUPPRESSOR_TIP,Suppressor attachments keep you from appearing on the enemy's mini-map when firing.,83,1,code_post_gfx_mp.ff,Suppressor attachments keep you from appearing on the enemy's mini-map when firing.
+MPTIP_SUPPRESSOR_TIP,Suppressor attachments keep you from appearing on the enemy's mini-map when firing.,83,1,code_post_gfx_mp.ff,"Susturucu, ateş ederken düşman mini haritasında görünmeni önler."
 MPTIP_HARDCORE_MINIMAP_TIP,"In Hardcore game types, you can see your mini-map in the Pause Menu.",68,1,code_post_gfx_mp.ff,Hardcore'da mini haritana Duraklat menüsünden bakabilirsin.
 MPTIP_SR71_TIP,The Blackbird reveals enemy position and direction. It also cannot be shot down.,80,1,code_post_gfx_mp.ff,Blackbird rakibin konumu ile yönünü gösterir ve vurulup düşürülemez.
 MPTIP_UTILITY_TIP,The Scavenger Perk allows you to replenish ammo for most weapons from dead enemies.,83,1,code_post_gfx_mp.ff,Yağmacı avantajıyla elenen rakiplerden çoğu silah için cephane alırsın.
 MPTIP_ATTACK_DOG_TIP,A well-timed knife attack will kill an incoming Attack Dog.,59,1,code_post_gfx_mp.ff,A well-timed knife attack will kill an incoming Attack Dog.
 MPTIP_GRIM_REAPER_TIP,The Grim Reaper can lock onto enemy aircraft.,45,1,code_post_gfx_mp.ff,The Grim Reaper can lock onto enemy aircraft.
-MPTIP_STEADY_AIM_TIP,The Steady Aim Perk increases the accuracy of your hip fire.,60,1,code_post_gfx_mp.ff,The Steady Aim Perk increases the accuracy of your hip fire.
+MPTIP_STEADY_AIM_TIP,The Steady Aim Perk increases the accuracy of your hip fire.,60,1,code_post_gfx_mp.ff,Sabit Nişan yeteneği kalçadan isabeti artırır.
 MPTIP_ADS_TIP,Firing while aiming down your sight increases your accuracy.,60,1,code_post_gfx_mp.ff,Firing while aiming down your sight increases your accuracy.
 MPTIP_ATTACHMENT_VARIETY_TIP,"Not all weapons have the same attachment options, even within the same class.",77,1,code_post_gfx_mp.ff,Aynı sınıfta bile her silahın eklenti seçenekleri aynı değildir.
-MPTIP_CHINA_LAKE_TIP,Shots from the China Lake and other grenade launchers must travel a minimum distance to explode.,96,1,code_post_gfx_mp.ff,Shots from the China Lake and other grenade launchers must travel a minimum distance to explode.
+MPTIP_CHINA_LAKE_TIP,Shots from the China Lake and other grenade launchers must travel a minimum distance to explode.,96,1,code_post_gfx_mp.ff,China Lake ve bombaatar mermisi patlamak için asgari mesafe katetmelidir.
 MPTIP_CLAYMORE_TIP,The red lasers that protrude out of Claymores can give their position away.,75,1,code_post_gfx_mp.ff,The red lasers that protrude out of Claymores can give their position away.
 MPTIP_FOOTSTEPS_TIP,The sound of an enemy's footsteps will often give away their position.,70,1,code_post_gfx_mp.ff,The sound of an enemy's footsteps will often give away their position.
-MPTIP_STAY_INSIDE_TIP,"Staying inside will protect you from enemy helicopters, mortars, and napalm.",76,1,code_post_gfx_mp.ff,"Staying inside will protect you from enemy helicopters, mortars, and napalm."
-MPTIP_NOVA_GAS_TIP,Nova Gas grenades produce toxic fumes that damage and disorient your enemies.,77,1,code_post_gfx_mp.ff,Nova Gas grenades produce toxic fumes that damage and disorient your enemies.
+MPTIP_STAY_INSIDE_TIP,"Staying inside will protect you from enemy helicopters, mortars, and napalm.",76,1,code_post_gfx_mp.ff,"İçeride kalmak seni helikopter, havan ve napalmdan korur."
+MPTIP_NOVA_GAS_TIP,Nova Gas grenades produce toxic fumes that damage and disorient your enemies.,77,1,code_post_gfx_mp.ff,"Nova Gazı bombaları düşmana zarar veren, sersemleten duman çıkarır."
 MPTIP_DECOY_TIP,Decoy Tactical Grenades appear as red dots on the enemy's mini-map.,67,1,code_post_gfx_mp.ff,Sahte Taktik Bomba rakibin mini haritasında kırmızı nokta olur.
 MPTIP_TACTICAL_MASK_TIP,The Tactical Mask Perk protects you from most Tactical Grenades.,64,1,code_post_gfx_mp.ff,Taktik Maske avantajı çoğu Taktik Bombaya karşı korur.
 MPTIP_TURRET_TIP,Interact with your placed Sentry Guns or SAM Turrets to move them.,66,1,code_post_gfx_mp.ff,Yerleştirdiğin Taret veya SAM Taretlerini etkileşimle taşı.
@@ -14030,7 +14030,7 @@ MPTIP_JAMMER_TIP,"Jammers disrupt enemy mini-maps, equipment, and voice notifica
 MPTIP_FACE_PAINT_TIP,Customize your face paint in the Create a Class menu.,53,1,code_post_gfx_mp.ff,Sınıf Oluştur menüsünden yüz boyanı özelleştir.
 MPTIP_DETONATE_TIP,You can detonate an RC-XD at any time.,38,1,code_post_gfx_mp.ff,RC-XD'yi dilediğin an patlatabilirsin.
 MPTIP_BALLISTIC_KNIFE_TIP,The Ballistic Knife fires a deadly blade at your enemy.,55,1,code_post_gfx_mp.ff,The Ballistic Knife fires a deadly blade at your enemy.
-MPTIP_SAM_TURRET_TIP,Use the SAM Turret to take out enemy helicopters and Spy Planes.,64,1,code_post_gfx_mp.ff,Use the SAM Turret to take out enemy helicopters and Spy Planes.
+MPTIP_SAM_TURRET_TIP,Use the SAM Turret to take out enemy helicopters and Spy Planes.,64,1,code_post_gfx_mp.ff,SAM Taretiyle düşman helikopteri ve casus uçağı indir.
 MPTIP_BOOST_TIP,Use the boost to increase the speed of the RC-XD.,49,1,code_post_gfx_mp.ff,RC-XD'nin hızını artırmak için turbo kullan.
 MPTIP_FLAK_TIP,Flak Jacket gives additional protection against all forms of explosive damage.,78,1,code_post_gfx_mp.ff,Bomba Yeleği avantajı tüm patlama hasarlarına ek koruma sağlar.
 MPTIP_AUTO_EXPLODE_TIP,The RC-XD automatically explodes if used for too long.,54,1,code_post_gfx_mp.ff,RC-XD uzun süre kullanılırsa kendiliğinden patlar.
@@ -14044,7 +14044,7 @@ MPTIP_COORDINATES_TIP,Use the coordinates on the mini-map to pinpoint your locat
 MPTIP_CROSSBOW_TIP,Explosive tip Crossbow bolts will stick to enemies and surfaces.,64,1,code_post_gfx_mp.ff,Explosive tip Crossbow bolts will stick to enemies and surfaces.
 MPTIP_AAR_TIP,You can check out your match performance in the After-Action Report.,68,1,code_post_gfx_mp.ff,Maç performansına Maç Sonu Raporu'ndan bakabilirsin.
 MPTIP_COMBAT_TRAINING_TIP,You play against non-player enemies with your allies in Combat Training.,72,1,code_post_gfx_mp.ff,Savaş Eğitimi'nde dostlarınla oyun botlarına karşı oynarsın.
-MPTIP_PROFESSINAL_TIP,"Weapons with the Grenade Launcher, or Masterkey cannot have multiple attachments.",81,1,code_post_gfx_mp.ff,"Weapons with the Grenade Launcher, or Masterkey cannot have multiple attachments."
+MPTIP_PROFESSINAL_TIP,"Weapons with the Grenade Launcher, or Masterkey cannot have multiple attachments.",81,1,code_post_gfx_mp.ff,Bombaatarlı veya Masterkeyli silahlara birden çok eklenti takılamaz.
 MPTIP_MATCH_BONUS_TIP,You can only earn a Match Bonus if you complete the match.,58,1,code_post_gfx_mp.ff,Sadece maçı tamamlarsan Maç Bonusu kazanırsın.
 MPTIP_INGAME_CONTRACTS_MENU_TIP,You can access the in-game Contracts menu through the Pause menu.,65,1,code_post_gfx_mp.ff,Duraklat menüsünden oyun içi kontrat menüsüne girebilirsin.
 MPTIP_TRAINING_ADS,You can press [{+speed_throw}] to aim down sight.,49,1,code_post_gfx_mp.ff,Nişan almak için [{+speed_throw}] bas.
@@ -14056,7 +14056,7 @@ MPTIP_TRAINING_STANCE,You can press [{+stance}] to crouch. Hold [{+stance}] to g
 MPTIP_TRAINING_SKULLS,Skulls signify the location of recently killed allies.,54,1,code_post_gfx_mp.ff,"Kafatası, yeni elenen dostlarının yerini gösterir."
 MPTIP_TRAINING_GRENADES,You can throw Lethal Grenades by tapping [{+frag}].,51,1,code_post_gfx_mp.ff,Ölümcül bomba atmak için [{+frag}] bas.
 MPTIP_TRAINING_SMG,Submachine Guns are most effective at short range.,50,1,code_post_gfx_mp.ff,Submachine Guns are most effective at short range.
-MPTIP_TRAINING_RIFLE,Assault Rifles are all purpose weapons that are effective at medium to long range.,82,1,code_post_gfx_mp.ff,Assault Rifles are all purpose weapons that are effective at medium to long range.
+MPTIP_TRAINING_RIFLE,Assault Rifles are all purpose weapons that are effective at medium to long range.,82,1,code_post_gfx_mp.ff,"Taarruz tüfekleri orta ve uzun menzilde etkili, çok amaçlı silahlardır."
 MPTIP_TRAINING_SHOTGUN,Shotguns are only effective at short range.,43,1,code_post_gfx_mp.ff,Shotguns are only effective at short range.
 MPTIP_TRAINING_MACHINE_GUN,Light Machine Guns are effective at medium to long range.,57,1,code_post_gfx_mp.ff,Light Machine Guns are effective at medium to long range.
 MPTIP_TRAINING_SNIPER,Sniper Rifles are long range high damage rifles.,48,1,code_post_gfx_mp.ff,Sniper Rifles are long range high damage rifles.
@@ -14073,7 +14073,7 @@ MPTIP_TRAINING_MELEE,You can press [{+melee}] to melee enemies close to you.,55,
 MPTIP_TRAINING_LIGHTWEIGHT,"The Lightweight Perk grants faster movement.
 ",45,1,code_post_gfx_mp.ff,"Hafiflik avantajı daha hızlı hareket sağlar.
 "
-MPTIP_TRAINING_STEADYAIM,The Steady Aim Perk increases accuracy when shooting from the hip.,66,1,code_post_gfx_mp.ff,The Steady Aim Perk increases accuracy when shooting from the hip.
+MPTIP_TRAINING_STEADYAIM,The Steady Aim Perk increases accuracy when shooting from the hip.,66,1,code_post_gfx_mp.ff,Sabit Nişan yeteneği kalçadan ateşte isabeti artırır.
 MPTIP_TRAINING_PERKS2,Perks are passive bonuses that improve your character.,54,1,code_post_gfx_mp.ff,Avantajlar karakterini güçlendiren pasif bonuslardır.
 MPTIP_TRAINING_MARATHON,The Marathon Perk grants increased sprint length.,49,1,code_post_gfx_mp.ff,Maraton avantajı daha uzun depar sağlar.
 MPTIP_TRAINING_GRENADE_COOK,"You can cook Frag Grenades by holding [{+frag}].
@@ -14081,7 +14081,7 @@ MPTIP_TRAINING_GRENADE_COOK,"You can cook Frag Grenades by holding [{+frag}].
 "
 MPTIP_TRAINING_GRENADE_SMOKE,The Willy Pete Tactical Grenade creates a smoke screen.,55,1,code_post_gfx_mp.ff,The Willy Pete Tactical Grenade creates a smoke screen.
 MPTIP_TRAINING_PRONE,Going prone while taking fire can save your life.,49,1,code_post_gfx_mp.ff,Going prone while taking fire can save your life.
-MPTIP_TRAINING_INSIDE,Staying inside will protect you from enemy helicopters.,55,1,code_post_gfx_mp.ff,Staying inside will protect you from enemy helicopters.
+MPTIP_TRAINING_INSIDE,Staying inside will protect you from enemy helicopters.,55,1,code_post_gfx_mp.ff,İçeride kalmak seni düşman helikopterinden korur.
 MPTIP_TRAINING_ASSIST,Assists are awarded for damaging an enemy a teammate kills.,59,1,code_post_gfx_mp.ff,Dostunun elediği rakibe hasar verirsen asist alırsın.
 MPTIP_TRAINING_XP_TIP,"You get XP for kills, completing matches, and finishing Challenges.",67,1,code_post_gfx_mp.ff,"Leş, maç ve görev tamamlayarak XP kazanırsın."
 MPTIP_TRAINING_SECOND_CHANCE,"The Second Chance Perk allows you to use your pistol when almost dead.
@@ -14089,7 +14089,7 @@ MPTIP_TRAINING_SECOND_CHANCE,"The Second Chance Perk allows you to use your pist
 "
 MPTIP_TRAINING_SECONDARY_WEAPON_PC,You can press [{weapnext}] to switch to your secondary weapon.,62,1,code_post_gfx_mp.ff,İkincil silahına geçmek için [{weapnext}] bas.
 MPTIP_TRAINING_TACTICAL_GRENADE,You can purchase new Tactical Grenades in the Create a Class menu.,66,1,code_post_gfx_mp.ff,Yeni Taktik Bombaları Sınıf Oluştur menüsünden satın al.
-MPTIP_TRAINING_SMG_CLASS,The SMG class is good at short range engagements and quick movement.,68,1,code_post_gfx_mp.ff,The SMG class is good at short range engagements and quick movement.
+MPTIP_TRAINING_SMG_CLASS,The SMG class is good at short range engagements and quick movement.,68,1,code_post_gfx_mp.ff,SMG sınıfı yakın çatışma ve hızlı hareket için iyidir.
 MPTIP_TRAINING_CQB_CLASS,"The CQB class excels at short range combat.
 ",44,1,code_post_gfx_mp.ff,"The CQB class excels at short range combat.
 "

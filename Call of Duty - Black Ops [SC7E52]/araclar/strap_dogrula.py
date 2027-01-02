@@ -42,7 +42,7 @@ def verify(name,old,new):
     return sum(counts)
 def verify_all(files,xml_nodes,fst):
     from strap import SOURCE,PREFIX,SHA
-    expected={'/'+PREFIX+n for n in SHA};assert set(xml_nodes)==expected
+    expected={'/'+PREFIX+n for n in SHA};assert set(xml_nodes)-{'/images/zap_bh_english.iwi'}==expected  # zap: araclar/kayis_ciz.py
     assert expected<={r.strip().removeprefix('DATA/files') for r in fst if r.strip().startswith('DATA/files/')}
     count=0
     for n in sorted(SHA):
