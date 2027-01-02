@@ -27,7 +27,7 @@ vardır. Burada yalnız açılıp bakılmış olanlar yazılır.
 ## Dolphin'de görülen font hatası (giderildi, 02.01.2027)
 
 - ABBA dil seçiminde `İ`, Michael Jackson açılışında `ş` yerine `!` çiziliyordu. Bu yazılar `.bf` içindeki Jade fontundan geliyor; `araclar/jade_font_tr.py` eksik harfleri ekliyor. İki oyun Dolphin'de doğrulandı, release paketleri yenilendi.
-- Kalan küçük kusurlar: Michael Jackson açılışında sözcük sırası ("Basın A başlamak için"), ABBA dil seçiminde "SVENSKKA" yazım hatası.
+- Michael Jackson açılışındaki sözcük sırası ve ABBA dil seçimindeki "SVENSKKA" düzeltildi (aşağıda).
 
 ## Açık: main.dol içine gömülü kaynaklar (02.01.2027)
 
@@ -85,14 +85,17 @@ Açık kalanlar:
 
 - **RJ2E52 kayış ekranı:** Bink video; kodlayıcı (RAD Video Tools) kurulmadan değiştirilemiyor.
 - **Resim yazısı:** MadWorld açılışındaki "Nunchuk is required" uyarısı ve başlıktaki "PRESS A" (dosyaları
-  henüz bulunamadı), RKMP5D kumanda resmi, Bomberman oyun içi grafikleri, RE4 karışık mağaza/sonuç etiketleri.
+  henüz bulunamadı), RKMP5D kumanda ekranı (dil etiketleri çizimin üstüne biniyor), Bomberman oyun içi
+  grafikleri, RE4 karışık mağaza/sonuç etiketleri, Cars Race-O-Rama yükleme simgesi yanındaki "LOADING".
 - **Kaynağı bulunamadı:** STKE08 "There is no Save Data." ve GameCube kumandası uyarısı. `main.dol` ile
-  `fpack` altındaki menu, cmn, game, mini, tcg, eft üyeleri arandı; chr, stg, gallary, story aranmadı.
+  `fpack` altındaki menu, cmn, game, mini, tcg, eft, story, stg, gallary, chr üyeleri arandı; yalnız chrtex
+  (karakter dokuları) aranmadı. Metnin resim olup olmadığı bilinmiyor.
 - **Benzer yazı tipi bulunamadığı için:** Skyward Sword "Game Over"/"The End", WarioWare "Yummy!",
   Nintendogs sözcükleri.
-- **Yasal metin resimleri:** RPGE5D, R6OP78.
-- **Küçük kusur:** ABBA dil seçiminde "SVENSKKA"; Michael Jackson açılışında sözcük sırası. İkisi de
-  büyük release paketinin yeniden üretilmesini gerektiriyor.
+- **Yasal metin resimleri:** Cars Race-O-Rama açılışı Türkçe, Dolphin'de görüldü. Rampage'de logo ve
+  fikrî mülkiyet bildirimi çizimleri özgün.
+- **Düzeltildi:** ABBA "SVENSKA" ve Michael Jackson "Başlamak için (A) basın"; S2EP41 ve SMOY41 release
+  paketleri güncellendi, ekranda denenmedi.
 - **Kullanılmayan metin:** SAJP52 ve S2EP41 `main.dol` içindeki PC/SDK dizeleri yamalanmadı.
 - **Doğrulayıcı sorunları (bu turdan önce de vardı):** RE4 (HATA 4), Smash `arc_dogrula.py` satır 44,
   MOH Vanguard `dogrula.py` satır 118, Just Dance 2020 HOME dosyası.
