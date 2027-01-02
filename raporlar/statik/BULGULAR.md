@@ -99,3 +99,5 @@ Açık kalanlar:
   dosyalarını ve XML satırlarını siler.
 - Statik aday taraması dosya adlarına dayanıyor; adı İngilizceyi belli etmeyen klasörlerdeki resim
   yazıları gözden kaçmış olabilir.
+
+**Wario Land [RWLP01] resim yazıları (02.01.2027):** 201 İngilizce doku Türkçeye çizildi (52 paket); riivolution_dogrula HATA 0, Dolphin açılışı sorunsuz. Menüler ve bölüm kartları oyunda görülmedi. Logo ve Japonca dokular bilerek bırakıldı. Oyunun kendi dogrula.py betiği, çıkarılmış kaynak olmadığı için çalıştırılmadı.

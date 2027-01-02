@@ -51,3 +51,13 @@
 `yama_uret.py` varsayılan olarak kayıtlı PNG'leri kullanır; kaynak font ve metrik doğrulamasından sonra yalnız izin verilen yeni native glyph hücrelerini değiştirir. PNG'de hücrelerin dışına yazma reddedilir. Native 1.932 eski mapped glif, metrikler, özgün CMAP ve tam belirtilen ROI dışındaki font baytları aynı kalır. `python -B araclar/glif_varliklari.py --check` mevcut üç font GFAC paketini kayıtlı girdilerden byte eşit yeniden üretip doğrular; `--export` orijinal mevcut yamadaki glyph hücrelerini çıkartır, düzenlenmiş mevcut girdilerin üzerine yazmaz. Yalnız font hücreleri saklanır; tam atlas, orijinal arşiv veya medya kopyalanmaz.
 
 01.01.2027: 577/577 canonical kayıt tek tek incelendi; FR/DE/IT/ES gerçek INF1 eşlemeleri, varsa JP/USA diğer kaynakları kontrol edildi. 17 doğal Türkçe düzeltmesi, 17 native EUR mesaj: kaybettin mi, düşman başından sekme, geri püskürtme, Taştan Hokey Maskesi, Altın El İlanı. 5.765 özgün kaynak kaydı, 3.899 güvenli ordinal ve 1.866 source-only aynı; 510 farklı dolu TR, 577 BMG kontrol/meta/alignment, 24 Türkçe glif ve 1.932 özgün glif HATA 0. 4 FST/913.800 B; sadece mesaj GFAC değişti, üç font paketi ve XML aynı. Cihaz testi yok.
+
+## Resim yazıları
+
+`araclar/resim_yazi.py` İngilizce resimleri (201 doku: düğmeler, menü ve bölge adları, bölüm kartları, uyarılar) Türkçe çizip 52 pakete yazar; disk imajından yalnız `env/English_EUR` çıkarılır. Bölüm adları metin çevirisiyle aynıdır. Yazı tipi M PLUS Rounded 1c (OFL, `varliklar/font/`).
+
+```powershell
+python -X utf8 araclar\resim_yazi.py --onizle %TEMP%\wl
+```
+
+Araç özgün doku baytlarını aradığı için yeniden üretmeden önce `yama/` klasörünü bu adımdan önceki hâline döndürün. Bulutlu veya parıltılı birkaç kartta eski yazının yerinde hafif bulanıklık kalır.

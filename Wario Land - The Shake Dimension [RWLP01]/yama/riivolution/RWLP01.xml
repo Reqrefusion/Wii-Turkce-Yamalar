@@ -10,6 +10,57 @@
   </options>
   <patch id="tr_patch">
     <!-- BMG mesaj çevirisi + I8/IA8 BRFNT fontlara Türkçe glifler -->
+    <file disc="/env/English_EUR/CommonResource/__PACK__.gfa" external="RWLP01/files/env/English_EUR/CommonResource/__PACK__.gfa" />
+    <file disc="/env/English_EUR/FileSelectResource/__PACK__.gfa" external="RWLP01/files/env/English_EUR/FileSelectResource/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A0S0L1/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A0S0L1/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A0S0L2_1/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A0S0L2_1/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A0S0L2_2/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A0S0L2_2/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A1S1L1/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A1S1L1/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A1S1L2/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A1S1L2/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A1S1L5/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A1S1L5/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A1S1L6/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A1S1L6/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A1S1L7/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A1S1L7/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A1S2L1/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A1S2L1/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A1S4L1/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A1S4L1/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A1S5L1/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A1S5L1/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A2S1L0/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A2S1L0/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A2S1L1/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A2S1L1/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A2S1L4/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A2S1L4/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A2S1L5/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A2S1L5/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A2S1L6/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A2S1L6/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A2S2L1/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A2S2L1/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A2S4L1/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A2S4L1/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A3S1L0/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A3S1L0/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A3S1L1/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A3S1L1/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A3S1L2/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A3S1L2/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A3S1L3/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A3S1L3/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A3S1L4/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A3S1L4/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A3S1L5/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A3S1L5/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A3S1L6/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A3S1L6/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A4S1L0/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A4S1L0/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A4S1L1/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A4S1L1/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A4S1L2/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A4S1L2/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A4S1L4/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A4S1L4/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A4S1L5/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A4S1L5/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A4S1L6/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A4S1L6/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A4S2L1/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A4S2L1/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A5S1L0/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A5S1L0/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A5S1L1/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A5S1L1/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A5S1L2/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A5S1L2/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A5S1L3/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A5S1L3/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A5S1L4/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A5S1L4/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A5S1L5/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A5S1L5/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A5S1L6/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A5S1L6/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A5S1L7/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A5S1L7/__PACK__.gfa" />
+    <file disc="/env/English_EUR/Game_A6S1L0/__PACK__.gfa" external="RWLP01/files/env/English_EUR/Game_A6S1L0/__PACK__.gfa" />
+    <file disc="/env/English_EUR/GameCommonResource/__PACK__.gfa" external="RWLP01/files/env/English_EUR/GameCommonResource/__PACK__.gfa" />
+    <file disc="/env/English_EUR/GameNormalResource/__PACK__.gfa" external="RWLP01/files/env/English_EUR/GameNormalResource/__PACK__.gfa" />
+    <file disc="/env/English_EUR/GamePauseBossResource/__PACK__.gfa" external="RWLP01/files/env/English_EUR/GamePauseBossResource/__PACK__.gfa" />
+    <file disc="/env/English_EUR/GamePauseMapResource/__PACK__.gfa" external="RWLP01/files/env/English_EUR/GamePauseMapResource/__PACK__.gfa" />
+    <file disc="/env/English_EUR/MusicRoomResource/__PACK__.gfa" external="RWLP01/files/env/English_EUR/MusicRoomResource/__PACK__.gfa" />
+    <file disc="/env/English_EUR/ResultResource/__PACK__.gfa" external="RWLP01/files/env/English_EUR/ResultResource/__PACK__.gfa" />
+    <file disc="/env/English_EUR/SelectMainResource/__PACK__.gfa" external="RWLP01/files/env/English_EUR/SelectMainResource/__PACK__.gfa" />
+    <file disc="/env/English_EUR/ShopResource/__PACK__.gfa" external="RWLP01/files/env/English_EUR/ShopResource/__PACK__.gfa" />
     <file disc="/env/Common/Common/__PACK__.gfa" external="RWLP01/files/env/Common/Common/__PACK__.gfa" />
     <file disc="/env/Common/Ending/__PACK__.gfa" external="RWLP01/files/env/Common/Ending/__PACK__.gfa" />
     <file disc="/env/Common/Movie/__PACK__.gfa" external="RWLP01/files/env/Common/Movie/__PACK__.gfa" />
