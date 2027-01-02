@@ -169,6 +169,8 @@ def patch_text(raw,rel,translated,rows):
     raw+=b"\0"*(-len(raw)%32)
     return sum(len(x) for x in wanted.values()),len(wanted)
 
+KAYIS_ONIZLE=None
+
 def patch_one(path,translated,complete=True):
     hdr,raw,relbytes=cikar.read(path);rel=[x[0] for x in struct.iter_unpack(">I",relbytes)]
     rows,skipped=cikar.localization(raw,relbytes)
@@ -177,6 +179,9 @@ def patch_one(path,translated,complete=True):
     new,rr,trans=rel_transform(raw,rel,inserts,lengths,tex)
     # Translate using shifted pointer locations and values, after movies.
     moved=[(trans(p),tuple(trans(v) for v in vals),ss) for p,vals,ss in rows]
+    if path.name=="99_90.gcs":
+        import kayis
+        kayis.uygula(new,trans(kayis.LISTE),KAYIS_ONIZLE)
     changed,unique=patch_text(new,rr,translated,moved)
     if not changed and not inserts:return None
     newrel=struct.pack(f">{len(rr)}I",*rr)

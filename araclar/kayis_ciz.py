@@ -541,7 +541,9 @@ def _hawx() -> list:  # RTAE41: TPL RGB565; geniş ekran için ayrı 856x480
             for ad, t in (('wriststrap1_e', 'A'), ('wriststrap_e', 'B')) for g_, w, k_ in (('', 640, 0), ('w', 856, 108))]
 
 
-OYUNLAR.update({'RTAE41': _hawx(), 'RVYP52': _mw_reflex()})
+OYUNLAR.update({'RTAE41': _hawx(), 'RVYP52': _mw_reflex(),
+                  # Black Ops: 32 bayt başlık; kayış ekranları oyunun kendi aracında Türkçe
+                  'SC7E52': [('/images/zap_bh_english.iwi', 32, 640, 480, 14, 1.0, ZAPPER)]})
 
 
 def _lzss_ac(d: bytes) -> bytes:

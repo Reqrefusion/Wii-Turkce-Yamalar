@@ -62,3 +62,7 @@ Her başlangıç 4 bayta hizalıdır. Gerekli özgün ön baytlar parçaya dahil
 ## Önceki sürümün denetim kaydı
 
 31.12.2026: varliklar/font/ içinde 124 GFX / 750 düzenlenebilir yerel L PNG glif maskesi, kaynak raw/GFX/atlas SHA, native font kimliği, advance/bounds, ROI ve origin planı. Üretici maskeleri kullanır; 58 özgün font BGIB öneki, 124 GFX ve atlas çıktısı byte-exact. Font ve tüm mevcut seyrek bütünlük denetimi HATA 0: 291 GCS / 522 parça / 265.950.416 B, tüm SHA/XML eşleşmesi. Önceki tam kaynak HATA 0; bugünkü denetim yeni 2,3 GB akış verisi rekonstrüksiyonu değildir. Yama, çeviri ve medya değişmedi.
+
+## Bilek kayışı ekranları
+
+Dört İngilizce kayış ekranı 99_90.gcs içindeki altışar parçalı CMPR dokulardadır. araclar/kayis.py bunları yama_uret üzerinden çizer; yalnız bu arşivi yenilemek için: python -X utf8 araclar/kayis.py --kaynak <99_90.gcs>
