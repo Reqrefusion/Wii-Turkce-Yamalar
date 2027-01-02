@@ -8,6 +8,7 @@ import mesaj_arac as ma
 import glif_yamala as gy
 import home_yama_uret as home
 import grafik_yama as graphics
+import kayis
 import coffee_cp932 as coffee
 import ui_raster as ui
 from ui_dogrula import verify_item as verify_ui
@@ -229,6 +230,8 @@ def main():
     op=ET.SubElement(ET.SubElement(ET.SubElement(xml,'options'),'section',{'name':'Bomberman Land Wii'}),'option',{'name':'Türkçe metin yaması (kısmi)','id':'tr','default':'1'})
     ET.SubElement(ET.SubElement(op,'choice',{'name':'Açık'}),'patch',{'id':'tr_patch'})
     patch=ET.SubElement(xml,'patch',{'id':'tr_patch'})
+    dig=(ma.SOURCE/'cddata.dig').read_bytes()
+    outspec.append(('cddata.dig',kayis.GRUP,kayis.yamala(dig[kayis.GRUP:kayis.GRUP+kayis.BOY]),False,'g17'))
     for name,off,b,resize,label in outspec:
         rel=f'RBBP99/files/{name}.{label}';home.atomic(a.hedef/rel,b)
         ET.SubElement(patch,'file',{'disc':'/'+name,'external':rel,'offset':hex(off),'length':hex(len(b)),'resize':'true' if resize else 'false'})
@@ -250,7 +253,7 @@ def check_exact():
         else:assert current==data,path
         seen.add(path)
     with patch.object(home,'atomic',compare),patch.object(sys,'argv',[a for a in sys.argv if a!='--check']):main()
-    assert len([p for p in seen if p.is_relative_to(ROOT/'yama/riivolution/RBBP99/files')])==92
-    print('URETIM HATA 0 92 payloads, XML and manifests exact')
+    assert len([p for p in seen if p.is_relative_to(ROOT/'yama/riivolution/RBBP99/files')])==93
+    print('URETIM HATA 0 93 payloads, XML and manifests exact')
 if __name__=='__main__':main()
 
