@@ -397,6 +397,10 @@ def build(mapping,table,source_list,src_text,src_font,write=True):
 
         ET.ElementTree(xml).write(OUT/'RZJP69.xml',encoding='utf-8',xml_declaration=True)
 
+        import kayis
+
+        kayis.yaz(LIST.read_bytes(),DISCFILE,OUT)
+
     return result
 
 def main():
