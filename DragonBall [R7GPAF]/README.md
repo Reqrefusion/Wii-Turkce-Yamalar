@@ -49,3 +49,10 @@ Bu projede yalnız ihtiyaç duyulan alt klasörler bulunur:
 ### Eklenen glif biçimi (02.01.2027)
 
 IA4 sayfada alfa dış hattı, yoğunluk beyaz dolguyu taşır. Önceki üretici iki kanalı da dolu yazdığı için `ı İ ş` beyaz blok çıkıyordu. Artık harf dolgu kanalından kurulur, dış hat 3x3 genişletmeyle üretilir (`ia4_hucre`), sayfa 16 simgeli Huffman ile sıkıştırılır. `varliklar/native_font_inputs` PNG'leri 4 düzeyli dolgu maskesidir. Dolphin'de açılış kayıt sorusu doğru görüldü.
+
+## Resim yazıları
+
+Menü, bölüm adı ve dövüş yazıları resim olarak saklanır; 69 doku Türkçe çizildi (21 arşiv).
+Yeniden üretmek için: `python -X utf8 araclar/resim_yazi.py`, ardından depo kökünde
+`python -X utf8 araclar/gorsel_metin.py --tara --id R7GPAF`. Dövüş yazıları için Luckiest Guy
+(Apache 2.0, `varliklar/font/`) kullanıldı. Oyun açılışı Dolphin ile denendi; menüler görülmedi.
