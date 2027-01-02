@@ -449,3 +449,9 @@ Cars 2 ve Lernerfolg için XML de bu araçla oluşturulur. Bir oyunun `yama_uret
 - Carbon geniş ekranda ayrı, HUFF sıkıştırılmış bir kopya gösterir (`0x59CEE4`).
 - Lernerfolg görselleri tek dosyalardan değil `precache/startup.pak(b)` içinden okur.
 - Bir doku beklenen yerde değişmiyorsa Dolphin doku dökümüyle ekrandaki kopyayı karşılaştırın.
+
+## Oyuna özel resim yazısı çiziciler
+
+`<oyun>/araclar/resim_yazi.py` (Zack & Wiki, Dragon Ball): özgün stile uygun PNG'leri
+`araclar/gorsel_resim/` altına üretir ve `gorsel_metin.json` kaydını yazar. `--onizle dosya.png`
+özgün/Türkçe karşılaştırma sayfası verir. Ardından `gorsel_metin.py --tara --id <ID6>` çalıştırılır.

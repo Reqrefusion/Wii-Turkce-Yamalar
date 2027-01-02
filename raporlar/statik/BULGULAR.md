@@ -65,3 +65,37 @@ Her oyunun yalnız ilk 75 saniyesi görüldü; menü ve hikâye içi taranmadı.
 Yukarıdaki "açık" kayış listeleri eskidir. Kayış commit'i olmayan oyunlar tek tek açılıp kontrol edildi;
 Carbon, ProStreet, Hot Pursuit, Cars 2 ve üç Lernerfolg oyunu eklendi.
 Açık kalan tek kayış ekranı **RJ2E52**: ekranlar Bink video (`strap640_eng.bik`) içinde, elde Bink kodlayıcı yok.
+
+## Güncel durum (02.01.2027, son tur)
+
+Yukarıdaki tabloda ve tur notlarında "açık" görünen Don King Boxing, Angry Birds, Sonic Unleashed,
+H.A.W.X. 2 altyazıları, Donkey Kong ve kayış ekranları sonradan tamamlandı. Aşağıdaki liste günceldir.
+
+Bu turda eklenenler (oyun içi menülerde görülmedi, yalnız açılış denendi):
+
+| Oyun | İş |
+|---|---|
+| Zack & Wiki (RTZP08) | 173 arayüz resim yazısı |
+| Dragon Ball (R7GPAF) | 69 menü, bölüm adı ve dövüş resim yazısı |
+| Smash Bros. Brawl (RSBP01) | `menu/*.brres` içindeki başlık ve sonuç yazıları, ödül metinleri |
+| FlingSmash (R22P01) | GREAT!/GOOD/BAD |
+| Pikmin, MOH Vanguard, Just Dance 2020 | bozuk/İngilizce kalan satırlar |
+
+Açık kalanlar:
+
+- **RJ2E52 kayış ekranı:** Bink video; kodlayıcı (RAD Video Tools) kurulmadan değiştirilemiyor.
+- **Resim yazısı:** RVYP52 Zapper ekranı, MadWorld (Nunchuk uyarısı, "PRESS A", IDD arayüzleri),
+  STKE08 "There is no Save Data.", MOH Vanguard "LOADING", RKMP5D kumanda resmi, Wario Land,
+  Bomberman oyun içi grafikleri, RE4 karışık mağaza/sonuç etiketleri. Bunlar için sonraki bir commit yok.
+- **Benzer yazı tipi bulunamadığı için:** Skyward Sword "Game Over"/"The End", WarioWare "Yummy!",
+  Nintendogs sözcükleri.
+- **Yasal metin resimleri:** RPGE5D, R6OP78.
+- **Küçük kusur:** ABBA dil seçiminde "SVENSKKA"; Michael Jackson açılışında sözcük sırası. İkisi de
+  büyük release paketinin yeniden üretilmesini gerektiriyor.
+- **Kullanılmayan metin:** SAJP52 ve S2EP41 `main.dol` içindeki PC/SDK dizeleri yamalanmadı.
+- **Doğrulayıcı sorunları (bu turdan önce de vardı):** RE4 (HATA 4), Smash `arc_dogrula.py` satır 44,
+  MOH Vanguard `dogrula.py` satır 118, Just Dance 2020 HOME dosyası.
+- **Dikkat:** MOH Vanguard `yama_uret.py` kaynak arşivler olmadan çalıştırılırsa gömülü font
+  dosyalarını ve XML satırlarını siler.
+- Statik aday taraması dosya adlarına dayanıyor; adı İngilizceyi belli etmeyen klasörlerdeki resim
+  yazıları gözden kaçmış olabilir.
