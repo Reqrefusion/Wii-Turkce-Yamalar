@@ -680,6 +680,63 @@ def _power_maths(oku, onizle) -> dict:
 OZEL['RZAPTV'] = _power_maths
 
 
+def _mystery(oku, onizle) -> dict:
+    """SFIP01: 640x480 24 bit BMP; Wide kopyaları yatayda 0,75 sıkıştırılmış (x' = 0,75x + 80)."""
+    def dar(kutular):
+        return [((round(x0 * .75 + 80), y0, round(x1 * .75 + 80), y1), *kalan) for (x0, y0, x1, y1), *kalan in kutular]
+    cikti = {}
+    for ad, kutular, sx in (('WristStrap', _sablon('A', True), 1.0), ('WristStrapWide', dar(_sablon('A', True)), .75),
+                            ('Zap_bh', ZAPPER, 1.0), ('Zap_bhWide', dar(ZAPPER), .75)):
+        for ek in ('', '_ENG_EU') if 'Wrist' in ad else ('',):
+            disc = f'/System/WristStrap/Screen_{ad}{ek}.bmp'
+            kaynak = oku(disc)
+            im = Image.open(io.BytesIO(kaynak)).convert('RGBA')
+            assert im.size == (640, 480), disc
+            for kutu in kutular:
+                ciz(im, sx, kutu)
+            tampon = io.BytesIO()
+            im.convert('RGB').save(tampon, 'BMP')
+            veri = tampon.getvalue()
+            cikti[disc] = veri + kaynak[len(veri):]
+            if onizle:
+                im.save(onizle / f'SFIP01_{ad}{ek}.png')
+    cikti['/GUI/LoadGUI.san'] = _mystery_san(oku('/GUI/LoadGUI.san'), onizle)
+    return cikti
+
+
+def _mystery_san(san: bytes, onizle) -> bytes:
+    """Oyunun gösterdiği ekran: LG_strapA_English, LZ11'li TPL (1024x1024 C8/RGB5A3), ortada 640x480."""
+    i = san.index(b'TTPC')
+    n = struct.unpack_from('<I', san, i + 4)[0]
+    assert san.index(b'LG_strapA_English') < i
+    u = bytearray(_lz11_ac(san[i + 12:i + 8 + n]))
+    pal = struct.unpack_from('>256H', u, 0x20)
+    renkler = [((v >> 10 & 31) * 255 // 31, (v >> 5 & 31) * 255 // 31, (v & 31) * 255 // 31) if v & 0x8000
+               else ((v >> 8 & 15) * 17, (v >> 4 & 15) * 17, (v & 15) * 17) for v in pal]
+    h, w, fmt, ofs = struct.unpack_from('>HHII', u, 0x220)
+    assert (w, h, fmt) == (1024, 1024, 9)
+    yer = [ofs + ((y // 4) * (w // 8) + x // 8) * 32 + (y % 4) * 8 + x % 8 for y in range(h) for x in range(w)]
+    im = Image.frombytes('RGB', (w, h), b''.join(bytes(renkler[u[j]]) for j in yer)).convert('RGBA')
+    secilen = {}
+    for kutu in _kaydir(_sablon('A', True, k=192), 272):
+        ciz(im, 1.0, kutu)
+        x0, y0, x1, y1 = kutu[0]
+        for y in range(y0, y1):
+            for x in range(x0, x1):
+                c = im.getpixel((x, y))[:3]
+                if c not in secilen:
+                    secilen[c] = min(range(256), key=lambda k_: sum((a - b) ** 2 for a, b in zip(c, renkler[k_])))
+                u[yer[y * w + x]] = secilen[c]
+    yeni = _lz11_sikistir(bytes(u))
+    assert len(yeni) <= n - 4 and _lz11_ac(yeni) == bytes(u), (len(yeni), n - 4)
+    if onizle:
+        im.crop((192, 272, 832, 752)).save(onizle / 'SFIP01_san.png')
+    return san[:i + 12] + yeni + bytes(n - 4 - len(yeni)) + san[i + 8 + n:]
+
+
+OZEL['SFIP01'] = _mystery
+
+
 def ciz(im: Image.Image, sx: float, kutu) -> None:
     (x0, y0, x1, y1), yazi_tipi, satirlar = kutu[:3]
     orta = "orta" in kutu[3:]
