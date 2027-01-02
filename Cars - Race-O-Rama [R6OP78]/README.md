@@ -53,3 +53,7 @@ Bu projede yalnız ihtiyaç duyulan alt klasörler bulunur:
 varliklar/source_comparison/ gercek C.arc 15 LOC anahtar tablosu ve E/F/I/S 60 kucuk BIN uyeleri (EN/FR/IT/ES). 2591 x 4 = 10364 kaynak kayit native tablo+ordinal+anahtar ile hizalandi; eslesmeyen 0, acik bos 17. Exact UTF16LE / ASCII X tampon raw SHA, eklenen dinamik sablonlar, link/konum/geri referanslar ve kontrol belirtecleri korunur. Kaynak U8 uyeleri ve arkiv SHA manifestte; butun buyuk F/I/S gecici kopyalari kaldirildi. python araclar/source_comparison.py ve mevcut dogrula.py HATA 0. Canonical CSV/yama/XML degismedi.
 
 31.12.2026: GCT/CEL fontları için gerçek native CI8 indeks maskeleri, kaynak palette/UV ve metrikler `varliklar/font_cells` altında. 2 GCT ve 6 CEL birebir, bağımsız HATA0; büyük E.arc kaynak kopyası tutulmadı.
+
+## Açılıştaki yasal metin
+
+`araclar/yasal_resim.py` `Res/Data/E/UI/Tex/load_legal.gcn.res` ve `load_legal_w.gcn.res` içindeki telif metnini Türkçe çizer (yazı tipi: Windows Franklin Gothic Demi Cond). Dolphin'de görüldü. Yükleme simgesinin yanındaki küçük "LOADING" hâlâ İngilizce.

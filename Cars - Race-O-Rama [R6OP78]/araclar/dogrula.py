@@ -256,7 +256,8 @@ if XML.exists():
     oid = kok.find("id")
     chk(oid is not None and oid.get("game") == "R6OP", "XML oyun kimliği")
     dosyalar = kok.findall("./patch/file")
-    chk(len(dosyalar) == 1, f"XML dosya sayısı {len(dosyalar)}")
+    chk([x.get("disc") for x in dosyalar[1:]] == ["/Res/Data/E/UI/Tex/load_legal.gcn.res", "/Res/Data/E/UI/Tex/load_legal_w.gcn.res"], "yasal resim dosyaları (yasal_resim.py)")
+    chk(len(dosyalar) == 3, f"XML dosya sayısı {len(dosyalar)}")
     if dosyalar:
         d = dosyalar[0]
         chk(d.get("disc") == "/E.arc", "XML disc yolu")
