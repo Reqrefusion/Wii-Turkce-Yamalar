@@ -35,7 +35,21 @@ ALAN = [[('Oynarken etrafınızda yeterli', GRI)], [('boş alan bırakın.', GRI
 TUT = [[('Bilek kayışını takıp sıkın.', MAVI)],
        [('Wii Kumandasını sıkıca tutun ve bırakmayın.', MAVI)]]
 
+def _ea(ek: str, en: int) -> list:
+    """EA .gsh güvenlik ekranları (RGBA8, 456 satır); geniş ekranda düzen ortalanır."""
+    k = (en - 608) // 2
+    kanca = ((k + 294, 312, k + 604, 414), DUZ, KANCA[2])
+    return [
+        (f'/data/strap/strap_us{ek}.gsh', 64, en, 456, 6, 1.0,
+         [((k + 38, 30, k + 600, 92), KALIN, BASLIK[2]), kanca]),
+        (f'/data/strap/nunchuck_us{ek}.gsh', 64, en, 456, 6, 1.0,
+         [((k + 60, 30, k + 550, 98), KALIN, [[('Bu oyunu oynamak için', MAVI)], [('Nunchuk gereklidir.', MAVI)]], 'orta'),
+          kanca]),
+    ]
+
+
 OYUNLAR = {
+    'RMVE69': _ea('', 608) + _ea('_ws', 832),
     # ID6: [(disk yolu, doku başlangıcı, en, boy, TPL biçimi, yatay ölçek, kutular)]
     'RM4P41': [(f'/logos/strap_169_{i}.tpl', 64, 853, 480, 14, 1.0, [BASLIK, KANCA]) for i in range(6)],
     # Oyun hem eu/ hem us/ klasöründeki ekranları kullanabiliyor.
@@ -49,7 +63,8 @@ OYUNLAR = {
 
 
 def ciz(im: Image.Image, sx: float, kutu) -> None:
-    (x0, y0, x1, y1), yazi_tipi, satirlar = kutu
+    (x0, y0, x1, y1), yazi_tipi, satirlar = kutu[:3]
+    orta = "orta" in kutu[3:]
     ImageDraw.Draw(im).rectangle((x0, y0, x1 - 1, y1 - 1), fill=(255, 255, 255, 255))
     satir_boyu = (y1 - y0) / len(satirlar)
     boyut = int(satir_boyu * 0.86)
@@ -67,7 +82,11 @@ def ciz(im: Image.Image, sx: float, kutu) -> None:
             x += f.getlength(metin)
         tuval = tuval.resize((max(1, round(tuval.width * sx)), tuval.height), Image.LANCZOS)
         tuval = tuval.crop((0, 0, min(tuval.width, x1 - x0), int(satir_boyu)))
-        im.paste(tuval, (x0, round(y0 + i * satir_boyu)))
+        x = x0
+        if orta:
+            x += max(0, (x1 - x0 - round(sum(f.getlength(m) for m, _ in satir) * sx)) // 2)
+            tuval = tuval.crop((0, 0, min(tuval.width, x1 - x), tuval.height))
+        im.paste(tuval, (x, round(y0 + i * satir_boyu)))
 
 
 def uret(id6: str, onizle: Path | None = None) -> int:

@@ -50,3 +50,10 @@ Her oyunun yalnız ilk 75 saniyesi görüldü; menü ve hikâye içi taranmadı.
 - **İngilizce Wii Zapper ekranı:** RZJP69, SAJP52, RVYP52.
 - **Düzeltildi:** RMVE69 açılış ekranı; SOUP01 sistem yamasının hizasız 17 parçası (ekranda ayrıca denenmedi).
 
+### 02.01.2027 sonunda durum
+
+- **Düzeltildi, Dolphin'de görüldü:** RMVE69 (harfler, kayış, Nunchuk), RVVP78 (harfler), SNHE69 (harfler), RC8E7D (harfler), RM4P41 ve RLGP64 (kayış).
+- **Bozuk yazı tipi, açık:** R7GPAF, RM2E69.
+- **İngilizce kayış ekranı, açık:** RSVP8P, RVVP78, SAVX5G, SERP4Q, SF8P01, SNHE69, STKE08, R7PP01, RHAP01, RSPP01, R8PP01, RWLP01, RDKE01, R2KP54, RBBP99, RNSE69, RZJP69. Her birinin doku biçimi ayrı.
+- **Diğer İngilizce, açık:** STKE08 kayıt uyarısı, RTZP08 "Press A Button", RSVP8P kumanda uyarısı, RZZP8P Nunchuk uyarısı, Wii Zapper ekranları (RZJP69, SAJP52, RVYP52), RMVE69 "LOADING".
+

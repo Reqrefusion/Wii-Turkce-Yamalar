@@ -414,5 +414,5 @@ Görseli aynen bırakır, yalnız İngilizce yazı kutularını beyaza boyayıp 
 python -X utf8 araclar/kayis_ciz.py --id RM4P41 --onizle <klasör>
 ```
 
-Şu an: RM4P41 (TPL), RLGP64 (CTX). Dolphin'de doğrulandı.
+Şu an: RM4P41 (TPL), RLGP64 (CTX), RMVE69 (EA .gsh). Dolphin'de doğrulandı.
 
