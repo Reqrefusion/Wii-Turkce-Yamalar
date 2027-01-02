@@ -29,6 +29,7 @@ Bu projede yalnız ihtiyaç duyulan alt klasörler bulunur:
 
 ## Kısmi yamanın kapsamı
 
+- Açılış dokuları (`A DÜĞMESİNE BAS`, `ATLA`, `YÜKLENİYOR`, `İptal`, `Karakterler`) `araclar/acilis_yazi.py` ile yazılır; metin yaması yeniden üretilirse bu araç ondan sonra çalıştırılır.
 - İngilizce dil kümesi `cddata.dig`, `cddata1.dig`, `cddata2.dig` üzerinde çalışıldı. Fransızca, Almanca, İspanyolca ve İtalyanca ayrı arşivleri değiştirilmedi.
 - Beş dil kümesinde 15 DIG / 8.985 iç girdi tarandı. Ana mesaj biçimi grup639/girdi0 içindeki dizinli u16 glif kodu havuzu olarak çözüldü. 150 mesaj tablosunda 9.049 çalışma zamanı kaydı saptandı.
 - 126 doğrulanmış tablo / **8.662 çalışma zamanı metni**, 2.781 ana + 2.897 ek benzersiz çok dilli CSV kaydı üzerinden tek tek çevrildi; 8.068 çalışma zamanı metni kaynaktan farklı, geri kalanı kontrol dizisi, uygun ad veya zaten korunması gereken içerik. Çevirilerin etiket sırası (`[[8000]]`, `[[8001]]`, `[[8036]]`, diğer kontrol/parametreler) ve kaynak sütunları korundu.
