@@ -1062,12 +1062,7 @@ def angry_birds_uret(id6: str, onizle: Path | None = None) -> int:
 
 def nitro_uret(id6: str, onizle: Path | None = None) -> int:
     """R7XE69: main.dol içinde JDLZ'li TPL (64 bayt başlık + 640x480 CMPR); İngilizce iki A/B çifti."""
-    import importlib.util
-    yol = s.oyun_klasoru(id6) / 'araclar/yama_uret.py'
-    spec = importlib.util.spec_from_file_location('nitro_yama', yol)
-    nitro = importlib.util.module_from_spec(spec)
-    sys.path.insert(0, str(yol.parent))
-    spec.loader.exec_module(nitro)
+    nitro = _jdlz()
     dol = _dol_oku(id6)
     yamalar = []
     for i, (tur, ofs) in enumerate((('A', 0x581F98), ('B', 0x588BA0), ('A', 0x5AFED0), ('B', 0x5B6AD8))):
@@ -1115,13 +1110,199 @@ def cars_uret(id6: str, onizle: Path | None = None) -> int:
     return _bellek_yaz(id6, dol, yamalar)
 
 
+def _jdlz():
+    """EA JDLZ aç/sıkıştır (NFS Nitro üreticisindeki uygulama)."""
+    import importlib.util
+    yol = s.oyun_klasoru('R7XE69') / 'araclar/yama_uret.py'
+    spec = importlib.util.spec_from_file_location('nitro_yama', yol)
+    m = importlib.util.module_from_spec(spec)
+    sys.path.insert(0, str(yol.parent))
+    spec.loader.exec_module(m)
+    return m
+
+
+def jdlz_sik_en_iyi(veri: bytes) -> bytes:
+    """En uygun ayrıştırmalı JDLZ: gömülü akışın özgün yerine sığması için (literal 9 bit, eşleşme 18 bit)."""
+    n = len(veri)
+    son, onceki = {}, [-1] * n                  # 3 baytlık anahtar zinciri
+    kisa, uzun = [(0, 0)] * n, [(0, 0)] * n     # (boy, uzaklık)
+    for i in range(n - 2):
+        anahtar = veri[i:i + 3]
+        j = son.get(anahtar, -1)
+        onceki[i], son[anahtar] = j, i
+        adim = 0
+        while j >= 0 and i - j <= 2064 and adim < 400:
+            d = i - j
+            sinir = min(n - i, 4098 if d <= 16 else 34)
+            eldeki = kisa[i] if d <= 16 else uzun[i]
+            if eldeki[0] < sinir and veri[j + eldeki[0]] == veri[i + eldeki[0]]:
+                u = 3
+                while u < sinir and veri[j + u] == veri[i + u]:
+                    u += 1
+                if u > eldeki[0]:
+                    if d <= 16:
+                        kisa[i] = (u, d)
+                    else:
+                        uzun[i] = (u, d)
+            if d > 16 and uzun[i][0] >= 34:
+                break
+            j, adim = onceki[j], adim + 1
+    bedel, secim = [0] * (n + 1), [None] * n
+    for i in range(n - 1, -1, -1):
+        en, sec = bedel[i + 1] + 9, None
+        for boy, d in (kisa[i], uzun[i]):
+            if boy >= 3:
+                alt = bedel[i + 3:i + boy + 1]
+                if boy > 64:                    # uzun yinelemelerde yalnız uçlar denenir
+                    alt = bedel[i + boy - 40:i + boy + 1]
+                ilk = i + boy + 1 - len(alt)
+                m = min(alt)
+                if m + 18 < en:
+                    en, sec = m + 18, (ilk + alt.index(m) - i, d)
+        bedel[i], secim[i] = en, sec
+    out = bytearray(b'JDLZ\x02\x10\x00\x00' + struct.pack('<II', n, 0))
+    i, k1, k2, p1, p2 = 0, 8, 8, 0, 0
+    while i < n:
+        if k1 == 8:
+            p1, k1 = len(out), 0
+            out.append(0)
+        if k2 == 8:
+            p2, k2 = len(out), 0
+            out.append(0)
+        if secim[i] is None:
+            out.append(veri[i])
+            i += 1
+        else:
+            boy, d = secim[i]
+            out[p1] |= 1 << k1
+            if d <= 16:
+                out[p2] |= 1 << k2
+                out += bytes(((d - 1) | ((boy - 3) >> 4 & 0xF0), (boy - 3) & 0xFF))
+            else:
+                out += bytes(((boy - 3) | ((d - 17) >> 3 & 0xE0), (d - 17) & 0xFF))
+            i += boy
+            k2 += 1
+        k1 += 1
+    struct.pack_into('<I', out, 12, len(out))
+    return bytes(out)
+
+
+def nfs_ci8_uret(id6: str, onizle: Path | None = None) -> int:
+    """RNSE69/RNPE69: main.dol içinde JDLZ'li TPL (CI8, RGB565 palet, 640x480)."""
+    ofs = {'RNSE69': 0x58E918, 'RNPE69': 0x58DCA2}[id6]
+    nfs, dol = _jdlz(), _dol_oku(id6)
+    uz = struct.unpack_from('<I', dol, ofs + 12)[0]
+    ham = bytearray(nfs.jdlz_ac(dol[ofs:ofs + uz]))
+    tablo = struct.unpack_from('>I', ham, 8)[0]
+    ih, ph = struct.unpack_from('>II', ham, tablo)
+    boy, en, bicim, veri = struct.unpack_from('>HHII', ham, ih)
+    adet, _, _, pbicim, pveri = struct.unpack_from('>HBBII', ham, ph)
+    assert (en, boy, bicim, adet, pbicim) == (640, 480, 9, 256, 1)
+    pal = [((v >> 11) * 255 // 31, (v >> 5 & 63) * 255 // 63, (v & 31) * 255 // 31)
+           for v in struct.unpack_from('>256H', ham, pveri)]
+
+    def konum(x, y):                                    # CI8: 8x4 karolar
+        return veri + (y // 4 * (en // 8) + x // 8) * 32 + y % 4 * 8 + x % 8
+
+    im = Image.new('RGBA', (en, boy))
+    px = im.load()
+    for y in range(boy):
+        for x in range(en):
+            px[x, y] = (*pal[ham[konum(x, y)]], 255)
+    if id6 == 'RNSE69':
+        kutular = [((52, 40, 606, 100), KALIN, [[('Hatırlatma:', MAVI)],
+                                                [('Bilek kayışını gösterildiği gibi sıkıca takın.', MAVI)]]),
+                   ((312, 326, 620, 424), *_sablon('B')[0][1:])]
+    else:
+        kutular = _sablon('A')
+    onbellek = {}
+    for kutu in kutular:
+        ciz(im, 1.0, kutu)
+        x0, y0, x1, y1 = kutu[0]
+        for y in range(y0, y1):
+            for x in range(x0, x1):
+                c = px[x, y][:3]
+                if c not in onbellek:
+                    onbellek[c] = min(range(256), key=lambda i: sum((a - b) ** 2 for a, b in zip(pal[i], c)))
+                if pal[ham[konum(x, y)]] != c:
+                    ham[konum(x, y)] = onbellek[c]
+    if onizle:
+        im.save(Path(onizle) / f'{id6}.png')
+
+    def yerine(o: int, veri_: bytes, ad: str):
+        """o konumundaki EA akışının yerine JDLZ; oyun başlıktaki boyu bekliyor: özgün boy korunur."""
+        yer = struct.unpack_from('<I', dol, o + 12)[0]
+        yeni = jdlz_sik_en_iyi(veri_)
+        assert nfs.jdlz_ac(yeni) == veri_ and len(yeni) <= yer, (ad, len(yeni), yer)
+        return o, yeni[:12] + struct.pack('<I', yer) + yeni[16:] + bytes(yer - len(yeni)), ad
+
+    yamalar = [yerine(ofs, bytes(ham), 'strap')]
+    if id6 == 'RNSE69':
+        # geniş ekran (16:9) kopyası HUFF sıkıştırılmış ayrı bir TPL: aynı görselin yatayda %75'i
+        dar = Image.new('RGB', (en, boy), 'white')
+        dar.paste(im.convert('RGB').resize((480, boy), Image.LANCZOS), (80, 0))
+        pd = dar.load()
+        genis = bytearray(ham)
+        for y in range(boy):
+            for x in range(en):
+                c = tuple(min(255, (v + 8) // 16 * 16) for v in pd[x, y])   # sıkıştırılsın diye 16 basamak
+                if c not in onbellek:
+                    onbellek[c] = min(range(256), key=lambda i: sum((a - b) ** 2 for a, b in zip(pal[i], c)))
+                genis[konum(x, y)] = onbellek[c]
+        assert dol[0x59CEE4:0x59CEE8] == b'HUFF'
+        yamalar.append(yerine(0x59CEE4, bytes(genis), 'strap_genis'))
+    return _bellek_yaz(id6, dol, yamalar)
+
+
+def hotpursuit_uret(id6: str, onizle: Path | None = None) -> int:
+    """SNHE69: main.dol içinde zlib'li TWI (32 bayt başlık, 256 renk RGB565, CI8 640x480)."""
+    import zlib
+    dol = _dol_oku(id6)
+    yamalar = []
+    for tur, ofs in (('A', 0x2A75A6), ('B', 0x2DABAC)):
+        d = zlib.decompressobj()
+        ham = bytearray(d.decompress(dol[ofs:ofs + 400000]))
+        yer = len(dol[ofs:ofs + 400000]) - len(d.unused_data)
+        assert ham[:4] == b'TWI\0' and len(ham) == 32 + 512 + 640 * 480
+        pal = [((v >> 11) * 255 // 31, (v >> 5 & 63) * 255 // 63, (v & 31) * 255 // 31)
+               for v in struct.unpack_from('>256H', ham, 32)]
+
+        def konum(x, y):
+            return 544 + (y // 4 * 80 + x // 8) * 32 + y % 4 * 8 + x % 8
+
+        im = Image.new('RGBA', (640, 480))
+        px = im.load()
+        for y in range(480):
+            for x in range(640):
+                px[x, y] = (*pal[ham[konum(x, y)]], 255)
+        onbellek = {}
+        for kutu in _sablon(tur, True):
+            ciz(im, 1.0, kutu)
+            x0, y0, x1, y1 = kutu[0]
+            for y in range(y0, y1):
+                for x in range(x0, x1):
+                    c = px[x, y][:3]
+                    if pal[ham[konum(x, y)]] != c:
+                        if c not in onbellek:
+                            onbellek[c] = min(range(256), key=lambda i: sum((a - b) ** 2 for a, b in zip(pal[i], c)))
+                        ham[konum(x, y)] = onbellek[c]
+        if onizle:
+            im.save(Path(onizle) / f'{id6}_{tur}.png')
+        yeni = zlib.compress(bytes(ham), 9)
+        assert len(yeni) <= yer, (tur, len(yeni), yer)
+        yamalar.append((ofs, yeni + bytes(yer - len(yeni)), f'strap{tur}'))
+    return _bellek_yaz(id6, dol, yamalar)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--id', action='append')
     ap.add_argument('--onizle', type=Path)
     a = ap.parse_args()
-    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99', 'SF8P01', 'R8PP01', 'STKE08', 'S7DP52', 'R7XE69', 'R6OP78']:
-        uretici = {'RSFP99': muramasa_uret, 'SF8P01': donkey_kong_uret, 'R8PP01': paper_mario_uret, 'STKE08': tatsunoko_uret, 'S7DP52': angry_birds_uret, 'R7XE69': nitro_uret, 'R6OP78': cars_uret}.get(id6) or (dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret)
+    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99', 'SF8P01', 'R8PP01', 'STKE08', 'S7DP52', 'R7XE69', 'R6OP78', 'RNSE69', 'RNPE69', 'SNHE69']:
+        uretici = {'RSFP99': muramasa_uret, 'SF8P01': donkey_kong_uret, 'R8PP01': paper_mario_uret, 'STKE08': tatsunoko_uret, 'S7DP52': angry_birds_uret, 'R7XE69': nitro_uret, 'R6OP78': cars_uret,
+                   'RNSE69': nfs_ci8_uret, 'RNPE69': nfs_ci8_uret,
+                   'SNHE69': hotpursuit_uret}.get(id6) or (dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret)
         adet = uretici(id6, a.onizle)
         print(id6, adet, 'ekran/doku yazıldı')
 
