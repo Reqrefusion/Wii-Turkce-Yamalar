@@ -207,3 +207,4 @@ Normal üretici home_menu.py ve strap_grafik.py bu maskeleri tüketir. Önceki v
 - Doğrulama: değişen 51 arşivde doku veri aralıkları dışında tek bayt farkı yok.
 - **Doğrulanmadı:** Dolphin'de açılış ve kayıt sorusu görüldü; otomatik tuş girişi kayıt sorusunu geçemediği için menüler oyun içinde görülmedi (yamasız oyunda da aynı). `dogrula.py`/`yama_uret.py --check` bu değişiklikten sonra çalıştırılmadı.
 - Çevrilmeyen: oyun/seri logoları, karakter özel adları, konsol adları; renkli ve kare biçimli dokular henüz taranmadı.
+- `menu/` altındaki .brres arşivlerindeki (ana menü başlıkları, sonuç ekranı, kupa denemesi, yeni dövüşçü) yazılar da aynı tabloyla çevrildi (4 arşiv).

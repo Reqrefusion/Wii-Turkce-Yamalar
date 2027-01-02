@@ -27,7 +27,9 @@ import strap_ortak as S  # noqa: E402
 
 TABLO = OYUN / "ceviri" / "menu_gorsel.json"
 CIKTI = OYUN / "yama" / "riivolution" / "RSBP01" / "files"
-DOSYALAR = ("menu2/*_en.pac", "info2/*_en.pac")
+DOSYALAR = ("menu2/*_en.pac", "info2/*_en.pac",
+            "menu/main/*_en.brres", "menu/collection/*_en.brres",
+            "menu/result/*_en.brres", "menu/adventure/*_en.brres")
 FONTLAR = {False: "C:/Windows/Fonts/arialbd.ttf", True: "C:/Windows/Fonts/timesbd.ttf"}
 KARO = {0: (8, 8), 1: (8, 4), 2: (8, 4), 3: (4, 4)}
 OLCEK = 4
