@@ -422,6 +422,8 @@ def bfn_turkce(bfn_bytes: bytes) -> bytes:
         gidx = kod - 0x20
         f.yaz(gidx, mat)
         f.genislik_kopyala(gidx, kaynak)
+    # reishotai'de özgün ç genişliği bozuk (23 piksel): c'ninkiyle değiştir
+    f.genislik_kopyala(0xE7 - 0x20, g("c"))
     return bytes(f.b)
 
 
