@@ -2541,5 +2541,7 @@
     <file disc="/Worlds/W08_Volcano/L08_Volcano_Boss_TikiTong.pak" external="SF8P01/files/Worlds/W08_Volcano/L08_Volcano_Boss_TikiTong.pak.part034" offset="0x5b5448" length="0x278" resize="false" />
     <file disc="/Worlds/W08_Volcano/L08_Volcano_Boss_TikiTong.pak" external="SF8P01/files/Worlds/W08_Volcano/L08_Volcano_Boss_TikiTong.pak.part035" offset="0x20ba700" length="0x15900" resize="true" />
     <file disc="/hbm/HomeButton2/homeBtn_ENG.arc" external="SF8P01/files/hbm/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/NoNAND.pak" external="SF8P01_strap/strapA.bin" offset="0x55A740" length="0x53C0" resize="false" />
+    <file disc="/NoNAND.pak" external="SF8P01_strap/strapB.bin" offset="0x541500" length="0x62C0" resize="false" />
   </patch>
 </wiidisc>

@@ -498,6 +498,58 @@ PARCALAR = {
 }
 
 
+def _parca_yaz(id6: str, parcalar: list) -> int:
+    """[(disk yolu, konum, veri, ad)] -> <id>_strap/ dosyaları ve XML'de kısmi <file> satırları."""
+    riivo = s.oyun_klasoru(id6) / 'yama/riivolution'
+    xml = riivo / f'{id6}.xml'
+    metin = xml.read_bytes()
+    nl = b'\r\n' if b'\r\n' in metin else b'\n'
+    hedef = riivo / f'{id6}_strap'
+    hedef.mkdir(exist_ok=True)
+    satirlar = []
+    for disc, ofs, veri, ad in parcalar:
+        assert ofs % 4 == 0, ad
+        (hedef / f'{ad}.bin').write_bytes(veri)
+        satirlar.append((f'    <file disc="{disc}" external="{id6}_strap/{ad}.bin" offset="0x{ofs:X}" '
+                         f'length="0x{len(veri):X}" resize="false" />').encode() + nl)
+    metin = b''.join(l for l in metin.splitlines(True) if f'{id6}_strap/'.encode() not in l)
+    i = metin.rindex(b'\n', 0, metin.rindex(b'</patch>')) + 1
+    xml.write_bytes(metin[:i] + b''.join(satirlar) + metin[i:])
+    return len(satirlar)
+
+
+def donkey_kong_uret(id6: str, onizle: Path | None = None) -> int:
+    """SF8P01: NoNAND.pak'ta CMPD sıkıştırılmış, dikey ters duran 640x480 CMPR TXTR'ler (yerinde)."""
+    sys.path.insert(0, str(s.oyun_klasoru(id6) / 'araclar'))
+    import cikar
+    import yama_uret
+    parcalar = []
+    with tempfile.TemporaryDirectory() as gecici:
+        pak = Path(gecici) / 'NoNAND.pak'
+        pak.write_bytes(s._ozgun(id6, '/NoNAND.pak', Path(gecici)))
+        _, _, rb, satirlar = cikar.header(pak)
+        dosya = pak.read_bytes()
+    for sira, tur in ((72, 'A'), (68, 'B')):
+        sikisik, tip, _, boy, ofs = satirlar[sira]
+        eski = dosya[rb + ofs:rb + ofs + boy]
+        ham = cikar.decompress(eski, sikisik)
+        assert tip == b'TXTR' and struct.unpack_from('>IHH', ham) == (10, 640, 480) and len(ham) == 12 + 153600
+        im = g.ac(ham[12:], 640, 480, 14, None).convert('RGBA').transpose(Image.FLIP_TOP_BOTTOM)
+        maske = Image.new('L', im.size)
+        for kutu in _sablon(tur, True):
+            ciz(im, 1.0, kutu)
+            maske.paste(255, tuple(kutu[0]))
+        if onizle:
+            onizle.mkdir(parents=True, exist_ok=True)
+            im.save(onizle / f'{id6}_{tur}.png')
+        ters = Image.FLIP_TOP_BOTTOM
+        yeni = ham[:12] + g.kodla(im.transpose(ters), ham[12:], 14, None, maske.transpose(ters))
+        paket = yama_uret.texture_cmpd(yeni, eski)
+        assert len(paket) <= boy and cikar.decompress(paket, 1) == yeni, (tur, len(paket), boy)
+        parcalar.append(('/NoNAND.pak', rb + ofs, paket + eski[len(paket):], f'strap{tur}'))
+    return _parca_yaz(id6, parcalar)
+
+
 def parca_uret(id6: str, onizle: Path | None = None) -> int:
     riivo = s.oyun_klasoru(id6) / 'yama/riivolution'
     xml = riivo / f'{id6}.xml'
@@ -829,8 +881,8 @@ def main() -> None:
     ap.add_argument('--id', action='append')
     ap.add_argument('--onizle', type=Path)
     a = ap.parse_args()
-    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99']:
-        uretici = muramasa_uret if id6 == 'RSFP99' else dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret
+    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99', 'SF8P01']:
+        uretici = {'RSFP99': muramasa_uret, 'SF8P01': donkey_kong_uret}.get(id6) or (dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret)
         adet = uretici(id6, a.onizle)
         print(id6, adet, 'ekran/doku yazıldı')
 
