@@ -139,7 +139,7 @@ def emit_xml(Y):
            '    </section>','  </options>','  <patch id="tr_patch">',
            '    <!-- SS/eng metinleri + _p fontları (Türkçe glifler) + Wii güvenlik ekranı -->']
     for p in files:
-        if "HomeButton2" in p.parts:continue
+        if "HomeButton2" in p.parts:continue  # HOME aşağıda
         rel=p.relative_to(Y.YAMA).as_posix()
         disc=Y.riivolution_xml.disc_yolu(rel,env)
         lines.append(f'    <file disc="{escape(disc)}" external="{escape(Y.ID6+"/"+rel)}" />')
@@ -158,6 +158,9 @@ def emit_xml(Y):
         disc=Y.riivolution_xml.disc_yolu("files/SS/eng/"+r['file'],env)
         p=Y.YAMA/"overlays"/ss.filename(r);assert p.stat().st_size==int(r['length'])
         lines.append(f'    <file disc="{escape(disc)}" external="{Y.ID6}/overlays/{ss.filename(r)}" offset="{hex(int(r["absolute"]))}" length="{hex(int(r["length"]))}" resize="false" />')
+    # HOME: arşiv özgün boyunda (büyüyünce belleğe sığmıyor), metinler ayrı csv dosyalarında
+    for n,kaynak in (("homeBtn_ENG.arc","files"),("home.csv","files/DATA/files"),("home_nosave.csv","files/DATA/files")):
+        lines.append(f'    <file disc="/Wii/HomeButton2/{n}" external="{Y.ID6}/{kaynak}/Wii/HomeButton2/{n}" />')
     lines+=["  </patch>","</wiidisc>"]
     path=Y.YAMA.parent/(Y.ID6+".xml")
     path.write_bytes(("\n".join(lines)+"\n").encode("utf-8"))

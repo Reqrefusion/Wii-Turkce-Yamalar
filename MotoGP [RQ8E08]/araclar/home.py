@@ -197,7 +197,10 @@ def arc_update(path,b,generated=False):
    out[o:o+n]=build_label(raw,r)
   found.add(name)
  assert found==spec.keys()
- if path.endswith('homeBtn_ENG.arc'):out=u8_patch(bytes(out),''.join(r['TR'] for r in strings()),generated=generated)
+ if path.endswith('homeBtn_ENG.arc'):
+  # arşiv büyürse oyun açılışta kararıyor: harfler boş kalan aksanlı hücrelere konur
+  import home_harf
+  out=home_harf.arsiv_koy(bytes(out),set(''.join(r['TR'] for r in strings())))[0];assert len(out)==len(b)
  return bytes(out)
 def build_home(check=False):
  for path,digest in inventory().items():

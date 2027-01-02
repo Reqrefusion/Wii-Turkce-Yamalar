@@ -65,9 +65,9 @@ def write_xml(patches,check=False):
  patch=ROOT/'yama/riivolution';base=patch/'RQ8E08/files'
  files=sorted(x.relative_to(base).as_posix() for x in base.rglob('*') if x.is_file())
  assert len(files)==9
- # HOME arşivlerini etkinleştirmek açılışta siyah ekrana yol açıyor.
- files=[f for f in files if not f.startswith('HomeMenuData/')]
- assert files==['MENU.MIX']
+ # HOME arşivleri özgün boyunda olmalı; büyütülen arşiv açılışta siyah ekrana yol açıyordu.
+ # HomeButton2 csv dosyaları da açılışta siyah ekran veriyor (Dolphin), XML dışında kalır.
+ files=[f for f in files if not (f.startswith("HomeMenuData/HomeButton2/") and f.endswith(".csv"))]
  lines=['<?xml version="1.0" encoding="UTF-8"?>','<wiidisc version="1" root="/riivolution">','  <id game="RQ8E" />','  <options>','    <section name="MotoGP 08 Türkçe Yama">','      <option name="Türkçe yama" id="tr_yama" default="1">','        <choice name="Açık"><patch id="tr_patch" /></choice>','      </option>','    </section>','  </options>','  <patch id="tr_patch">']
  for f in files:lines.append(f'    <file disc="/{escape(f)}" external="RQ8E08/files/{escape(f)}" />')
  for off,n,path in patches:lines.append(f'    <file disc="/GFXPAK.MIX" external="{path}" offset="0x{off:x}" length="0x{n:x}" resize="false" />')

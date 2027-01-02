@@ -464,3 +464,12 @@ Cars 2 ve Lernerfolg için XML de bu araçla oluşturulur. Bir oyunun `yama_uret
 BRFNT'lerde noktaları harften taşan, satır çizgisinin altına inen ya da çengeli kopuk üretilmiş harfleri
 `aksan_kur.py` ile yeniden kurar: `python araclar/aksan_onar.py <ID6> --yaz`.
 `font_arama_dogrula.ekle` çağıran üretici betiklerde kendiliğinden çalışır.
+
+## home_harf.py
+
+HOME menüsü arşivi büyütülemez (oyun açılışta kararır). Araç, arşiv boyunu değiştirmeden metinde
+kullanılmayan aksanlı harflerin yerine eksik Türkçe harfleri koyar:
+`python araclar/home_harf.py <homeBtn_ENG.arc> <home.csv> [...]`.
+
+MotoGP notu: HomeButton2 csv dosyaları XML'e eklenince oyun Dolphin'de kararıyor; yalnız HomeButton3
+csv dosyaları bağlıdır.
