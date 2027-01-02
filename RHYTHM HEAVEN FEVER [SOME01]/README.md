@@ -84,3 +84,14 @@ SOME01 USA FST 349 dosya (348 EN + opening.bnr); tek ana oyun mesaj bankasi riq_
 - 40 sıradan oyun diyaloğu/arayüz açıklaması (40 fiziksel BMG kaydı) anlam, doğal Türkçe, anlatım tutarlılığı ve mevcut üç BRFNT yazı tipinin satır genişliği sınırını aşmadan düzeltildi. Kontrol, satır sonu ve kaynak metinleri aynen korundu; şarkı, söz, ritim ipucu veya ses/müzik/video verisi değiştirilmedi.
 - 5 BMG üyesinden yalnız riq_E.bmg değişti, 1777 eski mesajın ham UTF-16 baytları aynen kaldı. Mesaj arşivi 221.128 → 220.624 bayt; 3 font arşivi ve XML SHA256 birebir; 4 FST hedefi 15.380.813 bayt.
 - `python -B -X utf8 araclar/dogrula.py` ve `python -B -X utf8 araclar/source_comparison.py`: HATA 0 (1817 native kayıt, 697 kaynak kontrol, 3 font × 12 Türkçe glif). Cihaz testi yok. Sıradaki canonical kayıt: 1234 (riq_E_500).
+
+## Resim yazıları
+
+`araclar/resim_yazi.py` yerleşim arşivlerindeki menü, not ekranı ve düz yazılı oyun başlıklarını (34 doku) Türkçe çizip 15 arşive yazar. Yazı tipleri Russo One ve M PLUS 1p (OFL, `varliklar/font/`). El çizimi mini oyun logoları (The Clappy Trio, Love Rap, Samurai Slice vb.) benzer yazı tipi olmadığından İngilizce bırakıldı.
+
+```powershell
+python -X utf8 araclar\resim_yazi.py --onizle %TEMP%\rh.png
+```
+
+Yeniden üretmeden önce `yama/` klasörünü bu adımdan önceki hâline döndürün.
+
