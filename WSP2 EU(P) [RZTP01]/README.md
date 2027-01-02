@@ -92,5 +92,5 @@ SD:/riivolution/RZTP01/files/{EN,FR,GE,IT,SP}/Font/font.carc
 
 ## Resim yazıları
 
-`araclar/resim_yazi.py` `EN/Static/local.carc` içindeki HOME menüsü ve spor bildirimi resimlerini (22 doku) Türkçe çizer. Strike ve Spare metin çevirisinde de aynı kaldığı için değiştirilmedi. Yazı tipi M PLUS Rounded 1c (OFL).
+Depo kökündeki `araclar/home_menu_resim.py` `EN/Static/local.carc` içindeki HOME menüsü ve spor bildirimi resimlerini (22 doku) Türkçe çizer. Strike ve Spare metin çevirisinde de aynı kaldığı için değiştirilmedi. Yazı tipi M PLUS Rounded 1c (OFL).
 

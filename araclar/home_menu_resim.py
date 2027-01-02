@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Wii Sports Resort: EN/Static/local.carc içindeki İngilizce resim yazıları.
+"""Wii Sports serisi ve Wii Fit Plus: Static local.carc içindeki İngilizce resim yazıları.
 
-    python -X utf8 resim_yazi.py [--onizle dosya.png]
+    python -X utf8 araclar/home_menu_resim.py [ID6 ...] [--onizle dosya.png]
 
-HOME menüsü ile bowling, golf ve maç sonucu bildirimleri. Strike ve Spare metin çevirisinde de
-aynı kaldığı için değiştirilmez. Yazı tipi: varliklar/font/MPLUSRounded1c-ExtraBold.ttf (OFL).
+HOME menüsü ile bowling, golf ve maç sonucu bildirimleri. Dokular Wii Sports Resort'takilerle bire bir
+aynı olduğundan anahtarları oradan alınır. Strike ve Spare metin çevirisinde de aynı kaldığı için
+değiştirilmez. Var olan yamalı dosya temel alınır. Yazı tipi: M PLUS Rounded 1c (OFL).
 """
 from __future__ import annotations
 
@@ -14,13 +15,20 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-OYUN = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(OYUN.parent / "araclar"))
+DEPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(DEPO / "araclar"))
 import gorsel_metin as G  # noqa: E402
 
-ID6 = "RZTP01"
-DISK = "EN/Static/local.carc"
-FONT = str(OYUN / "varliklar/font/MPLUSRounded1c-ExtraBold.ttf")
+KAYNAK = ("RZTP01", "EN/Static/local.carc")
+HEDEF = {"RZTP01": "EN/Static/local.carc", "RSPP01": "EN/SportsStatic/local.carc",
+         "RHAP01": "EN/PartyStatic/local.carc", "RFPP01": "EN/HealthStatic/local.carc"}
+
+
+def oyun(id6: str) -> Path:
+    return next(p for p in DEPO.iterdir() if p.name.endswith(f"[{id6}]"))
+
+
+FONT = str(oyun("RZTP01") / "varliklar/font/MPLUSRounded1c-ExtraBold.ttf")
 HOME = {12: "Kapat", 13: "Wii Menüsü", 14: "Sıfırla", 15: "Wii Kumandası Ayarları",
         16: "Kumanda Ayarlarını Kapat", 17: "Evet", 18: "Hayır", 19: "Açık", 20: "Kapalı", 21: "Yeniden Bağlan",
         22: "Ses", 23: "Titreşim", 24: "Bağlantı", 25: "HOME Menüsü"}
@@ -79,39 +87,64 @@ def ciz(im: Image.Image, n: int) -> Image.Image:
     return yeni
 
 
-def main() -> None:
-    onizle = sys.argv[sys.argv.index("--onizle") + 1] if "--onizle" in sys.argv else None
-    yama = OYUN / "yama/riivolution"
+def anahtarlar() -> dict:
+    """Resort'un özgün dokuları: anahtar -> (numara, veri, w, h, biçim, palet)."""
+    id6, disk = KAYNAK
     with tempfile.TemporaryDirectory() as gecici:
-        kok = G._cikar(ID6, [f"+/files/{DISK}"], Path(gecici))
-        ozgun, paketle = G.S.coz((kok / DISK).read_bytes())
-        duz = bytearray(ozgun)
-        gorulen, n, ciftler = set(), 0, []
-        for a, o, z, w, h, f, pl in G.dokular(ozgun):
-            if a in gorulen or w < 64 or h < 24:
-                continue
-            gorulen.add(a)
-            if n in HOME or n in SPOR:
-                eski = ozgun[o:o + z]
-                im = G.ac(eski, w, h, f, pl)
-                kod = G.kodla(ciz(im, n), eski, f, pl, Image.new("L", im.size, 255))
-                yer = duz.find(eski)
-                while yer >= 0:
-                    duz[yer:yer + z] = kod
-                    yer = duz.find(eski, yer + z)
-                ciftler.append((n, im, G.ac(kod, w, h, f, pl)))
-            n += 1
-    hedef = yama / ID6 / "files" / DISK
+        kok = G._cikar(id6, [f"+/files/{disk}"], Path(gecici))
+        ozgun, _ = G.S.coz((kok / disk).read_bytes())
+    gorulen, n, sonuc = set(), 0, {}
+    for a, o, z, w, h, f, pl in G.dokular(ozgun):
+        if a in gorulen or w < 64 or h < 24:
+            continue
+        gorulen.add(a)
+        if n in HOME or n in SPOR:
+            sonuc[a] = (n, ozgun[o:o + z], w, h, f, pl)
+        n += 1
+    return sonuc
+
+
+def uygula(id6: str, kaynak: dict) -> list:
+    disk = HEDEF[id6]
+    yama = oyun(id6) / "yama/riivolution"
+    hedef = yama / id6 / "files" / disk
+    with tempfile.TemporaryDirectory() as gecici:
+        kok = G._cikar(id6, [f"+/files/{disk}"], Path(gecici))
+        ham = (hedef if hedef.exists() else kok / disk).read_bytes()
+    temel, paketle = G.S.coz(ham)
+    duz, ciftler = bytearray(temel), []
+    for a, (n, eski, w, h, f, pl) in kaynak.items():
+        yer = duz.find(eski)
+        if yer < 0:
+            continue
+        im = G.ac(eski, w, h, f, pl)
+        kod = G.kodla(ciz(im, n), eski, f, pl, Image.new("L", im.size, 255))
+        while yer >= 0:
+            duz[yer:yer + len(eski)] = kod
+            yer = duz.find(eski, yer + len(eski))
+        ciftler.append((n, im, G.ac(kod, w, h, f, pl)))
+    if not ciftler:
+        return ciftler
     hedef.parent.mkdir(parents=True, exist_ok=True)
     hedef.write_bytes(paketle(bytes(duz)))
     assert G.S.coz(hedef.read_bytes())[0] == bytes(duz)
-    xml = yama / f"{ID6}.xml"
+    xml = yama / f"{id6}.xml"
     s = xml.read_bytes().decode("utf-8")
     nl = "\r\n" if "\r\n" in s else "\n"
-    if f'disc="/{DISK}"' not in s:
+    if f'disc="/{disk}"' not in s:
         i = s.rindex("\n", 0, s.index("</patch>")) + 1
-        xml.write_bytes((s[:i] + f'    <file disc="/{DISK}" external="{ID6}/files/{DISK}" />{nl}' + s[i:]).encode())
-    print(len(ciftler), "doku yazıldı")
+        xml.write_bytes((s[:i] + f'    <file disc="/{disk}" external="{id6}/files/{disk}" />{nl}' + s[i:]).encode())
+    return ciftler
+
+
+def main() -> None:
+    argv = sys.argv[1:]
+    onizle = argv.pop(argv.index("--onizle") + 1) if "--onizle" in argv else None
+    idler = [a for a in argv if a != "--onizle"] or list(HEDEF)
+    kaynak = anahtarlar()
+    for id6 in idler:
+        ciftler = uygula(id6, kaynak)
+        print(id6, len(ciftler), "doku yazıldı")
     if onizle:
         s = Image.new("RGB", (1200, 1400), (90, 70, 110))
         x = y = sat = 0
