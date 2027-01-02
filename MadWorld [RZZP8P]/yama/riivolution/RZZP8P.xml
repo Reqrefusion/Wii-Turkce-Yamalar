@@ -46,5 +46,6 @@
     <file disc="/subscr/subscr100_us.mtd" external="RZZP8P/files/subscr/subscr100_us.mtd" />
     <file disc="/subscr/subscr200_us.mtd" external="RZZP8P/files/subscr/subscr200_us.mtd" />
     <file disc="/etc/core_us.idd" external="RZZP8P/files/etc/core_us.idd" />
+    <file disc="/etc/core2_us.dat" external="RZZP8P/files/etc/core2_us_hud.bin" offset="0x589840" length="0x100000" />
   </patch>
 </wiidisc>
