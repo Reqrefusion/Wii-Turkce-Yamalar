@@ -360,6 +360,8 @@ def ekle(id6: str) -> int:
             if adet:
                 p.write_bytes(yeni)
                 toplam += adet
+    import aksan_onar  # ç, ö, ü, İ biçim onarımı
+    aksan_onar.oyun_onar(id6, True)
     return toplam
 
 

@@ -458,3 +458,9 @@ Cars 2 ve Lernerfolg için XML de bu araçla oluşturulur. Bir oyunun `yama_uret
 `<oyun>/araclar/resim_yazi.py` (Zack & Wiki, Dragon Ball): özgün stile uygun PNG'leri
 `araclar/gorsel_resim/` altına üretir ve `gorsel_metin.json` kaydını yazar. `--onizle dosya.png`
 özgün/Türkçe karşılaştırma sayfası verir. Ardından `gorsel_metin.py --tara --id <ID6>` çalıştırılır.
+
+## aksan_onar.py
+
+BRFNT'lerde noktaları harften taşan, satır çizgisinin altına inen ya da çengeli kopuk üretilmiş harfleri
+`aksan_kur.py` ile yeniden kurar: `python araclar/aksan_onar.py <ID6> --yaz`.
+`font_arama_dogrula.ekle` çağıran üretici betiklerde kendiliğinden çalışır.
