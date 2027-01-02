@@ -11,6 +11,8 @@ ve XML'e tam dosya eşlemesi eklenir.
 from __future__ import annotations
 
 import argparse
+import struct
+import subprocess
 import sys
 import tempfile
 from pathlib import Path
@@ -60,6 +62,91 @@ OYUNLAR = {
                    ('B', 512, 0.75, [((226, 236, 506, 348), DUZ, KANCA[2]), ((30, 402, 500, 472), KALIN, TUT)]),
                    ('B_WS', 1024, 1.12, [((452, 236, 872, 348), DUZ, KANCA[2]), ((170, 402, 900, 472), KALIN, TUT)]))],
 }
+
+
+# Kayış ekranı main.dol içinde Yaz0'lu strap.arc olan oyunlar: ID6 -> (dosya konumu, {doku: kutular})
+DOL_OYUNLAR = {
+    'RSPP01': (0x332de0, {
+        'ht_example_00_E': [((30, 0, 606, 72), KALIN, BASLIK[2])],
+        'ht_example_01_E': [((0, 2, 312, 104), DUZ, KANCA[2])],
+    }),
+    'RHAP01': (0x2e6060, {
+        'ht_example_00_E': [((24, 22, 600, 106), KALIN, TUT + [[('Wii Kumandası kılıfını kullanın.', MAVI)]])],
+        'ht_example_01_E': [((36, 6, 366, 110), DUZ, KANCA[2])],
+        'ht_example_02_E': [((14, 10, 366, 70), DUZ, ALAN)],
+    }),
+}
+
+
+def dol_uret(id6: str, onizle: Path | None = None) -> int:
+    """Gömülü strap.arc açılır, yazı dokuları yenilenir, aynı yere <memory> yaması yazılır."""
+    ofs, dokular = DOL_OYUNLAR[id6]
+    riivo = s.oyun_klasoru(id6) / 'yama/riivolution'
+    xml = riivo / f'{id6}.xml'
+    with tempfile.TemporaryDirectory() as gecici:
+        subprocess.run([str(s.ARAC / 'wit/wit.exe'), 'extract', str(next(s.WBFS.glob(f'*/{id6}.wbfs'))),
+                        '--psel', 'data', '--pmode', 'none', '--files', '+/sys/main.dol', '--dest', gecici + '/x'],
+                       check=True, capture_output=True)
+        dol = (Path(gecici) / 'x/sys/main.dol').read_bytes()
+    assert dol[ofs:ofs + 4] == b'Yaz0'
+    duz = s.yaz0_ac(dol[ofs:])
+    yeni = bytearray(duz)
+    bulunan = set()
+    for ad, _, k, z in s.yapraklar(duz):
+        kok = ad.rsplit('/', 1)[-1].removesuffix('.tpl')
+        if kok not in dokular:
+            continue
+        w, h, fmt = s._gorsel_bilgisi(duz, k)
+        im = g.ac(duz[k:k + z], w, h, fmt, None)
+        maske = Image.new('L', im.size)
+        for kutu in dokular[kok]:
+            ciz(im, 1.0, kutu)
+            maske.paste(255, tuple(kutu[0]))
+        yeni[k:k + z] = g.kodla(im, duz[k:k + z], fmt, None, maske)
+        bulunan.add(kok)
+        if onizle:
+            onizle.mkdir(parents=True, exist_ok=True)
+            g.ac(bytes(yeni[k:k + z]), w, h, fmt, None).save(onizle / f'{id6}_{kok}.png')
+    assert bulunan == set(dokular), bulunan
+    # özgün sıkıştırılmış yerin sınırı: akışın tükettiği bayt sayısı
+    yer = _yaz0_boyu(dol[ofs:])
+    sikisik = s.yaz0_sikistir(bytes(yeni), dol[ofs:ofs + 16])
+    assert len(sikisik) <= yer, ('sığmıyor', len(sikisik), yer)
+    assert s.yaz0_ac(sikisik) == bytes(yeni)
+    off, adr, boy = (struct.unpack_from('>18I', dol, i) for i in (0, 0x48, 0x90))
+    ram = next(a + ofs - o for o, a, n in zip(off, adr, boy) if o <= ofs < o + n)
+    hedef = riivo / f'{id6}_strap' / 'strap.bin'
+    hedef.parent.mkdir(parents=True, exist_ok=True)
+    hedef.write_bytes(sikisik)
+    metin = xml.read_bytes()
+    nl = b'\r\n' if b'\r\n' in metin else b'\n'
+    metin = b''.join(l for l in metin.splitlines(True) if f'{id6}_strap/'.encode() not in l)
+    satir = (f'    <memory offset="0x{ram:08x}" valuefile="{id6}_strap/strap.bin" '
+             f'original="{dol[ofs:ofs + len(sikisik)].hex()}" />').encode() + nl
+    i = metin.rindex(b'\n', 0, metin.rindex(b'</patch>')) + 1
+    xml.write_bytes(metin[:i] + satir + metin[i:])
+    return len(bulunan)
+
+
+def _yaz0_boyu(b: bytes) -> int:
+    n, i, o = int.from_bytes(b[4:8], 'big'), 16, 0
+    while o < n:
+        kod = b[i]
+        i += 1
+        for bit in range(7, -1, -1):
+            if o >= n:
+                break
+            if kod >> bit & 1:
+                i, o = i + 1, o + 1
+                continue
+            uz = b[i] >> 4
+            i += 2
+            if uz == 0:
+                uz, i = b[i] + 0x12, i + 1
+            else:
+                uz += 2
+            o += uz
+    return i
 
 
 def ciz(im: Image.Image, sx: float, kutu) -> None:
@@ -127,8 +214,9 @@ def main() -> None:
     ap.add_argument('--id', action='append')
     ap.add_argument('--onizle', type=Path)
     a = ap.parse_args()
-    for id6 in a.id or OYUNLAR:
-        print(id6, uret(id6, a.onizle), 'ekran yazıldı')
+    for id6 in a.id or [*OYUNLAR, *DOL_OYUNLAR]:
+        adet = dol_uret(id6, a.onizle) if id6 in DOL_OYUNLAR else uret(id6, a.onizle)
+        print(id6, adet, 'ekran/doku yazıldı')
 
 
 if __name__ == '__main__':

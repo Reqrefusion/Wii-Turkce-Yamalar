@@ -79,8 +79,11 @@ def uret(id6: str, yama_klasoru: Path, ad: str, aciklama: str = "") -> Path:
         raise FileNotFoundError(f"{dosya_klasoru} boş")
 
     hedef = riivo / f"{id6}.xml"
+    bellek = []
     if hedef.exists():
         root = ET.parse(hedef).getroot()
+        # <memory> yamaları (gömülü kaynaklar) yeniden üretimde aynen korunur.
+        bellek = [l for l in hedef.read_text(encoding="utf-8").splitlines() if l.lstrip().startswith("<memory ")]
         # Only refresh a simple full-file document in the generator's own format.
         patches = root.findall("patch")
         if (root.attrib != {"version":"1", "root":"/riivolution"}
@@ -88,7 +91,7 @@ def uret(id6: str, yama_klasoru: Path, ad: str, aciklama: str = "") -> Path:
                 or root.find("id").attrib != {"game":id6[:4]} or len(root.find("id"))
                 or len(patches) != 1 or patches[0].attrib != {"id":"tr_patch"}
                 or any(n.tag != "file" or set(n.attrib) != {"disc","external"} or len(n)
-                       for n in patches[0])):
+                       for n in patches[0] if n.tag != "memory")):
             raise ValueError(f"Özel XML korunuyor, oyunun kendi üreticisini kullanın: {hedef}")
     env = disk_envanteri(id6)
     satirlar = [
@@ -110,7 +113,7 @@ def uret(id6: str, yama_klasoru: Path, ad: str, aciklama: str = "") -> Path:
         rel = p.relative_to(dosya_klasoru).as_posix()
         disc = disc_yolu(rel, env)
         satirlar.append(f'    <file disc="{escape(disc)}" external="{escape(id6 + "/" + rel)}" />')
-    satirlar += ["  </patch>", "</wiidisc>"]
+    satirlar += bellek + ["  </patch>", "</wiidisc>"]
     data=(chr(10).join(satirlar)+chr(10)).encode("utf-8")
     generated = ET.fromstring(data)
     if hedef.exists():
