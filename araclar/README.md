@@ -406,6 +406,8 @@ Bazı EA oyunları (MoH Vanguard) büyütülen atlası ve yeni kayıtları göst
 
 **Dikkat:** Riivolution `offset` değerinin son iki bitini yok sayar (Dolphin de böyle davranır). Parça yamaları her zaman 4 baytın katından başlamalıdır; aksi halde veri kayar ve oyun yüklemede takılabilir.
 
+RM2E69 de bu aracı kullanır: 16 baytlık kayıtlar desteklenir; `esleme=` ile oyuna özel yuva verilebilir (bu oyunda `ğ Ğ` → `ñ Ñ`). Bir oyunda harf `?` çıkıyorsa önce arşivlerde `FntG` aratın; tek başına duran `.gfn` dosyaları kullanılmıyor olabilir.
+
 ## kayis_ciz.py — beyaz zeminli güvenlik ekranları (02.01.2027)
 
 Görseli aynen bırakır, yalnız İngilizce yazı kutularını beyaza boyayıp Türkçesini yazar. Doku konumu, boyutu ve kutular betiğin `OYUNLAR` tablosundadır; yeni oyun için bir satır eklenir.

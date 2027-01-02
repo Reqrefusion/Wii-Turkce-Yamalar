@@ -4,6 +4,8 @@ import struct, collections
 import numpy as np
 
 TARGET=dict(zip("ğĞıİşŞ","gGiIsS"))
+# Bu oyunda bazı küçük fontlarda Ã ã yuvası yok; ğ Ğ için ñ Ñ kullanılır.
+ESLEME=dict(zip("ĞğİıŞş","ÑñÌìÒò"))
 def parse(b):
     assert b[:4]==b'FntG' and int.from_bytes(b[4:8],'little')==len(b)
     n=struct.unpack_from('>H',b,10)[0]

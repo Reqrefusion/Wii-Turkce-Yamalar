@@ -13,7 +13,6 @@ import numpy as np
 
 HEDEF = dict(zip('ĞŞğşİı', 'GSgsIi'))
 ESLEME = dict(zip('ĞğİıŞş', 'ÃãÌìÒò'))  # bütün fontlarda bulunan, Türkçede geçmeyen yuvalar
-CEVIR = str.maketrans(ESLEME)
 
 
 def _coz(veri, w, h, tip):
@@ -44,9 +43,9 @@ def _kucult(m, w, h):
     return m
 
 
-def kodla(metin):
+def kodla(metin, esleme=ESLEME):
     """Türkçe harfleri oyunun sıra numarasıyla bulduğu Latin-1 yuvalarına çevirir."""
-    return metin.translate(CEVIR)
+    return metin.translate(str.maketrans(esleme))
 
 
 def _glif(a, r):
@@ -83,7 +82,7 @@ def _sekil(a, R, t, new_glyph):
     return new_glyph(a, R, t, HEDEF[t])
 
 
-def font_yamala(font, dolu, new_glyph):
+def font_yamala(font, dolu, new_glyph, esleme=ESLEME):
     """(yeni font, eklenen harfler) döndürür; boyut ve glif sırası aynıdır.
 
     Oyun 255'e kadar olan harfleri tablodaki sıra numarasından bulur; bu yüzden kayıt
@@ -93,19 +92,25 @@ def font_yamala(font, dolu, new_glyph):
     n = struct.unpack_from('>H', font, 10)[0]
     g, k = struct.unpack_from('>II', font, 20)
     at = struct.unpack_from('>I', font, 48)[0]
-    assert k in (0, g + 12 * n), 'beklenmeyen glif tablosu'
-    sira = [struct.unpack_from('>H', font, g + 12 * j)[0] for j in range(n)]
-    R = {c: bytes(font[g + 12 * j:g + 12 * j + 12]) for j, c in enumerate(sira)}
+    # Kayıt 12 bayt; bazı fontlarda 16 bayt (+kerning sayısı ve sırası)
+    kodlar12 = [struct.unpack_from('>H', font, g + 12 * j)[0] for j in range(n)]
+    # kerning tablosu yoksa: 12 baytlık okumada kodlar artan sırada değilse kayıt 16 bayttır
+    boyut = (k - g) // n if k else 12 if all(a < b for a, b in zip(kodlar12, kodlar12[1:])) else 16
+    assert boyut in (12, 16) and k in (0, g + boyut * n), 'beklenmeyen glif tablosu'
+    sira = [struct.unpack_from('>H', font, g + boyut * j)[0] for j in range(n)]
+    R = {c: bytes(font[g + boyut * j:g + boyut * j + boyut]) for j, c in enumerate(sira)}
+    # yeni glif kerning çifti kullanmaz; 16 baytlık kayıtta sayı/sıra sıfırlanır
+    kuyruk = lambda r: bytes(3) + r[14:] if boyut == 16 else r[11:]
     bas = struct.unpack_from('>12I', font, at)
     tip, w, h = bas[0] >> 24, bas[6], bas[7]
     boy = w * h // (2 if tip == 0x18 else 1)
     a = _coz(font[at + 48:at + 48 + boy], w, h, tip)
     yazilacak, eklenen = {}, ''
-    for t, yuva in ESLEME.items():
+    for t, yuva in esleme.items():
         kod = ord(yuva)
         if ord(t) in R:  # büyütülmüş fontta glif zaten var: kaydı oraya çevir
             if kod in R:
-                R[kod] = struct.pack('>H', kod) + R[ord(t)][2:11] + R[kod][11:]
+                R[kod] = struct.pack('>H', kod) + R[ord(t)][2:11] + kuyruk(R[kod])
             else:
                 R[kod] = struct.pack('>H', kod) + R[ord(t)][2:]
                 sira[sira.index(ord(t))] = kod
@@ -113,7 +118,7 @@ def font_yamala(font, dolu, new_glyph):
             eklenen += t
         elif kod in R and ord(HEDEF[t]) in R:
             yazilacak[t] = _sekil(a, R, t, new_glyph)
-    yasak = {ord(c) for c in ESLEME.values()}
+    yasak = {ord(c) for c in esleme.values()}
     bos = [c for c, r in R.items() if 0xA0 < c < 0x100 and c not in yasak and chr(c) not in dolu and r[2] and r[3]]
     for t in sorted(yazilacak, key=lambda t: -yazilacak[t][0].size):
         m, r = yazilacak[t]
@@ -130,12 +135,14 @@ def font_yamala(font, dolu, new_glyph):
         m = _kucult(m, ww, hh)
         a[y:y + hh, x:x + ww] = 0
         a[y:y + m.shape[0], x:x + m.shape[1]] = m
-        kod = ord(ESLEME[t])
-        R[kod] = struct.pack('>HBBHH', kod, m.shape[1], m.shape[0], x, y) + r[8:11] + R[kod][11:]
+        kod = ord(esleme[t])
+        R[kod] = struct.pack('>HBBHH', kod, m.shape[1], m.shape[0], x, y) + r[8:11] + kuyruk(R[kod])
         eklenen += t
     cikti = bytearray(font)
     sirali = sorted(sira)
-    cikti[g:g + 12 * n] = b''.join(R[c] for c in sirali)
+    tablo = b''.join(R[c] for c in sirali)
+    assert len(tablo) == boyut * n
+    cikti[g:g + boyut * n] = tablo
     cikti[at + 48:at + 48 + boy] = _kodla(a, tip)
     return bytes(cikti), eklenen
 
@@ -155,7 +162,7 @@ def _parcalar(eski, yeni, bosluk=256):
     yield bas & ~3, yeni[bas & ~3:onceki + 1]
 
 
-def xml_ekle(kaynak, xml_yolu, cikti, dolu, new_glyph, dis_onek, uzantilar=('.viv', '.str'), disk_on='/data'):
+def xml_ekle(kaynak, xml_yolu, cikti, dolu, new_glyph, dis_onek, uzantilar=('.viv', '.str'), disk_on='/data', esleme=ESLEME):
     """kaynak altındaki kapsayıcıları tarar, parça dosyalarını yazar, XML'e <file> satırları ekler."""
     kaynak, cikti = Path(kaynak), Path(cikti)
     cikti.mkdir(parents=True, exist_ok=True)
@@ -171,7 +178,7 @@ def xml_ekle(kaynak, xml_yolu, cikti, dolu, new_glyph, dis_onek, uzantilar=('.vi
                 font = d[i:i + boy]
                 ozet = hashlib.sha256(font).hexdigest()[:8]
                 if ozet not in bilinen:
-                    sonuc, eklenen = font_yamala(font, dolu, new_glyph)
+                    sonuc, eklenen = font_yamala(font, dolu, new_glyph, esleme)
                     assert i % 4 == 0, ('hizasız font', p.name, i)
                     parcalar = []
                     for no, (ofset, veri) in enumerate(_parcalar(font, sonuc)):
