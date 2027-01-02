@@ -453,6 +453,12 @@ def _ghost_squad(oku, onizle) -> dict:
 OZEL['RGSP8P'] = _ghost_squad
 
 
+# "Reminder: Securely fasten the wrist strap" düzeni (640x480)
+HATIRLATMA = [((48, 40, 612, 100), KALIN, [[('Uyarı:', MAVI)], [('Bilek kayışını gösterildiği gibi sıkıca takın.', MAVI)]]),
+              ((310, 320, 622, 426), DUZ, KANCA[2])]
+OYUNLAR['RODP01'] = [('/Menu/TitleStrap_us.tpx', 0x80, 640, 480, 14, 1.0, HATIRLATMA)]
+
+
 def ciz(im: Image.Image, sx: float, kutu) -> None:
     (x0, y0, x1, y1), yazi_tipi, satirlar = kutu[:3]
     orta = "orta" in kutu[3:]
