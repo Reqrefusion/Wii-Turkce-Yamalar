@@ -15,6 +15,7 @@ import struct
 import subprocess
 import sys
 import tempfile
+import zlib
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -220,10 +221,67 @@ def viv_uret(id6: str, onizle: Path | None = None) -> int:
     return len(satirlar)
 
 
+# Nintendo'nun standart kayış şablonu (640x480 tasarım): ODA = A ekranı, KUMANDA = B ekranı
+def _sablon(tur: str, mavi3: bool = False, k: int = 0, sx: float = 1.0, sy: float = 1.0) -> list:
+    def r(x0, y0, x1, y1):
+        return round((x0 + k) * sx), round(y0 * sy), round((x1 + k) * sx), round(y1 * sy)
+    mavi = TUT + ([[('Wii Kumandası kılıfını kullanın.', MAVI)]] if mavi3 else [])
+    ust = (r(270, 224, 604, 272), DUZ, ALAN) if tur == 'A' else (r(292, 222, 604, 322), DUZ, KANCA[2])
+    return [ust, (r(36, 360 if mavi3 else 383, 606, 440 if mavi3 else 435), KALIN, mavi)]
+
+
+def _donkey() -> list:  # RDKE01: 32 bayt başlık + RGBA8
+    return [(f'/data/system/strap{t}{en}.d4', 32, w, 480, 6, 1.0, _sablon(t, k=k))
+            for t in 'AB' for en, w, k in (('640', 640, 0), ('853', 856, 106))]
+
+
+def _donking() -> list:  # R2KP54: U8 arşivi içinde TPL (RGB565) ve geniş ekran için ayrı TPL
+    liste = []
+    for ad, ofsA, ofsB in (('English', 0xA40, 0x96A80), ('EnglishUSA', 0xA60, 0x96AA0)):
+        disc = f'/StrapReminderData/L_Strap640x480{ad}.arc'
+        liste += [(disc, ofsA, 640, 480, 4, 1.0, _sablon('A', True)),
+                  (disc, ofsB, 640, 480, 4, 1.0, _sablon('B', True))]
+    for ad, ofsA, ofsB in (('English', 0xA40, 0xC8580), ('EnglishUSA', 0xA80, 0xC85C0)):
+        disc = f'/StrapReminderData/L_Strap853x480{ad}.arc'
+        liste += [(disc, ofsA, 852, 480, 4, 1.0, _sablon('A', True, k=106)),
+                  (disc, ofsB, 852, 480, 4, 1.0, _sablon('B', True, k=106))]
+    liste += [(f'/StrapReminderData/strap{t}_640x480_English.tpl', 0x40, 640, 480, 4, 1.0, _sablon(t, True))
+              for t in 'AB']
+    return liste + [(f'/StrapReminderData/strap{t}_16_9_852x480_English.tpl', 0x40, 852, 480, 4, 1.0,
+                     _sablon(t, True, k=106)) for t in 'AB']
+
+
+def _mickey() -> list:  # SERP4Q: NIF içinde 270. bayttan başlayan RGBA8
+    return [(f'/Nintendo/Wii_Strap_Reminder/EU/strap{t}_English.nif_wii', 270, 640, 480, 6, 1.0,
+             _sablon(t, True)) for t in 'AB']
+
+
+def _bigbeach() -> list:  # RVVP78: .asset içinde 1024x512 CMPR (640x480 ekrana ölçeklenir)
+    return [(f'/overlays/common/wii_strap_reminder/{b}_strapA_640x480_english.asset', 0x170, 1024, 512, 14,
+             1.6, _sablon('A', True, sx=1.6, sy=512 / 480)) for b in ('eu', 'us')]
+
+
+def _zack() -> list:  # RTZP08: 16 bayt başlık + zlib'li CMPR (kendi yerleşimi)
+    liste = []
+    for ad, w, k in (('608x456', 608, 0), ('16_9_832x456', 832, 112)):
+        liste.append((f'/Demo/Strap/strapA_{ad}_English.ppg', 0, w, 456, 14, 1.0,
+                      [((k + 254, 211, k + 602, 260), DUZ, ALAN), ((k + 22, 372, k + 602, 424), KALIN, TUT)],
+                      'zlib'))
+    return liste
+
+
+OYUNLAR.update({'RDKE01': _donkey(), 'R2KP54': _donking(), 'SERP4Q': _mickey(), 'RVVP78': _bigbeach(),
+                'RTZP08': _zack()})
+
+
 def ciz(im: Image.Image, sx: float, kutu) -> None:
     (x0, y0, x1, y1), yazi_tipi, satirlar = kutu[:3]
     orta = "orta" in kutu[3:]
-    ImageDraw.Draw(im).rectangle((x0, y0, x1 - 1, y1 - 1), fill=(255, 255, 255, 255))
+    zemin = im.getpixel((x0, y0))[:3]  # bazı oyunların zemini beyaz değil gri
+    zemin = (*zemin, 255)
+    satirlar = [[(m, (*(c * z // 255 for c, z in zip(renk[:3], zemin[:3])), 255)) for m, renk in satir]
+                for satir in satirlar]
+    ImageDraw.Draw(im).rectangle((x0, y0, x1 - 1, y1 - 1), fill=zemin)
     satir_boyu = (y1 - y0) / len(satirlar)
     boyut = int(satir_boyu * 0.86)
     while boyut > 6:
@@ -233,7 +291,7 @@ def ciz(im: Image.Image, sx: float, kutu) -> None:
             break
         boyut -= 1
     for i, satir in enumerate(satirlar):
-        tuval = Image.new('RGBA', (int(en) + 4, int(satir_boyu) + 4), (255, 255, 255, 255))
+        tuval = Image.new('RGBA', (int(en) + 4, int(satir_boyu) + 4), zemin)
         d, x = ImageDraw.Draw(tuval), 0.0
         for metin, renk in satir:
             d.text((x, satir_boyu / 2), metin, font=f, fill=renk, anchor='lm')
@@ -252,28 +310,38 @@ def uret(id6: str, onizle: Path | None = None) -> int:
     xml = riivo / f'{id6}.xml'
     metin = xml.read_bytes()
     nl = b'\r\n' if b'\r\n' in metin else b'\n'
-    satirlar = []
+    satirlar, ciktilar = [], {}
     with tempfile.TemporaryDirectory() as gecici:
-        for n, (disc, ofs, w, h, fmt, sx, kutular) in enumerate(OYUNLAR[id6]):
-            kaynak = s._ozgun(id6, disc, Path(gecici))
+        for n, (disc, ofs, w, h, fmt, sx, kutular, *sarma) in enumerate(OYUNLAR[id6]):
+            kaynak = ciktilar.get(disc) or s._ozgun(id6, disc, Path(gecici))
+            tam = zlib.decompressobj().decompress(kaynak[16:]) if sarma else kaynak
             boy = s._doku_boyu(w, h, fmt)
-            assert len(kaynak) >= ofs + boy, disc
-            veri = kaynak[ofs:ofs + boy]
+            assert len(tam) >= ofs + boy, disc
+            veri = tam[ofs:ofs + boy]
             im = g.ac(veri, w, h, fmt, None)
             maske = Image.new('L', im.size)
             for kutu in kutular:
                 ciz(im, sx, kutu)
-                x0, y0, x1, y1 = kutu[0]
-                maske.paste(255, (x0, y0, x1, y1))
+                maske.paste(255, tuple(kutu[0]))
             yeni = g.kodla(im, veri, fmt, None, maske)
             if onizle:
                 onizle.mkdir(parents=True, exist_ok=True)
                 g.ac(yeni, w, h, fmt, None).save(onizle / f'{id6}_{n}.png')
-            hedef = riivo / id6 / 'files' / disc.lstrip('/')
-            hedef.parent.mkdir(parents=True, exist_ok=True)
-            hedef.write_bytes(kaynak[:ofs] + yeni + kaynak[ofs + boy:])
-            if f'disc="{disc}"'.encode() not in metin:
-                satirlar.append(f'    <file disc="{disc}" external="{id6}/files{disc}" />'.encode() + nl)
+            tam = tam[:ofs] + yeni + tam[ofs + boy:]
+            if sarma:  # başlıktaki boy = 16 + zlib akışı; sondaki baytlar korunur
+                d = zlib.decompressobj()
+                d.decompress(kaynak[16:])
+                sik = zlib.compress(tam, 6)
+                yer = len(kaynak) - 16 - len(d.unused_data)  # özgün akışın yeri; boyut değişmesin
+                assert len(sik) <= yer, disc
+                tam = kaynak[:16] + sik.ljust(yer, b'\0') + d.unused_data
+            ciktilar[disc] = tam
+    for disc, tam in ciktilar.items():
+        hedef = riivo / id6 / 'files' / disc.lstrip('/')
+        hedef.parent.mkdir(parents=True, exist_ok=True)
+        hedef.write_bytes(tam)
+        if f'disc="{disc}"'.encode() not in metin:
+            satirlar.append(f'    <file disc="{disc}" external="{id6}/files{disc}" />'.encode() + nl)
     if satirlar:
         i = metin.rindex(b'\n', 0, metin.rindex(b'</patch>')) + 1
         xml.write_bytes(metin[:i] + b''.join(satirlar) + metin[i:])
