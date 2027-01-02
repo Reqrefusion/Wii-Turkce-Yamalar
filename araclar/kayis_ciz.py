@@ -274,6 +274,124 @@ OYUNLAR.update({'RDKE01': _donkey(), 'R2KP54': _donking(), 'SERP4Q': _mickey(), 
                 'RTZP08': _zack()})
 
 
+def _lz11_ac(d: bytes) -> bytes:
+    n, i = int.from_bytes(d[1:4], 'little'), 4
+    if n == 0:
+        n, i = int.from_bytes(d[4:8], 'little'), 8
+    o = bytearray()
+    while len(o) < n:
+        bayrak, i = d[i], i + 1
+        for bit in range(8):
+            if len(o) >= n:
+                break
+            if not bayrak & (0x80 >> bit):
+                o.append(d[i])
+                i += 1
+                continue
+            a = d[i] >> 4
+            if a == 0:
+                uz, i = ((d[i] & 15) << 4 | d[i + 1] >> 4) + 0x11, i + 1
+            elif a == 1:
+                uz, i = ((d[i] & 15) << 12 | d[i + 1] << 4 | d[i + 2] >> 4) + 0x111, i + 2
+            else:
+                uz = a + 1
+            geri, i = ((d[i] & 15) << 8 | d[i + 1]) + 1, i + 2
+            for _ in range(uz):
+                o.append(o[-geri])
+    return bytes(o)
+
+
+def _lz11_sikistir(d: bytes, en_cok: int = 0x10110) -> bytes:
+    n, i, zincir = len(d), 0, {}
+    o = bytearray([0x11]) + n.to_bytes(3, 'little')
+
+    def ekle(p):
+        if p + 3 <= n:
+            zincir.setdefault(d[p:p + 3], []).append(p)
+    while i < n:
+        yer, bayrak = len(o), 0
+        o.append(0)
+        for bit in range(8):
+            if i >= n:
+                break
+            en, geri, sinir = 0, 0, min(en_cok, n - i)
+            for p in reversed(zincir.get(d[i:i + 3], [])[-32:]):
+                if i - p > 4096:
+                    break
+                if i - p < 2:  # oyunun açıcısı 1 uzaklığı kaldırmıyor
+                    continue
+                u = 3
+                while u < sinir and d[p + u] == d[i + u]:
+                    u += 1
+                if u > en:
+                    en, geri = u, i - p
+                    if u == sinir:
+                        break
+            if en < 3:
+                o.append(d[i])
+                ekle(i)
+                i += 1
+                continue
+            bayrak |= 0x80 >> bit
+            g1 = geri - 1
+            if en <= 0x10:
+                o += bytes([(en - 1) << 4 | g1 >> 8, g1 & 255])
+            elif en <= 0x110:
+                u = en - 0x11
+                o += bytes([u >> 4, (u & 15) << 4 | g1 >> 8, g1 & 255])
+            else:
+                u = en - 0x111
+                o += bytes([0x10 | u >> 12, u >> 4 & 255, (u & 15) << 4 | g1 >> 8, g1 & 255])
+            for p in range(i, i + en):
+                ekle(p)
+            i += en
+        o[yer] = bayrak
+    return bytes(o)
+
+
+def _sonic(oku, onizle) -> dict:
+    """RSVP8P: LZ11'li .onz içinde A ve B ekranı; her ekran yan yana iki 512x512 RGB565 GVR (854x480)."""
+    cikti = {}
+    for dil in ('UK', 'US'):
+        disc = f'/one_wii/load_etc/strap_{dil}.onz'
+        u = bytearray(_lz11_ac(oku(disc)))
+        for n, tur in enumerate('AB'):
+            yerler = [0x180 + (2 * n + j) * 0x80040 for j in (0, 1)]
+            assert all(u[p - 16:p - 12] == b'GVRT' and u[p - 5] == 4 for p in yerler), disc
+            parcalar = [bytes(u[p:p + 0x80000]) for p in yerler]
+            im = Image.new('RGBA', (1024, 512))
+            for j, veri in enumerate(parcalar):
+                im.paste(g.ac(veri, 512, 512, 4, None), (j * 512, 0))
+            maskeler = Image.new('L', im.size)
+            for kutu in _sablon(tur, True, k=106):
+                ciz(im, 1.0, kutu)
+                maskeler.paste(255, tuple(kutu[0]))
+            for j, (p, veri) in enumerate(zip(yerler, parcalar)):
+                kes = (j * 512, 0, j * 512 + 512, 512)
+                u[p:p + 0x80000] = g.kodla(im.crop(kes), veri, 4, None, maskeler.crop(kes))
+            if onizle:
+                im.save(onizle / f'RSVP8P_{dil}_{tur}.png')
+        # Dosya özgününden küçük olursa oyun ekranı açamıyor (siyah kalıyor); eşleşme boyunu kısıtlayıp büyük tut
+        cikti[disc] = _lz11_sikistir(bytes(u), 64)
+        assert len(cikti[disc]) >= len(oku(disc)) and _lz11_ac(cikti[disc]) == bytes(u), disc
+    return cikti
+
+
+OZEL = {'RSVP8P': _sonic}
+
+
+def _sumo() -> list:  # SAVX5G: PTEX kabında CMPR; 4:3 640x480, geniş ekran 640x360 (854x480'in 0,75'i)
+    liste = []
+    for dil in ('EN', 'US'):
+        for ek, h, ikinci, o in (('4_3_', 480, 0x2E880, dict()), ('', 360, 0x25280, dict(k=106, sx=0.75, sy=0.75))):
+            disc = f'/Platform/Wii/SumoTool/Wriststrap_screen/wriststrap_screen_{ek}{dil}.dat'
+            liste += [(disc, ofs, 640, h, 14, 1.0, _sablon(t, True, **o)) for t, ofs in (('A', 0x80), ('B', ikinci))]
+    return liste
+
+
+OYUNLAR['SAVX5G'] = _sumo()
+
+
 def ciz(im: Image.Image, sx: float, kutu) -> None:
     (x0, y0, x1, y1), yazi_tipi, satirlar = kutu[:3]
     orta = "orta" in kutu[3:]
@@ -312,7 +430,11 @@ def uret(id6: str, onizle: Path | None = None) -> int:
     nl = b'\r\n' if b'\r\n' in metin else b'\n'
     satirlar, ciktilar = [], {}
     with tempfile.TemporaryDirectory() as gecici:
-        for n, (disc, ofs, w, h, fmt, sx, kutular, *sarma) in enumerate(OYUNLAR[id6]):
+        if id6 in OZEL:
+            if onizle:
+                onizle.mkdir(parents=True, exist_ok=True)
+            ciktilar = OZEL[id6](lambda disc: s._ozgun(id6, disc, Path(gecici)), onizle)
+        for n, (disc, ofs, w, h, fmt, sx, kutular, *sarma) in enumerate(OYUNLAR.get(id6, [])):
             kaynak = ciktilar.get(disc) or s._ozgun(id6, disc, Path(gecici))
             tam = zlib.decompressobj().decompress(kaynak[16:]) if sarma else kaynak
             boy = s._doku_boyu(w, h, fmt)
@@ -345,7 +467,7 @@ def uret(id6: str, onizle: Path | None = None) -> int:
     if satirlar:
         i = metin.rindex(b'\n', 0, metin.rindex(b'</patch>')) + 1
         xml.write_bytes(metin[:i] + b''.join(satirlar) + metin[i:])
-    return len(OYUNLAR[id6])
+    return len(ciktilar)
 
 
 def main() -> None:
@@ -353,7 +475,7 @@ def main() -> None:
     ap.add_argument('--id', action='append')
     ap.add_argument('--onizle', type=Path)
     a = ap.parse_args()
-    for id6 in a.id or [*OYUNLAR, *DOL_OYUNLAR, *VIV_OYUNLAR]:
+    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR]:
         uretici = dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else uret
         adet = uretici(id6, a.onizle)
         print(id6, adet, 'ekran/doku yazıldı')

@@ -424,6 +424,7 @@ RM2E69 (`VIV_OYUNLAR`): EA `BIGF` arşivindeki RefPack'li `.gsh` açılır, yaz�
 
 Nintendo şablonunu kullanan oyunlarda kutular _sablon() ile verilir (RDKE01, R2KP54, SERP4Q, RVVP78).
 Desteklenen sarmallar: ham RGBA8, U8 içi TPL, NIF, .asset ve zlib'li .ppg (dosya boyutu korunur).
+Sıkıştırılmış dosya (RSVP8P .onz, LZ11) özgününden küçük olursa oyun siyah ekranda kalır; geri uzaklık da en az 2 olmalı.
 Bir oyunda aynı ekranın birden çok kopyası olabilir (R2KP54: 4:3/16:9, .arc ve .tpl); hepsi yazılmalı.
 
 ## Tuş planlı test (Felk Dolphin)
