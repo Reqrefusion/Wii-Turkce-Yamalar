@@ -487,6 +487,50 @@ def _wii_fit(oku, onizle) -> dict:
 OZEL['RFPP01'] = _wii_fit
 
 
+# Büyük arşivin içindeki tek dokuyu değiştiren parça yamaları: (disk, ofset, g, y, biçim, yatay ölçek, kutular, ad)
+PARCALAR = {
+    'R2VP01': [('/texture_eu.arc', 0x283FE0, 512, 512, 4, 0.8, [
+        ((34, 64, 173, 90), DUZ, [[('Wii Zapper Kullanımı', GRI)]], 'orta'),
+        ((314, 306, 478, 382), DUZ, [[('Wii Kumandasını', KIRMIZI)], [("Wii Zapper'a tam olarak", KIRMIZI)],
+                                     [('yerleştirin.', KIRMIZI)]]),
+        ((14, 418, 498, 458), DUZ, [[("Wii Zapper'ı iki elinizle sıkıca tutun.", MAVI)]], 'orta')], 'zappereen')],
+}
+
+
+def parca_uret(id6: str, onizle: Path | None = None) -> int:
+    riivo = s.oyun_klasoru(id6) / 'yama/riivolution'
+    xml = riivo / f'{id6}.xml'
+    metin = xml.read_bytes()
+    nl = b'\r\n' if b'\r\n' in metin else b'\n'
+    satirlar = []
+    hedef = riivo / f'{id6}_strap'
+    hedef.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory() as gecici:
+        kaynaklar = {}
+        for disc, ofs, w, h, fmt, sx, kutular, ad in PARCALAR[id6]:
+            if disc not in kaynaklar:
+                kaynaklar[disc] = s._ozgun(id6, disc, Path(gecici))
+            boy = s._doku_boyu(w, h, fmt)
+            veri = kaynaklar[disc][ofs:ofs + boy]
+            assert len(veri) == boy and ofs % 4 == 0, ad
+            im = g.ac(veri, w, h, fmt, None)
+            maske = Image.new('L', im.size)
+            for kutu in kutular:
+                ciz(im, sx, kutu)
+                maske.paste(255, tuple(kutu[0]))
+            yeni = g.kodla(im, veri, fmt, None, maske)
+            if onizle:
+                onizle.mkdir(parents=True, exist_ok=True)
+                g.ac(yeni, w, h, fmt, None).save(onizle / f'{id6}_{ad}.png')
+            (hedef / f'{ad}.bin').write_bytes(yeni)
+            satirlar.append((f'    <file disc="{disc}" external="{id6}_strap/{ad}.bin" offset="0x{ofs:X}" '
+                             f'length="0x{boy:X}" resize="false" />').encode() + nl)
+    metin = b''.join(l for l in metin.splitlines(True) if f'{id6}_strap/'.encode() not in l)
+    i = metin.rindex(b'\n', 0, metin.rindex(b'</patch>')) + 1
+    xml.write_bytes(metin[:i] + b''.join(satirlar) + metin[i:])
+    return len(satirlar)
+
+
 def ciz(im: Image.Image, sx: float, kutu) -> None:
     (x0, y0, x1, y1), yazi_tipi, satirlar = kutu[:3]
     orta = "orta" in kutu[3:]
@@ -579,8 +623,8 @@ def main() -> None:
     ap.add_argument('--id', action='append')
     ap.add_argument('--onizle', type=Path)
     a = ap.parse_args()
-    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR]:
-        uretici = dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else uret
+    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR]:
+        uretici = dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret
         adet = uretici(id6, a.onizle)
         print(id6, adet, 'ekran/doku yazıldı')
 
