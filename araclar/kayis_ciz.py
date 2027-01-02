@@ -715,6 +715,9 @@ def _hawx() -> list:  # RTAE41: TPL RGB565; geniş ekran için ayrı 856x480
 
 
 OYUNLAR.update({'RTAE41': _hawx(), 'RVYP52': _mw_reflex(),
+                  # Dragon Ball Revenge of King Piccolo: U8 içinde başlıksız 640x480 RGB565
+                  'R7GPAF': [(f'/B_ENG/MENU/top_0{i}.arc', 1024, 640, 480, 4, 1.0, _sablon(t, True))
+                             for i, t in ((0, 'A'), (1, 'B'))],
                   # Black Ops: 32 bayt başlık; kayış ekranları oyunun kendi aracında Türkçe
                   'SC7E52': [('/images/zap_bh_english.iwi', 32, 640, 480, 14, 1.0, ZAPPER)]})
 
