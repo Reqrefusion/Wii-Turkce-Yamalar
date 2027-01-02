@@ -1037,13 +1037,36 @@ def uret(id6: str, onizle: Path | None = None) -> int:
     return len(ciktilar)
 
 
+def angry_birds_uret(id6: str, onizle: Path | None = None) -> int:
+    """S7DP52: main.dol içinde zlib'li XGST (32 bayt başlık + 640x480 CMPR); bellek yaması."""
+    dol = _dol_oku(id6)
+    yamalar = []
+    for tur, ofs in (('A', 0x5BCDE6), ('B', 0x5E095B)):
+        d = zlib.decompressobj()
+        ham = d.decompress(dol[ofs:ofs + 200000])
+        uz = 200000 - len(d.unused_data)
+        assert ham[:4] == b'XGST' and len(ham) == 32 + 153600
+        veri = ham[32:]
+        im = g.ac(veri, 640, 480, 14, None).convert('RGBA')
+        maske = Image.new('L', im.size)
+        for kutu in _sablon(tur, True):
+            ciz(im, 1.0, kutu)
+            maske.paste(255, tuple(kutu[0]))
+        if onizle:
+            im.save(Path(onizle) / f'S7DP52_{tur}.png')
+        yeni = zlib.compress(ham[:32] + g.kodla(im, veri, 14, None, maske), 9)
+        assert len(yeni) <= uz, (tur, len(yeni), uz)
+        yamalar.append((ofs, yeni + bytes(uz - len(yeni)), f'strap{tur}'))
+    return _bellek_yaz(id6, dol, yamalar)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--id', action='append')
     ap.add_argument('--onizle', type=Path)
     a = ap.parse_args()
-    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99', 'SF8P01', 'R8PP01', 'STKE08']:
-        uretici = {'RSFP99': muramasa_uret, 'SF8P01': donkey_kong_uret, 'R8PP01': paper_mario_uret, 'STKE08': tatsunoko_uret}.get(id6) or (dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret)
+    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99', 'SF8P01', 'R8PP01', 'STKE08', 'S7DP52']:
+        uretici = {'RSFP99': muramasa_uret, 'SF8P01': donkey_kong_uret, 'R8PP01': paper_mario_uret, 'STKE08': tatsunoko_uret, 'S7DP52': angry_birds_uret}.get(id6) or (dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret)
         adet = uretici(id6, a.onizle)
         print(id6, adet, 'ekran/doku yazıldı')
 
