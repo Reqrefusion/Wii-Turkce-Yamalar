@@ -26,6 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(REPO / "araclar"))
 import bmg_gfac as B  # noqa: E402
 import brfnt_tr  # noqa: E402
+import font_arama_dogrula  # noqa: E402
 import riivolution_xml  # noqa: E402
 from glif_varliklari import Inputs  # noqa: E402
 import kayis  # noqa: E402
@@ -121,6 +122,9 @@ def main() -> int:
                 # Protect every original Unicode mapping; use free cells or
                 # extend the atlas instead of repurposing a mapped glyph.
                 yeni, rapor=glyph_inputs.apply(rel,e["name"],ad,icerik,kul|{chr(c) for c in f0.cmap})
+                # oyun koda uyan ilk CMAP bloğuna bakar; ek blok gölgede kalmasın
+                if font_arama_dogrula.golgede(yeni):
+                    yeni=font_arama_dogrula.onar(yeni)
                 f2=brfnt_tr.Font(yeni)
                 assert all(f2.cmap.get(c)==gid for c,gid in f0.cmap.items())
                 assert all(ord(c) in f2.cmap for c in "\u011f\u011e\u0131\u0130\u015f\u015e\u00e7\u00c7\u00f6\u00d6\u00fc\u00dc")
