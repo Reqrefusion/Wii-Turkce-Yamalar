@@ -89,3 +89,8 @@ SD:/riivolution/RZTP01/files/{EN,FR,GE,IT,SP}/Font/font.carc
 - `varliklar/font/` altında 18 ayrı native I4 P2 PGM maskesi: `00` fontu 6 adet 30×32, `01` fontu 12 adet 55×55; piksel değerleri 0..15. Yalnızca eklenen Türkçe glifler, kaynak atlası veya medya yok. `plan.json` kaynak RFNT / CARC ve ilk çıktı / maske SHA-256, GID/Unicode, görsel ROI, CWDH metrikleri, native doku geometrisi, mevcut eşleme/alias düzenini kaydeder. İlk maske hash'i tarihsel köken bilgisidir; düzenlemeyi engellemez. `00` fontundaki altı Japonca kaynak GID aliası (U+3001/3002/300C/300D/3012/3041) ve altı eski silinmiş CMAP kaydı (U+E028/E06B/FF0B/FF0C/FF0D/FF0E) mevcut yamanın birebir aynı durumudur; TR metinde kullanılmaz ve bu iş ek alias yaratmaz. `01` fontunda tüm 122 kaynak eşleme korunur.
 - `araclar/font_varliklari.py` kaynak RFNT ve mevcut native yerleştirme planını kontrol ederek maskeleri `font_yama.py` üretimine uygular. `python -X utf8 araclar/yama_uret.py --font-only` veya tam üretim. `araclar/font_dogrula.py` ve tam `araclar/dogrula.py` bağımsız RFNT/CWDH/CMAP okumasıyla maskeleri, metrikleri, mevcut alias planını ve hedef ROI dışındaki tüm texture nibble değerlerini doğrular; kaynak metrikleri hedef GID'ler dışında birebir.
 - Mevcut 5 dil font arşivi byte-exact yeniden üretildi (bellekte), 10 FST /4.402.060 B, XML, canonical çeviri ve kaynak karşılaştırma dosyaları değişmedi; HATA 0. Cihaz testi bekliyor.
+
+## Resim yazıları
+
+`araclar/resim_yazi.py` `EN/Static/local.carc` içindeki HOME menüsü ve spor bildirimi resimlerini (22 doku) Türkçe çizer. Strike ve Spare metin çevirisinde de aynı kaldığı için değiştirilmedi. Yazı tipi M PLUS Rounded 1c (OFL).
+
