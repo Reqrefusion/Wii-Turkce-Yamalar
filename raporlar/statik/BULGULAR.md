@@ -101,3 +101,12 @@ Açık kalanlar:
   yazıları gözden kaçmış olabilir.
 
 **Wario Land [RWLP01] resim yazıları (02.01.2027):** 201 İngilizce doku Türkçeye çizildi (52 paket); riivolution_dogrula HATA 0, Dolphin açılışı sorunsuz. Menüler ve bölüm kartları oyunda görülmedi. Logo ve Japonca dokular bilerek bırakıldı. Oyunun kendi dogrula.py betiği, çıkarılmış kaynak olmadığı için çalıştırılmadı.
+
+## 2027-01-02: resim yazıları
+
+| Oyun | Çevrildi | Eksik / bırakıldı (neden) |
+|---|---|---|
+| FlingSmash | Miss, Time Up, The End | — |
+| Wii Sports Resort, Wii Sports, Wii Play, Wii Fit Plus | HOME menüsü ve skor bildirimleri (`araclar/home_menu_resim.py`) | Strike, Spare (metin çevirisiyle aynı); ekranda denenmedi |
+| Mario & Sonic Olimpiyatları | 54 menü/talimat dokusu + 79 Mario tarzı başlık | Oyun ve mağaza logoları, PRESS A+B, GC Version, 1-4 players; yalnız açılış Dolphin'de görüldü |
+| Pandora's Tower | Başlık ekranı daha önce | "Game Over": dafont korku kategorisinin ilk sayfasında yeterince benzer yazı tipi yok; özgün bırakıldı |
