@@ -7,6 +7,7 @@ sys.path.insert(0,str(GAME.parent/'araclar'))
 import brfnt_tr as BT
 import home
 import surfride_ci8 as surf
+import kayis
 ID='SIIP8P';DISC='/William.cpk';FONT='font.brfnt'
 def align(n,a=32):return (n+a-1)//a*a
 def translation():
@@ -49,8 +50,8 @@ def main(tr=None,outroot=None,check=False):
         for r in rows:
             n=r['FileName'];isfont=r['DirName']=='Font' and n==FONT
             ishome=r['DirName']=='hbm' and n in ('home.csv','homeBtn_ENG.arc')
-            k=r['DirName']+'/'+n;isgraphics=k in graphics
-            if not (isfont or ishome or isgraphics or (r['DirName']=='Text/English' and n.endswith('.xtb'))):continue
+            k=r['DirName']+'/'+n;isgraphics=k in graphics;isstrap=k in kayis.ARSIVLER
+            if not (isfont or ishome or isgraphics or isstrap or (r['DirName']=='Text/English' and n.endswith('.xtb'))):continue
             original=read(f,r);targets+=1
             if isfont:
                 font=BT.Font(original);new,rep=BT.font_isle(original,{chr(k) for k in font.cmap})
@@ -60,6 +61,8 @@ def main(tr=None,outroot=None,check=False):
                 nf=BT.Font(new)
                 assert all(nf.cmap[k]==v for k,v in font.cmap.items()) and all(ord(c) in nf.cmap for c in 'ÇĞİÖŞÜçğıöşü')
                 print('FONT',rep)
+            elif isstrap:
+                new=kayis.uygula(k,original)
             elif isgraphics:
                 new,count=surf.archive(original,graphics[k]);graphics_seen.add(k);labels+=count
             elif ishome:

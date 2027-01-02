@@ -7,6 +7,7 @@ sys.path.insert(0,str(GAME.parent/'araclar'))
 import brfnt_tr as BT
 import home
 import surfride_ci8 as surf
+import kayis
 from surfride_dogrula import verify as verify_surf
 ID='SIIP8P'
 class Patched:
@@ -58,8 +59,8 @@ def main(root=None,tr_override=None):
             editable=a['DirName']=='Text/English' and a['FileName'].endswith('.xtb')
             font=a['DirName']=='Font' and a['FileName']=='font.brfnt'
             ishome=a['DirName']=='hbm' and a['FileName'] in ('home.csv','homeBtn_ENG.arc')
-            k=a['DirName']+'/'+a['FileName'];isgraphics=k in graphics
-            if not (editable or font or ishome or isgraphics):
+            k=a['DirName']+'/'+a['FileName'];isgraphics=k in graphics;isstrap=k in kayis.ARSIVLER
+            if not (editable or font or ishome or isgraphics or isstrap):
                 assert a==b # original data ranges outside both overlays unchanged
                 assert a['offset']>=len(parts[0][1]) and a['offset']+a['FileSize']<=size
                 continue
@@ -70,6 +71,9 @@ def main(root=None,tr_override=None):
                 assert b['offset']>=parts[1][0] and b['offset']+b['FileSize']<=overlay.size
                 assert b['FileSize']==b['ExtractSize'];relocated+=1;ranges.append((b['offset'],b['offset']+b['FileSize']))
             dp+=b['FileSize']-a['FileSize'];de+=b['ExtractSize']-a['ExtractSize']
+            if isstrap:
+                assert new==kayis.uygula(k,old) and new!=old
+                continue
             if editable:
                 rr,nn=xtb(old),xtb(new);assert len(rr)==len(nn)
                 # Compare all native non-string bytes by retaining the original spans
