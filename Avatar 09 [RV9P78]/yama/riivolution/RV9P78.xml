@@ -76,5 +76,7 @@
     <file disc="/Homebutton2/homeBtn_ENG.arc" external="RV9P78/files/Homebutton2/homeBtn_ENG.arc" />
     <file disc="/Data/boot.pak" external="RV9P78/files/Data/boot_index.bin" offset="0x0" resize="false" length="0x2000" />
     <file disc="/Data/boot.pak" external="RV9P78/files/Data/boot_append.bin" offset="0x269000" resize="true" length="0x1d000" />
+    <memory offset="0x804b9a58" value="54c3bc726bc3a765004672616e6361697300" original="456e676c697368004672616ec3a761697300" />
+    <memory offset="0x804b9154" value="804b9a61" original="804b9a60" />
   </patch>
 </wiidisc>

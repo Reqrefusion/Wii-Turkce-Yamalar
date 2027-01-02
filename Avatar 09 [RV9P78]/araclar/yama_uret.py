@@ -109,6 +109,7 @@ def main():
         if off is not None:attrs.update(offset=hex(off),length=hex(len(b)),resize='true' if res else 'false')
         ET.SubElement(patch,'file',**attrs)
     ET.indent(tree);p=outroot/(ID+'.xml');tmp=p.with_suffix('.tmp');ET.ElementTree(tree).write(tmp,encoding='utf-8',xml_declaration=True);ET.parse(tmp);os.replace(tmp,p)
+    bellek_ekle(p)
     print('distinct',len(tr),'physical',physical,'changed',changed,'font copies',fontcount,'subtitle rows',subcount,'patches',len(parts),'bytes',sum(len(x[3]) for x in parts))
     baseline['xml']=p.read_bytes().hex()
     # Atomic baseline writes after the validated native full rebuild.
