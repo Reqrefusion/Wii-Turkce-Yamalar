@@ -72,3 +72,9 @@ Japonca TRES CP932, diğer altı banka UTF-8'dir; bütün 7 özgün TRES dosyas�
 `ceviri/dil_kaynaklari.json` 7 TRES ve MessageId.H gerçek FST kaynak SHA-256 ve boyutlarını belgeler. `python -X utf8 -B araclar/dil_karsilastirma.py --extract --export --check` yalnız bu 8 seçmeli özgün dosyayı diskten okuyup doğrular; `--check` mevcut yerel kaynaktan salt okunur doğrulama. Mevcut canonical EN/TR, iki yama dosyası/XML, fontlar, ses/müzik/video değiştirilmedi.
 
 31.12.2026: dört gerçek UNBlew I4 native PNG glifi, kaynak/bağış glifi metrik, ROI ve SHA planı `varliklar/font` altında; üretici varsayılan bu maskeleri kullanır. Metin ve font birebir, bağımsız RFNT HATA 0.
+
+## Arayüz resim yazıları
+
+Menü, düğme, sonuç ve jenerik yazıları resim olarak saklanır; 173 doku Türkçe çizildi (12 arşiv).
+Yeniden üretmek için: `python -X utf8 araclar/resim_yazi.py` ve ardından depo kökünde
+`python -X utf8 araclar/gorsel_metin.py --tara --id RTZP08`. Oyun içi menülerde görsel olarak henüz denenmedi.
