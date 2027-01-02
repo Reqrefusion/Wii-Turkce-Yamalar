@@ -76,3 +76,12 @@ Pause ve StaffCredit dışında kalan 18 tablonun tamamı (815 anahtar) İngiliz
 ### 01.01.2027 ikinci tur: tüm ana metin anahtarlarının redaksiyonu
 
 `Pause.csv` 772/772 kayıt ve `StaffCredit.csv` 205/205 kayıt incelendi (977 kayıt; önceki turda bunların yedisinde bağlı terim düzeltmesi yapılmıştı). Böylece bütün 20 tablodaki 1.792 İngilizce anahtar en az bir kez Türkçe metinle satır satır karşılaştırıldı; değişiklik adayları FR/DE/IT/ES ile ve gerçek kontrol/menü etiketleriyle karşılaştırıldı. Pause içindeki 41 ek düzeltme beş dilde 205 fiziksel kayda yansıdı. Örnekler: Donmuş düşmana vurmak yerine dokunmak (FR *toucher*, DE *anstupsen*, IT *tocca*, ES *tocar*), 14 kumanda açıklamasında oyuncunun baktığı yönün netleştirilmesi, kamçıyla yakalanan düşmanın savrulma yönleri, güçle yapılan saldırıların tuş basış süresine bağlılığı ve Su Altı Fırıldağı. StaffCredit içindeki 38 çevrilmiş görev başlığı ile değişmeden bırakılan 167 özgün kayıt (boş öğe ve telif metni dahil) doğrulandı; kişi adları, kuruluşlar ve telif bildirimi korunmuştur. Tablolar arası aynı kaynak etiketleri kontrol edildi; kalan 3 fark yalnız kumanda yönergelerindeki eşanlamlı dizilim/ifade, yetenek adı tutarsızlığı değil. Yalnız Pause CSV ve beş çıktı MSBT değişti, diğer 104 FST ve XML değişmedi. Bağımsız HATA 0; 1.792 İngilizce anahtar, 1.662 dolu TR, 1.362 kaynak-farklı, 2.263 kontrol belirteci × 5, 54 düzenlenebilir glif, 109 FST / 7.202.156 B. İki turda toplam 79 CSV düzeltmesi ve 395 fiziksel kullanım. Cihaz/Dolphin testi bekliyor.
+
+## Resim yazıları
+
+`araclar/resim_yazi.py` EU_ENG arşivlerindeki bonus, arena, sonuç ve mini oyun yazılarını (45 doku) Türkçe çizip 17 arşive yazar. Yazı tipi Grandstander (OFL, `varliklar/font/`). Oyun logoları (Kirby's Adventure Wii, Scope Shot) değiştirilmedi; Ninja Dojo Türkçe metinde de aynı addır.
+
+```powershell
+python -X utf8 araclar\resim_yazi.py --onizle %TEMP%\kirby.png
+```
+
