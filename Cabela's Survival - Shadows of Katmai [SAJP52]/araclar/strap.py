@@ -43,6 +43,32 @@ def patch(raw,rs,capture=None):
       continue
     dest[i:i+8]=struct.pack('>HHI',65535,fg,v)
  return bytes(dest)
+def zapper(arc):
+ """Wii Zapper uyarıları (4 düzen); ortak çizici araclar/kayis_ciz.py."""
+ import sys
+ sys.path.insert(0,str(ROOT.parent/'araclar'))
+ import gorsel_metin as g
+ from kayis_ciz import ciz,ZAPPER,DUZ,KALIN,GRI,KIRMIZI,MAVI
+ def kutu(r,font,renk,*satirlar):return (r,font,[[(m,renk)] for m in satirlar])
+ baslik,alt=ZAPPER[0],ZAPPER[2]
+ sok=('Wii Kumandasını',"Wii Zapper'a",'tam olarak yerleştirin.')
+ nunchuk=('Nunchuk kullanırken','bilek kayışını','bağlantı kancasından','geçirin.')
+ duzen={r'ZAP_BH\{}\!ZAP_BH':ZAPPER,
+  r'ZAP_EX_BH\{}\!ZAP_EX_BHA':[kutu((412,148,598,220),DUZ,KIRMIZI,*sok),kutu((412,239,598,337),DUZ,GRI,*nunchuk),alt],
+  r'ZAP_EX_BH\{}\!ZAP_EX_BHB':[kutu((322,279,598,331),DUZ,GRI,'Oynarken etrafınızda','yeterli boş alan bırakın.'),alt],
+  r'ZAP_SH\{}\!ZAP_SH':[baslik,kutu((369,155,598,207),DUZ,KIRMIZI,'Wii Kumandasını Wii Zapper\'a',"tam olarak yerleştirin."),
+   kutu((369,246,598,322),DUZ,GRI,'Nunchuk kullanırken bilek',"kayışını bağlantı",'kancasından geçirin.'),
+   kutu((42,382,598,434),KALIN,MAVI,'Bilek kayışını takıp sıkın.',"Wii Zapper ve Nunchuk'u sıkıca tutun ve bırakmayın.")]}
+ out={}
+ for ad,kutular in duzen.items():
+  ns=['TEXTURES\\WII\\'+ad.format(b)+'_ENGLISH.GCT' for b in ('EU','US')]
+  src=arc.read(ns[0]);assert len(src)==153664 and arc.read(ns[1])==src
+  im=g.ac(src[64:],640,480,14,None).convert('RGBA');maske=Image.new('L',im.size)
+  for k in kutular:
+   ciz(im,1.0,k);maske.paste(255,tuple(k[0]))
+  b=src[:64]+g.kodla(im,src[64:],14,None,maske)
+  for n in ns:out[n]=b
+ return out
 def build_strap(root,arc):
  rr=rows(root);assert len(rr)==4
  out={}
@@ -50,4 +76,5 @@ def build_strap(root,arc):
   ns=names(t);src=arc.read(ns[0]);assert sha(src)==SHA[t] and arc.read(ns[1])==src
   b=patch(src,[r for r in rr if r['screen']==t])
   for n in ns:out[n]=b
+ out.update(zapper(arc))
  return out

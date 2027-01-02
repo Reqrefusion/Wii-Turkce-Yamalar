@@ -25,4 +25,9 @@ def verify_strap(root,src,changed):
   nblocks+=sum(counts)
   print('STRAP',t,'HATA 0',sum(counts),'native blocks changed, original art/headers untouched')
  print('STRAP HATA 0: 3 unique/8 physical text regions;',nblocks,'unique/',nblocks*2,'physical blocks')
+ for ad in (r'ZAP_BH\{}\!ZAP_BH',r'ZAP_EX_BH\{}\!ZAP_EX_BHA',r'ZAP_EX_BH\{}\!ZAP_EX_BHB',r'ZAP_SH\{}\!ZAP_SH'):
+  ns=['TEXTURES\\WII\\'+ad.format(v)+'_ENGLISH.GCT' for v in ('EU','US')];expected.update(ns)
+  a=src.read(ns[0]);b=changed[ns[0]]
+  assert a==src.read(ns[1]) and b==changed[ns[1]] and a!=b and a[:64]==b[:64] and len(a)==len(b)==153664
+ print('ZAPPER HATA 0: 4 layouts/8 members, headers untouched')
  return expected

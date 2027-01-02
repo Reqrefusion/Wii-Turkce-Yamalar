@@ -74,3 +74,5 @@ python -X utf8 -B araclar/dil_karsilastirma.py --export --check; --check salt ok
 ### Birleştirilmiş düzenlenebilir çeviri tabloları
 
 `ceviri/texttable.csv`: 391 kayıt (2 eski bölümün eksiksiz birleşimi). Kaynak dil alanları, kimlikler, kontrol biçimleri ve kayıt sırası birebir korunur; üretici ve denetleyici bu tekil tabloyu okur. Ayrı kaynak/veri türlerine ait tablolar ve grafik/font girdileri bağımsız kalır.
+
+02.01.2027: Wii Zapper uyarı ekranları (ZAP_BH, ZAP_EX_BHA/B, ZAP_SH; EU ve US) da Türkçeleştirildi (araclar/strap.py: zapper). Tek ARC aralığı artık 495.616 B.
