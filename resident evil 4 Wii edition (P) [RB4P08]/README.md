@@ -116,3 +116,7 @@ varliklar/native_ci/ altında 12 fiziksel oyun fontu (5 benzersiz kaynak font, 3
 varliklar/sdk_native/ içinde 14 HOME I4 etiket ve 13 yeni RFNT glif maskesi, iki RGB565 strap metin bölgesi 16-bit native kelime PNG ve bir CMPR Nunchuk uyarısı 512x24 metin bölgesi gerçek RGB PNG ile birebir önceki native bloklar saklanır. Değişmemiş CMPR PNG'de eski yama blokları okunur, düzenlenirse yalnız değişen 4x4 metin blokları yeniden kodlanır. Diğer resimler/ikonlar ve ses, müzik, video aynen.
 
 Normal üreticiler düzenlenebilir maskeleri tüketir. python -B araclar/native_assets.py, python -B araclar/sdk_assets.py, python -B araclar/yama_uret.py --check (yazmadan üretim, 170 payload ve XML byte-birebir) ve python -B araclar/dogrula.py tam HATA 0. Canonical çeviri tabloları, mevcut yama, kaynak disk değişmedi; cihaz testi yapılmadı.
+
+## Oyun kılavuzu ve bölüm kartları
+
+`araclar/resim_el.py` kılavuz sayfalarını (`SS/eng/f0*.tpl`) ve beş bölüm kartını (`f5*.tpl`) Türkçe çizer. Fotoğrafların içindeki küçük oyun arayüzü yazıları özgün kaldı. Oyun içinde henüz görülmedi.
