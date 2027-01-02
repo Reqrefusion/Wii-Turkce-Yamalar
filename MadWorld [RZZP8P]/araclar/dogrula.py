@@ -70,7 +70,14 @@ def main():
  actual={p.relative_to(OUT).as_posix() for p in OUT.rglob('*') if p.is_file()}
  # hud_yazi.py ve menu_yazi.py: dosya içine parça (disk yolu, parça, konum, boy)
  PARCALAR=[('etc/core2_us.dat','files/etc/core2_us_hud.bin',0x589840,0x100000),
-           ('subscr/subscr000_us.idd','files/subscr/subscr000_us_menu.bin',0x14a0,0x80000)]
+           ('subscr/subscr000_us.idd','files/subscr/subscr000_us_menu.bin',0x14a0,0x80000),
+           # caseE_yazi.py (konum yamalı dosyaya göre)
+           ('caseE/idpac_ce00_us.dat','files/caseE/idpac_ce00_us_t0.bin',0x492a0,0x9fae0),
+           ('caseE/idpac_ce01_us.dat','files/caseE/idpac_ce01_us_t0.bin',0x21240,0xef4c0),
+           ('caseE/idpac_ce01_us.dat','files/caseE/idpac_ce01_us_t1.bin',0x17fc60,0x94200),
+           ('caseE/idpac_ce01_us.dat','files/caseE/idpac_ce01_us_t2.bin',0x215740,0x44b80),
+           ('caseE/idpac_ce02_us.dat','files/caseE/idpac_ce02_us_t0.bin',0x12e0,0xab7e0),
+           ('caseE/idpac_ce03_us.dat','files/caseE/idpac_ce03_us_t0.bin',0x5f6e0,0x41c0)]
  targets.add('files/subscr/nl_us.idd')  # menu_yazi.py
  assert (OUT/'files/subscr/nl_us.idd').stat().st_size==993344
  assert targets|{p[1] for p in PARCALAR}==actual
@@ -79,6 +86,7 @@ def main():
  parca=[e for e in entries if e.get('offset')];entries=[e for e in entries if not e.get('offset')]
  assert [(e.get('disc'),e.get('external'),int(e.get('offset'),16),int(e.get('length'),16)) for e in parca]==[('/'+d,ID+'/'+f,o,n) for d,f,o,n in PARCALAR]
  assert all((OUT/f).stat().st_size==n for _,f,_,n in PARCALAR)
+ assert all(e.get('resize')=='false' for e in parca)  # yoksa dosya parçanın sonundan kesilir
  assert {(e.attrib['disc'],e.attrib['external']) for e in entries}=={('/'+r.removeprefix('files/'),ID+'/'+r) for r in targets}
  assert len(entries)==len(targets)
  print('HATA 0',counts,'HOME',hs,'files',len(targets),'bytes',sum((OUT/r).stat().st_size for r in targets))

@@ -139,7 +139,7 @@ def main() -> None:
     nl = "\r\n" if "\r\n" in s else "\n"
     if PARCA not in s:
         i = s.rindex("\n", 0, s.index("</patch>")) + 1
-        ek = f'    <file disc="/{DISK}" external="{ID6}/files/{PARCA}" offset="{bas:#x}" length="{len(kod):#x}" />{nl}'
+        ek = f'    <file disc="/{DISK}" external="{ID6}/files/{PARCA}" offset="{bas:#x}" length="{len(kod):#x}" resize="false" />{nl}'
         xml.write_bytes((s[:i] + ek + s[i:]).encode())
     print(PARCA, hex(bas), len(kod), sum(x != y for x, y in zip(veri, kod)), "bayt değişti")
     if "--onizle" in sys.argv:

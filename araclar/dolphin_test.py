@@ -207,7 +207,8 @@ def run(gid, tag, secs, extra=None):
     if os.environ.get('DOL_WIIMOTE'):
         wiimote_ini = os.environ['DOL_WIIMOTE'].replace('\\n', '\n')
     (c / 'WiimoteNew.ini').write_text(wiimote_ini, 'utf8')
-    (c / 'GFX.ini').write_text('[Settings]\nShowFPS = False\nShowSpeed = False\n', 'utf8')
+    dok = 'DumpTextures = True\nDumpBaseTextures = True\n' if os.environ.get('DOL_DOKU') == '1' else ''  # user/Dump/Textures
+    (c / 'GFX.ini').write_text('[Settings]\nShowFPS = False\nShowSpeed = False\n' + dok, 'utf8')
     args = [str(DOL), '-b', '-u', str(u), '-e', str(target if target is not None else wbfs)]
     if plan:
         tus_betigi(plan, root / 'tuslar.py')

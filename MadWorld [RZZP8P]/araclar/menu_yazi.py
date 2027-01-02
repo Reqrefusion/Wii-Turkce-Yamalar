@@ -258,7 +258,7 @@ def main() -> None:
     s = xml.read_bytes().decode("utf-8")
     nl_ = "\r\n" if "\r\n" in s else "\n"
     for parca, ek in (
-        (PARCA, f'<file disc="/subscr/subscr000_us.idd" external="{ID6}/files/{PARCA}" offset="{bas:#x}" length="{son - bas:#x}" />'),
+        (PARCA, f'<file disc="/subscr/subscr000_us.idd" external="{ID6}/files/{PARCA}" offset="{bas:#x}" length="{son - bas:#x}" resize="false" />'),
         (TAM, f'<file disc="/{TAM}" external="{ID6}/files/{TAM}" />'),
     ):
         if f"files/{parca}\"" not in s:

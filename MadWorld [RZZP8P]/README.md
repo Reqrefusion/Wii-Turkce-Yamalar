@@ -93,3 +93,5 @@ Büyük başlık etiketleri (YÜKLENİYOR, BİTİR!, mod adları vb.) `araclar/b
 Dövüş arayüzündeki yazılar (SON DARBE!, ŞİDDET FIRSATI, DOLDUR! vb.) `araclar/hud_yazi.py` ile `etc/core2_us.dat` içindeki atlas dokusuna yazılır; yalnız doku parça olarak yamalanır. Bu yazılar oyun içinde henüz görülmedi.
 
 Duraklatma ve ayar menüsü dokuları (`subscr/nl_us.idd`, `subscr/subscr000_us.idd`) `araclar/menu_yazi.py` ile Türkçeleştirilir: kalın yazılar oyunun kendi harfleriyle, ince yazılar Electrolize ile; V ve Z aynı üslupta çizilir. Oyun içinde henüz görülmedi.
+
+Başlık ekranı ve ana menü dokuları (`caseE/idpac_ce0*_us.dat`; Nunchuk uyarısı, televizyon uyarıları, bölüm adları) `araclar/caseE_yazi.py` ile yazılır: menü atlaslarıyla aynı olan parçalar otomatik eşleştirilir. Mücadele modlarının adları (ROCKET REAMER, MAN DARTS vb.) ve RANDOM İngilizce kaldı.
