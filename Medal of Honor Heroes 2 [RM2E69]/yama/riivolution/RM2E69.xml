@@ -58,6 +58,12 @@
     <file disc="/netcore/fonts/sbw_sm.gfn" external="RM2E69/files/netcore/fonts/sbw_sm.gfn" />
     <file disc="/netcore/fonts/sbw_tl.gfn" external="RM2E69/files/netcore/fonts/sbw_tl.gfn" />
     <file disc="/netcore/locale/eng_us.loc" external="RM2E69/files/netcore/locale/eng_us.loc" />
+    <file disc="/data/trc/trc_strap_s.viv" external="RM2E69_strap/strapA_640x480_English.bin" offset="0x24300" length="0x22B81" resize="false" />
+    <file disc="/data/trc/trc_strap_s.viv" external="RM2E69_strap/strapB_640x480_English.bin" offset="0x150F80" length="0x246CF" resize="false" />
+    <file disc="/data/trc/trc_strap_s.viv" external="RM2E69_strap/strapC_640x480_English.bin" offset="0x27C480" length="0x1D44C" resize="false" />
+    <file disc="/data/trc/trc_strap_w.viv" external="RM2E69_strap/strapA_16_9_853x480_English.bin" offset="0x24880" length="0x23108" resize="false" />
+    <file disc="/data/trc/trc_strap_w.viv" external="RM2E69_strap/strapB_16_9_853x480_English.bin" offset="0x154A80" length="0x24E96" resize="false" />
+    <file disc="/data/trc/trc_strap_w.viv" external="RM2E69_strap/strapC_16_9_853x480_English.bin" offset="0x284000" length="0x1DC2E" resize="false" />
     <file disc="/data/1/1_101/level_a.str" external="RM2E69/font/f0f6da85_00.bin" offset="0xE39C70" length="0x53" resize="false" />
     <file disc="/data/1/1_101/level_a.str" external="RM2E69/font/f0f6da85_01.bin" offset="0xE39DF0" length="0x53" resize="false" />
     <file disc="/data/1/1_101/level_a.str" external="RM2E69/font/f0f6da85_02.bin" offset="0xE3A2F8" length="0x2E" resize="false" />

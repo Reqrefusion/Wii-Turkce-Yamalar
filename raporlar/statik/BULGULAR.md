@@ -56,6 +56,7 @@ Her oyunun yalnız ilk 75 saniyesi görüldü; menü ve hikâye içi taranmadı.
 - **Bozuk yazı tipi:** R7GPAF ve RM2E69 düzeltildi, Dolphin'de görüldü. R7GPAF'de açılıştaki kayıt sorusu betikli tuşlarla da geçilemedi (yamasız oyunda da aynı); sonraki ekranlar denenmedi.
 - **İngilizce kayış ekranı, açık:** RSVP8P, RVVP78, SAVX5G, SERP4Q, SF8P01, SNHE69, STKE08, R7PP01, R8PP01, RWLP01, RDKE01, R2KP54, RBBP99, RNSE69, RZJP69. Her birinin doku biçimi ayrı.
 - **Sonradan düzeltildi, Dolphin'de görüldü:** RSPP01 ve RHAP01 (kayış ekranı `main.dol` içindeki Yaz0'lu `strap.arc`).
+- **Sonradan düzeltildi:** RM2E69 kayış ve Wii Zapper ekranları (Dolphin'de görüldü). R7GPAF'in kayış ekranı hâlâ İngilizce; dosyası henüz bulunamadı.
 - R8PP01, RWLP01 ve RDKE01'de görsel henüz bulunamadı: tarananlar arasında kayış dokusu çıkmadı.
 - **Diğer İngilizce, açık:** STKE08 kayıt uyarısı, RTZP08 "Press A Button", RSVP8P kumanda uyarısı, RZZP8P Nunchuk uyarısı, Wii Zapper ekranları (RZJP69, SAJP52, RVYP52), RMVE69 "LOADING".
 

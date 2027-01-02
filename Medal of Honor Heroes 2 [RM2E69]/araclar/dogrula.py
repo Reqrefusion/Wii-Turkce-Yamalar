@@ -56,7 +56,7 @@ def verify():
   assert not eklenen or len(eklenen)==6,(p.name,eklenen)
   harfli+=bool(eklenen)
  nodes=ET.parse(ROOT/'yama/riivolution/RM2E69.xml').findall('.//patch/file')
- tam=[e for e in nodes if e.get('offset') is None];parca=[e for e in nodes if e.get('offset')]
+ tam=[e for e in nodes if e.get('offset') is None];parca=[e for e in nodes if e.get('offset') and '_strap/' not in e.get('external')]
  expected={'/'+p.relative_to(OUT).as_posix() for p in OUT.rglob('*') if p.is_file()}
  assert len(tam)==len(expected) and {e.get('disc') for e in tam}==expected
  gomulu=SOURCE.parents[2]/'gomulu/files'

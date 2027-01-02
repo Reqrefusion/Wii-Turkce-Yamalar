@@ -18,4 +18,4 @@
 - **Yama:** `yama/riivolution/RM2E69.xml`: tam dosyalar + gömülü fontlar için 4 bayta hizalı parça yamaları.
 - **Üretim / denetim:** `python -B araclar/yama_uret.py`, `python -B araclar/dogrula.py` (HATA 0).
 - **Dolphin (02.01.2027):** açılış telif ekranı ve kayıt sorusu Türkçe harflerle doğru. Bölüm içi yazılar oynanarak denenmedi.
-- **İngilizce kalan:** açılıştaki bileklik kayışı ve Wii Zapper ekranları.
+- **Kayış ve Wii Zapper ekranları:** Türkçe (`araclar/kayis_ciz.py --id RM2E69`, `trc_strap_s/w.viv` içindeki RefPack'li görseller, yerinde parça yaması). Dolphin'de görüldü.

@@ -21,6 +21,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.dont_write_bytecode = True
 import gorsel_metin as g
+import refpack
 import strap_ortak as s
 
 MAVI, GRI, KIRMIZI = (0, 172, 222, 255), (96, 96, 96, 255), (228, 30, 60, 255)
@@ -149,6 +150,76 @@ def _yaz0_boyu(b: bytes) -> int:
     return i
 
 
+# EA BIGF arşivinde RefPack'li .gsh (64 bayt başlık + RGBA8): ID6 -> {arşiv: (genişlik, {ad: kutular})}
+def _heroes2(en: int) -> dict:
+    k = (en - 640) // 2  # geniş ekranda düzen ortalı
+    alt = ((k + 36, 383, k + 606, 435), KALIN, TUT)
+    ek = '16_9_853x480' if k else '640x480'
+    return {
+        f'strapA_{ek}_English.gsh': [((k + 270, 224, k + 604, 272), DUZ, ALAN), alt],
+        f'strapB_{ek}_English.gsh': [((k + 292, 222, k + 604, 322), DUZ, KANCA[2]), alt],
+        f'strapC_{ek}_English.gsh': [
+            ((k + 42, 47, k + 218, 75), DUZ, [[('Wii Zapper', GRI)]], 'orta'),
+            ((k + 394, 290, k + 590, 368), DUZ, [[('Wii Kumandasını', KIRMIZI)], [("Wii Zapper'a", KIRMIZI)],
+                                                   [('tam oturtun.', KIRMIZI)]]),
+            ((k + 36, 405, k + 600, 434), DUZ, [[("Wii Zapper'ı iki elinizle sıkıca tutun.", MAVI)]], 'orta'),
+        ],
+    }
+
+
+VIV_OYUNLAR = {
+    'RM2E69': {'/data/trc/trc_strap_s.viv': (640, _heroes2(640)), '/data/trc/trc_strap_w.viv': (856, _heroes2(853))},
+}
+
+
+def viv_uret(id6: str, onizle: Path | None = None) -> int:
+    """Her ekran yeniden sıkıştırılıp arşivdeki yerine parça yaması olarak yazılır (dosya büyümez)."""
+    riivo = s.oyun_klasoru(id6) / 'yama/riivolution'
+    xml = riivo / f'{id6}.xml'
+    metin = xml.read_bytes()
+    nl = b'\r\n' if b'\r\n' in metin else b'\n'
+    satirlar = []
+    hedef = riivo / f'{id6}_strap'
+    hedef.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as gecici:
+        for disc, (w, ekranlar) in VIV_OYUNLAR[id6].items():
+            d = s._ozgun(id6, disc, Path(gecici))
+            assert d[:4] == b'BIGF'
+            girdiler, p = {}, 16
+            for _ in range(struct.unpack_from('>I', d, 8)[0]):
+                ofs, boy = struct.unpack_from('>II', d, p)
+                son = d.index(b'\0', p + 8)
+                girdiler[d[p + 8:son].decode()] = ofs, boy
+                p = son + 1
+            for ad, kutular in ekranlar.items():
+                ofs, boy = girdiler[ad]
+                yer = min([o for o, _ in girdiler.values() if o > ofs] + [len(d)]) - ofs
+                duz = refpack.ac(d[ofs:ofs + boy])
+                uz = w * 480 * 4
+                assert duz[:4] == b'SHPG' and len(duz) >= 64 + uz and ofs % 4 == 0, ad
+                veri = duz[64:64 + uz]
+                im = g.ac(veri, w, 480, 6, None)
+                maske = Image.new('L', im.size)
+                for kutu in kutular:
+                    ciz(im, 1.0, kutu)
+                    maske.paste(255, tuple(kutu[0]))
+                yeni = g.kodla(im, veri, 6, None, maske)
+                if onizle:
+                    onizle.mkdir(parents=True, exist_ok=True)
+                    g.ac(yeni, w, 480, 6, None).save(onizle / f'{id6}_{ad[:-4]}.png')
+                sik = refpack.sikistir(duz[:64] + yeni + duz[64 + uz:])
+                assert len(sik) <= yer, ('sığmıyor', ad, len(sik), yer)
+                bin_ad = ad.replace('.gsh', '.bin')
+                veri_yaz = sik.ljust(min(boy, yer), b'\0')
+                (hedef / bin_ad).write_bytes(veri_yaz)
+                satirlar.append((f'    <file disc="{disc}" external="{id6}_strap/{bin_ad}" offset="0x{ofs:X}" '
+                                 f'length="0x{len(veri_yaz):X}" resize="false" />').encode() + nl)
+    metin = b''.join(l for l in metin.splitlines(True) if f'{id6}_strap/'.encode() not in l)
+    i = metin.rindex(b'\n', 0, metin.rindex(b'</patch>')) + 1
+    xml.write_bytes(metin[:i] + b''.join(satirlar) + metin[i:])
+    return len(satirlar)
+
+
 def ciz(im: Image.Image, sx: float, kutu) -> None:
     (x0, y0, x1, y1), yazi_tipi, satirlar = kutu[:3]
     orta = "orta" in kutu[3:]
@@ -214,8 +285,9 @@ def main() -> None:
     ap.add_argument('--id', action='append')
     ap.add_argument('--onizle', type=Path)
     a = ap.parse_args()
-    for id6 in a.id or [*OYUNLAR, *DOL_OYUNLAR]:
-        adet = dol_uret(id6, a.onizle) if id6 in DOL_OYUNLAR else uret(id6, a.onizle)
+    for id6 in a.id or [*OYUNLAR, *DOL_OYUNLAR, *VIV_OYUNLAR]:
+        uretici = dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else uret
+        adet = uretici(id6, a.onizle)
         print(id6, adet, 'ekran/doku yazıldı')
 
 

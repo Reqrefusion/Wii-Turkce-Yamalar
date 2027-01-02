@@ -418,6 +418,8 @@ python -X utf8 araclar/kayis_ciz.py --id RM4P41 --onizle <klasör>
 
 Şu an: RM4P41 (TPL), RLGP64 (CTX), RMVE69 (EA .gsh), RSPP01 ve RHAP01 (`DOL_OYUNLAR`: `main.dol` içindeki `strap.arc`, `<memory>` yaması). Dolphin'de doğrulandı.
 
+RM2E69 (`VIV_OYUNLAR`): EA `BIGF` arşivindeki RefPack'li `.gsh` açılır, yazılır, `refpack.py` ile yeniden sıkıştırılıp yerine parça yaması olarak konur. Sıkıştırma ekran başına yaklaşık 25 sn sürer.
+
 `riivolution_xml.uret` artık var olan `<memory>` satırlarını yeniden üretimde korur.
 
 ## Tuş planlı test (Felk Dolphin)
