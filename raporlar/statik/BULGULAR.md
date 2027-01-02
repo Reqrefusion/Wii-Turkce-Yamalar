@@ -81,30 +81,36 @@ Bu turda eklenenler (oyun içi menülerde görülmedi, yalnız açılış denend
 | FlingSmash (R22P01) | GREAT!/GOOD/BAD |
 | Pikmin, MOH Vanguard, Just Dance 2020 | bozuk/İngilizce kalan satırlar |
 
+Sonraki turda eklenenler:
+
+| Oyun | İş | Dolphin |
+|---|---|---|
+| MadWorld (RZZP8P) | Yükleme/dövüş başlıkları, dövüş göstergesi, duraklatma ve ayar menüleri, başlık ekranı, ana menü ve bölüm adları, Nunchuk uyarısı, "PRESS A" | Nunchuk uyarısı ve "BASIN A" görüldü; menüler ve dövüş içi görülmedi |
+| Bomberman Land (RBBP99) | "A DÜĞMESİNE BAS", "ATLA", "YÜKLENİYOR", "İptal", "Karakterler" | "A DÜĞMESİNE BAS" ve "YÜKLENİYOR" görüldü |
+| Cars Race-O-Rama | Açılıştaki yasal metin | görüldü |
+
+Giderilen yama hatası: MadWorld'de iki parça satırında `resize="false"` yoktu; `core2_us.dat` ve
+`subscr000_us.idd` parçanın bittiği yerden kesiliyordu. Bütün oyunların XML'leri disk boylarıyla
+karşılaştırıldı, başka kesilen dosya çıkmadı.
+
+Doğrulayıcılar: RE4, Smash `arc_dogrula.py`, MOH `dogrula.py` ve Just Dance (SDNP41) HATA 0 veriyor.
+Öteki Just Dance ve ABBA doğrulayıcıları büyük kaynak paketleri istediği için çalıştırılmadı.
+
 Açık kalanlar:
 
 - **RJ2E52 kayış ekranı:** Bink video; kodlayıcı (RAD Video Tools) kurulmadan değiştirilemiyor.
-- **Resim yazısı:** MadWorld açılışındaki "Nunchuk is required" uyarısı ve başlıktaki "PRESS A" (dosyaları
-  henüz bulunamadı), RKMP5D kumanda ekranı (dil etiketleri çizimin üstüne biniyor), Bomberman oyun içi
-  grafikleri, RE4 karışık mağaza/sonuç etiketleri, Cars Race-O-Rama yükleme simgesi yanındaki "LOADING".
+- **Resim yazısı:** MadWorld mücadele modu adları (ROCKET REAMER, MAN DARTS vb.), RANDOM ve küçük font
+  atlasındaki BEST/TIME/HIGH/KILL/YES/CANCEL gibi sözcükler; RKMP5D kumanda ekranı (dil etiketleri çizimin
+  üstüne biniyor); Bomberman oyun içi grafikleri; RE4 karışık mağaza/sonuç etiketleri; Cars Race-O-Rama
+  küçük "LOADING" simgesi (dosyası bulunamadı).
 - **Kaynağı bulunamadı:** STKE08 "There is no Save Data." ve GameCube kumandası uyarısı. `main.dol` ile
   `fpack` altındaki menu, cmn, game, mini, tcg, eft, story, stg, gallary, chr üyeleri arandı; yalnız chrtex
-  (karakter dokuları) aranmadı. Metnin resim olup olmadığı bilinmiyor.
+  (karakter dokuları) aranmadı.
 - **Benzer yazı tipi bulunamadığı için:** Skyward Sword "Game Over"/"The End", WarioWare "Yummy!",
   Nintendogs sözcükleri.
-- **Yasal metin resimleri:** Cars Race-O-Rama açılışı Türkçe, Dolphin'de görüldü. Rampage'de logo ve
-  fikrî mülkiyet bildirimi çizimleri özgün.
-- **Düzeltildi:** ABBA "SVENSKA" ve Michael Jackson "Başlamak için (A) basın"; S2EP41 ve SMOY41 release
-  paketleri güncellendi, ekranda denenmedi.
+- **Yasal metin resimleri:** Rampage'de logo ve fikrî mülkiyet bildirimi çizimleri özgün.
+- **Ekranda denenmedi:** ABBA ve Michael Jackson düzeltmelerini içeren S2EP41 ve SMOY41 release paketleri.
 - **Kullanılmayan metin:** SAJP52 ve S2EP41 `main.dol` içindeki PC/SDK dizeleri yamalanmadı.
-- **Doğrulayıcı sorunları (bu turdan önce de vardı):** RE4 (HATA 4), Smash `arc_dogrula.py` satır 44,
-  MOH Vanguard `dogrula.py` satır 118, Just Dance 2020 HOME dosyası.
-- **Dikkat:** MOH Vanguard `yama_uret.py` kaynak arşivler olmadan çalıştırılırsa gömülü font
-  dosyalarını ve XML satırlarını siler.
-- Statik aday taraması dosya adlarına dayanıyor; adı İngilizceyi belli etmeyen klasörlerdeki resim
-  yazıları gözden kaçmış olabilir.
-
-**Wario Land [RWLP01] resim yazıları (02.01.2027):** 201 İngilizce doku Türkçeye çizildi (52 paket); riivolution_dogrula HATA 0, Dolphin açılışı sorunsuz. Menüler ve bölüm kartları oyunda görülmedi. Logo ve Japonca dokular bilerek bırakıldı. Oyunun kendi dogrula.py betiği, çıkarılmış kaynak olmadığı için çalıştırılmadı.
 
 ## 2027-01-02: resim yazıları
 
