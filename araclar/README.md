@@ -207,6 +207,7 @@ python -X utf8 araclar/dolphin_test.py 30 k1 SC8P01 SUKP01
 
 - Dolphin yeri: `%TEMP%\opencode\wii\dolphin\Dolphin-x64\Dolphin.exe` (başka yer için `DOL_EXE`).
 - İmaj kökü: `E:\wbfs` (`WII_WBFS`).
+- Pencere ekranın dışında açılır ve odağı almaz; başka işle uğraşırken test sürebilir. Görmek için `DOL_GORUNUR=1`.
 - Çıktı: `%TEMP%\opencode\wii\dt\<ID6>_<etiket>\` içinde `NN_*.png` ve `user\Logs\dolphin.log`.
   **Aynı etiketle yeniden çalıştırmak bu klasörü siler**; görüntü saklanacaksa yeni etiket verin.
 - Varsayılan olarak Wii Remote'un A tuşu düzenli aralıkla basılır.

@@ -6,7 +6,7 @@
 Yalnız Windows (pywin32 + Pillow). Ayrıntılar: araclar/README.md, "dolphin_test.py".
 """
 from pathlib import Path
-import subprocess, sys, tempfile, time, json, shutil, os, re
+import subprocess, sys, tempfile, time, json, shutil, os, re, threading
 import xml.etree.ElementTree as ET
 import win32gui, win32process, win32con, win32ui, ctypes
 from PIL import Image
@@ -133,6 +133,45 @@ def shot(h, path):
     win32gui.DeleteObject(bmp.GetHandle()); tmp.DeleteDC(); src.DeleteDC(); win32gui.ReleaseDC(h, dc)
     return True
 
+def arka_planda_tut(p):
+    """Dolphin pencerelerini ekran dışına alır ve odağı kullanıcının penceresine geri verir.
+
+    PrintWindow ekran dışındaki pencerenin de görüntüsünü alır. Pencereyi görmek için DOL_GORUNUR=1.
+    """
+    u32, k32 = ctypes.windll.user32, ctypes.windll.kernel32
+
+    def pid(h):
+        return win32process.GetWindowThreadProcessId(h)[1] if h else 0
+
+    onceki = [win32gui.GetForegroundWindow()]
+    disarisi = u32.GetSystemMetrics(76) + u32.GetSystemMetrics(78) + 100  # sanal ekranın sağı
+
+    def tasi(h, _):
+        if pid(h) == p.pid and win32gui.IsWindowVisible(h) and win32gui.GetWindowRect(h)[0] < disarisi:
+            win32gui.SetWindowPos(h, win32con.HWND_BOTTOM, disarisi, 0, 0, 0,
+                                  win32con.SWP_NOSIZE | win32con.SWP_NOACTIVATE)
+
+    def izle():
+        while p.poll() is None:
+            try:
+                win32gui.EnumWindows(tasi, None)
+                on = win32gui.GetForegroundWindow()
+                if pid(on) != p.pid:
+                    onceki[0] = on or onceki[0]
+                elif onceki[0] and win32gui.IsWindow(onceki[0]):
+                    biz, onlar = k32.GetCurrentThreadId(), win32process.GetWindowThreadProcessId(on)[0]
+                    u32.AttachThreadInput(biz, onlar, True)
+                    try:
+                        u32.SetForegroundWindow(onceki[0])
+                    finally:
+                        u32.AttachThreadInput(biz, onlar, False)
+            except Exception:
+                pass  # pencere o anda kapanmış olabilir
+            time.sleep(0.02)
+
+    threading.Thread(target=izle, daemon=True).start()
+
+
 def run(gid, tag, secs, extra=None):
     xml, wbfs = find_game(gid)
     root = BASE / (gid + '_' + tag)
@@ -174,6 +213,8 @@ def run(gid, tag, secs, extra=None):
         tus_betigi(plan, root / 'tuslar.py')
         args += ['--script', str(root / 'tuslar.py')]
     p = subprocess.Popen(args, cwd=str(DOL.parent), startupinfo=subprocess.STARTUPINFO(dwFlags=subprocess.STARTF_USESHOWWINDOW, wShowWindow=4))
+    if os.environ.get('DOL_GORUNUR') != '1':
+        arka_planda_tut(p)
     def windows():
         a = []
         def cb(h, _):
