@@ -10,9 +10,17 @@
   </options>
   <patch id="tr_patch">
     <!-- araclar/yama_uret.py tarafından üretildi -->
+    <file disc="/hbm/HomeButton2/homeBtn_ENG.arc" external="R9IP01/files/hbm/HomeButton2/homeBtn_ENG.arc" />
+    <file disc="/hbm/HomeButton3/homeBtn_ENG.arc" external="R9IP01/files/hbm/HomeButton3/homeBtn_ENG.arc" />
+    <file disc="/hbm/HomeButton3/homeBtn_nwm_eng.arc" external="R9IP01/files/hbm/HomeButton3/homeBtn_nwm_eng.arc" />
     <file disc="/pikmin1/EU/dataDir/archives/blo__eng.arc" external="R9IP01/files/pikmin1/EU/dataDir/archives/blo__eng.arc" />
     <file disc="/pikmin1/EU/dataDir/archives/blo__eng.dir" external="R9IP01/files/pikmin1/EU/dataDir/archives/blo__eng.dir" />
     <file disc="/pikmin1/EU/dataDir/bigFont.bti" external="R9IP01/files/pikmin1/EU/dataDir/bigFont.bti" />
+    <file disc="/pikmin1/EU/dataDir/intro/eng_tex/map0.bti" external="R9IP01/files/pikmin1/EU/dataDir/intro/eng_tex/map0.bti" />
+    <file disc="/pikmin1/EU/dataDir/intro/eng_tex/map1.bti" external="R9IP01/files/pikmin1/EU/dataDir/intro/eng_tex/map1.bti" />
+    <file disc="/pikmin1/EU/dataDir/intro/eng_tex/map2.bti" external="R9IP01/files/pikmin1/EU/dataDir/intro/eng_tex/map2.bti" />
+    <file disc="/pikmin1/EU/dataDir/intro/eng_tex/map3.bti" external="R9IP01/files/pikmin1/EU/dataDir/intro/eng_tex/map3.bti" />
+    <file disc="/pikmin1/EU/dataDir/intro/eng_tex/map4.bti" external="R9IP01/files/pikmin1/EU/dataDir/intro/eng_tex/map4.bti" />
     <file disc="/pikmin1/EU/dataDir/screen/eng_blo/ac_chui.blo" external="R9IP01/files/pikmin1/EU/dataDir/screen/eng_blo/ac_chui.blo" />
     <file disc="/pikmin1/EU/dataDir/screen/eng_blo/ac_save.blo" external="R9IP01/files/pikmin1/EU/dataDir/screen/eng_blo/ac_save.blo" />
     <file disc="/pikmin1/EU/dataDir/screen/eng_blo/ac_save2.blo" external="R9IP01/files/pikmin1/EU/dataDir/screen/eng_blo/ac_save2.blo" />
@@ -252,17 +260,9 @@
     <file disc="/pikmin12/ItaEU/message/pik12message.bmg" external="R9IP01/files/pikmin12/ItaEU/message/pik12message.bmg" />
     <file disc="/pikmin12/SpaEU/font/pikmin12.brfnt" external="R9IP01/files/pikmin12/SpaEU/font/pikmin12.brfnt" />
     <file disc="/pikmin12/SpaEU/message/pik12message.bmg" external="R9IP01/files/pikmin12/SpaEU/message/pik12message.bmg" />
-    <file disc="/hbm/HomeButton2/homeBtn_ENG.arc" external="R9IP01/files/hbm/HomeButton2/homeBtn_ENG.arc" />
-    <file disc="/hbm/HomeButton3/homeBtn_ENG.arc" external="R9IP01/files/hbm/HomeButton3/homeBtn_ENG.arc" />
-    <file disc="/hbm/HomeButton3/homeBtn_nwm_eng.arc" external="R9IP01/files/hbm/HomeButton3/homeBtn_nwm_eng.arc" />
-    <file disc="/Wii_Strap_Reminder/eu/bti/strapA_608x456_eng.bti" external="R9IP01/files/Wii_Strap_Reminder/eu/bti/strapA_608x456_eng.bti" />
-    <file disc="/Wii_Strap_Reminder/eu/bti/strapB_608x456_eng.bti" external="R9IP01/files/Wii_Strap_Reminder/eu/bti/strapB_608x456_eng.bti" />
     <file disc="/Wii_Strap_Reminder/eu/bti/strapA_16_9_832x456_eng.bti" external="R9IP01/files/Wii_Strap_Reminder/eu/bti/strapA_16_9_832x456_eng.bti" />
+    <file disc="/Wii_Strap_Reminder/eu/bti/strapA_608x456_eng.bti" external="R9IP01/files/Wii_Strap_Reminder/eu/bti/strapA_608x456_eng.bti" />
     <file disc="/Wii_Strap_Reminder/eu/bti/strapB_16_9_832x456_eng.bti" external="R9IP01/files/Wii_Strap_Reminder/eu/bti/strapB_16_9_832x456_eng.bti" />
-    <file disc="/pikmin1/EU/dataDir/intro/eng_tex/map0.bti" external="R9IP01/files/pikmin1/EU/dataDir/intro/eng_tex/map0.bti" />
-    <file disc="/pikmin1/EU/dataDir/intro/eng_tex/map1.bti" external="R9IP01/files/pikmin1/EU/dataDir/intro/eng_tex/map1.bti" />
-    <file disc="/pikmin1/EU/dataDir/intro/eng_tex/map2.bti" external="R9IP01/files/pikmin1/EU/dataDir/intro/eng_tex/map2.bti" />
-    <file disc="/pikmin1/EU/dataDir/intro/eng_tex/map3.bti" external="R9IP01/files/pikmin1/EU/dataDir/intro/eng_tex/map3.bti" />
-    <file disc="/pikmin1/EU/dataDir/intro/eng_tex/map4.bti" external="R9IP01/files/pikmin1/EU/dataDir/intro/eng_tex/map4.bti" />
+    <file disc="/Wii_Strap_Reminder/eu/bti/strapB_608x456_eng.bti" external="R9IP01/files/Wii_Strap_Reminder/eu/bti/strapB_608x456_eng.bti" />
   </patch>
 </wiidisc>
