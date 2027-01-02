@@ -2,6 +2,7 @@ from pathlib import Path
 import sys,csv,json,hashlib,argparse
 from lcl_codec import ROOT,SOURCE,BANKS,signature,export_rows,patch_bank
 from wad_codec import read_wad,repack
+import kayis
 from font_native import build_fonts
 from home_menu import build_home
 def sha(b):return hashlib.sha256(b).hexdigest()
@@ -15,7 +16,7 @@ def main():
  for f in BANKS:
   old=(a.source/'files'/f).read_bytes();new=patch_bank(old,tr);out[f]=new
   w='Global/'+f.removesuffix('.lcl')+'.wad';raw=(a.source/'files'/w).read_bytes();rec,_,_,_=read_wad(raw);get=lambda i:raw[rec[i][2]:rec[i][2]+rec[i][1]]
-  assert get(0)==old;arc,home=build_home(ROOT,get(1),get(4));out[w]=repack(raw,{rec[0][0]:new,rec[1][0]:arc,rec[4][0]:home})
+  assert get(0)==old;arc,home=build_home(ROOT,get(1),get(4));out[w]=repack(raw,{rec[0][0]:new,rec[1][0]:arc,rec[4][0]:home,**kayis.uygula(raw)})
  m1='Global/Globals.mem1';m2='Global/Globals.mem2';out[m1],out[m2],fonts=build_fonts((a.source/'files'/m1).read_bytes(),(a.source/'files'/m2).read_bytes(),a.preview)
  dest=ROOT/'yama/riivolution/RSWE08/files'
  for k,v in out.items():

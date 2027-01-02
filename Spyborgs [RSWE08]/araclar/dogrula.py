@@ -121,7 +121,7 @@ def main():
  from home_dogrula import verify_home
  for bank in ['american','english']:
   p=bank+'.lcl';x=(source/p).read_bytes();y=(dest/p).read_bytes();ph,ch=check_lcl(x,y,table);physical+=ph;changed+=ch
-  p='Global/'+bank+'.wad';old,new=wad_members((source/p).read_bytes(),(dest/p).read_bytes(),{0,1,4});assert old[0]==x and new[0]==y
+  p='Global/'+bank+'.wad';old,new=wad_members((source/p).read_bytes(),(dest/p).read_bytes(),{0,1,4}|{i for i,n in enumerate(wad((source/p).read_bytes())[3][3:]) if n.startswith(b'WIISTRAP')});assert old[0]==x and new[0]==y
   verify_home(ROOT,old[1],new[1],old[4],new[4])
  assert physical==manifest['physical'] and changed==manifest['physical_changed']
  p='Global/Globals.mem1';q='Global/Globals.mem2';check_fonts((source/p).read_bytes(),(dest/p).read_bytes(),(source/q).read_bytes(),(dest/q).read_bytes(),manifest['fonts']);assert sum(len(v['glyphs']) for v in manifest['fonts'].values())==26
