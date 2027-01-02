@@ -612,9 +612,22 @@
      72,
      255
     ]
+   },
+   "610fda768f069aef70177ed3c13c288ca037b5e4133ec8c89115d87e5eb86ca5": {
+    "tr": "HARİKA!"
+   },
+   "b0cfa12e6e23ef849c93640dec30c179a36c4c1e157ba18832993dcb34b359f0": {
+    "tr": "İYİ"
+   },
+   "d24ab36b1bfe6815fdf303c5aa7f09912b1861dd34ebbb47a2c4238d0d1fb2dc": {
+    "tr": "KÖTÜ"
    }
   },
   "dosyalar": {
+   "/boss/boss_icon.en.arc": {
+    "kaynak": "073474e30774db07a27ba36e51329f5ffcf6419a506c9aea388c70dab84105f2",
+    "cikti": "70c40f0cc5eddae30da8e06e523faedc1625b8c6cdd45dfa46ac7b3902858df7"
+   },
    "/event/ending.en.cmparc": {
     "kaynak": "9dfd39b8f5ef113bd1add271ec7732ad1581cb8fa311f706aa15dac0244d2861",
     "cikti": "a92a0983a71f7a0b7ff1f60f84ebc3b1672d6a69f458feef788eedb8f219a123"
