@@ -671,6 +671,43 @@ def paper_mario_uret(id6: str, onizle: Path | None = None) -> int:
     return _bellek_yaz(id6, dol, yamalar)
 
 
+def tatsunoko_uret(id6: str, onizle: Path | None = None) -> int:
+    """STKE08: menu/009 FPK içindeki logo.brtex (TEX0; İngilizce A/B, 640 ve 854)."""
+    import fpk_eighting as fpk
+    disc = '/fpack/menu/009/0000.fpk'
+    with tempfile.TemporaryDirectory() as gecici:
+        ham = s._ozgun(id6, disc, Path(gecici))
+    ad ='menu/main/logo/0001.brtex'
+    _, a, c, u, _ = next(k for k in fpk.dizin(ham) if k[0] == ad)
+    duz = bytearray(fpk.ac(ham[a:a + c], u))
+    n = 0
+    for t, tur, w, k_ in ((0xAF820, 'A', 640, 0), (0xD5060, 'B', 640, 0), (0xFA8A0, 'A', 856, 106), (0x12CB60, 'B', 856, 106)):
+        assert duz[t:t + 4] == b'TEX0' and struct.unpack_from('>I', duz, t + 0x20)[0] == 14
+        bas, boy = t + struct.unpack_from('>I', duz, t + 0x10)[0], w * 480 // 2
+        veri = bytes(duz[bas:bas + boy])
+        im = g.ac(veri, w, 480, 14, None)
+        maske = Image.new('L', im.size)
+        for kutu in _sablon(tur, True, k=k_):
+            ciz(im, 1.0, kutu)
+            maske.paste(255, tuple(kutu[0]))
+        duz[bas:bas + boy] = g.kodla(im, veri, 14, None, maske)
+        n += 1
+        if onizle:
+            onizle.mkdir(parents=True, exist_ok=True)
+            g.ac(bytes(duz[bas:bas + boy]), w, 480, 14, None).save(onizle / f'{id6}_{tur}{w}.png')
+    riivo = s.oyun_klasoru(id6) / 'yama/riivolution'
+    hedef = riivo / id6 / 'files' / disc.lstrip('/')
+    hedef.parent.mkdir(parents=True, exist_ok=True)
+    hedef.write_bytes(fpk.degistir(ham, {ad: bytes(duz)}))
+    xml = riivo / f'{id6}.xml'
+    metin = xml.read_bytes()
+    if f'disc="{disc}"'.encode() not in metin:
+        nl = b'\r\n' if b'\r\n' in metin else b'\n'
+        i = metin.rindex(b'\n', 0, metin.rindex(b'</patch>')) + 1
+        xml.write_bytes(metin[:i] + f'    <file disc="{disc}" external="{id6}/files{disc}" />'.encode() + nl + metin[i:])
+    return n
+
+
 def parca_uret(id6: str, onizle: Path | None = None) -> int:
     riivo = s.oyun_klasoru(id6) / 'yama/riivolution'
     xml = riivo / f'{id6}.xml'
@@ -1005,8 +1042,8 @@ def main() -> None:
     ap.add_argument('--id', action='append')
     ap.add_argument('--onizle', type=Path)
     a = ap.parse_args()
-    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99', 'SF8P01', 'R8PP01']:
-        uretici = {'RSFP99': muramasa_uret, 'SF8P01': donkey_kong_uret, 'R8PP01': paper_mario_uret}.get(id6) or (dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret)
+    for id6 in a.id or [*OYUNLAR, *OZEL, *DOL_OYUNLAR, *VIV_OYUNLAR, *PARCALAR, 'RSFP99', 'SF8P01', 'R8PP01', 'STKE08']:
+        uretici = {'RSFP99': muramasa_uret, 'SF8P01': donkey_kong_uret, 'R8PP01': paper_mario_uret, 'STKE08': tatsunoko_uret}.get(id6) or (dol_uret if id6 in DOL_OYUNLAR else viv_uret if id6 in VIV_OYUNLAR else parca_uret if id6 in PARCALAR else uret)
         adet = uretici(id6, a.onizle)
         print(id6, adet, 'ekran/doku yazıldı')
 
