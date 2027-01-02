@@ -28,6 +28,7 @@ import bmg_gfac as B  # noqa: E402
 import brfnt_tr  # noqa: E402
 import riivolution_xml  # noqa: E402
 from glif_varliklari import Inputs  # noqa: E402
+import kayis  # noqa: E402
 
 ID6 = "RWLP01"
 WBFS = Path(r"E:\wbfs\Wario Land - The Shake Dimension [RWLP01]\RWLP01.wbfs")
@@ -41,14 +42,15 @@ _ESC = re.compile(r"\[\[(\d+)\]\]")
 
 
 def kaynak_cikar():
-    if (K / "env/Message/English_EUR/__PACK__.gfa").is_file() and (K / "env/Common/Movie/__PACK__.gfa").is_file():
+    if all((K / p).is_file() for p in ["env/Message/English_EUR/__PACK__.gfa", "env/Common/Movie/__PACK__.gfa", *kayis.PAKETLER]):
         return
     K.mkdir(parents=True, exist_ok=True)
     subprocess.run([str(WIT), "extract", str(WBFS), "--dest", str(GECICI / "kaynak"), "--overwrite",
                     "--files", "+/files/env/Message/English_EUR/*",
                     "--files", "+/files/env/Common/Common/*",
                     "--files", "+/files/env/Common/Ending/*",
-                    "--files", "+/files/env/Common/Movie/*"], check=False, capture_output=True)
+                    "--files", "+/files/env/Common/Movie/*",
+                    *(x for p in kayis.PAKETLER for x in ("--files", "+/files/" + p))], check=False, capture_output=True)
 
 
 def main() -> int:
@@ -134,6 +136,10 @@ def main() -> int:
             out.write_bytes(yeni_pack)
 
     glyph_inputs.finish()
+    for rel in kayis.PAKETLER:
+        out = yazilan / rel
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_bytes(kayis.uygula((K / rel).read_bytes()))
     xml = riivolution_xml.uret(ID6, YAMA, "Wario Land: The Shake Dimension Türkçe Yama",
                                "BMG mesaj çevirisi + I8/IA8 BRFNT fontlara Türkçe glifler")
     dosyalar = [q for q in hedef_kok.rglob("*") if q.is_file()]

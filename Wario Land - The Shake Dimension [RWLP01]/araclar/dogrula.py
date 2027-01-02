@@ -1,5 +1,6 @@
 """Independent BPE/GFAC, aligned BMG, hierarchical U8 and font proof."""
 import csv,struct,re,functools,xml.etree.ElementTree as ET
+import sys;sys.path.insert(0,__file__.rsplit(chr(92),1)[0]);import kayis
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];SRC=Path.home()/'AppData/Local/Temp/opencode/wii/RWLP01/kaynak/DATA/files'
 PATCH=ROOT/'yama/riivolution/RWLP01/files'
@@ -146,7 +147,8 @@ def verify():
     print('U8 HATA 0',name,'directories',len(od),'files',len(of),'all nonfont resources and topology byte-exact')
  assert seen==set(tr) and fonts==4 and newglyphs==24
  xml=ET.parse(ROOT/'yama/riivolution/RWLP01.xml');nodes=xml.findall('.//file')
- assert len(nodes)==4 and {x.get('disc') for x in nodes}=={'/'+p for p in RELS}
+ for p in kayis.PAKETLER: assert (PATCH/p).read_bytes()==kayis.uygula((SRC/p).read_bytes()),p
+ assert len(nodes)==7 and {x.get('disc') for x in nodes}=={'/'+p for p in RELS+kayis.PAKETLER+['homemenu/HomeButton2/homeBtn_ENG.arc']}
  assert all(x.get('external')=='RWLP01/files'+x.get('disc') for x in nodes)
  fst=(ROOT.parent/'raporlar/dosya-listeleri/RWLP01.txt').read_text(encoding='utf-8-sig').splitlines()
  assert all(any(line.strip().removeprefix('DATA/files/').removeprefix('./files/')==p for line in fst) for p in RELS)
