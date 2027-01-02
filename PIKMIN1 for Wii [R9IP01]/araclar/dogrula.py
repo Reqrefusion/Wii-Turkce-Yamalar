@@ -57,6 +57,10 @@ def main():
     from gameplay_ascii_dogrula import real_fst
     from gameplay_full import verify as verify_ascii
     targets.extend(verify_ascii())
+    adlar=sorted((Y/'files/pikmin1/EU/dataDir/intro/eng_tex').glob('map*.bti'));assert len(adlar)==5;targets.extend(adlar)  # bolge_adlari.py
+    # Bilek kayışı ve HOME dosyaları kendi araçlarınca üretilir.
+    for kok in ('Wii_Strap_Reminder','hbm'):
+        targets.extend(p for p in (Y/'files'/kok).rglob('*') if p.is_file())
     xml=ET.parse(Y.with_suffix('.xml'))
     disc=[n.attrib['disc'] for n in xml.iter('file')]
     assert set(disc)=={'/'+p.relative_to(Y/'files').as_posix() for p in targets} and len(disc)==len(targets) and set(disc)<=real_fst()

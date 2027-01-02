@@ -99,3 +99,9 @@ SD:/riivolution/R9IP01/files/pikmin12/<Dil>/font/pikmin12.brfnt
 bigFont.bti içindeki Latin-1 harflerine ek olarak @ $ * = | ^ hücreleri sırasıyla ğ Ğ ı İ ş Ş için kullanılır. Bu işaretler beş dilin BLO arşivlerinde bağımsız karakter olarak bulunmadı. DOL değişmez. Arşiv uzunlukları ve dizin konumları yeniden hesaplanır. 242 dosyalık pakette geri okuma ve kaynak karşılaştırması yapıldı. Dar panellerde yazı eni 11 piksele düşebilir. İkinci font geometrisi, arşiv yükleme ve görünüm cihazda sınanmadı.
 
 01.01.2027: Kullanıcının 4 canonical çeviri düzenlemesi (46, 49, 52, 89) CSV SHA256 aynen korunarak 5 dilde 20 launcher BMG kaydına işlendi. 242 FST/3.237.208 B, 575 özgün glif +6 yeni, 434 oyun kaydı/788 panel; bağımsız HATA 0. Diğer 237 hedef ve XML byte-exact, cihaz testi yok.
+
+## Bölge adı resimleri (02.01.2027)
+
+`intro/eng_tex/map0…4.bti` içindeki İngilizce bölge adları `python -X utf8 -B araclar/bolge_adlari.py` ile
+Türkçeleştirilir (Kristen ITC; özgün saydam harf görünümü üretilir, ğ ve ı gövde harflerden kurulur).
+Oyunda henüz görülmedi.
