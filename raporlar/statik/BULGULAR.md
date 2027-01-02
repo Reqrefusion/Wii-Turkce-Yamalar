@@ -84,9 +84,10 @@ Bu turda eklenenler (oyun içi menülerde görülmedi, yalnız açılış denend
 Açık kalanlar:
 
 - **RJ2E52 kayış ekranı:** Bink video; kodlayıcı (RAD Video Tools) kurulmadan değiştirilemiyor.
-- **Resim yazısı:** RVYP52 Zapper ekranı, MadWorld (Nunchuk uyarısı, "PRESS A", IDD arayüzleri),
-  STKE08 "There is no Save Data.", MOH Vanguard "LOADING", RKMP5D kumanda resmi, Wario Land,
-  Bomberman oyun içi grafikleri, RE4 karışık mağaza/sonuç etiketleri. Bunlar için sonraki bir commit yok.
+- **Resim yazısı:** MadWorld açılışındaki "Nunchuk is required" uyarısı ve başlıktaki "PRESS A" (dosyaları
+  henüz bulunamadı), RKMP5D kumanda resmi, Bomberman oyun içi grafikleri, RE4 karışık mağaza/sonuç etiketleri.
+- **Kaynağı bulunamadı:** STKE08 "There is no Save Data." ve GameCube kumandası uyarısı. `main.dol` ile
+  `fpack` altındaki menu, cmn, game, mini, tcg, eft üyeleri arandı; chr, stg, gallary, story aranmadı.
 - **Benzer yazı tipi bulunamadığı için:** Skyward Sword "Game Over"/"The End", WarioWare "Yummy!",
   Nintendogs sözcükleri.
 - **Yasal metin resimleri:** RPGE5D, R6OP78.
@@ -109,4 +110,6 @@ Açık kalanlar:
 | FlingSmash | Miss, Time Up, The End | — |
 | Wii Sports Resort, Wii Sports, Wii Play, Wii Fit Plus | HOME menüsü ve skor bildirimleri (`araclar/home_menu_resim.py`) | Strike, Spare (metin çevirisiyle aynı); ekranda denenmedi |
 | Mario & Sonic Olimpiyatları | 54 menü/talimat dokusu + 79 Mario tarzı başlık | Oyun ve mağaza logoları, PRESS A+B, GC Version, 1-4 players; yalnız açılış Dolphin'de görüldü |
+| Medal of Honor Vanguard | Yükleme ekranındaki "LOADING" → "YÜKLENİYOR" | Ekranda denenmedi |
+| MadWorld | Arayüz atlasındaki 22 soru ve menü kutusu | Kesik uçlu başlık yazıları (NOW LOADING, FINISH, bölüm ve mod adları): yeterince benzer yazı tipi yok. Kutular oyunda görülmedi, yalnız açılış denendi |
 | Pandora's Tower | Başlık ekranı daha önce | "Game Over": dafont korku kategorisinin ilk sayfasında yeterince benzer yazı tipi yok; özgün bırakıldı |

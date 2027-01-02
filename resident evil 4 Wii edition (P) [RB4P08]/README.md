@@ -9,7 +9,7 @@
 | WBFS klasörü | `resident evil 4 Wii edition (P) [RB4P08]` |
 | Kaynak imaj | `E:\wbfs\resident evil 4 Wii edition (P) [RB4P08]\RB4P08.wbfs` (4064 MiB) |
 | Veri dosyası sayısı | 2259 |
-| Durum | Kısmi — SS/eng `ss_cmmn.dat` (67 dize) ve `ss_file.dat` R6–R29 telsiz (131 dize) Türkçe; 12 `_p` fonta 6 Türkçe glif eklendi; 14 dosyalık Riivolution yaması hazır. Kalan metinler (ss_file belgeleri/kılavuz, item/cap/pzzl açıklamaları, ss_term/ada_rep, EVD ara sahneleri, core.das) henüz İngilizce. |
+| Durum | Kısmi. Telsiz, belge, kılavuz, eşya açıklamaları, sistem iletileri, ara sahne satırları, HOME ve başlıca menü/bölüm görselleri Türkçe; bazı mağaza ve sonuç etiketleri ile karışık görseller İngilizce. Ayrıntı aşağıdaki bölümlerde. |
 | Aday dosyalar | font (brfnt/bfn): 33, U8 arşivi (.arc): 8, metin (txt/xml/json/ini): 3, CSV tablo: 2 |
 | Dosya listesi | [`raporlar/dosya-listeleri/RB4P08.txt`](../raporlar/dosya-listeleri/RB4P08.txt) |
 <!-- OTOMATİK:SON -->
