@@ -13,6 +13,7 @@ def produce(root=p.ROOT,source=p.SOURCE,check=False):
    # Shell yükleyicisi büyütülmüş font bloklarıyla açılmıyor.
    if name=='Shell/Shell.bdg':
     assert len(n)==len(b)
+    n=strap_patch(n,root)
    else:n=p.rebuild_fonts(n,p.FONTS[name],name,root)
    out['files/'+name]=n
    files.append(('/'+name,'files/'+name,None,len(n)))
